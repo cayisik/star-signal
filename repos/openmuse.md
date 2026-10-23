@@ -1,0 +1,61 @@
+# OpenMuse — kendi tarayıcısı, terminali ve dosyalarıyla çalışan, kendi sunucunda barındırabileceğin kişisel ajan
+
+**Repo:** https://github.com/CopilotKit/openmuse · **Dil:** TypeScript · **Lisans:** MIT (depo); CopilotKit Intelligence ayrı ve MIT dışı
+
+## Ne işe yarar?
+
+OpenMuse, Meta Muse tarzı bir "kişisel ajan" uygulamasının açık kaynak iskeleti. Ajana kalıcı bir Chromium tarayıcısı, isteğe bağlı izole Linux terminali ve dosya alanı veriyor; ajan işi planlıyor, riskli adımlarda onay istiyor ve sonucu uygulama içinde gösteriyor. Tek kod tabanı iOS, Android ve web'de çalışıyor; sunucu, görev işçisi ve tarayıcı işçisi sana ait.
+
+## Kullanım alanları
+
+- Meta Muse benzeri kişisel ajanı kendi sunucunda/verinde çalıştırmak.
+- Ajan ürünü geliştiren ekipler için çalışan başlangıç şablonu (Expo/React Native + Hono + AG-UI).
+- Tarayıcıda araştırma, sayfa okuma, form doldurma ve PDF işleme akışları.
+- Gmail/Google Takvim üzerinden taslak, gönderim ve etkinlik oluşturma (her adım onaylı).
+- Fiyat/stok/metin değişimi takibi ve bildirim; banka CSV'sinden harcama analizi.
+- İnsan onaylı (human-in-the-loop) otomasyon prototipleri: plan, duraklat, devam et, iptal, yeniden dene.
+
+## Avantajlar
+
+- MIT lisanslı, tam kaynak; kendi altyapında çalıştırıp değiştirebiliyorsun.
+- Ciddi mimari: dayanıklı görevler, SQL lease ile kesinti kurtarma, onay ve makbuz kayıtları.
+- Tek kod tabanıyla iOS, Android ve web; aynı ajan oturumu üç yerde de izlenebiliyor.
+- "Take control" ile ajanın açtığı tarayıcı oturumunu devralıp elle devam edebiliyorsun.
+- Dürüst doğrulama kültürü: 154 test, gerçek Chromium ve Docker smoke testleri; eksikler `VERIFICATION.md` ve `ROADMAP.md`'de açıkça yazılı.
+- Render'a tek tıkla dağıtım var; yerel örnek modu model, Google hesabı ve Docker istemiyor.
+
+## Dezavantajlar
+
+- **Alpha:** canlı model kalitesi, gerçek Google hesabı, Rich Threads replaysi ve Android cihaz testi henüz "pending".
+- **Bulut bağımlılığı:** her modda `CPK_INTELLIGENCE_API_KEY` gerekiyor; sohbet geçmişi CopilotKit'in barındırdığı Intelligence servisinde. Bu servis MIT lisansı kapsamında değil. Tamamen offline çalıştıran PR #94 hâlâ açık.
+- **Tek kullanıcı:** paylaşılan erişim anahtarıyla korunan tek sahip var; çok kullanıcılı kimlik, saklama politikası ve dışa aktarma yok.
+- **Kurulum ağır:** Node 24, pnpm 11.19, üç servis, Docker/Chromium, PGlite için 512 MB'dan fazla RAM ve Google OAuth yapılandırması gerekiyor.
+- **Kapsam sınırlı:** otonom ödeme/rezervasyon yok, terminalin ağ erişimi kapalı, yalnızca desteklenen AcroForm PDF'leri dolduruluyor (OCR yok).
+- **Çok genç ve oynak:** 15 Eylül 2026'da oluşturuldu, release/tag yok, 125 commit; API'ler değişebilir. Telemetri varsayılan açık (PostHog) ve web araması sorguları Parallel'a gidiyor. Ayrıca aynı adı taşıyan `diggerhq/openmuse` ile karıştırma riski var.
+
+## Repo sağlığı
+
+- Son commit: 6 Ekim 2026 (main); 21 Ekim 2026'da başka dallarda push etkinliği var · Yıldız: 5.415 · Açık issue: 12 (+49 açık PR) · Son sürüm: yok
+- Değerlendirme: **aktif** (hızlı büyüyen, alpha aşamasında bir proje)
+
+## Best practices
+
+- **Hızlı değerlendirme:** Model, Google hesabı ve Docker olmadan yerel örnek modunu çalıştır; "Complete the permission slip" senaryosuyla görev/onay/PDF akışını yaklaşık yarım saatte gör.
+- **Kendi ajan ürününü kurma:** Fork'la, `apps/mobile` arayüzünü kendi markana uyarla, `apps/server` görev motorunu ve AG-UI katmanını koru; modeli `AGENT_BACKEND=model` + `OPENAI_BASE_URL` ile LiteLLM/OpenRouter gibi bir geçide bağla.
+- **Üretime alma:** Render blueprint'ini veya compose dosyasını kullan; Standard plan + kalıcı disk seç, `OPENMUSE_ACCESS_KEY` en az 24 karakter, `TOKEN_ENCRYPTION_KEY` 32 rastgele byte (base64) olsun, HTTPS ve kısıtlı ağ erişimi uygula.
+- **Tarayıcı işçisi:** `WORKER_TOKEN` aynı değerle hem API'de hem worker'da tanımlansın; worker'ı public açma, kalıcı Chromium profillerini yedekle, "Take control" için kısa ömürlü imzalı linkleri koru.
+- **Gmail/Takvim:** Önce Google test kullanıcısıyla OAuth'u doğrula; her gönderim/değişiklik için saklanan inceleme (stored review) akışını atlama; belirsiz dış yazımdan sonra otomatik yeniden deneme yapma.
+- **Gizlilik önceliği:** Gerçek Gmail'e bağlanmadan önce PR #94'ün birleşmesini bekle veya yerel thread kalıcılığını kendin uygula; telemetriyi kapat.
+
+## Alternatifler
+
+- **Meta Muse** — sıfır kurulumla cilalı bir deneyim istiyorsan; verinin Meta'da kalması sorun değilse.
+- **OpenBot** — yalnızca ajan harness/computer katmanı arıyorsan; OpenMuse'un disabled adapter'ı bu ekosisteme bağlanmayı hedefliyor.
+- **Browser Use / Playwright** — sadece tarayıcı otomasyonu gerekiyorsa; mobil uygulama ve görev sistemi istemiyorsan.
+- **Open Interpreter / Claude Computer Use** — terminal/bilgisayar kontrolü yeterliyse; kalıcı görev kuyruğu ve onay makbuzları yok.
+- **CopilotKit (framework)** — OpenMuse'u şablon değil kütüphane olarak kullanıp ürünü sıfırdan kurmak istiyorsan.
+
+## Karar özeti
+
+- ✅ **Kullan:** Kendi sunucunda çalışan bir kişisel ajan ürünü prototiplemek, onaylı tarayıcı/e-posta/PDF otomasyonu mimarisini öğrenmek veya MIT lisanslı bir başlangıç iskeleti arayan geliştirici/ekipsen.
+- ❌ **Kullanma:** Teknik olmayan bir kullanıcı için "kur ve unut" günlük asistan arıyorsan, %100 offline/gizlilik zorunluysa, çok kullanıcılı bir dağıtım kuracaksan veya otonom ödeme/rezervasyon bekliyorsan.
