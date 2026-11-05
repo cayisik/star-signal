@@ -1,53 +1,56 @@
-# anatomy — Bir fikri "çalışan bir makine" olarak çizen agent skill'i (izometrik, interaktif)
+# anatomy — Bir fikri "çalışan bir makine" olarak çizen agent skill'i (izometrik, interaktif, baskıya hazır)
 
-**Repo:** https://github.com/wheresryan22/anatomy · **Dil:** TypeScript / JavaScript (Node.js) · **Lisans:** MIT
+**Repo:** https://github.com/wheresryan22/anatomy · **Dil:** JavaScript (+ TypeScript, CSS) · **Lisans:** MIT
 
 ## Ne işe yarar?
-Agent skill'i (Claude Code, OpenCode, Codex, Antigravity): tek satırlık bir fikir verirsin, agent o fikrin çalışma prensibi olan fiziksel bir makine icat eder ve onu interaktif izometrik SVG figürü olarak çizer — parçaları sürükleyip basabileceğin, okuma ekranı canlı bir "masa üstü cihazı". Örnek: "LRU cache nasıl boşaltır?" → kitap rafı makinesi. İsteğe bağlı WebGL shader'ları (ateş, su, ışık) ve beta 3D dönüş destekler. Çıktı yerelde, sıfır npm bağımlılığıyla üretilir.
+Agent skill'i (Claude Code, Antigravity, OpenCode, Codex, MiniMax Code): tek satırlık bir fikir verirsin, agent o fikrin çalışma prensibi olan fiziksel bir makine icat eder ve onu interaktif izometrik SVG olarak çizer — parçaları sürükleyip basabildiğin, okuma ekranı canlı bir "masa üstü cihazı". Örnek: "LRU cache nasıl boşaltır?" → kilit; "token bucket nasıl çalışır?" → vanalı depo. WebGL shader'ları (ateş, su, ışık), beta 3D dönüş ve artık A4/Letter PDF çıktısı var. Çıktı yerelde, sıfır npm bağımlılığıyla üretilir.
 
 ## Kullanım alanları
-- Dokümantasyon/blog/landing page için açıklayıcı figür ("Mermaid grafiği düz kalır" durumları)
-- Eğitim/sunum materyali: ders, konferans slaytı, README görseli
-- Teknik kavramları fiziksel metaforla anlatma (DNS, mutex, token bucket, TCP handshake...)
-- React/Next.js siteleri için interaktif açıklayıcı bileşenler
-- WebGL/shader görselleştirmeleri (ateş, duman, su, ışık — makine çiziminin içinde)
-- "Ürün nasıl çalışır" tarzı açıklama odaklı pazarlama görselleri
+- Dokümantasyon/blog/landing page için açıklayıcı figür (Mermaid'in düz kaldığı yerlerde).
+- Eğitim/sunum materyali; yeni: poster, teknik çizim ve iki sayfalık anlatım olarak A4/Letter PDF.
+- Teknik kavramları fiziksel metaforla anlatma (DNS, mutex, connection pool, TCP handshake...).
+- React/Next.js siteleri için interaktif açıklayıcı bileşenler.
+- WebGL/shader görselleştirmeleri (ateş, duman, su, kostik, lamba ışığı).
+- "Ürün nasıl çalışır" tarzı pazarlama görselleri ve topluluk galerisine figür yayınlama.
 
 ## Avantajlar
-- Özgün çıktı: kutular+oklar değil, tanınabilir makineler; görsel stil modele değil skill'e bağlı (7 farklı modelle aynı stilde figür çıktı)
-- Sağlam mühendislik: sıfır npm bağımlılığı (yalnız Node built-in); geometri audit'i (hiçbir boru bir şeyin içinden geçmez), ekran görüntüsü/çizgi kontrolleri; örnekler byte-byte yeniden üretilebilir
-- Çoklu çıktı: standalone HTML, tek `.svg`, React/Next bileşeni; açık/koyu tema; 5 tema + token ile renk override
-- Model esnekliği: Opus, GPT-6.1 Sol, Gemini, Kimi, Grok ile çalışan figürler üretildi; OpenCode dahil popüler agent'larda çalışır (Hermes'e resmi port var)
-- Zengin vaka kütüphanesi: 52 figürlük koleksiyon, 8 tam örnek, community galerisi (PR ile yayınlama)
-- MIT lisans + aktif bakım (açık issue sayısı çok düşük, hızlı yanıt)
+- **Özgün ve tutarlı çıktı:** kutular+oklar değil, tanınabilir makineler; stil modele değil skill'in craft kurallarına bağlı.
+- **Sağlam mühendislik:** sıfır npm bağımlılığı (yalnız Node built-in); geometri audit'i (`--audit` — hiçbir boru bir şeyin içinden geçmez, her uç bir yuvaya oturur), ekran görüntüsü/çizgi ucu kontrolleri, 3D orbit audit'i; CI var.
+- **Çoklu çıktı:** standalone HTML, tek `.svg`, React/Next bileşeni; açık/koyu tema; 5 tema + token ile renk override.
+- **Yeni baskı hattı:** `scripts/print.mjs` ile poster / teknik çizim / detaylı anlatım formatlarında vektörel PDF; figürün parça listesi ve sayılarıyla.
+- **Geniş vaka kütüphanesi:** `examples/` altında 9 figür (dial-indicator ~300 satır, arcade-cabinet ~240 katı, raptor-engine 11 montaj); topluluk galerisi (`anatomy-community`, 90 yıldız) ve `publish.mjs` ile PR gönderme.
+- **Agent kapsaması:** Claude Code, Antigravity, OpenCode, Codex, MiniMax Code; `npx skills add` veya git clone; MIT.
 
 ## Dezavantajlar
-- Yavaş (bilinçli): figür başına 22-37 dk; Raptor örneği 10,5 saat, turbofan 14 saat — token maliyeti yüksek ("Ultracode" modu token yakar)
-- Soyut fikirlerde zayıf: somut makineler güçlü, soyut kavramlar açıklama başlığına muhtaç kalabiliyor (bazen düz bar chart daha okunur)
-- Rakamlar doğrulanmalı: figürün okuma ekranı, modelin yazdığı küçük modele dayanır; müşteri önüne koymadan önce sayıları kontrol et
-- Genç proje: Ekim 2026'da yayınlandı (≈1 haftalık); 3D modu beta (380 parçalı testte 20fps, mobilde 13-15fps); 225 testin 5'i React yokken fail ediyor
-- Güçlü model şart: 1,7B yerel modelle denemelerde gerçek figür çıkmadı — skill zayıf modeli kurtarmıyor
-- Kurulum pürüzü raporu: `npx skills add` Node 20'de çöküyor (skill'in kendisi Node 20.10+ desteklese de)
-- Grafik kütüphanesi değil: eksen/seri/veri grafiği yok; insan/yüz/harita çizmiyor
+- **Bakım durdu (en önemli risk):** son commit **18 Ekim 2026**; 18 gündür kod yok. 56 açık PR (en eskisi 13 Ekim), 15 açık issue, v1.1.0'dan (12 Ekim) beri sürüm yok; değişiklikler CHANGELOG'da "Unreleased" olarak birikmiş.
+- **Yavaş ve token pahalısı:** skill bilinçli olarak yavaş; Raptor derlemesi dakikalar, 30 parçalı 3D orbit audit 15–20 dk, tam figür uzun bir oturum. README'den 30–90 dk süre tahmini kaldırıldı çünkü gerçeği yansıtmıyordu (#41).
+- **3D beta:** 380 parçalı stres testi 1440px'te ~20 fps, kısıtlı mobil profilde 13–15 fps; üretim figüründe henüz kanıtlanmadı.
+- **Grafik kütüphanesi değil:** eksen/seri/veri grafiği yok; insan, yüz, harita çizmiyor. Mekanizması olmayan soyut fikirler zayıf çıkıyor.
+- **Kurulum sürtünmesi:** skill Node 20.10+, `npx skills` CLI 22.20+, headless Chrome ve (React çıktısı için) React 18+ istiyor; Codex sandbox'ı Chrome'u engellerse kontroller başarısız oluyor.
+- **Güçlü model şart:** topluluk denemelerinde zayıf/yerel modelle gerçek figür çıkmadı; skill modeli kurtarmıyor.
+- **Sayılar doğrulanmalı:** figürün okuma ekranı modelin yazdığı küçük modele dayanır; müşteri önüne koymadan önce kontrol et.
+- **Kurulum boyutu:** örneklerle birlikte ~10 MB; issue tracker'da kalite gürültüsü de var (#141 gibi "AI iş değeri raporu" başlıkları).
 
 ## Repo sağlığı
-- Son commit: 14 Eki 2026 (dün) · Yıldız: ~11,4k · Fork: ~814 · Açık issue: 3 · Açık PR: 16
-- Son sürüm: 1.1.0 (12 Eki 2026) · 124 commit · 8-10 Eki 2026'da yayınlandı (≈1 haftalık)
-- Değerlendirme: **çok aktif** (launch'ta 1,3M görüntüleme, 6 günde 10k yıldız; açık issue 3 — hızlı bakım; ancak proje henüz çok genç)
+- Son commit: **18 Ekim 2026** · Yıldız: **24.998** · Fork: 2.081 · Açık issue: **15** (71 sayısı PR'lar dahil) · Açık PR: **56**
+- Son sürüm: **v1.1.0 (12 Ekim 2026)**, toplam 2 · 153 commit · 13 katkıcı · 8 Ekim 2026'da oluşturuldu · ~12,8 MB
+- Değerlendirme: **launch sonrası durgunlaşmış** — ilk 10 günde 153 commit ve 25 bin yıldız, son 18 günde commit yok; PR/issue birikiyor, sürüm çıkmıyor. Yeni özellikler (yazdırma, Antigravity/MiniMax) yalnızca main'de, etiketsiz.
 
 ## Best practices
-- **Senaryo:** Blog/docs için açıklayıcı figür → **Nasıl kullanılır:** `/anatomy "<fikir> + gerçek sayılar"` (örn. TTL 60s, 10 bağlantı) + nerede yaşayacağını söyle (standalone HTML / .svg / React) + tema seç; "fikri söyle, çizimi değil" — makineyi skill icat etsin
-- **Senaryo:** Soyut kavramı anlatma → **Nasıl kullanılır:** Kavramı somut bir makineye çevirmeyi dene (kilit, raf, musluk); olmuyorsa başlık/açıklama eklemeyi planla veya düz diyagram aracına dön
-- **Senaryo:** Üretime hazır figür → **Nasıl kullanılır:** İlk versiyonu oyna ve "neresi ters geliyor" diye geri bildirim ver (kalite 2. bakışta gelir); okuma ekranındaki sayıları doğrula; güçlü frontier model kullan ve token bütçesi ayır
-- **Senaryo:** Tutarlı görsel dil → **Nasıl kullanılır:** 5 temadan birini seç, `tokens` ile renkleri override et; birden çok figürde aynı temayı koru — stil skill'den geldiği için set tutarlı çıkar
-- **Senaryo:** İlham/topluluk → **Nasıl kullanılır:** En yakın örneği `examples/` içinden aç (skill bunu otomatik yapar); 52 figürlük koleksiyondan ilham al; iyi figürü "publish this figure to the community gallery" ile PR olarak paylaş
+- **Senaryo:** Blog/docs için figür → **Nasıl kullanılır:** `/anatomy "<fikir> + gerçek sayılar"` (TTL 60s, 10 bağlantı) + nerede yaşayacağını (standalone HTML / .svg / React) ve temayı söyle; "fikri söyle, çizimi değil" — makineyi skill icat etsin.
+- **Senaryo:** Baskı/sunum → **Nasıl kullanılır:** Figürü ürettikten sonra "printable version" iste veya `node scripts/print.mjs examples/raptor-engine/sheet.mjs --format all`; poster/teknik çizim/detaylı üç formatı ayrı ayrı kontrol et (taşan pinler hairline leader ile açılır, sayfa sınırını aşarsa script hata verir).
+- **Senaryo:** Üretime hazır figür → **Nasıl kullanılır:** İlk çıktıyı oynat, "neresi ters geliyor" diye geri bildirim ver; okuma ekranındaki sayıları doğrula; `--audit` ve `capture.mjs`/`lines.mjs` çıktılarına baktır; güçlü frontier model ve token bütçesi ayır.
+- **Senaryo:** Tutarlı görsel dil → **Nasıl kullanılır:** 5 temadan birini seç, `tokens` ile renkleri override et; set boyunca aynı temayı koru — stil skill'den geldiği için tutarlı çıkar.
+- **Senaryo:** Topluluk/galeri → **Nasıl kullanılır:** En yakın örneği `examples/` içinden aç; iyi figürü "publish this figure to the Anatomy community gallery" ile PR olarak gönder (araç süre ve token kaydını da ekler).
+- **Senaryo:** Kurulum → **Nasıl kullanılır:** `npx skills add wheresryan22/anatomy -g -a claude-code` (veya `-a antigravity|opencode|codex|minimax-code`); sürüm çıkmadığı için `main`i sabitle veya commit SHA'sına pinle.
 
 ## Alternatifler
-- **Mermaid / D2 / PlantUML** — hızlı, standart, dokümana gömülü diyagramlar; yapı şeması istiyorsan (açıklama sanatı değil)
-- **Excalidraw / Figma (elle çizim)** — tam kontrol ve marka uyumu istiyorsan; ama üretim yavaş ve tekrar edilemez
-- **Agent'a düz "izometrik çizim" istetmek** — 3 dakikada grafik-benzeri çıktı; hız önemliyse ve craft tutarlılığı gerekmiyorsa yeterli
-- **Diğer diyagram skill'leri (concept-diagrams, system-atlas vb.)** — farklı görsel diller; makineli anlatım istemiyorsan
+- **Mermaid / D2 / PlantUML** — hızlı, standart, dokümana gömülü diyagramlar; yapı şeması istiyorsan.
+- **Excalidraw / Figma (elle çizim)** — tam kontrol ve marka uyumu; üretim yavaş ve tekrar edilemez.
+- **Agent'a düz "izometrik çizim" istetmek** — dakikalar içinde grafik-benzeri çıktı; craft tutarlılığı gerekmiyorsa yeterli.
+- **Diğer diyagram skill'leri** — farklı görsel diller; makineli anlatım istemiyorsan.
+- **anime.js / GSAP + SVG** — kendi interaktif figürünü kodla kurmak istiyorsan; kontrol sende, süre maliyeti de.
 
 ## Karar özeti
-- ✅ **Kullan:** Claude Code/OpenCode/Codex kullanıyor ve düzenli olarak sistem anlatıyorsan (docs, sunum, ders); README/slider için "bir tane çarpıcı figür" istiyorsan; somut makinelerle anlatılan teknik konularda; tutarlı görsel dil önemliyse; süre ve token maliyetini göze alabiliyorsan
-- ❌ **Kullanma:** Nötr, konvansiyonel mimari diyagramları gerekiyorsa (Mermaid yeterli); hızlı ve ucuz çıktı istiyorsan; zayıf/yerel model kullanıyorsan; 3D'ye bugün güvenmen gerekiyorsa (beta); müşteriye gidecek figürde sayıları doğrulayacak vaktin yoksa
+- ✅ **Kullan:** Claude Code (veya Antigravity/OpenCode/Codex/MiniMax Code) kullanıyor, düzenli sistem anlatıyor ve "bir tane çarpıcı figür" istiyorsan; baskı/PDF veya tutarlı görsel dil önemliyse; süre ve token maliyetini göze alabiliyorsan; figürü kendi reponda tutacaksan.
+- ❌ **Kullanma:** Hızlı ve ucuz çıktı gerekiyorsa; grafik/veri görselleştirmesi ya da insan/harita çizimi bekliyorsan; zayıf/yerel model kullanıyorsan; 3D'yi bugün üretime koyacaksan; bakım garantisi ve düzenli sürüm arıyorsan (18 gündür commit yok, 56 PR birikmiş).
