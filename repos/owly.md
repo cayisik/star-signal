@@ -1,0 +1,54 @@
+# owly — Apple olmayan cihazlara AirDrop: Linux ile iPhone arasında AWDL üzerinden dosya transferi
+
+**Repo:** https://github.com/t4t5/owly · **Dil:** Rust · **Lisans:** MIT
+
+## Ne işe yarar?
+AirDrop, Apple cihazlarının AWDL adlı Wi-Fi bağlantısı üzerinden konuştuğu kapalı bir protokol. owly, Linux'ta Apple'ın Broadcom dışı Wi-Fi kartlarında AWDL'yi çalıştırıp iPhone'larla **iki yönlü AirDrop** yapıyor. `owlyd` küçük bir sistem servisi olarak kablosuz kartını devralıp `awdl0` arayüzünü uygulamaya veriyor; AirDrop kısmı (`owly receive` / `owly send`, ya da Omdrop bar eklentisi) kullanıcı olarak çalışıp TCP 8771 üzerinden konuşuyor. Kart, sürücü ve çekirdek sürümüne göre "shared", "exclusive" veya "active monitor" modları var.
+
+## Kullanım alanları
+- iPhone'dan Linux masaüstüne fotoğraf/dosya AirDrop ile almak (ve tersi).
+- Omarchy/Arch bar'ında (Omdrop) tıklayarak dosya göndermek.
+- AirDrop protokolünü kendi aracına gömmek: `owly-awdl`, `owly-airdrop`, `owly-radio` crate'leri.
+- ESP32 gibi alternatif radyolarla denemeler (yeni backend yazmak).
+- Apple ekosistemi olmayan ekipte hızlı, kablo/hesap gerektirmeyen transfer.
+
+## Avantajlar
+- **Gerçek boşluğu dolduruyor:** Linux + iPhone arasında AirDrop, Broadcom dışı kartlarda genelde çalışmıyor; owly bunu çözüyor.
+- **Geniş donanım matrisi:** Intel (AX200/AX201/AX210/AX211/BE200…), MediaTek (MT7925, MT7921, MT7612U), Realtek (RTL8822BE/BE, RTL8852AE/BE/CE, RTL8922AE, RTL8851BE) ve Atheros AR9287 için test edilmiş durum tablosu.
+- **Paketleme ve entegrasyon:** Arch AUR, NixOS modülü, .deb, .rpm, Omdrop; CLI ve sistem servisi ayrı.
+- **Aktif topluluk:** 23 katkıcı, 114 commit, 7 sürüm, 43 birleşmiş PR; son sürüm v0.4.2 (31 Ekim).
+- **Şeffaf dokümantasyon:** `owly doctor` kartına özgü bilinen sorunları söylüyor; protokol `docs/SPEC.md`'de.
+- **MIT lisans ve yeniden kullanılabilir crate'ler.**
+
+## Dezavantajlar
+- **Donanım piyangosu:** yalnızca listedeki kartlar/test edilmiş çekirdekler; listede olmayan kartlar çalışmayabilir. Bazı kartlarda "shared" mod hiç çalışmıyor (#14).
+- **Kanal kısıtı:** shared modda erişim noktası kanal 6, 44 veya 149 olmalı; başka kanalda radyo açılmıyor.
+- **Wi-Fi'yi devralıyor:** exclusive/active monitor modunda kablosuz bağlantı kesiliyor; `owlyd` root sistem servisi olarak kartı alıyor — güvenlik ve kararlılık riski.
+- **Ağ/firewall:** alıcı için `awdl0` üzerinde TCP 8771 açık olmalı; firewall iPhone'u görünmez yapabiliyor.
+- **iPhone tarafı kırılgan:** cihaz bazen cevap vermiyor, paylaş menüsünde görünmüyor; iPhone'u yeniden başlatmak gerekiyor. Kanal 6'da 2,4 MB fotoğraf 10–17 s sürebiliyor.
+- **Beta ve niş:** 876 indirme; Android yok; macOS/Windows yok; çekirdek/sürücü değişimlerine duyarlı.
+- **Güvenlik yüzeyi:** AWDL/AirDrop protokol uygulaması; güvenilmeyen ağlarda ve kurumsal makinelerde dikkatli kullanılmalı.
+
+## Repo sağlığı
+- Son commit: **3 Kasım 2026** · Yıldız: **3.283** · Fork: 255 · Açık issue: **9** · Açık PR: 9 · Birleşmiş PR: 43
+- Son sürüm: **v0.4.2 (31 Ekim 2026)**, toplam 7 · 114 commit · 23 katkıcı · 876 indirme
+- Değerlendirme: **aktif ve niş** — bakım iyi, topluluk katkısı var; ama donanım uyumluluğu ürünün kaderini belirliyor.
+
+## Best practices
+- **Senaryo:** Kurulum → **Nasıl kullanılır:** Önce `owly doctor` çalıştır; kartın ve kanalın desteklenip desteklenmediğini gör. Arch/Omarchy'de `yay -S owly` veya Omdrop; Debian/Ubuntu'da .deb.
+- **Senaryo:** iPhone görmüyor → **Nasıl kullanılır:** Erişim noktasının kanal 6/44/149 olduğundan emin ol; `awdl0` için TCP 8771'i aç; iPhone'u yeniden başlat; dosyayı iPhone'dan bu bilgisayara göndermeyi dene.
+- **Senaryo:** Wi-Fi kesilmesin → **Nasıl kullanılır:** Shared modu kullan (kart destekliyorsa); exclusive modda transfer bitince `owlyd`'nin kartı geri verdiğini doğrula.
+- **Senaryo:** Kendi uygulamana gömme → **Nasıl kullanılır:** `owly-awdl`/`owly-airdrop` crate'lerini kullan; `Air` veya `Backend` trait'ini uygula; root gerektiren kısmı ayrı tut.
+- **Senaryo:** Güvenlik → **Nasıl kullanılır:** `owlyd`yi yalnızca gerektiğinde çalıştır, transfer sonrası durdur; güvenilmeyen ağlarda AirDrop alıcısını açık bırakma.
+
+## Alternatifler
+- **LocalSend** — platformlar arası, uygulama tabanlı paylaşım; AirDrop protokolü değil, iPhone'da uygulama ister.
+- **KDE Connect / GSConnect** — Linux↔Android/iPhone; dosya transferi ve bildirim, AirDrop değil.
+- **Snapdrop / PairDrop** — tarayıcı üzerinden eşler arası transfer; hesap gerekmez, büyük dosyalarda sınırlı.
+- **Warpinator** — Linux mint ağı; Apple cihaz desteği yok.
+- **Syncthing** — sürekli senkron; anlık AirDrop deneyimi değil.
+- **USB / iCloud Drive** — en basit ve desteklenen yol; kablo/hesap gerektirir.
+
+## Karar özeti
+- ✅ **Kullan:** Linux masaüstün ve iPhone'un varsa; kartın desteklenen listede ise; AirDrop benzeri hızlı, hesapsız transfer istiyorsan; Omdrop/CLI ile bar entegrasyonu arıyorsan.
+- ❌ **Kullanma:** Wi-Fi kartın listede değilse; kesintisiz Wi-Fi şartsa (exclusive mod); kurumsal/güvenlik hassas makinede root servisi istemiyorsan; Android/Windows/macOS desteği bekliyorsan; kararlı, garantili bir protokol uygulaması arıyorsan.
