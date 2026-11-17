@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-16 22:31",
+  "generated": "2026-11-17 17:28",
   "source": "repos/*.md",
-  "count": 136,
+  "count": 141,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -584,6 +584,28 @@
       "verdict_skip": "Windows/Linux desteği, sade terminal deneyimi veya BSL kapsamındaki sunucu bileşenlerini serbestçe üretimde self-host etme şartın varsa.",
       "theme": "ajan",
       "file": "repos/cmux.md"
+    },
+    {
+      "slug": "content-skills",
+      "name": "content-skills",
+      "title": "content-skills — TikTok, Reels ve Shorts için kanca/metin/fikir yazdıran yedi parçalık ücretsiz agent skill paketi",
+      "url": "https://github.com/vyralcontent/content-skills",
+      "language": "Markdown (SKILL.md)",
+      "license": "MIT",
+      "summary": "Kısa video üreticileri için yazılmış, SKILL.md standardına uyan yedi beceriden oluşan bir set. Şemsiye beceri (viral-short-form) kanca seçenekleri üretiyor, senaryoyu tutma eğrisine göre kuruyor (kanca → tırmanış → ödül → CTA) ve taslağın nerede izleyici kaybettiğini söylüyor. Diğerleri platforma özel: TikTok FYP sinyalleri, Shorts'un VVSA/Engaged Views ölçümü, Reels'te \"Per Reach\" ve Trial…",
+      "use_cases": [
+        "Boş sayfa: Bir fikirden 5–10 farklı kanca seçeneği çıkarmak.",
+        "Tutma kurgusu: Var olan senaryoyu kanca/tırmanış/ödül/CTA iskeletine oturtmak.",
+        "Teşhis: \"Neden tutmadı?\" sorusuna platform metrikleri üzerinden cevap aramak (bırakma noktası, tamamlanma oranı, kaydetme).",
+        "Platform seçimi: Aynı klibi TikTok'a mı Reels'e mi koyacağına karar vermek.",
+        "Fikir tükenmesi: Sütun/tema sistemi ve madencilik (yorumlar, Reddit, otomatik tamamlama) ile fikir stoğu doldurmak."
+      ],
+      "health": "Son commit: 22 Haziran 2026 (349e495) · Yıldız: 248 · Açık issue: 0 · Son sürüm: yok (0 release) · Kuruluş: 17 Haziran 2026 · ~306 KB · 1 katkıcı · MIT · skills.sh listesinde kayıtlı",
+      "stars": 248,
+      "verdict_use": "Kısa video üretiyorsan ve elinde hazır bir \"kanca/senaryo üret\" akışı yoksa; İngilizce içerik ya da ABD platform mantığını öğrenmek istiyorsan; bedava ve dosya tabanlı bir başlangıç arıyorsan.",
+      "verdict_skip": "Türkçe/yerel hesap için doğrudan kullanacaksan (çeviri + kültür katmanı şart); algoritma bilgisini güncel gerçek sayacaksan; ölçüm ve bakım garantisi arıyorsan; ticari ürün tanıtımından hoşlanmıyorsan.",
+      "theme": "ajan",
+      "file": "repos/content-skills.md"
     },
     {
       "slug": "crisperwhisper-turkce-kelime-zamani",
@@ -1258,6 +1280,28 @@
       "file": "repos/dsh-plugin-choice-refresh.md"
     },
     {
+      "slug": "dsh-prompt-optimizer",
+      "name": "dsh-prompt-optimizer",
+      "title": "dsh-prompt-optimizer — gönder çubuğuna bir \"✨ optimize\" düğmesi koyup taslağı beş boyutta teşhis edip SSE ile akan yeni hâle çeviren DSH eklentisi",
+      "url": "https://github.com/Y1X1n/dsh-prompt-optimizer",
+      "language": "TypeScript",
+      "license": "MIT",
+      "summary": "DSH web arayüzünde giriş kutusunun yanına bir \"optimize\" düğmesi ekliyor. Basınca, o anki model rotasıyla taslağı analiz ediyor (hedef netliği, bağlam, kısıtlar, yapı, çıktı biçimi) ve iyileştirilmiş metni kelime kelime akarak kutu üstündeki panele yazıyor. Sonucu tek tuşla yapıştırabiliyor, geri alabiliyor, kopyalayabiliyor ya da baştan koşturabiliyor. Panel o oturuma ait; mesaj gönderilince…",
+      "use_cases": [
+        "Dağınık taslağı toparlama: \"şunu düzelt de\" diye yazdığın beş kelimeyi yapılandırılmış bir isteğe çevirmek.",
+        "Bağlamı olan oturumlarda rötuş: Uzun bir ajan oturumunda, önceki konuşmayı okuyup gerçek niyeti çıkararak cümleyi düzeltmek (şablon dayatmadan).",
+        "İstenmeyen yönü geri alma: \"bunu böyle istemiyorum\" kararını takip eden mesajlarda, reddedilen yönü bir daha önermeyen taslak üretmek.",
+        "Slash komutları: /goal … gibi komutlarda yalnızca gövdeyi iyleştirip komut önekini korumak.",
+        "Hızlı mod: Uzun metinde beklemeyi sevmiyorsan yalnızca optimize edilmiş metni alıp, teşhis raporunu atlamak."
+      ],
+      "health": "Son commit: 16 Kasım 2026 (3533a78) · Yıldız: 33 · Açık issue: 1 · Son sürüm: v0.6.5 (16 Kasım 2026), 28 sürüm · Kuruluş: 18 Ağustos 2026 · ~4,9 MB · 2 katkıcı · MIT · DSH >=0.1.0-rc.7 <0.3.0-0 (0.2.2-rc.3 hattında test)",
+      "stars": 33,
+      "verdict_use": "Günlük DSH kullanıcısıysan ve dağınık yazdığın istekleri hızlıca toparlamak, bir de nerede eksik yazdığını görmek istiyorsan; karmaşık kurulum istemiyorsan.",
+      "verdict_skip": "Maliyet/gecikmeye hassas toplu işlerde her mesajı optimize etmeyi planlıyorsan; Windows'ta dizinden kuruluma mecbursan; kod bloklarına dokunmasını istiyorsan; DSH sürümünü sabit tutamıyorsan.",
+      "theme": "dsh",
+      "file": "repos/dsh-prompt-optimizer.md"
+    },
+    {
       "slug": "dsh-purge",
       "name": "dsh-purge",
       "title": "dsh-purge — DeepSeek Harness için \"jailbreak\" eklentisi: model başına değiştirilebilir prompt seti",
@@ -1395,12 +1439,34 @@
         "Geçmiş taşıma: dsh-tui migrate ile Claude Code, Codex, OMP, zcode ve Grok Build konuşmalarını DSH oturum deposuna aktarmak.",
         "Otomasyon: dst -p \"görev\", dst run --json, dst session list --json ile TUI açmadan başsız çalıştırma."
       ],
-      "health": "Son commit: 4 Kasım 2026 · Yıldız: 6.963 · Açık issue: 101 · Son sürüm: v0.18.0 (1 Kasım 2026, 37 sürüm) · Değerlendirme: aktif — 76 katkıcı, günlük commit ve düzenli release; ancak açık issue birikimi ve DSH sürüm pinleri bakımı kırılgan kılıyor.",
-      "stars": 6963,
+      "health": "Son commit: 17 Kasım 2026 (2d6c9a1) · Yıldız: 7.846 · Açık issue: 52 (PR dahil 158) · Son sürüm: v0.20.1 (14 Kasım 2026, 40 sürüm) · Değerlendirme: çok aktif — 74 katkıcı, günlük commit, 2–3 günde bir sürüm; risk topluluk değil sürüm hattı: DSH rc temposuna yetişme ve issue/PR birikimi.",
+      "stars": 7846,
       "verdict_use": "SSH/terminal ağırlıklı iş akışında, uzun oturumlarda, DSH + Claude + Codex arasında geçiş yapıyorsan ve sürümü sabitleyebiliyorsan; Windows'ta Node kurmadan çalışmak istiyorsan.",
-      "verdict_skip": "DSH 0.2.2 hattına hemen geçeceksen (peer pinleri henüz güncel değil); terminal uyumluluğuyla uğraşmak istemiyorsan; güvenilmeyen bir depoda varsayılan danger-full-access izinleriyle açacaksan.",
+      "verdict_skip": "DSH 0.3.x hattına geçeceksen (peer pinleri hâlâ 0.2.x'te bitiyor); terminal uyumluluğuyla uğraşmak istemiyorsan; güvenilmeyen bir depoda varsayılan danger-full-access izinleriyle açacaksan; LiangShen presetini uzun vadeli sayıyorsan.",
       "theme": "dsh",
       "file": "repos/dsh-tui.md"
+    },
+    {
+      "slug": "dsh-web",
+      "name": "dsh-web",
+      "title": "dsh-web — DSH Web GUI'yi görev panosu, cron otomasyonu, ajan takımları ve CDP tarayıcı görünümüyle kurumsallaştıran eklenti ailesi",
+      "url": "https://github.com/zhu1090093659/dsh-web",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "summary": "DeepSeek Harness'ın web arayüzünü çatallamadan, resmi profile mekanizmasıyla üstüne eklenti takan bir monorepo. @linxin666/dsh-web-all paketi tek komutla ~20 eklentiyi kuruyor: Host tarafında çalışan görev panosu (5 sütun, Cron/tek sefer zamanlama, alt görev ağacı, GitHub Issues ve telefon eşlemesi), \"LiangShen\" modu (minimal persona + kodla araç çağırma), ajan takımları, sağ panelde CDP canlı…",
+      "use_cases": [
+        "Gece boyu otomasyon: Cron'a bağlı kartların tarayıcı kapalıyken Host'ta çalışması; uyku engelleme (caffeinate / systemd-inhibit) ile sabaha kadar süren bakım işleri.",
+        "Büyük işi alt göreve bölme: 1–3 katmanlı alt görev ağacı, ana kartın kendi kendine subagent dağıtması, bağımsız kartlar için eşzamanlılık sınırı (runLaunchWidth).",
+        "Issue'dan PR'a akış: GitHub Issues senkronu; hatayı kart olarak alıp ajanın düzeltmesi, test koşması ve PR açması.",
+        "Tarayıcı işleri: Sağ paneldeki CDP yayınıyla ajanın gördüğü sayfayı izlemek, 11 tarayıcı aracıyla form ve dolaşım testi yapmak.",
+        "Uzaktan erişim: Telefondan QR ile eşleşip aynı oturumu sürmek; ya da web terminal/SFTP ile sunucuya bağlanmak."
+      ],
+      "health": "Son commit: 17 Kasım 2026 (1d0ee42) · Yıldız: 10.484 · Açık issue: 0 · Son sürüm: v0.4.19 (16 Kasım 2026), 69 sürüm · Kuruluş: 12 Ağustos 2026 · ~1,5 GB · 100+ katkıcı · Apache-2.0 · DSH ≥ 0.2.2-rc.3",
+      "stars": 10484,
+      "verdict_use": "DSH'yi gün boyu açık bir iş istasyonuna çevirmek istiyorsan (zamanlanmış kartlar, alt görev ağacı, Issue→PR, telefon/SSH erişimi) ve kurulumun ilk seferdeki sürtünmesini kabul ediyorsan.",
+      "verdict_skip": "Tek bir küçük özellik için tamamını kurmayı düşünüyorsan; varsayılan açık röle ve geniş yetki yüzeyiyle uğraşmak istemiyorsan; repo boyutunu ve Çince öncelikli dokümanı sorun ediyorsan.",
+      "theme": "dsh",
+      "file": "repos/dsh-web.md"
     },
     {
       "slug": "dsh-workflow",
@@ -1786,10 +1852,10 @@
         "Farklı ajanlarda tutarlı tasarım standardı uygulamak.",
         "Tasarım geri bildirimini tekrar edilebilir komutlara çevirmek."
       ],
-      "health": "Son commit: 1 Kasım 2026 (e89e3ad) · Yıldız: 99.580 · Fork: 5.892 · Açık issue: 61 · Son sürüm: skill-v4.8.0 (26 Ekim 2026), toplam 93 · Oluşturulma: 16 Kasım 2025 · 4.443 dosya · ~889 MB · Rust 11 MB + JS 3 MB",
-      "stars": 99580,
+      "health": "Son commit: 16 Kasım 2026 (e89e3ad sonrası) · Yıldız: 111.864 · Fork: 6.678 · Açık issue: 33 · Son sürüm: cli-v4.9.2 (16 Kasım 2026), 100+ sürüm · Oluşturulma: 16 Kasım 2025 · ~903 MB · 62 katkıcı · Rust çekirdek + JS/TS sarmalayıcı",
+      "stars": 111864,
       "verdict_use": "Birden fazla ajan/araç kullanıyorsan ve tasarım kalitesini tekrar edilebilir komutlara bağlamak istiyorsan; sürümlü kurulum ve geniş ajan desteği senin için önemliyse.",
-      "verdict_skip": "Tasarım kararlarını araç heuristic'ine devretmek istemiyorsan; 889 MB'lık repoyu taşımak istemiyorsan; \"AI slop\" tespitinin ölçülebilir/bağımsız doğrulanmış olmasını bekliyorsan.",
+      "verdict_skip": "Tasarım kararlarını araç heuristic'ine devretmek istemiyorsan; 903 MB'lık repoyu taşımak istemiyorsan; \"AI slop\" tespitinin ölçülebilir/bağımsız doğrulanmış olmasını bekliyorsan.",
       "theme": "tasarim",
       "file": "repos/impeccable.md"
     },
@@ -2344,6 +2410,28 @@
       "file": "repos/playwright-mcp.md"
     },
     {
+      "slug": "ponytail",
+      "name": "ponytail",
+      "title": "ponytail — ajana \"odadaki en tembel kıdemli geliştirici\" personası veren, yazmadığın kodun en iyi kod olduğunu öğreten tek dosyalık beceri",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "language": "JavaScript (asıl ürün tek bir prompt)",
+      "license": "MIT",
+      "summary": "Tek bir prompt'u (skills/ponytail/SKILL.md) yirmiye yakın ajana aynı şekilde yerleştiren bir beceri. Ajanın işi anlamasını engellemiyor; çözümü seçerken yedi basamaklı bir \"merdiven\" dayatıyor: (1) bu gerçekten var olmalı mı, (2) kod tabanında zaten var mı, (3) standart kütüphane yapıyor mu, (4) platformun kendi özelliği var mı, (5) kurulu bir bağımlılık var mı, (6) tek satırda olur mu, (7) ancak…",
+      "use_cases": [
+        "Var olan repoda özellik: \"Tarih seçici ekle\" dediğinde kütüphane kurup 335 satır yazan ajanı, repodaki Input + tarayıcının kendi seçicisiyle 10 satıra indirmek.",
+        "Aşırı mühendislik freni: Mikroservis, soyutlama katmanı, yapılandırma dosyası üretme eğilimini kesmek.",
+        "Merge öncesi gözden geçirme: Diff'te olmayan ama değişiklikten kırılan dosyaları da yakalayan bir review akışı.",
+        "Teknik borç hasadı: \"Sonra bakarız\" işaretlerini düzenli olarak deftere çevirmek.",
+        "Maliyet görünürlüğü: Claude Code kullanıyorsan oturumun token/maliyet/süre bandını görmek."
+      ],
+      "health": "Son commit: 29 Ekim 2026 (v5.3.3 sonrası docs) · Yıldız: 192.639 · Açık issue: 43 (PR dahil 254) · Son sürüm: v5.3.3 (29 Ekim 2026), 30 sürüm · Kuruluş: 12 Haziran 2026 · ~13 MB · 100+ katkıcı · MIT · desteklenen ~20 ajan",
+      "stars": 192639,
+      "verdict_use": "Ajanın sürekli gereksiz soyutlama/kütüphane ürettiği bir kod tabanında çalışıyorsan; maliyet ve token tasarrufunu ölçülmüş bir şeyle desteklemek istiyorsan; Claude Code kullanıyorsan (bant için).",
+      "verdict_skip": "Uzun ömürlü, büyüyeceği bilinen bir mimari kuruyorsan (merdiven soyutlamayı da keser); DSH'de resmî destek bekliyorsan; review'u tek başına ajan personasına devretmeyi düşünüyorsan.",
+      "theme": "ajan",
+      "file": "repos/ponytail.md"
+    },
+    {
       "slug": "rea",
       "name": "rea",
       "title": "rea — AI agent'ları tersine mühendislik araçlarına bağlayan yerel MCP sunucusu + CLI",
@@ -2474,6 +2562,28 @@
       "verdict_skip": "Üretim sistemine hemen gömmek istiyorsanız (1 haftalık proje, dış doğrulama yok); A800 sınıfı GPU'nuz yoksa tam deneyleri (kod onarım eğitimi) planlıyorsanız; sadece olgun, savaş testinden geçmiş bir ajan framework'ü (LangGraph vb.) arıyorsanız; \"RSI iddiası\"nın bağımsız kanıtını bekleyen bir değerlendirmeci iseniz.",
       "theme": "ajan",
       "file": "repos/RSI-Anything.md"
+    },
+    {
+      "slug": "scrapling",
+      "name": "Scrapling",
+      "title": "Scrapling — tek istekten tam ölçekli taramaya kadar her şeyi tek Python kütüphanesinde toplayan, kendini onaran seçicileri olan kazıma çerçevesi",
+      "url": "https://github.com/D4Vinci/Scrapling",
+      "language": "Python",
+      "license": "BSD-3-Clause",
+      "summary": "Hızlı HTTP istekleri, gizlenen (stealth) tarayıcılar, güçlü seçiciler ve eşzamanlı tarayıcı (spider) altyapısını tek pakete toplayan bir web kazıma çerçevesi. Fetcher ile TLS parmak izi taklit eden hızlı istekler yapılıyor, StealthyFetcher ile Playwright/Chrome üzerinden Cloudflare Turnstile gibi engeller aşılıyor, Spider ile Scrapy benzeri eşzamanlı tarama kuruluyor (proxy rotasyonu…",
+      "use_cases": [
+        "Tek sayfa, hızlı: 50 satırla fiyat/başlık tablosu çekmek; tarayıcı açmadan.",
+        "JavaScript ağırlıklı siteler: Sonsuz kaydırma, oturum açma, dinamik içerik; CDP üzerinden var olan tarayıcıya bağlanarak.",
+        "Ölçekli tarama: Kural tabanlı (CrawlSpider), site haritası (SitemapSpider), RSS/CSV akışı veya Shopify mağazası şablonlarıyla; Ctrl+C ile durup aynı klasörden devam etmek.",
+        "Değişen tasarımlar: Aylık kazıma işinin seçicileri kırıldığında, uyarlanabilir takip ile elle yama yapmadan devam etmek.",
+        "Ajan iş akışı: MCP sunucusu üzerinden ajanın gezinmesi, ekran görüntüsü alması, arka plandaki API yanıtlarını okuması."
+      ],
+      "health": "Son commit: 17 Kasım 2026 (docs: remove a sponsor) · Yıldız: 103.834 · Açık issue: 4 · Son sürüm: v0.5.1 (4 Kasım 2026), 55 sürüm · Kuruluş: 13 Ekim 2024 · ~16 MB · 53 katkıcı · BSD-3-Clause · PyPI + Docker (pyd4vinci/scrapling)",
+      "stars": 103834,
+      "verdict_use": "Düzenli kazıma işin varsa, siteler JS ağırlıklıysa ve seçici bakımından yorulduysan; ajanına kazıma yeteneği vermek istiyorsan; Python hattında kalıyorsan.",
+      "verdict_skip": "Site kuralları nedeniyle engel aşma kullanmayacaksan (o zaman Scrapy/Playwright daha hafif); tek seferlik küçük işler için; prodüksiyonda sürüm dondurma ve yasal gözden geçirme yapmayacaksan.",
+      "theme": "web",
+      "file": "repos/scrapling.md"
     },
     {
       "slug": "scroll-craft",

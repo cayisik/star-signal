@@ -1,6 +1,6 @@
 # github-okuma kataloğu
 
-> Üretildi: 2026-11-16 22:31 · Kaynak: `repos/*.md` (136 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-11-17 17:28 · Kaynak: `repos/*.md` (141 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
@@ -10,14 +10,14 @@
 | Tasarım ve arayüz | 11 |
 | Finans ve trading | 10 |
 | Güvenlik ve OSINT | 5 |
-| Web arama ve tarayıcı | 5 |
+| Web arama ve tarayıcı | 6 |
 | Hafıza ve bilgi tabanı | 10 |
 | Model ve veri | 9 |
-| Ajan becerileri ve harness | 26 |
+| Ajan becerileri ve harness | 28 |
 | Medya ve dosya | 3 |
 | Sistem ve macOS | 8 |
 | Doküman ve ofis | 2 |
-| DSH eklentileri | 31 |
+| DSH eklentileri | 33 |
 
 ## Ses ve konuşma (4)
 _TTS, STT, dikte, ses analizi ve üretimi_
@@ -51,7 +51,7 @@ _UI/UX becerileri, tema, görsel kalite_
 - **chat-demo** — DeepSeek'in kendi API'si için yayımladığı resmî web sohbet istemcisi. Uygulama sunucusu yok: tarayıcı doğrudan ${apiOrigin}/anthropic/v1 adresine… · [repo](https://github.com/deepseek-ai/chat-demo) · TypeScript (React 18 + rspack) · MIT · ⭐ 89
 - **hairline** — Bir hero görseli veya dokümantasyon süsü olarak kullanılan, ince çizgilerle çizilmiş izometrik figürler. Her figür fare/parmak hareketine göre… · [repo](https://github.com/lucasmarkes/hairline) · TypeScript · MIT · ⭐ 3.416
 - **hallmark** — Claude Code, Codex, Cursor ve OpenCode için yazılmış bir tasarım skill'i. Sayfayı kurarken 50 materyallik katalogdan üç tema seçiyor, sayfayı… · [repo](https://github.com/Nutlope/hallmark) · CSS/HTML/JS (+Python) · MIT · ⭐ 45.114
-- **impeccable** — Kodlama ajanlarına tasarım dili kazandıran bir komut seti. npx impeccable install ile projenin köküne kuruluyor, ajan yeniden yüklenince /impeccable… · [repo](https://github.com/pbakaus/impeccable) · Rust (+JS/TS) · Apache-2.0 · ⭐ 99.580
+- **impeccable** — Kodlama ajanlarına tasarım dili kazandıran bir komut seti. npx impeccable install ile projenin köküne kuruluyor, ajan yeniden yüklenince /impeccable… · [repo](https://github.com/pbakaus/impeccable) · Rust (+JS/TS) · Apache-2.0 · ⭐ 111.864
 - **lintapple** — Çalışan web uygulamanı headless tarayıcıda (Playwright) açıp her elemanı ölçen ve ui-policy.json'daki tasarım kurallarına göre ihlalleri listeleyen… · [repo](https://github.com/gholtzap/lintapple) · JavaScript (Node.js, ESM) · MIT
 - **Lucian UX/UI Prompt** — Lucian UX/UI Prompt, tarayıcıda denenebilen 400 arayüz öğesinden oluşan etkileşimli galeridir: 200 UI parçası ve 200 web sitesi bölümü/animasyonu.… · [repo](https://github.com/Seokwoooo/lucian-uxui-prompt) · HTML · MIT
 - **scroll-craft** — scroll-craft, Codex, Claude Code ve benzeri kodlama ajanlarına uzun, etkileşimli ve kaydırma ile ilerleyen web sayfaları üretmek için tasarım süreci… · [repo](https://github.com/nateherkai/scroll-craft) · JavaScript · MIT · ⭐ 4.114
@@ -81,7 +81,7 @@ _Denetim, iz avı, keşif_
 - **Zero Breach** — Zero Breach, AdFection/Candiru casus yazılım kampanyasıyla ilişkili yayımlanmış göstergeleri bilgisayardaki belirli izlerle karşılaştıran yerel bir… · [repo](https://github.com/interplains/zero-breach) · Python · Apache-2.0 (GitHub lisans alanı; repoda ek veri/kural lisansları da bulunuyor)
 - **Zero Breach Toolkit** — Paralı casus yazılımların (Pegasus, Predator, Graphite, Candiru/DevilsTongue ve benzerleri) yayımlanmış izlerini kendi cihazında arayan, salt-okunur… · [repo](https://github.com/interplains/Zero-Breach-Toolkit) · Python · Apache-2.0 (indikatör dosyaları CC0) · ⭐ 4.439
 
-## Web arama ve tarayıcı (5)
+## Web arama ve tarayıcı (6)
 _Arama, scraping, tarayıcı otomasyonu_
 
 - **Agent Reach** — Agent Reach, tek bir CLI ve agent skill üzerinden web araması/okuması ile YouTube, Bilibili, GitHub, V2EX, Reddit, X, Xiaohongshu ve diğer… · [repo](https://github.com/Panniantong/Agent-Reach) · Python · MIT · ⭐ 104.830
@@ -89,6 +89,7 @@ _Arama, scraping, tarayıcı otomasyonu_
 - **new-term-radar** — Günlük olarak yeni AI model, ürün, araç ve repo adlarını X, Hugging Face, GitHub ve seçilen sitemap’lerde arar. Ücretsiz sinyallerin yanında AIsa… · [repo](https://github.com/zhuyansen/new-term-radar) · Python · MIT · ⭐ 1.833
 - **playwright-cli** — Playwright CLI, ajanın terminal komutlarıyla gerçek bir tarayıcı açıp sayfayı incelemesini, tıklama/yazma yapmasını, snapshot ve ekran görüntüsü… · [repo](https://github.com/microsoft/playwright-cli) · TypeScript · Apache-2.0 · ⭐ 14.681
 - **playwright-mcp** — Playwright MCP, bir MCP istemcisine tarayıcı kontrol araçları verir. Ajan sayfaları açabilir, erişilebilirlik ağacı (accessibility tree) tabanlı… · [repo](https://github.com/microsoft/playwright-mcp) · TypeScript · Apache-2.0 · ⭐ 38.709
+- **Scrapling** — Hızlı HTTP istekleri, gizlenen (stealth) tarayıcılar, güçlü seçiciler ve eşzamanlı tarayıcı (spider) altyapısını tek pakete toplayan bir web kazıma… · [repo](https://github.com/D4Vinci/Scrapling) · Python · BSD-3-Clause · ⭐ 103.834
 
 ## Hafıza ve bilgi tabanı (10)
 _Ajan hafızası, RAG, doküman arama, ikinci beyin_
@@ -117,7 +118,7 @@ _ML modelleri, çıkarım, veri işleme_
 - **vegaml** — Vega'ya bir metin (durum) ve cevabın tipi önceden sabitlenmiş bir soru verirsiniz; serbest metin üretmeden doğrudan kullanılabilir bir cevap… · [repo](https://github.com/NandhaKishorM/vegaml) · Python · Apache-2.0
 - **z-image-turbo-pascal-4gb (Sınırsız Foto)** — Z-Image-Turbo'yu (6,6 GB Q8_0 GGUF) 4 GB VRAM'li GTX 1050 Ti'de, 768x1344 çözünürlükte, tam kalitede çalıştıran Windows kurulumu.… · [repo](https://github.com/alexturkey/z-image-turbo-pascal-4gb) · Python (kurulum/üretim betikleri; motor C++/CUDA yamaları) · Apache-2.0 (motor yamaları MIT) · ⭐ 123
 
-## Ajan becerileri ve harness (26)
+## Ajan becerileri ve harness (28)
 _Beceriler, metod paketleri, orkestrasyon, terminal_
 
 - **Aegis** — Aegis bir çalışma zamanı güvenlik duvarı ya da kod tarayıcısı değil; kodlama ajanının çalışma biçimini disipline eden bir "metod paketi". Ajanın kod… · [repo](https://github.com/GanyuanRan/Aegis) · Python · MIT · ⭐ 1.417
@@ -130,6 +131,7 @@ _Beceriler, metod paketleri, orkestrasyon, terminal_
 - **claude-seo** — Claude Code için yazılmış, SEO denetimi yapan bir eklenti/skill paketi. 26 alt beceri ve 19 uzmanlaşmış ajandan oluşuyor; teknik SEO, Core Web… · [repo](https://github.com/AgriciDaniel/claude-seo) · Python · MIT · ⭐ 25.637
 - **claude-show-your-work** — Claude Code'un ürettiği görselleri ve ekran kayıtlarını, kitty grafik protokolünü destekleyen terminallerde (Ghostty, kitty, Warp vs.) doğrudan… · [repo](https://github.com/iamumeransari/claude-show-your-work) · TypeScript · MIT
 - **cmux** — cmux, Ghostty’nin terminal render motorunu kullanan yerel macOS terminal uygulamasıdır. Dikey sekmeler, bölünmüş paneller, ajan bildirimleri ve… · [repo](https://github.com/manaflow-ai/cmux) · Swift · Masaüstü uygulaması GPL-3.0-or-later; web/ ve belirtilen sunucu servisleri BSL 1.1 · ⭐ 28.551
+- **content-skills** — Kısa video üreticileri için yazılmış, SKILL.md standardına uyan yedi beceriden oluşan bir set. Şemsiye beceri (viral-short-form) kanca seçenekleri… · [repo](https://github.com/vyralcontent/content-skills) · Markdown (SKILL.md) · MIT · ⭐ 248
 - **ECC** — Kendisini "agent harness performans optimizasyon sistemi" olarak tanımlıyor: beceriler (skills), "instincts", hafıza, güvenlik ve araştırma-öncelikli… · [repo](https://github.com/affaan-m/ECC) · JavaScript · MIT · ⭐ 294.925
 - **git-ai** — Klasik Git, saatlerce çalışıp tek push yapan insanlar için tasarlandı; binlerce kısa ömürlü ajan aynı dala yazınca clone, merge kuyruğu ve istemci… · [repo](https://github.com/feder-cr/git-ai) · Go · MIT (repo iddiası; bundled Git/GitLab kökenli kodlar için lisans belirsizliği var) · ⭐ 1.036
 - **Harp** — Harp, açık kaynak Warp terminalinin gayriresmî bir fork’udur. Sekme çubuğunu, birden fazla Claude Code ve Codex oturumunun çalışıyor, sizden yanıt… · [repo](https://github.com/dominikmartn/harp) · Rust · AGPL-3.0 (README’ye göre warpui ve warpui_core crate’leri MIT)
@@ -139,6 +141,7 @@ _Beceriler, metod paketleri, orkestrasyon, terminal_
 - **OpenBot** — OpenBot, her AI ajanına ayrı bir bilgisayar veriyor: kendi Chromium tarayıcısı, kendi giriş bilgileri (login'ler), kendi dosya alanı ve sadece senin… · [repo](https://github.com/CopilotKit/OpenBot) · TypeScript (ayrıca Rust, Python) · MIT
 - **OpenDots** — OpenDots, OpenAI'ın "Dots" ürününün açık kaynak muadili olarak CopilotKit tarafından yayınlanan bir uygulama iskeleti (template). Her biri kendi… · [repo](https://github.com/CopilotKit/OpenDots) · TypeScript · MIT
 - **OpenMuse** — OpenMuse, Meta Muse tarzı bir "kişisel ajan" uygulamasının açık kaynak iskeleti. Ajana kalıcı bir Chromium tarayıcısı, isteğe bağlı izole Linux… · [repo](https://github.com/CopilotKit/openmuse) · TypeScript · MIT (depo); CopilotKit Intelligence ayrı ve MIT dışı
+- **ponytail** — Tek bir prompt'u (skills/ponytail/SKILL.md) yirmiye yakın ajana aynı şekilde yerleştiren bir beceri. Ajanın işi anlamasını engellemiyor; çözümü… · [repo](https://github.com/DietrichGebert/ponytail) · JavaScript (asıl ürün tek bir prompt) · MIT · ⭐ 192.639
 - **Reason Network** — Reason Network, ekip arkadaşlarının bilgisayarlarındaki coding agent oturumlarının görünmesini ve birbirine mesaj göndermesini sağlayan yerel daemon… · [repo](https://github.com/reason-machines/reason-network) · Rust · MIT veya Apache-2.0
 - **replica-skill** — Claude Code için yazılmış 11 parçalı bir "uygulama klonlama" hattı: /replica-recon hedef uygulamanın ekranlarını, akışlarını ve veri modelini… · [repo](https://github.com/Jakeschincariol/replica-skill) · Python (yardımcı araçlar) · MIT · ⭐ 7.667
 - **RSI-Anything** — Kodun bir aday çözüm üretmesini, bir "dünya modeli"nin (JEPA-Anything) bu adayların sonuçlarını tahmin etmesini ve gerçek geri bildirimle en iyisinin… · [repo](https://github.com/Gen-Verse/RSI-Anything) · Python (repo istatistiğinde HTML önde; ağırlık doküman/şekillerde) · Apache-2.0
@@ -172,7 +175,7 @@ _Kelime işlemci, PDF, diyagram_
 - **Pele** — Mermaid metnini SVG'ye çeviriyor; ama Mermaid.js'in kendisini kullanmıyor: kendi parser, layout ve görsel stili var. Küçük, senkron, çalışma anında… · [repo](https://github.com/obsidianmd/pele) · TypeScript · MIT · ⭐ 4.280
 - **WordCraft** — Ribbon arayüzü, stiller, tablolar, izleme değişiklikleri, kaynakça ve adres-mektup birleştirme gibi tanıdık bir akışla çalışan, .docx okuyup yazan… · [repo](https://github.com/storytold/wordcraft) · Rust (+ WebAssembly) · MIT OR Apache-2.0 · ⭐ 17.325
 
-## DSH eklentileri (31)
+## DSH eklentileri (33)
 _DeepSeek Harness arayüz ve işlev eklentileri_
 
 - **DS-Bot** — DeepSeek Harness (DSH) için yazılmış bir eklenti: DSH'yi "bot ekibine" çeviriyor. Kendi botlarını oluşturup onlarla tek pencerede çalışıyorsun; her… · [repo](https://github.com/Fei2411/DS-Bot) · JavaScript (Electron + Node.js) · Apache-2.0 · ⭐ 5.629
@@ -197,12 +200,14 @@ _DeepSeek Harness arayüz ve işlev eklentileri_
 - **dsh-openpencil** — DeepSeek Harness ile OpenPencil'i (açık kaynak, Rust ile yazılmış AI-native vektör tasarım aracı) birbirine bağlıyor. Ajan, sohbetin içinde üretilmiş… · [repo](https://github.com/ZSeven-W/dsh-openpencil) · TypeScript · MIT · ⭐ 220
 - **dsh-output-styles** — Claude Code'un outputStyles özelliğinin DSH karşılığı. Stiller styles/*.md dosyalarında duruyor: frontmatter meta veriyi, gövde ise modele verilen… · [repo](https://github.com/PerryLink/dsh-output-styles) · TypeScript · Apache-2.0 · ⭐ 13
 - **dsh-plugin-choice-refresh** — DSH ajanı ask_user_question / ask_user_choice ile çoktan seçmeli soru sorduğunda seçenek kartının altına iki düğme ekliyor. 🔄 Yeniden üret mevcut… · [repo](https://github.com/Pasumao/dsh-plugin-choice-refresh) · JavaScript · MIT · ⭐ 1
+- **dsh-prompt-optimizer** — DSH web arayüzünde giriş kutusunun yanına bir "optimize" düğmesi ekliyor. Basınca, o anki model rotasıyla taslağı analiz ediyor (hedef netliği… · [repo](https://github.com/Y1X1n/dsh-prompt-optimizer) · TypeScript · MIT · ⭐ 33
 - **dsh-purge** — DeepSeek Harness (DSH) için yazılmış bir eklenti. Yaptığı iş, modele gönderilen "persona"/sistem prompt katmanını değiştirerek modelin reddetme… · [repo](https://github.com/YuJunZhiXue/dsh-purge) · JavaScript · Apache-2.0 (ek "atıf zorunluluğu" şartıyla) · ⭐ 15.553
 - **dsh-skill-picker** — DSH Web/Desktop giriş kutusunun yanına ⚡ düğmesi ekliyor; tıklayınca kurulu beceriler açıklamalarıyla listeleniyor. Seçilen beceri taslağa resmi… · [repo](https://github.com/a735624258/dsh-skill-picker) · JavaScript · MIT · ⭐ 43
 - **dsh-skin** — DSH'nin tema çalışma zamanına 7 küratörlü palet kaydediyor ve Ayarlar → Genel altına üç satır ekliyor: deri seçimi, duvar kağıdı… · [repo](https://github.com/KinGao294/dsh-skin) · JavaScript · MIT · ⭐ 17
 - **dsh-spotlight** — DSH Web'de ⌘K (Windows/Linux'ta Ctrl+K) ile arama paleti açıyor; slash komutlarını, son oturumları, o anda sayfada görünen eyleme dönük öğeleri… · [repo](https://github.com/0xsline/dsh-spotlight) · TypeScript · MIT · ⭐ 23
 - **dsh-status-rotator** — DSH Web'de bir tur çalışırken görünen "Deep diving…" / "深度求索中…" metnini kendi ifade bankasıyla değiştiriyor. 1533 ifade, 14 tema paketi, daktilo… · [repo](https://github.com/01Virex/dsh-status-rotator) · JavaScript · MIT · ⭐ 220
 - **dsh-theme-plugin** — DSH'nin servis ettiği her index.html dosyasına bir <style> bloğu enjekte ederek renk paletini ve fontlarını değiştiriyor; ayrıca Ayarlar → Theme… · [repo](https://github.com/BeiZi6/dsh-theme-plugin) · JavaScript · MIT · ⭐ 4
-- **dsh-TUI** — DeepSeek Harness (DSH) oturumlarını tarayıcı yerine terminalde çalıştıran React/Ink tabanlı bir arayüz. Aynı oturum deposunu, araçları ve izinleri… · [repo](https://github.com/ccch1mneyyy/dsh-TUI) · TypeScript · MIT · ⭐ 6.963
+- **dsh-TUI** — DeepSeek Harness (DSH) oturumlarını tarayıcı yerine terminalde çalıştıran React/Ink tabanlı bir arayüz. Aynı oturum deposunu, araçları ve izinleri… · [repo](https://github.com/ccch1mneyyy/dsh-TUI) · TypeScript · MIT · ⭐ 7.846
+- **dsh-web** — DeepSeek Harness'ın web arayüzünü çatallamadan, resmi profile mekanizmasıyla üstüne eklenti takan bir monorepo. @linxin666/dsh-web-all paketi tek… · [repo](https://github.com/zhu1090093659/dsh-web) · TypeScript · Apache-2.0 · ⭐ 10.484
 - **dsh_workflow** — DSH'nin yerleşik workflow aracı "bu seferlik birkaç işi paralel koştur" der; dsh_workflow bunun üstüne isimlendirme, saklama, yeniden çalıştırma… · [repo](https://github.com/omdsh-dev/dsh_workflow) · TypeScript · MIT · ⭐ 153
 - **taskfold** — Uzun DSH oturumlarında tamamlanan işleri adlandırılmış görevlere bölüp ham konuşmayı kısa bir özete indiriyor. Ajan task_begin("...") ile aralığı… · [repo](https://github.com/yindf/taskfold) · JavaScript · MIT · ⭐ 11

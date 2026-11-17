@@ -15,28 +15,29 @@ Kodlama ajanlarına tasarım dili kazandıran bir komut seti. `npx impeccable in
 
 ## Avantajlar
 - **En geniş ajan desteği:** listede DeepSeek Harness dahil 20'ye yakın araç var; aynı sözlük her yerde çalışıyor.
-- **Sürüm disiplini:** 93 release, son sürüm `skill-v4.8.0` (26 Ekim 2026) — sürümlü kurulum ve değişiklik takibi mümkün.
+- **Sürüm disiplini:** 100'den fazla release, son sürüm `cli-v4.9.2` (16 Kasım 2026) — sürümlü kurulum ve değişiklik takibi mümkün.
 - **Komut sözlüğü netliği:** `polish` / `bolder` / `critique` / `audit` ayrımı, "daha iyi yap" demenin belirsizliğini ortadan kaldırıyor.
 - **Rust tabanlı çekirdek:** 11 MB Rust kodu var; lint/CLI tarafında hız ve dağıtım kolaylığı sağlıyor.
 - **Apache-2.0:** patent hibesi içeren, ticari kullanıma uygun lisans.
-- **Aktif:** 4.443 dosya, son commit 1 Kasım 2026, düzenli katkı ve dokümantasyon (impeccable.style/docs).
+- **Aktif:** son commit 16 Kasım 2026, 62 katkıcı, günde birden çok commit; dokümantasyon impeccable.style/docs altında.
 
 ## Dezavantajlar
-- **Dev repo boyutu:** ~889 MB. Bunun büyük kısmı varlık/binary; CI'da ve ajan bağlamında taşımak maliyetli.
+- **Dev repo boyutu:** ~903 MB. Bunun büyük kısmı varlık/binary; CI'da ve ajan bağlamında taşımak maliyetli.
 - **Rust çekirdek = denetim zorluğu:** "slop tespiti"nin gerçekten ne yaptığını görmek için Rust kodunu okumak gerekir; JS/TS kısmı yalnızca sarmalayıcı.
 - **Heuristic ve öznel:** "AI slop" tanımı modele/kurala bağlı; iyi bir tasarım kararı yanlış pozitif olarak işaretlenebilir.
 - **İngilizce tasarım jargonu:** `bolder`, `polish` gibi komutlar İngilizce konuşan ekipler için doğal, diğerleri için ek öğrenme.
 - **Hızlı major iterasyon:** v4.x serisi sık değişiyor; kuralların ve komut davranışının sürümler arasında kayması mümkün.
-- **61 açık issue** ve tek yürütücü; uzun vadeli yol haritası garantisi yok.
+- **Telemetri açık tartışma:** #1452, ajanın gördüğü beceri tarafında telemetri, güncelleme kontrolü ve "roll" isteklerinin bildirilmeden çalıştığını bildiriyor; kurumsal/kapalı ağda çalıştırmadan önce ağ çıkışını kontrol et.
+- **33 açık issue** ve hızlı sürüm temposu; #1462 Windows'ta `sh` başlatıcının kendi dizinini bulamaması, #1507 imzalı olmayan binary için virüs uyarısı gibi dağıtım sorunları var.
 - Ajanın "tasarım zevkini" gerçekten geliştirdiğine dair bağımsız ölçüm yok — etki büyük ölçüde anekdotal.
 
 ## Repo sağlığı
-- Son commit: **1 Kasım 2026** (`e89e3ad`) · Yıldız: **99.580** · Fork: 5.892 · Açık issue: **61** · Son sürüm: **skill-v4.8.0 (26 Ekim 2026)**, toplam 93
-- Oluşturulma: 16 Kasım 2025 · 4.443 dosya · ~889 MB · Rust 11 MB + JS 3 MB
-- Değerlendirme: **aktif ve sürümlü** — düzenli release, dokümantasyon; repo boyutu ve denetim yükü dikkat notu
+- Son commit: **16 Kasım 2026** (`e89e3ad` sonrası) · Yıldız: **111.864** · Fork: 6.678 · Açık issue: **33** · Son sürüm: **cli-v4.9.2 (16 Kasım 2026)**, 100+ sürüm
+- Oluşturulma: 16 Kasım 2025 · ~903 MB · 62 katkıcı · Rust çekirdek + JS/TS sarmalayıcı
+- Değerlendirme: **aktif ve sürümlü** — günde birden çok commit ve sürüm; repo boyutu, telemetri ve denetim yükü dikkat notu
 
 ## Best practices
-- **Senaryo:** İlk kurulum → **Nasıl kullanılır:** Proje kökünde `npx impeccable install`, ajanı yeniden yükle, `/impeccable init` çalıştır; sürümü sabitle (`skill-v4.8.0`) ve yükseltmeyi planlı yap.
+- **Senaryo:** İlk kurulum → **Nasıl kullanılır:** Proje kökünde `npx impeccable install`, ajanı yeniden yükle, `/impeccable init` çalıştır; sürümü sabitle (`cli-v4.9.2`) ve yükseltmeyi planlı yap.
 - **Senaryo:** Ship öncesi kapı → **Nasıl kullanılır:** `audit`'i PR kontrol listesine ekle; `critique` çıktısını insan gözden geçirmesiyle birleştir, tek başına onay kaynağı yapma.
 - **Senaryo:** Yönlendirme → **Nasıl kullanılır:** Önce `critique` ile sorunları listele, sonra tek hedefle `polish` veya `bolder` çalıştır; aynı anda ikisini birden istemek sonucu bulanıklaştırır.
 - **Senaryo:** Ekip standardı → **Nasıl kullanılır:** `docs`taki kural setini okuyup ekibin kabul ettiği maddeleri seç; kuralları körü körüne açmak iyi tasarımı da eler.
@@ -51,4 +52,4 @@ Kodlama ajanlarına tasarım dili kazandıran bir komut seti. `npx impeccable in
 
 ## Karar özeti
 - ✅ **Kullan:** Birden fazla ajan/araç kullanıyorsan ve tasarım kalitesini tekrar edilebilir komutlara bağlamak istiyorsan; sürümlü kurulum ve geniş ajan desteği senin için önemliyse.
-- ❌ **Kullanma:** Tasarım kararlarını araç heuristic'ine devretmek istemiyorsan; 889 MB'lık repoyu taşımak istemiyorsan; "AI slop" tespitinin ölçülebilir/bağımsız doğrulanmış olmasını bekliyorsan.
+- ❌ **Kullanma:** Tasarım kararlarını araç heuristic'ine devretmek istemiyorsan; 903 MB'lık repoyu taşımak istemiyorsan; "AI slop" tespitinin ölçülebilir/bağımsız doğrulanmış olmasını bekliyorsan.

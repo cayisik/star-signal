@@ -47,14 +47,14 @@ for _theme, _slugs in {
     "finans": "TradingAgents Vibe-Trading Kronos daily_stock_analysis day-trader-skill trader-skill "
               "freqtrade tick-stock-panel OpenBB aurelio-finance",
     "guvenlik": "sherlock Zero-Breach-Toolkit zero-breach rea security-audit-skill",
-    "web": "Agent-Reach playwright-cli playwright-mcp last30days-skill new-term-radar",
+    "web": "Agent-Reach playwright-cli playwright-mcp last30days-skill new-term-radar scrapling",
     "hafiza": "agentmemory claude-mem avenoxbeyin dsh-memory dsh-memento dsh-auto-memory WeKnora DigUp "
               "tolaria jev-doc-search",
     "veri": "DeepInfer MemT-1.0 OXR laya ollaya vegaml harness2 tsrs z-image-turbo-pascal-4gb",
     "ajan": "aegis agent-skills skills andrej-karpathy-skills ECC tstack sphinx jcode cmux harp omux cindy "
             "reason-network thinkrail git-ai replica-skill app-store-connect-cli-skills ai-job-search "
             "claude-seo claude-show-your-work openbot openmuse OpenDots RSI-Anything humanizer "
-            "claude-code-aso-skill",
+            "claude-code-aso-skill content-skills ponytail",
     "medya": "youtube-dl-gui hatchzip owly",
     "sistem": "RemoveMacAI finder-menu ftop tendedero cleanyourtv omarchy Reminal CCBaga",
     "ofis": "wordcraft pele",
@@ -62,7 +62,8 @@ for _theme, _slugs in {
            "dsh-better-sidebar dsh-composer-expand dsh-context dsh-desk-pet dsh-file-mentions dsh-guizang-design "
            "dsh-hud dsh-im dsh-lark-link dsh-meow-cachebilling dsh-mermaid dsh-milestone dsh-openpencil "
            "dsh-output-styles dsh-plugin-choice-refresh dsh-purge dsh-skill-picker dsh-skin dsh-spotlight "
-           "dsh-status-rotator dsh-theme-plugin dsh-tui dsh-vision-toolkit dsh-workflow taskfold DS-Bot",
+           "dsh-status-rotator dsh-theme-plugin dsh-tui dsh-vision-toolkit dsh-workflow taskfold DS-Bot "
+           "dsh-web dsh-prompt-optimizer",
 }.items():
     for _slug in _slugs.split():
         THEME_BY_SLUG[_slug] = _theme
