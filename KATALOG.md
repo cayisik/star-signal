@@ -1,11 +1,11 @@
 # github-okuma kataloğu
 
-> Üretildi: 2026-11-17 17:28 · Kaynak: `repos/*.md` (141 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-11-19 14:57 · Kaynak: `repos/*.md` (142 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
 |---|---|
-| Ses ve konuşma | 4 |
+| Ses ve konuşma | 5 |
 | Video ve animasyon | 12 |
 | Tasarım ve arayüz | 11 |
 | Finans ve trading | 10 |
@@ -19,12 +19,13 @@
 | Doküman ve ofis | 2 |
 | DSH eklentileri | 33 |
 
-## Ses ve konuşma (4)
+## Ses ve konuşma (5)
 _TTS, STT, dikte, ses analizi ve üretimi_
 
 - **betterwispr** — BetterWispr, Mac'te herhangi bir uygulamada kısayola basılı tutup konuşmanızı ve bıraktığınızda yazıya çevrilmiş metnin imlecinizin olduğu yere… · [repo](https://github.com/opennookorg/betterwispr) · Swift · Apache-2.0
 - **crisperwhisper-turkce-kelime-zamani** — Konuşmayı olduğu gibi yazan (verbatim) bir konuşma-metin hattı: dolgu sesleri, yanlış başlangıçlar ve tekrarlar korunuyor. CrisperWhisper 2.0 Turbo… · [repo](https://github.com/alexturkey/crisperwhisper-turkce-kelime-zamani) · Python · Apache-2.0 (kod) / model ağırlıkları ticari kullanıma kapalı · ⭐ 103
 - **earshot** — AI ajanları görüntüyü ve kodu üretebiliyor ama ürettikleri sesi "duyamıyor". earshot, bir ses dosyasını sözcüklerle tarif ediyor (describe), bir… · [repo](https://github.com/Leonxlnx/earshot) · Python · MIT (modeller: CLAP Apache-2.0, AST BSD-3-Clause) · ⭐ 3.921
+- **VoiceStudio** — Sesi buluta göndermeden, kendi bilgisayarında konuşma üreten bir masaüstü uygulaması. Kısa bir kayıttan ses klonluyor ("3 saniye yeter" iddiası)… · [repo](https://github.com/debpalash/voicestudio) · Python (Electron/TypeScript masaüstü arayüzü) · AGPL-3.0 · ⭐ 113.796
 - **voxcpm2-turkce-ses-tasarimi** — VoxCPM2 (2B parametreli TTS modeli) üzerine kurulu, Türkçe odaklı bir ses tasarım aracı. İngilizce bir tarifle ("kalın sesli, sıcak tonlu bir… · [repo](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi) · Python (+ Swift) · Apache-2.0 · ⭐ 374
 
 ## Video ve animasyon (12)

@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-17 17:28",
+  "generated": "2026-11-19 14:57",
   "source": "repos/*.md",
-  "count": 141,
+  "count": 142,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -2980,6 +2980,28 @@
       "verdict_skip": "Hafif, tek dosyalık bir çözüm arıyorsan; 0.1.x hareketliliğini ve 20 MB'lık kod tabanını bakım yükü olarak görüyorsan; canlı otonom işlem için hazır olduğunu düşünmüyorsan; çıktıdaki sayıları doğrulamadan karar vereceksen.",
       "theme": "finans",
       "file": "repos/Vibe-Trading.md"
+    },
+    {
+      "slug": "voicestudio",
+      "name": "VoiceStudio",
+      "title": "VoiceStudio — kendi makinenizde çalışan, açık kaynak ElevenLabs alternatifi: klonlama, ses tasarımı, dublaj, dikte ve sesli kitap",
+      "url": "https://github.com/debpalash/voicestudio",
+      "language": "Python (Electron/TypeScript masaüstü arayüzü)",
+      "license": "AGPL-3.0",
+      "summary": "Sesi buluta göndermeden, kendi bilgisayarında konuşma üreten bir masaüstü uygulaması. Kısa bir kayıttan ses klonluyor (\"3 saniye yeter\" iddiası), tarifle sıfırdan ses tasarlıyor, videoyu altyazılayıp çevirip aynı zamanlamayla yeniden seslendiriyor (dublaj), dikte ve transkripsiyon yapıyor, uzun metinleri bölümlü sesli kitaba çeviriyor. Motorlar takılıp çıkarılabiliyor: varsayılan…",
+      "use_cases": [
+        "Türkçe (ve 646 dil iddiasındaki diğer dillerde) video seslendirme ve dublaj; konuşmacı bazlı zamanlama korunuyor.",
+        "Kendi sesinle ya da izinli bir sesle anlatıcı/sesli kitap üretmek (bölüm bölüm, kuyrukta).",
+        "Gizli veya müşteriye ait ses kayıtlarını buluta çıkarmadan transkripsiyon ve dikte.",
+        "Yazılımcı tarafında: yerel OpenAI uyumlu API, MCP sunucusu, CLI ve izlenen klasörlerle kendi uygulamana/ajana ses katmanı eklemek.",
+        "Prodüksiyon öncesi hızlı prototip: tarifle ses denemek, farklı motorları aynı metinde karşılaştırmak."
+      ],
+      "health": "Son commit: 18 Kasım 2026 · Yıldız: 113.796 · Açık issue/PR: 49 (gerçek issue'ların çoğu son 4 günün hata bildirimleri) · Son sürüm: v0.5.8 (12 Kasım 2026; v0.5.9-beta.6 yolda) · Kuruluş: 9 Nisan 2026 · 12.660 fork · 169 katkıcı · siteye göre 596 bin indirme, 103 bin Docker çekimi · Trendshift ayın #1 reposu",
+      "stars": 113796,
+      "verdict_use": "Sesin makineden çıkmaması gerekiyorsa, klonlama + dublaj + dikte + sesli kitabı tek arayüzde istiyorsan, elinde Apple Silicon veya NVIDIA'lı bir makine varsa, motorları deneyerek kendi kalite/hız dengesini kurmak istiyorsan.",
+      "verdict_skip": "Kapalı kaynak bir ürüne gömmeyi veya ağ servisi olarak satmayı planlıyorsan (AGPL); kurumsal SLA ve uzun vadeli bakım garantisi şart mı; Intel Mac veya AMD/Intel GPU'da PyTorch hızlandırma bekliyorsan; üretim hattını henüz 7 aylık, tek ana geliştiriciye bağlı bir projeye emanet etmek istemiyorsan.",
+      "theme": "ses",
+      "file": "repos/voicestudio.md"
     },
     {
       "slug": "voxcpm2-turkce-ses-tasarimi",
