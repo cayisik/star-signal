@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-19 14:57",
+  "generated": "2026-11-19 16:34",
   "source": "repos/*.md",
-  "count": 142,
+  "count": 143,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -2034,6 +2034,28 @@
       "verdict_skip": "Eklentiye veya özel LaTeX paketlerine bağımlı ManimCE projen varsa; Python 3.13+ kullanamıyorsan; tam davranış eşitliği şartsa (v0.1.x); kapalı kaynak dağıtım planlıyorsan ve GPL lisansını incelemeyeceksen; bağımsız doğrulanmış benchmark ve olgun ekosistem bekliyorsan",
       "theme": "video",
       "file": "repos/manimgx.md"
+    },
+    {
+      "slug": "marketingskills",
+      "name": "marketingskills",
+      "title": "marketingskills — ajana pazarlama uzmanı gibi çalışmayı öğreten 53 becerilik açık kaynak kütüphane",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "language": "Markdown (beceriler) + JavaScript (CLI'lar)",
+      "license": "MIT",
+      "summary": "Claude Code, Codex, Cursor gibi ajanlara pazarlama işini yaptıran bir beceri (skill) paketi. 53 ayrı beceri var: dönüşüm oranı iyileştirme (CRO), reklam metni, SEO ve \"AI aramalarında alıntılanma\" (AIO/GEO), e-posta, SMS, fiyatlandırma, churn, etkinlik, iş ortaklığı pazarlaması, satış destek malzemeleri, revops. Beceriler birbirine bağlı: hepsi önce .agents/product-marketing.md dosyasını okuyup…",
+      "use_cases": [
+        "Landing/pricing sayfası \"neden dönmüyor?\" sorusuna madde madde teşhis ve öncelikli değişiklik listesi çıkarmak.",
+        "Ürün lansmanı, fiyatlandırma, e-posta dizisi, soğuk erişim (cold email), referral programı tasarlamak.",
+        "SEO denetimi + içerik planı + karşılaştırma sayfaları (\"X vs Y\") üretmek; AI aramaları için alıntılanma stratejisi kurmak.",
+        "Reklam kreatifi, başlık ve hook varyantları yazdırıp ölü olanı ayıklamak.",
+        "GA4/Meta/Google Ads gibi hesaplardan salt-okunur veri çekip rapor/teşhis üretmek (araç başına kurulum rehberi var)."
+      ],
+      "health": "Son commit: 18 Kasım 2026 · Yıldız: 61.400 · Açık issue/PR: 105 · Son sürüm: v2.14.13 (18 Kasım 2026) · 15 Ocak 2026'da açıldı · 8.948 fork · 64 katkıcı · 113 sürüm · 840 dosya, 6,7 MB · 152 test",
+      "stars": 61400,
+      "verdict_use": "Pazarlama işini ajanla yürütüyorsan ve kapsamlı, test edilmiş, gerçek hesaplara bağlanabilen bir çerçeve istiyorsan; İngilizce içerikle çalışıyorsan; beceri paketlerini seçerek kurmayı biliyorsan.",
+      "verdict_skip": "53 becerinin tamamını tek seferde kurup bağlamı şişirmeyi planlıyorsan; Türkçe ve TR mevzuatına hazır uyum bekliyorsan; üreticinin kendi eval skorlarını garanti sayacaksan; ücretli partner listesinden tamamen bağımsız, nötr bir öneri listesi arıyorsan.",
+      "theme": "ajan",
+      "file": "repos/marketingskills.md"
     },
     {
       "slug": "MemT-1.0",
