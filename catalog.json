@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-19 16:34",
+  "generated": "2026-11-22 12:07",
   "source": "repos/*.md",
   "count": 143,
   "themes": {
@@ -2192,22 +2192,22 @@
     {
       "slug": "omux",
       "name": "omux",
-      "title": "omux — macOS’ta Claude Code oturumlarını yan yana yöneten yerel terminal",
+      "title": "omux — Mac'te Claude Code ve Codex oturumlarını filo halinde yöneten yerel terminal",
       "url": "https://github.com/onurozcan/omux",
       "language": "Swift",
       "license": "MIT",
-      "summary": "omux, Claude Code oturumlarını proje ve oturumlar halinde tek bir macOS SwiftUI uygulamasında düzenler. Her oturum kendi konuşmasını koruyabilir; yan panel durumları gösterir, dosya paneli Markdown/kod ve Quick Look’un açabildiği dosyaları önizler. Claude Code yüklü değilse de normal shell oturumları açılabiliyor. Bu, genel amaçlı çoklu ajan orkestratörü değil; Claude Code odaklı yerel terminal…",
+      "summary": "omux, birden çok Claude Code / Codex oturumunu tek pencerede toplayan, SwiftUI + SwiftTerm ile yazılmış yerel bir macOS uygulaması. Her proje bir kutucuk, her oturum kendi terminali; uygulama hangisinin çalıştığını, hangisinin senden bir şey beklediğini gösteriyor ve izinleri yan panelden onaylamanı sağlıyor. Asıl ayrıştığı yer paralel çalışma: oturum başına ayrı git worktree + dal, yanında PR…",
       "use_cases": [
-        "Birkaç Claude Code oturumunu farklı proje klasörlerinde paralel yürütmek",
-        "Uygulamayı kapatıp açtıktan sonra önceki Claude konuşmasına devam etmek",
-        "Oturumun çalışıyor/bekliyor/bitti durumunu ve kullanıcı müdahalesi isteyen işleri izlemek",
-        "Terminalde anılan dosyaları hızlıca önizlemek",
-        "Finder, Dock veya open -a omux <folder> yoluyla proje klasörünü açmak"
+        "Aynı anda 4–8 ajan oturumunu farklı projelerde paralel yürütüp aralarında geçiş yapmadan durum izlemek",
+        "Her ajana ayrı worktree/dal vererek çakışmadan paralel iş yürütmek, PR check'lerini ve review'ları yanında görmek",
+        "Diff'i okuyup satır satır not bırakmak ve notları ajana tek mesaj olarak göndermek",
+        "Yerel sunucu (localhost:3000) çıktısını oturumun tarayıcı panelinde açmak, sayfadan öğe seçip HTML/CSS/ekran görüntüsünü prompt'a aktarmak",
+        "Uzun süren işleri ssh'taki bir geliştirme makinesine taşımak (Mac uyusa/kapansa da sürsün)"
       ],
-      "health": "Son commit: 27 Ekim 2026 · Yıldız: 7 · Açık issue: 0 · Son sürüm: Yok · Değerlendirme: İlk gününde/erken prototip aşamasında. Repo bugün açılmış ve bugün commit almış; az issue, henüz kullanıcı geri bildirimi bulunmadığı anlamına gelebilir.",
-      "stars": 7,
-      "verdict_use": "macOS’ta Claude Code oturumlarını görsel olarak düzenlemek ve erken sürümü denemek istiyorsan.",
-      "verdict_skip": "Windows/Linux desteği, kanıtlanmış release/upgrade süreci, ekip ölçeğinde kararlılık veya çoklu ajan orkestrasyonu gerekiyorsa.",
+      "health": "Son commit: 22 Kasım 2026 (bugün) · Yıldız: 183 · Fork: 38 · Açık issue: 0 (9 açık PR) · Son sürüm: v0.12.6 (22 Kasım 2026) · Değerlendirme: Çok aktif, üretim öncesi olgunlukta. 26 günde 291 commit, 24 sürüm, 41 test dosyası ve CI; sorunlar issue yerine PR ile çözülüyor (0 açık issue). Hız aynı zamanda kırılma riski: sürüm notlarında her hafta davranış değişikliği var. Değerlendirme kod, sürüm notları, CI/test dosyaları ve bugün indirilip imzası doğrulanan 0.12.6 paketine dayanıyor; uzun süreli kullanım testi yapılmadı.",
+      "stars": 183,
+      "verdict_use": "macOS 14+ Apple Silicon'da, birden fazla Claude Code/Codex oturumunu paralel yürütüyorsan; worktree izolasyonu, PR/diff incelemesi ve tek pencerede durum takibi sana gerçek zaman kazandırıyorsa.",
+      "verdict_skip": "Intel Mac veya Windows/Linux'ta çalışman gerekiyorsa, kurumsal destek/SLA ya da uzun vadeli kararlılık sözleşmesi arıyorsan, ajanların okuduğu içerikten tetiklenen eylem riskini taşıyamayacağın bir üretim ortamındaysan, veya tek oturumla rahat ediyorsan.",
       "theme": "ajan",
       "file": "repos/omux.md"
     },
