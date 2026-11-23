@@ -15,7 +15,7 @@ Sosyal medyada 10–35 milyon izlenen "yumurta kafa" animasyonlu hikâye Shorts'
 
 ## Avantajlar
 - **Stil gerçekten ölçülmüş:** 10 referans Short (9,8–35 Mn izlenme, 593 sn, 17.734 kare) kare kare ölçülüp hedef aralıklara çevrilmiş; ham sayılar `analiz/veri/` altında JSON olarak duruyor. Çoğu "stil" reposunda olmayan bir disiplin.
-- **Bağımlılık çok az:** yalnızca `three` (0.170, pinli) ve `puppeteer-core`; kurulum `npm install` + ffmpeg + Chrome. Motor ~1.100 satır, okunabilir.
+- **Bağımlılık çok az:** yalnızca `three` (0.170, pinli) ve `puppeteer-core`; kurulum `npm install` + ffmpeg + Chrome. Motor ~1.900 satır, okunabilir.
 - **Deterministik, kare-kare render:** gerçek zamanlı saat yok; `window.render(t)` her kareyi istenen anda üretiyor, PNG'ler doğrudan ffmpeg'e akıyor. `--from/--to` ile parça, `--scale=0.5` ile yarım çözünürlük taslak alınabiliyor.
 - **Zaman çizelgesi konuşmaya kilitli:** her görsel olay `W('kelime', n)` ile kelimeye bağlı; ses değişince `kelime_saat.py` yeniden çalışır, sahneler ve altyazı kendiliğinden hizalanır. Saniye elle yazılmıyor.
 - **Uçtan uca boru hattı:** Whisper kelime saatleri → boşluk kısaltma/tempo → dudak zarfı → render → sentezlenmiş müzik ve efekt miksi → mp4. Repo içinde çalışan bir örnek (İs Odası, 38,8 sn, 1080×1920, 30 fps, 1.165 kare, ~2,5 dk render) var.
@@ -36,7 +36,7 @@ Sosyal medyada 10–35 milyon izlenen "yumurta kafa" animasyonlu hikâye Shorts'
 - Değerlendirme: **çok yeni / deneysel** — aktif geliştirilen bir ürün değil, tek yazarlı bir referans uygulaması. 2 fork var ama topluluk geri bildirimi, issue ve tartışma henüz oluşmamış; üçüncü taraf incelemesi bulunamadı.
 
 ## Best practices
-- **Önce örneği kendi makinenizde doğrulayın:** `cd engine && npm install`, `npm i -D` gerekmez; `node faces.mjs is-odasi --zoom` ile karakter/ifade sayfasına, ardından `node render.mjs is-odasi --stills=0.5,6,12,20,30,38 --scale=0.5` ile 6 karelik kontrol kolajına bakın. Tam render'a geçmeden bu iki kontrolü geçin.
+- **Önce örneği kendi makinenizde doğrulayın:** `cd engine && npm install`; ardından `node faces.mjs is-odasi --zoom` ile karakter/ifade sayfasına, sonra `node render.mjs is-odasi --stills=0.5,6,12,20,30,38 --scale=0.5` ile 6 karelik kontrol kolajına bakın. Tam render'a geçmeden bu iki kontrolü geçin.
 - **Kendi hikâyenizde sesi ilk sabitleyin:** `stories/<ad>/` klasörünü kopyalayın, `voice.wav` + `script.txt` koyun, `kelime_saat.py` ve `zarf.py` çalıştırın. Ses temposu 2,4–2,9 kelime/sn dışındaysa önce `bosluk_kes.py ... 1.3` ile düzeltin, sonra kelime saatlerini yeniden çıkarın. `story.js` içinde saniye yazmayın; `W('kelime', n)` kullanın ki ses değişince her şey kendiliğinden kaysın.
 - **Sahne sahne, yarım çözünürlükte iterasyon yapın:** ışık/kamera ayarını `node render.mjs <ad> --from=10 --to=20 --scale=0.5` ile deneyin; yalnız geçen bölümleri tam çözünürlükte render edin. 39 sn'lik bir videoda bu, deneme maliyetini ~100 sn'ye indiriyor.
 - **Kabul ölçütü olarak raporları kullanın:** ışık kurmadan `analiz/isik.md`, karakter eklemeden `analiz/karakter.md` hedef aralıklarını okuyun (kontrast 0,57–0,81, ışık kaynağı görünen kare oranı %32–88, sıcak/soğuk pay yarı yarıya). Çıktınızı aynı ölçülerle (ffmpeg/OpenCV ile) kontrol edin; "göze düz geldi" tek başına yeterli değil, ölçün ve sonra izleyin.
