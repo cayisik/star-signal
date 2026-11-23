@@ -1,6 +1,6 @@
 # github-okuma kataloğu
 
-> Üretildi: 2026-11-22 12:07 · Kaynak: `repos/*.md` (143 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-11-23 08:13 · Kaynak: `repos/*.md` (144 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
@@ -13,7 +13,7 @@
 | Web arama ve tarayıcı | 6 |
 | Hafıza ve bilgi tabanı | 10 |
 | Model ve veri | 9 |
-| Ajan becerileri ve harness | 29 |
+| Ajan becerileri ve harness | 30 |
 | Medya ve dosya | 3 |
 | Sistem ve macOS | 8 |
 | Doküman ve ofis | 2 |
@@ -119,7 +119,7 @@ _ML modelleri, çıkarım, veri işleme_
 - **vegaml** — Vega'ya bir metin (durum) ve cevabın tipi önceden sabitlenmiş bir soru verirsiniz; serbest metin üretmeden doğrudan kullanılabilir bir cevap… · [repo](https://github.com/NandhaKishorM/vegaml) · Python · Apache-2.0
 - **z-image-turbo-pascal-4gb (Sınırsız Foto)** — Z-Image-Turbo'yu (6,6 GB Q8_0 GGUF) 4 GB VRAM'li GTX 1050 Ti'de, 768x1344 çözünürlükte, tam kalitede çalıştıran Windows kurulumu.… · [repo](https://github.com/alexturkey/z-image-turbo-pascal-4gb) · Python (kurulum/üretim betikleri; motor C++/CUDA yamaları) · Apache-2.0 (motor yamaları MIT) · ⭐ 123
 
-## Ajan becerileri ve harness (29)
+## Ajan becerileri ve harness (30)
 _Beceriler, metod paketleri, orkestrasyon, terminal_
 
 - **Aegis** — Aegis bir çalışma zamanı güvenlik duvarı ya da kod tarayıcısı değil; kodlama ajanının çalışma biçimini disipline eden bir "metod paketi". Ajanın kod… · [repo](https://github.com/GanyuanRan/Aegis) · Python · MIT · ⭐ 1.417
@@ -131,6 +131,7 @@ _Beceriler, metod paketleri, orkestrasyon, terminal_
 - **claude-code-aso-skill** — Bu repo, iOS App Store ve Google Play için ASO (mağaza araması ve sayfa dönüşümünü iyileştirme) araştırma iş akışını Claude Code ajanları ve bir… · [repo](https://github.com/alirezarezvani/claude-code-aso-skill) · Python · MIT (repo beyanı; GitHub API lisans alanı NOASSERTION döndürüyor)
 - **claude-seo** — Claude Code için yazılmış, SEO denetimi yapan bir eklenti/skill paketi. 26 alt beceri ve 19 uzmanlaşmış ajandan oluşuyor; teknik SEO, Core Web… · [repo](https://github.com/AgriciDaniel/claude-seo) · Python · MIT · ⭐ 25.637
 - **claude-show-your-work** — Claude Code'un ürettiği görselleri ve ekran kayıtlarını, kitty grafik protokolünü destekleyen terminallerde (Ghostty, kitty, Warp vs.) doğrudan… · [repo](https://github.com/iamumeransari/claude-show-your-work) · TypeScript · MIT
+- **claude-skills-edited** — Addy Osmani, Anthropic, Corey Haines, Emil Kowalski, Matt Pocock, shadcn, GSAP, Vercel, ibelick ve Jakub Krehel gibi yazarların yayımladığı 59… · [repo](https://github.com/hsynozdamar-byte/claude-skills-edited) · Markdown (SKILL.md + TS/TSX betikleri) · Karma — beceri başına MIT (55) ve Apache-2.0 (2) · ⭐ 25
 - **cmux** — cmux, Ghostty’nin terminal render motorunu kullanan yerel macOS terminal uygulamasıdır. Dikey sekmeler, bölünmüş paneller, ajan bildirimleri ve… · [repo](https://github.com/manaflow-ai/cmux) · Swift · Masaüstü uygulaması GPL-3.0-or-later; web/ ve belirtilen sunucu servisleri BSL 1.1 · ⭐ 28.551
 - **content-skills** — Kısa video üreticileri için yazılmış, SKILL.md standardına uyan yedi beceriden oluşan bir set. Şemsiye beceri (viral-short-form) kanca seçenekleri… · [repo](https://github.com/vyralcontent/content-skills) · Markdown (SKILL.md) · MIT · ⭐ 248
 - **ECC** — Kendisini "agent harness performans optimizasyon sistemi" olarak tanımlıyor: beceriler (skills), "instincts", hafıza, güvenlik ve araştırma-öncelikli… · [repo](https://github.com/affaan-m/ECC) · JavaScript · MIT · ⭐ 294.925

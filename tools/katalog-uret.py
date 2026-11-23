@@ -54,7 +54,7 @@ for _theme, _slugs in {
     "ajan": "aegis agent-skills skills andrej-karpathy-skills ECC tstack sphinx jcode cmux harp omux cindy "
             "reason-network thinkrail git-ai replica-skill app-store-connect-cli-skills ai-job-search "
             "claude-seo claude-show-your-work openbot openmuse OpenDots RSI-Anything humanizer "
-            "claude-code-aso-skill content-skills ponytail marketingskills",
+            "claude-code-aso-skill content-skills ponytail marketingskills claude-skills-edited",
     "medya": "youtube-dl-gui hatchzip owly",
     "sistem": "RemoveMacAI finder-menu ftop tendedero cleanyourtv omarchy Reminal CCBaga",
     "ofis": "wordcraft pele",

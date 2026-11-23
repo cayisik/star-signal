@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-22 12:07",
+  "generated": "2026-11-23 08:13",
   "source": "repos/*.md",
-  "count": 143,
+  "count": 144,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -518,6 +518,28 @@
       "verdict_skip": "iTerm2 veya macOS Terminal'deysen (çalışmaz); üretim kritik ortamda sürüm sabitlemek istiyorsan; telemetri/otomatik güncelleme konusunda katıysan; Claude Code dışı bir ajan kullanıyorsan",
       "theme": "ajan",
       "file": "repos/claude-show-your-work.md"
+    },
+    {
+      "slug": "claude-skills-edited",
+      "name": "claude-skills-edited",
+      "title": "claude-skills-edited — 59 açık Claude Code becerisinin kısaltılmış, kredilendirilmiş tek seferlik kopyası",
+      "url": "https://github.com/hsynozdamar-byte/claude-skills-edited",
+      "language": "Markdown (SKILL.md + TS/TSX betikleri)",
+      "license": "Karma — beceri başına MIT (55) ve Apache-2.0 (2)",
+      "summary": "Addy Osmani, Anthropic, Corey Haines, Emil Kowalski, Matt Pocock, shadcn, GSAP, Vercel, ibelick ve Jakub Krehel gibi yazarların yayımladığı 59 beceriyi tek klonda toplayan bir \"düzenlenmiş kopya\" arşivi. Yaptığı üç iş var: açıklamaları 200 karakterin altına indirmek (Claude Code beceri açıklamalarını sınırlı bir listede gösterdiği için), uzun MUST/NEVER listelerini somut varsayım ve karar…",
+      "use_cases": [
+        "Tek klonda 59 beceri: Tasarım, pazarlama, SEO/ASO, a11y, GSAP/Lottie, shadcn, mobil ekran, kod disiplini — hepsi tek repoda.",
+        "Açıklama bütçesi sorunu: Claude Code'da beceri listesi taşıyorsa, uzun açıklamaları kısaltılmış hazır sürümlerle değiştirmek.",
+        "Uzun becerileri sadeleştirmek: impeccable, frontend-design, anatomy gibi şişkin becerilerin kısa gövdeli sürümünü başlangıç almak.",
+        "Kredi/lisans örneği: Kendi beceri paketini yayımlarken SOURCE.md + THIRD-PARTY-NOTICES.md düzenini kopyalamak.",
+        "Alt ajan şablonu: reality-checker, minimal-change-engineer, ai-code-security-auditor gibi 6 hazır rol dosyası."
+      ],
+      "health": "Son commit: 14 Ekim 2026 (87bb414, tek commit) · Yıldız: 25 · Fork: 0 · Açık issue: 0 · Son sürüm: yok (0 release) · Kuruluş: 14 Ekim 2026 · ~2,4 MB (klonda 10 MB) · 1 katkıcı · 59 beceri + 6 alt ajan, 372 markdown dosyası",
+      "stars": 25,
+      "verdict_use": "Hızlı bir \"hangi beceriye ihtiyacım var\" taraması yapmak, açıklaması şişkin becerilerin kısa sürümünü görmek, kredi/lisans düzeni örneği almak veya 6 alt ajan metninden ilham almak istiyorsan; tek seferlik bir okuma/aktarma kaynağı olarak.",
+      "verdict_skip": "Üretimde sürümlü ve güncel bir beceri kaynağı arıyorsan; 59'unu birden kuracaksan; MIT telif metninin eksiksiz taşınması gereken ticari bir dağıtım yapıyorsan; impeccable gibi betikli becerileri okumadan çalıştıracaksan.",
+      "theme": "ajan",
+      "file": "repos/claude-skills-edited.md"
     },
     {
       "slug": "ClaudeAnimationBase",
