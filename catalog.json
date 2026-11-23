@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-23 08:13",
+  "generated": "2026-11-23 10:53",
   "source": "repos/*.md",
-  "count": 144,
+  "count": 145,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -3134,6 +3134,28 @@
       "verdict_skip": "Sürekli güncel kalması gereken kritik bir iş akışıysa (3 aydır geliştirme yok); ticari kapalı ürüne gömmeyi düşünüyorsan (AGPL); yalnızca en yeni site desteğine ihtiyacın varsa (doğrudan yt-dlp CLI kullan).",
       "theme": "medya",
       "file": "repos/youtube-dl-gui.md"
+    },
+    {
+      "slug": "yumurta-stili",
+      "name": "yumurta-stili",
+      "title": "yumurta-stili — 3B dünyada 2B yumurta kafalı karakterlerle, ölçülmüş stilde koddan dikey Shorts",
+      "url": "https://github.com/kodlaciz/yumurta-stili",
+      "language": "JavaScript",
+      "license": "MIT",
+      "summary": "Sosyal medyada 10–35 milyon izlenen \"yumurta kafa\" animasyonlu hikâye Shorts'larının stilini ölçerek yeniden üretmek için yazılmış bir ajan becerisi ve render motoru. Dünya three.js ile, karakterler Canvas 2D kartları olarak çiziliyor; kareler Puppeteer ile tek tek yakalanıp ffmpeg ile birleştiriliyor. Remotion, React ve Blender yok: toplam iki npm paketi, ~2.600 satır kod ve çok uzun bir…",
+      "use_cases": [
+        "9:16 dikey, 30–65 sn'lik hikâye/Shorts üretimi (Türkçe ve İngilizce metin kalıbı hazır)",
+        "Tarih, bilim veya sosyal bir \"mekanizma\"yı gündelik bir benzetmeyle anlatan kısa videolar",
+        "Kendi setini/karakterini kurup tekrar eden, ölçülü bir görsel dil oluşturmak",
+        "Kod ajanıyla (Claude Code, Codex, Antigravity) uçtan uca video üretimini denemek",
+        "Remotion/After Effects lisansı ya da video SaaS'ı ödemek istemeyen teknik ekipler"
+      ],
+      "health": "Son commit: 21 Kasım 2026 · Yıldız: 15 · Açık issue: 0 · Son sürüm: yok (tag yok, engine/package.json 0.1.0) · Değerlendirme: çok yeni / deneysel — aktif geliştirilen bir ürün değil, tek yazarlı bir referans uygulaması. 2 fork var ama topluluk geri bildirimi, issue ve tartışma henüz oluşmamış; üçüncü taraf incelemesi bulunamadı.",
+      "stars": 15,
+      "verdict_use": "Dikey hikâye Shorts'unu uçtan uca kodla, tek makinede ve servis ücreti ödemeden üretmek istiyorsanız; Claude/Codex gibi bir ajanla çalışacaksanız; ölçülmüş bir görsel dil ve konuşmaya kilitli zaman çizelgesi arıyorsanız. Önce örnek videoyu render edip kendi makinenizdeki süreyi ve görünümü doğrulayın.",
+      "verdict_skip": "Devreye hazır bir kütüphane/SaaS ya da çok katkıcılı, test/CI garantili bir üretim aracı arıyorsanız; 60 fps, 4K veya gerçek 3B animasyon (rig, fizik) gerekiyorsa; kod düzenlemeden video üretmesi beklenen teknik olmayan kullanıcılar için.",
+      "theme": "video",
+      "file": "repos/yumurta-stili.md"
     },
     {
       "slug": "z-image-turbo-pascal-4gb",
