@@ -1,6 +1,6 @@
 # github-okuma kataloğu
 
-> Üretildi: 2026-11-24 10:40 · Kaynak: `repos/*.md` (146 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-11-28 15:38 · Kaynak: `repos/*.md` (146 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
@@ -32,7 +32,7 @@ _TTS, STT, dikte, ses analizi ve üretimi_
 _Kodla video, render, motion design_
 
 - **awesome-opus5-5-videos** — İnsanların Claude Opus 5.5'e kod yazdırarak ürettiği kısa videoların (motion graphic, explainer, 3D sahne, oyun) promptlarını tek yerde topluyor. Her… · [repo](https://github.com/yihui-dev/awesome-opus5-5-videos) · yok (Markdown + JSON) · MIT
-- **cinecode** — Bir yapay zekâ kodlama ajanına (Claude Code veya Cursor) "kısa film yap" dediğinizde devreye giren bir beceri kiti. Ajan sizinle konuşup senaryoyu… · [repo](https://github.com/sarpstar/cinecode) · Python (%82), HTML + JavaScript · MIT · ⭐ 1.644
+- **cinecode** — Claude Code, Cursor ya da Codex gibi bir kodlama ajanına kurulan bir beceri (skill) kiti. "Kısa film yap" dediğinizde ajan sizinle konuşup planı… · [repo](https://github.com/sarpstar/cinecode) · Python (%82) + HTML/JavaScript · MIT · ⭐ 3.158
 - **ClaudeAnimationBase** — p5.js ve p5.brush üzerine kurulu; "Clawd" karakterinin 31 hazır duygu pozu, 5 temel görünüm açısı, animasyon kuralları ve headless render altyapısını… · [repo](https://github.com/JohnHeibel/ClaudeAnimationBase) · JavaScript (p5.js + p5.brush, Node.js) · MIT
 - **dsh-media-desk** — DeepSeek Harness'ın kenar çubuğuna bir "içerik masası" sayfası ekliyor: tek satırla fikir kaydediyorsun, o fikirden tek tuşla başlık, konuşma metni… · [repo](https://github.com/woniuniuniu/dsh-media-desk) · JavaScript · MIT · ⭐ 492
 - **editonny** — editonny, Claude Code veya Codex’e doğal dille talimat vererek video düzenleme iş akışını çalıştıran, bilgisayarda kurulan açık kaynak bir skill’dir.… · [repo](https://github.com/soumatheusgomes/editonny) · Python · MIT (birinci taraf kod; üçüncü taraf medya ve bileşenlerin lisansları ayrı)

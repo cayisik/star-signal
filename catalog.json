@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-24 10:40",
+  "generated": "2026-11-28 15:38",
   "source": "repos/*.md",
   "count": 146,
   "themes": {
@@ -412,22 +412,22 @@
     {
       "slug": "cinecode",
       "name": "cinecode",
-      "title": "cinecode — Claude Code / Cursor içinde çalışan, filmi kodla kare kare üreten ajan kiti",
+      "title": "cinecode — kodlama ajanına \"film çek\" dedirten, her kareyi kodla üreten beceri kiti",
       "url": "https://github.com/sarpstar/cinecode",
-      "language": "Python (%82), HTML + JavaScript",
+      "language": "Python (%82) + HTML/JavaScript",
       "license": "MIT",
-      "summary": "Bir yapay zekâ kodlama ajanına (Claude Code veya Cursor) \"kısa film yap\" dediğinizde devreye giren bir beceri kiti. Ajan sizinle konuşup senaryoyu, planı ve görünümü belirler; sonra her kareyi kodla (Canvas 2D, three.js, WebGL) kurar, sesi Web Audio ya da ffmpeg ile tasarlar ve başsız Chrome'da kare kare yakalayıp size bitmiş bir MP4 verir. Görüntü üreten bir model yok: maliyet yalnızca…",
+      "summary": "Claude Code, Cursor ya da Codex gibi bir kodlama ajanına kurulan bir beceri (skill) kiti. \"Kısa film yap\" dediğinizde ajan sizinle konuşup planı, görünümü ve sesi belirliyor; sahneleri kodla (Canvas 2D, WebGL/three.js) kuruyor, başsız Chrome'da kare kare yakalayıp MP4 veriyor. Görüntü üreten bir model yok: maliyet yalnızca ajan token'ı ve makinenin GPU'su. Türkçe doğmuş, 25 günde 3 binden fazla…",
       "use_cases": [
-        "30–60 saniyelik dikey sosyal medya açıklayıcıları (9:16, kinetik yazı, şema).",
-        "Ürün ve lansman reklamları (9:16, 1:1, 16:9 sürümleri güvenli alanlarıyla).",
-        "Müzik videosu: şarkının vuruş ızgarası ölçülür, kesmeler ölçülere, her söz satırına bir görsel.",
-        "Belgesel tarzı anlatımlar: kendini çizen haritalar, sayaçlar, açık arşiv fotoğrafları (Wikimedia, NASA, müzeler).",
-        "\"Bunun gibi ama farklı\": beğendiğiniz bir videonun biçimi ölçülür (kesme ritmi, palet, BPM) ve film o biçimle yeniden yapılır."
+        "15–60 saniyelik dikey açıklayıcı ve sosyal medya klipleri (Hızlı mod, tek film.html).",
+        "Lansman ve reklam: marka rengi/fontu, alt üçte bir, üç oran (9:16, 1:1, 16:9) ve kapanış kartı.",
+        "Müzik videosu: şarkının ölçü/vuruş ızgarası ölçülür, kesmeler ölçülere düşer.",
+        "5 dakikayı aşan YouTube/belgesel işleri: arşiv görseli, kendini çizen haritalar, dış ses, katmanlı ses.",
+        "\"Bunun gibi ama farklı\": referans videonun biçimi (kesme ritmi, palet, BPM) ölçülüp film yeniden kurulur."
       ],
-      "health": "Son commit: 3 Kasım 2026 · Yıldız: 1.644 · Fork: 296 · Açık issue: 5 + 2 PR · Son sürüm: yok · Açılış: 3 Kasım 2026 → günde ~279 yıldız (olağanüstü hızlı bir lansman), 168 dosya, ~13 MB (11 MB'ı tanıtım GIF'i).",
-      "stars": 1644,
-      "verdict_use": "Claude Code/Cursor zaten günlük aracınızsa; kodla üretilen grafik/animasyon ağırlıklı içerik (açıklayıcı, reklam, müzik videosu, jenerik) yapıyorsanız; süreçte onay ve ölçülebilir kalite kontrolü istiyorsanız; Türkçe içerik ve Türkçe ses önemliyse.",
-      "verdict_skip": "Gerçekçi insan yüzü ve fotoğrafik görüntü şart olan işlerde; Windows'ta ilk günden sorunsuz bir hat gerekiyorsa; tek kişilik, 6 günlük bir projeye üretim bağımlılığı kurmak istemiyorsanız; GPU'suz bir makinede uzun film çekecekseniz; ajan token maliyetini karşılayamayacağınız bir bütçeyle çalışıyorsanız.",
+      "health": "Son commit: 12 Kasım 2026 (16 gün sessiz) · Yıldız: 3.158 · Fork: 522 · Açık kayıt: 8 issue + 13 PR · Son sürüm: yok · Açılış 3 Kasım 2026 → ilk 6 günde ~1.600, sonraki 3 haftada ~3.150 yıldız. 168 dosya, ~13,6 MB (11 MB'ı tanıtım GIF'i), 0 sürüm etiketi, 9 commit.",
+      "stars": 3158,
+      "verdict_use": "Claude Code günlük aracınızsa; kodla üretilen grafik/animasyon ağırlıklı içerik (açıklayıcı, reklam, müzik videosu, jenerik) yapıyorsanız; süreçte onay kapıları ve ölçülebilir kalite kontrolü istiyorsanız; Türkçe içerik ve Türkçe ses önemliyse.",
+      "verdict_skip": "Gerçekçi yüz ve fotoğrafik görüntü şartsa; Windows'ta ilk günden sorunsuz hat gerekiyorsa; bakım garantisi (birleşen PR, sürüm etiketi, hata yanıtı) olmadan üretim bağımlılığı kuramıyorsanız; GPU'suz makinede uzun film çekecekseniz; ajan token bütçesi kısıtlıysa.",
       "theme": "video",
       "file": "repos/cinecode.md"
     },
