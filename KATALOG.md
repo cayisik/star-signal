@@ -1,6 +1,6 @@
 # github-okuma kataloğu
 
-> Üretildi: 2026-11-28 15:38 · Kaynak: `repos/*.md` (146 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-11-29 19:49 · Kaynak: `repos/*.md` (146 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
@@ -142,7 +142,7 @@ _Beceriler, metod paketleri, orkestrasyon, terminal_
 - **humanizer** — Humanizer, bir kodlama/yazı ajanına metindeki sık rastlanan AI yazım kalıplarını bulup daha doğal ve doğrudan biçimde yeniden yazması için talimat… · [repo](https://github.com/blader/humanizer) · MIT · ⭐ 61.438
 - **jcode** — Terminalde çalışan bir AI kodlama agent'ı (harness): TUI arayüzü, oturum yönetimi, araçlar, hafıza ve çoklu-agent koordinasyonunu sağlar; modeli sen… · [repo](https://github.com/1jehuang/jcode) · Rust · MIT
 - **marketingskills** — Claude Code, Codex, Cursor gibi ajanlara pazarlama işini yaptıran bir beceri (skill) paketi. 53 ayrı beceri var: dönüşüm oranı iyileştirme (CRO)… · [repo](https://github.com/coreyhaines31/marketingskills) · Markdown (beceriler) + JavaScript (CLI'lar) · MIT · ⭐ 61.400
-- **omux** — omux, birden çok Claude Code / Codex oturumunu tek pencerede toplayan, SwiftUI + SwiftTerm ile yazılmış yerel bir macOS uygulaması. Her proje bir… · [repo](https://github.com/onurozcan/omux) · Swift · MIT · ⭐ 183
+- **omux** — omux, birden çok Claude Code / Codex oturumunu tek pencerede toplayan, SwiftUI + SwiftTerm ile yazılmış yerel bir macOS uygulaması. Her proje bir… · [repo](https://github.com/onurozcan/omux) · Swift · MIT · ⭐ 191
 - **OpenBot** — OpenBot, her AI ajanına ayrı bir bilgisayar veriyor: kendi Chromium tarayıcısı, kendi giriş bilgileri (login'ler), kendi dosya alanı ve sadece senin… · [repo](https://github.com/CopilotKit/OpenBot) · TypeScript (ayrıca Rust, Python) · MIT
 - **OpenDots** — OpenDots, OpenAI'ın "Dots" ürününün açık kaynak muadili olarak CopilotKit tarafından yayınlanan bir uygulama iskeleti (template). Her biri kendi… · [repo](https://github.com/CopilotKit/OpenDots) · TypeScript · MIT
 - **OpenMuse** — OpenMuse, Meta Muse tarzı bir "kişisel ajan" uygulamasının açık kaynak iskeleti. Ajana kalıcı bir Chromium tarayıcısı, isteğe bağlı izole Linux… · [repo](https://github.com/CopilotKit/openmuse) · TypeScript · MIT (depo); CopilotKit Intelligence ayrı ve MIT dışı

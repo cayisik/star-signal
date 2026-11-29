@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28 15:38",
+  "generated": "2026-11-29 19:49",
   "source": "repos/*.md",
   "count": 146,
   "themes": {
@@ -2243,15 +2243,15 @@
       "summary": "omux, birden çok Claude Code / Codex oturumunu tek pencerede toplayan, SwiftUI + SwiftTerm ile yazılmış yerel bir macOS uygulaması. Her proje bir kutucuk, her oturum kendi terminali; uygulama hangisinin çalıştığını, hangisinin senden bir şey beklediğini gösteriyor ve izinleri yan panelden onaylamanı sağlıyor. Asıl ayrıştığı yer paralel çalışma: oturum başına ayrı git worktree + dal, yanında PR…",
       "use_cases": [
         "Aynı anda 4–8 ajan oturumunu farklı projelerde paralel yürütüp aralarında geçiş yapmadan durum izlemek",
-        "Her ajana ayrı worktree/dal vererek çakışmadan paralel iş yürütmek, PR check'lerini ve review'ları yanında görmek",
-        "Diff'i okuyup satır satır not bırakmak ve notları ajana tek mesaj olarak göndermek",
+        "Her ajana ayrı worktree/dal vererek çakışmadan paralel iş yürütmek, PR check'lerini, çakışmaları ve review'ları yanında görmek",
+        "Diff'i okuyup satır satır not bırakmak, dosyaları \"görüldü\" işaretlemek ve notları ajana tek mesaj olarak göndermek",
         "Yerel sunucu (localhost:3000) çıktısını oturumun tarayıcı panelinde açmak, sayfadan öğe seçip HTML/CSS/ekran görüntüsünü prompt'a aktarmak",
         "Uzun süren işleri ssh'taki bir geliştirme makinesine taşımak (Mac uyusa/kapansa da sürsün)"
       ],
-      "health": "Son commit: 22 Kasım 2026 (bugün) · Yıldız: 183 · Fork: 38 · Açık issue: 0 (9 açık PR) · Son sürüm: v0.12.6 (22 Kasım 2026) · Değerlendirme: Çok aktif, üretim öncesi olgunlukta. 26 günde 291 commit, 24 sürüm, 41 test dosyası ve CI; sorunlar issue yerine PR ile çözülüyor (0 açık issue). Hız aynı zamanda kırılma riski: sürüm notlarında her hafta davranış değişikliği var. Değerlendirme kod, sürüm notları, CI/test dosyaları ve bugün indirilip imzası doğrulanan 0.12.6 paketine dayanıyor; uzun süreli kullanım testi yapılmadı.",
-      "stars": 183,
-      "verdict_use": "macOS 14+ Apple Silicon'da, birden fazla Claude Code/Codex oturumunu paralel yürütüyorsan; worktree izolasyonu, PR/diff incelemesi ve tek pencerede durum takibi sana gerçek zaman kazandırıyorsa.",
-      "verdict_skip": "Intel Mac veya Windows/Linux'ta çalışman gerekiyorsa, kurumsal destek/SLA ya da uzun vadeli kararlılık sözleşmesi arıyorsan, ajanların okuduğu içerikten tetiklenen eylem riskini taşıyamayacağın bir üretim ortamındaysan, veya tek oturumla rahat ediyorsan.",
+      "health": "Son commit: 29 Kasım 2026 (bugün) · Yıldız: 191 · Fork: 41 · Açık issue: 1 (#87) · Açık PR: 1 (#90) · Son sürüm: v0.12.7 (29 Kasım 2026) · Hacim: 334 commit, 25 sürüm, 47 test dosyası, 18 katkıcı, son 8 günde 68 commit ve 18 PR birleşti",
+      "stars": 191,
+      "verdict_use": "macOS 14+ Apple Silicon'da, birden fazla Claude Code/Codex oturumunu paralel yürütüyorsan; worktree izolasyonu, PR/diff incelemesi, tek pencerede durum takibi ve haftalık kullanım raporu sana gerçek zaman kazandırıyorsa. 0.12.7 veya üstünde kal.",
+      "verdict_skip": "Intel Mac veya Windows/Linux istemcisinde çalışman gerekiyorsa (evrensel sürüm kapandı), kurumsal destek/SLA ya da uzun vadeli kararlılık sözleşmesi arıyorsan, ajanın okuduğu içerikten tetiklenen eylem riskini taşıyamayacağın bir üretim ortamındaysan, veya tek oturumla rahat ediyorsan.",
       "theme": "ajan",
       "file": "repos/omux.md"
     },
