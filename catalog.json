@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-29 19:49",
+  "generated": "2026-11-30 18:54",
   "source": "repos/*.md",
-  "count": 146,
+  "count": 147,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -1819,6 +1819,28 @@
       "verdict_skip": "Arşivin tek kopyaysa, veri kaybı kabul edilemezse veya kod imzalı kurulum şartsa; önce kopya al ya da klasik çıkarıcı seç.",
       "theme": "medya",
       "file": "repos/hatchzip.md"
+    },
+    {
+      "slug": "herdr",
+      "name": "herdr",
+      "title": "herdr — kodlama ajanlarının içinde yaşadığı terminal çalışma ortamı",
+      "url": "https://github.com/herdrdev/herdr",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "summary": "herdr, terminalde çalışan kodlama ajanlarını (Claude Code, Codex, Cursor, OpenCode, Grok vb.) workspace → tab → pane hiyerarşisinde barındıran bir terminal multiplexer'ı. Ajanları sarmalamıyor ya da değiştirmiyor; onların terminallerini sahipleniyor ve her pane'i working / blocked / idle / done olarak işaretliyor — böylece hangi ajanın onay beklediğini aramak zorunda kalmıyorsun. Tek Rust…",
+      "use_cases": [
+        "Aynı proje üzerinde 3-6 Claude Code/Codex oturumunu yan yana pane'lerde çalıştırmak",
+        "Hangi ajanın takıldığını/onay beklediğini tek bakışta görmek (durum rozetleri + bildirimler)",
+        "SSH ile bağlı uzak makineleri ve yerel işi tek pencerede birleştirmek",
+        "Ajanların birbirini yönlendirmesi: bir ajan CLI/socket API üzerinden başka pane açıp diğer ajana prompt gönderebiliyor",
+        "tmux'tan geçiş: tmux prefix tuşlarını koruyarak klavye ezberini bozmadan taşınmak"
+      ],
+      "health": "Son commit: 19 Kasım 2026 · Yıldız: 53.645 · Açık issue: 576 · Son sürüm: v0.9.5 (14 Ekim 2026) · Değerlendirme: aktif — 8 ayda 53 bin yıldız, ~2,49 milyon release indirmesi, 99 tag, 27 açık PR; issue/PR trafiği canlı",
+      "stars": 53645,
+      "verdict_use": "Terminalde 2+ kodlama ajanını paralel çalıştırıyorsan, \"hangi ajan takıldı\" sorusu gününü yiyorsa, SSH ile uzak makinelere ajan koşturuyorsan ve pre-1.0 hızlı değişimi kaldırabiliyorsan.",
+      "verdict_skip": "Kararlı, değişmeyen ve topluluk yönetiminde bir altyapı şartın varsa; Windows'ta kurumsal endpoint koruması altındasın; veya ajanlarını zaten bir GUI/IDE içinden yönetiyorsan.",
+      "theme": "ajan",
+      "file": "repos/herdr.md"
     },
     {
       "slug": "humanizer",
