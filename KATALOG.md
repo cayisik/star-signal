@@ -1,6 +1,6 @@
 # github-okuma kataloğu
 
-> Üretildi: 2026-11-30 18:54 · Kaynak: `repos/*.md` (147 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-01 15:34 · Kaynak: `repos/*.md` (148 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
@@ -13,7 +13,7 @@
 | Web arama ve tarayıcı | 6 |
 | Hafıza ve bilgi tabanı | 10 |
 | Model ve veri | 9 |
-| Ajan becerileri ve harness | 32 |
+| Ajan becerileri ve harness | 33 |
 | Medya ve dosya | 3 |
 | Sistem ve macOS | 8 |
 | Doküman ve ofis | 2 |
@@ -120,7 +120,7 @@ _ML modelleri, çıkarım, veri işleme_
 - **vegaml** — Vega'ya bir metin (durum) ve cevabın tipi önceden sabitlenmiş bir soru verirsiniz; serbest metin üretmeden doğrudan kullanılabilir bir cevap… · [repo](https://github.com/NandhaKishorM/vegaml) · Python · Apache-2.0
 - **z-image-turbo-pascal-4gb (Sınırsız Foto)** — Z-Image-Turbo'yu (6,6 GB Q8_0 GGUF) 4 GB VRAM'li GTX 1050 Ti'de, 768x1344 çözünürlükte, tam kalitede çalıştıran Windows kurulumu.… · [repo](https://github.com/alexturkey/z-image-turbo-pascal-4gb) · Python (kurulum/üretim betikleri; motor C++/CUDA yamaları) · Apache-2.0 (motor yamaları MIT) · ⭐ 123
 
-## Ajan becerileri ve harness (32)
+## Ajan becerileri ve harness (33)
 _Beceriler, metod paketleri, orkestrasyon, terminal_
 
 - **Aegis** — Aegis bir çalışma zamanı güvenlik duvarı ya da kod tarayıcısı değil; kodlama ajanının çalışma biçimini disipline eden bir "metod paketi". Ajanın kod… · [repo](https://github.com/GanyuanRan/Aegis) · Python · MIT · ⭐ 1.417
@@ -153,6 +153,7 @@ _Beceriler, metod paketleri, orkestrasyon, terminal_
 - **RSI-Anything** — Kodun bir aday çözüm üretmesini, bir "dünya modeli"nin (JEPA-Anything) bu adayların sonuçlarını tahmin etmesini ve gerçek geri bildirimle en iyisinin… · [repo](https://github.com/Gen-Verse/RSI-Anything) · Python (repo istatistiğinde HTML önde; ağırlık doküman/şekillerde) · Apache-2.0
 - **skills** — Matt Pocock’un kişisel iş akışlarından derlenmiş, kodlama ajanları için beceri koleksiyonu. Gereksinimleri soru-cevapla netleştirme (grilling), proje… · [repo](https://github.com/mattpocock/skills) · MIT · ⭐ 304.767
 - **Sphinx** — Sphinx, Git hook’u olarak push öncesi değişiklikle ilgili bir yapay zekâ gözden geçiricisinden soru üretir; kullanıcı kodun davranışı, arıza… · [repo](https://github.com/parthh01/sphinx) · JavaScript · MIT
+- **t3code** — t3code kendi ajanını üretmiyor; makinede zaten kurulu ve giriş yapılmış ajanları (Claude Code, Codex, Cursor, OpenCode, Grok Build, Antigravity… · [repo](https://github.com/pingdotgg/t3code) · TypeScript (+ Rust yerel bileşenler) · MIT (kod; marka/logo ayrı ve korunuyor)
 - **thinkrail** — JetBrains'in incubator projesi olarak yayınladığı, ajan-öncelikli bir IDE. Temelinde pi kodlama ajanı (@earendil-works/pi-coding-agent) var… · [repo](https://github.com/JetBrains/thinkrail) · TypeScript · Apache-2.0 · ⭐ 7.017
 - **tstack** — Claude Code ve Codex için hazırlanmış, PR yaşam döngüsünü uçtan uca yöneten bir ajan becerileri seti. full-send bir değişikliği kanıtlayıp, review… · [repo](https://github.com/t3dotgg/tstack) · Python (yardımcı script) + Markdown beceriler · MIT · ⭐ 3.012
 
