@@ -34,6 +34,7 @@ Bir gün içi işlemin (day trade) etrafındaki işleri 11 ayrı Claude skill'in
 - **Claude'a bağlı format:** Python araçları başka ajanlarda çalışır ama akış SKILL.md talimatlarına bağlı; başka bir CLI'da elle yürütmen gerekir.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **10.741** · Fork: **2.586** · Açık issue/PR: **81** · Son push: 2026-10-20 · Son sürüm: yok
 - Son commit: **2026-10-20** (tek commit, `3d0f4ef`) · Yıldız: **4.360** · Fork: 1.038 · Açık issue: **42** · Son sürüm: **yok** · Dosya: 85 (~1 MB, 24 `.py`)
 - Değerlendirme: **durgun** — tek seferlik yayın; içerik olgun ama bakım ve hata yanıtı yok
 

@@ -31,6 +31,7 @@ DeepSeek'in kendi API'si için yayımladığı resmî web sohbet istemcisi. Uygu
 - **Olgunluk iddiası yok:** adı "demo", sürümü v0.1.x. SLA, güvenlik denetimi, erişilebilirlik beyanı ve performans bütçesi yok; veri kaybına karşı tek güvence dışa aktarma.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **5.624** · Fork: **1.365** · Açık issue/PR: **1** · Son push: 2026-11-24 · Son sürüm: **v0.1.4** (2026-11-24)
 - Son commit: **13 Kasım 2026** (v0.1.1) · Yıldız: **89** · Açık issue: **0** · Son sürüm: **v0.1.1**
 - 12 Kasım 2026'da açıldı; bir günde 89 yıldız / 34 fork. 2 commit, 1 katkıcı. Değerlendirme: **yeni ve canlı ama tek kişilik, sürümsüz** — referans olarak değerli, günlük bağımlılık olarak olgun değil.
 - Doğrulama sınırı: sayılar 13 Kasım 2026 anlık görüntüsü; canlı site ve CI tanımı kontrol edildi, kodun tamamı çalıştırılmadı, bağımsız inceleme/HN tartışması yok.

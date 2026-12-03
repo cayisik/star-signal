@@ -28,6 +28,7 @@ Humanizer, bir kodlama/yazı ajanına metindeki sık rastlanan AI yazım kalıpl
 - İnsan yazdığı metne de uygulanırsa yazarın sesini düzleştirebilir; önce örnek üslup verip sonucu karşılaştırmak daha güvenli
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **76.450** · Fork: **6.020** · Açık issue/PR: **15** · Son push: 2026-11-19 · Son sürüm: **v4.0.0** (2026-11-10)
 - Son commit: **16 Ekim 2026** · Yıldız: **61.438** · Açık issue: **12** · Son sürüm: **v3.1.0 (28 Eylül 2026)**
 - Değerlendirme: **Aktif ve yaygın kullanılıyor.** Son commit sürümden sonra gelmiş; topluluk geri bildirimleriyle örüntü listesi güncelleniyor. Yıldız sayısı kalite/etkinlik ölçümü değildir.
 

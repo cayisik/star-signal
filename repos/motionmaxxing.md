@@ -30,6 +30,7 @@ motionmaxxing, Claude Code veya `SKILL.md` okuyan herhangi bir AI ajanına harek
 - Tarz/tür sınırı: ölçümler kısa SaaS launch klipleri (3-7 sn) üzerinden; kurumsal/sinematik türlere istatistikler taşınmayabilir
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **1.970** · Fork: **198** · Açık issue/PR: **5** · Son push: 2026-10-06 · Son sürüm: yok
 - Son commit: 2026-10-06 · Yıldız: 529 · Açık issue: 0 · Son sürüm: yok (tag/release yok)
 - 47 fork · 2 commit (ikisi de açılış günü) · ~21.8 MB (medya dahil) · Trendshift'e göre 12 Ekim'de bir günde +158 yıldız (viral sıçrama)
 - Değerlendirme: **yeni / belirsiz** — yıldız ivmesi yüksek ama teknik olarak "tek push sonrası sessiz"; düzenli bakım henüz kanıtlanmadı (ne aktif ne durgun denebilir)

@@ -33,6 +33,7 @@ A股, Hong Kong, ABD, Japonya, Kore ve Tayvan hisselerinden oluşan takip listes
 - Mevzuat: Çin/A股 verisiyle çalışan bir aracın çıktısı, bulunduğun ülkenin yatırım danışmanlığı kurallarına tabi olabilir.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **75.791** · Fork: **59.372** · Açık issue/PR: **50** · Son push: 2026-12-02 · Son sürüm: **v3.35.0** (2026-11-16)
 - Son commit: **31 Ekim 2026** (`db0570e`) · Yıldız: **67.403** · Fork: 55.818 · Açık issue: **49** · Son sürüm: **v3.33.0 (15 Ekim 2026)**
 - Oluşturulma: 10 Ocak 2026 · 655 `.py` · CI + Docker imajı · arXiv:2608.26990
 - Değerlendirme: **aktif** — düzenli sürüm, CI, canlı issue trafiği; bakım tek/az sayıda kişide

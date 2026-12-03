@@ -27,6 +27,7 @@ Zero Breach, AdFection/Candiru casus yazılım kampanyasıyla ilişkili yayımla
 - Hassas güvenlik bağlamında çalıştırmadan önce kaynağı ve indirilen dosyanın imza/hash değerini kullanıcı doğrulamalı; taramayı güvenlik garantisi saymamalı
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **1.327** · Fork: **112** · Açık issue/PR: **1** · Son push: 2026-10-20 · Son sürüm: **v0.1.8** (2026-10-20)
 - Son commit: 20 Ekim 2026 · Yıldız: 537 · Açık issue: 0 · Son sürüm: v0.1.8 (20 Ekim 2026)
 - Değerlendirme: **Aktif, erken aşamada** — repo 18 Ekim 2026’da oluşturulmuş ve kısa sürede sürümler yayımlamış. Gerçek saha güvenilirliği ve uzun dönem bakım geçmişi henüz sınırlı. Veriler 23 Ekim 2026 tarihli GitHub API görünümünden alınmıştır.
 

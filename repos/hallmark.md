@@ -29,6 +29,7 @@ Claude Code, Codex, Cursor ve OpenCode için yazılmış bir tasarım skill'i. S
 - Ağırlıklı olarak CSS/HTML/JS — Python kısmı küçük; ajan tarafındaki mantığı okumak için skill dosyalarına bakmak gerekir.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **65.702** · Fork: **3.660** · Açık issue/PR: **63** · Son push: 2026-11-11 · Son sürüm: yok
 - Son commit: **29 Ekim 2026** (`4f6a46c`) · Yıldız: **45.114** · Fork: 2.396 · Açık issue: **75** · Son sürüm: **yok**
 - Oluşturulma: 27 Nisan 2026 · 845 dosya · ~233 MB · Varsayılan dal: `main`
 - Değerlendirme: **aktif** — düzenli commit; sürüm etiketi ve release süreci eksik

@@ -32,6 +32,7 @@ Ajanların oturumlar arası bağlam kaybını çözmeyi hedefliyor. Ajan çalı�
 - **Kilitlenme riski:** hafıza katmanı bozulursa ajan davranışı öngörülemez hale gelebilir; devre dışı bırakma yolu net olmalı.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **121.465** · Fork: **10.585** · Açık issue/PR: **109** · Son push: 2026-12-02 · Son sürüm: **v17.2.0** (2026-12-02)
 - Son commit: **2 Kasım 2026** (`13e605a`) · Yıldız: **109.633** · Fork: 9.582 · Açık issue: **177** · Son sürüm: **v15.8.1 (1 Kasım 2026)**, toplam 100
 - Oluşturulma: 31 Ağustos 2025 · 2.852 dosya · ~728 MB · TypeScript
 - Değerlendirme: **çok aktif** — sürüm temposu yüksek; olgunluk ve gizlilik tarafı henüz oturmamış

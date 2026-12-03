@@ -30,6 +30,7 @@ Matt Pocock’un kişisel iş akışlarından derlenmiş, kodlama ajanları içi
 - Beceri metinleri test/CI’nin yerini tutmaz; modelin talimatları uygulama kalitesi değişken olabilir
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **338.163** · Fork: **28.518** · Açık issue/PR: **260** · Son push: 2026-12-03 · Son sürüm: **v1.3.2** (2026-10-29)
 - Son commit: **27 Ekim 2026** · Yıldız: **304.767** · Açık issue: **201** · Son sürüm: **v1.3.1 (4 Ekim 2026)**
 - Değerlendirme: **Çok aktif ve yaygın**, ancak hızlı değişiyor; issue sayısı yüksek ve becerilerin olgunluğu kategoriye göre farklı. Kullanacağın becerileri tek tek seçip sürüme sabitle.
 

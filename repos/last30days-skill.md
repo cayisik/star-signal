@@ -31,6 +31,7 @@ Bir AI agent'a (Claude Code, Codex, Cursor, Copilot, Gemini CLI, OpenClaw, Grok 
 - **Agent host zorunlu:** bağımsız çalışmaz; Windows desteği kısmi; sosyal medyada konuşulmayan niş konularda veri zayıf.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **79.853** · Fork: **7.328** · Açık issue/PR: **35** · Son push: 2026-12-03 · Son sürüm: **v4.9.0** (2026-12-02)
 - Son commit: **1 Kasım 2026** (`6894d44`) · Yıldız: **66.276** · Fork: 5.787 · Açık issue: **21** · Katkıcı: **100**
 - Son sürüm: **v3.31.0 (27 Ekim 2026)** · Toplam **56 sürüm** · ~297 test dosyası · 7 dilde README · 53 MB repo (ağırlığı media)
 - Değerlendirme: **çok aktif** — topluluk katkısı, test/CI ve sürüm disiplini güçlü; güvenlik önerileri kayıt altında ve yanıtlanıyor, ancak #663 ve #1082 açık

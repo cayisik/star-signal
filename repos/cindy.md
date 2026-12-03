@@ -28,6 +28,7 @@ Cindy, Electron masaüstü ve Expo/React Native mobil istemcilerinden oluşan; C
 - Farklı modeller, hesaplar ve izinler devreye girdiğinden hassas veride kullanmadan önce dış servis ve araç izinlerini doğrulamak gerekir
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **10.952** · Fork: **1.440** · Açık issue/PR: **4.611** · Son push: 2026-12-03 · Son sürüm: **v0.1.155** (2026-12-02)
 - Son commit: 23 Ekim 2026 · Yıldız: 3.320 · Açık issue: 1.906 · Son sürüm: v0.1.115 (23 Ekim 2026)
 - Değerlendirme: **Çok aktif, erken aşamada** — sık commit ve sürüm yayımlanıyor; yüksek issue sayısı, hızlı ürün değişimi ve ayrı backend uzun vadeli kararlılık değerlendirmesini zorlaştırıyor. Veriler 23 Ekim 2026’da GitHub API’den alındı.
 

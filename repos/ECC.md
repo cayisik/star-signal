@@ -31,6 +31,7 @@ Kendisini "agent harness performans optimizasyon sistemi" olarak tanımlıyor: b
 - **Kaldırma zorluğu:** derin entegrasyon, sorun çıktığında temiz çıkışı zorlaştırabilir.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **315.523** · Fork: **46.245** · Açık issue/PR: **266** · Son push: 2026-12-01 · Son sürüm: **v2.2.3** (2026-10-01)
 - Son commit: **30 Ekim 2026** (`b38be6a`) · Yıldız: **294.925** · Fork: 43.653 · Açık issue: **201** · Son sürüm: **v2.2.3 (1 Ekim 2026)**, toplam 19
 - Oluşturulma: 18 Ocak 2026 · 4.701 dosya · ~61 MB · JavaScript
 - Değerlendirme: **aktif** — yoğun geliştirme; ölçüm, sürüm disiplini ve denetlenebilirlik zayıf

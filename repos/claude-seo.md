@@ -32,6 +32,7 @@ Claude Code için yazılmış, SEO denetimi yapan bir eklenti/skill paketi. 26 a
 - Toplu değişiklik önerileri tehlikeli olabilir: yüzlerce URL'de otomatik düzenleme, indeksleme kaybına yol açabilir.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **34.352** · Fork: **4.263** · Açık issue/PR: **57** · Son push: 2026-12-01 · Son sürüm: **v2.7.1** (2026-12-01)
 - Son commit: **22 Ekim 2026** (`6be93f4`) · Yıldız: **25.637** · Fork: 3.365 · Açık issue: **79** · Son sürüm: **v2.5.0 (22 Ekim 2026)**, toplam 30
 - Oluşturulma: 7 Şubat 2026 · 467 dosya · ~6,9 MB
 - Değerlendirme: **aktif** — sürümlü ve düzenli; tek kişilik bakım ve ticari katman dikkat notu

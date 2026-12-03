@@ -29,6 +29,7 @@
 - Opus 5.5 sürümüne bağlı; model emekliye ayrıldığında promptların davranışı yeni modellerde değişebilir.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **17.052** · Fork: **1.848** · Açık issue/PR: **13** · Son push: 2026-10-13 · Son sürüm: yok
 - Son commit: 13 Ekim 2026 · Yıldız: 8.143 · Açık issue: 3 · Son sürüm: yok (release yayınlanmamış)
 - Değerlendirme: **aktif** — hızlı büyüyor ancak tek kişi yürütüyor, sürümleme ve topluluk yönetişimi yok.
 

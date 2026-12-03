@@ -34,6 +34,7 @@
 - **Makinede kod çalıştırıyor:** Skill build ve script çalıştırdığı için kurmadan önce `awwwards/SKILL.md` okumanız öneriliyor (README bunu kendisi söylüyor)
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **1.706** · Fork: **83** · Açık issue/PR: **0** · Son push: 2026-11-30 · Son sürüm: yok
 
 - Son commit: 13 Eki 2026 (3 gün önce) · Yıldız: 351 · Fork: 10 · Açık issue: 0 · Son sürüm: yok
 - 3 günde 20 commit ve 351 yıldız = viral bir başlangıç. Tek geliştiricili (juliobsz) bir proje.

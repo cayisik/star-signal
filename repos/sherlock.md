@@ -32,6 +32,7 @@ Verdiğiniz kullanıcı adını yüzlerce sitenin profil adresinde deneyerek "bu
 - **Hukuki/etik boşluk:** README'de belirgin bir yasal uyarı yok; site kullanım şartları, KVKK/GDPR ve profil çıkarma riski tamamen kullanıcıda. Üçüncü taraf Ubuntu 24.04 ve Parrot paketleri bozuk.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **120.586** · Fork: **13.705** · Açık issue/PR: **440** · Son push: 2026-12-03 · Son sürüm: **v0.16.2** (2026-09-08)
 - Son commit: **1 Kasım 2026** · Yıldız: **102.968** · Fork: 12.094 · Açık issue: **114** · Açık PR: **263** · Son sürüm: **v0.16.2 (8 Eylül 2026)**
 - 315 katkıcı · 4 tag / 3 GitHub release · MIT · 24 Aralık 2018'de açıldı · ~19 MB repo
 - Değerlendirme: **bakımda ama yavaş** — sürüm ve CI disiplini var, kritik düzeltmeler geliyor; ancak katkı kuyruğu erimiyor, büyüyor. "Terk edilmiş" değil, "darboğazda".

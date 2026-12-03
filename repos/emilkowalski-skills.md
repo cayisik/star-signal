@@ -31,6 +31,7 @@ Emil Kowalski'nin (Vercel ve Linear'da çalışmış; Sonner ve Vaul'un yazarı)
 - **Kapsam ve doküman kayması:** `write-swift` README'de listelenmiyor (19 beceri var, 18'i belgeli); 4 beceri (`review-animations`, `pick-ui-library`, `prototype`, `learn-taste`) yalnızca elle çağrılabiliyor, yani ajanın kendi kendine keşfetmesi zor. İçerik İngilizce ve web/React varsayımlarıyla yazılmış; Android/Flutter kapsam dışı.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **62.308** · Fork: **3.738** · Açık issue/PR: **4** · Son push: 2026-12-02 · Son sürüm: yok
 - Son commit: **12 Kasım 2026** (bugün, 14:22 UTC) · Yıldız: **56.332** · Açık issue: **1** (+1 spam) · Son sürüm: **yok** (etiket/release yok)
 - 16 Mart 2026'da açıldı: 8 ayda 66 commit, 3 katkıcı, 3.292 fork, 3,4 milyon skills.sh kurulumu; 19 beceri ve destek dosyaları.
 - Değerlendirme: **çok aktif ama tek kişilik ve sürümsüz** — canlı bir deney gibi davran; üretimde commit SHA'sına pinle, değişiklikleri kendi diff'inle takip et.

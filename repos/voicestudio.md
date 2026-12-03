@@ -32,6 +32,7 @@ Sesi buluta göndermeden, kendi bilgisayarında konuşma üreten bir masaüstü 
 - **"646 dil" motorun iddiası:** Dil sayısı ve kalite motordan motora değişiyor; Türkçe kalitesi seçtiğin motora bağlı, sabit değil.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **121.986** · Fork: **13.638** · Açık issue/PR: **16** · Son push: 2026-12-03 · Son sürüm: **v0.5.8** (2026-11-12)
 - Son commit: **18 Kasım 2026** · Yıldız: **113.796** · Açık issue/PR: **49** (gerçek issue'ların çoğu son 4 günün hata bildirimleri) · Son sürüm: **v0.5.8** (12 Kasım 2026; `v0.5.9-beta.6` yolda)
 - Kuruluş: 9 Nisan 2026 · 12.660 fork · 169 katkıcı · siteye göre 596 bin indirme, 103 bin Docker çekimi · Trendshift ayın #1 reposu
 - Değerlendirme: **aktif** — günlük commit, haftalık beta, hızlı issue triyajı; olgunluk ve uzun vadeli kararlılık henüz kanıtlanmadı

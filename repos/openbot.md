@@ -32,6 +32,7 @@ OpenBot, her AI ajanına ayrı bir bilgisayar veriyor: kendi Chromium tarayıcı
 - **Genç ekosistem:** Sorun giderme bilgisi çoğunlukla blog yazıları; model seçimi, kanaldan üretilen dosyaya erişim, agent pin/duplicate gibi temel istekler hâlâ açık issue. Windows'ta setup sorunları raporlanmış.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **14.571** · Fork: **1.848** · Açık issue/PR: **302** · Son push: 2026-12-03 · Son sürüm: **v1.2.9** (2026-12-03)
 - Son commit: 20 Ekim 2026 · Yıldız: 6.835 · Çatal: 937 · Açık issue: 36 (PR'lar dahil; saf issue ~21) · Son sürüm: v0.2.0 (12 Ekim 2026)
 - Değerlendirme: **aktif** — alpha ama bakımlı; günlük commit, haftalık sürüm, 45 katkıcı, hızlı PR akışı.
 

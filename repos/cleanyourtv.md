@@ -31,6 +31,7 @@ Android TV ve Google TV'nin açık ADB köprüsünü kullanarak markanın reklam
 - **Reklamların tamamı gitmiyor:** uygulama içi reklamlar (YouTube, streaming servisleri) duruyor; DNS ile yalnızca kısmi engelleme var.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **62.691** · Fork: **8.305** · Açık issue/PR: **185** · Son push: 2026-12-01 · Son sürüm: **v3.6.0** (2026-11-20)
 - Son commit: **4 Kasım 2026** · Yıldız: **52.167** · Açık issue: **133** (266 = PR'lar dahil) · Son sürüm: **v3.3.0 (1 Kasım 2026)**, toplam 11
 - 17 Ekim 2026'da oluşturuldu · 5.192 commit · 2.004 birleşmiş PR · 6.636 fork · 3.256 dosya · ~71 MB · 434 model klasörü
 - Değerlendirme: **aktif** — günlük geliştirme ve gerçek topluluk katkısı var, ama repo 19 günlük ve bakım tek kişiye yakın; "olgun" muamelesi yapılmamalı.

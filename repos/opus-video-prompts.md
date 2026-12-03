@@ -30,6 +30,7 @@ Opus 5.5'in video dosyası üretmediğini, bunun yerine HTML Canvas, p5.js, Thre
 - Kodsuz kullanıcı için uygun değil: Claude Code, Node.js, Chrome ve FFmpeg kurulumu gerekiyor.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **1.320** · Fork: **133** · Açık issue/PR: **0** · Son push: 2026-09-27 · Son sürüm: yok
 - Son commit: 27 Eylül 2026 (repo ile aynı gün, tek commit) · Yıldız: 610 · Açık issue: 0 · Son sürüm: Yok
 - Değerlendirme: **Yeni ve durgun** — 24 günde hiç güncelleme yok, sürüm/etiket yok. İçerik kaliteli ama "yaşayan arşiv" değil, donmuş bir anlık görüntü.
 

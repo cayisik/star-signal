@@ -34,6 +34,7 @@ Addy Osmani, Anthropic, Corey Haines, Emil Kowalski, Matt Pocock, shadcn, GSAP, 
 - **Türkçe değil:** README iki dilli, beceriler yalnız İngilizce; yerel üslup/talep için ayrıca dil katmanı gerekir.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **63** · Fork: **1** · Açık issue/PR: **0** · Son push: 2026-10-14 · Son sürüm: yok
 - Son commit: **14 Ekim 2026** (`87bb414`, tek commit) · Yıldız: **25** · Fork: **0** · Açık issue: **0** · Son sürüm: **yok** (0 release)
 - Kuruluş: 14 Ekim 2026 · ~2,4 MB (klonda 10 MB) · 1 katkıcı · 59 beceri + 6 alt ajan, 372 markdown dosyası
 - Değerlendirme: **durgun / tek seferlik yayın** — içerik kalitesi iyi, güncellik garantisi yok

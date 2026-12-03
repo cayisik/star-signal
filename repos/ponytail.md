@@ -31,6 +31,7 @@ Tek bir prompt'u (`skills/ponytail/SKILL.md`) yirmiye yakın ajana aynı şekild
 - **Sahte kopya uyarısı:** README "sadece GitHub/npm'den kur, `.exe`/`.dll` taşıyan kopya benim değil" diyor — isim benzeri paketlere karşı dikkat gerekiyor.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **203.891** · Fork: **11.690** · Açık issue/PR: **374** · Son push: 2026-11-22 · Son sürüm: **v5.3.3** (2026-10-29)
 - Son commit: **29 Ekim 2026** (`v5.3.3` sonrası docs) · Yıldız: **192.639** · Açık issue: **43** (PR dahil 254) · Son sürüm: **v5.3.3 (29 Ekim 2026)**, 30 sürüm
 - Kuruluş: 12 Haziran 2026 · ~13 MB · 100+ katkıcı · MIT · desteklenen ~20 ajan
 - Değerlendirme: **çok aktif ve popüler** — ama v5 "sıfırdan yeniden yazım" sonrası hızlı değişim ve band tarafında biriken hata yükü var

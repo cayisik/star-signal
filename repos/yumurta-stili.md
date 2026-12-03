@@ -32,6 +32,7 @@ Sosyal medyada 10–35 milyon izlenen "yumurta kafa" animasyonlu hikâye Shorts'
 - **Hukuki ve boyut notları:** `referans/` içindeki kareler üçüncü taraf eseri (README kabul ediyor, MIT kapsamı dışı) — kurumsal kullanımda gri alan. 12 MB'lık repo boyutunun neredeyse tamamı medya (9,4 MB mp4 + 1,8 MB wav + 1,5 MB jpg), Git LFS yok. Kelime saatleri için torch/transformers (~GB) kurulumu gerekiyor.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **87** · Fork: **28** · Açık issue/PR: **1** · Son push: 2026-11-21 · Son sürüm: yok
 - Son commit: **21 Kasım 2026** · Yıldız: **15** · Açık issue: **0** · Son sürüm: **yok** (tag yok, `engine/package.json` 0.1.0)
 - Değerlendirme: **çok yeni / deneysel** — aktif geliştirilen bir ürün değil, tek yazarlı bir referans uygulaması. 2 fork var ama topluluk geri bildirimi, issue ve tartışma henüz oluşmamış; üçüncü taraf incelemesi bulunamadı.
 

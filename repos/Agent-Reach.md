@@ -30,6 +30,7 @@ Agent Reach, tek bir CLI ve agent skill üzerinden web araması/okuması ile You
 - PyPI’de aynı adlı paketin bu repo olmadığı konusunda özellikle uyarıyor; yanlış kaynaktan kurulum riski var
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **116.828** · Fork: **10.546** · Açık issue/PR: **180** · Son push: 2026-11-24 · Son sürüm: **v1.6.1** (2026-11-01)
 - Son commit: **25 Ekim 2026** · Yıldız: **104.830** · Açık issue: **257** · Son sürüm: **v1.6.0 (23 Ekim 2026)**
 - Değerlendirme: **Çok aktif ve hızlı gelişiyor**, fakat popülerlik kararlı kanal davranışı demek değil. Sürüm 1.6’da bazı platformlar için yakın tarihli hata raporları var; kanal bazında kontrol etmek gerekir.
 
