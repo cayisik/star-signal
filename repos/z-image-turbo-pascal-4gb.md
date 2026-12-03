@@ -33,6 +33,7 @@ Z-Image-Turbo'yu (6,6 GB Q8_0 GGUF) 4 GB VRAM'li GTX 1050 Ti'de, 768x1344 çöz�
 - **Kalite ölçümü dar:** PSNR bağımsız bir referansa değil, kendi motorunun CPU decode'una göre; prompt sadakati kısmi, görsel içi metin ve gerçek mekânlar değerlendirilmemiş.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **206** · Fork: **42** · Açık issue/PR: **0** · Son push: 2026-11-28 · Son sürüm: **v0.3.0** (2026-11-25)
 - Son commit: **16 Kasım 2026** (`53b524f`) · Yıldız: **123** · Fork: 21 · Açık issue: **1** (#4) · Son sürüm: **v0.2.0** (14 Kasım; motor zip'i 85 indirme)
 - Oluşturulma: 14 Kasım 2026 · 2 gün · 6 commit · 187 dosya · 2,6 MB · Python 89 KB
 - Değerlendirme: **aktif ve yeni** — günlük commit, hızlı dokümantasyon, 21 fork; bağımsız doğrulama ve olgunluk yok

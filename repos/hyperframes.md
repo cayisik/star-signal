@@ -30,6 +30,7 @@ Bir videoyu HTML dosyası olarak yazarsın; elementlere `data-start`, `data-dura
 - Çok hızlı geliştirme (günde birden fazla release) = sık breaking change riski; ayrıca Git LFS ile ~240MB test videosu içerdiğinden full klon ağır
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **95.006** · Fork: **8.949** · Açık issue/PR: **318** · Son push: 2026-12-03 · Son sürüm: **v0.10.10** (2026-12-02)
 - Son commit: 15 Ekim 2026 (bugün) · Yıldız: ~64.1k · Açık issue: 92 (açık PR: 195) · Son sürüm: v0.8.161 (15 Ekim 2026)
 - Değerlendirme: **aktif** — 7 ayda 64k yıldız, 5.590 commit; çok yoğun geliştirme ve hızlı release temposu
 

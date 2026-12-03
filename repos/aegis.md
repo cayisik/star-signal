@@ -30,6 +30,7 @@ Aegis bir çalışma zamanı güvenlik duvarı ya da kod tarayıcısı değil; k
 - **Tek geliştirici ağırlıklı:** 294 commit ana geliştiriciye, 21 commit ikinci katkıcıya ait; otobüs faktörü düşük. Claude Code tarafında SessionStart kancası bash çalıştırıyor (v2.15.0'da Windows launcher sertleştirildi).
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **1.461** · Fork: **84** · Açık issue/PR: **2** · Son push: 2026-12-02 · Son sürüm: **v2.16.1** (2026-12-02)
 - Son commit: **4 Kasım 2026** · Yıldız: **1.417** · Açık issue: **1** · Son sürüm: **v2.15.0** (4 Kasım 2026, 100+ sürüm)
 - Değerlendirme: **aktif** — sürüm ve son commit aynı gün; 80 fork, 5 katkıcı, tek açık issue ve CI iş akışı var. Ancak DSH tarafında sürüm düzeyinde taze host testi henüz yok.
 

@@ -31,6 +31,7 @@ Claude Code, Codex, Cursor gibi ajanlara pazarlama işini yaptıran bir beceri (
 - **"Geniş paket mi, dar beceri mi" tartışması açık:** Topluluk incelemesi (r/skillfully) kapsamı övüyor, eval'ların bağımsız koşulmadığını ve paketin tek işe odaklanmış becerilere göre daha "her şeyi yapan ama ortalama" olma riskini eleştiriyor.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **64.089** · Fork: **9.428** · Açık issue/PR: **103** · Son push: 2026-12-03 · Son sürüm: **v2.14.30** (2026-12-01)
 - Son commit: **18 Kasım 2026** · Yıldız: **61.400** · Açık issue/PR: **105** · Son sürüm: **v2.14.13** (18 Kasım 2026)
 - 15 Ocak 2026'da açıldı · 8.948 fork · 64 katkıcı · 113 sürüm · 840 dosya, 6,7 MB · 152 test
 - Değerlendirme: **aktif** — neredeyse günlük commit, haftalık sürüm, CI'da spec denetimi; 11 ayda bu hacme ulaşmış olması bakım disiplinini gösteriyor

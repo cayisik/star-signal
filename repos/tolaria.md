@@ -29,6 +29,7 @@ Notlarını diskte düz Markdown dosyası olarak tutan bir masaüstü uygulamas�
 - **AGPL-3.0:** Üzerine kapalı kaynak/servis işi kurmak isteyenler için lisans kısıtı. Ayrıca klasör yönetimi (drag-and-drop, dosya gezgini tipi panel) ve tek-note bazlı git commit gibi eksikler açık feature request'ler arasında.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **20.664** · Fork: **1.434** · Açık issue/PR: **67** · Son push: 2026-12-03 · Son sürüm: **v2026-11-29** (2026-11-29)
 - Son commit: 15 Eki 2026 (bugün) · Yıldız: ~20.1k · Fork: ~1.4k · Açık issue: 9 (+26 açık PR) · Son sürüm: v2026-10-13 (13 Eki 2026, ~2 gün önce) · Commit: 3.872
 - Değerlendirme: **aktif** — 8 ayda 20k yıldız, günlük commit, Codecov/Codacy/CodeScene kalite entegrasyonları, düzenli release.
 

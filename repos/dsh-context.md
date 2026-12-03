@@ -29,6 +29,7 @@ DeepSeek Harness (DSH) oturumlarında modelin bağlam penceresinin neyle dolduğ
 - **Tek kişi ağırlıklı geliştirme:** 1.289 commit'in neredeyse tamamı tek geliştiriciye ait; tek kişiye bağımlılık yüksek.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **5.626** · Fork: **262** · Açık issue/PR: **0** · Son push: 2026-12-02 · Son sürüm: **v0.90.1** (2026-12-02)
 - Son commit: **5 Kasım 2026** · Yıldız: **4.198** · Açık issue: **0** · Son sürüm: **v0.82.0** (5 Kasım 2026, 100+ sürüm)
 - Değerlendirme: **aktif** — sürüm ile commit aynı gün; 179 fork, 11 katkıcı, açık issue/PR yok, sürüm notları ve uyumluluk dokümanı düzenli.
 

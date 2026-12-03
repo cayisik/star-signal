@@ -46,3 +46,4 @@ editonny, Claude Code veya Codex’e doğal dille talimat vererek video düzenle
 ## Karar özeti
 - ✅ **Kullan:** Yerel işlemeyi tercih ediyor, Claude Code/Codex kullanıyor ve kurulum/çıktı kontrolünü kendin yapabiliyorsan.
 - ❌ **Kullanma:** Kurulumsuz, olgun profesyonel kurgu sistemi, belirli zaman çizelgesi araçları veya doğrulanmış kurumsal destek gerekiyorsa.
+- ↻ **2026-12-03 kontrolü:** 21 Ekim'den beri commit yok (43 gün), release yok; yıldız 341 → **851**. «Aktif, erken aşama» yerine «tek seferlik yayın, durgun» daha doğru. Karar değişmedi.

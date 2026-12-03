@@ -30,6 +30,7 @@ reminal, bir makinede tek komutla başlatılan bir araç. Çalıştırınca bir 
 - Genç proje (Haziran 2026'da açıldı); CLI/oturum davranışı hızlı değişebilir. Açık issue'larda oturum kalıcılığı beklentisi (#22) ve `expose` yönlendirme sorunu (#9) gibi pürüzler var.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **310** · Fork: **12** · Açık issue/PR: **13** · Son push: 2026-12-03 · Son sürüm: **v3.22.34** (2026-12-03)
 - Son commit: 2026-10-14 (dün) · Yıldız: 322 · Açık issue: 5 · Son sürüm: v3.16.12 (2026-10-14)
 - Değerlendirme: **aktif** — tek geliştirici etrafında çok hızlı dönen bir proje; "aktif ama tek kişilik, genç" notuyla izlenmeli.
 

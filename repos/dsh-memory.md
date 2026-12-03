@@ -30,6 +30,7 @@ Lingshu, DSH oturumlarındaki konuşmaları düz markdown dosyalarından oluşan
 - **Ağır ve karmaşık:** npm paketi 8,3 MB/1.830 dosya (açılmış 27,4 MB); 30+ ayar; Rust motoru, swarm, compiler ve hive katmanları var. Node 22.19+, Python, tam benchmark için Rust toolchain gerekiyor. Dokümanlar Çince öncelikli; README başlığı hâlâ v0.9.17 (son sürüm 0.9.22), disiplin listesi bir yerde 18, başka yerde 19 madde; 2.160 commit yazara, 69 commit ikinci katkıcıya ait.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **772** · Fork: **76** · Açık issue/PR: **3** · Son push: 2026-12-03 · Son sürüm: **v0.11.3** (2026-12-02)
 - Son commit: **5 Kasım 2026** · Yıldız: **601** · Açık issue: **11** (+1 PR) · Son sürüm: **v0.9.22** (3 Kasım 2026, 34 sürüm)
 - Değerlendirme: **aktif** — commit son sürümden iki gün sonra; 62 fork ve 35 katkıcı var; açık issue'ların çoğu ürün kararı, DSH rc uyumu kırılgan.
 

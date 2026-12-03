@@ -31,6 +31,7 @@ BetterWispr, Mac'te herhangi bir uygulamada kısayola basılı tutup konuşmanı
 - Toplantı özeti için Apple Intelligence ya da ayrıca Ollama kurulumu gerekiyor; model indirmeleri büyük
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **549** · Fork: **60** · Açık issue/PR: **25** · Son push: 2026-11-14 · Son sürüm: **v0.1.6** (2026-11-13)
 - İlk sürüm: 7 Ekim 2026 · Son commit: 15 Ekim 2026 · Yıldız: 333 · Fork: 22 · Açık issue: 13 · Son sürüm: v0.1.5 (12 Ekim 2026)
 - Değerlendirme: aktif — haftalık hayatı olan bir proje için olağanüstü yoğun katkı; ancak henüz "kanıtlanmış" sayılamaz
 

@@ -32,6 +32,7 @@ DeepSeek Harness'ın web arayüzünü çatallamadan, resmi profile mekanizmasıy
 - **Bağımsız ölçüm yok:** "Kurumsal" iddiaların çoğu README'den; yük/performans testi yayınlanmamış.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **10.720** · Fork: **654** · Açık issue/PR: **0** · Son push: 2026-12-03 · Son sürüm: **v0.4.22** (2026-11-24)
 - Son commit: **17 Kasım 2026** (`1d0ee42`) · Yıldız: **10.484** · Açık issue: **0** · Son sürüm: **v0.4.19 (16 Kasım 2026)**, 69 sürüm
 - Kuruluş: 12 Ağustos 2026 · ~1,5 GB · 100+ katkıcı · Apache-2.0 · DSH ≥ 0.2.2-rc.3
 - Değerlendirme: **çok aktif** — günde birkaç commit ve sürüm; risk teknik değil operasyonel (kurulum, varsayılanlar, tek yürütücü ağırlığı)

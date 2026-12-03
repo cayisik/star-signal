@@ -32,6 +32,7 @@ DSH web arayüzünde giriş kutusunun yanına bir "optimize" düğmesi ekliyor. 
 - **Doğrulama sınırı:** Başarılı çıktı testleri Windows + gerçek 0.2.2-rc.3 üzerinde, ama geri kalan her şey yazarın kendi testleri.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **35** · Fork: **3** · Açık issue/PR: **1** · Son push: 2026-11-29 · Son sürüm: **v0.6.7** (2026-11-29)
 - Son commit: **16 Kasım 2026** (`3533a78`) · Yıldız: **33** · Açık issue: **1** · Son sürüm: **v0.6.5 (16 Kasım 2026)**, 28 sürüm
 - Kuruluş: 18 Ağustos 2026 · ~4,9 MB · 2 katkıcı · MIT · DSH `>=0.1.0-rc.7 <0.3.0-0` (0.2.2-rc.3 hattında test)
 - Değerlendirme: **aktif ama küçük** — her DSH rc'sine gün veriyor; topluluk ve yedek yürütücü yok

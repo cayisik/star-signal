@@ -29,6 +29,7 @@ Bir isim karışıklığını düzeltmek gerekiyor: **`@dosya` ile bahsetme bu e
 - Sürüm uyumu "best effort"; 0.1.5'teki resmi deliverable listesiyle kısmen örtüşüyor.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **17** · Fork: **8** · Açık issue/PR: **3** · Son push: 2026-11-10 · Son sürüm: **v1.2.4** (2026-11-10)
 - Son commit: **17 Ekim 2026** (uyumluluk beyanı) · Yıldız: **16** · Açık issue: **3** · Son sürüm: **v1.2.3 (16 Ekim 2026)**, toplam 16 release
 - Değerlendirme: **aktif** — altı haftada üç sürüm ve bir topluluk PR'ı birleştirilmiş; yine de üç açık bug var, bakım tek kişiye yakın.
 

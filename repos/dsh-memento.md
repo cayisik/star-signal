@@ -30,6 +30,7 @@ DeepSeek Harness oturumları arasında hatırlanması gereken olguları tutan bi
 - Tek geliştirici (163 commit) ve aynı anda `0.1.2`–`0.2.2` arası çok sayıda sürüm aralığını destekleme çabası ciddi bakım yükü. Snapshot donmuş olduğu için oturum içinde eklenen hafıza o oturumda prompt'a yansımıyor.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **147** · Fork: **4** · Açık issue/PR: **4** · Son push: 2026-12-01 · Son sürüm: **v0.5.34** (2026-11-23)
 - Son commit: **5 Kasım 2026** · Yıldız: **142** · Açık issue: **0** · Son sürüm: **v0.5.30 (5 Kasım 2026)**, toplam 36
 - Değerlendirme: **aktif** — neredeyse günlük sürüm, sıfır açık issue ve 187 test; ancak sürüm numarası hâlâ 0.x ve destek matrisi geniş.
 

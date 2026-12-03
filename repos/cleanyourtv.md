@@ -56,3 +56,4 @@ Android TV ve Google TV'nin açık ADB köprüsünü kullanarak markanın reklam
 ## Karar özeti
 - ✅ **Kullan:** Android/Google TV sahibiysen, reklam ve telemetriden rahatsızsan, ADB'yi açıp kapatma disiplinin varsa ve olası bir fabrika sıfırlamasını göze alıyorsan; özellikle TV modelin `examples/` içinde hazırsa.
 - ❌ **Kullanma:** Cihaz tek ve kritikse, garanti/veri kaybı riskini taşımak istemiyorsan; bilgisayarın veya AI aboneliğin yoksa (TidyTV'ye bak); Samsung/LG/Roku/Vizio/Fire TV ise; uygulama içi reklamların kalkmasını bekliyorsan; sadece "Apple TV gibi görünsün" istiyorsan (Projectivy yeter).
+- ↻ **2026-12-03 kontrolü:** repo artık 47 günlük (17 Ekim açılış), sürüm **v3.6.0** (20 Kasım), **62.691** yıldız, 185 açık issue/PR. «19 günlük» ifadesi bayat; «olgun muamelesi yapılmamalı» değerlendirmesi duruyor.

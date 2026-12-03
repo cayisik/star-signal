@@ -55,3 +55,4 @@ DeepSeek'in kendi API'si için yayımladığı resmî web sohbet istemcisi. Uygu
 ## Karar özeti
 - ✅ **Kullan:** DeepSeek API'siyle sohbet arayüzü yazacaksan referans olarak, protokolü ve ürün detaylarını öğrenmek için, iç ekipte hızlı bir statik demo gerekiyorsa. MIT olduğu için fork + uyarlama serbest; anahtarı proxy'ye almayı baştan planla.
 - ❌ **Kullanma:** Müşteriye/üretime açık bir ürün olarak (anahtar istemcide, test yok, tek kişilik bakım); sağlayıcıdan bağımsız bir istemci arıyorsan; çok kullanıcılı/yetkilendirmeli kurumsal kullanım için; SLA, güvenlik denetimi veya erişilebilirlik beyanı bekliyorsan.
+- ↻ **2026-12-03 kontrolü:** ölçek değişti: 89 → **5.624** yıldız, v0.1.1 → **v0.1.4** (24 Kasım), 1 açık issue/PR. «Sürümsüz» ifadesi artık geçersiz; «tek kişilik, üretime hazır değil» değerlendirmesi duruyor. Yıldız sıçraması kod olgunluğu kanıtı değil.

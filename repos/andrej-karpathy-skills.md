@@ -50,3 +50,4 @@ Tek bir `CLAUDE.md` dosyası. Andrej Karpathy'nin LLM'lerin kod yazarken yaptı�
 ## Karar özeti
 - ✅ **Kullan:** Kendi ajan davranış dosyanı yazarken ilham almak ve iyi teşhis edilmiş ilkeleri uyarlamak için; lisansı ticari kullanıma engel olmayacak şekilde ele alacaksan.
 - ❌ **Kullanma:** Hazır, bakımlı ve lisansı net bir çözüm bekliyorsan; tek dosyanın kod kalitesini düzelteceğine inanıyorsan; 6 aydır güncellenmemiş bir metni güncel model davranışı için otorite sayacaksan.
+- ↻ **2026-12-03 kontrolü:** 20 Nisan'dan beri güncelleme yok (~7,5 ay), yıldız 228.112 → **238.163**. «Durgun, statik içerik» değerlendirmesi geçerli.

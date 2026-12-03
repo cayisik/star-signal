@@ -28,6 +28,7 @@ Günlük olarak yeni AI model, ürün, araç ve repo adlarını X, Hugging Face,
 - Akışta harici içeriklerin modele gönderilmesi söz konusu; hangi verinin hangi sağlayıcıya gittiğini ve anahtar izinlerini gözden geçirmek gerekir
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **2.259** · Fork: **665** · Açık issue/PR: **4** · Son push: 2026-11-26 · Son sürüm: **v0.8.0** (2026-11-26)
 - Son commit: **27 Ekim 2026** · Yıldız: **1.833** · Açık issue: **2** · Son sürüm: **v0.5.2 (26 Ekim 2026)**
 - Değerlendirme: **Aktif, erken aşama** — repo Ekim 2026’da açılmış ve hızlı geliştirilmiş. Yüksek ilgi var; ancak proje genç, ölçüm iddiaları ve dış servis bağımlılıkları dikkat gerektiriyor.
 

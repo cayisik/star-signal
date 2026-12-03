@@ -30,6 +30,7 @@ AI ajanları görüntüyü ve kodu üretebiliyor ama ürettikleri sesi "duyamıy
 - **GUI yok:** Çıktı terminal/JSON; tasarım ekibi için görsel bir dinleme arayüzü yok (gallery statik sayfa).
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **6.351** · Fork: **468** · Açık issue/PR: **3** · Son push: 2026-11-22 · Son sürüm: **v1.0.0** (2026-11-20)
 - Son commit: **22 Ekim 2026** · Yıldız: **3.921** · Fork: 248 · Açık issue: **4** · Açık PR: **10** · Birleşmiş PR: 3
 - Son sürüm: **v0.4.0 (22 Ekim 2026)**, toplam 3 · 40 commit · 1 katkıcı · 5.751 indirme
 - Değerlendirme: **durgunlaşmış / erken** — ilk sürümden bu yana hızlı çıkmış, sonra durmuş; PR kuyruğu birikmiş.

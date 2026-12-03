@@ -37,6 +37,7 @@
 - Mevzuat/vergi: kripto bot kullanımı ve kazanç beyanı ülkeye göre değişir.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **57.513** · Fork: **11.853** · Açık issue/PR: **28** · Son push: 2026-12-03 · Son sürüm: **2026.11** (2026-11-30)
 - Son commit: **1 Kasım 2026** (`fc2fd6c`) · Yıldız: **56.295** · Fork: 11.643 · Açık issue: **30** (çoğu özellik talebi) · Son sürüm: **2026.10 (30 Ekim 2026)**
 - Oluşturulma: 17 Mayıs 2017 · 487 `.py`, 205 test dosyası · Varsayılan dal: `develop`
 - Değerlendirme: **aktif ve olgun** — aylık sürüm disiplini, güçlü test/CI, bakımlı dokümantasyon

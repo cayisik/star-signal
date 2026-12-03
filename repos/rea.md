@@ -30,6 +30,7 @@ Yerel bir MCP sunucusu ve CLI. Kodlama agent'ını (Claude Code, Codex, Cursor, 
 - Riskler: analiz edilen binary'den prompt injection mümkün (tuzak binary AI'ya talimat verebilir); çok genç ve aşırı hızlı star artışı şüphe çekiyor; öğrenme eğrisi dik (RE + MCP + JSON kontratı)
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **487.799** · Fork: **118.040** · Açık issue/PR: **1.192** · Son push: 2026-12-03 · Son sürüm: **rea-agents-7.0.0** (2026-11-30)
 - Son commit: 15 Eki 2026 (bugün) · Yıldız: ~252,8k · Fork: ~63,5k · Açık issue: 567 · Açık PR: 336
 - Son sürüm: rea-agents 6.4.0 (npm, 11 Eki 2026) · 3.264 commit · Nisan 2026'da kuruldu, 6 ayda 250k+ yıldız
 - Değerlendirme: **hiper aktif** (bir günde 25k+ yıldız aldığı dönem oldu; yüksek issue/PR sayısı hızın ve gençliğin işareti; kırıcı değişim riski yüksek)

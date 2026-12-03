@@ -55,3 +55,4 @@ Agent skill'i (Claude Code, Antigravity, OpenCode, Codex, MiniMax Code): tek sat
 ## Karar özeti
 - ✅ **Kullan:** Claude Code (veya Antigravity/OpenCode/Codex/MiniMax Code) kullanıyor, düzenli sistem anlatıyor ve "bir tane çarpıcı figür" istiyorsan; baskı/PDF veya tutarlı görsel dil önemliyse; süre ve token maliyetini göze alabiliyorsan; figürü kendi reponda tutacaksan.
 - ❌ **Kullanma:** Hızlı ve ucuz çıktı gerekiyorsa; grafik/veri görselleştirmesi ya da insan/harita çizimi bekliyorsan; zayıf/yerel model kullanıyorsan; 3D'yi bugün üretime koyacaksan; bakım garantisi ve düzenli sürüm arıyorsan (18 gündür commit yok, 56 PR birikmiş).
+- ↻ **2026-12-03 kontrolü:** durgunluk derinleşti: 18 Ekim'den beri commit yok (46 gün), sürüm hâlâ v1.1.0; yıldız 24.998 → **30.259**, 72 açık issue/PR. Değerlendirme geçerli.

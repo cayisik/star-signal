@@ -54,3 +54,4 @@ Ekranın üstünde, her zaman üstte duran küçük bir "çentik" (notch) açıy
 ## Karar özeti
 - ✅ **Kullan:** Windows 10/11 x64'te, aynı anda birden çok DSH oturumu çalıştırıyorsan ve "hangi oturum beni bekliyor" sorusunu pencere değiştirmeden yanıtlamak istiyorsan.
 - ❌ **Kullanma:** macOS veya Linux kullanıyorsan (destek yok); kurumsal ortamda imzasız ikili çalıştırmak yasaksa; DSH iç arayüzlerine bağlı bir eklentinin sürüm garantisi olmadan kurulmasını istemiyorsan; ya da tek oturumla çalışıyorsan.
+- ↻ **2026-12-03 kontrolü:** 10 Kasım'dan beri commit yok (23 gün), yıldız **19**, fork 0. «Aktif» ifadesi zayıfladı; «kişisel araç olarak sağlam, üretim altyapısı değil» değerlendirmesi duruyor.

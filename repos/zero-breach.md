@@ -44,3 +44,4 @@ Zero Breach, AdFection/Candiru casus yazılım kampanyasıyla ilişkili yayımla
 ## Karar özeti
 - ✅ **Kullan:** Belirli kampanyaya ait yerel izler için ek, sınırlı bir triyaj kontrolü olarak; indirme doğrulaması ve uzman değerlendirmesiyle birlikte.
 - ❌ **Kullanma:** Cihazın güvenli olduğunu kanıtlamak, tüm casus yazılımları bulmak veya adli incelemeyi tek başına yapmak için.
+- ↻ **2026-12-03 kontrolü:** «Aktif» yerine «tek seferlik yayın» demek daha doğru: 20 Ekim'den beri push yok (44 gün), yıldız 537 → **1.327**. Karar (ek, sınırlı triyaj) değişmedi.

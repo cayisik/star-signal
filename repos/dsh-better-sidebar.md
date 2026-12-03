@@ -29,6 +29,7 @@ DSH'nin sağ kenar çubuğunu dosya ağacı, düzenlenebilir editör, git paneli
 - **Bilinçli eksikler:** git push/pull/fetch yok, ağaç yalnızca açılmış dizinleri izliyor, Markdown önizlemesi kaydedilmiş dosyayı gösteriyor, 768px altında alt panel yok, tablo/PDF/Office önizlemesi host sürümüne bağlı.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **5.412** · Fork: **545** · Açık issue/PR: **246** · Son push: 2026-11-29 · Son sürüm: **v0.33.0** (2026-11-24)
 - Son commit: **5 Kasım 2026** · Yıldız: **4.909** · Açık issue: **155** · Son sürüm: **v0.30.1**
 - Değerlendirme: **aktif** — 7 Ağustos'ta açılan depo üç ayda 42 sürüm çıkarmış; ancak issue/PR kuyruğu büyüyor ve sürüm uyumu şikâyetleri birikiyor.
 

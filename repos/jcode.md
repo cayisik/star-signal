@@ -30,6 +30,7 @@ Terminalde çalışan bir AI kodlama agent'ı (harness): TUI arayüzü, oturum y
 - Tek kişilik proje (bus factor 1) + isteğe bağlı ücretli planlar ($10–1000/ay); performans avantajı 1–3 oturumda hissedilmez, LLM yanıt süresi baskın kalır
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **22.266** · Fork: **2.624** · Açık issue/PR: **1.120** · Son push: 2026-12-03 · Son sürüm: **v1.4.0** (2026-12-02)
 - Son commit: 15 Eki 2026 (bugün) · Yıldız: ~20,8k · Fork: ~2,4k · Açık issue: 558 · Açık PR: 137
 - Son sürüm: v0.98.x (Eki 2026; Mayıs 2026'da v0.12.0 ile başladı) · 10.286 commit · YC S26
 - Değerlendirme: **hiper aktif** (günlük commit, hızlı sürüm temposu; ama genç ve v0.x — kırıcı değişim ve olgunluk riski yüksek)

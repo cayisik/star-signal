@@ -30,6 +30,7 @@ Claude Code'un `outputStyles` özelliğinin DSH karşılığı. Stiller `styles/
 - `/transcript --save` workspace'e dosya yazıyor; onay servisi yoksa yazmıyor (fail-closed) ama onay varsa yazma yetkisi gerçek.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **17** · Fork: **2** · Açık issue/PR: **0** · Son push: 2026-12-01 · Son sürüm: **v0.8.5** (2026-11-22)
 - Son commit: **5 Kasım 2026** · Yıldız: **13** · Açık issue: **0** · Son sürüm: **v0.8.3 (5 Kasım 2026)**, toplam 31
 - Değerlendirme: **aktif** — düzenli sürüm ritmi, temiz issue tablosu ve CI; ancak kullanıcı tabanı çok küçük, bu yüzden "olgun" demek için erken.
 

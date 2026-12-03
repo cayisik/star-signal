@@ -31,6 +31,7 @@ Hızlı HTTP istekleri, gizlenen (stealth) tarayıcılar, güçlü seçiciler ve
 - **Öğrenme eğrisi:** Spider + oturum + proxy + seçici katmanlarını birlikte öğrenmek, `requests` + basit seçici alışkanlığından belirgin sıçrama.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **107.768** · Fork: **11.350** · Açık issue/PR: **21** · Son push: 2026-12-03 · Son sürüm: **v0.5.2** (2026-11-29)
 - Son commit: **17 Kasım 2026** (`docs: remove a sponsor`) · Yıldız: **103.834** · Açık issue: **4** · Son sürüm: **v0.5.1 (4 Kasım 2026)**, 55 sürüm
 - Kuruluş: 13 Ekim 2024 · ~16 MB · 53 katkıcı · BSD-3-Clause · PyPI + Docker (pyd4vinci/scrapling)
 - Değerlendirme: **çok aktif** — 2 yıllık geçmiş, düzenli sürüm, düşük açık issue; risk kütüphanede değil, kazıma hedeflerinin kendisinde

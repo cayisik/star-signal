@@ -28,6 +28,7 @@ HatchZip; ZIP, 7z, RAR, tar ve bölünmüş arşivleri Windows, macOS ve Linux�
 - v0.1.5 güvenlik düzeltmeleri getiriyor; eski sürümlerde arşiv yanındaki hazırlanmış durum dosyaları üzerinden dosya silme/değiştirme ve dışarıya link oluşturma riskleri bildirilmiş
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **3.333** · Fork: **118** · Açık issue/PR: **13** · Son push: 2026-12-03 · Son sürüm: **v0.1.12** (2026-11-29)
 - Son commit: **25 Ekim 2026** · Yıldız: **2.071** · Açık issue: **3** · Son sürüm: **v0.1.5 (25 Ekim 2026)**
 - Değerlendirme: **Aktif, erken aşama.** Hızlı güncelleniyor; son sürüm yüksek önem dereceli güvenlik duyurularını ele alıyor. Yalnızca v0.1.5 veya daha yenisini kullan.
 

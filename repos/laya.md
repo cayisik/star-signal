@@ -30,6 +30,7 @@ Laya bir dil modeli gibi metin yazmıyor; verdiğin metni (talep, e-posta, ilan,
 - **Dikkat/olgunluk sinyalleri karışık:** 35 bin yıldıza karşı 122 izleyici (%0,35) ve Hacker News'te neredeyse sıfır tartışma; 50 açık issue arasında haftalardır kapanmayan doğruluk hataları var. "100+ dil" yalnızca 51 dilde ölçülmüş; atıf yapılan makale hakemli dergide değil, preprint.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **36.151** · Fork: **3.233** · Açık issue/PR: **119** · Son push: 2026-12-02 · Son sürüm: **v0.5.12** (2026-12-02)
 - Son commit: **9 Kasım 2026** (bugün) · Yıldız: **35.265** · Açık issue: **50** (+51 açık PR) · Son sürüm: **v0.4.30** (8 Kasım 2026)
 - 18 Eylül 2026'da açıldı: 52 günde 2.910 commit, 175 katkıcı, 3.160 fork, 1.011 birleşmiş PR, 169 kapanmış issue, ayda ~272 bin PyPI indirmesi, 13 CI iş akışı.
 - Değerlendirme: **çok aktif** — ama tempo ve katkı dağılımı (ilk 3 katkıcı commit'lerin ~%66'sı) "istikrarlı ve tek başına yeterli" demek için erken; üretimde sürüm pinle.

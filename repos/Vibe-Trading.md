@@ -35,6 +35,7 @@ HKU Data Intelligence Lab'ın (HKUDS) geliştirdiği, finans sorularını çalı
 - Backtest ≠ canlı performans; araç yatırım tavsiyesi vermiyor, karar sende.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **39.548** · Fork: **6.430** · Açık issue/PR: **72** · Son push: 2026-12-03 · Son sürüm: **v0.1.20** (2026-12-02)
 - Son commit: **1 Kasım 2026** (`61d20c9`) · Yıldız: **37.397** · Fork: 6.048 · Açık issue: **22** · Katkıcı: **100** (üst sınır)
 - Son sürüm: **v0.1.18 (21 Ekim 2026)** · Oluşturulma: 1 Nisan 2026 · ~2.288 Python dosyası, ~20 MB
 - Değerlendirme: **çok aktif** — günlük commit, haftalık sürüm, ciddi CI; olgunluk ise erken (0.1.x)

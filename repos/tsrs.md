@@ -31,6 +31,7 @@ TypeScript 7'nin (Go ile yazılmış `tsgo`) **fonksiyon fonksiyon Rust portu**;
 - **Ölçüm bağımsızlığı:** performans grafiği projenin kendi benchmark'ı; kendi kod tabanınızda ölçmeden karar vermeyin.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **3.561** · Fork: **89** · Açık issue/PR: **87** · Son push: 2026-12-03 · Son sürüm: **v7.1.0-beta.tsrs9** (2026-12-03)
 - Son commit: **5 Kasım 2026** · Yıldız: **2.786** · Fork: 59 · Açık issue: **16** · Açık PR: 22 · Birleşmiş PR: **586**
 - Son sürüm: **v0.22.0 (5 Kasım 2026)**, toplam 8 · 2.070 commit · 13 katkıcı · ~42,7 MB repo
 - Değerlendirme: **çok aktif ve ciddi** — haftalık sürüm, gerçek uyum kapıları; ancak 0.x ve beta TypeScript hedefiyle üretimde temkinli olunmalı.

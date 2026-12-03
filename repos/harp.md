@@ -27,6 +27,7 @@ Harp, açık kaynak Warp terminalinin gayriresmî bir fork’udur. Sekme çubuğ
 - İndirilen uygulamanın davranışına güvenmeden önce kaynak, imza ve ağ özellikleri değerlendirilmelidir; Harp’ın kendi sunucusu olmaması, upstream Warp hizmetlerinin kullanılmadığı anlamına gelmiyor
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **726** · Fork: **45** · Açık issue/PR: **9** · Son push: 2026-11-10 · Son sürüm: **v0.1.8** (2026-10-29)
 - Son commit: 21 Ekim 2026 · Yıldız: 589 · Açık issue: 8 · Son sürüm: v0.1.3 (21 Ekim 2026)
 - Değerlendirme: **Aktif, fakat erken aşamada** — yeni oluşturulmuş repo ve hızlı değişim işaretleri var; kararlılık ve uzun dönemli destek henüz kanıtlanmış değil. Veriler 23 Ekim 2026’da GitHub API’den alındı.
 

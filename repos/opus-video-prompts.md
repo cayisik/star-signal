@@ -52,3 +52,4 @@ Opus 5.5'in video dosyası üretmediğini, bunun yerine HTML Canvas, p5.js, Thre
 ## Karar özeti
 - ✅ **Kullan:** Claude Code + Opus 5.5 varsa, motion graphics / explainer / lirik video gibi kodla üretilebilir işler yapıyorsan ve hazır bir başlangıç prompt'u ile teknik yol haritası arıyorsan.
 - ❌ **Kullanma:** Gerçekçi çekim gerekiyorsa, kod ortamı kuramıyorsan, ticari kullanım için net lisans gerekiyorsa veya düzenli güncellenen, videoları içinde barındıran bir kütüphane bekliyorsan.
+- ↻ **2026-12-03 kontrolü:** 27 Eylül'den beri güncelleme yok (67 gün), release yok; yıldız 610 → **1.320**. «Donmuş anlık görüntü» değerlendirmesi geçerli.

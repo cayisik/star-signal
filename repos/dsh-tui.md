@@ -35,6 +35,7 @@ DeepSeek Harness (DSH) oturumlarını tarayıcı yerine terminalde çalıştıra
 - **Tek kişi ağırlıklı:** En büyük katkıcı 960 commit ile kurucu; hızlı sürüm temposu ve terminal uyumluluk matrisi (tmux, ConPTY, sixel, extended keys) bakım yükünü artırıyor.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **8.631** · Fork: **403** · Açık issue/PR: **167** · Son push: 2026-12-03 · Son sürüm: **v0.20.2** (2026-11-19)
 - Son commit: **17 Kasım 2026** (`2d6c9a1`) · Yıldız: **7.846** · Açık issue: **52** (PR dahil 158) · Son sürüm: **v0.20.1** (14 Kasım 2026, 40 sürüm)
 - Değerlendirme: **çok aktif** — 74 katkıcı, günlük commit, 2–3 günde bir sürüm; risk topluluk değil sürüm hattı: DSH rc temposuna yetişme ve issue/PR birikimi.
 

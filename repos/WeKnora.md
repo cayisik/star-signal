@@ -30,6 +30,7 @@ WeChat ekibinden çıkan, açık kaynaklı bir LLM bilgi platformu. Yüklediğin
 - **Güvenlik sizin sorumluluğunuz:** Kayıt varsayılan açık, README üretimde iç ağda çalıştırmanızı öneriyor; öğrenme eğrisi dik
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **38.738** · Fork: **5.490** · Açık issue/PR: **1.380** · Son push: 2026-12-02 · Son sürüm: **v0.9.1** (2026-11-24)
 - Son commit: **2026-10-15 (bugün)** · Yıldız: **34.1k** · Açık issue: **376** (+288 açık PR) · Son sürüm: **v0.8.3 (14 Eki 2026)**
 - Değerlendirme: **aktif** — neredeyse her gün commit, ~3 haftada bir sürüm
 

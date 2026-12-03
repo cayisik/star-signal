@@ -28,6 +28,7 @@ Reason Network, ekip arkadaşlarının bilgisayarlarındaki coding agent oturuml
 - Proje ve sürüm çok yeni; güvenilirlik, ölçek ve bakım geçmişi henüz sınırlı
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **1.862** · Fork: **166** · Açık issue/PR: **69** · Son push: 2026-12-02 · Son sürüm: **v0.12.17** (2026-10-30)
 - Son commit: 23 Ekim 2026 · Yıldız: 1.116 · Açık issue: 4 · Son sürüm: v0.12.11 (23 Ekim 2026)
 - Değerlendirme: **Aktif, erken aşamada** — son commit ve sürüm aynı gün; sık sürüm yayımlanıyor. Yine de uzun dönemli işletim ve güvenlik geçmişi kısa. Veriler 23 Ekim 2026 tarihli GitHub API görünümünden alınmıştır.
 

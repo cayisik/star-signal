@@ -31,6 +31,7 @@ TradingAgents, gerçek bir trading firmasının iş bölümünü taklit eden ço
 - **Üretim için değil:** emir göndermez, risk limiti uygulamaz; çıktı yatırım tavsiyesi değil, karar destek malzemesidir.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **124.508** · Fork: **23.809** · Açık issue/PR: **164** · Son push: 2026-12-01 · Son sürüm: **v1.0.1** (2026-11-25)
 - Son commit: 2026-10-27 (`c454491`) · Yıldız: 119.622 · Fork: 22.878 · Açık issue: 33 (PR hariç) · Son sürüm: v0.7.1 (2026-10-27) · Katkıcı: 23 · Toplam sürüm: 21
 - Değerlendirme: **aktif** — düzenli sürüm, hızlı issue yanıtı, ciddi hata düzeltme pratiği
 

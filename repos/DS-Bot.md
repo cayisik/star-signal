@@ -34,6 +34,7 @@ DeepSeek Harness (DSH) için yazılmış bir eklenti: DSH'yi "bot ekibine" çevi
 - **Grup koordinasyonu kırılgan olabilir:** botlar "Got it" ping-pong'una girerse 6 turda duruyor; Office render/oluşturma DSH Web'de kısıtlı.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **9.714** · Fork: **976** · Açık issue/PR: **391** · Son push: 2026-12-03 · Son sürüm: **v0.4.6** (2026-12-03)
 - Son commit: **5 Kasım 2026** · Yıldız: **5.629** · Fork: 519 · İzleyici: 11 · Açık issue: **133** (174 sayısı PR'lar dahil) · Açık PR: **41** · Birleşmiş PR: **362**
 - Son sürüm: **v0.2.7 (3 Kasım 2026)**, toplam 16 · npm'de 17 sürüm · 1.576 commit · 6 katkıcı · ~18 MB repo · 46.219 indirme
 - İlk sürüm: 10 Ekim 2026 · Değerlendirme: **çok aktif ama erken (0.2 preview)** — haftalık sürüm ve yüksek indirme var; DSH'ye bağımlılık ve tek bakımcı ana risk.

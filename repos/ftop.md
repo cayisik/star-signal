@@ -30,6 +30,7 @@ Apple Silicon Mac'ler için native bir sistem monitörü: masaüstünde istediğ
 - Arayüz yalnızca İngilizce + Çince; otomatik güncelleme varsayılan açık (kapatılabilir)
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **456** · Fork: **29** · Açık issue/PR: **0** · Son push: 2026-11-14 · Son sürüm: **v0.2.11** (2026-11-11)
 - Son commit: 14 Eki 2026 (dün) · Yıldız: ~276 · Fork: ~14 · Açık issue: 0 · Açık PR: 0
 - Son sürüm: v0.2.6 (14 Eki 2026; imzalı + notarize) · 42 commit · 6 Eki 2026'da oluşturuldu (≈9 günlük, 9 günde 8 release)
 - Değerlendirme: **çok aktif ama çok genç** (hızlı iterasyon + net dokümantasyon; tek geliştirici ve kapalı geliştirme modeli riski)

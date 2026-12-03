@@ -28,6 +28,7 @@ DSH'ye mesajlaşma köprüsü kurar: QR kod, App Manifest veya hazır bot bilgil
 - **Ayak izi büyük.** Depo ~240 MB; `lib/index.js` tek başına 10 MB'lık gömülü paket (Baileys, Lark SDK, protobufjs dahil). Grup geçmişi varsayılan **açık** ve 14 gün diskte; görseller çalışma alanına kaydediliyor; çift yönlü senkron Web mesajlarını DM'e taşıyor.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **3.964** · Fork: **429** · Açık issue/PR: **179** · Son push: 2026-12-02 · Son sürüm: **v5.11.0** (2026-12-02)
 - Son commit: **3 Kasım 2026** · Yıldız: **3.250** · Açık issue: **80** · Son sürüm: **v5.10.0**
 - Değerlendirme: **aktif** — 116 sürüm ve iki platformlu CI var; ancak tempo çok yüksek ve erişim varsayılanları tartışmalı.
 

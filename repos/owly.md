@@ -30,6 +30,7 @@ AirDrop, Apple cihazlarının AWDL adlı Wi-Fi bağlantısı üzerinden konuştu
 - **Güvenlik yüzeyi:** AWDL/AirDrop protokol uygulaması; güvenilmeyen ağlarda ve kurumsal makinelerde dikkatli kullanılmalı.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **3.454** · Fork: **289** · Açık issue/PR: **32** · Son push: 2026-12-02 · Son sürüm: **v0.5.0** (2026-12-02)
 - Son commit: **3 Kasım 2026** · Yıldız: **3.283** · Fork: 255 · Açık issue: **9** · Açık PR: 9 · Birleşmiş PR: 43
 - Son sürüm: **v0.4.2 (31 Ekim 2026)**, toplam 7 · 114 commit · 23 katkıcı · 876 indirme
 - Değerlendirme: **aktif ve niş** — bakım iyi, topluluk katkısı var; ama donanım uyumluluğu ürünün kaderini belirliyor.

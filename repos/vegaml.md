@@ -31,6 +31,7 @@ Vega'ya bir metin (durum) ve cevabın tipi önceden sabitlenmiş bir soru verirs
 - Ağırlıklar ayrı bir Hugging Face deposundan gelir; kod Apache-2.0 ama checkpoint kullanım şartlarını ayrıca kontrol etmek gerekir
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **324** · Fork: **41** · Açık issue/PR: **10** · Son push: 2026-12-02 · Son sürüm: **v0.20.8** (2026-12-02)
 - Son commit: 2026-10-14 · Yıldız: 211 · Açık issue: 0 (1 açık PR var) · Son sürüm: v0.9.0 (2026-10-14)
 - 26 fork · 6 katkıcı · 60 commit · repo ~2.7 MB (ağırlıklar repoda değil) · PyPI'da 15 sürüm
 - Değerlendirme: **aktif** — günlük commit ve sürüm var; ancak "yeni repo + tek kişi ağırlıklı" riskiyle birlikte

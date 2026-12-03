@@ -49,3 +49,4 @@
 ## Karar özeti
 - ✅ **Kullan:** Hızlı ilham, hazır prompt, kod tabanlı animasyon öğrenme ve kendi ajanın için ham veri seti arıyorsan.
 - ❌ **Kullanma:** Üretim kalitesi doğrulanmış, lisansı net, uzun vadeli ve bağımsız bir arşiv gerekiyorsa; tek bakımlı ve ticari huniye bağlı bir liste bunu karşılamaz.
+- ↻ **2026-12-03 kontrolü:** «aktif» etiketi yanıltıcı: 13 Ekim'den beri push yok (51 gün), release yok. Yıldız 8.143 → **17.052** — liste büyüyor ama içerik güncellenmiyor. Karar aynı; arşivi «yaşayan» değil «donmuş» say.

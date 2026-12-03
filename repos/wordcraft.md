@@ -36,6 +36,7 @@ Ribbon arayüzü, stiller, tablolar, izleme değişiklikleri, kaynakça ve adres
 - **Ekosistem pazarlaması:** ArtCraft serisinin parçası; HN'de "astroturfing" ve ileride ücretlendirme endişeleri dile getirildi.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **18.905** · Fork: **5.244** · Açık issue/PR: **3.886** · Son push: 2026-12-03 · Son sürüm: **v0.19.1** (2026-11-25)
 - Son commit: **5 Kasım 2026** · Yıldız: **17.325** · Fork: 4.777 · Açık issue: **1.372** (2.629 sayısı PR'lar dahil) · Açık PR: **1.257**
 - Son sürüm: **v0.15.2 (5 Kasım 2026)**, toplam 16 · 2.802 commit · 249 katkıcı · 1.048 dosya · 15 crate · ~44,9 MB repo · ~17,5 MB Rust kaynağı
 - İlk commit: 6 Ekim 2026 · Değerlendirme: **çok aktif / yüksek hızlı alpha** — sürümler haftalık, CI ve imzalı paketler var; ancak topluluk ölçeği (issue+PR kuyruğu) projenin olgunluğunun önünde.

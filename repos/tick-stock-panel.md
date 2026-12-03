@@ -33,6 +33,7 @@
 - **Güvenlik yüzeyi:** self-hosted servis + tarayıcı arayüzü + API anahtarları; erişim kontrolü ve ağ izolasyonu kullanıcıya kalıyor.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **8.618** · Fork: **2.117** · Açık issue/PR: **94** · Son push: 2026-12-03 · Son sürüm: **v0.4.3** (2026-11-27)
 - Son commit: **1 Kasım 2026** (`7a7252a`) · Yıldız: **6.818** · Fork: 1.635 · Açık issue: **41** · Son sürüm: **v0.3.26 (1 Kasım 2026)**
 - Oluşturulma: 18 Haziran 2026 · 740 `.py` · 25 sürüm · CI (backend+frontend+Docker)
 - Değerlendirme: **aktif** — neredeyse günlük sürüm, CI var; tek kişilik ekip, 0.x API

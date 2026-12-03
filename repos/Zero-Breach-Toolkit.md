@@ -33,6 +33,7 @@ Paralı casus yazılımların (Pegasus, Predator, Graphite, Candiru/DevilsTongue
 - **Yanlış güven hissi:** engelleme listeleri (`dist/`) tespit değildir; genel antivirüs/EDR yerine geçmez. Hedefli bir saldırı şüphesinde önce uzman yardımı (Access Now/Amnesty) alınmalı.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **5.414** · Fork: **563** · Açık issue/PR: **5** · Son push: 2026-11-26 · Son sürüm: **v3.0.2** (2026-11-14)
 - Son commit: **3 Kasım 2026** · Yıldız: **4.439** · Fork: 471 · Açık issue: **7** · Açık PR: 0 (birleşmiş: 2) · 69 commit · 3 katkıcı
 - Son kararlı sürüm: **v2.0.4 (1 Kasım 2026)**; toplam 22 sürüm · 9.338 indirme · ~12 MB repo · 147 test dosyası
 - İlk commit/sürüm: 25 Ekim / 27 Ekim 2026 · Değerlendirme: **aktif ama çok genç** — hızlı düzeltmeler ve şeffaf changelog iyi; tek bakımcı ve 10 günlük geçmiş üretim güvencesi vermiyor.
