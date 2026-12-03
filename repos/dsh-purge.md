@@ -2,6 +2,8 @@
 
 **Repo:** https://github.com/YuJunZhiXue/dsh-purge · **Dil:** JavaScript · **Lisans:** Apache-2.0 (ek "atıf zorunluluğu" şartıyla)
 
+> ⚠️ 2026-12-03: repo GitHub API'de **404** — silinmiş ya da özelleştirilmiş (erişim kapanmış). Aşağıdaki analiz 2026-11-02 anlık görüntüsüdür; upstream sayfası doğrulanamıyor.
+
 > ⚠️ **Bu bir jailbreak aracıdır.** Amacı, modelin kendi güvenlik/kullanım kısıtlamalarını prompt manipülasyonuyla aşmak. Bu analiz aracı **tanıtmak veya önermek için değil**, risklerini netleştirmek için yazıldı. Prompt içeriklerini yeniden üretmiyorum.
 
 ## Ne işe yarar?

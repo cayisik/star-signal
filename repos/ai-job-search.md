@@ -1,6 +1,8 @@
 # ai-job-search — Claude Code üzerinde çalışan, tüm iş arama sürecini yöneten AI başvuru framework'ü
 
-**Repo:** https://github.com/MadsLorentzen/ai-job-search · **Dil:** Python (portal CLI'ları TypeScript/Bun, CV'ler LaTeX) · **Lisans:** MIT
+**Repo:** https://github.com/ai-job-search-dev/ai-job-search · **Dil:** Python (portal CLI'ları TypeScript/Bun, CV'ler LaTeX) · **Lisans:** MIT
+
+> ↻ 2026-12-03: repo yeniden adlandırıldı — `MadsLorentzen/ai-job-search` → `ai-job-search-dev/ai-job-search`. Analiz 2026-11-02 tarihli; o gün 74.396 yıldız, son push 2026-11-30.
 
 ## Ne işe yarar?
 Claude Code'u tam kapsamlı bir iş başvuru asistanına dönüştüren şablon repo. Profilini bir kez dolduruyorsun; sistem ilanları tarayıp uyum puanlıyor (`/scrape`, `/rank`), seçtiğin ilana özel CV ve ön yazıyı LaTeX ile üretiyor (`/apply`), mülakat hazırlığı yapıyor (`/interview`) ve başvuru sonuçlarını takip ediyor (`/outcome`). Proje sahibi bunu kendi iş aramasında kullanmış: 69 başvuru, 20 ilk mülakat, 1 imzalı kontrat.

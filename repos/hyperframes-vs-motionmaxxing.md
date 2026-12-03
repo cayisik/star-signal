@@ -2,6 +2,8 @@
 
 Tarih: 2026-10-15
 
+> ↗ Karşılaştırma kaydı: bu dosya `heygen-com/hyperframes` sayfasını gösteriyor; arşivde ayrı bir `repos/hyperframes.md` kaydı da aynı URL'ye gider. İkisi bilinçli: biri framework analizi, bu dosya HyperFrames–motionmaxxing karşılaştırması.
+
 ## Tek cümlede
 - **HyperFrames (HeyGen):** HTML/CSS/JS'i deterministik MP4'e çeviren, şirket destekli, geniş ekosistemli açık kaynak render framework'ü — **altyapı katmanı**.
 - **motionmaxxing:** Aynı render tekniğini kullanan ama asıl değeri "tasarım kararı verilmiş gibi görünen film" üretmek olan, ölçülmüş motion kuralları + QA gate'leri içeren bağımsız bir agent skill'i — **zevk/denetim katmanı**.

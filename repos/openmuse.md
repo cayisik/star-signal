@@ -1,6 +1,8 @@
 # OpenMuse — kendi tarayıcısı, terminali ve dosyalarıyla çalışan, kendi sunucunda barındırabileceğin kişisel ajan
 
-**Repo:** https://github.com/CopilotKit/openmuse · **Dil:** TypeScript · **Lisans:** MIT (depo); CopilotKit Intelligence ayrı ve MIT dışı
+**Repo:** https://github.com/CopilotKit/openfuse · **Dil:** TypeScript · **Lisans:** MIT (depo); CopilotKit Intelligence ayrı ve MIT dışı
+
+> ↻ 2026-12-03: proje `openmuse` adından `openfuse` adına geçti (repo: `CopilotKit/openmuse` → `CopilotKit/openfuse`). Bu dosya arşivde `openmuse` slug'ıyla kalıyor. Analiz 2026-10-23 tarihli; bugün 6.647 yıldız.
 
 ## Ne işe yarar?
 

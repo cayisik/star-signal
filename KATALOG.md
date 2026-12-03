@@ -1,6 +1,6 @@
 # github-okuma kataloğu
 
-> Üretildi: 2026-12-01 15:34 · Kaynak: `repos/*.md` (148 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-03 12:15 · Kaynak: `repos/*.md` (148 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
@@ -125,7 +125,7 @@ _Beceriler, metod paketleri, orkestrasyon, terminal_
 
 - **Aegis** — Aegis bir çalışma zamanı güvenlik duvarı ya da kod tarayıcısı değil; kodlama ajanının çalışma biçimini disipline eden bir "metod paketi". Ajanın kod… · [repo](https://github.com/GanyuanRan/Aegis) · Python · MIT · ⭐ 1.417
 - **agent-skills** — agent-skills, kodlama ajanlarına bir özelliği fikir aşamasından canlıya almaya kadar adım adım yaptırmayı amaçlayan 25 becerilik bir koleksiyon.… · [repo](https://github.com/addyosmani/agent-skills) · JavaScript · MIT · ⭐ 111.076
-- **ai-job-search** — Claude Code'u tam kapsamlı bir iş başvuru asistanına dönüştüren şablon repo. Profilini bir kez dolduruyorsun; sistem ilanları tarayıp uyum puanlıyor… · [repo](https://github.com/MadsLorentzen/ai-job-search) · Python (portal CLI'ları TypeScript/Bun, CV'ler LaTeX) · MIT
+- **ai-job-search** — Claude Code'u tam kapsamlı bir iş başvuru asistanına dönüştüren şablon repo. Profilini bir kez dolduruyorsun; sistem ilanları tarayıp uyum puanlıyor… · [repo](https://github.com/ai-job-search-dev/ai-job-search) · Python (portal CLI'ları TypeScript/Bun, CV'ler LaTeX) · MIT
 - **andrej-karpathy-skills** — Tek bir CLAUDE.md dosyası. Andrej Karpathy'nin LLM'lerin kod yazarken yaptığı hatalara dair gözlemlerinden türetilmiş kuralları içeriyor: modellerin… · [repo](https://github.com/multica-ai/andrej-karpathy-skills) · — (Markdown) · yok · ⭐ 228.112
 - **app-store-connect-cli-skills** — Bu repo, Rorkai’nin asc komut satırı aracını kullanarak App Store Connect ve Apple Ads işlerini otomatikleştirmeye yönelik Agent Skills koleksiyonu.… · [repo](https://github.com/rorkai/app-store-connect-cli-skills) · Python (GitHub ana dili beyanı; içerik ağırlıkla Agent Skills yönergeleri/Markdown) · MIT · ⭐ 1.106
 - **Cindy** — Cindy, Electron masaüstü ve Expo/React Native mobil istemcilerinden oluşan; Claude Code ve Codex gibi ajan altyapılarını, modelleri ve araçları tek… · [repo](https://github.com/makecindy/cindy) · TypeScript · Apache-2.0 (istemci deposu; sunucu kodu bu repoda değil)
@@ -146,7 +146,7 @@ _Beceriler, metod paketleri, orkestrasyon, terminal_
 - **omux** — omux, birden çok Claude Code / Codex oturumunu tek pencerede toplayan, SwiftUI + SwiftTerm ile yazılmış yerel bir macOS uygulaması. Her proje bir… · [repo](https://github.com/onurozcan/omux) · Swift · MIT · ⭐ 191
 - **OpenBot** — OpenBot, her AI ajanına ayrı bir bilgisayar veriyor: kendi Chromium tarayıcısı, kendi giriş bilgileri (login'ler), kendi dosya alanı ve sadece senin… · [repo](https://github.com/CopilotKit/OpenBot) · TypeScript (ayrıca Rust, Python) · MIT
 - **OpenDots** — OpenDots, OpenAI'ın "Dots" ürününün açık kaynak muadili olarak CopilotKit tarafından yayınlanan bir uygulama iskeleti (template). Her biri kendi… · [repo](https://github.com/CopilotKit/OpenDots) · TypeScript · MIT
-- **OpenMuse** — OpenMuse, Meta Muse tarzı bir "kişisel ajan" uygulamasının açık kaynak iskeleti. Ajana kalıcı bir Chromium tarayıcısı, isteğe bağlı izole Linux… · [repo](https://github.com/CopilotKit/openmuse) · TypeScript · MIT (depo); CopilotKit Intelligence ayrı ve MIT dışı
+- **OpenMuse** — OpenMuse, Meta Muse tarzı bir "kişisel ajan" uygulamasının açık kaynak iskeleti. Ajana kalıcı bir Chromium tarayıcısı, isteğe bağlı izole Linux… · [repo](https://github.com/CopilotKit/openfuse) · TypeScript · MIT (depo); CopilotKit Intelligence ayrı ve MIT dışı
 - **ponytail** — Tek bir prompt'u (skills/ponytail/SKILL.md) yirmiye yakın ajana aynı şekilde yerleştiren bir beceri. Ajanın işi anlamasını engellemiyor; çözümü… · [repo](https://github.com/DietrichGebert/ponytail) · JavaScript (asıl ürün tek bir prompt) · MIT · ⭐ 192.639
 - **Reason Network** — Reason Network, ekip arkadaşlarının bilgisayarlarındaki coding agent oturumlarının görünmesini ve birbirine mesaj göndermesini sağlayan yerel daemon… · [repo](https://github.com/reason-machines/reason-network) · Rust · MIT veya Apache-2.0
 - **replica-skill** — Claude Code için yazılmış 11 parçalı bir "uygulama klonlama" hattı: /replica-recon hedef uygulamanın ekranlarını, akışlarını ve veri modelini… · [repo](https://github.com/Jakeschincariol/replica-skill) · Python (yardımcı araçlar) · MIT · ⭐ 7.667
@@ -185,7 +185,7 @@ _Kelime işlemci, PDF, diyagram_
 ## DSH eklentileri (33)
 _DeepSeek Harness arayüz ve işlev eklentileri_
 
-- **DS-Bot** — DeepSeek Harness (DSH) için yazılmış bir eklenti: DSH'yi "bot ekibine" çeviriyor. Kendi botlarını oluşturup onlarla tek pencerede çalışıyorsun; her… · [repo](https://github.com/Fei2411/DS-Bot) · JavaScript (Electron + Node.js) · Apache-2.0 · ⭐ 5.629
+- **DS-Bot** — DeepSeek Harness (DSH) için yazılmış bir eklenti: DSH'yi "bot ekibine" çeviriyor. Kendi botlarını oluşturup onlarla tek pencerede çalışıyorsun; her… · [repo](https://github.com/Fei-Craft/DS-Bot) · JavaScript (Electron + Node.js) · Apache-2.0 · ⭐ 5.629
 - **DSH Vision Toolkit** — DeepSeek Harness'ta yalnızca metin kabul eden modellere 10 görsel araç ve vision-skills becerisi ekliyor: görsel soru-cevap, uzun ekran görüntüsü… · [repo](https://github.com/Anionex/dsh-vision-toolkit) · TypeScript · MIT · ⭐ 926
 - **dsh-agent-conductor** — DSH ajanının kendine yeterli tek bir görevi Codex, Claude Code, TraeCode, OpenCode, Gemini, Cursor, Kimi, Qwen, Copilot, WorkBuddy ve Grok… · [repo](https://github.com/MJorgin/dsh-agent-conductor) · JavaScript · MIT · ⭐ 14
 - **dsh-agent-sticky-note** — Sunucudaki bir Markdown dosyasını (~/Desktop/DSH-便條紙.md) DeepSeek Harness Web GUI'nin Ayarlar bölümünde sekme olarak gösteriyor. Notu eklenti… · [repo](https://github.com/alanpaul1969/dsh-agent-sticky-note) · JavaScript · MIT

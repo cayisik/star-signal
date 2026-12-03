@@ -1,6 +1,8 @@
 # DS-Bot — DeepSeek Harness üzerinde kalıcı botlardan oluşan ekip: ana bot, bot-arası mesajlar ve grup sohbetleri
 
-**Repo:** https://github.com/Fei2411/DS-Bot · **Dil:** JavaScript (Electron + Node.js) · **Lisans:** Apache-2.0
+**Repo:** https://github.com/Fei-Craft/DS-Bot · **Dil:** JavaScript (Electron + Node.js) · **Lisans:** Apache-2.0
+
+> ↻ 2026-12-03: repo yeniden adlandırıldı — `Fei2411/DS-Bot` → `Fei-Craft/DS-Bot`. Analiz 2026-11-05 tarihli; o gün 9.708 yıldız, son push 2026-12-03.
 
 ## Ne işe yarar?
 DeepSeek Harness (DSH) için yazılmış bir eklenti: DSH'yi "bot ekibine" çeviriyor. Kendi botlarını oluşturup onlarla tek pencerede çalışıyorsun; her botun kalıcı hafızası, seçtiği model ve izin profili var. "Chief" adlı ana bot diğer botları ve grup sohbetlerini yönetiyor; grup sohbetinde bir admin varsayılan olarak yanıtlıyor, işi `@bot` ile devrediyor, botlar birbirine iş verip sonucu gruba yazıyor. Büyük işler için grup hedef belirleyip aşamalara bölüyor. İstersen masaüstü uygulaması (kendi DSH'siyle, ~212 MB), istersen DSH Web eklentisi ya da Docker imajı olarak çalışıyor — resmî DeepSeek ürünü değil, topluluk projesi.

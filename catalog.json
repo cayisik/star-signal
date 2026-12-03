@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01 15:34",
+  "generated": "2026-12-03 12:15",
   "source": "repos/*.md",
   "count": 148,
   "themes": {
@@ -171,7 +171,7 @@
       "slug": "ai-job-search",
       "name": "ai-job-search",
       "title": "ai-job-search — Claude Code üzerinde çalışan, tüm iş arama sürecini yöneten AI başvuru framework'ü",
-      "url": "https://github.com/MadsLorentzen/ai-job-search",
+      "url": "https://github.com/ai-job-search-dev/ai-job-search",
       "language": "Python (portal CLI'ları TypeScript/Bun, CV'ler LaTeX)",
       "license": "MIT",
       "summary": "Claude Code'u tam kapsamlı bir iş başvuru asistanına dönüştüren şablon repo. Profilini bir kez dolduruyorsun; sistem ilanları tarayıp uyum puanlıyor (/scrape, /rank), seçtiğin ilana özel CV ve ön yazıyı LaTeX ile üretiyor (/apply), mülakat hazırlığı yapıyor (/interview) ve başvuru sonuçlarını takip ediyor (/outcome). Proje sahibi bunu kendi iş aramasında kullanmış: 69 başvuru, 20 ilk mülakat, 1…",
@@ -765,7 +765,7 @@
       "slug": "DS-Bot",
       "name": "DS-Bot",
       "title": "DS-Bot — DeepSeek Harness üzerinde kalıcı botlardan oluşan ekip: ana bot, bot-arası mesajlar ve grup sohbetleri",
-      "url": "https://github.com/Fei2411/DS-Bot",
+      "url": "https://github.com/Fei-Craft/DS-Bot",
       "language": "JavaScript (Electron + Node.js)",
       "license": "Apache-2.0",
       "summary": "DeepSeek Harness (DSH) için yazılmış bir eklenti: DSH'yi \"bot ekibine\" çeviriyor. Kendi botlarını oluşturup onlarla tek pencerede çalışıyorsun; her botun kalıcı hafızası, seçtiği model ve izin profili var. \"Chief\" adlı ana bot diğer botları ve grup sohbetlerini yönetiyor; grup sohbetinde bir admin varsayılan olarak yanıtlıyor, işi @bot ile devrediyor, botlar birbirine iş verip sonucu gruba…",
@@ -2347,7 +2347,7 @@
       "slug": "openmuse",
       "name": "OpenMuse",
       "title": "OpenMuse — kendi tarayıcısı, terminali ve dosyalarıyla çalışan, kendi sunucunda barındırabileceğin kişisel ajan",
-      "url": "https://github.com/CopilotKit/openmuse",
+      "url": "https://github.com/CopilotKit/openfuse",
       "language": "TypeScript",
       "license": "MIT (depo); CopilotKit Intelligence ayrı ve MIT dışı",
       "summary": "OpenMuse, Meta Muse tarzı bir \"kişisel ajan\" uygulamasının açık kaynak iskeleti. Ajana kalıcı bir Chromium tarayıcısı, isteğe bağlı izole Linux terminali ve dosya alanı veriyor; ajan işi planlıyor, riskli adımlarda onay istiyor ve sonucu uygulama içinde gösteriyor. Tek kod tabanı iOS, Android ve web'de çalışıyor; sunucu, görev işçisi ve tarayıcı işçisi sana ait.",

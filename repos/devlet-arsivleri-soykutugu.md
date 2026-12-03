@@ -2,6 +2,8 @@
 
 **Repo:** https://github.com/shnfatih-hash/devlet-arsivleri-soykutugu · **Dil:** Python + JavaScript · **Lisans:** MIT
 
+> ⚠️ 2026-12-03: repo GitHub API'de **404** — silinmiş ya da özelleştirilmiş (erişim kapanmış). Aşağıdaki analiz 2026-11-24 anlık görüntüsüdür; o gün 150 yıldız, 5 commit vardı. Beceri yerelde `~/.agents/skills/` altında kurulu olabilir, ama upstream sayfası doğrulanamıyor.
+
 ## Ne işe yarar?
 e-Devlet *Alt-Üst Soy Bilgisi* belgesi çoğu ailede 1881–1905 arasında kesilir ("kütük duvarı"). Bu paket, bir kod ajanına (Google Antigravity, Claude Code, Codex, Cursor) o duvarı **T.C. Cumhurbaşkanlığı Devlet Arşivleri Kataloğu**'nda aşmayı öğretiyor: kullanıcı kendi Chrome'unda e-Devlet ile giriş yapar, ajan `chrome-devtools-mcp` üzerinden sekmeye bağlanıp nüfus (`NFS.d`), temettuat (`ML.VRD.TMT.d`), kadı sicili (`MŞH.ŞSC.d`), avârız (`MAD.d`) ve tahrir (`TT.d`) fonlarında arama yapar, defterin tamamını satın almadan önce **fihrist testi** yaptırır, sonra indirilen `.zip/.jpg` sayfaları `crop_and_verify.py` ile sağ/sol varağa bölüp 1:1 piksel kesitlerle okutur. Çıktı bir soy ağacı değil, **kanıt seviyesi etiketli** (kesin / güçlü / isim izi) bir araştırma dosyası. Repo 51 KB: uzun bir `SKILL.md` + 23 KB README, 2 referans rehberi, 3 betik ve 4 hazır istem şablonu.
 
