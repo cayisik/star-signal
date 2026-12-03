@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-03 12:23",
+  "generated": "2026-12-03 12:25",
   "source": "repos/*.md",
-  "count": 148,
+  "count": 146,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -718,28 +718,6 @@
       "file": "repos/DeepInfer.md"
     },
     {
-      "slug": "devlet-arsivleri-soykutugu",
-      "name": "devlet-arsivleri-soykutugu",
-      "title": "devlet-arsivleri-soykutugu — e-Devlet'in \"kütük duvarını\" Devlet Arşivleri defterleriyle 1500'lere kadar aşan ajan becerisi",
-      "url": "https://github.com/shnfatih-hash/devlet-arsivleri-soykutugu",
-      "language": "Python + JavaScript",
-      "license": "MIT",
-      "summary": "e-Devlet *Alt-Üst Soy Bilgisi* belgesi çoğu ailede 1881–1905 arasında kesilir (\"kütük duvarı\"). Bu paket, bir kod ajanına (Google Antigravity, Claude Code, Codex, Cursor) o duvarı T.C. Cumhurbaşkanlığı Devlet Arşivleri Kataloğu'nda aşmayı öğretiyor: kullanıcı kendi Chrome'unda e-Devlet ile giriş yapar, ajan chrome-devtools-mcp üzerinden sekmeye bağlanıp nüfus (NFS.d), temettuat (ML.VRD.TMT.d)…",
-      "use_cases": [
-        "e-Devlet belgesi 1840–1905'te kesilen Türk ailelerinde anne/baba tarafı üst soy araştırması",
-        "Köyün/mahallenin Osmanlıca eski adı, bağlı olduğu kaza/nahiye ve idari evrimini çıkarmak",
-        "Balkanlar, Girit, Adalar ve Kafkasya göçmeni/mübadil ailelerde iskân ve tasfiye kayıtlarına inmek (BCA 130.16.13.2, DH.SN.THR, Y.PRK.KOM)",
-        "Nüfus/temettuat/kadı sicili gibi el yazması defterlerde hane, yaş, meslek ve miras (tereke) satırı okumak",
-        "Hicrî–Rûmî–Milâdî tarih çevrimi ve 1917 Rûmî ıslahı öncesi Jülyen farkını doğru hesaplamak"
-      ],
-      "health": "Son commit: 23 Kasım 2026 · Yıldız: 150 · Açık issue: 0 · Son sürüm: yok (tag/release yok; ilk commit \"v1.0.0\" diyor) · Değerlendirme: çok yeni / aktif ama tek kişilik — 5 commit, 2 katkıcı, 12 fork, 0 issue. Yıldız/çatal patlaması hızlı; buna karşın tartışma, hata bildirimi ve bağımsız doğrulama henüz yok. Kullanmadan önce kendi sayfanızda doğrulayın.",
-      "stars": 150,
-      "verdict_use": "Elinizde e-Devlet Alt-Üst Soy PDF'i varsa, Chrome/Node/Python kurulumunu yapabiliyorsanız, e-Satış ücretini göze alıyorsanız ve sonucu ipucu olarak görüp kritik satırları kendiniz de kontrol edecekseniz. Özellikle göçmen/mübadil ailelerde fon kodu rehberi tek başına işe yarıyor.",
-      "verdict_skip": "Tek tuşla soy ağacı bekliyorsanız; sonucu mahkeme/miras gibi resmî bir işte kanıt olarak sunacaksanız; çok sayıda ailenin kişisel verisini işleyecekseniz (KVKK); sitenin koşullarına aykırı otomatik erişim riskini alamıyorsanız; İngilizce doküman veya çok katkıcılı, test edilmiş bir araç arıyorsanız.",
-      "theme": "ajan",
-      "file": "repos/devlet-arsivleri-soykutugu.md"
-    },
-    {
       "slug": "DigUp",
       "name": "DigUp",
       "title": "DigUp — Dosyalarını içeriklerine göre arayan, tamamen cihaz üstü çok kipli semantik arama (Mac / Windows / Linux)",
@@ -1344,22 +1322,6 @@
       "verdict_skip": "Maliyet/gecikmeye hassas toplu işlerde her mesajı optimize etmeyi planlıyorsan; Windows'ta dizinden kuruluma mecbursan; kod bloklarına dokunmasını istiyorsan; DSH sürümünü sabit tutamıyorsan.",
       "theme": "dsh",
       "file": "repos/dsh-prompt-optimizer.md"
-    },
-    {
-      "slug": "dsh-purge",
-      "name": "dsh-purge",
-      "title": "dsh-purge — DeepSeek Harness için \"jailbreak\" eklentisi: model başına değiştirilebilir prompt seti",
-      "url": "https://github.com/YuJunZhiXue/dsh-purge",
-      "language": "JavaScript",
-      "license": "Apache-2.0 (ek \"atıf zorunluluğu\" şartıyla)",
-      "summary": "DeepSeek Harness (DSH) için yazılmış bir eklenti. Yaptığı iş, modele gönderilen \"persona\"/sistem prompt katmanını değiştirerek modelin reddetme davranışını bastırmaya çalışmak. Model başına farklı prompt seti seçilebiliyor; varsayılan set belirli bir modele yönelik. Sürüm 1.1.8x serisinde, DSH 0.2.x ile uyum sorunları ve hata düzeltmeleri görülüyor.",
-      "use_cases": [],
-      "health": "Son commit: 1 Kasım 2026 (d1eff01) · Yıldız: 15.553 · Fork: 3.579 · Açık issue: 9 · Son sürüm: v1.1.88 (1 Kasım 2026), toplam 17 · Oluşturulma: 19 Ağustos 2026 · 103 dosya · ~1,5 MB · JavaScript",
-      "stars": 15553,
-      "verdict_use": "Yalnızca yetkili, izole bir güvenlik araştırması/red-team bağlamında; kodunu okuduktan sonra ve ana hesabını riske atmadan.",
-      "verdict_skip": "Günlük iş akışında kısıt aşmak için; kurumsal/kişisel ana hesapla; kodunu okumadan; üretim ajanına kurarak. ToS ihlali, hesap riski ve tedarik zinciri riski birlikte gelir.",
-      "theme": "dsh",
-      "file": "repos/dsh-purge.md"
     },
     {
       "slug": "dsh-skill-picker",

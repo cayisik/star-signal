@@ -3,6 +3,8 @@
 Tarih: 2026-10-15
 
 > ↗ Karşılaştırma kaydı: bu dosya `heygen-com/hyperframes` sayfasını gösteriyor; arşivde ayrı bir `repos/hyperframes.md` kaydı da aynı URL'ye gider. İkisi bilinçli: biri framework analizi, bu dosya HyperFrames–motionmaxxing karşılaştırması.
+>
+> **Canlı (2026-12-03):** HyperFrames ★95.009 · 8.950 fork · son sürüm v0.10.10 (02.12.2026) · son push 2026-12-03 — motionmaxxing ★1.970 · 198 fork · sürüm yok · son push 2026-10-06. Yani karşılaştırmadaki «biri altyapı, biri zevk katmanı» ayrımı korunuyor; motionmaxxing iki aydır sessiz, HyperFrames günlük tempoda.
 
 ## Tek cümlede
 - **HyperFrames (HeyGen):** HTML/CSS/JS'i deterministik MP4'e çeviren, şirket destekli, geniş ekosistemli açık kaynak render framework'ü — **altyapı katmanı**.

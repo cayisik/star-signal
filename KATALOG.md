@@ -1,6 +1,6 @@
 # github-okuma kataloğu
 
-> Üretildi: 2026-12-03 12:23 · Kaynak: `repos/*.md` (148 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-03 12:25 · Kaynak: `repos/*.md` (146 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
@@ -13,11 +13,11 @@
 | Web arama ve tarayıcı | 6 |
 | Hafıza ve bilgi tabanı | 10 |
 | Model ve veri | 9 |
-| Ajan becerileri ve harness | 33 |
+| Ajan becerileri ve harness | 32 |
 | Medya ve dosya | 3 |
 | Sistem ve macOS | 8 |
 | Doküman ve ofis | 2 |
-| DSH eklentileri | 33 |
+| DSH eklentileri | 32 |
 
 ## Ses ve konuşma (5)
 _TTS, STT, dikte, ses analizi ve üretimi_
@@ -120,7 +120,7 @@ _ML modelleri, çıkarım, veri işleme_
 - **vegaml** — Vega'ya bir metin (durum) ve cevabın tipi önceden sabitlenmiş bir soru verirsiniz; serbest metin üretmeden doğrudan kullanılabilir bir cevap… · [repo](https://github.com/NandhaKishorM/vegaml) · Python · Apache-2.0 · ⭐ 324
 - **z-image-turbo-pascal-4gb (Sınırsız Foto)** — Z-Image-Turbo'yu (6,6 GB Q8_0 GGUF) 4 GB VRAM'li GTX 1050 Ti'de, 768x1344 çözünürlükte, tam kalitede çalıştıran Windows kurulumu.… · [repo](https://github.com/alexturkey/z-image-turbo-pascal-4gb) · Python (kurulum/üretim betikleri; motor C++/CUDA yamaları) · Apache-2.0 (motor yamaları MIT) · ⭐ 206
 
-## Ajan becerileri ve harness (33)
+## Ajan becerileri ve harness (32)
 _Beceriler, metod paketleri, orkestrasyon, terminal_
 
 - **Aegis** — Aegis bir çalışma zamanı güvenlik duvarı ya da kod tarayıcısı değil; kodlama ajanının çalışma biçimini disipline eden bir "metod paketi". Ajanın kod… · [repo](https://github.com/GanyuanRan/Aegis) · Python · MIT · ⭐ 1.461
@@ -135,7 +135,6 @@ _Beceriler, metod paketleri, orkestrasyon, terminal_
 - **claude-skills-edited** — Addy Osmani, Anthropic, Corey Haines, Emil Kowalski, Matt Pocock, shadcn, GSAP, Vercel, ibelick ve Jakub Krehel gibi yazarların yayımladığı 59… · [repo](https://github.com/hsynozdamar-byte/claude-skills-edited) · Markdown (SKILL.md + TS/TSX betikleri) · Karma — beceri başına MIT (55) ve Apache-2.0 (2) · ⭐ 63
 - **cmux** — cmux, Ghostty’nin terminal render motorunu kullanan yerel macOS terminal uygulamasıdır. Dikey sekmeler, bölünmüş paneller, ajan bildirimleri ve… · [repo](https://github.com/manaflow-ai/cmux) · Swift · Masaüstü uygulaması GPL-3.0-or-later; web/ ve belirtilen sunucu servisleri BSL 1.1 · ⭐ 29.072
 - **content-skills** — Kısa video üreticileri için yazılmış, SKILL.md standardına uyan yedi beceriden oluşan bir set. Şemsiye beceri (viral-short-form) kanca seçenekleri… · [repo](https://github.com/vyralcontent/content-skills) · Markdown (SKILL.md) · MIT · ⭐ 338
-- **devlet-arsivleri-soykutugu** — e-Devlet *Alt-Üst Soy Bilgisi* belgesi çoğu ailede 1881–1905 arasında kesilir ("kütük duvarı"). Bu paket, bir kod ajanına (Google Antigravity, Claude… · [repo](https://github.com/shnfatih-hash/devlet-arsivleri-soykutugu) · Python + JavaScript · MIT · ⭐ 150
 - **ECC** — Kendisini "agent harness performans optimizasyon sistemi" olarak tanımlıyor: beceriler (skills), "instincts", hafıza, güvenlik ve araştırma-öncelikli… · [repo](https://github.com/affaan-m/ECC) · JavaScript · MIT · ⭐ 315.523
 - **git-ai** — Klasik Git, saatlerce çalışıp tek push yapan insanlar için tasarlandı; binlerce kısa ömürlü ajan aynı dala yazınca clone, merge kuyruğu ve istemci… · [repo](https://github.com/feder-cr/git-ai) · Go · MIT (repo iddiası; bundled Git/GitLab kökenli kodlar için lisans belirsizliği var) · ⭐ 935
 - **Harp** — Harp, açık kaynak Warp terminalinin gayriresmî bir fork’udur. Sekme çubuğunu, birden fazla Claude Code ve Codex oturumunun çalışıyor, sizden yanıt… · [repo](https://github.com/dominikmartn/harp) · Rust · AGPL-3.0 (README’ye göre warpui ve warpui_core crate’leri MIT) · ⭐ 726
@@ -182,7 +181,7 @@ _Kelime işlemci, PDF, diyagram_
 - **Pele** — Mermaid metnini SVG'ye çeviriyor; ama Mermaid.js'in kendisini kullanmıyor: kendi parser, layout ve görsel stili var. Küçük, senkron, çalışma anında… · [repo](https://github.com/obsidianmd/pele) · TypeScript · MIT · ⭐ 4.965
 - **WordCraft** — Ribbon arayüzü, stiller, tablolar, izleme değişiklikleri, kaynakça ve adres-mektup birleştirme gibi tanıdık bir akışla çalışan, .docx okuyup yazan… · [repo](https://github.com/storytold/wordcraft) · Rust (+ WebAssembly) · MIT OR Apache-2.0 · ⭐ 18.905
 
-## DSH eklentileri (33)
+## DSH eklentileri (32)
 _DeepSeek Harness arayüz ve işlev eklentileri_
 
 - **DS-Bot** — DeepSeek Harness (DSH) için yazılmış bir eklenti: DSH'yi "bot ekibine" çeviriyor. Kendi botlarını oluşturup onlarla tek pencerede çalışıyorsun; her… · [repo](https://github.com/Fei-Craft/DS-Bot) · JavaScript (Electron + Node.js) · Apache-2.0 · ⭐ 9.714
@@ -208,7 +207,6 @@ _DeepSeek Harness arayüz ve işlev eklentileri_
 - **dsh-output-styles** — Claude Code'un outputStyles özelliğinin DSH karşılığı. Stiller styles/*.md dosyalarında duruyor: frontmatter meta veriyi, gövde ise modele verilen… · [repo](https://github.com/PerryLink/dsh-output-styles) · TypeScript · Apache-2.0 · ⭐ 17
 - **dsh-plugin-choice-refresh** — DSH ajanı ask_user_question / ask_user_choice ile çoktan seçmeli soru sorduğunda seçenek kartının altına iki düğme ekliyor. 🔄 Yeniden üret mevcut… · [repo](https://github.com/Pasumao/dsh-plugin-choice-refresh) · JavaScript · MIT · ⭐ 1
 - **dsh-prompt-optimizer** — DSH web arayüzünde giriş kutusunun yanına bir "optimize" düğmesi ekliyor. Basınca, o anki model rotasıyla taslağı analiz ediyor (hedef netliği… · [repo](https://github.com/Y1X1n/dsh-prompt-optimizer) · TypeScript · MIT · ⭐ 35
-- **dsh-purge** — DeepSeek Harness (DSH) için yazılmış bir eklenti. Yaptığı iş, modele gönderilen "persona"/sistem prompt katmanını değiştirerek modelin reddetme… · [repo](https://github.com/YuJunZhiXue/dsh-purge) · JavaScript · Apache-2.0 (ek "atıf zorunluluğu" şartıyla) · ⭐ 15.553
 - **dsh-skill-picker** — DSH Web/Desktop giriş kutusunun yanına ⚡ düğmesi ekliyor; tıklayınca kurulu beceriler açıklamalarıyla listeleniyor. Seçilen beceri taslağa resmi… · [repo](https://github.com/a735624258/dsh-skill-picker) · JavaScript · MIT · ⭐ 46
 - **dsh-skin** — DSH'nin tema çalışma zamanına 7 küratörlü palet kaydediyor ve Ayarlar → Genel altına üç satır ekliyor: deri seçimi, duvar kağıdı… · [repo](https://github.com/KinGao294/dsh-skin) · JavaScript · MIT · ⭐ 19
 - **dsh-spotlight** — DSH Web'de ⌘K (Windows/Linux'ta Ctrl+K) ile arama paleti açıyor; slash komutlarını, son oturumları, o anda sayfada görünen eyleme dönük öğeleri… · [repo](https://github.com/0xsline/dsh-spotlight) · TypeScript · MIT · ⭐ 23

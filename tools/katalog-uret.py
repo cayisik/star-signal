@@ -56,14 +56,14 @@ for _theme, _slugs in {
             "reason-network thinkrail git-ai replica-skill app-store-connect-cli-skills ai-job-search "
             "claude-seo claude-show-your-work openbot openmuse OpenDots RSI-Anything humanizer "
             "claude-code-aso-skill content-skills ponytail marketingskills claude-skills-edited "
-            "devlet-arsivleri-soykutugu herdr t3code",
+            "herdr t3code",
     "medya": "youtube-dl-gui hatchzip owly",
     "sistem": "RemoveMacAI finder-menu ftop tendedero cleanyourtv omarchy Reminal CCBaga",
     "ofis": "wordcraft pele",
     "dsh": "dsh-agent-conductor dsh-agent-sticky-note dsh-agents-notch dsh-anthropic-fonts dsh-auto-review "
            "dsh-better-sidebar dsh-composer-expand dsh-context dsh-desk-pet dsh-file-mentions dsh-guizang-design "
            "dsh-hud dsh-im dsh-lark-link dsh-meow-cachebilling dsh-mermaid dsh-milestone dsh-openpencil "
-           "dsh-output-styles dsh-plugin-choice-refresh dsh-purge dsh-skill-picker dsh-skin dsh-spotlight "
+           "dsh-output-styles dsh-plugin-choice-refresh dsh-skill-picker dsh-skin dsh-spotlight "
            "dsh-status-rotator dsh-theme-plugin dsh-tui dsh-vision-toolkit dsh-workflow taskfold DS-Bot "
            "dsh-web dsh-prompt-optimizer",
 }.items():

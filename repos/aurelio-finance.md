@@ -55,3 +55,4 @@ Aurelio, kayıtlarını senin bilgisayarında (tek bir SQLite dosyasında) tutan
 ## Karar özeti
 - ✅ **Kullan:** Verin yerelde kalsın isteyen, net değer + ETF/portföy odaklı, AI danışmanı merak eden ve erken benimsemeye/geri bildirim vermeye açık teknik kullanıcılar; demo ve kişisel deneme için ideal.
 - ❌ **Kullanma:** Kalıcı finans kaydını tek araca emanet etmek isteyenler (çok genç, sürüm yok), AI dahil her şeyin lokal kalmasını isteyenler (AI buluta kayıt gönderir), asıl ihtiyacı bütçe takibi olanlar (Firefly III/Actual Budget), kurulumla uğraşmak istemeyenler.
+- ↻ **2026-12-03 kontrolü:** yıldız 3.372 → **338**, fork 448 → **68** (−%90). Repo adı ve URL aynı; nedeni API'den anlaşılamıyor (olası GitHub yıldız/fork temizliği ya da analizdeki sayının hatalı olması). Karar maddeleri değiştirilmedi; sayıyı doğrulamadan kullanma.
