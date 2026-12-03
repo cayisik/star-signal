@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-03 12:25",
+  "generated": "2026-12-03 16:13",
   "source": "repos/*.md",
-  "count": 146,
+  "count": 147,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -1864,6 +1864,28 @@
       "verdict_skip": "Tek bir reponun güncel durumunu arıyorsan.",
       "theme": "video",
       "file": "repos/hyperframes-vs-motionmaxxing.md"
+    },
+    {
+      "slug": "i-have-adhd",
+      "name": "i-have-adhd",
+      "title": "i-have-adhd — kodlama ajanının cevabı uzun metne gömme alışkanlığını kıran çıktı becerisi",
+      "url": "https://github.com/ayghri/i-have-adhd",
+      "language": "Python (içerik ağırlıklı SKILL.md + Node/sh/PowerShell kancaları; Pi/OMP için TypeScript eklentisi)",
+      "license": "MIT",
+      "summary": "Tek bir SKILL.md dosyasındaki 10 kuralla kodlama ajanının çıktısını yeniden şekillendiriyor: ilk satır yapılacak iş olur, çok adımlı iş numaralanır, her turda \"3/5 bitti\" gibi durum tekrarlanır, liste beşi geçmez, giriş/kapanış nezaket cümleleri silinir. Kurallar ADHD'li bir okuyucunun okuma biçiminden türetilmiş (çalışma belleği küçük, başlamak en zor adım, belirsiz süre tahmini işe yaramaz…",
+      "use_cases": [
+        "Günlük kodlama oturumunda \"cevap hangi paragrafta\" kaybını bitirmek; düzeltme komutu/path'i ilk satırda almak",
+        "Çok adımlı işlerde (migration, refactor, release) her turda nerede olduğunu hatırlatan çıktı",
+        "Debug döngüsünde üç turdan sonra durup \"hangi varsayım yanlış\" diye soran davranış",
+        "Aynı çıktı standardını Claude Code + Codex + Cursor + Pi karışık kullanan ekipte tek yerden sürdürmek",
+        "Kendi skill/paketini yazanlar için örnek: çok harness metadata'sı, hook sözleşmesi, kör hakemli eval seti"
+      ],
+      "health": "Canlı (2026-12-03): Yıldız: 63.830 · Fork: 3.764 · Açık issue/PR: 91 (29 issue + 62 PR) · Son push: 2026-12-01 · Son sürüm: v0.4.1 (2026-10-19) · Kuruluş 13 Mayıs 2026 · 59 katkıcı · son 30 günde 12 commit · tek etiket (v0.4.1), tek release",
+      "stars": 63830,
+      "verdict_use": "Ajan çıktısında cevabı ararken kayboluyorsan, çok adımlı işte ilerlemeyi unutuyorsan, birden çok harness'ı aynı çıktı kuralıyla hizalamak istiyorsan veya Pi kullanıyorsan (native paket, pi --adhd).",
+      "verdict_skip": "Uzun teknik analiz/plan/rapor asıl çıktınsa, Node'suz/masaüstü Claude Code'da always-on şartın varsa, sıfır kurulum ve sıfır bakım istiyorsan (AGENTS.md bloğu yeter), ya da \"beş maddeden fazlasını asla gösterme\" gibi katı bir beklentin varsa (#96).",
+      "theme": "ajan",
+      "file": "repos/i-have-adhd.md"
     },
     {
       "slug": "impeccable",

@@ -1,6 +1,6 @@
 # github-okuma kataloğu
 
-> Üretildi: 2026-12-03 12:25 · Kaynak: `repos/*.md` (146 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-03 16:13 · Kaynak: `repos/*.md` (147 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
@@ -13,7 +13,7 @@
 | Web arama ve tarayıcı | 6 |
 | Hafıza ve bilgi tabanı | 10 |
 | Model ve veri | 9 |
-| Ajan becerileri ve harness | 32 |
+| Ajan becerileri ve harness | 33 |
 | Medya ve dosya | 3 |
 | Sistem ve macOS | 8 |
 | Doküman ve ofis | 2 |
@@ -120,7 +120,7 @@ _ML modelleri, çıkarım, veri işleme_
 - **vegaml** — Vega'ya bir metin (durum) ve cevabın tipi önceden sabitlenmiş bir soru verirsiniz; serbest metin üretmeden doğrudan kullanılabilir bir cevap… · [repo](https://github.com/NandhaKishorM/vegaml) · Python · Apache-2.0 · ⭐ 324
 - **z-image-turbo-pascal-4gb (Sınırsız Foto)** — Z-Image-Turbo'yu (6,6 GB Q8_0 GGUF) 4 GB VRAM'li GTX 1050 Ti'de, 768x1344 çözünürlükte, tam kalitede çalıştıran Windows kurulumu.… · [repo](https://github.com/alexturkey/z-image-turbo-pascal-4gb) · Python (kurulum/üretim betikleri; motor C++/CUDA yamaları) · Apache-2.0 (motor yamaları MIT) · ⭐ 206
 
-## Ajan becerileri ve harness (32)
+## Ajan becerileri ve harness (33)
 _Beceriler, metod paketleri, orkestrasyon, terminal_
 
 - **Aegis** — Aegis bir çalışma zamanı güvenlik duvarı ya da kod tarayıcısı değil; kodlama ajanının çalışma biçimini disipline eden bir "metod paketi". Ajanın kod… · [repo](https://github.com/GanyuanRan/Aegis) · Python · MIT · ⭐ 1.461
@@ -140,6 +140,7 @@ _Beceriler, metod paketleri, orkestrasyon, terminal_
 - **Harp** — Harp, açık kaynak Warp terminalinin gayriresmî bir fork’udur. Sekme çubuğunu, birden fazla Claude Code ve Codex oturumunun çalışıyor, sizden yanıt… · [repo](https://github.com/dominikmartn/harp) · Rust · AGPL-3.0 (README’ye göre warpui ve warpui_core crate’leri MIT) · ⭐ 726
 - **herdr** — herdr, terminalde çalışan kodlama ajanlarını (Claude Code, Codex, Cursor, OpenCode, Grok vb.) workspace → tab → pane hiyerarşisinde barındıran bir… · [repo](https://github.com/herdrdev/herdr) · Rust · Apache-2.0 · ⭐ 54.012
 - **humanizer** — Humanizer, bir kodlama/yazı ajanına metindeki sık rastlanan AI yazım kalıplarını bulup daha doğal ve doğrudan biçimde yeniden yazması için talimat… · [repo](https://github.com/blader/humanizer) · MIT · ⭐ 76.450
+- **i-have-adhd** — Tek bir SKILL.md dosyasındaki 10 kuralla kodlama ajanının çıktısını yeniden şekillendiriyor: ilk satır yapılacak iş olur, çok adımlı iş numaralanır… · [repo](https://github.com/ayghri/i-have-adhd) · Python (içerik ağırlıklı SKILL.md + Node/sh/PowerShell kancaları; Pi/OMP için TypeScript eklentisi) · MIT · ⭐ 63.830
 - **jcode** — Terminalde çalışan bir AI kodlama agent'ı (harness): TUI arayüzü, oturum yönetimi, araçlar, hafıza ve çoklu-agent koordinasyonunu sağlar; modeli sen… · [repo](https://github.com/1jehuang/jcode) · Rust · MIT · ⭐ 22.266
 - **marketingskills** — Claude Code, Codex, Cursor gibi ajanlara pazarlama işini yaptıran bir beceri (skill) paketi. 53 ayrı beceri var: dönüşüm oranı iyileştirme (CRO)… · [repo](https://github.com/coreyhaines31/marketingskills) · Markdown (beceriler) + JavaScript (CLI'lar) · MIT · ⭐ 64.089
 - **omux** — omux, birden çok Claude Code / Codex oturumunu tek pencerede toplayan, SwiftUI + SwiftTerm ile yazılmış yerel bir macOS uygulaması. Her proje bir… · [repo](https://github.com/onurozcan/omux) · Swift · MIT · ⭐ 194
