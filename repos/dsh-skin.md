@@ -27,6 +27,7 @@ DSH'nin tema çalışma zamanına 7 küratörlü palet kaydediyor ve **Ayarlar �
 - Maskot işlevsel değil, ekran alanı kaplıyor. Türkçe arayüz yok.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **19** · Fork: **7** · Açık issue/PR: **4** · Son push: 2026-08-18 · Son sürüm: yok
 - Son commit: **18 Ağustos 2026** · Yıldız: **17** · Açık issue: **4** (+1 açık PR) · Son sürüm: **yok** (release yayınlanmamış; `package.json` 0.4.0)
 - Değerlendirme: **durgun** — Ağustos'tan beri commit yok, açık PR kritik bir uyumluluk düzeltmesi taşıyor ve iki bildirilmiş kalıcılık hatası yanıtsız.
 

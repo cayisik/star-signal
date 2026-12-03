@@ -31,6 +31,7 @@ Kısa video üreticileri için yazılmış, SKILL.md standardına uyan yedi bece
 - **Küçük topluluk:** 248 yıldız, 36 fork; sorun bildirimi ve geri bildirim döngüsü zayıf.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **338** · Fork: **50** · Açık issue/PR: **0** · Son push: 2026-06-22 · Son sürüm: yok
 - Son commit: **22 Haziran 2026** (`349e495`) · Yıldız: **248** · Açık issue: **0** · Son sürüm: **yok** (0 release)
 - Kuruluş: 17 Haziran 2026 · ~306 KB · 1 katkıcı · MIT · `skills.sh` listesinde kayıtlı
 - Değerlendirme: **durgun** — içerik olarak zengin, ama 5 aydır dokunulmamış; algoritma bilgisi için tazelik riski yüksek

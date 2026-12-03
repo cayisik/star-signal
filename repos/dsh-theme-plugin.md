@@ -26,6 +26,7 @@ DSH'nin servis ettiği her `index.html` dosyasına bir `<style>` bloğu enjekte 
 - `stock` presetinde renk kontrolleri devre dışı; "her şeyi özelleştir" beklentisiyle gelen kullanıcı yanılabilir.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **4** · Fork: **1** · Açık issue/PR: **0** · Son push: 2026-08-14 · Son sürüm: yok
 - Son commit: **14 Ağustos 2026** · Yıldız: **4** · Açık issue: **0** · Son sürüm: **yok** (release yayınlanmamış; `package.json` 0.1.0)
 - Değerlendirme: **durgun** — üç aya yakın süredir commit yok, test/CI bulunmuyor ve sürüm 0.1.0'da kalmış; küçük ve deneysel bir proje olarak değerlendirilmeli.
 

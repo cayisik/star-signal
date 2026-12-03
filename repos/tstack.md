@@ -31,6 +31,7 @@ Claude Code ve Codex için hazırlanmış, PR yaşam döngüsünü uçtan uca y�
 - **Güvenlik:** beceriler sizin adınıza PR açar, yorum yazar, merge eder; kötü niyetli bir istem/PR ile birleşince yetki kötüye kullanımı riski var.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **4.496** · Fork: **371** · Açık issue/PR: **25** · Son push: 2026-11-11 · Son sürüm: yok
 - Son commit: **28 Ekim 2026** · Yıldız: **3.012** · Fork: 217 · Açık issue: **7** · Açık PR: 7 · Birleşmiş PR: 0
 - Sürüm: **yok** · 5 commit · 1 katkıcı · ~25 KB repo
 - Değerlendirme: **tek seferlik yayın / durgun** — yıldız ilgisi yüksek, kod tabanı minik ve donmuş; pratikte okunup uyarlanacak bir başlangıç seti.

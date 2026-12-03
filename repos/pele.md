@@ -33,6 +33,7 @@ Mermaid metnini SVG'ye çeviriyor; ama Mermaid.js'in kendisini kullanmıyor: ken
 - **230 kB gzip yine de boş değil:** tüm türler ana girişte; yalnızca gereken modülleri kaydetmezseniz mobil bütçede hissedilir.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **4.965** · Fork: **158** · Açık issue/PR: **60** · Son push: 2026-10-31 · Son sürüm: **1.13.0** (2026-10-31)
 - Son commit: **31 Ekim 2026** · Yıldız: **4.280** · Fork: 127 · Açık issue: **11** (19 sayısı PR'lar dahil) · Açık PR: **8** · Birleşmiş PR: **20**
 - Son sürüm: **v1.13.0 (31 Ekim 2026)**, toplam 22 · 424 commit · 13 katkıcı · ~2,9 MB repo · 175 test dosyası · ~53 bin satır TypeScript
 - İlk commit: 5 Ekim 2026 · Değerlendirme: **aktif, hızlı sürüm** — API henüz 1.x ve tek ana geliştiriciye bağlı; üretimde sürüm pinlemek gerekir.

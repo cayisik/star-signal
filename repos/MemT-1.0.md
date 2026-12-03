@@ -28,6 +28,7 @@ MemT-1.0, geçmiş konuşmayı her sorguda yeniden bağlama eklemek yerine model
 - Repo çok yeni ve GitHub Release yok; bakım ve saha kullanımı geçmişi kısıtlı
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **653** · Fork: **51** · Açık issue/PR: **9** · Son push: 2026-11-20 · Son sürüm: yok
 - Son commit: 20 Ekim 2026 · Yıldız: 366 · Açık issue: 4 · Son sürüm: Yok
 - Değerlendirme: **Aktif, erken aşamada** — repo 19 Ekim 2026’da açılmış, son commit bir gün sonra yapılmış; henüz GitHub Release görünmüyor. Veriler 23 Ekim 2026’da GitHub API’den alındı.
 

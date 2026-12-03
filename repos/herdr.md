@@ -30,6 +30,7 @@ herdr, terminalde çalışan kodlama ajanlarını (Claude Code, Codex, Cursor, O
 - **Katkı eşiği yüksek:** Kod tabanı devasa ve Rust; hata bulup PR göndermek isteyen biri için öğrenme eğrisi dik
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **54.012** · Fork: **4.366** · Açık issue/PR: **541** · Son push: 2026-12-01 · Son sürüm: **v0.9.5** (2026-10-14)
 - Son commit: **19 Kasım 2026** · Yıldız: **53.645** · Açık issue: **576** · Son sürüm: **v0.9.5 (14 Ekim 2026)**
 - Değerlendirme: **aktif** — 8 ayda 53 bin yıldız, ~2,49 milyon release indirmesi, 99 tag, 27 açık PR; issue/PR trafiği canlı
 

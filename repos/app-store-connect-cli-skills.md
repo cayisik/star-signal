@@ -29,6 +29,7 @@ Bu repo, Rorkai’nin `asc` komut satırı aracını kullanarak App Store Connec
 - Repo README’si açıkça topluluk yapımı ve Apple’dan bağımsız olduğunu belirtiyor; resmi Apple desteği yok
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **1.165** · Fork: **69** · Açık issue/PR: **2** · Son push: 2026-12-03 · Son sürüm: yok
 - Son commit: **26 Ekim 2026** · Yıldız: **1.106** · Açık issue: **0** · Son sürüm: **GitHub Release yok**
 - Değerlendirme: **Aktif** — aynı gün güncellenmiş, 67 fork’lu ve kullanım alanı geniş. Yıldız/issue sayıları kalite veya güvenlik garantisi değildir.
 

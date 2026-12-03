@@ -33,6 +33,7 @@ DHH'nin "omakase" Linux dağıtımı: Arch tabanlı, Hyprland tiling pencereleri
 - **Repo boyutu ve katkı maliyeti:** ~1,25 GB ağırlıklı repo; kaynak katkısı için Quickshell/QML/Arch bilgisi gerekir.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **48.025** · Fork: **6.428** · Açık issue/PR: **7.506** · Son push: 2026-12-03 · Son sürüm: **v4.5.0** (2026-11-05)
 - Son commit: **5 Kasım 2026** · Yıldız: **46.274** · Fork: 5.874 · Açık issue: **2.527** · Açık PR: **3.558** (birleşmiş: 1.966)
 - Son sürüm: **v4.5.0 (5 Kasım 2026)**, toplam 72 sürüm · 7.600 commit · 446 katkıcı · ~1,25 GB repo · 1 Haziran 2025'te açıldı
 - Değerlendirme: **çok aktif ve olgun** — sürüm/test/CI disiplini var; ancak issue+PR yükü bakım kapasitesinin çok üzerinde ve Mac tarafı hâlâ pre-release.

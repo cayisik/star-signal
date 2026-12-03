@@ -28,6 +28,7 @@ DSH ajanı `ask_user_question` / `ask_user_choice` ile çoktan seçmeli soru sor
 - README ve kod "AI destekli üretim" olarak işaretli; denetlenmemiş davranış eklemek istemeyenler için inceleme gerekir.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **1** · Fork: **0** · Açık issue/PR: **0** · Son push: 2026-09-04 · Son sürüm: **v0.1.6** (2026-09-04)
 - Son commit: **4 Eylül 2026** · Yıldız: **1** · Açık issue: **0** · Son sürüm: **v0.1.6 (4 Eylül 2026)**, toplam 5 release
 - Değerlendirme: **durgun** — iki aydır commit yok, tek katkıcı, hiç issue/PR trafiği oluşmamış; canlı topluluk projesi değil, kişisel kolaylık eklentisi.
 

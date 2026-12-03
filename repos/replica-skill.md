@@ -32,6 +32,7 @@ Claude Code için yazılmış 11 parçalı bir "uygulama klonlama" hattı: `/rep
 - **Ekosistem/ticari teşvik:** opusjake.ai ve diğer skill'lere trafik çeken bir vitrin; ücretsiz kalacağının garantisi yok.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **11.242** · Fork: **2.071** · Açık issue/PR: **48** · Son push: 2026-10-03 · Son sürüm: yok
 - Son commit: **3 Ekim 2026** · Yıldız: **7.667** · Fork: 1.359 · Açık issue: **10** (19 sayısı PR'lar dahil) · Açık PR: **10** (birleşmiş: 0)
 - Sürüm: **yok (v1.0, tek commit)** · 39 dosya · ~66 KB · 11 skill · 6 Python aracı · 57 test
 - Değerlendirme: **durgun / tek seferlik yayın** — yıldız ve fork ilgisi yüksek, ama kod tabanı donmuş, bildirilen kurulum hatası düzeltilmemiş.

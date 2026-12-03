@@ -31,6 +31,7 @@
 - **Güven modeli:** kimlik kasası ve tarayıcı profili yerelde hassas veri tutuyor; kaynak kodu denetlenmeden kurumsal makinede çalıştırılmamalı.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **3.839** · Fork: **389** · Açık issue/PR: **19** · Son push: 2026-11-15 · Son sürüm: **v0.2.50** (2026-10-28)
 - Son commit: **1 Kasım 2026** · Yıldız: **3.428** · Fork: 350 · Açık issue: **3** (7 sayısı PR'lar dahil) · Açık PR: 4 · Birleşmiş PR: 48
 - Son sürüm: **v0.2.50 (28 Ekim 2026)**, toplam 4 · 157 commit · 11 katkıcı · 36.280 indirme
 - Değerlendirme: **aktif** — sürüm ve indirme hacmi yüksek; ancak ToS riski ve tek platform bağımlılığı üretim/kurumsal kullanımı sınırlıyor.

@@ -35,6 +35,7 @@ Bir ajanın etrafındaki sistemi (system prompt, guardrails, memory, tool guidan
 - **Ölçüm kayması:** judge modeli değişince sonuç değişiyor; `--k`, `--mode`, seed, subset ve yürütücü aynı tutulmazsa karşılaştırma geçersiz.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **26.593** · Fork: **2.651** · Açık issue/PR: **200** · Son push: 2026-11-02 · Son sürüm: yok
 - Son commit: **2 Kasım 2026** · Yıldız: **22.716** · Fork: 2.262 · Açık issue: **38** (151 sayısı PR'lar dahil) · Açık PR: **113**
 - Son sürüm: **yok (v0.1.0)** · 21 commit · 11 katkıcı · 6 Ekim 2026'da oluşturuldu, ilk commit 8 Ekim · ~7,1 MB
 - Değerlendirme: **aktif ama erken araştırma kodu** — düzenli commit var, sürüm ve CI yok; PR/issue birikimi bakım kapasitesinin üzerinde.

@@ -27,6 +27,7 @@ Her API yanıtındaki `usage` alanını (giriş, cacheRead, cacheWrite, çıkı�
 - Sürüm 0.8.0 olmasına karşın hiç release/tag yok. Ayar hatası sessiz: açık issue #6, hatalı saat dilimi formatının uyarı vermeden yok sayıldığını söylüyor.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **49** · Fork: **0** · Açık issue/PR: **1** · Son push: 2026-11-29 · Son sürüm: yok
 - Son commit: **7 Ekim 2026** · Yıldız: **50** · Açık issue: **1** · Son sürüm: **yok** (release yayınlanmamış; `package.json` 0.8.0)
 - Değerlendirme: **bakımda** — son commit bir ay önce; fiyat listesine bağlı olduğu için durgunluk doğrudan doğruluk riskine dönüşüyor.
 

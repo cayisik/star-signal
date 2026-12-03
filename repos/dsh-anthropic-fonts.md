@@ -25,6 +25,7 @@
 - 26 yıldız, 2 fork, 11 commit, 1 katkıcı, 0 issue, release yok. Hata bildirimi için görünür kanal yok; README yalnızca Çince ve İngilizce.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **37** · Fork: **3** · Açık issue/PR: **0** · Son push: 2026-11-01 · Son sürüm: yok
 - Son commit: **1 Kasım 2026** · Yıldız: **26** · Açık issue: **0** · Son sürüm: **yok** (release yayınlanmamış; `package.json` 0.3.0)
 - Değerlendirme: **bakımda** — DSH 0.2 tipografi token'larına dört gün önce uyum sağlamış, canlı tutulan küçük bir eklenti; risk teknik değil lisans tarafında.
 

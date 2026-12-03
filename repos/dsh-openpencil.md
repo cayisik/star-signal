@@ -32,6 +32,7 @@ DeepSeek Harness ile OpenPencil'i (açık kaynak, Rust ile yazılmış AI-native
 - Yerel daemon, loopback proxy ve imzalı yetki akışı güvenlik açısından iyi düşünülmüş olsa da saldırı yüzeyini büyütüyor; hata ayıklaması sıradan bir eklentiye göre zor
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **271** · Fork: **16** · Açık issue/PR: **0** · Son push: 2026-11-10 · Son sürüm: yok
 - Son commit: **28 Ekim 2026** · Yıldız: **220** · Açık issue: **1** (+1 açık PR) · Son sürüm: **v0.1.0-rc.14 (28 Ekim 2026)**
 - Değerlendirme: **Aktif, ama ön sürüm.** Son 100 commit üç hesap arasında dağılıyor; Ağustos'tan bu yana 11 release çıkmış. Son commit'in üzerinden 11 gün geçmiş — sürüm hattı ilerliyor olsa da tempo yavaşlamış görünüyor. Üretimde kullanacaksan sürümü sabitle.
 

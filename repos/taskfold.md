@@ -30,6 +30,7 @@ Uzun DSH oturumlarında tamamlanan işleri adlandırılmış görevlere bölüp 
 - **Hızlı değişim ve CI yok:** 31 sürüm kısa sürede çıkmış; otomatik compaction ile etkileşim karmaşık (0.40.1'de düzeltilen takılı "folding…" satırı). Repo'da CI iş akışı görünmüyor.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **12** · Fork: **0** · Açık issue/PR: **0** · Son push: 2026-12-03 · Son sürüm: **v0.40.1** (2026-11-03)
 - Son commit: **3 Kasım 2026** · Yıldız: **11** · Açık issue: **0** · Son sürüm: **v0.40.1 (3 Kasım 2026)**, toplam 31 release
 - Değerlendirme: **aktif** — son sürüm ve commit aynı gün, iki ayda 31 release; ancak tek kişi ve düşük görünürlük.
 

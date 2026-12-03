@@ -30,6 +30,7 @@ DSH Web/Desktop giriş kutusunun yanına ⚡ düğmesi ekliyor; tıklayınca kur
 - **Tek ana geliştirici:** 3 katkıcı kaydının ikisi aynı hesap; açık PR (Rusça çeviri) 13 Ekim'den beri bekliyor; TUI desteği yok, yalnızca web/desktop.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **46** · Fork: **7** · Açık issue/PR: **6** · Son push: 2026-10-27 · Son sürüm: **v0.5.29** (2026-10-27)
 - Son commit: **27 Ekim 2026** · Yıldız: **43** · Açık issue: **1** (0 issue + 1 PR) · Son sürüm: **v0.5.29 (27 Ekim 2026)**, toplam 13 release
 - Değerlendirme: **aktif** — son sürüm 9 gün önce ve 12 issue kapatılmış; ancak açık PR ve tek kişilik bakım temposu yavaş.
 

@@ -30,6 +30,7 @@ OpenDots, OpenAI'ın "Dots" ürününün açık kaynak muadili olarak CopilotKit
 - **Arama deneyimi zayıf**: Sesli aramada istenen çıktı görüşme sırasında gelmiyor; ilerleme görünmüyor, sonuç sonradan düşüyor.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **6.862** · Fork: **1.005** · Açık issue/PR: **80** · Son push: 2026-11-30 · Son sürüm: yok
 - Son commit: 15 Ekim 2026 · Yıldız: 5.806 · Açık issue: 28 (PR'larla birlikte 82) · Son sürüm: yok (package.json 0.1.0, alpha)
 - Değerlendirme: **aktif** — 29 Eylül 2026'da açıldı, 63 commit, 24 katkıcı, 54 açık PR; ancak sürümleme ve olgunluk henüz yok.
 

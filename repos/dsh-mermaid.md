@@ -27,6 +27,7 @@ Sohbet mesajlarındaki mermaid kod çitlerini yakalayıp SVG diyagrama dönüşt
 - `strict` modda diyagram içi tıklama etkileşimi yok. Arayüz yalnızca Çince ve İngilizce.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **10** · Fork: **3** · Açık issue/PR: **1** · Son push: 2026-08-18 · Son sürüm: yok
 - Son commit: **17 Ağustos 2026** · Yıldız: **9** · Açık issue: **1** (+1 açık PR) · Son sürüm: **yok** (release yayınlanmamış; `package.json` 0.5.0)
 - Değerlendirme: **durgun** — Ağustos'tan beri commit yok ve açık PR, DSH'nin yeni kod bloğu arayüzüyle uyumsuzluğu düzeltiyor; birleştirilmediği sürece eklenti güncel DSH'de işlevsiz kalabilir.
 

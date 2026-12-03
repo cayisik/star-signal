@@ -31,6 +31,7 @@ Sunucudaki bir Markdown dosyasını (`~/Desktop/DSH-便條紙.md`) DeepSeek Harn
 - Varsayılan dosya adı Çince (`DSH-便條紙.md`); UTF-8 olmayan locale veya farklı işletim sisteminde yol/encoding sorunu çıkarabilir
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **0** · Fork: **0** · Açık issue/PR: **0** · Son push: 2026-08-23 · Son sürüm: yok
 - Son commit: **23 Ağustos 2026** · Yıldız: **0** · Açık issue: **0** (hiç issue/PR yok) · Son sürüm: **npm 0.1.3 (23 Ağustos 2026)**, GitHub'da tag yok · npm son 30 gün: ~107 indirme
 - Değerlendirme: **durgun** — tek kişilik, tek günlük geliştirme patlaması; ~2,5 aydır güncelleme yok, sürüm geçmişi yalnızca npm'de
 

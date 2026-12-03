@@ -28,6 +28,7 @@ Sphinx, Git hook’u olarak push öncesi değişiklikle ilgili bir yapay zekâ g
 - Kurulum için Node.js 22.19+, Git ve macOS/Linux/WSL gerekir; Windows yerel olarak desteklenmiyor, ayrıca yayımlanmış Release yok
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **512** · Fork: **25** · Açık issue/PR: **7** · Son push: 2026-11-28 · Son sürüm: yok
 - Son commit: 22 Ekim 2026 · Yıldız: 354 · Açık issue: 4 · Son sürüm: Yok
 - Değerlendirme: **Aktif, erken aşamada** — repo 14 Ekim 2026’da oluşturulmuş, son commit 22 Ekim’de. Aktif değişiklik var fakat uzun süreli bakım ve ölçekli kullanım geçmişi sınırlı. Veriler 23 Ekim 2026 tarihli GitHub API görünümünden alındı.
 

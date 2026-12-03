@@ -30,6 +30,7 @@ PDF ve doküman görüntülerini ajanların kullanabileceği yapıya çeviriyor:
 - **Dil/ekosistem:** dokümantasyon ağırlıklı Çince/İngilizce; WeChat/Discord merkezli destek; kurumsal SLA yok.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **4.388** · Fork: **306** · Açık issue/PR: **33** · Son push: 2026-11-06 · Son sürüm: yok
 - Son commit: **24 Ekim 2026** · Yıldız: **3.353** · Fork: 236 · Açık issue: **19** · Açık PR: 6 · Birleşmiş PR: 3
 - Sürüm: **yok** · 14 commit · 2 katkıcı · HF'de OXR-1.0 ağırlıkları · Docker/vLLM kurulumu
 - Değerlendirme: **erken araştırma/model yayını** — kod ve ağırlık var, üretim desteği ve sürüm disiplini yok; hızlı denemek için uygun, üretim için riskli.

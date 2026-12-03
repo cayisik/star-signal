@@ -27,6 +27,7 @@ Motion2Code, kodlama ajanlarına kısa motion-design videolarını düzenlenebil
 - Repo çok yeni; altı demo uzun dönem kalite ölçümü sayılmaz
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **372** · Fork: **35** · Açık issue/PR: **2** · Son push: 2026-10-20 · Son sürüm: yok
 - Son commit: **20 Ekim 2026** · Yıldız: **281** · Açık issue: **2** · Son sürüm: **GitHub Release yok**
 - Değerlendirme: **Erken aşama, görünür güncelleme temposu sınırlı.** Repo 20 Ekim 2026’da oluşturulmuş ve son commit de o gün yapılmış; yıldız sayısı tek başına olgunluk göstergesi değil.
 

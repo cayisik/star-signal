@@ -31,6 +31,7 @@ macOS Finder'a kurulan bir Finder Sync uzantısı + küçük yardımcı uygulama
 - Küçük yan etki: uzantının çalıştığı diskler Finder kenar çubuğunda Finder Menu ikonu alır (issue #14; ayarlardan kapatılabilir)
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **583** · Fork: **42** · Açık issue/PR: **13** · Son push: 2026-10-16 · Son sürüm: **v1.5.6** (2026-10-16)
 - Son commit: 14 Eki 2026 (dün) · Yıldız: ~434 · Fork: ~27 · Açık issue: 2 · Açık PR: 4
 - Son sürüm: v1.5.5 (14 Eki 2026) · 71 commit · 9 Eki 2026'da oluşturuldu (≈6 günlük)
 - Değerlendirme: **çok aktif ama çok genç** (ilk haftada 1.5.x'e geldi, çeviri PR'ları akıyor; tek geliştirici riski var)

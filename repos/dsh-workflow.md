@@ -30,6 +30,7 @@ DSH'nin yerleşik `workflow` aracı "bu seferlik birkaç işi paralel koştur" d
 - **Kırılgan ve dik öğrenme eğrisi:** 0.1.2-rc.1'de `session.events` çökmesi (#5), yeni Cordis'te eksik `inject` hatası (#2) var; trusted-local workflow ise Node host yetkisiyle çalışır, kum havuzu koruması yok.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **159** · Fork: **13** · Açık issue/PR: **6** · Son push: 2026-11-22 · Son sürüm: **v0.1.3** (2026-08-13)
 - Son commit: **14 Ekim 2026** (varsayılan dalda 13 Ağustos 2026) · Yıldız: **153** · Açık issue: **7** (6 issue + 1 PR) · Son sürüm: **v0.1.3 (13 Ağustos 2026)**; `v0.1.4` tag'i release'siz
 - Değerlendirme: **durgun** — yaklaşık üç aydır yeni sürüm yok, açık issue'ların hiçbiri kapatılmamış ve 0.2.x uyarlaması yalnızca bir dalda bekliyor.
 

@@ -27,6 +27,7 @@ cmux, Ghostty’nin terminal render motorunu kullanan yerel macOS terminal uygul
 - Sadece terminal isteyen kullanıcılar için tmux/WezTerm/Ghostty’ye kıyasla daha fazla arayüz ve ayar getiriyor
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **29.072** · Fork: **2.722** · Açık issue/PR: **13.511** · Son push: 2026-12-03 · Son sürüm: **v0.65.2.2** (2026-10-27)
 - Son commit: **27 Ekim 2026** · Yıldız: **28.551** · Açık issue: **3.741** · Son sürüm: **v0.65.2.2 (27 Ekim 2026)**
 - Değerlendirme: **Çok aktif, hızlı gelişiyor.** Aynı gün commit ve sürüm yayımlanmış. Büyük issue kuyruğu ve sık değişim, güncelleme öncesi sürüm notlarına bakmayı ve iş akışını doğrulamayı gerektiriyor.
 

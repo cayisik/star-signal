@@ -39,6 +39,7 @@ omux, birden çok Claude Code / Codex oturumunu tek pencerede toplayan, SwiftUI 
 - Worktree'ler dosyayı ayırıyor ama portu ayırmıyor; iki oturumun sunucusu aynı portta çakışabiliyor
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **194** · Fork: **42** · Açık issue/PR: **5** · Son push: 2026-11-29 · Son sürüm: **v0.12.7** (2026-11-29)
 
 - Son commit: **29 Kasım 2026** (bugün) · Yıldız: **191** · Fork: 41 · Açık issue: 1 (#87) · Açık PR: 1 (#90) · Son sürüm: **v0.12.7** (29 Kasım 2026)
 - Hacim: 334 commit, 25 sürüm, 47 test dosyası, 18 katkıcı, son 8 günde 68 commit ve 18 PR birleşti

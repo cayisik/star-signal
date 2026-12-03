@@ -34,6 +34,7 @@ OpenBB, kamuya açık (public) veriyi tek bir Python arayüzünde toplayan bir A
 - **Workspace ticari:** görsel arayüz ve kurumsal özellikler ücretli; açık kaynak kısmı veri katmanıyla sınırlı.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **76.009** · Fork: **7.947** · Açık issue/PR: **115** · Son push: 2026-11-29 · Son sürüm: **ODP** (2026-09-30)
 - Son commit: **1 Kasım 2026** (`53d4dcc`) · Yıldız: **75.009** · Fork: 7.832 · Açık issue: **102** · Son sürüm: **openbb-v5.0.0 / Open-Data-Platform-v2.0.0 (30 Eylül 2026)**
 - Oluşturulma: 20 Aralık 2020 · 100+ katkıcı · ~2.4 GB repo · Varsayılan dal: `develop`
 - Değerlendirme: **aktif** — düzenli sürüm ve katkı trafiği; lisans ve org değişikliği ayrıca doğrulanmalı

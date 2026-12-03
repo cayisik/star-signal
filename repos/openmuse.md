@@ -36,6 +36,7 @@ OpenMuse, Meta Muse tarzı bir "kişisel ajan" uygulamasının açık kaynak isk
 - **Çok genç ve oynak:** 15 Eylül 2026'da oluşturuldu, release/tag yok, 125 commit; API'ler değişebilir. Telemetri varsayılan açık (PostHog) ve web araması sorguları Parallel'a gidiyor. Ayrıca aynı adı taşıyan `diggerhq/openmuse` ile karıştırma riski var.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **6.647** · Fork: **988** · Açık issue/PR: **73** · Son push: 2026-12-02 · Son sürüm: yok
 
 - Son commit: 6 Ekim 2026 (main); 21 Ekim 2026'da başka dallarda push etkinliği var · Yıldız: 5.415 · Açık issue: 12 (+49 açık PR) · Son sürüm: yok
 - Değerlendirme: **aktif** (hızlı büyüyen, alpha aşamasında bir proje)

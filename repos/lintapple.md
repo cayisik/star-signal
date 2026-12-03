@@ -30,6 +30,7 @@
 - Node 22+ ve JS ekosistemi şartı; framework'e özel değil, genel DOM odaklı
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **610** · Fork: **13** · Açık issue/PR: **20** · Son push: 2026-12-03 · Son sürüm: **v0.1.23** (2026-10-16)
 - Son commit: 12 Eki 2026 (3 gün önce) · Yıldız: ~491 · Fork: ~8 · Açık issue: 0 · Açık PR: 0
 - Son sürüm: v0.1.21 (npm) · 37 commit · 7 Eki 2026'da oluşturuldu
 - Değerlendirme: **aktif ama çok genç** (tek geliştirici, 1 haftalık proje; sürüm temposu iyi ve 0 açık issue temiz bir sinyal, ama olgunluk yok)

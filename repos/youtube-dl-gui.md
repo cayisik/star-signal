@@ -32,6 +32,7 @@ yt-dlp'nin komut satırı gücünü, komut satırına dokunmadan kullanmanı sa�
 - **Az bakımcı:** 20 katkıcı, ama son dönemdeki commit'ler ağırlıklı olarak otomatik bağımlılık güncellemeleri.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **9.808** · Fork: **702** · Açık issue/PR: **103** · Son push: 2026-10-31 · Son sürüm: **app-v3.2.1** (2026-07-05)
 - Son commit (`main`): **1 Ağustos 2026** (`c402ee3`) · Yıldız: **9.623** · Fork: 684 · Açık issue: **96** · Son sürüm: **app-v3.2.1 (5 Temmuz 2026)**, toplam 38
 - Oluşturulma: 2 Nisan 2020 · 419 dosya · ~240 MB · 20 katkıcı · Rust + TypeScript + Vue 3 + Tauri
 - Değerlendirme: **bakımda/durgun** — çalışan bir sürüm var, ama 3 aydır gerçek geliştirme yok ve kullanıcı sorunları birikiyor

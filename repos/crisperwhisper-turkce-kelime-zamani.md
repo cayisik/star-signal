@@ -33,6 +33,7 @@ Konuşmayı **olduğu gibi** yazan (verbatim) bir konuşma-metin hattı: dolgu s
 - **Dil kapsamı test edilmemiş:** Türkçe ve İngilizce ölçülmüş; diğer diller "deneysel" ve hizalama modeli indirmesi gerekiyor. Japonca örnekte CER %9,4.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **132** · Fork: **23** · Açık issue/PR: **0** · Son push: 2026-11-27 · Son sürüm: yok
 - Son commit: **23 Ekim 2026** (`2ca4b16`) · Yıldız: **103** · Fork: 11 · Açık issue: **0** · Son sürüm: **yok**
 - Oluşturulma: 23 Ekim 2026 · 40 dosya · ~239 KB · Python · Apache-2.0 (kod)
 - Değerlendirme: **durgun/yeni** — tek günlük yayın, 10 gündür hareket yok; dokümantasyon olgunluğu repo geçmişinden yüksek

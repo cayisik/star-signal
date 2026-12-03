@@ -31,6 +31,7 @@
 - **Skill anlık görüntüleri sabit commit'te:** bağımsız repolardaki gelişmeler eklentiye gecikmeli yansıyor; `skills/` dizinini elle düzenlemek desteklenmiyor
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **1.195** · Fork: **67** · Açık issue/PR: **8** · Son push: 2026-11-30 · Son sürüm: yok
 - Son commit: **5 Kasım 2026** · Yıldız: **638** · Açık issue: **2** · Son sürüm: **npm 0.1.4** (GitHub release yok)
 - Değerlendirme: **Aktif ama kırılgan.** Yıldız ve forklama hızı yüksek, son commit üç gün önce; öte yandan tek kişi, sıfır release, açık güvenlik önerisi ve 0.1.x sürüm. "Üretimde kullanılır" demek için erken.
 

@@ -30,6 +30,7 @@ DSH Web'de bir tur çalışırken görünen "Deep diving…" / "深度求索中�
 - **Güvenlik yüzeyi ve hızlı değişim:** yerel HTTP config rotası (same-origin + renk whitelist ile korunuyor) ve 0.x sürüm hattında sık davranış değişikliği var.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **241** · Fork: **7** · Açık issue/PR: **4** · Son push: 2026-12-01 · Son sürüm: **v0.38.0** (2026-10-26)
 - Son commit: **3 Kasım 2026** · Yıldız: **220** · Açık issue: **5** (3 issue + 2 PR) · Son sürüm: **v0.38.0 (26 Ekim 2026)**, toplam 74 release
 - Değerlendirme: **aktif** — haftalık düzeltme ve otomasyonlu sürüm akışı sürüyor; ancak açık #146 gerçek bir kalıcılık hatası ve 2 ifade PR'ı birikmiş durumda.
 

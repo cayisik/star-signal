@@ -28,6 +28,7 @@ Ollaya, metin üretmeyen karar modellerini (sınıflandırma, skor ve seçenek s
 - Çok genç proje ve hızlı değişen model kataloğu; sürüm ve model etiketlerini sabitlemek gerekebilir
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **1.498** · Fork: **96** · Açık issue/PR: **10** · Son push: 2026-12-01 · Son sürüm: **v0.18.0** (2026-10-25)
 - Son commit: **26 Ekim 2026** · Yıldız: **1.405** · Açık issue: **2** · Son sürüm: **v0.18.0 (25 Ekim 2026)**
 - Değerlendirme: **Çok aktif, erken aşama.** 23 Eylül 2026’da açılmış; hızlı sürüm ve model ekleme temposu olumlu, ancak olgunluk ve uzun dönem uyumluluk henüz kanıtlanmış değil.
 

@@ -31,6 +31,7 @@ Klasik Git, saatlerce çalışıp tek push yapan insanlar için tasarlandı; bin
 - **Benchmark tekrarlanmamış:** 0.3.0 ağacında iki koşu; 0.4.0 için tekrarlanmamış.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **935** · Fork: **95** · Açık issue/PR: **4** · Son push: 2026-11-22 · Son sürüm: **v0.4.2** (2026-11-05)
 - Son commit: **5 Kasım 2026** · Yıldız: **1.036** · Fork: 106 · Açık issue: **1** (lisans) · Açık PR: 1 · Birleşmiş PR: 5
 - Son sürüm: **v0.4.0 (23 Ekim 2026)**, toplam 5 · 403 commit · 4 katkıcı · ~30 MB repo
 - Değerlendirme: **aktif ama erken** — hızlı geliştirme ve ciddi test var; lisans sorunu ve ölçek kanıtı üretim öncesi çözülmeli.

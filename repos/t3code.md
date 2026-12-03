@@ -30,6 +30,7 @@ t3code kendi ajanını üretmiyor; makinede zaten kurulu ve giriş yapılmış a
 - **T3 Connect bulut rölesi ticari kapı:** ücretsizde 3 makine; 10 makine için T3 Chat Pro, 100 için Premier gerekiyor. Self-host/Tailscale ile aşılabilir ama "tamamen ücretsiz" değil.
 
 ## Repo sağlığı
+- **Canlı (2026-12-03):** Yıldız: **87.847** · Fork: **15.247** · Açık issue/PR: **4.201** · Son push: 2026-12-03 · Son sürüm: **v0.1.13** (2026-11-26)
 - Son commit: 1 Aralık 2026 · Yıldız: 85.7k · Fork: 15k · Açık issue: 3.981 · Son sürüm: v0.1.13 (26 Kasım 2026; nightly'ler günlük)
 - Katkı: ~1.466 katkımcı, son 30 günde 6.700+ PR merge; son 7 günde 864 issue açıldı / 711 kapandı
 - Değerlendirme: **aktif** (olağanüstü hızlı; buna karşılık issue kuyruğu büyüyor)
