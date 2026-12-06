@@ -1,6 +1,6 @@
 # github-okuma kataloğu
 
-> Üretildi: 2026-12-03 16:13 · Kaynak: `repos/*.md` (147 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-06 10:40 · Kaynak: `repos/*.md` (147 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
@@ -134,7 +134,7 @@ _Beceriler, metod paketleri, orkestrasyon, terminal_
 - **claude-show-your-work** — Claude Code'un ürettiği görselleri ve ekran kayıtlarını, kitty grafik protokolünü destekleyen terminallerde (Ghostty, kitty, Warp vs.) doğrudan… · [repo](https://github.com/iamumeransari/claude-show-your-work) · TypeScript · MIT · ⭐ 331
 - **claude-skills-edited** — Addy Osmani, Anthropic, Corey Haines, Emil Kowalski, Matt Pocock, shadcn, GSAP, Vercel, ibelick ve Jakub Krehel gibi yazarların yayımladığı 59… · [repo](https://github.com/hsynozdamar-byte/claude-skills-edited) · Markdown (SKILL.md + TS/TSX betikleri) · Karma — beceri başına MIT (55) ve Apache-2.0 (2) · ⭐ 63
 - **cmux** — cmux, Ghostty’nin terminal render motorunu kullanan yerel macOS terminal uygulamasıdır. Dikey sekmeler, bölünmüş paneller, ajan bildirimleri ve… · [repo](https://github.com/manaflow-ai/cmux) · Swift · Masaüstü uygulaması GPL-3.0-or-later; web/ ve belirtilen sunucu servisleri BSL 1.1 · ⭐ 29.072
-- **content-skills** — Kısa video üreticileri için yazılmış, SKILL.md standardına uyan yedi beceriden oluşan bir set. Şemsiye beceri (viral-short-form) kanca seçenekleri… · [repo](https://github.com/vyralcontent/content-skills) · Markdown (SKILL.md) · MIT · ⭐ 338
+- **content-skills** — Kısa video üreticileri için yazılmış, SKILL.md standardına uyan yedi beceriden oluşan bir set. Şemsiye beceri (viral-short-form) kanca seçenekleri… · [repo](https://github.com/vyralcontent/content-skills) · Markdown (SKILL.md) · MIT · ⭐ 353
 - **ECC** — Kendisini "agent harness performans optimizasyon sistemi" olarak tanımlıyor: beceriler (skills), "instincts", hafıza, güvenlik ve araştırma-öncelikli… · [repo](https://github.com/affaan-m/ECC) · JavaScript · MIT · ⭐ 315.523
 - **git-ai** — Klasik Git, saatlerce çalışıp tek push yapan insanlar için tasarlandı; binlerce kısa ömürlü ajan aynı dala yazınca clone, merge kuyruğu ve istemci… · [repo](https://github.com/feder-cr/git-ai) · Go · MIT (repo iddiası; bundled Git/GitLab kökenli kodlar için lisans belirsizliği var) · ⭐ 935
 - **Harp** — Harp, açık kaynak Warp terminalinin gayriresmî bir fork’udur. Sekme çubuğunu, birden fazla Claude Code ve Codex oturumunun çalışıyor, sizden yanıt… · [repo](https://github.com/dominikmartn/harp) · Rust · AGPL-3.0 (README’ye göre warpui ve warpui_core crate’leri MIT) · ⭐ 726
