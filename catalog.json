@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-06 10:40",
+  "generated": "2026-12-07 16:11",
   "source": "repos/*.md",
-  "count": 147,
+  "count": 148,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -2370,6 +2370,28 @@
       "verdict_skip": "Gerçekçi çekim gerekiyorsa, kod ortamı kuramıyorsan, ticari kullanım için net lisans gerekiyorsa veya düzenli güncellenen, videoları içinde barındıran bir kütüphane bekliyorsan.",
       "theme": "video",
       "file": "repos/opus-video-prompts.md"
+    },
+    {
+      "slug": "orca",
+      "name": "orca",
+      "title": "orca — birden fazla kodlama ajanını paralel çalıştırıp yönetmeye yarayan açık kaynak ajan IDE'si",
+      "url": "https://github.com/stablyai/orca",
+      "language": "TypeScript (yanında Rust, Swift, Kotlin)",
+      "license": "MIT",
+      "summary": "Orca, kendi aboneliklerinle kullandığın CLI kodlama ajanlarını (Claude Code, Codex, OpenCode, Grok, Cursor ve daha fazlası) aynı arayüzden başlatıp yönetmeni sağlayan bir masaüstü uygulaması. Her ajanı ayrı bir git worktree'sinde izole çalıştırır; diff inceleme, tarayıcı, terminal ve görev listesi aynı pencerede durur. Kendi modelini sunmaz: ajanları ve faturalarını sen getirirsin. Desktop…",
+      "use_cases": [
+        "Aynı repoda birden çok ajanı paralel worktree'lerde çalıştırma",
+        "Ajan çıktısını diff üzerinde satır satır inceleyip notu doğrudan ajana geri gönderme",
+        "Slack, Linear veya GitHub'dan bot çağırarak bug düzeltme → test edilmiş PR",
+        "Uzun süren işleri SSH host veya VM'de sürdürme, laptop kapalıyken devam etme",
+        "Telefondan bildirim alıp ajan sana ihtiyaç duyduğunda cevap verme"
+      ],
+      "health": "Son commit: 2026-12-07 · Yıldız: 162.223 · Açık issue: 11.524 · Son sürüm: v1.4.295 (2026-12-07) · Değerlendirme: aktif (çok aktif; günde birden fazla sürüm çıkıyor)",
+      "stars": null,
+      "verdict_use": "Birden çok CLI ajanını paralel yönetmek, inceleme + bot + worktree'yi tek yerde toplamak, MIT ve çok platformlu bir çözüm istiyorsan; uzaktan/telefondan kontrol gerekiyorsa.",
+      "verdict_skip": "Tek ajanla sıradan iş yapıyorsan, kararlı uzun vadeli bir arayüz/API istiyorsan, tüm trafiğin kendi altyapında kalması şartsa veya modeli lokalde çalıştırmak istiyorsan.",
+      "theme": "ajan",
+      "file": "repos/orca.md"
     },
     {
       "slug": "owly",

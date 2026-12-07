@@ -1,6 +1,6 @@
 # github-okuma kataloğu
 
-> Üretildi: 2026-12-06 10:40 · Kaynak: `repos/*.md` (147 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-07 16:11 · Kaynak: `repos/*.md` (148 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
@@ -13,7 +13,7 @@
 | Web arama ve tarayıcı | 6 |
 | Hafıza ve bilgi tabanı | 10 |
 | Model ve veri | 9 |
-| Ajan becerileri ve harness | 33 |
+| Ajan becerileri ve harness | 34 |
 | Medya ve dosya | 3 |
 | Sistem ve macOS | 8 |
 | Doküman ve ofis | 2 |
@@ -120,7 +120,7 @@ _ML modelleri, çıkarım, veri işleme_
 - **vegaml** — Vega'ya bir metin (durum) ve cevabın tipi önceden sabitlenmiş bir soru verirsiniz; serbest metin üretmeden doğrudan kullanılabilir bir cevap… · [repo](https://github.com/NandhaKishorM/vegaml) · Python · Apache-2.0 · ⭐ 324
 - **z-image-turbo-pascal-4gb (Sınırsız Foto)** — Z-Image-Turbo'yu (6,6 GB Q8_0 GGUF) 4 GB VRAM'li GTX 1050 Ti'de, 768x1344 çözünürlükte, tam kalitede çalıştıran Windows kurulumu.… · [repo](https://github.com/alexturkey/z-image-turbo-pascal-4gb) · Python (kurulum/üretim betikleri; motor C++/CUDA yamaları) · Apache-2.0 (motor yamaları MIT) · ⭐ 206
 
-## Ajan becerileri ve harness (33)
+## Ajan becerileri ve harness (34)
 _Beceriler, metod paketleri, orkestrasyon, terminal_
 
 - **Aegis** — Aegis bir çalışma zamanı güvenlik duvarı ya da kod tarayıcısı değil; kodlama ajanının çalışma biçimini disipline eden bir "metod paketi". Ajanın kod… · [repo](https://github.com/GanyuanRan/Aegis) · Python · MIT · ⭐ 1.461
@@ -147,6 +147,7 @@ _Beceriler, metod paketleri, orkestrasyon, terminal_
 - **OpenBot** — OpenBot, her AI ajanına ayrı bir bilgisayar veriyor: kendi Chromium tarayıcısı, kendi giriş bilgileri (login'ler), kendi dosya alanı ve sadece senin… · [repo](https://github.com/CopilotKit/OpenBot) · TypeScript (ayrıca Rust, Python) · MIT · ⭐ 14.571
 - **OpenDots** — OpenDots, OpenAI'ın "Dots" ürününün açık kaynak muadili olarak CopilotKit tarafından yayınlanan bir uygulama iskeleti (template). Her biri kendi… · [repo](https://github.com/CopilotKit/OpenDots) · TypeScript · MIT · ⭐ 6.862
 - **OpenMuse** — OpenMuse, Meta Muse tarzı bir "kişisel ajan" uygulamasının açık kaynak iskeleti. Ajana kalıcı bir Chromium tarayıcısı, isteğe bağlı izole Linux… · [repo](https://github.com/CopilotKit/openfuse) · TypeScript · MIT (depo); CopilotKit Intelligence ayrı ve MIT dışı · ⭐ 6.647
+- **orca** — Orca, kendi aboneliklerinle kullandığın CLI kodlama ajanlarını (Claude Code, Codex, OpenCode, Grok, Cursor ve daha fazlası) aynı arayüzden başlatıp… · [repo](https://github.com/stablyai/orca) · TypeScript (yanında Rust, Swift, Kotlin) · MIT
 - **ponytail** — Tek bir prompt'u (skills/ponytail/SKILL.md) yirmiye yakın ajana aynı şekilde yerleştiren bir beceri. Ajanın işi anlamasını engellemiyor; çözümü… · [repo](https://github.com/DietrichGebert/ponytail) · JavaScript (asıl ürün tek bir prompt) · MIT · ⭐ 203.891
 - **Reason Network** — Reason Network, ekip arkadaşlarının bilgisayarlarındaki coding agent oturumlarının görünmesini ve birbirine mesaj göndermesini sağlayan yerel daemon… · [repo](https://github.com/reason-machines/reason-network) · Rust · MIT veya Apache-2.0 · ⭐ 1.862
 - **replica-skill** — Claude Code için yazılmış 11 parçalı bir "uygulama klonlama" hattı: /replica-recon hedef uygulamanın ekranlarını, akışlarını ve veri modelini… · [repo](https://github.com/Jakeschincariol/replica-skill) · Python (yardımcı araçlar) · MIT · ⭐ 11.242
