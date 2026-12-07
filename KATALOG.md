@@ -1,12 +1,12 @@
 # github-okuma kataloğu
 
-> Üretildi: 2026-12-07 16:11 · Kaynak: `repos/*.md` (148 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-07 17:00 · Kaynak: `repos/*.md` (149 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
 |---|---|
 | Ses ve konuşma | 5 |
-| Video ve animasyon | 13 |
+| Video ve animasyon | 14 |
 | Tasarım ve arayüz | 11 |
 | Finans ve trading | 10 |
 | Güvenlik ve OSINT | 5 |
@@ -28,7 +28,7 @@ _TTS, STT, dikte, ses analizi ve üretimi_
 - **VoiceStudio** — Sesi buluta göndermeden, kendi bilgisayarında konuşma üreten bir masaüstü uygulaması. Kısa bir kayıttan ses klonluyor ("3 saniye yeter" iddiası)… · [repo](https://github.com/debpalash/voicestudio) · Python (Electron/TypeScript masaüstü arayüzü) · AGPL-3.0 · ⭐ 121.986
 - **voxcpm2-turkce-ses-tasarimi** — VoxCPM2 (2B parametreli TTS modeli) üzerine kurulu, Türkçe odaklı bir ses tasarım aracı. İngilizce bir tarifle ("kalın sesli, sıcak tonlu bir… · [repo](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi) · Python (+ Swift) · Apache-2.0 · ⭐ 502
 
-## Video ve animasyon (13)
+## Video ve animasyon (14)
 _Kodla video, render, motion design_
 
 - **awesome-opus5-5-videos** — İnsanların Claude Opus 5.5'e kod yazdırarak ürettiği kısa videoların (motion graphic, explainer, 3D sahne, oyun) promptlarını tek yerde topluyor. Her… · [repo](https://github.com/yihui-dev/awesome-opus5-5-videos) · yok (Markdown + JSON) · MIT · ⭐ 17.052
@@ -43,6 +43,7 @@ _Kodla video, render, motion design_
 - **Motion2Code** — Motion2Code, kodlama ajanlarına kısa motion-design videolarını düzenlenebilir SVG ve GSAP animasyonları olarak yeniden kurmayı öğreten skill ve araç… · [repo](https://github.com/lovisdotio/motion2code) · HTML (repo içeriği; yardımcı betikler Python) · MIT · ⭐ 372
 - **motionmaxxing** — motionmaxxing, Claude Code veya SKILL.md okuyan herhangi bir AI ajanına hareketli grafik (motion graphics) prodüksiyonu öğreten bir skill klasörü.… · [repo](https://github.com/Tejashmakwana/motionmaxxing) · JavaScript (Node + Python scriptleri) · Apache-2.0 (gömülü GSAP istisnası var) · ⭐ 1.970
 - **opus-video-prompts** — Opus 5.5'in video dosyası üretmediğini, bunun yerine HTML Canvas, p5.js, Three.js, Remotion, Manim gibi araçlarla her kareyi kodladığını anlatır.… · [repo](https://github.com/joeseesun/opus-video-prompts) · Yok (sadece Markdown + JSON) · Belirtilmemiş · ⭐ 1.320
+- **VideoTurko** — stable-diffusion.cpp için küçük bellek/zamanlama yamaları ve çalıştırma tarifleri topluyor; böylece MiniMax H3 video modeli (HyperFlow Flash 13.7B… · [repo](https://github.com/alexturkey/VideoTurko) · Python (GitHub'a göre; betiklerin çoğu PowerShell) · MIT (kod) · model: MiniMax H3 Community License
 - **yumurta-stili** — Sosyal medyada 10–35 milyon izlenen "yumurta kafa" animasyonlu hikâye Shorts'larının stilini ölçerek yeniden üretmek için yazılmış bir ajan becerisi… · [repo](https://github.com/kodlaciz/yumurta-stili) · JavaScript · MIT · ⭐ 87
 
 ## Tasarım ve arayüz (11)

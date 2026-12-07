@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-07 16:11",
+  "generated": "2026-12-07 17:00",
   "source": "repos/*.md",
-  "count": 148,
+  "count": 149,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -3096,6 +3096,28 @@
       "verdict_skip": "Hafif, tek dosyalık bir çözüm arıyorsan; 0.1.x hareketliliğini ve 20 MB'lık kod tabanını bakım yükü olarak görüyorsan; canlı otonom işlem için hazır olduğunu düşünmüyorsan; çıktıdaki sayıları doğrulamadan karar vereceksen.",
       "theme": "finans",
       "file": "repos/Vibe-Trading.md"
+    },
+    {
+      "slug": "VideoTurko",
+      "name": "VideoTurko",
+      "title": "VideoTurko — 4 GB ekran kartında MiniMax H3 video modelini çalıştıran bellek yamaları ve tarifler",
+      "url": "https://github.com/alexturkey/VideoTurko",
+      "language": "Python (GitHub'a göre; betiklerin çoğu PowerShell)",
+      "license": "MIT (kod) · model: MiniMax H3 Community License",
+      "summary": "stable-diffusion.cpp için küçük bellek/zamanlama yamaları ve çalıştırma tarifleri topluyor; böylece MiniMax H3 video modeli (HyperFlow Flash 13.7B Q4_K_M GGUF; metin kodlayıcı ayrı bir 32B Qwen3-VL) 4 GB'lık bir GTX 1050 Ti'de çalışabiliyor. Tek geçişte 209 kareye (8.7 sn, 640x384, 24 fps) kadar metinden video, görüntüden video için 192 kare. Model ağırlıkları repoda yok; kurulum betiği onları…",
+      "use_cases": [
+        "Düşük VRAM'li NVIDIA kartlarda yerel video üretimi",
+        "Metinden videoya, görüntüden videoya (-InitImg) ve ilk-son kare (FLF) klipleri",
+        "stable-diffusion.cpp'yi düşük bellekte denemek",
+        "Hız profilleriyle daha yüksek çözünürlük veya daha uzun klip (832x480, 896x512, 260 kare)",
+        "Kendi kartının ölçümünü PR ile tabloya eklemek"
+      ],
+      "health": "Son commit: 2026-12-07 · Yıldız: 345 · Açık issue: 0 · Son sürüm: v0.1.4 (2026-11-27) · Değerlendirme: aktif (genç repo: 2026-11-19'da açılmış, neredeyse her gün güncelleniyor)",
+      "stars": null,
+      "verdict_use": "4 GB NVIDIA kartın varsa, Windows'ta H3'ü yerelde denemek istiyorsan, lisansın toprak/yayın kısıtlarına uyabiliyorsan ve deneysel bir projeye razıysan.",
+      "verdict_skip": "8+ GB kartın varsa (upstream/ComfyUI daha hızlı), tek tıkla kararlı kurulum bekliyorsan, AB/UK/Güney Kore/ABD'de yaşıyor veya orada yayınlayacaksan, üretim ortamı için veya Linux'ta GPU işi için (deneysel).",
+      "theme": "video",
+      "file": "repos/VideoTurko.md"
     },
     {
       "slug": "voicestudio",
