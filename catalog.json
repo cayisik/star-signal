@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-07 17:00",
+  "generated": "2026-12-08 09:13",
   "source": "repos/*.md",
-  "count": 149,
+  "count": 150,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -2128,6 +2128,28 @@
       "verdict_skip": "Ticari kullanıma açık lisans, düşük donanım maliyeti, kaynak gösterilebilir/kanıtlı geçmiş erişimi veya olgun üretim garantisi gerekiyorsa.",
       "theme": "veri",
       "file": "repos/MemT-1.0.md"
+    },
+    {
+      "slug": "monid",
+      "name": "monid",
+      "title": "monid — \"agent araçları için OpenRouter\" platformunun açık konektör katmanı",
+      "url": "https://github.com/monid-ai/monid",
+      "language": "TypeScript",
+      "license": "MIT",
+      "summary": "Monid, AI ajanlarının tek bir bakiye ve anahtarla 2.000'den fazla ücretli araca (web arama, kazıma, şirket/kişi zenginleştirme, medya üretimi vb.) erişmesini sağlayan bir pazar yeri; bu repo ise onun konektör katmanı. Her sağlayıcı ve uç nokta, defineProvider / defineEndpoint ile bildirimsel (declarative) olarak tanımlanıyor: istek şeması, zaman aşımları ve kullanım (ücret) modeli kodun…",
+      "use_cases": [
+        "Kendi API'nizi Monid kataloğuna konektör olarak eklemek (PR ile).",
+        "Platformun ücret modellerini ve istek sözleşmesini incelemek, kendi entegrasyonunu yazmak.",
+        "Motoru yerelde kendi sağlayıcı anahtarlarınızla çalıştırmak (deno task engine:run).",
+        "Referans konektör (connectors/exa) üzerinden desen öğrenmek.",
+        "Katalog ve uç nokta sözleşmelerini CLI'dan sorgulamak (deno task catalog ...)."
+      ],
+      "health": "Son commit: 2026-12-03 · Yıldız: ~6.236 · Açık issue: 267 · Son sürüm: catalog-v0.0.5 (2026-11-03) · Değerlendirme: aktif (Aralık 2026 itibarıyla düzenli commit, hızlı büyüyen ekip)",
+      "stars": null,
+      "verdict_use": "Kendi API'nizi ajan-erişimli kataloğa açmak, ücretlendirme/şema desenini incelemek veya yerelde motoru denemek için.",
+      "verdict_skip": "Deno kurmak istemiyorsanız, barındırılan ürünün tüm davranışını bu repodan bekliyorsanız ya da gizlilik/sözleşme garantisi olmadan müşteri kişisel verisi işleyecekseniz.",
+      "theme": "diger",
+      "file": "repos/monid.md"
     },
     {
       "slug": "motion2code",
