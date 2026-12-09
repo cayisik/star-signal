@@ -1,13 +1,13 @@
 # github-okuma kataloğu
 
-> Üretildi: 2026-12-08 14:32 · Kaynak: `repos/*.md` (151 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-09 21:57 · Kaynak: `repos/*.md` (152 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
 |---|---|
 | Ses ve konuşma | 5 |
 | Video ve animasyon | 14 |
-| Tasarım ve arayüz | 11 |
+| Tasarım ve arayüz | 12 |
 | Finans ve trading | 10 |
 | Güvenlik ve OSINT | 5 |
 | Web arama ve tarayıcı | 6 |
@@ -46,12 +46,13 @@ _Kodla video, render, motion design_
 - **VideoTurko** — stable-diffusion.cpp için küçük bellek/zamanlama yamaları ve çalıştırma tarifleri topluyor; böylece MiniMax H3 video modeli (HyperFlow Flash 13.7B… · [repo](https://github.com/alexturkey/VideoTurko) · Python (GitHub'a göre; betiklerin çoğu PowerShell) · MIT (kod) · model: MiniMax H3 Community License
 - **yumurta-stili** — Sosyal medyada 10–35 milyon izlenen "yumurta kafa" animasyonlu hikâye Shorts'larının stilini ölçerek yeniden üretmek için yazılmış bir ajan becerisi… · [repo](https://github.com/kodlaciz/yumurta-stili) · JavaScript · MIT · ⭐ 87
 
-## Tasarım ve arayüz (11)
+## Tasarım ve arayüz (12)
 _UI/UX becerileri, tema, görsel kalite_
 
 - **ai-iso-skill (iso-figure)** — Claude Code ve Claude.ai için hazırlanmış bir skill (yetenek dosyası). Kurduktan sonra "Fig 4, bir masa synthesizer'ı" diye istiyorsun; Claude tek… · [repo](https://github.com/MrBongoC/ai-iso-skill) · Yok — içerik Markdown, örnekler HTML/SVG · MIT · ⭐ 389
 - **anatomy** — Agent skill'i (Claude Code, Antigravity, OpenCode, Codex, MiniMax Code): tek satırlık bir fikir verirsin, agent o fikrin çalışma prensibi olan… · [repo](https://github.com/wheresryan22/anatomy) · JavaScript (+ TypeScript, CSS) · MIT · ⭐ 30.259
 - **chat-demo** — DeepSeek'in kendi API'si için yayımladığı resmî web sohbet istemcisi. Uygulama sunucusu yok: tarayıcı doğrudan ${apiOrigin}/anthropic/v1 adresine… · [repo](https://github.com/deepseek-ai/chat-demo) · TypeScript (React 18 + rspack) · MIT · ⭐ 5.624
+- **claude-drawing-skill** — Midjourney/DALL·E gibi görüntü üretim modellerine hiç bulaşmadan, Claude Code'a sahneyi Python koduyla "çizdiren" bir skill ve hazır bir boyama… · [repo](https://github.com/cloveric/claude-drawing-skill) · Python · MIT · ⭐ 613
 - **hairline** — Bir hero görseli veya dokümantasyon süsü olarak kullanılan, ince çizgilerle çizilmiş izometrik figürler. Her figür fare/parmak hareketine göre… · [repo](https://github.com/lucasmarkes/hairline) · TypeScript · MIT · ⭐ 4.337
 - **hallmark** — Claude Code, Codex, Cursor ve OpenCode için yazılmış bir tasarım skill'i. Sayfayı kurarken 50 materyallik katalogdan üç tema seçiyor, sayfayı… · [repo](https://github.com/Nutlope/hallmark) · CSS/HTML/JS (+Python) · MIT · ⭐ 65.702
 - **impeccable** — Kodlama ajanlarına tasarım dili kazandıran bir komut seti. npx impeccable install ile projenin köküne kuruluyor, ajan yeniden yüklenince /impeccable… · [repo](https://github.com/pbakaus/impeccable) · Rust (+JS/TS) · Apache-2.0 · ⭐ 121.185

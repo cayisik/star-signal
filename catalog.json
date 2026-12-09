@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-08 14:32",
+  "generated": "2026-12-09 21:57",
   "source": "repos/*.md",
-  "count": 151,
+  "count": 152,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -452,6 +452,28 @@
       "verdict_skip": "Kesin arama hacmi/sıralama ölçümü veya profesyonel ücretli ASO platformuna eşdeğer pazar verisi bekliyorsan.",
       "theme": "ajan",
       "file": "repos/claude-code-aso-skill.md"
+    },
+    {
+      "slug": "claude-drawing-skill",
+      "name": "claude-drawing-skill",
+      "title": "claude-drawing-skill — Görüntü üretim modeli kullanmadan, Claude'un numpy + Pillow ile kod yazarak 83 farklı tarzda illüstrasyon ürettiği Claude Code skill'i",
+      "url": "https://github.com/cloveric/claude-drawing-skill",
+      "language": "Python",
+      "license": "MIT",
+      "summary": "Midjourney/DALL·E gibi görüntü üretim modellerine hiç bulaşmadan, Claude Code'a sahneyi Python koduyla \"çizdiren\" bir skill ve hazır bir boyama kütüphanesi. 83 tarz var: su mürekkebi (水墨), suluboya, yağlı boya, ukiyo-e tahta baskı, vitray, Roma mozaiği, Art Deco, gölge oyunu, piksel art, çocuk kitabı illüstrasyonu gibi. Her tarzın lib/ altında kendi modülü, examples/ altında çalışır bir örneği ve…",
+      "use_cases": [
+        "Blog yazısı, kitap/reels kapağı ve sunumlar için spot illüstrasyon üretmek (her tarz için hazır örnek betik var).",
+        "Videoya \"çizim adım adım oluşuyor\" hissi verecek draw-on GIF'ler üretmek (--stages çıktısı kare kare kaydediliyor; repoda 91 örnek GIF var).",
+        "Aynı sahnenin tohum (seed) değiştirerek tutarlı varyantlarını üretmek: aynı tohum = aynı görsel, marka/karakter tutarlılığı için birebir.",
+        "GPU'suz, çevrimdışı ve API anahtarı/kota derdi olmadan lokalde görsel üretmek (sadece CPU'da numpy + Pillow).",
+        "Kendi tarzını eklemek: her tarz lib/<stil>.py modülü + örnek betik düzeninde; core.py ve inkpaint.py ortak araçları veriyor."
+      ],
+      "health": "Son commit: 2026-11-08 · Yıldız: 613 · Açık issue: 2 · Son sürüm: yok · Değerlendirme: bakımda (Eylül–Kasım 2026 arası 45 commit ile hızlı büyümüş, son committen bu yana ~1 ay geçmiş; tek geliştirci, release yok, test/CI yok)",
+      "stars": 613,
+      "verdict_use": "Kodla üretilmiş, tarzı belli ve tekrarlanabilir illüstrasyonlar (kapak, spot çizim, draw-on GIF) istiyorsanız, çevrimdışı/CPU çalışmak ve aynı tohumu aynı görseli vermesini istiyorsanız.",
+      "verdict_skip": "Fotogerçekçi ya da tamamen serbest kompozisyonlu görseller gerekiyorsa; tek geliştiricili, testsiz ve releasesiz bir repoya üretim hattınızı bağlamak istemiyorsanız (önce Pillow tabanını güncelleyin).",
+      "theme": "tasarim",
+      "file": "repos/claude-drawing-skill.md"
     },
     {
       "slug": "claude-mem",

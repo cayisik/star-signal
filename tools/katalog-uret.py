@@ -43,7 +43,7 @@ for _theme, _slugs in {
     "video": "ClaudeAnimationBase awesome-opus5-5-videos cinecode editonny explainroo hyperframes "
              "hyperframes-vs-motionmaxxing manimgx motion2code motionmaxxing opus-video-prompts dsh-media-desk "
              "yumurta-stili VideoTurko",
-    "tasarim": "ai-iso-skill anatomy chat-demo emilkowalski-skills hairline hallmark impeccable "
+    "tasarim": "ai-iso-skill anatomy chat-demo claude-drawing-skill emilkowalski-skills hairline hallmark impeccable "
                "juliobsz-skills lintapple lucian-uxui-prompt scroll-craft",
     "finans": "TradingAgents Vibe-Trading Kronos daily_stock_analysis day-trader-skill trader-skill "
               "freqtrade tick-stock-panel OpenBB aurelio-finance",
