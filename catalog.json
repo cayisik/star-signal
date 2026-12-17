@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-17 15:08",
+  "generated": "2026-12-17 15:25",
   "source": "repos/*.md",
-  "count": 153,
+  "count": 154,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -1952,6 +1952,28 @@
       "verdict_skip": "Tasarım kararlarını araç heuristic'ine devretmek istemiyorsan; 903 MB'lık repoyu taşımak istemiyorsan; \"AI slop\" tespitinin ölçülebilir/bağımsız doğrulanmış olmasını bekliyorsan.",
       "theme": "tasarim",
       "file": "repos/impeccable.md"
+    },
+    {
+      "slug": "instagram-agent-skill",
+      "name": "instagram-agent-skill",
+      "title": "instagram-agent-skill — Instagram hesabını yazan 13 Claude skill'i: 26 formüllük Reels hook skoru, süreli beat sheet, caption linter, swipe araştırması ve humanizer",
+      "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+      "language": "Python",
+      "license": "MIT",
+      "summary": "Claude Code'a kurulan 13 skill (/ig-reel, /ig-viral, /ig-caption … /ig-audit) bir Instagram hesabının yazım işlerini yürütür: fikirden Reels senaryosu, nişte gerçekten işleyenlerin araştırması, caption, carousel, story, profil skoru, haftalık plan, yorum/DM taslakları ve yayın sonrası analiz. Hiçbiri Instagram'a girmez, hiçbir şey yayınlamaz; her skill kopyala-yapıştır bloğu üretir, basmak senin…",
+      "use_cases": [
+        "Reels: bir fikir → 26 hook formülünden 3 aday, skorlanmış kazanan, konuşulan + ekrandaki metin, süreye vurulmuş beat sheet (çekimden önce).",
+        "Niş araştırması: hesabın kendi medyanının kaç katını geçtiğine göre sıralanan swipe dosyası; ham izlenme değil outlier (ortalamadan sapma) kanıtı.",
+        "Caption: akışta \"… more\" öncesi görünen 125 karakterin kutu önizlemesi, 5 hashtag sınırı (18 Aralık 2025'te Meta 30'dan 5'e indirdi) ve arama-terimi kontrolü.",
+        "Profil (12 maddelik, 100 puanlık rubrik), haftalık plan, carousel/story ve tek uzun içerikten bir haftalık üretim (/ig-repurpose).",
+        "Başkalarının gönderilerine yorum, kendi gönderinin altında reply triyajı, keyword DM ve iş birliği pitch'i taslakları."
+      ],
+      "health": "Son commit: 13 Eylül 2026 (d03c56b, toplam 2 commit) · Yıldız: 13.569 · Fork: 2.159 · Açık issue/PR: 95 (67 issue + 28 PR) · Son sürüm: yok (GitHub release/tag yok; plugin v1.0.0) · Değerlendirme: durgun / tek seferlik yayın — içerik olgun ve dürüst, ama 3 aydır bakım ve hata yanıtı yok; 26 dosya (13 SKILL.md, 6 Python aracı, hooks/rubric/slop JSON'ları), ana dalda test yok",
+      "stars": 13569,
+      "verdict_use": "Claude Code'un var (ücretli plan), Reels/caption üreten tek kişilik bir hesabın var ve istediğin şey zayıf hook'u çekimden önce öldürmek, beat/caption lint'i ve swipe araştırması ise. voice.md'yi doldurup her çıktıyı kendin okuyarak basıyorsan değerli.",
+      "verdict_skip": "Otomatik yayın/yorum/DM botu, \"viral hook garantisi\", skorla kazanan seçme, aktif bakım/release veya Türkçe hazır formül beklentin varsa. 13.5k yıldız hype'ı; ana dal 3 aydır durgun ve PR'lardaki düzeltmeler (yol, disclosure, sayı ayrıştırma) henüz birleşmemiş.",
+      "theme": "ajan",
+      "file": "repos/instagram-agent-skill.md"
     },
     {
       "slug": "jcode",
