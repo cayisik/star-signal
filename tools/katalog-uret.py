@@ -58,7 +58,7 @@ for _theme, _slugs in {
             "claude-code-aso-skill content-skills ponytail marketingskills claude-skills-edited "
             "herdr t3code i-have-adhd orca",
     "medya": "youtube-dl-gui hatchzip owly",
-    "sistem": "RemoveMacAI finder-menu ftop tendedero cleanyourtv omarchy Reminal CCBaga simslim",
+    "sistem": "RemoveMacAI finder-menu ftop tendedero cleanyourtv omarchy Reminal CCBaga simslim Glint",
     "ofis": "wordcraft pele",
     "dsh": "dsh-agent-conductor dsh-agent-sticky-note dsh-agents-notch dsh-anthropic-fonts dsh-auto-review "
            "dsh-better-sidebar dsh-composer-expand dsh-context dsh-desk-pet dsh-file-mentions dsh-guizang-design "

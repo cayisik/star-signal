@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-09 21:57",
+  "generated": "2026-12-17 15:08",
   "source": "repos/*.md",
-  "count": 152,
+  "count": 153,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -1693,6 +1693,28 @@
       "verdict_skip": "Lisans belirsizliği kapanmadan ticari kullanacaksan; mevcut Git hosting/CI ile birebir uyum şartsa; çok düğümlü/S3 üretim kanıtı arıyorsan; karmaşık kurulumu taşıyamıyorsan; kararlı 1.0 API bekliyorsan.",
       "theme": "ajan",
       "file": "repos/git-ai.md"
+    },
+    {
+      "slug": "Glint",
+      "name": "Glint",
+      "title": "Glint — macOS çentiğinde (notch) AI kota durumu ve arka plan ajan aktivitesi gösteren yerel uygulama",
+      "url": "https://github.com/Aetherixdevtr/Glint",
+      "language": "Swift (AppKit)",
+      "license": "MIT",
+      "summary": "Glint, Mac ekranının üst ortasındaki çentiğe (notch, kameranın olduğu siyah alan) yerleşen küçük bir gösterge uygulaması. ChatGPT/Codex, Claude, Antigravity ve Grok için kalan kota yüzdesini ve bir sonraki sıfırlanma zamanını gösterir; tıklayınca iki kota penceresini (ör. 5 saatlik ve haftalık) birlikte açar. Ayrıca arka planda çalışan kodlama ajanlarının durumunu çentik kenarındaki ışık…",
+      "use_cases": [
+        "Claude Code ile Codex arasında geçiş yaparken \"hangi kotam hâlâ dolu?\" sorusuna çentiğe bakarak cevap vermek",
+        "5 saatlik ve haftalık limitlerin ne zaman sıfırlanacağını terminallere dönmeden izlemek",
+        "Arka plandaki ajanın onay beklediğini, pencereler arasında kaybolmadan çentik ışığından fark etmek",
+        "Kota dolmak üzereyken veya yenilenince macOS bildirimi almak",
+        "Çentiği olmayan Mac'lerde veya harici monitörde ekran üstünde sanal çentik göstergesi kullanmak"
+      ],
+      "health": "Son commit: 16 Aralık 2026 · Yıldız: 2 · Açık issue: 0 · Son sürüm: v0.1.0 (16 Aralık 2026, DMG + SHA-256) · Değerlendirme: yeni/aktif başlangıç — ilk sürüm taze, testler var ama tek geliştirici ve tek sürüm; olgunluk henüz düşük.",
+      "stars": 2,
+      "verdict_use": "Türkçe arayüz, yerel gizlilik ve çentikte ajan onay ışığı istiyorsan; Claude/Codex/Antigravity/Grok dörtlüsü yeterliyorsa ve ilk uyarı adımını göze alıyorsan denemeye değer.",
+      "verdict_skip": "Notarize edilmiş stabil sürüm, çoklu hesap izleme, 8+ sağlayıcı desteği veya otomatik güncelleme bekliyorsan; kota verisindeki önbellek tazeliğine güvenemeyeceksen bekle.",
+      "theme": "sistem",
+      "file": "repos/Glint.md"
     },
     {
       "slug": "hairline",

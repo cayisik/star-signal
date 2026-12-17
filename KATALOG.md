@@ -1,6 +1,6 @@
 # github-okuma kataloğu
 
-> Üretildi: 2026-12-09 21:57 · Kaynak: `repos/*.md` (152 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-17 15:08 · Kaynak: `repos/*.md` (153 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
@@ -15,7 +15,7 @@
 | Model ve veri | 9 |
 | Ajan becerileri ve harness | 34 |
 | Medya ve dosya | 3 |
-| Sistem ve macOS | 9 |
+| Sistem ve macOS | 10 |
 | Doküman ve ofis | 2 |
 | DSH eklentileri | 32 |
 
@@ -167,13 +167,14 @@ _İndirme, dönüştürme, transfer_
 - **owly** — AirDrop, Apple cihazlarının AWDL adlı Wi-Fi bağlantısı üzerinden konuştuğu kapalı bir protokol. owly, Linux'ta Apple'ın Broadcom dışı Wi-Fi… · [repo](https://github.com/t4t5/owly) · Rust · MIT · ⭐ 3.454
 - **youtube-dl-gui (Open Video Downloader)** — yt-dlp'nin komut satırı gücünü, komut satırına dokunmadan kullanmanı sağlayan bir masaüstü uygulaması. Windows, macOS (Intel ve Apple Silicon) ve… · [repo](https://github.com/jely2002/youtube-dl-gui) · Rust (+ TypeScript/Vue) · AGPL-3.0 · ⭐ 9.808
 
-## Sistem ve macOS (9)
+## Sistem ve macOS (10)
 _Masaüstü, terminal, sistem araçları_
 
 - **CCBaga** — İki uygulamadan oluşan bir macOS/Linux/Windows masaüstü araç seti. CCBaga-A yerel Claude kimliklerini arşivleyip değiştiriyor, sistem dilini/saat… · [repo](https://github.com/liseami/CCBaga) · Rust + Tauri (React arayüz) · MIT · ⭐ 3.839
 - **CleanYourTV (cleanyourtv)** — Android TV ve Google TV'nin açık ADB köprüsünü kullanarak markanın reklam, telemetri ve hazır uygulamalarını pm disable-user ile kapatıyor… · [repo](https://github.com/Gathin23/cleanyourtv) · Python (araçlar) + Java/Kotlin (launcher) · MIT · ⭐ 62.691
 - **finder-menu** — macOS Finder'a kurulan bir Finder Sync uzantısı + küçük yardımcı uygulama. Klasörde boş alana sağ tıkladığında Finder'ın kendi menüsüne şu… · [repo](https://github.com/nikgrbn/finder-menu) · Swift · MIT · ⭐ 583
 - **ftop** — Apple Silicon Mac'ler için native bir sistem monitörü: masaüstünde istediğin yere bırakabileceğin, kenarından sürükleyip istediğin boyuta… · [repo](https://github.com/Nongfsq/ftop) · Swift · MIT · ⭐ 456
+- **Glint** — Glint, Mac ekranının üst ortasındaki çentiğe (notch, kameranın olduğu siyah alan) yerleşen küçük bir gösterge uygulaması. ChatGPT/Codex, Claude… · [repo](https://github.com/Aetherixdevtr/Glint) · Swift (AppKit) · MIT · ⭐ 2
 - **Omarchy** — DHH'nin "omakase" Linux dağıtımı: Arch tabanlı, Hyprland tiling pencereleri ve Quickshell tabanlı tek bir masaüstü kabuğu (bar, menü, bildirimler… · [repo](https://github.com/omacom/omarchy) · Shell + QML (+ Python/JS/Lua) · MIT · ⭐ 48.025
 - **Reminal** — reminal, bir makinede tek komutla başlatılan bir araç. Çalıştırınca bir oturum kimliği, 6 haneli PIN ve QR kod üretiyor; telefondan veya herhangi bir… · [repo](https://github.com/harshalgajjar/Reminal) · Go (makinada çalışan ajan + CLI) ve JavaScript (tarayıcı istemcisi — GitHub ana dil olarak JavaScript gösteriyor) · AGPL-3.0 (çift lisans: ürününe gömme/değiştirip servis olarak sunma için ticari lisans gerekir) · ⭐ 310
 - **RemoveMacAI** — macOS 27, Apple Intelligence'ı kapatmak için tek bir ana anahtar sunmuyor ve indirilen yapay zekâ modelleri diskte ~12 GB yer kaplıyor. RemoveMacAI… · [repo](https://github.com/omlahore/RemoveMacAI) · Swift · MIT · ⭐ 6.442
