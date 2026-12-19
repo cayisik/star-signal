@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-17 15:25",
+  "generated": "2026-12-19 17:58",
   "source": "repos/*.md",
-  "count": 154,
+  "count": 155,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -2260,6 +2260,28 @@
       "verdict_skip": "Uzun vadeli bakım/kararlılık güvencesi arıyorsanız (9 günlük repo, tek push); ticari üretimde GSAP lisans istisnasını hukuk onayı olmadan üstlenemiyorsanız; After Effects / broadcast pipeline'ına entegrasyon şartsa; film değil gerçek çekim / AI video üretimi istiyorsanız",
       "theme": "video",
       "file": "repos/motionmaxxing.md"
+    },
+    {
+      "slug": "mutracer",
+      "name": "mutracer",
+      "title": "mutracer — Tarayıcıda WebGPU ile fiziksel tabanlı (gerçekçi ışık simülasyonu) path tracing yapan motor",
+      "url": "https://github.com/pissang/mutracer",
+      "language": "TypeScript",
+      "license": "MIT",
+      "summary": "MuTracer, Three.js sahnesini alıp tarayıcıda WebGPU (yoksa WebGL 2 yedeğiyle) path tracing ile render eden açık kaynaklı bir motordur. Işığı tek yönlü izler, sonraki olay tahmini (next-event estimation) ve MIS ile ışık örnekleri alır; OpenPBR 1.1 malzemeleri, MaterialX düğüm grafları ve Intel OIDN gürültü giderme destekler. npm install @meimu/mutracer three ile kurulur; THREESync sahneyi bir kez…",
+      "use_cases": [
+        "Three.js/glTF sahnesini tarayıcıda foto-gerçekçi önizleme ve ürün görüntüleyici olarak render etmek",
+        "Etkileşimli editörlerde progresif (kademeli iyileşen) path tracing önizlemesi",
+        "converge() ile deterministik, sabit örnek sayılı çevrimdışı kalitede kare üretimi ve PNG/HDR/AOV çıktısı",
+        "Malzemeleri OpenPBR 1.1 veya MaterialX düğüm graflarıyla tanımlamak (v0.4: MaterialX içe aktarma, 55 prosedürel örnek)",
+        "Milyonlarca üçgenli büyük sahneleri paralel Worker'larda BVH kurarak etkileşimli gezinmek"
+      ],
+      "health": "Son commit: 15 Aralık 2026 · Yıldız: 217 · Açık issue: 4 · Son sürüm: v0.4.0 (18 Kasım 2026) · Fork: 33 · Oluşturulma: 8 Ekim 2026 · Katkıcı: esasen tek kişi",
+      "stars": null,
+      "verdict_use": "Tarayıcıda, Three.js sahnesinden OpenPBR/MaterialX kalitesinde etkileşimli veya yakınsayan path tracing istiyorsan; WebGPU'yu varsayılan kabul ediyorsan.",
+      "verdict_skip": "Uzun vadeli kararlı API, çoklu geliştirici desteği, PR kabul eden açık proje, WebGL'de sorunsuz çalışma veya gerçek zamanlı 60 fps şartsa.",
+      "theme": "diger",
+      "file": "repos/mutracer.md"
     },
     {
       "slug": "new-term-radar",
