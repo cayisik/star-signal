@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-19 17:58",
+  "generated": "2026-12-20 10:42",
   "source": "repos/*.md",
-  "count": 155,
+  "count": 156,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -430,6 +430,28 @@
       "verdict_skip": "Gerçekçi yüz ve fotoğrafik görüntü şartsa; Windows'ta ilk günden sorunsuz hat gerekiyorsa; bakım garantisi (birleşen PR, sürüm etiketi, hata yanıtı) olmadan üretim bağımlılığı kuramıyorsanız; GPU'suz makinede uzun film çekecekseniz; ajan token bütçesi kısıtlıysa.",
       "theme": "video",
       "file": "repos/cinecode.md"
+    },
+    {
+      "slug": "cinetic",
+      "name": "cinetic",
+      "title": "cinetic — kodlama ajanına brief verin, film + düzenlenebilir kod alın",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "language": "TypeScript + JavaScript + Python",
+      "license": "MIT (kod; ses kayıtları kendi şartlarında)",
+      "summary": "Kodlama ajanınızın (Claude Code, Codex) içine kurulan bir motion design (hareketli grafik/tasarım) becerisi. Kısa bir brief yazıyorsunuz: ürün lansmanı, özellik demosu, ürün güncellemesi ya da açıklayıcı film. Cinetic Studio senaryoyu, zamanlanmış çalışmayı, animasyonu, müzik kurgusunu ve dışa aktarım kontrolünü yürütüyor; sonunda filmin kendisiyle birlikte onu üreten düzenlenebilir kod da…",
+      "use_cases": [
+        "20–60 saniyelik ürün lansman ve özellik filmleri (varsayılan 1920×1080, 60 fps).",
+        "Ürün güncelleme duyuruları, teaser ve logo sting'leri (kısa kapanış animasyonu).",
+        "Ses olmadan da anlaşılan açıklayıcılar (ör. \"Ay gölgesi her ay tutulma yapmıyor çünkü…\" demosu).",
+        "Döngüsel sosyal medya klipleri ve dikey kesimler.",
+        "Referans klibin ritmini/hareketini ölçüp ondan ilhamla özgün, düzenlenebilir iş üretme."
+      ],
+      "health": "Son commit: 19 Aralık 2026 · Yıldız: 5.687 · Açık issue: 17 · Son sürüm: v3.0.0 (16 Aralık 2026) · Açılış 28 Eylül 2026; ~3 ayda 5.687 yıldız, 369 fork. Son içerik commit'i 16 Aralık (\"Codex plugin + 60 saniyelik kesit\"), 19 Aralık yalnızca sponsor dokümanı.",
+      "stars": 5687,
+      "verdict_use": "Claude Code/Codex günlük aracınızsa; kodla üretilen, düzenlenebilir lansman/açıklayıcı film yapıyorsanız; tempo, ses ve kredi disiplinini hazır istiyorsanız; bir kelime/palette değişiminde filmi yeniden üretmek yerine kodu editlemek istiyorsanız.",
+      "verdict_skip": "4+ kişilik şirkette v2 Remotion kitini lisanssız kullanacaksanız; gerçekçi yüz/fotoğrafik görüntü şartsa; token bütçesi kısıtlıysa (kör testte ~3 kat maliyet); tek bakımcı riskini üretim bağımlılığında kabul edemiyorsanız; her kayda kredi incelemesi yapacak vaktiniz yoksa.",
+      "theme": "diger",
+      "file": "repos/cinetic.md"
     },
     {
       "slug": "claude-code-aso-skill",
