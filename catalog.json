@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-20 10:42",
+  "generated": "2026-12-21 13:00",
   "source": "repos/*.md",
-  "count": 156,
+  "count": 157,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -672,6 +672,28 @@
       "verdict_skip": "Türkçe/yerel hesap için doğrudan kullanacaksan (çeviri + kültür katmanı şart); algoritma bilgisini güncel gerçek sayacaksan; metnine gömülü ürün pazarlaması istemiyorsan; ölçüm ve bakım garantisi arıyorsan.",
       "theme": "ajan",
       "file": "repos/content-skills.md"
+    },
+    {
+      "slug": "context-mode",
+      "name": "context-mode",
+      "title": "context-mode — araç çıktısını bağlam penceresine sokmadan yerelde işleyen, ajanlar arası bağlam tasarrufu eklentisi",
+      "url": "https://github.com/mksglu/context-mode",
+      "language": "JavaScript/TypeScript",
+      "license": "Elastic License 2.0 (ELv2, kaynak açık ama OSI \"açık kaynak\" değil)",
+      "summary": "Context Mode, kodlama ajanının okuduğu dosyaları, çalıştırdığı komutları ve çektiği sayfaları doğrudan sohbet bağlamına (modelin gördüğü metne) doldurmak yerine işi yerelde bir kum havuzunda (sandbox, çıktı bağlama girmeyen kontrollü çalıştırma alanı) yapar, tam çıktıyı makinedeki SQLite veritabanında (yerel arama için veritabanı) saklar ve ajana yalnızca istediği küçük kısmı verir. Hook'lar…",
+      "use_cases": [
+        "Uzun hata ayıklama oturumları: test çıktıları, loglar, git log, lint/CI sonuçları bağlama sığmadan önce işlenip nedeni döndürülür",
+        "Büyük web/API verisi: 200 KB'lık doküman sayfası, 5.000 kayıtlı JSON, GitHub issue/PR listeleri ve tarayıcı anlık görüntüleri dizine alınıp anahtar kelimeyle aranır",
+        "Sıkıştırmaysa kaldığı yerden devam: saatler süren işte bağlam özetlenince tam çıktı kaybolmaz, ctx_resume + ctx_search ile geri çağrılır",
+        "11 ajanda aynı disiplin: Claude Code, Codex, Gemini CLI, Qwen Code, Pi, OMP, OpenCode, Copilot CLI, Kiro, VS Code ve ZCode'da aynı ctx_execute, ctx_batch, ctx_index, ctx_search, ctx_resume, ctx_stats, ctx_doctor, ctx_upgrade, ctx_purge araçları",
+        "Maliyet takibi: ctx_stats ile oturumda ne kadar çıktının bağlam dışında kaldığını görmek"
+      ],
+      "health": "Son commit: 2026-12-21 · Yıldız: 43.484 · Fork: 2.867 · Açık issue: 34 · Son sürüm: v2.2.23 (2026-12-21) · Değerlendirme: aktif — Şubat 2026'da açıldı, bugün hem sürüm hem commit var, CI 11 ajanı Linux/macOS/Windows'ta gerçek binary ile sınıyor; ancak tek ana geliştirici ve çok hızlı sürüm temposu risk.",
+      "stars": null,
+      "verdict_use": "Uzun, çıktı-ağır oturumların (test, log, tarayıcı, büyük JSON/API) bağlamı şişirdiği ve sıkıştırmaya çarptığı macOS/Linux iş akışlarında; bir projede kurup /ctx-stats ile gerçek tasarrufu gördükten sonra yaygınlaştır.",
+      "verdict_skip": "Kısa, kod-only oturumlarda, Windows'ta iptal/takılma toleransı yoksa, ELv2'yi lisans politikayla çeliştiği için, ya da kum havuzunu gerçek güvenlik sınırı sanacaksan; Node 24.15.0 altına sabitlenmiş projede sürümü yükseltmeden.",
+      "theme": "diger",
+      "file": "repos/context-mode.md"
     },
     {
       "slug": "crisperwhisper-turkce-kelime-zamani",
