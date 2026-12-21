@@ -24,7 +24,7 @@ REPOS = ROOT / "repos"
 CATALOG = ROOT / "catalog.json"
 WEB = ROOT / "web"
 DIST = ROOT / "dist"
-SITE_URL = os.environ.get("SITE_URL", "https://star-signal.workers.dev").rstrip("/")
+SITE_URL = os.environ.get("SITE_URL", "https://star-signal.github-okuma.workers.dev").rstrip("/")
 TOTAL_COUNT = len(json.loads(CATALOG.read_text(encoding="utf-8"))["repos"]) if CATALOG.exists() else 156
 
 _VERS: dict[str, str] = {}
