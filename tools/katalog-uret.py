@@ -70,6 +70,33 @@ for _theme, _slugs in {
     for _slug in _slugs.split():
         THEME_BY_SLUG[_slug] = _theme
 
+# 2026-12-21: toplu 100 repo turunda eklenen slug'lar (+ onceden eslenmemis 4 kayit)
+for _theme, _slugs in {
+    "ajan": "deepseek-harness craft-anything grok-build experiential artemis qm codex-chatgpt-web no-ai-slop "
+            "FreeHand Octop open-seo-mcp-claude-skills crm rakazo anti-slop treg goutoujunshi SoduWork "
+            "universal-modder context-mode monid",
+    "dsh": "dsh-our-free-model awesome-dsh-plugin dsh-superagent-prototype dsh-purge dsh-wallpaper-engine",
+    "video": "hypit Concat video-shotcraft rea-video ffmpeg-skill pixelfx stickman-video-director open-higgsfield "
+             "openfilm youtube-agent-skill effectcraft cinetic",
+    "tasarim": "photocraft sculta unslop solidcraft Compositor ai-design-skills Codex-Dream-Skin rune vectorcraft "
+               "scroll-world m3e-canvas ai-pose-gallery-zh mutracer",
+    "guvenlik": "gods-eye-view watermarks-remover codex-security Claude-Cage",
+    "web": "jev-ultrafast Turnitout-Humanizer AIHOT everything",
+    "hafiza": "HowToLiveBetter xerj learnharness openwiki cdyforever-how-to-live-better",
+    "veri": "kimi-k3-in-c hydradb cn-math-taxonomy Edge0 kev arc-task-gen",
+    "medya": "Filee misterdownloadmanager peach HGhub YunX",
+    "ofis": "pdfcraft anydoc",
+    "sistem": "freefall Argus rattle openGym DroidDeck Arke phonebox nxnative rust-anything vodka openidea rscode "
+              "tailremote aws-emulator NX2Apple tinycast nectarlink TelemetryCleaner android-ad-cleaner",
+}.items():
+    if _theme in THEMES:
+        for _slug in _slugs.split():
+            if _slug in THEME_BY_SLUG and THEME_BY_SLUG[_slug] != _theme:
+                raise SystemExit(f"tema cakismasi: {_slug} ({THEME_BY_SLUG[_slug]} vs {_theme})")
+            THEME_BY_SLUG[_slug] = _theme
+    else:
+        raise SystemExit(f"bilinmeyen tema: {_theme}")
+
 # Tek dosyalik karsilastirma analizi: repo satiri ve standart bolumleri yok.
 SPECIAL = {
     "hyperframes-vs-motionmaxxing": {

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21 14:04",
+  "generated": "2026-12-21 14:06",
   "source": "repos/*.md",
   "count": 248,
   "themes": {
@@ -164,7 +164,7 @@
       "stars": 17826,
       "verdict_use": "Tek kişilik ekip olarak sıfırdan sade, Tailwind tabanlı bir landing page üretiyorsan ve ajanın font/boşluk/motion değerlerini kendisinin uydurmasını istemiyorsan; MIT + tek dosya + kanıtlanmış kurulum kolaylığı yeterliyse; çıktıyı yayına almadan önce kopya ve gerçekliği sen denetleyeceksen.",
       "verdict_skip": "Hazır marka tasarım sisteminiz varsa veya ajanın yalnızca belirli sayfalarda tetiklenmesini istiyorsan; sayfada kullanılacak verinin kaynağı yoksa (uydurma rakam riski); kör testte modelin kendi çıktısından üstün olmasını bekliyorsan; aktif bakım, PR yanıtı ve sürüm disiplini arıyorsan.",
-      "theme": "diger",
+      "theme": "tasarim",
       "file": "repos/ai-design-skills.md"
     },
     {
@@ -230,7 +230,7 @@
       "stars": 10818,
       "verdict_use": "AI karakter/illüstrasyon üretiminde poz, kıyafet ve portreyi ayrı ayrı kontrol etmek isteyen bireysel üreticiysen; ComfyUI + ControlNet Depth akışın varsa ve hazır, Çince etiketli geniş bir referans kütüphanesi eklemek istiyorsan; ~1,1 GB indirmek ve lisans riskini göze almak senin için sorun değilse.",
       "verdict_skip": "Ticari ürün/dağıtım için lisans güvencesi arıyorsan (görseller MIT dışı, yeniden dağıtım yasak); 18+ içerik barındıran depoyu kurumsal veya paylaşımlı cihaza koyacaksan; disk/bant genişliği sınırlıysa ya da yalnız hafif bir ComfyUI düğümü istiyorsan (bağımsız uyarlamaya bak); üretim kalitesini araçtan bekliyorsan (bu bir referans + prompt yardımcısı, model değil).",
-      "theme": "diger",
+      "theme": "tasarim",
       "file": "repos/ai-pose-gallery-zh.md"
     },
     {
@@ -252,7 +252,7 @@
       "stars": 12394,
       "verdict_use": "Bir sektörde düzenli yayın yapan içerik/intel ekibiysen; kaynak listesi ve \"neyin önemli olduğu\" bilgisi sende varsa; LLM API maliyetini karşılayabiliyor, Docker/PostgreSQL işletebiliyor ve puan kalibrasyonuna emek verebiliyorsan; ajanların da okuyacağı tek kaynaklı bir yayın katmanı istiyorsan.",
       "verdict_skip": "Sıfır bakımlı bir haber okuyucu uygulaması arıyorsan; LLM maliyeti/anahtar bağımlılığı istemiyorsan; Çince arayüz/dokümantasyonla uğraşmak istemiyorsan; üst sürüm güncellemelerinin düzenli yayımlandığı, sürümlü ve garantili bir kütüphane bekliyorsan; yalnızca 3-5 RSS'i statik olarak özetlemek yeterliyse.",
-      "theme": "diger",
+      "theme": "web",
       "file": "repos/AIHOT.md"
     },
     {
@@ -318,7 +318,7 @@
       "stars": 9897,
       "verdict_use": "Elinde Çin sürümü Xiaomi/OPPO/vivo/Honor vb. telefon varsa ve modelin tarif listesinde doğrulanmış kaydı bulunuyorsa; root atmadan, geri alınabilir şekilde sistem reklamlarını ve pazarlama bildirimlerini toplu kapatmak istiyorsan; Çince doküman/arayüz senin için engel değilse.",
       "verdict_skip": "Global/AB ROM veya Çince dışı arayüz kullanıyorsan; kritik cihazda (iş telefonu, bankacılık/2FA) risk almak istemiyorsan; düzenli bakım, hızlı hata düzeltmesi ve düşük issue yükü arıyorsan; Çince okuyamıyorsan ve otomasyonu kendi başına yürütemeyeceksen.",
-      "theme": "diger",
+      "theme": "sistem",
       "file": "repos/android-ad-cleaner.md"
     },
     {
@@ -340,7 +340,7 @@
       "stars": 11709,
       "verdict_use": "AI ajanıyla sürekli web arayüzü/landing sayfası/metin üretiyorsanız ve \"AI kokusu\" sürekli geri geliyorsa; DESIGN.md ile kendi tasarım yönünüzü zaten belirleyebiliyorsanız; PASS/FAIL raporu gibi denetlenebilir bir teslim kapısı; 17+ ajanı tek kurulumla kapsamak istiyorsanız; tek dosyalık (antislop.md) denemeyle başlamaktan çekinmiyorsanız.",
       "verdict_skip": "Tasarım yönünü ajanın üretmesini bekliyorsanız (bu repo tam tersini yapar); kısa oturumlarda ~52 KB çekirdek yükünü kaldıramıyorsanız; kısıtlı izinli, denetlenmiş skill seti şart olan hassas/kurumsal ortamlarda geniş Bash/ağ iznini kabul edemiyorsanız; kanıtlanmış benchmark/olgunluk ve çok geliştiricili sürdürülebilirlik arıyorsanız; yalnız backend/veri işi yapıyorsanız (çekirdek bu işlere zaten uygulanmaz).",
-      "theme": "diger",
+      "theme": "ajan",
       "file": "repos/anti-slop.md"
     },
     {
@@ -362,7 +362,7 @@
       "stars": 24068,
       "verdict_use": "Karışık ofis belgelerini hızlı ve tutarlı Markdown'a çevirmen gerekiyorsa; Rust/Node/Python/WASM'den en az biri iş akışındaysa; OCR gerektirmeyen yapısal belgelerde deterministik, CPU-only bir çözüm istiyorsan; ajanlara belge okuma yeteneği eklemek istiyorsan.",
       "verdict_skip": "Taranmış/görüntü tabanlı PDF'ler veya el yazısı ana girdiyse; finansal e-tablolarda sayı biçiminin birebir korunması kritikse; düzen analizi (çok sütun, form, grafik) gerekiyorsa; şifreli dosyaları açman gerekiyorsa; aralık 2026 itibarıyla sık sürüm ve hızlı yanıt bekleyen, duraklamış bir proje riskini almak istemiyorsan.",
-      "theme": "diger",
+      "theme": "ofis",
       "file": "repos/anydoc.md"
     },
     {
@@ -406,7 +406,7 @@
       "stars": 10760,
       "verdict_use": "ARC-AGI-1'deki model skorunun ezbere mi dayandığını ayırt etmek istiyorsan, OpenAI uyumlu bir model/LLM bütçen varsa, çıktıları insanla örnekleyerek doğrulamayı ve seti özel tutmayı kabul ediyorsan, standart ARC formatını zaten kullanan bir değerlendirme düzeneğin varsa.",
       "verdict_skip": "Bakımı düzenli sürdürülen, release'li, testli/CI'lı bir proje arıyorsan; tamamen programatik doğrulanmış (her görevin çözülebilirliği kanıtlı) sentetik set şartsa; LLM API maliyeti/bağımlılığı istemiyorsan; yalnızca tek seferlik bir benchmark setiyle işin bittiyse.",
-      "theme": "diger",
+      "theme": "veri",
       "file": "repos/arc-task-gen.md"
     },
     {
@@ -428,7 +428,7 @@
       "stars": 30222,
       "verdict_use": "Windows kullanıcısısın, yerleşik Görev Yöneticisi'nin 60 saniyelik grafiği ve dosya/port körlüğü canını sıkıyorsa; 30 günlük geçmiş, kilit/port bulma ve hızlı arayüz işini gerçekten kolaylaştıracaksa; taşınabilir sürümü önce denemeye razıysan.",
       "verdict_skip": "macOS/Linux'ta çalışması şartsa; 1.0 öncesi, iki aylık projeye kritik iş makinesinde Görev Yöneticisi devralma ve çekirdek sürücüsü emanet etmek istemiyorsan; AGPL kısıtı kodunu gömmene uygunsuzsa veya antivirüsünün IFEO uyarılarıyla uğraşmak istemiyorsan.",
-      "theme": "diger",
+      "theme": "sistem",
       "file": "repos/Argus.md"
     },
     {
@@ -450,7 +450,7 @@
       "stars": 22183,
       "verdict_use": "Windows 10/11'de Gezgini'nin yavaşlığından ve donmasından sıkıldıysan; büyük/yavaş klasörlerde akıcılığı önemsiyorsan; yeni bir 0.x aracın riskini kabul edip güncellemeleri takip edebiliyorsan; telemetrisiz, AGPL'li, denetlenebilir açık kaynak istiyorsan.",
       "verdict_skip": "Tek geliştiriciye bağlı ve dış PR kabul etmeyen bir araca kritik üretim iş akışını emanet edemiyorsan; imzasız exe/SmartScreen ile uğraşamıyorsan; 747 açık issue'ya rağmen hızlı hata düzeltmesi bekliyorsan; Windows dışı ana işletim sistemi kullanıyorsan (Linux beta, macOS yok); eklenti ekosistemi veya bulut/etiket özellikleri şartsa.",
-      "theme": "diger",
+      "theme": "sistem",
       "file": "repos/Arke.md"
     },
     {
@@ -472,7 +472,7 @@
       "stars": 19245,
       "verdict_use": "Gerçek Android cihazda doğal dilden otomasyon ve keşifsel test istiyorsan; Claude Code/Codex/Antigravity gibi IDE ajanlarına MCP ile telefon erişimi vermek istiyorsan; Apache-2.0 lisanslı, Google kaynaklı bir başlangıç noktası arıyorsan; API anahtarı maliyetini göze alabiliyorsan.",
       "verdict_skip": "Tamamen yerel, ücretsiz ve anahtarsız çalışması şartsa; kararlı sürüm, PyPI paketi ve düzenli bakım taahhüdü arıyorsan; kırılgan olmayan, yıllardır olgun bir CI test altyapısı (Appium/Maestro) yeterliyse; cihaza erişilebilirlik servisi kurulamayacak kadar kısıtlı bir ortamdaysan.",
-      "theme": "diger",
+      "theme": "ajan",
       "file": "repos/artemis.md"
     },
     {
@@ -538,7 +538,7 @@
       "stars": 26956,
       "verdict_use": "DeepSeek Harness'ta eklenti arıyorsan, geniş ve güncel bir topluluk kataloğuna ihtiyacın varsa veya DSH ekosistemi için makine-okunur bir eklenti endeksi tüketiyorsan. Kurulumdan önce kaynağı incelemeyi ve riskli/yabancı eklentileri izole denemeyi kabul ediyorsan.",
       "verdict_skip": "Listeyi güvenlik onayı sanıyorsan; üretim ortamında denetlenmemiş üçüncü taraf eklentilerini kullanıcı anahtarlarının bulunduğu makinede doğrudan çalıştıracaksan; küçük, elle seçilmiş bir listeye veya sürümlü/immutable bir dağıtıma ihtiyacın varsa.",
-      "theme": "diger",
+      "theme": "dsh",
       "file": "repos/awesome-dsh-plugin.md"
     },
     {
@@ -582,7 +582,7 @@
       "stars": 11093,
       "verdict_use": "Ücretsiz, hesapsız lokalde/CI'da sık deneme yapmak istiyorsan; kullandığın servislerin sadakat skorları iyiyse; Rust'ta embedded izole testler arıyorsan; lisans kısıtı olmayan, resmî AWS desteği olan bir araç istiyorsan.",
       "verdict_skip": "IAM/politika veya güvenlik testi yapacaksan; cross-account/cross-region replikasyon test edeceksen; insan tarafından yazılmış, PR ile düzeltilebilen olgun bir proje arıyorsan; Windows/macOS'ta Docker olmadan çalıştırman gerekiyorsa veya disk/kaynak kısıtın varsa.",
-      "theme": "diger",
+      "theme": "sistem",
       "file": "repos/aws-emulator.md"
     },
     {
@@ -648,7 +648,7 @@
       "stars": 15633,
       "verdict_use": "Çince \"yüksek maliyet-etkililikli yaşam rehberi\"ni telefonda/çevrimdışı, aranabilir ve filtrelenebilir bir arayüzle okumak veya tek HTML dosyası olarak paylaşmak istiyorsan; upstream'e bakmadan otomatik güncel erişim işini görüyorsa.",
       "verdict_skip": "Sana kaynak kod/editörlük, garanti lisans netliği, sürüme bağlı sürüm/API veya Türkçe/İngilizce içerik gerekiyorsa; sorunların hızlı kapatıldığı olgun bir topluluk repoyu bekliyorsan (bu bir ayna/sunum katmanı; asıl iş upstream'de).",
-      "theme": "diger",
+      "theme": "hafiza",
       "file": "repos/cdyforever-how-to-live-better.md"
     },
     {
@@ -736,7 +736,7 @@
       "stars": 5687,
       "verdict_use": "Claude Code/Codex günlük aracınızsa; kodla üretilen, düzenlenebilir lansman/açıklayıcı film yapıyorsanız; tempo, ses ve kredi disiplinini hazır istiyorsanız; bir kelime/palette değişiminde filmi yeniden üretmek yerine kodu editlemek istiyorsanız.",
       "verdict_skip": "4+ kişilik şirkette v2 Remotion kitini lisanssız kullanacaksanız; gerçekçi yüz/fotoğrafik görüntü şartsa; token bütçesi kısıtlıysa (kör testte ~3 kat maliyet); tek bakımcı riskini üretim bağımlılığında kabul edemiyorsanız; her kayda kredi incelemesi yapacak vaktiniz yoksa.",
-      "theme": "diger",
+      "theme": "video",
       "file": "repos/cinetic.md"
     },
     {
@@ -758,7 +758,7 @@
       "stars": 12192,
       "verdict_use": "Claude Code/Desktop'u ana makineden ağır biçimde ayırmak, farklı çıkış IP'si ve parmak izi kullanmak, birden çok Claude aboneliğini tek yerden yönetmek veya telefondan oturumu sürdürmek istiyorsan; hazır proxy düğümün varsa ve 0.2.x sürümlerinin kırılganlığını göze alıyorsan.",
       "verdict_skip": "Proxy/hesap yönetimi istemiyor, yalnızca basit dosya sandbox'ı arıyorsan; üretim ortamında kararlı, API'si oturmuş ve düşük issue yükü olan bir araç şartsa; her projeyi ayrı güvenlik sınırıyla izole etmeyi zorunlu tutuyorsan (aynı yapılandırmada projeler aynı VM'i paylaşır).",
-      "theme": "diger",
+      "theme": "guvenlik",
       "file": "repos/Claude-Cage.md"
     },
     {
@@ -978,7 +978,7 @@
       "stars": 11373,
       "verdict_use": "Çince K–12 içeriği için bilgi grafiği/ön koşul verisi arıyorsan; bütçesi sıfır, JSON tabanlı, kendi denetimini yapacak teknik ekip varsa; ticari olmayan araştırma, prototip, eğitim aracı veya LLM RAG bağlamı kuracaksan; tarihli sürüm ve doğrulama betikleriyle şeffaf kaynak istiyorsan.",
       "verdict_skip": "Ücretli uygulama/kurs gibi ticari kullanım düşünüyorsan (CC BY-NC 4.0, ayrı izin şart); öğretmen onaylı, hazır soru bankasını olduğu gibi üretime alacaksan; Türkçe/İngilizce hazır müfredat arıyorsan; hazır web/diagnostik uygulama kodu bekliyorsan (özel depoya taşındı); düşük yıldız/az bilinen farklı bir proje arıyorsan bu proje 11 bin yıldızlı ve topluluk ilgisi yüksek.",
-      "theme": "diger",
+      "theme": "veri",
       "file": "repos/cn-math-taxonomy.md"
     },
     {
@@ -1000,7 +1000,7 @@
       "stars": 16262,
       "verdict_use": "Elinde ChatGPT (Pro) aboneliği varsa ve Codex'te kendi kotan yerine Web modelini araç erişimiyle aynı arayüzde kullanmak istiyorsan; resmî olmama ve hesap kısıtlaması riskini bilinçli kabul ediyorsan; MIT lisanslı, aktif geliştirilen ve üç platformda paketlenmiş bir çözüm arıyorsan.",
       "verdict_skip": "Hesap askıya alma riskini hiç alamıyorsan; kurumsal/şirket hesabın ve katı ToS politikası varsa; imzasız ikili ve çerez içeren tarayıcı profilini güvenilir olmayan makinede çalıştıracaksan; sıfır konfigürasyon veya garantili kota bekliyorsan.",
-      "theme": "diger",
+      "theme": "ajan",
       "file": "repos/codex-chatgpt-web.md"
     },
     {
@@ -1022,7 +1022,7 @@
       "stars": 15607,
       "verdict_use": "Kişisel Mac/Windows makinesinde Codex Desktop'ı görsel olarak kişiselleştirmek istiyorsan; loopback CDP'nin yerel riskini kabul ediyor ve imzasız paket onayıyla uğraşabiliyorsan; hazır tema galerisi ve tek tıkla geri alma önemsiyorsan.",
       "verdict_skip": "Yönetilen/kurumsal veya hassas veri işlenen cihazlarda; imzasız yazılım ve yerel debug portu politikanıza aykırıysa; Codex güncellemeleriyle tema kırılmasına toleransın yoksa; Linux'ta çalışan resmi paket arıyorsan.",
-      "theme": "diger",
+      "theme": "tasarim",
       "file": "repos/Codex-Dream-Skin.md"
     },
     {
@@ -1044,7 +1044,7 @@
       "stars": 14829,
       "verdict_use": "Kod tabanına ajan tabanlı bir güvenlik gözü eklemek istiyorsan ve tarama maliyetini ölçüp göze alabiliyorsan; tehdit modeli + doğrulanmış bulgu + yama önerisi akışını CLI/SDK/GitHub Action ile CI'a bağlamak işini kolaylaştırıyorsa; OpenAI/Codex ekosistemindeysen ve Apache-2.0 resmi bir araç arıyorsan.",
       "verdict_skip": "Sabit ve öngörülebilir tarama bütçesi şartsa; sadece API anahtarıyla tam repo taramasının engelsiz çalışmasını bekliyorsan (Trusted Access onayı gerekebilir); Ruby/PHP/Kotlin ağırlıklıysa; deploy/runtime yapılandırması ve nesne seviyesi yetkilendirme risklerini kapsaması gerekiyorsa; ekibin Node sürümü 22.22.2 altındaysa; güncel sürümde maliyet/güvenilirlik sorunlarının çözüldüğünü test edecek bütçen yoksa.",
-      "theme": "diger",
+      "theme": "guvenlik",
       "file": "repos/codex-security.md"
     },
     {
@@ -1066,7 +1066,7 @@
       "stars": 19338,
       "verdict_use": "Apple silicon Mac + macOS 26 kullanıyorsan, işin ekran/RGB kompozisyon ve rötuşsa, Photoshop kısayollarına alışkınsan ve ücretsiz/açık kaynak + AI ajan entegrasyonu istiyorsan; PSD arşivini test edip kademeli geçiş yapacaksan.",
       "verdict_skip": "CMYK baskı öncesi işler, akıllı nesneli/vektörel PSD'lerin kayıpsız gidiş-dönüşü veya üretken AI özellikleri şartsa; Windows/Linux/Intel Mac ekibiysen; uzun vadeli kurumsal destek ve olgunluk (tek geliştirici, 3 aylık proje) arıyorsan.",
-      "theme": "diger",
+      "theme": "tasarim",
       "file": "repos/Compositor.md"
     },
     {
@@ -1088,7 +1088,7 @@
       "stars": 28845,
       "verdict_use": "Filigran, hesap ve abonelik olmadan, tamamen yerelde çalışan modern (altyazı, ses ayırma, klonlama) bir editöre ihtiyacın varsa; özellikle kısa dikey videolar ve MCP ile ajan destekli otomasyon için.",
       "verdict_skip": "Beta riskini kaldıramayacaksan, olgun ve geniş şablon kütüphanesi şartsa, imzalı derleme/Windows ARM zorunluysa ya da profesyonel renk derecelendirme iş akışına geçiyorsan.",
-      "theme": "diger",
+      "theme": "video",
       "file": "repos/Concat.md"
     },
     {
@@ -1132,7 +1132,7 @@
       "stars": null,
       "verdict_use": "Uzun, çıktı-ağır oturumların (test, log, tarayıcı, büyük JSON/API) bağlamı şişirdiği ve sıkıştırmaya çarptığı macOS/Linux iş akışlarında; bir projede kurup /ctx-stats ile gerçek tasarrufu gördükten sonra yaygınlaştır.",
       "verdict_skip": "Kısa, kod-only oturumlarda, Windows'ta iptal/takılma toleransı yoksa, ELv2'yi lisans politikayla çeliştiği için, ya da kum havuzunu gerçek güvenlik sınırı sanacaksan; Node 24.15.0 altına sabitlenmiş projede sürümü yükseltmeden.",
-      "theme": "diger",
+      "theme": "ajan",
       "file": "repos/context-mode.md"
     },
     {
@@ -1154,7 +1154,7 @@
       "stars": 54566,
       "verdict_use": "Bir site/uygulama/oyunun nasıl çalıştığını anlamak ve clean-room kopyasını kendi kodlama ajanınla üretmek istiyorsan; incelemeyi kanıtlarla, karşılaştırmayı ölçerek yapmak istiyorsan; CLI/MCP üzerinden kendi ajanına inceleme motoru sunmak istiyorsan.",
       "verdict_skip": "Üretime hazır, stabil bir araç arıyorsan (erken alpha); bilgisayarında giriş yapılmış bir kodlama ajanın yoksa veya ajan aboneliği maliyetini üstlenmek istemiyorsan; incelemeye iznin olmayan bir yazılımı Deep modda analiz edeceksen; yalnızca basit bir şablon/site kopyası için tam bir tersine mühendislik motoru gereksizse.",
-      "theme": "diger",
+      "theme": "ajan",
       "file": "repos/craft-anything.md"
     },
     {
@@ -1198,7 +1198,7 @@
       "stars": 12504,
       "verdict_use": "Küçük, teknik bir satış ekibindeysen; e-posta tabanlı araştırmayı denetlenebilir bir ajana devretmek, veriyi kendi Vercel/Postgres altyapında tutmak ve MIT lisanslı bir çekirdeği çatallayıp geliştirmek istiyorsan.",
       "verdict_skip": "Hazır (hosted) veya çok şirketli/çok kiracılı bir CRM arıyorsan; özel alan, çoklu pipeline ve olgun filtreleme şart ise; Vercel bağımlılığı olmadan sade bir VPS'te çalışması gerekiyorsa; bakım temposu ve release sıklığı kanıtlanmış bir proje istiyorsan.",
-      "theme": "diger",
+      "theme": "ajan",
       "file": "repos/crm.md"
     },
     {
@@ -1286,7 +1286,7 @@
       "stars": 298155,
       "verdict_use": "Ajan altyapısı veya çok ajanlı sistem kuruyorsan; döngü dahil her parçayı değiştirebilmek, denetlenebilir oturum kaydı ve PTC/Creator gibi modlar işine yarıyorsa; preview riskini ve token maliyetini göze alıyorsan.",
       "verdict_skip": "Bugün kod yazacak kararlı, cilalı bir ajan arıyorsan; son teslimi olan işte kullanacaksan; eklenti güvenliği ve kum kutusu kapsamı (özellikle ağ/dışa sızma) senin için kritikse — önce 3-6 ay bekle, ekosistemin oturduğunu gör.",
-      "theme": "diger",
+      "theme": "ajan",
       "file": "repos/deepseek-harness.md"
     },
     {
@@ -1330,7 +1330,7 @@
       "stars": 25412,
       "verdict_use": "Snapdragon 8 Gen 1+ (Adreno 730+) bir telefon/el konsolun varsa, root atmadan Steam kütüphaneni çevrimdışı oynamak istiyorsan ve kurulum ve ısınma zorluklarını göze alıyorsan; hızlı gelişen, açık kaynak bir projeye katkı/geri bildirim vermeye istekliysen.",
       "verdict_skip": "Adreno 730 altı, Mali/Xclipse/PowerVR veya Adreno 710 cihazdaysan; tek cihazın ve birincil launcher'ın olacaksa, kararlılık ve düşük risk şartsa; Play Store dışı APK kurmak istemiyorsan veya ticari kapalı bir ürüne gömmeyi planlıyorsan (GPL-3.0).",
-      "theme": "diger",
+      "theme": "sistem",
       "file": "repos/DroidDeck.md"
     },
     {
@@ -1871,7 +1871,7 @@
       "stars": 100445,
       "verdict_use": "DSH kullanıyorsan ve anahtarsız ücretsiz modellerle hızlı deneme, mevcut abonelik kotalarını birleştirme ve yerel tek-API ile çoklu araç çalıştırma istiyorsan; hassas olmayan kodda, izole profilde ve kendi anahtarlı yedekli düşüş zinciriyle.",
       "verdict_skip": "Üretim, müşteri verisi veya ticari sır içeren işlerde; ücretsiz hattı kalıcı ana kaynak sayıyorsan; EAC üzerinden gizli içerik gönderiyorsan; şirket lisans uyumu için net MIT/SPDX onayı arıyorsan; macOS'ta imzalı, resmi desteklenen bir derleme şartsa.",
-      "theme": "diger",
+      "theme": "dsh",
       "file": "repos/dsh-our-free-model.md"
     },
     {
@@ -1958,7 +1958,7 @@
       "stars": 20721,
       "verdict_use": "DeepSeek Harness Desktop/Web'i yoğun kullanıyor, tekrarlayan onay turlarını azaltmak ve prompt/ön ayar yönetimini yedekli-geri alınabilir biçimde yapmak istiyorsan; DSH sürümünü bilinçli takip edip güncelleme sonrası selfcheck/diagnose bakımını yapmaya hazırsan; jailbreak/red-team denemelerini yetkili ve izole bir ortamda yürütüyorsan.",
       "verdict_skip": "Kurumsal güvenlik politikası veya hizmet şartları kısıtları kaldıran/jailbreak araçlarını yasaklıyorsa; Windows'ta kararlı, sıfır bakım isteyen bir kurulum arıyorsan; DSH'nin host dosyalarına yama yapılmasını kabul etmiyorsan; resmî olarak desteklenen ve imzalı bir eklenti güven zinciri zorunluysa.",
-      "theme": "diger",
+      "theme": "dsh",
       "file": "repos/dsh-purge.md"
     },
     {
@@ -2066,7 +2066,7 @@
       "stars": 25652,
       "verdict_use": "Super-agent tasarımını (router/worker, dikkat bütçesi, observe→auto yetkilendirme) öğrenmek veya kendi ajanına örnek almak istiyorsan; riski düşük bir deneme deposunda, ayrı OS hesabı ve ayrı GitHub ajan hesabıyla deney yapmaya hazırsan.",
       "verdict_skip": "Üretimde kesintisiz çalışacak, düzenli bakım/sürüm ve sorun takibi beklenen bir ajan arıyorsan; kurulumu basit istiyorsan; worker'lara onaysız kabuk erişimi veremeyeceğin hassas bir depoda çalıştıracaksan; GitHub Enterprise veya DeepSeek Harness dışı bir model sağlayıcısı şartsa.",
-      "theme": "diger",
+      "theme": "dsh",
       "file": "repos/dsh-superagent-prototype.md"
     },
     {
@@ -2131,7 +2131,7 @@
       "stars": 10370,
       "verdict_use": "DSH arayüzünü Wallpaper Engine duvar kağıtları ve liquid glass ile görselleştirmek istiyorsan, Node 22.12+/pnpm kurabiliyorsan, Mac/Windows/Linux tek paket arıyorsan ve GUI performansını takip edebileceksen; özellikle Video/statik görsel ve hafif Scene ağırlıklı kullanımda.",
       "verdict_skip": "Minimum GPU/CPU ve küçük paket boyutu kritikse, yalnızca masaüstü duvar kağıdı istiyorsan, Application türü duvar kağıtlarını çalıştırmayı bekliyorsan, kütüphane yönetimi olmayan macOS'ta doğrudan WE entegrasyonu arıyorsan veya güvenilir sessiz kayıt/erişilebilirlik garantisi gerektiren kurumsal ortamdaysan.",
-      "theme": "diger",
+      "theme": "dsh",
       "file": "repos/dsh-wallpaper-engine.md"
     },
     {
@@ -2241,7 +2241,7 @@
       "stars": 11248,
       "verdict_use": "120B–145B sınıfı seyrek bir modeli elindeki tek 24 GB NVIDIA kartta veya 64 GB Apple Silicon Mac'te denemek istiyorsan; yerel/offline ajan ve araştırma amaçlı deney yapıyorsan; kırıcı değişiklikleri ve kendi derleme/ölçüm sorumluluğunu kabul ediyorsan.",
       "verdict_skip": "Kararlı, düşük bakım maliyetli bir çıkarım sunucusu arıyorsan; modelin ≤32B olması yeterliyse; bağımsız doğrulanmış benchmark şartıyla tedarik yapıyorsan; ticari kodlama/ofis asistanı veya ücretli model hizmeti planlıyorsan (ayrı lisans izni gerekir); yalnızca AMD GPU veya ARM dışı Windows/Android üzerinde 120B+ istiyorsan.",
-      "theme": "diger",
+      "theme": "veri",
       "file": "repos/Edge0.md"
     },
     {
@@ -2285,7 +2285,7 @@
       "stars": 10023,
       "verdict_use": "After Effects'i öğrenmek veya kişisel başlık/logo/intro işleri yapmak istiyorsan; Linux'ta katman tabanlı motion graphics arıyorsan; Lottie üretimi veya MCP/CLI ile ajan destekli video otomasyonu ilgini çekiyorsa; .ecproj JSON ve saf Rust codec'ler gibi şeffaf bir yapıyı önemsiyorsan.",
       "verdict_skip": "Müşteriye son teslim tarihli iş yetiştireceksen; .aep dosyalarını veya Trapcode/Element 3D gibi AE eklentilerini kullanman gerekiyorsa; donanım hızlandırmalı encode, olgun stabilite ve düşük hata oranı şartsa; uzun vadeli bakım garantisi ve olgun bir topluluk ekosistemi arıyorsan.",
-      "theme": "diger",
+      "theme": "video",
       "file": "repos/effectcraft.md"
     },
     {
@@ -2307,7 +2307,7 @@
       "stars": 11261,
       "verdict_use": "MIT lisanslı, tarayıcı tabanlı ofis/üretkenlik uygulamalarının kaynağını incelemek, çatallamak veya prototip için başlangıç noktası aramak istiyorsan; Puter ekosistemine yatırım yapıyorsan; genç ve hareketli bir projeye katkı vermek istiyorsan.",
       "verdict_skip": "Üretimde kritik iş yükünü emanet edeceksen (sürüm ve olgunluk yok); Photoshop/CAD/Slack gibi \"alternatif\" iddialarını ciddiye alıp doğrudan taşınacaksan; bağımsız topluluk kanıtı ve kararlı API arıyorsan; Puter bağımlılığı istemiyorsan.",
-      "theme": "diger",
+      "theme": "web",
       "file": "repos/everything.md"
     },
     {
@@ -2329,7 +2329,7 @@
       "stars": 25104,
       "verdict_use": "Birden çok sağlayıcı ve ajanı tek OpenAI uyumlu uç noktada toplamak, kimlik/bütçe kontrolü uygulamak ve kendi trafiğinden maliyet-optimal router çıkarmayı denemek istiyorsan; Apache-2.0 self-host ve hızlı iterasyon senin için sorun değilse.",
       "verdict_skip": "Üretim kritik yolda olgun, düşük issue yükü ve stabil API arıyorsan; yalnızca basit bir proxy yeterliyse (LiteLLM daha güvenli seçim); masaüstü uygulaması/capture için Windows veya Intel Mac desteği şartsa; şirket destekli platforma veri akışı istemiyorsan.",
-      "theme": "diger",
+      "theme": "ajan",
       "file": "repos/experiential.md"
     },
     {
@@ -2373,7 +2373,7 @@
       "stars": 18247,
       "verdict_use": "Claude Code/Cursor/Codex ile yerel video düzenlemeyi (kesme, sessizlik, dikey kırpma, yakma altyazı, gürlük, platform denetimi) tekrar eden bir iş akışına dönüştüreceksen; medya buluta çıkmadan ajanın kendi çıktısını ölçmesini istiyorsan; sürüm pinleyip MCP yüzeyini daraltmaya razıysan.",
       "verdict_skip": "Yüz/özne takibi, otomatik reframe, konuşmacı tanıma veya \"en iyi anı\" seçimi gibi görsel/yaratıcı kararları araçtan bekliyorsan; FFmpeg bakımıyla uğraşmak istemiyorsan; API'si birkaç yıl sabit kalacak olgun, çok katkılı bir proje arıyorsan; GUI'li insan editörü yeterliyse.",
-      "theme": "diger",
+      "theme": "video",
       "file": "repos/ffmpeg-skill.md"
     },
     {
@@ -2395,7 +2395,7 @@
       "stars": 38154,
       "verdict_use": "Dosyaları sık sık, gizliliği bozmadan ve uygulama açmadan çeviriyorsan; DOCX/PDF/HWP gibi ofis formatlarını Office kurmadan dönüştürmen gerekiyorsa; Windows veya Linux kullanıyorsan.",
       "verdict_skip": "macOS'ta kararlı/notarize sürüm şartsa (şu an önizleme); Linux Wayland'da tam sürükle deneyimi bekliyorsan; çok yeni ve hızla değişen bir projeye kritik iş akışını emanet etmek istemiyorsan; yalnızca tek format için olgun, dar odaklı bir araç yeterliyse.",
-      "theme": "diger",
+      "theme": "medya",
       "file": "repos/Filee.md"
     },
     {
@@ -2439,7 +2439,7 @@
       "stars": 37363,
       "verdict_use": "Skydive'ın Pro ücretine/tek model kilidine takılmadan, kendi modelini (bulut ya da yerel) seçerek Mac'te sesle ekran işi yaptırmak istiyorsan; önce Dry-run/Guide ile risksiz başlayıp Background modda çalıştıracaksan.",
       "verdict_skip": "Hassas veriyi bulut modele gönderemiyorsan ve yerel model kalitesine güvenmiyorsan; Intel Mac'in varsa; imzalı/olgun ürün, düşük issue sayısı ve Windows/Linux'ta istikrar şartsa; tek seferlik basit iş için bile izin+onay yükünü istemiyorsan.",
-      "theme": "diger",
+      "theme": "sistem",
       "file": "repos/freefall.md"
     },
     {
@@ -2461,7 +2461,7 @@
       "stars": 13958,
       "verdict_use": "Frontier model (Opus 5.5, GPT-6-astra, Gemini 4 Carbon) ile uzun ve pahalı kodlama görevleriniz varsa, token maliyetini düşürmek için kontrollü bir container'da denemek istiyorsanız; minimal harness fikrini araştırma/benchmark için kurcalayacaksanız.",
       "verdict_skip": "Daha küçük/ucuz modellerle çalışıyorsanız; her komutta onay isteyen veya sandbox'lı bir araç zorunluysa; alpha/Preview yazılımı kritik iş akışına koyacaksanız; imzalı macOS paketi veya native Windows desteği şartsa.",
-      "theme": "diger",
+      "theme": "ajan",
       "file": "repos/FreeHand.md"
     },
     {
@@ -2571,7 +2571,7 @@
       "stars": 69875,
       "verdict_use": "Kamuya açık uçuş/gemi/uydu/kamera/deprem/hava beslemelerini tek keşfedilebilir kürede izlemek, sunum/demo turları çekmek, MCP ile ajanlara canlı resmi sorgulatmak veya her katmanı ayrı modül olarak inceleyip kendi kaynağını eklemek istiyorsan; anahtarsız yerel başlangıç ve çok aktif gelişim senin için önemliyse.",
       "verdict_skip": "Navigasyon, acil müdahale, tıbbi/yatırım veya güvenlik-kritik kararlarda tek kaynak olarak; paketlenmiş veriyi ticari ürüne MIT lisanslı sanıp gömmek için (TeleGeography verisi ticari olmayan CC BY-NC-SA, ODbL şartları var); 1.0 öncesi bir projede stabil API/uzun vadeli besleme garantisi arıyorsan; GPU'suz/gömülü tarayıcıda kesintisiz 3B performans şartsa.",
-      "theme": "diger",
+      "theme": "guvenlik",
       "file": "repos/gods-eye-view.md"
     },
     {
@@ -2593,7 +2593,7 @@
       "stars": 10953,
       "verdict_use": "Çince biliyorsan ve Codex/Claude/OpenCode gibi bir ajana günlük ilişki sorularında yapılandırılmış, gerekçeli ve etik sınırları belirli bir danışma akışı eklemek istiyorsan; özellikle Çin bağlamında ilişki/hukuk bilgisi ve rızalı yerel hafıza işine yarayacaksa; MIT lisansı ve offline çalışma önemliyse.",
       "verdict_skip": "Üretim/otomatik bir ürünün parçası olarak stabil sürüm ve aktif bakım gerekiyorsa (3 aydır commit yok, release yok); Türkçe/Çince dışı kültürde doğrudan tavsiye kalitesi beklenecekse; gerçek chat verisini makinede kalıcı saklama iznin yoksa; ruh sağlığı krizi, hukuk davası veya güvenlik tehdidi gibi ciddi durumlarda profesyonel desteğin yerine kullanılacaksa.",
-      "theme": "diger",
+      "theme": "ajan",
       "file": "repos/goutoujunshi.md"
     },
     {
@@ -2615,7 +2615,7 @@
       "stars": 28342,
       "verdict_use": "Açık kaynaklı, incelenebilir bir terminal ajanı istiyorsan; Claude Code/Codex ayarlarını ve oturumlarını taşımak istiyorsan; kendi modelinle yerel-first çalıştırmak veya $8'lık giriş planıyla denemek istiyorsan.",
       "verdict_skip": "Hassas/üretim repolarında güvenlik geçmişi ve varsayılan kapalı sandbox seni rahatsız ediyorsa; en yüksek kod kalitesi benchmark'ları şartsa; repo'ya katkı/issue açma yolu bekliyorsan; sürüm ve kota şeffaflığı arıyorsan.",
-      "theme": "diger",
+      "theme": "ajan",
       "file": "repos/grok-build.md"
     },
     {
@@ -2769,7 +2769,7 @@
       "stars": 15155,
       "verdict_use": "Kişisel kullanımda, kendi JS eklentilerinle (veya güvendiğin kaynaklarla) Windows/Android'de tek oynatıcıda film/dizi/canlı yayın izlemek istiyorsan; erken aşama ve kırıcı değişiklik riskini kabul ediyorsan; Tauri/Rust + eklenti mimarisiyle katkı vermeyi veya kendi eklentini yazmayı hedefliyorsan.",
       "verdict_skip": "Ticari üründe veya gelir getiren bir hizmette kullanacaksan (lisans yasaklıyor); stabilite/destek garantisi, çoklu platform (macOS/iOS/Linux tam desteği), TV/IPTV, altyazı (ASS/DASH) şartsa; kurulum sonrası hazır içerik bekliyorsan; tek geliştirici riskini ve üçüncü taraf eklenti kodunun güvenlik yükünü taşımak istemiyorsan.",
-      "theme": "diger",
+      "theme": "medya",
       "file": "repos/HGhub.md"
     },
     {
@@ -2791,7 +2791,7 @@
       "stars": 79800,
       "verdict_use": "Çince okuyabiliyorsan ve özellikle Çin'de yaşıyor/çalışıyorsan; bir sağlık, para veya hukuk sorusunda önce kanıtı ve maliyeti görmek istiyorsan; aynı kalıbı başka ülke için yerelleştirmek ya da yapay zekâ becerisine kaynak kitabı yapmak istiyorsan.",
       "verdict_skip": "Türkiye mevzuatına doğrudan uygulanacak bir rehber arıyorsan; doktora/avukata gitmeden ilaç, takviye veya dava kararı almak istiyorsan; eski bir PDF kopyasını güncel sanıyorsan ya da \"tüm listeyi eksiksiz yapacağım\" diyerek kendini görev baskısına sokuyorsan.",
-      "theme": "diger",
+      "theme": "hafiza",
       "file": "repos/HowToLiveBetter.md"
     },
     {
@@ -2835,7 +2835,7 @@
       "stars": 13164,
       "verdict_use": "Grafı S3 uyumlu nesne deposunda tutup hesaplamayı ayrı ölçeklemek istiyorsan; Neo4j Bolt sürücüleriyle çalışan deneysel/analitik bir graf katmanı arıyorsan; OpenCypher alt kümesi ve 0.x kırılmalarını kabul edip Docker ile pilot yapmaya hazırsan.",
       "verdict_skip": "Üretimde kararlı, tam Cypher uyumlu ve düşük issue yüklü bir graf veritabanı şartsa; ELv2'nin hosted hizmet yasağı iş modeline uymuyorsa; kaynaktan derleme için sistem bağımlılıklarıyla uğraşmak istemiyorsan veya yalnızca ajan hafızası istiyorsan (önce bulut ürününü/alternatiflerini değerlendir).",
-      "theme": "diger",
+      "theme": "veri",
       "file": "repos/hydradb.md"
     },
     {
@@ -2896,7 +2896,7 @@
       "stars": 33294,
       "verdict_use": "Zaten Claude Code/Codex kullanan, kısa formatlı videoyu düzenli üreten ve aynı yapının sunucu/ürün/dil varyantlarını çıkarmak isteyen ekipler için; düzenlenebilir, yeniden çalıştırılabilir proje ve kelimeye çıpalı revizyon kazancı arıyorsanız.",
       "verdict_skip": "Tek seferlik video, tıklamalı editör beklentisi, ritim/kare hassasiyetli kurgu, 0.x sürüm istikrarsızlığı veya koşullu lisans riski istemiyorsanız; ya da referansın başkasına ait yüz/sesini izin almadan klonlamak niyetindeyseniz.",
-      "theme": "diger",
+      "theme": "video",
       "file": "repos/hypit.md"
     },
     {
@@ -3028,7 +3028,7 @@
       "stars": 25111,
       "verdict_use": "Yeni ürün için Browser Use'ın yerleşik ultrafast modu; ayrıca System One / \"seç, yazma\" yaklaşımını öğrenmek, fork'lamak veya dar kapsamlı tek adımlı form arama akışlarını prototiplemek için bu depo.",
       "verdict_skip": "Release'li, olgun ve bağımsız bakımı süren bir kütüphane arıyorsan; TypeSafe/OpenRouter gibi ücretli dış API'lersiz çalışması şartsa; çok adımlı, iframe/canvas/dosya yükleme içeren karmaşık iş akışlarını üretimde otomatikleştireceksen.",
-      "theme": "diger",
+      "theme": "web",
       "file": "repos/jev-ultrafast.md"
     },
     {
@@ -3050,7 +3050,7 @@
       "stars": 10932,
       "verdict_use": "Destek/talep yönlendirme gibi tipli, çok sorulu kararları veri dışarı çıkarmadan kendi GPU'nda/Mac'inde çalıştırmak istiyorsan; Jev'den çıkmak için API-uyumlu açık bir yol arıyorsan; kendi alanına ince ayar yapacak etiketli verin varsa; 0.8B/4B ile düşük maliyetle yüksek hacim hedefliyorsan.",
       "verdict_skip": "MMLU-Pro, bilgi soruları veya tarih aritmetiği gibi zor akıl yürütmede Jev seviyesini şartsa; serbest yanıt/gerekçe üretmesini bekliyorsan; 16k+ bağlamı 27B dışında bir modelde istiyorsan; uzun vadeli olgunluk, düşük issue yükü ve stabil API arıyorsan; pip install kev ile tek adım kurulum bekliyorsan (ad çakışması).",
-      "theme": "diger",
+      "theme": "veri",
       "file": "repos/kev.md"
     },
     {
@@ -3072,7 +3072,7 @@
       "stars": 13426,
       "verdict_use": "Modelin belleğe nasıl sığdırıldığını bayt düzeyinde öğrenmek istiyorsan; elinde 8 GB+ RAM ve ~1,7 TB NVMe varsa ve \"yavaş da olsa çevrimdışı bir dev model\" arka planda çalışsın istiyorsan; kendi C/AVX2/NEON çıkarım portun için doğrulanmış referans ve test kapısı arıyorsan.",
       "verdict_skip": "Etkileşimli sohbet, ajan/araç kullanımı veya üretim servisi istiyorsan (HTTP, araç, vision, chunked prefill yok; 0,03-0,18 tok/sn); diski olmayan ya da 1,7 TB boş yer bulamayan bir makinedeysen; GPU ile hızlı yerel K3 arıyorsan (Colibri / GPU vLLM); sadece \"uçmazsa\" diye bakacak, öğrenmeye zaman ayırmayacak bir kullanıcıysan.",
-      "theme": "diger",
+      "theme": "veri",
       "file": "repos/kimi-k3-in-c.md"
     },
     {
@@ -3160,7 +3160,7 @@
       "stars": 18699,
       "verdict_use": "Zor bir konuyu \"anlamadığın yerden\" başlayan, oturumlar arası takip edilen, verisi ve anahtarı cihazında kalan bir öğretmen uygulaması istiyorsan; AGPL-3.0 senin için sorun değilse (kişisel/eğitim kullanımı); model seçimini serbest bırakan, hızlı gelişen ve plugin'le genişleyen bir araç arıyorsan.",
       "verdict_skip": "Kapalı kaynak ticari ürüne gömeceksin (AGPL); plugin/dosya formatı stabilitesi, düşük issue yükü gibi olgunluk sinyalleri arıyorsan (2 aylık, 1.027 açık madde); Windows'ta imzasız kurulum/SmartScreen uyarısı istemiyorsan; tamamen çevrimdışı çalışma şartsa; ya da tek seferlik bir soruyu sormak için ağır bir dağıtım/agent kütüphanesi kurmak istemiyorsan.",
-      "theme": "diger",
+      "theme": "hafiza",
       "file": "repos/learnharness.md"
     },
     {
@@ -3226,7 +3226,7 @@
       "stars": 11250,
       "verdict_use": "Material 3 (özellikle Expressive) bir Android/web uygulamasını AI kodlama ajanına tarif edeceksen; ekran ve akışı görsel kurup prompt'a çevirmek işini hızlandıracaksa; kurulum/hesap istemeyen, tarayıcıda çalışan hafif bir taslak aracı arıyorsan; ajanı MCP ile tasarım sürecine katmak istiyorsan.",
       "verdict_skip": "Material 3 dışı bir tasarım sistemi veya iOS hedefliyorsan; Türkçe prompt çıktısı şartsa (desteklenen diller arasında yok); gerçek zamanlı ekip işbirliği, sürüm geçmişi veya vektör/SVG dışa aktarım gerekiyorsa; telefon/tabletten tam düzenleme yapmayı bekliyorsan.",
-      "theme": "diger",
+      "theme": "tasarim",
       "file": "repos/m3e-canvas.md"
     },
     {
@@ -3314,7 +3314,7 @@
       "stars": 26233,
       "verdict_use": "IDM benzeri ücretsiz, açık kaynak ve özellik dolu bir indirme yöneticisi arıyorsan; video + torrent + tarayıcı yakalamayı tek uygulamada istiyorsan; CLI/MCP/aria2 RPC ile otomasyon planlıyorsan ve erken sürüm riskini bilerek pilot kullanacaksan.",
       "verdict_skip": "Kararlılık ve kod imzalı kurulum senin için şartsa; macOS veya Linux'ta sorunsuz ekran okuyucu/Flatpak entegrasyonu gerekiyorsa; antivirüs uyarılarının olamayacağı kurumsal ortamdaysan; kanıtlanmış, yıllardır olgun bir araç dışına çıkmak istemiyorsan.",
-      "theme": "diger",
+      "theme": "medya",
       "file": "repos/misterdownloadmanager.md"
     },
     {
@@ -3336,7 +3336,7 @@
       "stars": null,
       "verdict_use": "Kendi API'nizi ajan-erişimli kataloğa açmak, ücretlendirme/şema desenini incelemek veya yerelde motoru denemek için.",
       "verdict_skip": "Deno kurmak istemiyorsanız, barındırılan ürünün tüm davranışını bu repodan bekliyorsanız ya da gizlilik/sözleşme garantisi olmadan müşteri kişisel verisi işleyecekseniz.",
-      "theme": "diger",
+      "theme": "ajan",
       "file": "repos/monid.md"
     },
     {
@@ -3402,7 +3402,7 @@
       "stars": null,
       "verdict_use": "Tarayıcıda, Three.js sahnesinden OpenPBR/MaterialX kalitesinde etkileşimli veya yakınsayan path tracing istiyorsan; WebGPU'yu varsayılan kabul ediyorsan.",
       "verdict_skip": "Uzun vadeli kararlı API, çoklu geliştirici desteği, PR kabul eden açık proje, WebGL'de sorunsuz çalışma veya gerçek zamanlı 60 fps şartsa.",
-      "theme": "diger",
+      "theme": "tasarim",
       "file": "repos/mutracer.md"
     },
     {
@@ -3424,7 +3424,7 @@
       "stars": 10464,
       "verdict_use": "Android + Windows/Linux (macOS önizleme) arasında kapsamlı, yerel ve hesapsız entegrasyon istiyorsan; imzasız kurulum/mağaza dışı APK uyarılarını ve genç proje riskini kabul ediyorsan; hızlı gelişen, açık kaynaklı bir araç denemeye hazırsan.",
       "verdict_skip": "Yalnızca imzalı/mağaza onaylı uygulama kullanma şartın varsa; kurumsal ortamda kararlı API ve lisans netliği arıyorsan; iPhone kullanıyorsan; sadece dosya transferi yetiyorsa (LocalSend daha basit); varsayılan telemetri veya macOS önizleme sınırlamaları senin için kabul edilemezse.",
-      "theme": "diger",
+      "theme": "sistem",
       "file": "repos/nectarlink.md"
     },
     {
@@ -3468,7 +3468,7 @@
       "stars": 14355,
       "verdict_use": "İngilizce içerik üretiyorsan ve kendi taslaklarındaki AI kokusunu yazarın sesini koruyarak azaltmak istiyorsan; ajan çıktılarına hafif bir yayın öncesi süzgeç arıyorsan; MIT lisanslı, tek dosyalık, hemen kurulabilir bir çözüm yeterliyse.",
       "verdict_skip": "Türkçe veya çok dilli yazım için doğrudan kullanacaksan (kural seti İngilizce); CI'da deterministik, ölçülebilir bir denetim arıyorsan; AI yazarlığı hakkında kanıt/karar bekliyorsan; düzenli bakım ve issue çözümü istiyorsan (son commit Eylül 2026).",
-      "theme": "diger",
+      "theme": "ajan",
       "file": "repos/no-ai-slop.md"
     },
     {
@@ -3490,7 +3490,7 @@
       "stars": 10718,
       "verdict_use": "Apple silicon Mac'in ve görece yeni bir iPhone/iPad'in varsa, oyunlarının kendi yasal dökümü/anahtarı zaten varsa, tıklamalı araçla profilli oyunları (özellikle Mac'te) denemek istiyorsan; hukuki riski bilinçli olarak üstleniyorsan.",
       "verdict_skip": "Intel Mac veya eski iPhone/iPad kullanıyorsan; sadece listede olmayan oyunlarla ilgileniyorsan; ücretsiz Apple ID ile 7 günlük yeniden imzalama istemiyorsan; Nintendo'nun emülatör davaları nedeniyle hukuki riski sıfırlamak istiyorsan; kararlı, düşük issue'lu ve uzun süredir oturmuş bir araç arıyorsan.",
-      "theme": "diger",
+      "theme": "sistem",
       "file": "repos/NX2Apple.md"
     },
     {
@@ -3512,7 +3512,7 @@
       "stars": 17947,
       "verdict_use": "Apple silicon Mac'in ve iPhone 15 Pro+/M1+ iPad'in varsa, oyunlarını kendin dump'ladıysan, iyi test edilmiş oyunlarda emülatörden daha akıcı yerel bir deneyim istiyorsan ve Switch 2 oyunlarını Mac'te denemeye açıksan.",
       "verdict_skip": "Eski iPhone/iPad veya Intel Mac kullanıyorsan; rehberli olmayan, test edilmemiş oyunlarda \"çalışır\" garantisi bekliyorsan; ücretsiz hesapla en ağır oyunları kurmak istiyorsan; yasal/ToS riskini göze alamıyorsan; Windows/Android'de oynamak istiyorsan.",
-      "theme": "diger",
+      "theme": "sistem",
       "file": "repos/nxnative.md"
     },
     {
@@ -3534,7 +3534,7 @@
       "stars": 13727,
       "verdict_use": "Ev/küçük ekip içinde kendi sunucunda çok kullanıcılı, çok kanallı (IM + web + cron) AI asistanı istiyorsan; ACP ile kodlama ajanlarını tek panele bağlamak ve MIT lisansıyla esnek kullanmak istiyorsan; beta riskini kabul edip düzenli güncelleme yapacaksan.",
       "verdict_skip": "Üretim kritik, 7/24 kesintisiz bir sistem arıyorsan veya kararlı API/olgun sürüm şartsa; güvenlik ekibi olmadan uzak masaüstü ve shell erişimini açacaksan; sadece sade bir sohbet arayüzü yeterliyse (Open WebUI daha güvenli seçim).",
-      "theme": "diger",
+      "theme": "ajan",
       "file": "repos/Octop.md"
     },
     {
@@ -3622,7 +3622,7 @@
       "stars": 11880,
       "verdict_use": "Çok modelli üretim arayüzü için hazır, şık bir Next.js kodu arıyorsan; hosted sürümü veya doğru HF_API_BASE_URL'i bildiğin bir gateway ile denemek istiyorsan; lisans belirsizliğini göze alıyorsan.",
       "verdict_skip": "Üretimi dış platforma ödemeden/anahtar olmadan yerelde çalıştırmak istiyorsan; ticari ürün veya fork planlıyorsan (lisans yok); aktif bakım, sürüm ve hata düzeltmesi bekliyorsan.",
-      "theme": "diger",
+      "theme": "video",
       "file": "repos/open-higgsfield.md"
     },
     {
@@ -3644,7 +3644,7 @@
       "stars": 13082,
       "verdict_use": "Claude Code ile SEO/GEO analizi yapıyorsan ve Ryze ekosistemine (veya deneme planına) zaten erişimin varsa; ya da becerileri yalnızca Markdown talimatı olarak kendi göstergelerinizle/CSV çıktılarınızla kullanmak istiyorsan. Hazır, okunabilir ve MIT lisanslı akış şablonları arıyorsan.",
       "verdict_skip": "Ücretsiz, aracısız ve bağımsız bir açık kaynak SEO aracı bekliyorsan; canlı veri için üçüncü taraf MCP'ye hesap yetkilendirmek istemiyorsan; yıldız sayısını olgunluk göstergesi sayıp üretim/kurumsal iş akışına gömmeyi planlıyorsan; sürümlü sürümler, CI ve geniş katkı topluluğu şartın varsa.",
-      "theme": "diger",
+      "theme": "ajan",
       "file": "repos/open-seo-mcp-claude-skills.md"
     },
     {
@@ -3732,7 +3732,7 @@
       "stars": 11021,
       "verdict_use": "Zaten bir kodlama ajanı (Claude Code, Codex vb.) kullanıyorsan ve tanıtım videosu, hareketli grafik, veri videosu veya altyazılı sosyal klip üretip ajanın yaptığını elle düzeltmek istiyorsan; MIT lisansı, yerel çalışma ve profesyonel editöre zaman çizelgesi aktarımı önemsiyorsan; v0.x kırılmalarını göze alabilecek teknik bir kullanıcıysan.",
       "verdict_skip": "Terminal/kodlama ajanı kullanmak istemiyorsan; tek cümleyle fotogerçekçi video bekliyorsan; kararlı API/format ve düşük bakım riski şartsa; kısıtlı bağlam pencereli ucuz bir modelle uzun ajan turlarının maliyetini/gecikmesini göze alamıyorsan; harici ses/görsel servisleri için bütçe ve API anahtarı yoksa.",
-      "theme": "diger",
+      "theme": "video",
       "file": "repos/openfilm.md"
     },
     {
@@ -3754,7 +3754,7 @@
       "stars": 27197,
       "verdict_use": "Verilerin kendi ev sunucunda kalsın istiyorsan, kapsamlı antrenman kaydı + ilerleme analizi arıyorsan, Docker/HTTPS kurabiliyorsan ve düzenli sürüm veren topluluk destekli bir projeysen.",
       "verdict_skip": "Sıfır kurulumla kolay başlamak istiyorsan (play store uygulaması yeterli), ticari bir ürün inşa edip AGPL + gymvisual medya kısıtı istemiyorsan, veritabanı tabanlı yüksek ölçekli altyapı veya düşük issue yükü olan olgun bir proje arıyorsan.",
-      "theme": "diger",
+      "theme": "sistem",
       "file": "repos/openGym.md"
     },
     {
@@ -3776,7 +3776,7 @@
       "stars": 16114,
       "verdict_use": "IntelliJ kısayollarına alışkınsın, hafif/tek pencerede çok araç denemek istiyorsun ve deneysel bir projeyi küçük repoda test etmeye açıksın; Rust/Tauri masaüstü IDE mimarisini incelemek veya erken geri bildirim vermek istiyorsan.",
       "verdict_skip": "Üretimde büyük kurumsal kod tabanında günlük ana IDE olarak; Java/Kotlin'de derin analiz ve olgun eklenti ekosistemi gerekiyorsa; topluluk güveni ve uzun vadeli bakım istikrarı senin için belirleyiciyse; \"Rust native\" iddiasını veya benchmark sayılarını sorgusuz kabul edeceksen.",
-      "theme": "diger",
+      "theme": "sistem",
       "file": "repos/openidea.md"
     },
     {
@@ -3820,7 +3820,7 @@
       "stars": 18427,
       "verdict_use": "Kodlama ajanlarınız (Claude Code, Codex, OpenCode vb.) büyük/çok depolu bir kod tabanında bağlamı sık kaybediyorsa; ajanın kendi model oturumunu kullanıp ek maliyet/hesap yönetimi istemiyorsanız; wiki'nin git'te düz Markdown olarak kalmasını, kanıta bağlanmasını ve CI'da güncellenmesini önemsiyorsanız.",
       "verdict_skip": "Tek küçük repoda AGENTS.md yeterliyse; token maliyeti/Node 22 + native bağımlılık kurulumu istemiyorsanız; sürümler arası API/şema stabilitesi ve düşük issue yükü arıyorsanız; bağımsız kıyaslamayla kanıtlanmış kalite artışı olmadan bu altyapıyı kurmak istemiyorsanız; personal modun ekiple paylaşılması şartsa.",
-      "theme": "diger",
+      "theme": "hafiza",
       "file": "repos/openwiki.md"
     },
     {
@@ -3930,7 +3930,7 @@
       "stars": 24126,
       "verdict_use": "Ücretsiz, yerel, açık kaynak PDF okuma/düzenleme/redaksiyon ve ajan entegrasyonu arıyorsan; riskli olmayan günlük işleri yedekli dosyalarda yapacaksan; Linux/FreeBSD'de Acrobat alternatifi istiyorsan.",
       "verdict_skip": "Hukuki/mali belgelerde kesin doğruluk gerekiyorsa (alpha + kritik hata raporları); güçlü metin düzenleme, İngilizce dışı OCR veya kayıpsız Word dönüşümü şartsa; düşük issue yükü ve olgun kararlılık bekliyorsan; ajanlara sınırsız dosya erişimi vermek istemiyorsan.",
-      "theme": "diger",
+      "theme": "ofis",
       "file": "repos/pdfcraft.md"
     },
     {
@@ -3952,7 +3952,7 @@
       "stars": 16126,
       "verdict_use": "Yetişkin video arşivini kodlardan otomatik kataloglamak istiyorsan; NAS/Docker veya masaüstünde yerel-first, ücretsiz, AGPL lisanslı ve aktif geliştirilen bir çözüm arıyorsan; sık sürüm ve imzasız paket riskini yedek alarak göze alabiliyorsan.",
       "verdict_skip": "Kararlı sürüm, düşük hata yükü ve uzun vadeli API/veri şeması garantisi şartsa; çok kullanıcılı, dışarıya açık bir medya sunucusu gerekiyorsa; 18+ içerik odaklı olmayan genel bir film/dizi kütüphanesi istiyorsan (Stash veya Jellyfin daha uygun).",
-      "theme": "diger",
+      "theme": "medya",
       "file": "repos/peach.md"
     },
     {
@@ -3996,7 +3996,7 @@
       "stars": 18796,
       "verdict_use": "Elinde çalışır durumda eski bir Android telefon/tablet varsa ve PC istatistikleri + AI kodlama kotaları/onayları + akıllı ev kontrollerini tek dokunmatik masada görmek istiyorsan; MIT lisansı, yerellerde duran veri ve kurulum kolaylığı arayan bireysel/hobi kullanıcıysan.",
       "verdict_skip": "Fiziksel tuşlu donanım kararlılığı veya kurumsal destek/SLA arıyorsan; iPhone/iPad dışında tarayıcıdan kullanılacaksa; Windows'ta imzasız ajan çalıştırmak istemiyor, ~/.claude jetonuna erişim veremiyorsan; Alpine/musl Linux hedefliyorsan ya da \"tek geliştirici, çok genç proje\" riskini taşımak istemiyorsan.",
-      "theme": "diger",
+      "theme": "sistem",
       "file": "repos/phonebox.md"
     },
     {
@@ -4018,7 +4018,7 @@
       "stars": 85363,
       "verdict_use": "Photoshop düzeninde ücretsiz/çevrimdışı bir editör denemek, PSD yapısını incelemek, CLI/MCP ile toplu temel düzenlemeler yapmak veya Rust/WASM editör mimarisine katkı vermek istiyorsan.",
       "verdict_skip": "Müşteri teslimleri, karmaşık PSD değişimi, Camera Raw/eklenti/üretken yapay zekâ gerektiren profesyonel akışlar veya \"kur ve unut\" olgunluğu arıyorsan — proje kendi ifadesiyle henüz erken alfada (≈%45 hazır).",
-      "theme": "diger",
+      "theme": "tasarim",
       "file": "repos/photocraft.md"
     },
     {
@@ -4040,7 +4040,7 @@
       "stars": 13525,
       "verdict_use": "Pixel art tarayıcı oyununda hızlıca çeşitli ve yeniden renklendirilebilir VFX istiyorsan; Claude Code/ajanla efekt üretip mevcut 244 efektten referans almak istiyorsan; MIT lisans ve motor bağımsız sprite sheet export önemliyse; kod tabanını okuyup kendi efektini yazmaya hevesliysen.",
       "verdict_skip": "Uzun süreli bakım/API stabilitesi ve düzenli sürüm sözü arıyorsan; premultiplied alpha hatası düzeltilmiş bir sprite sheet export'una hemen ihtiyacın varsa (PR #17 birleşmemiş); resmi Godot/Unity portu veya npm paketi şartsa; AI aboneliği ve görsel iterasyon olmadan salt hazır asset paketi istiyorsan.",
-      "theme": "diger",
+      "theme": "video",
       "file": "repos/pixelfx.md"
     },
     {
@@ -4128,7 +4128,7 @@
       "stars": 16687,
       "verdict_use": "Küçük/orta bir ekip Slack ve web'den ortak, kendi bulutunda barındırılan, kapsam izolasyonlu bir ajana ihtiyaç duyuyorsa; kendi model anahtarınızı ve veri yerinizi korumak istiyorsanız; cron/webhook/MCP/skill gibi kurumsal özellikleri tek çatı altında arıyorsanız.",
       "verdict_skip": "Tek kişilik geliştiriciyseniz veya Docker + Postgres + Node 24 altyapısı kurmak istemiyorsanız; \"erken, deneysel\" uyarısı ve 1.381 açık issue/PR sizin için risk ise; sertleştirilmiş çok kiracılı güvenlik garantisi gerekiyorsa; klasik kod PR'ı akışıyla katkı vermek istiyorsanız.",
-      "theme": "diger",
+      "theme": "ajan",
       "file": "repos/qm.md"
     },
     {
@@ -4150,7 +4150,7 @@
       "stars": 12266,
       "verdict_use": "Her bota kendi tarayıcı/masaüstü/bilgisayarını ve hafızasını veren, modelini ve sandbox'ını kendin seçtiğin bir AI takım arkadaşı platformu arıyorsan; Docker/VPS işletmeyi biliyorsan; Apache-2.0 ve verinin kendinde kalması önemliyse; hızlı değişen genç bir projeye ayak uydurabiliyorsan.",
       "verdict_skip": "Üretimde kararlı API/şema ve düşük issue sayısı şartsa; ağır altyapı (Docker + Postgres + sandbox sağlayıcı) ve güvenlik sertleştirmesi istemiyorsan; sadece basit bir sohbet arayüzü veya workflow otomasyonu yeterliyse; tek geliştirici riskini kabul edemiyorsan.",
-      "theme": "diger",
+      "theme": "ajan",
       "file": "repos/rakazo.md"
     },
     {
@@ -4172,7 +4172,7 @@
       "stars": 27700,
       "verdict_use": "Biçimsel doğrulama, bağımlı tipler veya doğrulanmış derleyici araştırması yapıyorsan; 32 GiB RAM ve saatler ayırabiliyorsan; Rattle örneklerini, AnTT'yi veya x86 modelini inceleyip öğrenmek istiyorsan; LLM çağında ispat destekli kod geliştirme yönünü erken denemek istiyorsan.",
       "verdict_skip": "Üretim, güvenlik açısından kritik veya güvenilmeyen kod doğrulaması için (README açıkça yasaklıyor); bakımı sürecek, sürüm çıkan, katkı alan bir proje arıyorsan; x86-64 Linux dışı hedef veya hazır binary/paket yöneticisi istiyorsan; düşük kaynaklı makinede veya kısa sürede sonuç gereken işlerde.",
-      "theme": "diger",
+      "theme": "sistem",
       "file": "repos/rattle.md"
     },
     {
@@ -4216,7 +4216,7 @@
       "stars": 20772,
       "verdict_use": "Bir referans videonun yapım reçetesini (kaç kamera, hangi sahneler AI/kod/çekim, altyazı/ritim/ses dökümü) çıkarıp bütçeli bir yeniden üretim planı yapmak istiyorsan; elinde orijinal video varsa veya ücretli bir görüntü modeli veya ajanın kareleri görmesi sağlanabiliyorsa; ekibinde Claude Code/Codex gibi ajanlar çalışıyorsa.",
       "verdict_skip": "\"Bu video AI mi?\" sorusuna kesin yasal/telif düzeyinde kanıt arıyorsan; tek tıkla benzer video üreten bir araç bekliyorsan; üretim hattında API/şema olgunluğu ve düşük bakım riski şartsa; sıkıştırılmış platform videolarında doğruluk kaybını kabul edemiyorsan; Windows'ta ek kurulum yapmadan çalışması gerekiyorsa.",
-      "theme": "diger",
+      "theme": "video",
       "file": "repos/rea-video.md"
     },
     {
@@ -4326,7 +4326,7 @@
       "stars": 14332,
       "verdict_use": "VS Code düzenini/eklentilerini düşük bellekli, telemetrisiz, açık kaynaklı bir editörde denemek istiyorsan; AI/uzak geliştirme bağımlı olmayan, deneysel ve izole bir geliştirme ortamına açıksan; son sürüm regresyonlarını sorun etmeyecek kadar erken deneme yapmayı planlıyorsan.",
       "verdict_skip": "Üretimde veya tek kritik geliştirme ortamıysan; devcontainer/SSH remote, AI entegrasyonu veya stabil eklenti uyumluluğu şartsa; sürdürülebilirlik ve uzun vadeli güvenceli bakım (tek kişi + 26 günlük proje) arıyorsan; Windows'ta tam destekli, test edilmiş sürüm gerekliyse.",
-      "theme": "diger",
+      "theme": "sistem",
       "file": "repos/rscode.md"
     },
     {
@@ -4370,7 +4370,7 @@
       "stars": 13480,
       "verdict_use": "Lisansta MIT istiyorsan ve ajanın UI üzerinde başsız PNG/ağaç doğrulamasıyla çalışacağı bir araç/prototip geliştiriyorsan; git pin yönetimini ve kırıcı değişiklik riskini şimdilik göze alabiliyorsan; Anomaly ekosistemine yakınsan.",
       "verdict_skip": "Kararlı API, release hattı, test kapsamı ve uzun ömürlü üretim desteğine ihtiyaç duyan müşteri ürünleri için; PR ile katkı vermen gerekiyorsa; Linux Vulkan/Windows GPU uyumluluğu sunucu veya zayıf GPU'larda kritikse; ekibin Rust ve GPU arayüz çatılarına yabancıysa.",
-      "theme": "diger",
+      "theme": "tasarim",
       "file": "repos/rune.md"
     },
     {
@@ -4392,7 +4392,7 @@
       "stars": 17808,
       "verdict_use": "Ölçülmüş bir darboğazı parça parça Rust'a taşıyorsan, gerçek çağıran girdilerini toplayabiliyorsan ve ajan üretimi koda \"davranış aynı mı\" kanıtı arayan bir ekip/kapı istiyorsan; özellikle JS/TS/Python/Go/Ruby/Java'da birim düzeyi portta.",
       "verdict_skip": "Üretim kritik bir geçişi tek başına \"yeşil gate\"e emanet edeceksen; nesne/IO/rastgelelik içeren arayüzleri olan, kaydedilebilir girdisi az bir kod tabanında; kararlı komut satırı sözleşmesi ve uzun vadeli destek geçmişi arıyorsan; Linux sandbox veya Windows desteğini bugün garantiye alman gerekiyorsa; ticari üst katmana hiç bulaşmak istemiyorsan.",
-      "theme": "diger",
+      "theme": "sistem",
       "file": "repos/rust-anything.md"
     },
     {
@@ -4458,7 +4458,7 @@
       "stars": 11958,
       "verdict_use": "Fiziki sahnesi olan marka için etkileyici bir açılış sayfası prototipi istiyorsan, AI görüntü/video üretim bütçesi (en az onlarca dolar) ve bekleme süresi sorun değilse; Claude Code/Codex ile kurup kare hizalı dikiş ve maliyet kapısı prosedürünü doğrudan devralmak istiyorsan.",
       "verdict_skip": "Ücretsiz/yerel çözüm veya sık güncellenen içerik gerekiyorsa; dış servis faturalarına ve durgun bakım riskine tahammül yoksa; gerçek zamanlı etkileşim/veri/form gerekiyorsa; uzun süreli aktif bakım ve sürüm güvencesi arıyorsan.",
-      "theme": "diger",
+      "theme": "tasarim",
       "file": "repos/scroll-world.md"
     },
     {
@@ -4480,7 +4480,7 @@
       "stars": 34672,
       "verdict_use": "AI ajanı çok sayıda küçük, kesin ölçülü ve su geçirmez mekanik parça (flanş, braket, muhafaza) üretmeli ve kısa metin raporlarıyla kendi hatasını düzeltmeli; hafif sunucusuz/edge ortamda GLB-STEP-3MF çıktısı şartsa.",
       "verdict_skip": "Tam Blender sahnesi, animasyon/rigging veya sanatsal render gerekiyorsa; hassas NURBS CAD doğruluğu şartsa; GPL-3.0 lisansı ürünle bağdaşmıyorsa; haftalık-sürüm hızına ve 322 açık issue'ya tahammül edemeyeceksen.",
-      "theme": "diger",
+      "theme": "tasarim",
       "file": "repos/sculta.md"
     },
     {
@@ -4634,7 +4634,7 @@
       "stars": 10435,
       "verdict_use": "Küçük bir ekip veya ajanssan, birden çok harness/modeli tek çatıda kullanıp \"kabul kriteri → bağımsız AI incelemesi → insan onayı\" düzenini ve plugin tabanlı bilgi paylaşımını istiyorsan; self-hosted, denetlenebilir bir katman arıyorsan ve Anthropic/Claude dışı bir model yığınıyla çalışıyorsan.",
       "verdict_skip": "Organizasyonunda Claude/Claude Code kullanılıyorsa veya OSI onaylı açık kaynak lisansı şartsa; üretim kararlılığı ve düşük PR kuyruğu gibi olgunluk sinyalleri arıyorsan; hafif, tek komutla kurulan bir araç istiyorsan; yalnızca tek ajanla tek repoda çalışıp bu yönetişim katmanına ihtiyaç duymuyorsan.",
-      "theme": "diger",
+      "theme": "ajan",
       "file": "repos/SoduWork.md"
     },
     {
@@ -4656,7 +4656,7 @@
       "stars": 22411,
       "verdict_use": "Açık kaynak, ücretsiz parametrik CAD öğrenmek veya 3D baskı için parça/muhafaza modellemek istiyorsan; AI ajanı veya script ile CAD otomasyonu denemek istiyorsan; MIT/Apache lisansı ve tek dosyalık taşınabilir tasarım önemliyse.",
       "verdict_skip": "CAM, FEM, olgun teknik resim veya karmaşık serbest yüzey gibi üretim hattı çıktıları gerekiyorsa; kararlı API/dosya formatı ve düşük issue yükü şartsa; ekosistem/topluluk desteği olmadan takıldığında çaresiz kalmak istemiyorsan.",
-      "theme": "diger",
+      "theme": "tasarim",
       "file": "repos/solidcraft.md"
     },
     {
@@ -4700,7 +4700,7 @@
       "stars": 12947,
       "verdict_use": "Codex/Claude Code gibi güçlü bir kodlama ajanı kullanıyorsan, yüz göstermeyen kanal için düzenli çubuk adam anlatım videosu üretmek istiyorsan, video modeli kredisi ödemeden yerelde B stilinde çıktı almayı ve 20 stil denemeyi istiyorsan.",
       "verdict_skip": "Ajan kod yazamıyorsa veya Gemini gibi B kodunda zayıf bir modelle çalışacaksan; akıcı, sinematik karakter animasyonu bekliyorsan (B modu bunu vermez); disk/bağımlılık yükü ağır geliyorsa; kurumsal güvenlik tarayıcısı olan bir ortamda inceleme yapmadan kuracaksan.",
-      "theme": "diger",
+      "theme": "video",
       "file": "repos/stickman-video-director.md"
     },
     {
@@ -4744,7 +4744,7 @@
       "stars": 12686,
       "verdict_use": "Zaten Tailscale veya LAN/VPN kullanıyorsan, macOS (Apple Silicon) / Windows x64 / Omarchy makinelerini hesapsız, relay'siz ve tarayıcıdan yönetmek istiyorsan; 0,5 MB'lık denetlenebilir kaynak ve günlük geliştirme senin için avantajsa.",
       "verdict_skip": "Teknik olmayan kullanıcılara kodla destek vermen gerekiyorsa; Linux'ta Debian/Ubuntu/GNOME/KDE/X11 kullanıyorsan; HDR, 4:4:4 veya oyun akışı istiyorsan; kurumsal SLA, çok bakımcılı bakım ve uzun vadeli API stabilitesi şartsa.",
-      "theme": "diger",
+      "theme": "sistem",
       "file": "repos/tailremote.md"
     },
     {
@@ -4788,7 +4788,7 @@
       "stars": 10921,
       "verdict_use": "Çin pazarı bir Android telefon kullanıyorsanız ve operatör/üretici telemetri bileşenlerini Root'suz, geri alınabilir biçimde tespit edip kaldırmak istiyorsanız; Shizuku'yu kurabiliyorsanız ve cihaz modelinizin topluluk test kayıtlarında doğrulanmış olduğunu gördüyseniz.",
       "verdict_skip": "Kritik sistem bileşenlerini kaldırmanın sonuçlarına toleransınız yoksa (SIM/VoLTE/veri kesintisi veya bootloop riski); ROM'unuz korumalı paketler için Dhizuku kurulumunu engelliyorsa; Root'suz, cihaza özel doğrulanmış bir garanti arıyorsanız.",
-      "theme": "diger",
+      "theme": "sistem",
       "file": "repos/TelemetryCleaner.md"
     },
     {
@@ -4876,7 +4876,7 @@
       "stars": 10636,
       "verdict_use": "macOS 26+ Apple silicon bir Mac'in varsa, Raycast/Alfred'e ücretsiz + açık kaynak + telemetrisiz yerel bir alternatif arıyorsan ve pano geçmişi/pencere yönetimi/snippet'i tek paletten istiyorsan.",
       "verdict_skip": "macOS 26 öncesi veya Intel Mac'teysen; kurumsal gizli türev ürün için AGPL-3.0 uygun değilse; pano geçmişinin şifrelenmesi şartsa; Raycast'in tüm uzantı ekosistemine bağımlıysan veya IME/ABD dışı klavye desteği kritikse.",
-      "theme": "diger",
+      "theme": "sistem",
       "file": "repos/tinycast.md"
     },
     {
@@ -4964,7 +4964,7 @@
       "stars": 11182,
       "verdict_use": "Ajanların tek seferlik SEO, zenginleştirme, reklam, scraping işlerini abonelik almadan çağrı başına yapmasını istiyorsan; birden çok sağlayıcıyı tek token/proxy arkasında toplamak, ekip anahtarlarını merkezî ve denetlenebilir tutmak istiyorsan; kendi ekibin için iç kullanımda self-host lisansı sana yetiyorsa; hızlı değişen, aktif bir projeyi takip etmeye hazırsan.",
       "verdict_skip": "Kodu üçüncü taraflara sunulan bir SaaS/ürün içine gömeceksen (lisans ek kısıtı yüzünden yazılı izin gerekir); olgunluk, düşük issue sayısı ve stabil API arıyorsan; her şeyi kendi altyapında minimal bağımlılıkla yönetmek istiyorsan; sırlarını üçüncü taraf hosted proxy'den geçirmek istemiyorsan; yalnızca tek bir sağlayıcı API'sine ihtiyacın varsa.",
-      "theme": "diger",
+      "theme": "ajan",
       "file": "repos/treg.md"
     },
     {
@@ -5030,7 +5030,7 @@
       "stars": 13214,
       "verdict_use": "Yalnızca web arayüzünde, kamuya açık veya önemsiz metinlerde ücretsiz bir \"benzerlik/AI skoru düşürme\" denemesi yapmak istiyorsan; kapalı kaynak ve doğrulanmamış iddiaları göze alıyorsan; DOCX/LaTeX/kod yorumu gibi format koruması iddialarını kendi dosyalarında test edeceksen.",
       "verdict_skip": "Kaynak kodu incelemek, self-host etmek veya Docker ile çalıştırmak istiyorsan (motor kapalı, lisans proprietary); yayınlanmamış/hassas belgeleri işleyeceksen; kurumsal Turnitin atlatmasında \"garantili sonuç\" bekliyorsan (kullanıcı raporları ve bağımsız kanıt yokluğu); akademik dürüstlük kurallarına tabi bir kurumdaysan.",
-      "theme": "diger",
+      "theme": "web",
       "file": "repos/Turnitout-Humanizer.md"
     },
     {
@@ -5052,7 +5052,7 @@
       "stars": 10272,
       "verdict_use": "Sahip olduğun tek oyunculu PC oyunlarını AI ajanıyla denemek, mevcut modu taşımak veya motor tersine mühendisliği notu çıkarmak istiyorsan; fal/ComfyUI maliyetini kabul ediyor ve kurulum öncesi kodu inceleyeceksen.",
       "verdict_skip": "Çok oyunculu/anti-cheat'li oyunlarda, oyun lisansına aykırı içerik dağıtacaksan, ücretli API anahtarı ve ağır bağımlılık (Blender, ffmpeg, .NET, Ghidra) istemiyorsan veya sabit sürümlü/düşük riskli bir kurulum arıyorsan.",
-      "theme": "diger",
+      "theme": "ajan",
       "file": "repos/universal-modder.md"
     },
     {
@@ -5074,7 +5074,7 @@
       "stars": 32423,
       "verdict_use": "Ajana yaptırdığın ekran \"bunu da AI yapmış\" hissi veriyorsa ve düz prompt yetmiyorsa; önce denetim ve yön onayı isteyip içeriği koruyarak dokuz geçişle temizlemek istiyorsan; Claude Code/Codex/Antigravity kullanıyorsan.",
       "verdict_skip": "Çıktıyı kimse denetlemeden yayına alacaksan (uydurma rakam riski); markan ve tasarım sistemin zaten oturmuşsa \"markayı koru\" demeden çalıştıracaksan; promosyon atmosferi dönüşümün parçasıysa; sürüm disiplini ve uzun geçmiş arıyorsan.",
-      "theme": "diger",
+      "theme": "tasarim",
       "file": "repos/unslop.md"
     },
     {
@@ -5096,7 +5096,7 @@
       "stars": 12672,
       "verdict_use": "Ücretsiz, Illustrator'a alışkın olduğun arayüzde SVG/PDF tabanlı poster, ikon, şema, figür üretmek istiyorsan; Linux'ta yerel çalışan Illustrator benzeri bir editör arıyorsan; bir ajanın MCP ile canlı vektör editörünü sürmesini denemek veya CLI'dan toplu dışa aktarma yapmak istiyorsan.",
       "verdict_skip": "Müşterilerle .ai dosyası round-trip edeceksen, baskı öncesi CMYK/renk yönetimi kritikse, JSX script'lerine veya tam 3D/Materials desteğine bağlıysan; sıfır sürprizli, oturmuş bir yazılım ve düşük issue yükü arıyorsan; sadece tarayıcıda MCP destekli ajan çizimi bekliyorsan.",
-      "theme": "diger",
+      "theme": "tasarim",
       "file": "repos/vectorcraft.md"
     },
     {
@@ -5162,7 +5162,7 @@
       "stars": 28180,
       "verdict_use": "Claude Code/Codex kullanıyorsan, gerçek ürün sayfalarından keskin ve markaya uygun bir lansman/tanıtım filmi istiyorsan; filmin düzenlenebilir kaynak koduyla birlikte gelmesi ve çekimleri isimle seçebilmek senin için değerliyse.",
       "verdict_skip": "Şirketin 3 kişiden kalabalık ve Remotion lisans ücreti ödemek istemiyorsan; dikey Reels/TikTok filmini tek tıkla, hızlı ve ek uğraşsız çıkarmak şartsa; seslendirmeli film ya da Windows'ta sorunsuz kurulum bekliyorsan.",
-      "theme": "diger",
+      "theme": "video",
       "file": "repos/video-shotcraft.md"
     },
     {
@@ -5206,7 +5206,7 @@
       "stars": 16583,
       "verdict_use": "Oyunun Xbox Series kopyasına sahipsen, RTX (tercihen 3070+/8 GB+) bir Windows PC'n varsa ve D3D12/SM6.6 bilgisi olan meraklı biriysen; en yeni performans, ultrawide/HDR ve hazır başlatıcı deneyimini denemek istiyorsan; sorunları log/overlay ile takip edip geri dönmeye razıysan.",
       "verdict_skip": "Oyunun konsol kopyasını yasal olarak sağlayamıyorsan veya lisans şartları konusunda tereddütlüysen; AMD Radeon/Linux'ta kararlı bir deneyim arıyorsan (deneysel); tek bakımcı ve 2 binden fazla açık issue varken uzun ömürlü/istikrarlı oyun kurulumu istiyorsan; haftalık kırıcı güncelleme ve shader yeniden derleme kabul etmiyorsan.",
-      "theme": "diger",
+      "theme": "sistem",
       "file": "repos/vodka.md"
     },
     {
@@ -5272,7 +5272,7 @@
       "stars": 30967,
       "verdict_use": "Kendi içeriğinizden AI köken izlerini gizlilik amaçlı, yerel ve denetlenebilir biçimde temizlemek istiyorsanız; ajanın yazdığı dosyaları hook/pre-commit ile kapıya bağlayacaksanız; Claude Code/Codex/Cursor iş akışına skill olarak ekleyecekseniz.",
       "verdict_skip": "İstatistiksel filigranlarda garanti arıyorsanız, servissiz tek-tık çözümü şartsa, köken beyanının zorunlu olduğu içeriklerde iz silmek istiyorsanız veya başkasının içeriğindeki işaretleri kaldırmayı düşünüyorsanız.",
-      "theme": "diger",
+      "theme": "guvenlik",
       "file": "repos/watermarks-remover.md"
     },
     {
@@ -5338,7 +5338,7 @@
       "stars": 28018,
       "verdict_use": "Özel/niş/henüz ezbere alınmamış kodda ajan token maliyetini düşürmek, tek makinede ES uyumlu hibrit arama + ajan hafızasını tek binary'de toplamak ve RC hızına rağmen sürümü sabitleyerek pilotlamak istiyorsan.",
       "verdict_skip": "Üretimde replikasyon/failover şartsa, kapalı kaynak Query modeline bağımlı kalmak istemiyorsan, main'den derleyip tüm özelliklerin açık olmasını bekliyorsan veya log analitiğini birinci sınıf bir motor gibi kullanmayı planlıyorsan.",
-      "theme": "diger",
+      "theme": "hafiza",
       "file": "repos/xerj.md"
     },
     {
@@ -5360,7 +5360,7 @@
       "stars": 10867,
       "verdict_use": "YouTube kanalı büyüten bir içerik üreticisiysen ve Claude Code ile senaryo/başlık/retention/kurgu hazırlığını hızlandırmak istiyorsan; MIT lisanslı, ücretsiz ve bağımlılıksız bir araç seti arıyorsan; ekstra özellikler için kendi çatalında bakım yapmaya razıysan.",
       "verdict_skip": "Bakımı düzenli, sürümü olan ve hata düzeltilen bir proje bekliyorsan; YouTube'a otomatik yükleme/zamanlama isteyen bir çözüm arıyorsan; Claude dışı bir ajanla altı Python aracının entegrasyonunu tam istiyorsan; 10,8K yıldızı topluluk onayı sanıp risk almadan üretime koymayı düşünüyorsan.",
-      "theme": "diger",
+      "theme": "video",
       "file": "repos/youtube-agent-skill.md"
     },
     {
@@ -5426,7 +5426,7 @@
       "stars": 11286,
       "verdict_use": "Android'de Çin bulut diskleri ve video platformlarının linklerini sık kullanıyorsan; açık kaynak, reklamsız, ücretsiz ve toplu indirme/önizleme akışı istiyorsan; Baidu dışındaki hesaplarınla, küçük ve kritik olmayan indirmelerle başlayacaksan.",
       "verdict_skip": "Ana arşivin Baidu'da ise veya hesap güvenliği kritikse; PC'de çalışması şartsa; Çin dışı platformlardan indirme bekliyorsan; Play Store üzerinden güncelleme ve düşük issue yükü gibi olgunluk sinyalleri arıyorsan; AGPL-3.0'ın copyleft şartlarını uygulayamıyorsan.",
-      "theme": "diger",
+      "theme": "medya",
       "file": "repos/YunX.md"
     },
     {
