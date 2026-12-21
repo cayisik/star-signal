@@ -154,8 +154,8 @@ I18N = {
         "foot_desc": "Tek tek okunmuş açık kaynak depo arşivi. Yıldız sayısına değil, ne işe yaradığına bakıyoruz.",
         "foot_links": "Bağlantılar",
         "foot_gh": "GitHub deposu ↗",
-        "foot_meta": f'{TOTAL_COUNT} analiz · 14 tema · Türkçe · <span class="foot-ver">Star Signal · yapı 7.2</span>',
-        "foot_src": 'Kaynak: <code>repos/*.md</code> · <span class="foot-joke">yıldız sayısı bir öneri değildir</span>',
+        "foot_meta": f'{TOTAL_COUNT} analiz · 14 tema · Türkçe · <span class="foot-ver">Star Signal · yapı 7.3</span>',
+        "foot_src": '<span class="foot-joke">yıldız sayısı bir öneri değildir</span>',
         "to_top": "Yukarı dön",
         "seal_text": f"STAR SIGNAL ✦ {TOTAL_COUNT} ANALİZ ✦ 14 TEMA ✦ KULLAN / KULLANMA ✦ TEK TEK OKUNDU ✦ ",
         "intro_status": "Yükleniyor",
@@ -226,8 +226,8 @@ I18N = {
         "foot_desc": "Hand-reviewed open-source archive. We look at utility, not hype.",
         "foot_links": "Links",
         "foot_gh": "GitHub repository ↗",
-        "foot_meta": f'{TOTAL_COUNT} reviews · 14 themes · EN/TR · <span class="foot-ver">Star Signal · yapı 7.2</span>',
-        "foot_src": 'Source: <code>repos/*.md</code> · <span class="foot-joke">stars are not a recommendation</span>',
+        "foot_meta": f'{TOTAL_COUNT} reviews · 14 themes · EN/TR · <span class="foot-ver">Star Signal · yapı 7.3</span>',
+        "foot_src": '<span class="foot-joke">stars are not a recommendation</span>',
         "to_top": "Back to top",
         "seal_text": f"STAR SIGNAL ✦ {TOTAL_COUNT} REVIEWS ✦ 14 THEMES ✦ SHIP / SKIP ✦ READ BEFORE YOU STAR ✦ ",
         "intro_status": "Loading",
@@ -521,7 +521,6 @@ def make_header(lang: str = "tr") -> str:
       <a href="{home_href}#vitrin" data-i18n="nav_vitrin">{esc(t['nav_vitrin'])}</a>
       <a href="{home_href}#katalog" data-i18n="nav_katalog">{esc(t['nav_katalog'])}</a>
       <a href="{home_href}#yontem" data-i18n="nav_yontem">{esc(t['nav_yontem'])}</a>
-      <a href="https://github.com/cayisik/github-okuma" target="_blank" rel="noopener">GitHub<span class="nav-arrow" aria-hidden="true">↗</span></a>
     </nav>
     <div class="head-actions">
       <div class="lang-switch" role="group" aria-label="Dil / Language">
@@ -616,7 +615,6 @@ def make_footer(lang: str = "tr") -> str:
           <a href="{home_href}#vitrin" data-i18n="nav_vitrin">{esc(t['nav_vitrin'])}</a>
           <a href="{home_href}#katalog" data-i18n="nav_katalog">{esc(t['nav_katalog'])}</a>
           <a href="{home_href}#yontem" data-i18n="nav_yontem">{esc(t['nav_yontem'])}</a>
-          <a href="https://github.com/cayisik/github-okuma" target="_blank" rel="noopener" data-i18n="foot_gh">{esc(t['foot_gh'])}</a>
         </div>
         {seal}
       </div>
@@ -643,7 +641,6 @@ def build_index(catalog: dict, repos: list[dict], themes: dict, theme_order: lis
                 "name": "Star Signal",
                 "url": f"{SITE_URL}/",
                 "logo": f"{SITE_URL}/assets/favicon.svg",
-                "sameAs": ["https://github.com/cayisik/github-okuma"],
             },
             {
                 "@type": "WebSite",
@@ -1393,11 +1390,6 @@ def build() -> None:
     ]
     for r in top_llms:
         llms_lines.append(f"- [{r['name']}]({SITE_URL}/en/repos/{r['slug']}/): {r['subtitle_en']}")
-    llms_lines += [
-        "",
-        "## Source",
-        "- GitHub: https://github.com/cayisik/github-okuma",
-    ]
     (DIST / "llms.txt").write_text("\n".join(llms_lines) + "\n", encoding="utf-8")
 
     # Security & caching headers for Cloudflare Workers Static Assets
