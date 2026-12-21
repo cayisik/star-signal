@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-21 14:01",
+  "generated": "2026-12-21 14:04",
   "source": "repos/*.md",
-  "count": 238,
+  "count": 248,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -212,6 +212,28 @@
       "file": "repos/ai-job-search.md"
     },
     {
+      "slug": "ai-pose-gallery-zh",
+      "name": "ai-pose-gallery-zh",
+      "title": "ai-pose-gallery-zh — Poz, kıyafet ve portre referans galerilerini Çinceye çevirip ComfyUI eklentisi ve AI görsel üretim tezgâhıyla birleştiren kaynak",
+      "url": "https://github.com/anhao/ai-pose-gallery-zh",
+      "language": "TypeScript",
+      "license": "MIT",
+      "summary": "Üç ayrı Japon AI çizim referans sitesini (ギア / @giaaibusi'nin poz, kıyafet ve portre galerileri) tek depoda toplayıp tüm meta verisini Çinceye çevirmiş bir referans kütüphanesi. Üstüne React tabanlı bir \"AI karakter stüdyosu\" ekliyor: portre + kıyafet + poz (beyaz manken ya da derinlik haritası) seçip 1800×1200 referans kolajı üretiyor ve bunu Gemini, OpenAI GPT Image, Qwen, Doubao, PixAI ya da…",
+      "use_cases": [
+        "AI karakter/illüstrasyon üretiminde \"poz tarif edilemiyor\" sorununu çözmek: poz grubu (288 grup, 1.439 görsel, 5 açı) seçip referans vermek",
+        "1.439 beyaz manken ve bire bir eşleşen derinlik haritasını ControlNet Depth'e beslemek; tek tıkla manken/derinlik geçişi",
+        "ComfyUI akışında portre + kıyafet + pozu tek \"tarif\" düğümüyle birleştirip otomatik Çince/İngilizce prompt almak",
+        "Web stüdyosundan kendi API anahtarınla (BYOK) hızlı deneme üretimi yapmak; sonuçlar tarayıcı IndexedDB'sinde saklanır",
+        "Claude Code gibi ajanlara skills/ altındaki 9 SKILL.md'yi tanıtıp referans aramasını otomatikleştirmek"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 10.818 · Fork: 2.797 · Açık issue: 16 (+3 açık PR) · Son commit: 19 Aralık 2026 · Son sürüm: yok (release/tag yok; package.json v2.0.0) · Değerlendirme: aktif — 27 Ekim 2026'da açıldı, ~2 ayda 10,8K yıldız ve ~109 commit; son hafta da PR birleştirmeleri sürüyor. Not: fork/yıldız oranı ~%26, incelemelere göre bu oran yedekleme amaçlı fork'ları da içeriyor, gerçek geliştirici sayısını göstermiyor.",
+      "stars": 10818,
+      "verdict_use": "AI karakter/illüstrasyon üretiminde poz, kıyafet ve portreyi ayrı ayrı kontrol etmek isteyen bireysel üreticiysen; ComfyUI + ControlNet Depth akışın varsa ve hazır, Çince etiketli geniş bir referans kütüphanesi eklemek istiyorsan; ~1,1 GB indirmek ve lisans riskini göze almak senin için sorun değilse.",
+      "verdict_skip": "Ticari ürün/dağıtım için lisans güvencesi arıyorsan (görseller MIT dışı, yeniden dağıtım yasak); 18+ içerik barındıran depoyu kurumsal veya paylaşımlı cihaza koyacaksan; disk/bant genişliği sınırlıysa ya da yalnız hafif bir ComfyUI düğümü istiyorsan (bağımsız uyarlamaya bak); üretim kalitesini araçtan bekliyorsan (bu bir referans + prompt yardımcısı, model değil).",
+      "theme": "diger",
+      "file": "repos/ai-pose-gallery-zh.md"
+    },
+    {
       "slug": "AIHOT",
       "name": "AIHOT",
       "title": "AIHOT — kendi kaynaklarınla LLM destekli günlük sektör bülteni üreten, kendine barındırılan haber sitesi çatısı",
@@ -278,6 +300,28 @@
       "file": "repos/andrej-karpathy-skills.md"
     },
     {
+      "slug": "android-ad-cleaner",
+      "name": "android-ad-cleaner",
+      "title": "android-ad-cleaner — Çinli Android telefonlardaki sistem reklamlarını root'suz kapatan ADB otomasyon aracı (肉呆去广告)",
+      "url": "https://github.com/rddmwmddr/android-ad-cleaner",
+      "language": "Python",
+      "license": "MIT",
+      "summary": "Xiaomi (HyperOS), OPPO/OnePlus/realme (ColorOS), vivo/iQOO (OriginOS), Honor (MagicOS), Huawei (HarmonyOS), Meizu ve Samsung gibi Çin pazarına yönelik Android telefonlarda sistem reklamlarını, arama/negatif ekran önerilerini, haber akışlarını ve pazarlama bildirimlerini tek tek ayar açma-kapama yoluyla kapatır. Root, bootloader açma veya ROM değiştirme gerektirmez; ADB + uiautomator2 ile cihaz…",
+      "use_cases": [
+        "Çin sürümü HyperOS / ColorOS / OriginOS / MagicOS telefonda reklam, \"sıcak arama\" ve öneri akışlarını toplu kapatmak",
+        "Sistem reklam bileşenlerini (com.opos.ads, com.miui.systemAdSolution vb.) kalıcı silmeden pm suspend ile askıya almak",
+        "Uygulama başına pazarlama bildirim kanallarını kapatıp sipariş/kargo/güncelleme bildirimlerini korumak",
+        "Hızlı uygulama (quickapp) çerçevesini tespit edip devre dışı bırakmak",
+        "Modeli desteklenmeyen cihazda hazır doküman listeleriyle elle veya yeni model tarifi yazarak işlem yapmak"
+      ],
+      "health": "Son commit: 2026-11-24 · Yıldız: 9.897 · Açık issue/PR: 273 · Son sürüm: v0.4.5 (2026-11-18) · Fork: 825 · Oluşturma: 2026-10-24 · Son push: 2026-12-12 (ana dal dışı dallar) · Değerlendirme: durgun — 24 Ekim'de açılıp iki ayda ~9.9K yıldıza ulaşmış çok hızlı bir başlangıç, ancak son ~4 haftadır ana dalda geliştirme yok ve issue kuyruğu 273'e çıkmış; topluluk bakımın sürüp sürmeyeceğini sorguluyor.",
+      "stars": 9897,
+      "verdict_use": "Elinde Çin sürümü Xiaomi/OPPO/vivo/Honor vb. telefon varsa ve modelin tarif listesinde doğrulanmış kaydı bulunuyorsa; root atmadan, geri alınabilir şekilde sistem reklamlarını ve pazarlama bildirimlerini toplu kapatmak istiyorsan; Çince doküman/arayüz senin için engel değilse.",
+      "verdict_skip": "Global/AB ROM veya Çince dışı arayüz kullanıyorsan; kritik cihazda (iş telefonu, bankacılık/2FA) risk almak istemiyorsan; düzenli bakım, hızlı hata düzeltmesi ve düşük issue yükü arıyorsan; Çince okuyamıyorsan ve otomasyonu kendi başına yürütemeyeceksen.",
+      "theme": "diger",
+      "file": "repos/android-ad-cleaner.md"
+    },
+    {
       "slug": "anti-slop",
       "name": "anti-slop",
       "title": "anti-slop — AI kodlama ajanlarına \"AI kokan\" jenerik arayüz, metin ve kodu filtreleyen kural kitabı",
@@ -342,6 +386,28 @@
       "verdict_skip": "Apple hesap yetkilerini ajana vermek istemiyorsan, komut/plan incelemesi olmadan canlı değişiklik bekliyorsan veya yalnızca basit ASO metni üretmek istiyorsan.",
       "theme": "ajan",
       "file": "repos/app-store-connect-cli-skills.md"
+    },
+    {
+      "slug": "arc-task-gen",
+      "name": "arc-task-gen",
+      "title": "arc-task-gen — ARC-AGI-1'e benzer dağılımda özgün test soruları üreten değerlendirme aracı",
+      "url": "https://github.com/pathwaycom/arc-task-gen",
+      "language": "Python",
+      "license": "MIT",
+      "summary": "ARC-AGI-1'in 400 soruluk açık değerlendirme seti web kazıma ile eğitim verilerine girmiş durumda; bir modelin bu setteki skoru ezber mi yoksa gerçek kural çıkarımı mı olduğunu ayırt edemiyor. Bu repo, OpenAI uyumlu herhangi bir dil modeli API'sine (OpenAI, vLLM, Ollama, LM Studio) sorular vererek o setin istatistiksel dağılımına (grid boyutu, renk sayısı, eğitim/test örnek çifti sayısı) eşleşen…",
+      "use_cases": [
+        "Kendi modelinizin/prompt'unuzun ezberden değil gerçekten kural çıkarımdan mı puan aldığını ölçmek (özel, yayınlanmamış sınav seti)",
+        "Prompt/model/ince ayar denemelerini halka açık 400 soru üzerinde aşırı uyumlanmadan tekrarlanabilir biçimde karşılaştırmak",
+        "ARC-AGI-1 ile aynı dağılımda çok sayıda sentetik görevle veri artırma veya model davranışı araştırması",
+        "generate_tasks_stratified.py ile her görevi bir gerçek eval sorusuna/kategoriye/transformation mekaniğine koşullayarak daha sıkı eşleşen (\"stratified\") set üretmek",
+        "ARC formatı bekleyen kendi değerlendirme düzeneğinize özel test seti beslemek"
+      ],
+      "health": "Son commit: 2026-08-11 · Yıldız: 10.760 · Fork: 78 · Açık issue: 3 · Son sürüm: yok (hiç release yayınlanmamış) · Oluşturma: 2026-08-04 · Lisans: MIT · Durum: arşivlenmemiş · Değerlendirme: durgun — açılıştan (~1 hafta) sonra commit durmuş; yüksek yıldız (10.7K) büyük ölçüde BDH-CQ duyurusunun ilgisinden geliyor, açık issue'lara yanıt yok ve aktif bakım sinyali yok.",
+      "stars": 10760,
+      "verdict_use": "ARC-AGI-1'deki model skorunun ezbere mi dayandığını ayırt etmek istiyorsan, OpenAI uyumlu bir model/LLM bütçen varsa, çıktıları insanla örnekleyerek doğrulamayı ve seti özel tutmayı kabul ediyorsan, standart ARC formatını zaten kullanan bir değerlendirme düzeneğin varsa.",
+      "verdict_skip": "Bakımı düzenli sürdürülen, release'li, testli/CI'lı bir proje arıyorsan; tamamen programatik doğrulanmış (her görevin çözülebilirliği kanıtlı) sentetik set şartsa; LLM API maliyeti/bağımlılığı istemiyorsan; yalnızca tek seferlik bir benchmark setiyle işin bittiyse.",
+      "theme": "diger",
+      "file": "repos/arc-task-gen.md"
     },
     {
       "slug": "Argus",
@@ -2047,6 +2113,28 @@
       "file": "repos/dsh-tui.md"
     },
     {
+      "slug": "dsh-wallpaper-engine",
+      "name": "dsh-wallpaper-engine",
+      "title": "dsh-wallpaper-engine — Wallpaper Engine duvar kağıtlarını DeepSeek Harness sohbet arayüzünün arkasına taşıyan eklenti",
+      "url": "https://github.com/elysia395/dsh-wallpaper-engine",
+      "language": "JavaScript",
+      "license": "MIT",
+      "summary": "Bilgisayardaki Wallpaper Engine duvar kağıtlarını (Scene, Web, Video, Picture) DeepSeek Harness (DSH) web/desktop arayüzünün sohbet alanı arkasına yerleştirir. Scene ve Web duvar kağıtları gömülü MIT lisanslı WebWallGL motoruyla gerçek zamanlı WebGL ile çizilir (parçacık, iskelet, SceneScript, ses ve fare etkileşimi); başarısız olursa gömülü MP4'e veya statik kareye düşer. Yanında iOS tarzı…",
+      "use_cases": [
+        "DSH sohbet ekranına kendi Wallpaper Engine kütüphanendeki dinamik duvar kağıtlarını arka plan yapmak (Windows/macOS/Linux tek paket)",
+        "DSH arayüzünü \"liquid glass\" görünüme, özel fonta ve maskota kavuşturmak; görünüm presetlerini JSON olarak dışa/içe aktarmak",
+        "Video duvar kağıtlarını ffmpeg ile kare hızı sınırlı önbelleğe çevirip pil/ısı tasarrufu sağlamak; pencere kapalıyken/odak dışındayken otomatik duraklatmak",
+        "Steam Workshop'tan duvar kağıtlarını (ilk seferde QR ile Steam girişi) DSH içinden gözatıp indirmek, filtrelemek ve otomatik döngüye almak",
+        "Yerel JPG/PNG/MP4 yükleyip duvar kağıdı yapmak; macOS'ta resmi Wallpaper Engine istemcisi olmadığından proje klasörü göstermek veya medya yüklemek"
+      ],
+      "health": "Son commit: 20 Aralık 2026 · Yıldız: 10.370 · Çatal: 148 · Açık issue: 15 · Son sürüm: v1.5.4 (13 Aralık 2026) · İlk yayın: 16 Ağustos 2026 · Değerlendirme: aktif — 4 ayda 10 bin+ yıldız, son commit sürümden bir hafta sonra; issue ve PR'lar etiketlenip yanıtlanıyor, haftalık sürüm ritmi sürüyor.",
+      "stars": 10370,
+      "verdict_use": "DSH arayüzünü Wallpaper Engine duvar kağıtları ve liquid glass ile görselleştirmek istiyorsan, Node 22.12+/pnpm kurabiliyorsan, Mac/Windows/Linux tek paket arıyorsan ve GUI performansını takip edebileceksen; özellikle Video/statik görsel ve hafif Scene ağırlıklı kullanımda.",
+      "verdict_skip": "Minimum GPU/CPU ve küçük paket boyutu kritikse, yalnızca masaüstü duvar kağıdı istiyorsan, Application türü duvar kağıtlarını çalıştırmayı bekliyorsan, kütüphane yönetimi olmayan macOS'ta doğrudan WE entegrasyonu arıyorsan veya güvenilir sessiz kayıt/erişilebilirlik garantisi gerektiren kurumsal ortamdaysan.",
+      "theme": "diger",
+      "file": "repos/dsh-wallpaper-engine.md"
+    },
+    {
       "slug": "dsh-web",
       "name": "dsh-web",
       "title": "dsh-web — DSH Web GUI'yi görev panosu, cron otomasyonu, ajan takımları ve CDP tarayıcı görünümüyle kurumsallaştıran eklenti ailesi",
@@ -2177,6 +2265,28 @@
       "verdict_skip": "Kurulumsuz, olgun profesyonel kurgu sistemi, belirli zaman çizelgesi araçları veya doğrulanmış kurumsal destek gerekiyorsa.",
       "theme": "video",
       "file": "repos/editonny.md"
+    },
+    {
+      "slug": "effectcraft",
+      "name": "EffectCraft",
+      "title": "EffectCraft — saf Rust ile yazılmış açık kaynak motion graphics ve compositing stüdyosu (After Effects alternatifi)",
+      "url": "https://github.com/storytold/effectcraft",
+      "language": "Rust",
+      "license": "Apache-2.0 (README: MIT veya Apache-2.0 çift lisans)",
+      "summary": "EffectCraft, Adobe After Effects'in katman/keyframe mantığını taklit eden ücretsiz bir motion graphics ve compositing uygulamasıdır: kompozisyonlar, şekil/metin/video katmanları, keyframe'ler, grafik editörü, ifadeler (expressions), 308 efekt, 3D kamera/ışık ve render kuyruğu içerir. Tamamı Rust ile yazılmıştır; FFmpeg kullanmaz, macOS/Windows/Linux'ta ve tarayıcıda çalışır. Projeleri okunabilir…",
+      "use_cases": [
+        "After Effects öğrenmek veya abonelik ödemeden kişisel motion graphics yapmak (başlık, lower third, logo animasyonu, intro)",
+        "Linux'ta katman tabanlı motion design: After Effects Linux'ta çalışmadığından Blender/Resolve'un node/3D yaklaşımına alternatif",
+        "Lottie (.json/.lottie) içe-dışa aktarma: web ve uygulama animasyonlarını doğrudan üretmek",
+        "Ajan destekli otomasyon: MCP sunucusu (effectcraft-cli mcp), CLI veya kontrol kanalıyla kompozisyon kurmak, keyframe yazmak, kare render etmek",
+        "Basit 2.5D/3D sahneler: kamera, ışık, gölge, glTF model ve 3D katmanlarla parallax kompozisyonlar"
+      ],
+      "health": "Son commit: 2026-12-20 · Yıldız: 10.023 · Açık issue: 1.677 (1.090 issue + 587 PR) · Son sürüm: v0.27.0 (2026-12-20; günlük nightly'ler sürüyor) · Değerlendirme: aktif — 1 Ekim 2026'da açıldı, ~2,5 ayda 10.023 yıldız ve 4.883 fork; son push 2026-12-21, sürüm temposu haftalık.",
+      "stars": 10023,
+      "verdict_use": "After Effects'i öğrenmek veya kişisel başlık/logo/intro işleri yapmak istiyorsan; Linux'ta katman tabanlı motion graphics arıyorsan; Lottie üretimi veya MCP/CLI ile ajan destekli video otomasyonu ilgini çekiyorsa; .ecproj JSON ve saf Rust codec'ler gibi şeffaf bir yapıyı önemsiyorsan.",
+      "verdict_skip": "Müşteriye son teslim tarihli iş yetiştireceksen; .aep dosyalarını veya Trapcode/Element 3D gibi AE eklentilerini kullanman gerekiyorsa; donanım hızlandırmalı encode, olgun stabilite ve düşük hata oranı şartsa; uzun vadeli bakım garantisi ve olgun bir topluluk ekosistemi arıyorsan.",
+      "theme": "diger",
+      "file": "repos/effectcraft.md"
     },
     {
       "slug": "everything",
@@ -3296,6 +3406,28 @@
       "file": "repos/mutracer.md"
     },
     {
+      "slug": "nectarlink",
+      "name": "NectarLink",
+      "title": "NectarLink — Android telefon ile Windows, Linux ve macOS PC'yi tek uygulamada birleştiren yerel öncelikli köprü",
+      "url": "https://github.com/thtbee/nectarlink",
+      "language": "Rust",
+      "license": "GPL-3.0-or-later + MPL-2.0 (karma)",
+      "summary": "NectarLink, Android telefonun bildirimlerini, mesajlarını, aramalarını, panosunu, dosyalarını ve ekranını PC'ye getirir; PC'yi de telefondan kontrol etmeyi sağlar. Cihazlar hesap açmadan, doğrudan yerel ağ, USB veya Tailscale üzerinden QUIC (TLS 1.3) ile şifreli konuşur; eşleştirme QR kod, 6 haneli kod veya USB ile yapılır. Çekirdek Rust, masaüstü Qt Quick + Rust, Android ise Kotlin + Jetpack…",
+      "use_cases": [
+        "Android telefon + Windows/Linux PC arasında bildirim, SMS/arama, pano, dosya ve ekran yansıtmayı tek uygulamada toplamak (Phone Link + KDE Connect + LocalSend yerine)",
+        "Telefon uygulamalarını PC'de ayrı pencerelerde açmak, PC klavyesiyle telefona yazmak ve telefonda PC ekranını kontrol etmek",
+        "Telefonu webcam, mikrofon, hoparlör veya belge tarayıcı (Continuity Camera) olarak kullanmak",
+        "Telefondan PC için touchpad, air mouse, medya kumandası, Stream Deck tarzı \"Deck\", kilitleme/uyku gibi kontroller yapmak",
+        "Klasör senkronizasyonu, fotoğraf yedeği (yıl/ay klasörleri) ve LocalSend cihazlarıyla uyumlu dosya paylaşımı"
+      ],
+      "health": "Son commit: 2026-12-21 · Yıldız: 10.464 · Fork: 822 · Açık issue/PR: 118 · Son sürüm: v0.1.7 (2026-12-14) · Değerlendirme: aktif — 4 Ekim 2026'da oluşturulmuş, son sürüm 7 gün önce, son commit aynı gün; yoğun geliştirme ve yüksek issue trafiği sürüyor.",
+      "stars": 10464,
+      "verdict_use": "Android + Windows/Linux (macOS önizleme) arasında kapsamlı, yerel ve hesapsız entegrasyon istiyorsan; imzasız kurulum/mağaza dışı APK uyarılarını ve genç proje riskini kabul ediyorsan; hızlı gelişen, açık kaynaklı bir araç denemeye hazırsan.",
+      "verdict_skip": "Yalnızca imzalı/mağaza onaylı uygulama kullanma şartın varsa; kurumsal ortamda kararlı API ve lisans netliği arıyorsan; iPhone kullanıyorsan; sadece dosya transferi yetiyorsa (LocalSend daha basit); varsayılan telemetri veya macOS önizleme sınırlamaları senin için kabul edilemezse.",
+      "theme": "diger",
+      "file": "repos/nectarlink.md"
+    },
+    {
       "slug": "new-term-radar",
       "name": "new-term-radar",
       "title": "new-term-radar — yeni AI terimlerini arama araçlarından önce yakalamayı hedefleyen radar",
@@ -3338,6 +3470,28 @@
       "verdict_skip": "Türkçe veya çok dilli yazım için doğrudan kullanacaksan (kural seti İngilizce); CI'da deterministik, ölçülebilir bir denetim arıyorsan; AI yazarlığı hakkında kanıt/karar bekliyorsan; düzenli bakım ve issue çözümü istiyorsan (son commit Eylül 2026).",
       "theme": "diger",
       "file": "repos/no-ai-slop.md"
+    },
+    {
+      "slug": "NX2Apple",
+      "name": "NX2Apple",
+      "title": "NX2Apple — kendi Switch oyun kopyalarını Apple silicon Mac, iPhone ve iPad'de yerel uygulama olarak çalıştıran tıklamalı dönüştürücü",
+      "url": "https://github.com/LNPANDY/NX2Apple",
+      "language": "Swift",
+      "license": "MIT",
+      "summary": "NX2Apple, kendi Switch oyun dökümlerinizi (NSP/XCI ve kendi prod.keys dosyanız) bir emülatör gibi taklit etmek yerine, oyun kodunu bir kez yazılımı değiştirip Metal'e çevirerek Apple silicon üzerinde yerel bir macOS uygulamasına ya da iPhone/iPad için tek bir ortak uygulamaya paketler. README'ye göre asıl motor işini yapan nxnative (seedds/nxnative) projesinin topluluk çatalıdır; bu depo…",
+      "use_cases": [
+        "Kendi kartuşundan/dijital satın alımından yasal yedeği olan Switch oyunlarını Mac'te tıklamalı kütüphaneden başlatmak",
+        "Aynı oyunları iPhone/iPad'de tek bir sideload'lı kabuk uygulamada toplamak (portre/landscape kütüphane, kayıt senkronu, Amiibo sanal kartları)",
+        "Mac ya da Windows üzerinden iPhone için IPA/DmGame.framework derleyip Xcode ile kendi takımına imzalatmak",
+        "Oyun kayıtlarını iCloud ile Mac↔iPhone arasında taşımak, JKSV/Checkpoint yedeklerini içe/dışa aktarmak",
+        "Switch 2 oyunlarını (.nup veya base/updates/dlc klasörü, prod.keys gerekmez) Mac ve iPhone'da denemek"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 10.718 · Fork: 1.261 · Açık issue/PR: 101 · Son commit: 2026-12-20 · Son sürüm: v1.5.5 (2026-12-20) · Son push: 2026-12-21 · Oluşturulma: 2026-10-20 · Lisans MIT, arşivlenmemiş · Değerlendirme: aktif — 2 ayda 10.7K yıldız, haftalık sürüm, PR tabanlı katkı; ancak hızlı değişen, issue yükü yüksek genç bir proje.",
+      "stars": 10718,
+      "verdict_use": "Apple silicon Mac'in ve görece yeni bir iPhone/iPad'in varsa, oyunlarının kendi yasal dökümü/anahtarı zaten varsa, tıklamalı araçla profilli oyunları (özellikle Mac'te) denemek istiyorsan; hukuki riski bilinçli olarak üstleniyorsan.",
+      "verdict_skip": "Intel Mac veya eski iPhone/iPad kullanıyorsan; sadece listede olmayan oyunlarla ilgileniyorsan; ücretsiz Apple ID ile 7 günlük yeniden imzalama istemiyorsan; Nintendo'nun emülatör davaları nedeniyle hukuki riski sıfırlamak istiyorsan; kararlı, düşük issue'lu ve uzun süredir oturmuş bir araç arıyorsan.",
+      "theme": "diger",
+      "file": "repos/NX2Apple.md"
     },
     {
       "slug": "nxnative",
@@ -4462,6 +4616,28 @@
       "file": "repos/emilkowalski-skills.md"
     },
     {
+      "slug": "SoduWork",
+      "name": "SoduWork",
+      "title": "SoduWork — birden çok ajan harness'ını tek kendi kendine barındırılan (self-hosted) ekip çalışma alanında toplayan, \"talep → ajan → bağımsız AI incelemesi → insan onayı\" akışlı platform",
+      "url": "https://github.com/mdiri-ai/SoduWork",
+      "language": "JavaScript",
+      "license": "MITNC-1.0 (MIT + NO CLAUDE; SPDX'te NOASSERTION)",
+      "summary": "SoduWork, kodlama ajanı harness'larını (Pi, OpenCode, DeepSeek Harness, Qwen Code, Kimi Code, Codex Harness, Codex) değiştirmek yerine onları bir ekip çalışma alanının içinde çalıştırır. Ortak bir \"issue havuzu\"nda talep açılır, AI kabul kriterlerini yazar, iş bir ajana veya iş arkadaşına atanır; başka bir harness/model işi kriterlere göre bağımsız inceler ve son onayı isteyen kişi verir. İşe…",
+      "use_cases": [
+        "Küçük ekip / ajans: müşteri talebini kabul kriteriyle açıp ajanın çıktısını ikinci bir modelle denetletmek, sonra insan onayı almak",
+        "Tek geliştirici: \"yaptır → kontrol et → onayla\" döngüsünü kendi başına kurmak; takım özellikleri kullanılmadan SQLite ile yerelde çalışır",
+        "Farklı modelleri maliyet/işe göre karıştırmak: rutin adımlar ucuz veya yerel modele, kritik adımlar güçlü modele; sohbet ortasında harness değiştirmek",
+        "Ekip bilgisini kurumsallaştırmak: bir kez doğru çalışan akışı plugin/app olarak yayınlamak, inceleme, sürüm ve erişim izniyle yönetmek",
+        "Yönetişim ve denetim isteyen kurumlar: rol, kullanım/maliyet, audit log, plugin izinlerini geri alma; özel ağda kendi sunucusunda barındırma"
+      ],
+      "health": "Son commit: 2026-12-21 · Yıldız: 10.435 · Açık issue: 94 (15 issue + 79 PR) · Son sürüm: v1.14.2 (2026-12-10) · Değerlendirme: aktif — Son push 2026-12-21, günlük merge trafiği var, 11 release yayınlanmış; ancak repo 2026-10-29 doğumlu, açık PR yükü yüksek ve lisansı bugün değişti. Fork: 1.053 · Lisans: MITNC-1.0 (source-available, NOASSERTION)",
+      "stars": 10435,
+      "verdict_use": "Küçük bir ekip veya ajanssan, birden çok harness/modeli tek çatıda kullanıp \"kabul kriteri → bağımsız AI incelemesi → insan onayı\" düzenini ve plugin tabanlı bilgi paylaşımını istiyorsan; self-hosted, denetlenebilir bir katman arıyorsan ve Anthropic/Claude dışı bir model yığınıyla çalışıyorsan.",
+      "verdict_skip": "Organizasyonunda Claude/Claude Code kullanılıyorsa veya OSI onaylı açık kaynak lisansı şartsa; üretim kararlılığı ve düşük PR kuyruğu gibi olgunluk sinyalleri arıyorsan; hafif, tek komutla kurulan bir araç istiyorsan; yalnızca tek ajanla tek repoda çalışıp bu yönetişim katmanına ihtiyaç duymuyorsan.",
+      "theme": "diger",
+      "file": "repos/SoduWork.md"
+    },
+    {
       "slug": "solidcraft",
       "name": "solidcraft",
       "title": "solidcraft — saf Rust ile yazılmış, masaüstü + web + MCP destekli açık kaynak parametrik 3D CAD",
@@ -4682,6 +4858,28 @@
       "file": "repos/tick-stock-panel.md"
     },
     {
+      "slug": "tinycast",
+      "name": "tinycast",
+      "title": "tinycast — Swift ile yazılmış, yerel ve açık kaynak macOS uygulama başlatıcısı",
+      "url": "https://github.com/abue-ammar/tinycast",
+      "language": "Swift",
+      "license": "AGPL-3.0 (GitHub API lisansı NOASSERTION gösteriyor; LICENSE dosyası AGPL-3.0, README de öyle diyor)",
+      "summary": "Tinycast, macOS'ta tek kısayolla açılan komut paletidir: uygulama başlatır, dosya arar, pencere yönetir, pano geçmişi (clipboard history), snippet, not, hızlı link ve hesap makinesi sunar; Raycast uzantılarını (.rayconfig) da çalıştırabilir. SwiftUI + AppKit ile yazılmış, bağımlılığı olmayan, Electron kullanmayan, telemetrisiz ve hesap gerektirmeyen bir Raycast/Alfred alternatifidir. Kurulum…",
+      "use_cases": [
+        "Raycast/Alfred'e ücretsiz, açık kaynak ve tamamen yerel bir alternatif arayan macOS kullanıcıları",
+        "Uygulama başlatma + dosya arama + hesap makinesi + pencere yerleştirmeyi tek paletten yönetmek",
+        "Pano geçmişi, snippet ve notları tek uygulamada toplamak",
+        "Raycast v2'den .rayconfig dışa aktarımıyla uzantılarını taşımak",
+        "Gizlilik odaklı kurulumlar: telemetri yok, hesap yok, veriler Mac'te kalıyor"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 10.636 · Fork: 699 · Açık issue: 6 · Son commit: 2026-12-20 · Son sürüm: v0.22.0 (2026-12-18) · Oluşturulma: 2026-06-29 · Archived: hayır · Değerlendirme: aktif — neredeyse günlük commit, 2 günde bir sürüm, düşük issue sayısı ve canlı dokümantasyon.",
+      "stars": 10636,
+      "verdict_use": "macOS 26+ Apple silicon bir Mac'in varsa, Raycast/Alfred'e ücretsiz + açık kaynak + telemetrisiz yerel bir alternatif arıyorsan ve pano geçmişi/pencere yönetimi/snippet'i tek paletten istiyorsan.",
+      "verdict_skip": "macOS 26 öncesi veya Intel Mac'teysen; kurumsal gizli türev ürün için AGPL-3.0 uygun değilse; pano geçmişinin şifrelenmesi şartsa; Raycast'in tüm uzantı ekosistemine bağımlıysan veya IME/ABD dışı klavye desteği kritikse.",
+      "theme": "diger",
+      "file": "repos/tinycast.md"
+    },
+    {
       "slug": "tolaria",
       "name": "tolaria",
       "title": "tolaria — Markdown dosyalarını Git ile sürümleyen, AI ajanlarına hazır masaüstü bilgi tabanı uygulaması",
@@ -4834,6 +5032,28 @@
       "verdict_skip": "Kaynak kodu incelemek, self-host etmek veya Docker ile çalıştırmak istiyorsan (motor kapalı, lisans proprietary); yayınlanmamış/hassas belgeleri işleyeceksen; kurumsal Turnitin atlatmasında \"garantili sonuç\" bekliyorsan (kullanıcı raporları ve bağımsız kanıt yokluğu); akademik dürüstlük kurallarına tabi bir kurumdaysan.",
       "theme": "diger",
       "file": "repos/Turnitout-Humanizer.md"
+    },
+    {
+      "slug": "universal-modder",
+      "name": "universal-modder",
+      "title": "universal-modder — AI kodlama ajanlarına PC oyunlarını modlama, tersine mühendislik ve varlık üretme yeteneği kazandıran skill paketi",
+      "url": "https://github.com/rehan-remade/universal-modder",
+      "language": "Python",
+      "license": "MIT",
+      "summary": "universal-modder, Claude Code, Codex, Cursor, Gemini CLI, Copilot ve OpenCode gibi ajanlara \"sahip olduğun PC oyununu modla\" dedirtebilmen için hazırlanmış bir Agent Skills paketi + um CLI aracıdır. Ajan; oyunun kurulu olduğu yeri ve motorunu tespit eder (um scan), tersine mühendislikle gerçek kodu okur, modu inşa eder, fal/Sprixen/Voidless veya yerel ComfyUI ile sprite/3D/ses üretir, modu…",
+      "use_cases": [
+        "Tek oyunculu, sahip olduğun PC oyunlarına yeni eşya/silah/boss/birlik/medeniyet eklemek (ör. Terraria tModLoader, AoE2, Minecraft)",
+        "Eski bir modu yeni oyun sürümüne veya başka yükleyiciye taşımak (Forge 1.7.10 → Fabric/NeoForge, Skyrim LE → SE/AE)",
+        "Oyun-içinde-oyun \"mashup\" veya total conversion denemeleri (Minecraft × GTA V, Portal 2 içinde Minecraft)",
+        "Bir oyunun motorunu/formatını araştırmak, tersine mühendislik notu çıkarıp paylaşmak",
+        "Mod için AI ile sprite, doku, PBR, 3D model, SFX, müzik ve tanıtım videosu üretmek"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 10.272 · Açık issue/PR: 68 · Son commit: 19 Kasım 2026 (son push 21 Aralık 2026) · Son sürüm: yok (GitHub release yayınlanmamış) · Arşiv: hayır · Değerlendirme: aktif — 30 Eylül 2026'da açıldı, ~3 ayda 10.3K yıldız; son push bugün, issue/PR trafiği sürüyor.",
+      "stars": 10272,
+      "verdict_use": "Sahip olduğun tek oyunculu PC oyunlarını AI ajanıyla denemek, mevcut modu taşımak veya motor tersine mühendisliği notu çıkarmak istiyorsan; fal/ComfyUI maliyetini kabul ediyor ve kurulum öncesi kodu inceleyeceksen.",
+      "verdict_skip": "Çok oyunculu/anti-cheat'li oyunlarda, oyun lisansına aykırı içerik dağıtacaksan, ücretli API anahtarı ve ağır bağımlılık (Blender, ffmpeg, .NET, Ghidra) istemiyorsan veya sabit sürümlü/düşük riskli bir kurulum arıyorsan.",
+      "theme": "diger",
+      "file": "repos/universal-modder.md"
     },
     {
       "slug": "unslop",
