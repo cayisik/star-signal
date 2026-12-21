@@ -1,0 +1,1271 @@
+#!/usr/bin/env python3
+"""repos/*.md + catalog.json -> dist/ (statik kütüphane sitesi)
+
+Kullanim:
+    python3 tools/site-uret.py            # dist/ uret
+
+Kaynak her zaman repos/*.md ve catalog.json'dur; dist/ turev ciktidir.
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import html
+import json
+import os
+import re
+import shutil
+import unicodedata
+from datetime import date
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+REPOS = ROOT / "repos"
+CATALOG = ROOT / "catalog.json"
+WEB = ROOT / "web"
+DIST = ROOT / "dist"
+SITE_URL = os.environ.get("SITE_URL", "https://star-signal.workers.dev").rstrip("/")
+TOTAL_COUNT = len(json.loads(CATALOG.read_text(encoding="utf-8"))["repos"]) if CATALOG.exists() else 156
+
+_VERS: dict[str, str] = {}
+
+
+def asset_ver(kind: str) -> str:
+    """İçerik hash'i: HTML içindeki /assets/... çağrılarına ?v= ekler (cache bust)."""
+    if kind in _VERS:
+        return _VERS[kind]
+    files = {
+        "app": [WEB / "app.js"],
+        "style": [WEB / "style.css", WEB / "fonts.css"],
+        "data": [CATALOG],
+    }[kind]
+    h = hashlib.sha1()
+    for p in files:
+        h.update(p.read_bytes() if p.exists() else b"")
+    _VERS[kind] = h.hexdigest()[:8]
+    return _VERS[kind]
+
+
+THEME_COLORS = {
+    "ajan": "#e8b668",
+    "dsh": "#84a0f7",
+    "video": "#f07e8c",
+    "tasarim": "#c391f2",
+    "hafiza": "#66d4da",
+    "finans": "#88cc93",
+    "sistem": "#eca572",
+    "veri": "#77d8b3",
+    "web": "#64b8f0",
+    "ses": "#f29478",
+    "guvenlik": "#e3727d",
+    "medya": "#b2a9ee",
+    "ofis": "#d1bc8c",
+    "diger": "#9aa9be",
+}
+
+THEME_COLORS_LIGHT = {
+    "ajan": "#9a5d16",
+    "dsh": "#3354b5",
+    "video": "#b8324b",
+    "tasarim": "#7232b5",
+    "hafiza": "#13717a",
+    "finans": "#2f703b",
+    "sistem": "#a64f16",
+    "veri": "#166e59",
+    "web": "#1862a1",
+    "ses": "#b5492a",
+    "guvenlik": "#a62b3b",
+    "medya": "#5645b2",
+    "ofis": "#755b1a",
+    "diger": "#526070",
+}
+
+THEME_LABELS_EN = {
+    "ajan": "Agent skills & harness",
+    "dsh": "DSH plugins",
+    "video": "Video & animation",
+    "tasarim": "Design & UI",
+    "hafiza": "Memory & knowledge",
+    "finans": "Finance & trading",
+    "sistem": "System & macOS",
+    "veri": "Models & data",
+    "web": "Web search & browser",
+    "ses": "Audio & speech",
+    "guvenlik": "Security & OSINT",
+    "medya": "Media & files",
+    "ofis": "Docs & office",
+    "diger": "Other",
+}
+
+EXTRA_THEMES = {
+    "diger": {"label": "Diğer", "description": "Sınıflandırılmamış ve karşılaştırma kayıtları"},
+}
+
+I18N = {
+    "tr": {
+        "lang": "tr",
+        "home_title": "Star Signal — Kodun yıldız haritası",
+        "home_desc": f"Star Signal: {TOTAL_COUNT} açık kaynak depo tek tek okundu. Ne işe yarar, kime yarar, nerede zorlanır? Kullan / Kullanma kararlı Türkçe arşiv.",
+        "tagline": "Yıldızlamadan önce oku.",
+        "nav_vitrin": "Vitrin",
+        "nav_katalog": "Katalog",
+        "nav_yontem": "Yöntem",
+        "search_btn": "Ara",
+        "hero_l1": "Kodun",
+        "hero_l2_em": "yıldız",
+        "hero_l2_rest": "haritası",
+        "hero_lede": "Açık kaynak depoları yıldız sayısına göre değil, <strong>ne işe yaradığına</strong> göre inceledik. Kime yaradığını, nerede zorlandığını ve <strong>Kullan / Kullanma</strong> kararını tek tek not ettik.",
+        "hero_search": "Depo, konu ya da problem ara…",
+        "random_btn": "Rastgele depo",
+        "stat_analiz": "analiz",
+        "stat_tema": "tema",
+        "stat_yildiz": "yıldız",
+        "obs_hint": "Üzerine gel, adını gör · Tıkla, analizi aç",
+        "vitrin_kicker": "Vitrin",
+        "vitrin_title": "Önce şu üçüne bak, <em>gerisi kendiliğinden gelir.</em>",
+        "vitrin_sub": "En çok yıldız almış 20 depo arasından rastgele seçilen üç analiz. Hepsi tek tek okundu; kararları açık.",
+        "shuffle_btn": "Yeni üçlü",
+        "verdict_yes": "Kullan",
+        "verdict_no": "Kullanma",
+        "open_cta": "Analizi aç",
+        "katalog_kicker": "Katalog",
+        "katalog_title": "Bir şey ara, ya&nbsp;da <em>kendini bırak.</em>",
+        "katalog_sub": f"{TOTAL_COUNT} analiz; arama, tema ve sıralama ile daralt. Kartlarda Kullan kararını hemen gör; açıp tam incelemeye gir.",
+        "side_label": "Temalar",
+        "side_note": "Her karttaki <strong>Kullan</strong> satırı kimin işine yarayacağını söyler; dosyayı açınca <strong>Kullanma</strong> sınırını da görürsün.",
+        "search_ph": "Katalogda ara: isim, konu, “yerel ses”, “pdf”…",
+        "sort_stars_desc": "En çok yıldız",
+        "sort_katalog": "Katalog sırası",
+        "sort_stars_asc": "En az yıldız",
+        "sort_name": "A–Z",
+        "bar_hint": '<span class="kbd-inline">⌘K</span> veya <span class="kbd-inline">/</span> hızlı arama · <span class="kbd-inline">R</span> rastgele depo',
+        "empty_title": "Sonuç bulunamadı.",
+        "empty_desc": "Bu aramaya uyan bir depo yok. Başka bir kelime dene ya da filtreleri temizle.",
+        "clear_btn": "Filtreleri temizle",
+        "yontem_kicker": "Yöntem",
+        "yontem_title": "Yıldız sayısına değil, <em>ne işe yaradığına</em> baktık.",
+        "yontem_sub": "Her depo kendi bağlamında okundu: gerçekten çalışıyor mu, kime yarıyor, nerede zorlanıyor? Notların hepsi reklamsız ve açık.",
+        "m1_t": "Tek tek okundu",
+        "m1_p": f"{TOTAL_COUNT} depo; README, sürüm geçmişi, açık issue, lisans ve bakım temposuyla birlikte incelendi.",
+        "m2_t": "Karar ikiye ayrıldı",
+        "m2_p": "Her analiz net bir “Kullan” ve bir “Kullanma” kararıyla biter. Kimin işine yarayacağı açıkça yazılır.",
+        "m3_t": "Bağlam her şeydir",
+        "m3_p": "Repo sağlığı, riskler ve alternatifler not edilir. Popülerlik tek başına bir öneri değildir.",
+        "foot_desc": "Tek tek okunmuş açık kaynak depo arşivi. Yıldız sayısına değil, ne işe yaradığına bakıyoruz.",
+        "foot_links": "Bağlantılar",
+        "foot_gh": "GitHub deposu ↗",
+        "foot_meta": f'{TOTAL_COUNT} analiz · 14 tema · Türkçe · <span class="foot-ver">Star Signal · yapı 7.1</span>',
+        "foot_src": 'Kaynak: <code>repos/*.md</code> · <span class="foot-joke">yıldız sayısı bir öneri değildir</span>',
+        "to_top": "Yukarı dön",
+        "seal_text": f"STAR SIGNAL ✦ {TOTAL_COUNT} ANALİZ ✦ 14 TEMA ✦ KULLAN / KULLANMA ✦ TEK TEK OKUNDU ✦ ",
+        "intro_status": "Yükleniyor",
+        "pal_ph": "Depo, tema ya da problem ara…",
+        "pal_nav": "gez",
+        "pal_open": "aç",
+        "pal_rand": "rastgele",
+        "pal_note": f"{TOTAL_COUNT} analiz · Star Signal",
+        "ticker": [
+            f"{TOTAL_COUNT} analiz", "14 tema", "4,4 Mn yıldız", "Kullan / Kullanma",
+            "Yıldızlamadan önce oku", "tek tek okundu", "reklam yok · torpil yok",
+            "yıldız sayısı bir öneri değildir", "Türkçe arşiv",
+        ],
+        "band": [
+            ("Kullan", ""), ("Kullanma", " is-outline"), ("Oku", ""), ("Karar ver", " is-italic"),
+            ("Kullan", " is-gold"), ("Kullanma", " is-outline"), ("Oku", " is-italic"), ("Karar ver", ""),
+        ],
+    },
+    "en": {
+        "lang": "en",
+        "home_title": "Star Signal — Read before you star",
+        "home_desc": f"Star Signal: {TOTAL_COUNT} open-source repositories reviewed one by one. What it does, who it helps, where it breaks — with clear Ship / Skip verdicts.",
+        "tagline": "Read before you star.",
+        "nav_vitrin": "Featured",
+        "nav_katalog": "Catalog",
+        "nav_yontem": "Method",
+        "search_btn": "Search",
+        "hero_l1": "A star map",
+        "hero_l2_em": "for open",
+        "hero_l2_rest": "code",
+        "hero_lede": "We review open-source repositories by <strong>what they actually do</strong>, not their star count. Who it helps, where it breaks, and a clear <strong>Ship / Skip</strong> verdict for every repo.",
+        "hero_search": "Search repo, topic, or problem…",
+        "random_btn": "Random repo",
+        "stat_analiz": "reviews",
+        "stat_tema": "themes",
+        "stat_yildiz": "stars",
+        "obs_hint": "Hover a star to inspect · Click to open",
+        "vitrin_kicker": "Featured",
+        "vitrin_title": "Start with these three, <em>the rest follows naturally.</em>",
+        "vitrin_sub": "Three randomly picked reviews from the top 20 most-starred repositories. Every repo read by hand; clear Ship / Skip calls.",
+        "shuffle_btn": "Shuffle",
+        "verdict_yes": "Ship",
+        "verdict_no": "Skip",
+        "open_cta": "Open review",
+        "katalog_kicker": "Catalog",
+        "katalog_title": "Search for something, or <em>just wander.</em>",
+        "katalog_sub": f"{TOTAL_COUNT} reviews; filter by theme, search, or sort. See the Ship verdict on every card, then open the full breakdown.",
+        "side_label": "Themes",
+        "side_note": "The <strong>Ship</strong> line on each card tells you who it fits; open the review to see the <strong>Skip</strong> boundary too.",
+        "search_ph": "Filter catalog: name, topic, “voice”, “pdf”…",
+        "sort_stars_desc": "Most stars",
+        "sort_katalog": "Catalog order",
+        "sort_stars_asc": "Fewest stars",
+        "sort_name": "A–Z",
+        "bar_hint": '<span class="kbd-inline">⌘K</span> or <span class="kbd-inline">/</span> quick search · <span class="kbd-inline">R</span> random repo',
+        "empty_title": "No matches found.",
+        "empty_desc": "No repository matches that filter. Try another keyword or clear filters.",
+        "clear_btn": "Clear filters",
+        "yontem_kicker": "Method",
+        "yontem_title": "We look at <em>what it does</em>, not just the star count.",
+        "yontem_sub": "Every repository is read in context: does it actually work, who benefits, and where does it fall short? Independent, ad-free notes.",
+        "m1_t": "Read one by one",
+        "m1_p": f"All {TOTAL_COUNT} repos inspected across README, release history, open issues, license, and maintenance pace.",
+        "m2_t": "Clear binary verdict",
+        "m2_p": "Every review ends with a clear “Ship” and “Skip” call so you know immediately whether it fits your work.",
+        "m3_t": "Context over hype",
+        "m3_p": "Repo health, trade-offs, and alternatives are documented. Popularity alone is never a recommendation.",
+        "foot_desc": "Hand-reviewed open-source archive. We look at utility, not hype.",
+        "foot_links": "Links",
+        "foot_gh": "GitHub repository ↗",
+        "foot_meta": f'{TOTAL_COUNT} reviews · 14 themes · EN/TR · <span class="foot-ver">Star Signal · yapı 7.1</span>',
+        "foot_src": 'Source: <code>repos/*.md</code> · <span class="foot-joke">stars are not a recommendation</span>',
+        "to_top": "Back to top",
+        "seal_text": f"STAR SIGNAL ✦ {TOTAL_COUNT} REVIEWS ✦ 14 THEMES ✦ SHIP / SKIP ✦ READ BEFORE YOU STAR ✦ ",
+        "intro_status": "Loading",
+        "pal_ph": "Search repo, theme, or problem…",
+        "pal_nav": "move",
+        "pal_open": "open",
+        "pal_rand": "random",
+        "pal_note": f"{TOTAL_COUNT} reviews · Star Signal",
+        "ticker": [
+            f"{TOTAL_COUNT} reviews", "14 themes", "4.4M stars", "Ship / Skip",
+            "Read before you star", "read one by one", "no ads · no sponsors",
+            "stars are not a recommendation", "curated archive",
+        ],
+        "band": [
+            ("Ship", ""), ("Skip", " is-outline"), ("Read", ""), ("Decide", " is-italic"),
+            ("Ship", " is-gold"), ("Skip", " is-outline"), ("Read", " is-italic"), ("Decide", ""),
+        ],
+    },
+}
+
+CURSOR_HTML = """<div class="cursor" id="cursor" aria-hidden="true"><span class="cursor-ring"></span><span class="cursor-dot"></span></div>"""
+
+SECTION_IDS = {
+    "ne işe yarar?": "ne-ise-yarar",
+    "kullanım alanları": "kullanim-alanlari",
+    "avantajlar": "avantajlar",
+    "dezavantajlar": "dezavantajlar",
+    "repo sağlığı": "repo-sagligi",
+    "best practices": "best-practices",
+    "alternatifler": "alternatifler",
+    "karar özeti": "karar-ozeti",
+    "what does it do?": "what-does-it-do",
+    "use cases": "use-cases",
+    "pros": "pros",
+    "cons": "cons",
+    "repo health": "repo-health",
+    "alternatives": "alternatives",
+    "verdict summary": "verdict-summary",
+}
+
+TR_MAP = str.maketrans({
+    "ç": "c", "ğ": "g", "ı": "i", "ö": "o", "ş": "s", "ü": "u",
+    "Ç": "c", "Ğ": "g", "İ": "i", "I": "i", "Ö": "o", "Ş": "s", "Ü": "u",
+})
+
+
+def esc(text: str) -> str:
+    return html.escape(text or "", quote=True)
+
+
+def slugify_tr(text: str) -> str:
+    text = text.translate(TR_MAP)
+    text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode("ascii")
+    text = re.sub(r"[^a-zA-Z0-9]+", "-", text.lower()).strip("-")
+    return text or "bolum"
+
+
+def fmt_num(n) -> str:
+    try:
+        return f"{int(n):,}".replace(",", ".")
+    except (TypeError, ValueError):
+        return "—"
+
+
+def strip_name_prefix(name: str, title: str) -> str:
+    if title and name and title.lower().startswith(name.lower()):
+        rest = title[len(name):].lstrip()
+        rest = re.sub(r"^[—–\-:|]\s*", "", rest)
+        return rest or title
+    return title
+
+
+# ---------------------------------------------------------------- markdown
+
+def inline_md(text: str) -> str:
+    parts = re.split(r"(`[^`]+`)", text)
+    out = []
+    for part in parts:
+        if part.startswith("`") and part.endswith("`") and len(part) > 2:
+            out.append("<code>" + html.escape(part[1:-1]) + "</code>")
+            continue
+        s = html.escape(part, quote=False)
+        s = re.sub(
+            r"\[([^\]]+)\]\((https?://[^\s)]+)\)",
+            lambda m: f'<a href="{m.group(2)}" target="_blank" rel="noopener">{m.group(1)}</a>',
+            s,
+        )
+        s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
+        s = re.sub(r"(?<!\*)\*(?!\s)([^*\n]+?)(?<!\s)\*(?!\*)", r"<em>\1</em>", s)
+        out.append(s)
+    return "".join(out)
+
+
+def render_table(rows: list[str]) -> str:
+    parsed = []
+    for row in rows:
+        cells = [c.strip() for c in row.strip().strip("|").split("|")]
+        if all(re.fullmatch(r":?-{2,}:?", c or "---") for c in cells):
+            continue
+        parsed.append(cells)
+    if not parsed:
+        return ""
+    head = parsed[0]
+    body = parsed[1:]
+    out = ['<div class="table-wrap"><table><thead><tr>']
+    out += [f"<th>{inline_md(c)}</th>" for c in head]
+    out.append("</tr></thead><tbody>")
+    for row in body:
+        out.append("<tr>" + "".join(f"<td>{inline_md(c)}</td>" for c in row) + "</tr>")
+    out.append("</tbody></table></div>")
+    return "".join(out)
+
+
+def render_blocks(lines: list[str]) -> str:
+    out: list[str] = []
+    i, n = 0, len(lines)
+    while i < n:
+        raw = lines[i]
+        line = raw.rstrip()
+        if not line.strip():
+            i += 1
+            continue
+        if line.lstrip().startswith("|") and line.count("|") >= 2:
+            rows = []
+            while i < n and lines[i].lstrip().startswith("|"):
+                rows.append(lines[i])
+                i += 1
+            out.append(render_table(rows))
+            continue
+        if line.lstrip().startswith(">"):
+            q_lines = []
+            while i < n and lines[i].lstrip().startswith(">"):
+                s = lines[i].lstrip()[1:]
+                if s.startswith(" "):
+                    s = s[1:]
+                q_lines.append(s)
+                i += 1
+            out.append("<blockquote>" + render_blocks(q_lines) + "</blockquote>")
+            continue
+        m = re.match(r"^(#{3,4})\s+(.*)$", line)
+        if m:
+            out.append(f"<h3>{inline_md(m.group(2))}</h3>")
+            i += 1
+            continue
+        if re.match(r"^\s*[-*]\s+", line):
+            items = []
+            while i < n and re.match(r"^\s*[-*]\s+", lines[i]):
+                items.append(re.sub(r"^\s*[-*]\s+", "", lines[i], count=1))
+                i += 1
+            out.append("<ul>" + "".join(f"<li>{inline_md(x)}</li>" for x in items) + "</ul>")
+            continue
+        if re.match(r"^\s*\d+[.)]\s+", line):
+            items = []
+            while i < n and re.match(r"^\s*\d+[.)]\s+", lines[i]):
+                items.append(re.sub(r"^\s*\d+[.)]\s+", "", lines[i], count=1))
+                i += 1
+            out.append("<ol>" + "".join(f"<li>{inline_md(x)}</li>" for x in items) + "</ol>")
+            continue
+        if re.fullmatch(r"\s*(-{3,}|\*{3,})\s*", line):
+            out.append("<hr>")
+            i += 1
+            continue
+        para = [line.strip()]
+        i += 1
+        while i < n:
+            nxt = lines[i]
+            if not nxt.strip():
+                break
+            if (nxt.lstrip().startswith(("|", ">", "#", "- ", "* ")) or
+                    re.match(r"^\s*\d+[.)]\s+", nxt)):
+                break
+            para.append(nxt.strip())
+            i += 1
+        out.append("<p>" + inline_md(" ".join(para)) + "</p>")
+    return "\n".join(x for x in out if x)
+
+
+def parse_sections(md_text: str) -> list[dict]:
+    lines = md_text.splitlines()
+    start = next((i for i, l in enumerate(lines) if l.startswith("## ")), None)
+    if start is None:
+        return [{"id": "icerik", "title": "İçerik", "html": render_blocks(lines), "kind": "genel"}]
+    sections: list[dict] = []
+    cur_title = None
+    cur_body: list[str] = []
+    used: set[str] = set()
+    for line in lines[start:] + ["## __end__"]:
+        if line.startswith("## "):
+            if cur_title is not None:
+                norm = cur_title.strip().lower()
+                if norm not in ("karar özeti", "verdict summary"):
+                    sid = SECTION_IDS.get(norm) or slugify_tr(cur_title)
+                    base = sid
+                    k = 2
+                    while sid in used:
+                        sid = f"{base}-{k}"
+                        k += 1
+                    used.add(sid)
+                    body_html = render_blocks(cur_body)
+                    if body_html.strip():
+                        sections.append({
+                            "id": sid,
+                            "title": cur_title.strip(),
+                            "html": body_html,
+                            "kind": "genel" if norm.startswith(("tek cümle", "felsefe", "künye", "özet")) else sid,
+                        })
+            cur_title = line[3:].strip()
+            cur_body = []
+        else:
+            cur_body.append(line)
+    return sections
+
+
+# ---------------------------------------------------------------- html
+
+BRAND_SVG = """<svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="4.4" fill="currentColor"/><ellipse cx="16" cy="16" rx="13" ry="5.5" fill="none" stroke="currentColor" stroke-width="1.15" transform="rotate(-24 16 16)"/><circle cx="27.2" cy="9.4" r="1.6" fill="currentColor"/><path d="M16 1.8v2.6M16 27.6v2.6M4.2 11.2l2.2 1.1M25.6 19.7l2.2 1.1" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>"""
+
+
+def shell_head(
+    title: str,
+    description: str,
+    lang: str = "tr",
+    page: str = "home",
+    path: str = "/",
+    alt_tr: str | None = None,
+    alt_en: str | None = None,
+) -> str:
+    canonical = f"{SITE_URL}{path}"
+    og_locale = "en_US" if lang == "en" else "tr_TR"
+    og_type = "article" if page == "detail" else "website"
+    og_img = f"{SITE_URL}/assets/og-card.svg"
+    hreflangs = []
+    if alt_tr:
+        hreflangs.append(f'  <link rel="alternate" hreflang="tr" href="{SITE_URL}{alt_tr}">')
+        hreflangs.append(f'  <link rel="alternate" hreflang="x-default" href="{SITE_URL}{alt_tr}">')
+    if alt_en:
+        hreflangs.append(f'  <link rel="alternate" hreflang="en" href="{SITE_URL}{alt_en}">')
+    hreflang_block = ("\n" + "\n".join(hreflangs)) if hreflangs else ""
+    return f"""<!doctype html>
+<html lang="{lang}" data-lang="{lang}" data-page="{page}" data-build="{asset_ver('app')}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{esc(title)}</title>
+  <meta name="description" content="{esc(description)}">
+  <meta name="theme-color" content="#f4efe6">
+  <link rel="canonical" href="{esc(canonical)}">{hreflang_block}
+  <meta property="og:type" content="{og_type}">
+  <meta property="og:site_name" content="Star Signal">
+  <meta property="og:locale" content="{og_locale}">
+  <meta property="og:title" content="{esc(title)}">
+  <meta property="og:description" content="{esc(description)}">
+  <meta property="og:url" content="{esc(canonical)}">
+  <meta property="og:image" content="{esc(og_img)}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{esc(title)}">
+  <meta name="twitter:description" content="{esc(description)}">
+  <meta name="twitter:image" content="{esc(og_img)}">
+  <script>!function(){{try{{var t=localStorage.getItem('go-theme');if(t!=='dark'&&t!=='light')t='light';document.documentElement.dataset.theme=t;}}catch(e){{document.documentElement.dataset.theme='light';}}}}();</script>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/fraunces-normal-300_900-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/fonts.css?v={asset_ver('style')}">
+  <link rel="stylesheet" href="/assets/style.css?v={asset_ver('style')}">
+</head>"""
+
+
+def make_header(lang: str = "tr") -> str:
+    t = I18N[lang]
+    home_href = "/en/" if lang == "en" else "/"
+    return f"""<header class="site-head" id="siteHead">
+  <div class="head-inner">
+    <a class="brand" href="{home_href}" aria-label="Star Signal">
+      {BRAND_SVG}
+      <span class="brand-stack">
+        <span class="brand-word">Star<span class="brand-sep">·</span>Signal</span>
+        <span class="brand-sub" data-i18n="tagline">{esc(t['tagline'])}</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="Nav">
+      <a href="{home_href}#vitrin" data-i18n="nav_vitrin">{esc(t['nav_vitrin'])}</a>
+      <a href="{home_href}#katalog" data-i18n="nav_katalog">{esc(t['nav_katalog'])}</a>
+      <a href="{home_href}#yontem" data-i18n="nav_yontem">{esc(t['nav_yontem'])}</a>
+      <a href="https://github.com/cayisik/github-okuma" target="_blank" rel="noopener">GitHub<span class="nav-arrow" aria-hidden="true">↗</span></a>
+    </nav>
+    <div class="head-actions">
+      <div class="lang-switch" role="group" aria-label="Dil / Language">
+        <button type="button" data-set-lang="tr" class="{'is-active' if lang == 'tr' else ''}" aria-pressed="{'true' if lang == 'tr' else 'false'}">TR</button>
+        <button type="button" data-set-lang="en" class="{'is-active' if lang == 'en' else ''}" aria-pressed="{'true' if lang == 'en' else 'false'}">EN</button>
+      </div>
+      <button class="search-trigger" type="button" data-open-palette aria-label="{esc(t['search_btn'])}">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="5.6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m13.4 13.4 3.6 3.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <span data-i18n="search_btn">{esc(t['search_btn'])}</span>
+        <kbd>⌘K</kbd>
+      </button>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Tema" aria-pressed="false" title="Tema">
+        <span class="tt-icon tt-sun" aria-hidden="true"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="3.4" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 1.9v2.3M10 15.8v2.3M1.9 10h2.3M15.8 10h2.3M4.3 4.3l1.6 1.6M14.1 14.1l1.6 1.6M15.7 4.3l-1.6 1.6M5.9 14.1l-1.6 1.6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></span>
+        <span class="tt-icon tt-moon" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M16.4 12.2A7 7 0 0 1 7.8 3.6a7 7 0 1 0 8.6 8.6Z" fill="currentColor"/></svg></span>
+        <span class="tt-thumb" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+</header>"""
+
+
+def make_intro(lang: str = "tr") -> str:
+    t = I18N[lang]
+    return f"""<div class="intro" id="intro" aria-hidden="true">
+  <div class="intro-frame">
+    <div class="intro-mark">
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <circle cx="20" cy="20" r="17" fill="none" stroke="currentColor" stroke-opacity=".24" stroke-dasharray="2 4"/>
+        <ellipse cx="20" cy="20" rx="15" ry="6.2" fill="none" stroke="currentColor" stroke-width="1.15" transform="rotate(-24 20 20)"/>
+        <circle cx="20" cy="20" r="4.4" fill="currentColor"/>
+        <circle cx="33.4" cy="13.8" r="2" fill="currentColor"/>
+      </svg>
+    </div>
+    <div class="intro-word">Star<span>·</span>Signal</div>
+    <div class="intro-tag">{esc(t['tagline'])}</div>
+    <div class="intro-bar"><span id="introBar"></span></div>
+    <div class="intro-meta"><span>{esc(t['intro_status'])}</span><span id="introCount">000</span></div>
+  </div>
+</div>"""
+
+
+def make_palette(lang: str = "tr") -> str:
+    t = I18N[lang]
+    return f"""<div class="palette" id="palette" hidden>
+  <div class="palette-backdrop" data-close-palette></div>
+  <div class="palette-panel" role="dialog" aria-modal="true" aria-label="{esc(t['search_btn'])}">
+    <div class="palette-input-wrap">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="5.6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m13.4 13.4 3.6 3.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      <input id="paletteInput" type="text" placeholder="{esc(t['pal_ph'])}" autocomplete="off" spellcheck="false" aria-controls="paletteList" aria-expanded="true">
+      <kbd>esc</kbd>
+    </div>
+    <div class="palette-list" id="paletteList" role="listbox" aria-label="Results"></div>
+    <div class="palette-foot">
+      <span><kbd>↑</kbd><kbd>↓</kbd> <em data-i18n="pal_nav">{esc(t['pal_nav'])}</em></span>
+      <span><kbd>↵</kbd> <em data-i18n="pal_open">{esc(t['pal_open'])}</em></span>
+      <span><kbd>R</kbd> <em data-i18n="pal_rand">{esc(t['pal_rand'])}</em></span>
+      <span class="palette-foot-note" data-i18n="pal_note">{esc(t['pal_note'])}</span>
+    </div>
+  </div>
+</div>"""
+
+
+def make_footer(lang: str = "tr") -> str:
+    t = I18N[lang]
+    home_href = "/en/" if lang == "en" else "/"
+    seal = f"""<div class="seal" aria-hidden="true">
+  <svg viewBox="0 0 180 180">
+    <defs><path id="seal-ring" d="M90,90 m-67,0 a67,67 0 1,1 134,0 a67,67 0 1,1 -134,0"/></defs>
+    <circle cx="90" cy="90" r="86" fill="none" stroke="currentColor" stroke-opacity=".22"/>
+    <circle cx="90" cy="90" r="46" fill="none" stroke="currentColor" stroke-opacity=".2" stroke-dasharray="2 5"/>
+    <g class="seal-spin">
+      <text class="seal-text"><textPath href="#seal-ring" startOffset="0">{esc(t['seal_text'])}</textPath></text>
+    </g>
+    <g class="seal-core">
+      <circle cx="90" cy="90" r="4.2" fill="currentColor"/>
+      <ellipse cx="90" cy="90" rx="27" ry="11.5" fill="none" stroke="currentColor" stroke-width="1.25" transform="rotate(-24 90 90)"/>
+      <circle cx="113.5" cy="75.5" r="2.8" fill="currentColor"/>
+      <path d="M90 52v10M90 118v10M52 90h10M118 90h10" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+    </g>
+  </svg>
+</div>"""
+    return f"""<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-masthead">
+      <div class="foot-brand">
+        <span class="foot-brand-word">Star<span class="brand-sep">·</span>Signal</span>
+        <p><span data-i18n="foot_desc">{esc(t['foot_desc'])}</span> <em class="brand-tagline" data-i18n="tagline">{esc(t['tagline'])}</em></p>
+      </div>
+      <div class="foot-side">
+        <div class="foot-links">
+          <span class="foot-links-label" data-i18n="foot_links">{esc(t['foot_links'])}</span>
+          <a href="{home_href}#vitrin" data-i18n="nav_vitrin">{esc(t['nav_vitrin'])}</a>
+          <a href="{home_href}#katalog" data-i18n="nav_katalog">{esc(t['nav_katalog'])}</a>
+          <a href="{home_href}#yontem" data-i18n="nav_yontem">{esc(t['nav_yontem'])}</a>
+          <a href="https://github.com/cayisik/github-okuma" target="_blank" rel="noopener" data-i18n="foot_gh">{esc(t['foot_gh'])}</a>
+        </div>
+        {seal}
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span data-i18n-html="foot_meta">{t['foot_meta']}</span>
+      <span data-i18n-html="foot_src">{t['foot_src']}</span>
+      <a class="to-top" href="#" data-to-top aria-label="{esc(t['to_top'])}"><span data-i18n="to_top">{esc(t['to_top'])}</span><span class="to-top-arrow" aria-hidden="true">↑</span></a>
+    </div>
+  </div>
+</footer>
+{CURSOR_HTML}"""
+
+
+def build_index(catalog: dict, repos: list[dict], themes: dict, theme_order: list[str], lang: str = "tr") -> str:
+    t = I18N[lang]
+    path = "/en/" if lang == "en" else "/"
+    head = shell_head(t["home_title"], t["home_desc"], lang=lang, page="home", path=path, alt_tr="/", alt_en="/en/")
+    theme_label = lambda k: themes[k]["labelEn"] if lang == "en" else themes[k]["label"]
+
+    ticker_words = list(t["ticker"]) + [theme_label(k) for k in theme_order[:6]]
+    ticker_items = "".join(
+        f'<span class="ticker-item">{esc(w)}<span class="ticker-star" aria-hidden="true">✦</span></span>'
+        for w in ticker_words * 2
+    )
+    ticker_html = f'<div class="ticker" aria-hidden="true"><div class="ticker-track">{ticker_items}</div></div>'
+
+    band_inner = "".join(
+        f'<span class="band-item{cls}">{esc(word)}</span><span class="band-star" aria-hidden="true">✦</span>'
+        for word, cls in t["band"] * 2
+    )
+    band_html = f'<div class="band" aria-hidden="true"><div class="band-track">{band_inner}</div></div>'
+
+    constellation_pills = "".join(
+        f'<button type="button" class="sky-pill" data-sky-theme="{k}" style="--ad:{themes[k]["colorDark"]};--al:{themes[k]["colorLight"]}"><i></i><span>{esc(theme_label(k))}</span></button>'
+        for k in theme_order[:7]
+    )
+
+    top20 = sorted(repos, key=lambda r: -(r.get("stars") or 0))[:20]
+
+    def feature_card(r: dict, art: str, lead: bool = False) -> str:
+        if not r:
+            return ""
+        tm = themes[r["theme"]]
+        style = f'--ad:{tm["colorDark"]};--al:{tm["colorLight"]};--rd:{tm["rgbDark"]};--rl:{tm["rgbLight"]}'
+        cls = "feature-card feature-lead-card reveal" if lead else "feature-card feature-mini-card reveal"
+        t_lbl = tm["labelEn"] if lang == "en" else tm["label"]
+        sub = r["subtitle_en"] if lang == "en" else r["subtitle"]
+        v_use = r["verdict_use_en"] if lang == "en" else r["verdict_use"]
+        href = f"/en/repos/{r['slug']}/" if lang == "en" else f"/repos/{r['slug']}/"
+        return f"""<a class="{cls}" href="{href}" style="{style}">
+          <div class="feature-visual">
+            <canvas class="feature-art" data-art="{art}" data-theme="{r['theme']}" aria-hidden="true"></canvas>
+            <span class="feature-stars"><span aria-hidden="true">★</span> {fmt_num(r.get('stars'))}</span>
+          </div>
+          <div class="feature-copy">
+            <p class="feature-kicker">
+              <span class="feature-no">#{str(r['idx']).zfill(3)}</span>
+              <span class="feature-theme"><i></i>{esc(t_lbl)}</span>
+            </p>
+            <h3 class="feature-name">{esc(r['name'])}</h3>
+            <p class="feature-sub">{esc(sub)}</p>
+            <div class="feature-verdict">
+              <span class="fv-badge">✓ {esc(t['verdict_yes'])}</span>
+              <p class="fv-text">{esc(v_use)}</p>
+            </div>
+            <span class="feature-cta">{esc(t['open_cta'])} <span class="cta-arrow" aria-hidden="true">↗</span></span>
+          </div>
+        </a>"""
+
+    lead_card = feature_card(top20[0], "orbit", lead=True) if len(top20) > 0 else ""
+    pair_cards = "".join(
+        feature_card(top20[i], art)
+        for i, art in ((1, "ribbon"), (2, "prism"))
+        if i < len(top20)
+    )
+
+    showcase_html = f"""<section class="showcase" id="vitrin" aria-labelledby="vitrinTitle">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <div class="section-meta">
+            <span class="section-folio">{esc(t['vitrin_kicker'])}</span>
+            <span class="section-rule" aria-hidden="true"></span>
+            <button type="button" class="shuffle-btn" id="shuffleShowcase">
+              <span aria-hidden="true">↻</span> {esc(t['shuffle_btn'])}
+            </button>
+          </div>
+          <div class="section-head-grid">
+            <h2 class="section-title" id="vitrinTitle">{t['vitrin_title']}</h2>
+            <p class="section-sub">{esc(t['vitrin_sub'])}</p>
+          </div>
+        </header>
+        <div class="showcase-spread">
+          <div class="showcase-lead" id="showcaseLead">{lead_card}</div>
+          <div class="showcase-stack" id="showcaseStack">{pair_cards}</div>
+        </div>
+      </div>
+    </section>"""
+
+    total_stars = sum((r.get("stars") or 0) for r in catalog["repos"])
+    stars_initial = "4.4M" if lang == "en" else "4,4 Mn"
+    body = f"""{head}
+<body class="page-home">
+  <a class="skip-link" href="#katalog">{esc(t['nav_katalog'])}</a>
+  <div class="grain" aria-hidden="true"></div>
+  {make_intro(lang)}
+  <div class="read-progress" aria-hidden="true"><span id="readProgress"></span></div>
+  {make_header(lang)}
+  <main>
+    <section class="hero" id="ust" aria-label="Intro">
+      <canvas id="aurora" class="aurora" aria-hidden="true"></canvas>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1 class="hero-title">
+            <span class="line"><span>{esc(t['hero_l1'])}</span></span>
+            <span class="line"><span><em>{esc(t['hero_l2_em'])}</em> {esc(t['hero_l2_rest'])}<span class="title-dot">.</span></span></span>
+          </h1>
+          <p class="hero-lede">{t['hero_lede']}</p>
+          <div class="hero-actions">
+            <button class="hero-search" type="button" data-open-palette>
+              <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="5.6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m13.4 13.4 3.6 3.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <span class="hero-search-text">{esc(t['hero_search'])}</span>
+              <kbd>⌘K</kbd>
+            </button>
+            <button class="btn-brass" type="button" id="randomRepo">
+              <span class="btn-spark" aria-hidden="true">✦</span>
+              <span>{esc(t['random_btn'])}</span>
+              <kbd>R</kbd>
+            </button>
+          </div>
+          <div class="hero-stats" aria-label="Stats">
+            <div class="hero-stat">
+              <strong data-count="{catalog['count']}">{catalog['count']}</strong>
+              <span>{esc(t['stat_analiz'])}</span>
+            </div>
+            <div class="hero-stat">
+              <strong data-count="{len(themes)}">{len(themes)}</strong>
+              <span>{esc(t['stat_tema'])}</span>
+            </div>
+            <div class="hero-stat">
+              <strong data-count="{total_stars}" data-compact="1">{stars_initial}</strong>
+              <span>{esc(t['stat_yildiz'])}</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-observatory" id="heroObservatory">
+          <div class="obs-stage" id="obsStage">
+            <canvas id="starMap" class="star-map" aria-label="Star map"></canvas>
+            <div class="star-tooltip" id="starTip" hidden></div>
+          </div>
+          <div class="obs-foot">
+            <span class="obs-hint">{esc(t['obs_hint'])}</span>
+            <div class="sky-pills" id="skyPills">
+              {constellation_pills}
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    {ticker_html}
+
+    {showcase_html}
+
+    <section class="catalog" id="katalog" aria-labelledby="katalogTitle">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <div class="section-meta">
+            <span class="section-folio">{esc(t['katalog_kicker'])}</span>
+            <span class="section-rule" aria-hidden="true"></span>
+          </div>
+          <div class="section-head-grid">
+            <h2 class="section-title" id="katalogTitle">{t['katalog_title']}</h2>
+            <p class="section-sub">{esc(t['katalog_sub'])}</p>
+          </div>
+        </header>
+
+        <div class="catalog-layout">
+          <aside class="catalog-side" aria-label="{esc(t['side_label'])}">
+            <div class="side-head">
+              <p class="side-label">{esc(t['side_label'])}</p>
+              <span class="side-count">{len(themes)}</span>
+            </div>
+            <div class="theme-list" id="themeChips" role="group" aria-label="{esc(t['side_label'])}"></div>
+            <div class="side-note">
+              <p>{t['side_note']}</p>
+            </div>
+          </aside>
+
+          <div class="catalog-main">
+            <div class="catalog-bar" id="catalogBar">
+              <div class="bar-top">
+                <label class="field search-field">
+                  <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="5.6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m13.4 13.4 3.6 3.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                  <span class="sr-only">{esc(t['search_btn'])}</span>
+                  <input id="catalogSearch" type="search" placeholder="{esc(t['search_ph'])}" autocomplete="off" spellcheck="false">
+                  <span class="field-count" id="resultCount" aria-live="polite">{catalog['count']} {esc(t['stat_analiz'])}</span>
+                </label>
+                <div class="bar-controls">
+                  <label class="sort-field">
+                    <select id="sortSelect" aria-label="Sort">
+                      <option value="stars-desc" selected>{esc(t['sort_stars_desc'])}</option>
+                      <option value="katalog">{esc(t['sort_katalog'])}</option>
+                      <option value="stars-asc">{esc(t['sort_stars_asc'])}</option>
+                      <option value="name">{esc(t['sort_name'])}</option>
+                    </select>
+                  </label>
+                  <div class="view-toggle" role="group" aria-label="View">
+                    <button type="button" data-view="grid" class="is-active" aria-pressed="true" aria-label="Grid"><svg viewBox="0 0 18 18" aria-hidden="true"><rect x="1.5" y="1.5" width="6" height="6" rx="1"/><rect x="10.5" y="1.5" width="6" height="6" rx="1"/><rect x="1.5" y="10.5" width="6" height="6" rx="1"/><rect x="10.5" y="10.5" width="6" height="6" rx="1"/></svg></button>
+                    <button type="button" data-view="list" aria-pressed="false" aria-label="List"><svg viewBox="0 0 18 18" aria-hidden="true"><rect x="1.5" y="2.5" width="2.6" height="2.6" rx=".6"/><rect x="6.4" y="2.5" width="10" height="2.6" rx=".6"/><rect x="1.5" y="7.7" width="2.6" height="2.6" rx=".6"/><rect x="6.4" y="7.7" width="10" height="2.6" rx=".6"/><rect x="1.5" y="12.9" width="2.6" height="2.6" rx=".6"/><rect x="6.4" y="12.9" width="10" height="2.6" rx=".6"/></svg></button>
+                  </div>
+                </div>
+              </div>
+              <div class="bar-bottom">
+                <p class="bar-hint">{t['bar_hint']}</p>
+                <span class="bar-active-filter" id="activeFilterNote" hidden></span>
+              </div>
+            </div>
+
+            <div class="catalog-grid" id="repoGrid" aria-live="polite"></div>
+            <div class="empty-state" id="emptyState" hidden>
+              <span class="empty-star" aria-hidden="true">✦</span>
+              <h3>{esc(t['empty_title'])}</h3>
+              <p>{esc(t['empty_desc'])}</p>
+              <button type="button" class="btn-brass" id="clearFilters">{esc(t['clear_btn'])}</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    {band_html}
+
+    <section class="method" id="yontem" aria-labelledby="yontemTitle">
+      <div class="wrap">
+        <div class="section-meta reveal">
+          <span class="section-folio">{esc(t['yontem_kicker'])}</span>
+          <span class="section-rule" aria-hidden="true"></span>
+        </div>
+        <div class="method-grid">
+          <div class="method-intro reveal">
+            <span class="method-star" aria-hidden="true">✦</span>
+            <h2 id="yontemTitle">{t['yontem_title']}</h2>
+            <p>{esc(t['yontem_sub'])}</p>
+          </div>
+          <ol class="method-list">
+            <li class="reveal" style="--d:.04s"><span class="m-no">01</span><div><h3>{esc(t['m1_t'])}</h3><p>{esc(t['m1_p'])}</p></div></li>
+            <li class="reveal" style="--d:.1s"><span class="m-no">02</span><div><h3>{esc(t['m2_t'])}</h3><p>{esc(t['m2_p'])}</p></div></li>
+            <li class="reveal" style="--d:.16s"><span class="m-no">03</span><div><h3>{esc(t['m3_t'])}</h3><p>{esc(t['m3_p'])}</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+  {make_footer(lang)}
+  {make_palette(lang)}
+  <script src="/assets/{'data-en.js' if lang == 'en' else 'data.js'}?v={asset_ver('data')}"></script>
+  <script src="/assets/app.js?v={asset_ver('app')}"></script>
+</body>
+</html>"""
+    return body
+
+
+def build_detail(repo: dict, idx: int, sections: list[dict], related: list[dict], themes: dict, lang: str = "tr") -> str:
+    t = I18N[lang]
+    tmeta = themes[repo["theme"]]
+    name = repo["name"]
+    subtitle = repo["subtitle_en"] if lang == "en" else repo["subtitle"]
+    verdict_use = repo["verdict_use_en"] if lang == "en" else repo["verdict_use"]
+    verdict_skip = repo["verdict_skip_en"] if lang == "en" else repo["verdict_skip"]
+    index_str = str(idx).zfill(3)
+    theme_label = tmeta["labelEn"] if lang == "en" else tmeta["label"]
+    stars = fmt_num(repo.get("stars"))
+    home_href = "/en/" if lang == "en" else "/"
+    repo_prefix = "/en/repos/" if lang == "en" else "/repos/"
+    data_file = "data-en.js" if lang == "en" else "data.js"
+
+    toc = "".join(
+        f'<a href="#{sec["id"]}" data-toc="{sec["id"]}"><span class="toc-dot"></span><span>{esc(sec["title"])}</span></a>'
+        for sec in sections
+    )
+    sec_html = []
+    for sec in sections:
+        sec_html.append(
+            f'<section class="prose-block reveal" id="{sec["id"]}" data-kind="{sec["kind"]}">'
+            f'<h2>{esc(sec["title"])}</h2>{sec["html"]}</section>'
+        )
+    related_html = "".join(
+        f'<a class="mini-card" href="{repo_prefix}{r["slug"]}/" style="--ad:{r["colorDark"]};--al:{r["colorLight"]};--rd:{r["rgbDark"]};--rl:{r["rgbLight"]}">'
+        f'<span class="mini-top"><span class="mini-no">#{r["idx"]}</span><span class="mini-theme"><i></i><span>{esc(r["theme_label_en"] if lang == "en" else r["theme_label"])}</span></span></span>'
+        f'<strong class="mini-name">{esc(r["name"])}</strong>'
+        f'<span class="mini-sub">{esc(r["subtitle_en"] if lang == "en" else r["subtitle"])}</span>'
+        f'<span class="mini-cta">{esc(t["open_cta"])} ↗</span></a>'
+        for r in related
+    )
+    tr_path = f"/repos/{repo['slug']}/"
+    en_path = f"/en/repos/{repo['slug']}/"
+    head = shell_head(
+        f"{name} — {subtitle} | Star Signal",
+        subtitle,
+        lang=lang,
+        page="detail",
+        path=en_path if lang == "en" else tr_path,
+        alt_tr=tr_path,
+        alt_en=en_path,
+    )
+    back_label = "← Catalog" if lang == "en" else "← Katalog"
+    gh_label = "Open on GitHub ↗" if lang == "en" else "GitHub'da aç ↗"
+    copy_label = "Copy link" if lang == "en" else "Bağlantıyı kopyala"
+    compass_label = "Verdict compass" if lang == "en" else "Karar pusulası"
+    compass_code = "SHIP / SKIP" if lang == "en" else "KULLAN / KULLANMA"
+    toc_label = "Contents" if lang == "en" else "İçindekiler"
+    src_label = "Source file" if lang == "en" else "Kaynak dosya"
+    end_note = (
+        f'Generated from <code>{esc(repo["file"])}</code>. Stars are not a recommendation.'
+        if lang == "en"
+        else f'Bu analiz <code>{esc(repo["file"])}</code> dosyasından üretildi. Yıldız sayısı bir öneri değildir.'
+    )
+    back_btn = "Back to catalog" if lang == "en" else "Kataloğa dön"
+    rel_kicker = "Related repos" if lang == "en" else "Benzer depolar"
+    rel_heading = f"More in {theme_label}" if lang == "en" else f"{theme_label} içinde başka ne var?"
+
+    html_doc = f"""{head}
+<body class="page-detail" data-slug="{esc(repo['slug'])}" data-theme-key="{repo['theme']}" style="--ad:{tmeta['colorDark']};--al:{tmeta['colorLight']};--rd:{tmeta['rgbDark']};--rl:{tmeta['rgbLight']}">
+  <a class="skip-link" href="#analiz">{esc(t['open_cta'])}</a>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="read-progress" aria-hidden="true"><span id="readProgress"></span></div>
+  {make_header(lang)}
+  <main>
+    <header class="detail-hero">
+      <canvas class="aurora detail-aurora" id="detailAurora" aria-hidden="true"></canvas>
+      <div class="detail-orbit" aria-hidden="true">
+        <span class="orbit-ring r1"></span><span class="orbit-ring r2"></span><span class="orbit-ring r3"></span><span class="orbit-star"></span>
+      </div>
+      <span class="detail-watermark" aria-hidden="true">{index_str}</span>
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="{home_href}#katalog">{back_label}</a>
+          <span class="crumb-sep" aria-hidden="true">/</span>
+          <span class="crumb-theme"><i class="crumb-dot" aria-hidden="true"></i><span>{esc(theme_label)}</span></span>
+          <span class="crumb-sep" aria-hidden="true">/</span>
+          <span class="crumb-no">#{index_str}</span>
+        </nav>
+        <div class="detail-grid">
+          <div class="detail-head">
+            <h1 class="detail-title{' is-long' if len(name) > 16 else ''}">{esc(name)}</h1>
+            <p class="detail-sub">{esc(subtitle)}</p>
+            <div class="detail-meta">
+              <a class="meta-link" href="{esc(repo['url'])}" target="_blank" rel="noopener"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6a8.4 8.4 0 0 0-2.65 16.37c.42.08.58-.18.58-.4v-1.55c-2.34.5-2.83-1-2.83-1-.38-.97-.93-1.23-.93-1.23-.76-.52.06-.51.06-.51.84.06 1.28.87 1.28.87.75 1.28 1.96.91 2.44.7.08-.54.29-.91.53-1.12-1.87-.21-3.83-.93-3.83-4.15 0-.92.33-1.67.87-2.25-.09-.22-.38-1.08.08-2.24 0 0 .7-.22 2.3.87a8 8 0 0 1 4.19 0c1.6-1.08 2.3-.87 2.3-.87.46 1.15.17 2.01.08 2.24.54.58.87 1.33.87 2.25 0 3.23-1.97 3.94-3.84 4.14.3.26.57.77.57 1.56v2.3c0 .22.15.49.59.4A8.4 8.4 0 0 0 10 1.6Z" fill="currentColor"/></svg><span>{gh_label}</span></a>
+              <span class="meta-item">{esc(repo.get('language') or '—')}</span>
+              <span class="meta-item">{esc(repo.get('license') or '—')}</span>
+              <span class="meta-item stars-item"><span class="star-glyph" aria-hidden="true">★</span>{stars}</span>
+              <button class="meta-copy" type="button" data-copy-link><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M7.2 10.8a3.2 3.2 0 0 0 4.5 0l2.4-2.4a3.2 3.2 0 0 0-4.5-4.5l-1 1M10.8 7.2a3.2 3.2 0 0 0-4.5 0L3.9 9.6a3.2 3.2 0 0 0 4.5 4.5l1-1" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg><span>{copy_label}</span></button>
+            </div>
+          </div>
+          <aside class="verdict-card" aria-label="{compass_label}">
+            <div class="verdict-head">
+              <span class="verdict-label"><span class="verdict-compass" aria-hidden="true">✦</span><span>{compass_label}</span></span>
+              <span class="verdict-code">{compass_code}</span>
+            </div>
+            <div class="verdict-row verdict-use">
+              <span class="verdict-badge"><span class="vb-mark" aria-hidden="true">✓</span><span>{esc(t['verdict_yes'])}</span></span>
+              <p>{esc(verdict_use)}</p>
+            </div>
+            <div class="verdict-row verdict-skip">
+              <span class="verdict-badge"><span class="vb-mark" aria-hidden="true">×</span><span>{esc(t['verdict_no'])}</span></span>
+              <p>{esc(verdict_skip)}</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </header>
+
+    <div class="detail-body-wrap">
+      <div class="wrap detail-body">
+        <aside class="toc" aria-label="{toc_label}">
+          <p class="toc-title">{toc_label}</p>
+          <nav class="toc-links">{toc}</nav>
+          <div class="toc-source"><span>{src_label}</span><code>{esc(repo['file'])}</code></div>
+        </aside>
+        <article class="article" id="analiz">
+          {''.join(sec_html)}
+          <footer class="article-end reveal">
+            <p class="article-end-note">{end_note}</p>
+            <div class="article-end-actions">
+              <a class="btn-brass" href="{esc(repo['url'])}" target="_blank" rel="noopener">{gh_label}</a>
+              <a class="btn-outline" href="{home_href}#katalog">{back_btn}</a>
+            </div>
+          </footer>
+        </article>
+      </div>
+    </div>
+
+    <section class="related" aria-labelledby="relatedTitle">
+      <div class="wrap">
+        <div class="section-meta reveal">
+          <span class="section-folio">{rel_kicker}</span>
+          <span class="section-rule" aria-hidden="true"></span>
+        </div>
+        <div class="related-head reveal">
+          <h2 id="relatedTitle">{esc(rel_heading)}</h2>
+        </div>
+        <div class="related-grid">{related_html}</div>
+      </div>
+    </section>
+  </main>
+  {make_footer(lang)}
+  {make_palette(lang)}
+  <script src="/assets/{data_file}?v={asset_ver('data')}"></script>
+  <script src="/assets/app.js?v={asset_ver('app')}"></script>
+</body>
+</html>"""
+    return html_doc
+
+
+def build_404() -> str:
+    head = shell_head("Sayfa bulunamadı — Star Signal", "Aradığın sayfa bulunamadı.", lang="tr", page="notfound")
+    return f"""{head}
+<body class="page-404">
+  <div class="grain" aria-hidden="true"></div>
+  {make_header("tr")}
+  <main class="notfound">
+    <div class="wrap notfound-inner">
+      <span class="notfound-star" aria-hidden="true">✦</span>
+      <p class="section-folio">404</p>
+      <h1>Bu sayfa bulunamadı.</h1>
+      <p>Belki bağlantı değişti, belki de hiç var olmadı. Kataloğa dönüp başka bir depoya bakabilirsin.</p>
+      <a class="btn-brass" href="/#katalog">Kataloğa dön</a>
+    </div>
+  </main>
+  {make_footer("tr")}
+  {make_palette("tr")}
+  <script src="/assets/data.js?v={asset_ver('data')}"></script>
+  <script src="/assets/app.js?v={asset_ver('app')}"></script>
+</body>
+</html>"""
+
+
+def hex_to_rgb(hex_color: str) -> str:
+    h = hex_color.lstrip("#")
+    return ",".join(str(int(h[i:i + 2], 16)) for i in (0, 2, 4))
+
+
+def build() -> None:
+    catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
+    en_catalog_path = ROOT / "catalog_en.json"
+    en_map = json.loads(en_catalog_path.read_text(encoding="utf-8")) if en_catalog_path.exists() else {}
+    en_repos_dir = ROOT / "repos_en"
+    raw_themes = catalog["themes"]
+
+    themes: dict[str, dict] = {}
+    for key, meta in raw_themes.items():
+        cd = THEME_COLORS.get(key, "#9aa9be")
+        cl = THEME_COLORS_LIGHT.get(key, "#526070")
+        themes[key] = {
+            "key": key,
+            "label": meta["label"],
+            "labelEn": THEME_LABELS_EN.get(key, meta["label"]),
+            "description": meta.get("description", ""),
+            "colorDark": cd, "rgbDark": hex_to_rgb(cd),
+            "colorLight": cl, "rgbLight": hex_to_rgb(cl),
+        }
+    for key, meta in EXTRA_THEMES.items():
+        cd = THEME_COLORS.get(key, "#9aa9be")
+        cl = THEME_COLORS_LIGHT.get(key, "#526070")
+        themes[key] = {
+            "key": key,
+            "label": meta["label"],
+            "labelEn": THEME_LABELS_EN.get(key, meta["label"]),
+            "description": meta["description"],
+            "colorDark": cd, "rgbDark": hex_to_rgb(cd),
+            "colorLight": cl, "rgbLight": hex_to_rgb(cl),
+        }
+
+    ordered = list(catalog["repos"])
+    for i, r in enumerate(ordered):
+        if r["theme"] not in themes:
+            r["theme"] = "diger"
+        r["idx"] = i + 1
+        r["subtitle"] = strip_name_prefix(r["name"], r["title"])
+        en_meta = en_map.get(r["slug"], {})
+        r["subtitle_en"] = en_meta.get("subtitle") or r["subtitle"]
+        r["verdict_use_en"] = en_meta.get("verdict_use") or r.get("verdict_use") or ""
+        r["verdict_skip_en"] = en_meta.get("verdict_skip") or r.get("verdict_skip") or ""
+
+    counts = {k: 0 for k in themes}
+    for r in ordered:
+        counts[r["theme"]] += 1
+    theme_order = sorted(themes.keys(), key=lambda k: (-counts[k], themes[k]["label"]))
+    theme_payload = []
+    for k in theme_order:
+        meta = dict(themes[k])
+        meta["count"] = counts[k]
+        theme_payload.append(meta)
+
+    client_repos_tr = []
+    client_repos_en = []
+    for r in ordered:
+        meta = themes[r["theme"]]
+        base = {
+            "slug": r["slug"],
+            "name": r["name"],
+            "url": r["url"],
+            "language": r.get("language") or "",
+            "license": r.get("license") or "",
+            "stars": r.get("stars") or 0,
+            "theme": r["theme"],
+            "themeLabel": meta["label"],
+            "themeLabelEn": meta["labelEn"],
+            "colorDark": meta["colorDark"],
+            "rgbDark": meta["rgbDark"],
+            "colorLight": meta["colorLight"],
+            "rgbLight": meta["rgbLight"],
+            "idx": str(r["idx"]).zfill(3),
+            "file": r["file"],
+        }
+        client_repos_tr.append({
+            **base,
+            "title": r["title"],
+            "subtitle": r["subtitle"],
+            "summary": r.get("summary") or "",
+            "verdict_use": r.get("verdict_use") or "",
+            "verdict_skip": r.get("verdict_skip") or "",
+        })
+        client_repos_en.append({
+            **base,
+            "title": f"{r['name']} — {r['subtitle_en']}",
+            "subtitle": r["subtitle_en"],
+            "summary": "",
+            "verdict_use": r["verdict_use_en"],
+            "verdict_skip": r["verdict_skip_en"],
+        })
+
+    total_stars = sum(c["stars"] for c in client_repos_tr)
+    data_js = "window.__ARCHIVE__ = " + json.dumps({
+        "themes": theme_payload,
+        "themeOrder": theme_order,
+        "repos": client_repos_tr,
+        "totalStars": total_stars,
+    }, ensure_ascii=False, separators=(",", ":")) + ";\n"
+    data_en_js = "window.__ARCHIVE__ = " + json.dumps({
+        "themes": theme_payload,
+        "themeOrder": theme_order,
+        "repos": client_repos_en,
+        "totalStars": total_stars,
+    }, ensure_ascii=False, separators=(",", ":")) + ";\n"
+
+    if DIST.exists():
+        shutil.rmtree(DIST)
+    DIST.mkdir(parents=True)
+    assets = DIST / "assets"
+    assets.mkdir()
+    shutil.copytree(WEB / "fonts", assets / "fonts")
+    for fname in ("style.css", "fonts.css", "app.js"):
+        shutil.copy2(WEB / fname, assets / fname)
+    (assets / "data.js").write_text(data_js, encoding="utf-8")
+    (assets / "data-en.js").write_text(data_en_js, encoding="utf-8")
+    favicon = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#171512"/><circle cx="16" cy="16" r="4.4" fill="#e8b668"/><ellipse cx="16" cy="16" rx="12.5" ry="5.4" fill="none" stroke="#e8b668" stroke-width="1.15" transform="rotate(-24 16 16)"/><circle cx="27" cy="9.6" r="1.6" fill="#f4efe6"/></svg>"""
+    (assets / "favicon.svg").write_text(favicon, encoding="utf-8")
+
+    # Turkish home (default) + English home (/en/)
+    (DIST / "index.html").write_text(build_index(catalog, ordered, themes, theme_order, lang="tr"), encoding="utf-8")
+    en_dir = DIST / "en"
+    en_dir.mkdir(parents=True, exist_ok=True)
+    (en_dir / "index.html").write_text(build_index(catalog, ordered, themes, theme_order, lang="en"), encoding="utf-8")
+
+    for r in ordered:
+        md_tr = (ROOT / r["file"]).read_text(encoding="utf-8")
+        sections_tr = parse_sections(md_tr)
+
+        md_en_path = en_repos_dir / f"{r['slug']}.md"
+        md_en = md_en_path.read_text(encoding="utf-8") if md_en_path.exists() else md_tr
+        sections_en = parse_sections(md_en)
+
+        siblings = [x for x in ordered if x["theme"] == r["theme"] and x["slug"] != r["slug"]]
+        siblings.sort(key=lambda x: -(x.get("stars") or 0))
+        rel = siblings[:3]
+        if len(rel) < 3:
+            others = [x for x in ordered if x["slug"] != r["slug"] and x not in rel]
+            others.sort(key=lambda x: -(x.get("stars") or 0))
+            rel += others[: 3 - len(rel)]
+        related = []
+        for x in rel:
+            xm = themes[x["theme"]]
+            related.append({
+                "slug": x["slug"], "name": x["name"],
+                "subtitle": x["subtitle"], "subtitle_en": x["subtitle_en"],
+                "idx": str(x["idx"]).zfill(3),
+                "theme_label": xm["label"], "theme_label_en": xm["labelEn"],
+                "colorDark": xm["colorDark"], "rgbDark": xm["rgbDark"],
+                "colorLight": xm["colorLight"], "rgbLight": xm["rgbLight"],
+            })
+
+        dest_tr = DIST / "repos" / r["slug"] / "index.html"
+        dest_tr.parent.mkdir(parents=True, exist_ok=True)
+        dest_tr.write_text(build_detail(r, r["idx"], sections_tr, related, themes, lang="tr"), encoding="utf-8")
+
+        dest_en = DIST / "en" / "repos" / r["slug"] / "index.html"
+        dest_en.parent.mkdir(parents=True, exist_ok=True)
+        dest_en.write_text(build_detail(r, r["idx"], sections_en, related, themes, lang="en"), encoding="utf-8")
+
+    (DIST / "404.html").write_text(build_404(), encoding="utf-8")
+
+    # Open Graph card SVG
+    og_svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f4efe6"/>
+  <rect x="44" y="44" width="1112" height="542" rx="20" fill="#fbf8f2" stroke="#171512" stroke-opacity=".14" stroke-width="2"/>
+  <g transform="translate(106 108)" fill="#a66217" stroke="#a66217">
+    <circle cx="24" cy="24" r="6.5" stroke="none"/>
+    <ellipse cx="24" cy="24" rx="20" ry="8.5" fill="none" stroke-width="2" transform="rotate(-24 24 24)"/>
+    <circle cx="41" cy="14" r="2.6" stroke="none"/>
+  </g>
+  <text x="172" y="142" font-family="Georgia, serif" font-size="36" font-weight="600" fill="#171512">Star<tspan fill="#a66217">·</tspan>Signal</text>
+  <text x="106" y="295" font-family="Georgia, serif" font-size="84" fill="#171512">Read before you star.</text>
+  <text x="106" y="370" font-family="system-ui, -apple-system, sans-serif" font-size="30" fill="#665f54">{len(ordered)} open-source repositories reviewed one by one · TR &amp; EN</text>
+  <rect x="106" y="438" width="142" height="48" rx="8" fill="#1d6b45"/>
+  <text x="177" y="470" text-anchor="middle" font-family="ui-monospace, monospace" font-size="22" font-weight="600" fill="#fbf8f2">✓ SHIP</text>
+  <rect x="266" y="438" width="142" height="48" rx="8" fill="#b0323f"/>
+  <text x="337" y="470" text-anchor="middle" font-family="ui-monospace, monospace" font-size="22" font-weight="600" fill="#fbf8f2">× SKIP</text>
+  <text x="1094" y="534" text-anchor="end" font-family="ui-monospace, monospace" font-size="20" fill="#8a8275">KULLAN / KULLANMA · {len(theme_order)} TEMA</text>
+</svg>"""
+    (assets / "og-card.svg").write_text(og_svg, encoding="utf-8")
+
+    # robots.txt + sitemap.xml (TR + EN)
+    (DIST / "robots.txt").write_text(
+        f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n",
+        encoding="utf-8",
+    )
+    today = date.today().isoformat()
+    url_entries = []
+
+    def add_pair(tr_p: str, en_p: str, prio: str) -> None:
+        for loc in (tr_p, en_p):
+            url_entries.append(
+                f'  <url><loc>{SITE_URL}{loc}</loc><lastmod>{today}</lastmod><priority>{prio}</priority>'
+                f'<xhtml:link rel="alternate" hreflang="tr" href="{SITE_URL}{tr_p}"/>'
+                f'<xhtml:link rel="alternate" hreflang="en" href="{SITE_URL}{en_p}"/></url>'
+            )
+
+    add_pair("/", "/en/", "1.0")
+    for r in ordered:
+        add_pair(f"/repos/{r['slug']}/", f"/en/repos/{r['slug']}/", "0.8")
+
+    sitemap_xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+        'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+        + "\n".join(url_entries)
+        + "\n</urlset>\n"
+    )
+    (DIST / "sitemap.xml").write_text(sitemap_xml, encoding="utf-8")
+    print(f"dist/ hazir: TR + EN ({len(ordered)}x2 detay sayfasi), {len(theme_order)} tema, {len(en_map)} EN ceviri, sitemap ({len(url_entries)} URL)")
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--base-url", help="Canonical / sitemap base URL (default: SITE_URL env)")
+    args = ap.parse_args()
+    if args.base_url:
+        SITE_URL = args.base_url.rstrip("/")
+    build()

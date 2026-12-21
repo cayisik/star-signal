@@ -1,0 +1,782 @@
+{
+  "aegis": {
+    "subtitle": "method pack that gives coding agents architectural awareness and evidence-based \"done\" discipline",
+    "verdict_use": "For long/risky changes, in a multi-host team, or when you want to tie \"done\" claims to evidence—provided you can pin the version and verify with doctor.",
+    "verdict_skip": "If you expect security/compliance guarantees, mandatory pre-tool enforcement, or zero token overhead—or if you need fresh host-level evidence on DSH's latest rc track."
+  },
+  "Agent-Reach": {
+    "subtitle": "CLI that equips agents with search and reading tools across internet platforms",
+    "verdict_use": "If you want to try reading research data from multiple platforms through a single local tool and independently verify every result.",
+    "verdict_skip": "If you expect uninterrupted/guaranteed access, complete retrieval of all comments, zero cost, or scraping independent of platform rules."
+  },
+  "agent-skills": {
+    "subtitle": "software lifecycle skills for AI coding agents",
+    "verdict_use": "If you want to standardize testing, security, review, and shipping steps in agent-assisted development—pilot it, tailor it to your team, and pin to a release.",
+    "verdict_skip": "If you want a lightweight, minimal-intervention workflow or plan to replace real tests and reviews with agent instructions."
+  },
+  "agentmemory": {
+    "subtitle": "local memory server providing persistent cross-session memory for AI coding agents",
+    "verdict_use": "If you use multiple coding agents and cross-session context loss slows down your daily workflow; if you want local-first, auditable, zero-cost memory; and if you care about inspecting what is remembered via viewer/audit.",
+    "verdict_skip": "If you do not want extra daemon/port infrastructure; if CLAUDE.md is enough for a single agent + single repo; if you look for maturity signals like API stability and low issue counts; or if running natively on Windows without WSL2/Docker is a requirement."
+  },
+  "ai-iso-skill": {
+    "subtitle": "A lightweight skill that makes Claude draw \"pressable\" isometric figures in a single HTML file",
+    "verdict_use": "If you want an interactive, clean technical illustration shareable as a single HTML file; and you use Claude Code and want setup done in 2 commands.",
+    "verdict_skip": "If you're looking for colorful/atmospheric visuals, game assets, or long-term active maintenance; or if you expect official support and guarantees outside Claude — anatomy or isometric-objects is a better fit."
+  },
+  "ai-job-search": {
+    "subtitle": "An AI job application framework running on Claude Code that manages the entire job search workflow",
+    "verdict_use": "If you are in a serious, structured job search, have a Claude Code subscription, and want every application tailored to the job posting; also great for anyone looking to learn agent-based workflow architecture.",
+    "verdict_skip": "If you're only applying occasionally, don't want to deal with LaTeX/terminal setup, or don't want to pay for a Claude Code subscription."
+  },
+  "anatomy": {
+    "subtitle": "An agent skill that draws an idea as a \"working machine\" (isometric, interactive, print-ready)",
+    "verdict_use": "If you use Claude Code (or Antigravity/OpenCode/Codex/MiniMax Code), regularly explain systems, and want \"one striking figure\"; if print/PDF or a consistent visual language matters; if you can accept the time and token cost; and if you'll keep the figure in your own repo.",
+    "verdict_skip": "If you need fast, cheap output; if you expect charts/data visualizations or drawings of people/maps; if you use a weak/local model; if you plan to ship 3D to production today; or if you want maintenance guarantees and regular releases (no commits in 18 days, 56 PRs backed up)."
+  },
+  "andrej-karpathy-skills": {
+    "subtitle": "A single `CLAUDE.md` file derived from Karpathy's observations on LLM coding",
+    "verdict_use": "For drawing inspiration and adapting well-diagnosed principles when writing your own agent behavior file; as long as you handle the license situation so it doesn't block commercial use.",
+    "verdict_skip": "If you expect a ready-made, maintained solution with a clear license; if you believe a single file will fix code quality; or if you treat a text unupdated for 6 months as an authority on current model behavior."
+  },
+  "app-store-connect-cli-skills": {
+    "subtitle": "An Agent Skills pack for delegating App Store Connect tasks to agents via the `asc` CLI",
+    "verdict_use": "If you are on an iOS/macOS team using the `asc` CLI and want repeatable agent workflows for TestFlight, metadata, signing, and releases; review operations with dry-run first.",
+    "verdict_skip": "If you do not want to grant Apple account credentials to an agent, expect live changes without command/plan review, or only want to generate simple ASO copy."
+  },
+  "aurelio-finance": {
+    "subtitle": "Local-first personal finance app focused on net worth and portfolios (with optional AI advisor)",
+    "verdict_use": "Technical users who want their data stored locally, focus on net worth + ETFs/portfolios, are curious about an AI advisor, and are open to early adoption and giving feedback; ideal for demos and personal experimentation.",
+    "verdict_skip": "Those looking to entrust permanent financial records to a single tool (very young, no releases), those who require everything including AI to stay local (AI sends records to the cloud), those whose main need is budgeting (Firefly III/Actual Budget), or anyone unwilling to deal with manual setup."
+  },
+  "avenoxbeyin": {
+    "subtitle": "A \"second brain\" that turns an Obsidian vault into cited persistent memory for Claude Code / Codex",
+    "verdict_use": "If you use Obsidian, rely on Claude Code/Codex daily, require notes to remain local Markdown files, work in Turkish, and value \"remembering with citations\" over semantic search quality.",
+    "verdict_skip": "If semantic/multilingual search is mandatory, you want a one-command set-and-forget tool, you cannot manage macOS permissions/hook approvals, your organization requires `SECURITY.md`/`CODE_OF_CONDUCT.md`, or you do not want frequent release changes."
+  },
+  "awesome-opus5-5-videos": {
+    "subtitle": "A prompt archive of viral videos generated with Claude Opus 5.5",
+    "verdict_use": "If you are looking for quick inspiration, ready-made prompts, learning code-based animation, and a raw dataset for your own agent.",
+    "verdict_skip": "If you need a production-verified, clearly licensed, long-term, independent archive; a solo-maintained list tied to a commercial funnel does not meet that bar."
+  },
+  "betterwispr": {
+    "subtitle": "Free, open-source, fully local (offline) voice dictation app for macOS",
+    "verdict_use": "You want free, privacy-focused dictation + meeting notes on a Mac (Apple Silicon) and don't mind following a weekly-updated project with occasional rough edges.",
+    "verdict_skip": "You require Windows/Linux or mobile support, enterprise support/SLA, or a \"set-and-forget\" level of stability — in that case, look at Handy, VoiceInk, or superwhisper."
+  },
+  "CCBaga": {
+    "subtitle": "Desktop toolkit for managing Claude identities, browser fingerprints, and region settings (high ToS risk)",
+    "verdict_use": "You are only managing local identities/environments for your own account, have read the ToS and accept the risk, and use macOS Apple Silicon or Windows x64/Linux x86_64.",
+    "verdict_skip": "You intend to bypass regional restrictions, run multi-account setups, or evade payments; need enterprise compliance; are on Intel Mac/Linux ARM64; cannot risk data loss; or cannot accept an unsigned Windows package."
+  },
+  "chat-demo": {
+    "subtitle": "Serverless static chat UI built to talk directly to the DeepSeek API",
+    "verdict_use": "You want a reference before building a DeepSeek API chat UI, want to study the wire protocol and product details, or need a quick static demo for an internal team. Since it's MIT, you're free to fork and adapt it—just plan to move the API key behind a proxy from day one.",
+    "verdict_skip": "You need a customer-facing or production product (key sits on the client, no tests, single-maintainer), a provider-agnostic client, multi-user enterprise auth/permissions, or an SLA, security audit, or accessibility statement."
+  },
+  "cindy": {
+    "subtitle": "Client unifying Claude Code, Codex, and models into a single local AI agent",
+    "verdict_use": "You want to unify different agent backends and models in a single desktop/mobile workspace and are comfortable with its cloud and telemetry defaults.",
+    "verdict_skip": "Full self-hosting, zero telemetry/external services, or a mature, low-churn enterprise platform is a hard requirement."
+  },
+  "cinecode": {
+    "subtitle": "skill kit that lets a coding agent \"shoot a film,\" generating every frame in code",
+    "verdict_use": "Claude Code is your daily driver; you create code-generated graphics/animation-heavy content (explainers, ads, music videos, title sequences); you want approval gates and measurable quality checks in the workflow; Turkish content and Turkish voiceover matter.",
+    "verdict_skip": "Photorealistic faces and imagery are required; you need a pipeline that works out of the box on Windows; you cannot take on a production dependency without maintenance guarantees (merged PRs, release tags, bug triage); you plan to render long films on a machine without a GPU; your agent token budget is tight."
+  },
+  "cinetic": {
+    "subtitle": "give your coding agent a brief, get back a film + editable code",
+    "verdict_use": "Claude Code/Codex is your daily driver; you make code-generated, editable launch/explainer films; you want pacing, audio, and attribution discipline out of the box; you prefer editing code over regenerating the whole film when a word or palette changes.",
+    "verdict_skip": "You plan to use the v2 Remotion kit unlicensed in a 4+ person company; photorealistic faces/imagery are required; your token budget is tight (~3x cost in blind tests); you cannot accept single-maintainer risk for a production dependency; you don't have time to review attribution for every audio asset."
+  },
+  "claude-code-aso-skill": {
+    "subtitle": "Claude toolkit for mobile app ASO research and metadata drafting",
+    "verdict_use": "You want to generate ASO drafts and task checklists within the Claude ecosystem; verify outputs against live store data.",
+    "verdict_skip": "You expect exact search volume/ranking telemetry or market intelligence on par with paid professional ASO platforms."
+  },
+  "claude-drawing-skill": {
+    "subtitle": "Claude Code skill where Claude writes numpy + Pillow code to generate illustrations in 83 styles without an image-generation model",
+    "verdict_use": "You want code-generated, style-locked, reproducible illustrations (covers, spot art, draw-on GIFs), want to run offline on CPU, and want the same seed to produce the exact same image.",
+    "verdict_skip": "You need photorealistic or fully freeform compositions; you don't want to tie a production pipeline to a solo-developer repo with no tests or releases (upgrade the Pillow floor first)."
+  },
+  "claude-mem": {
+    "subtitle": "memory system that records agent sessions, compresses them with AI, and injects relevant context into subsequent sessions",
+    "verdict_use": "If you want cross-session continuity on long-running projects, can define your own privacy boundaries, and accept the extra token cost.",
+    "verdict_skip": "If you work with sensitive data and cannot audit the data flow; if you expect auto-summaries to replace a decision log; if you cannot quickly isolate the agent when the memory layer breaks."
+  },
+  "claude-seo": {
+    "subtitle": "technical SEO, GEO/AEO, and site audits inside Claude Code with 26 sub-skills and 19 agents",
+    "verdict_use": "If you use Claude Code and want a repeatable SEO audit checklist, and have time to verify findings with primary tools.",
+    "verdict_skip": "If you expect ranking guarantees or automated fixes; if you treat GEO/AEO as a proven channel; if you plan to make bulk site changes from audit output without verification."
+  },
+  "claude-show-your-work": {
+    "subtitle": "plugin for viewing and commenting on an agent's visual outputs (images, video, QA recordings) without leaving the Claude Code terminal",
+    "verdict_use": "If you run Claude Code in a terminal supporting the kitty protocol (Ghostty, kitty, WezTerm, Warp) and want to inspect UI/QA work without leaving the terminal (especially in frontend + Playwright workflows)",
+    "verdict_skip": "If you are on iTerm2 or macOS Terminal (won't work); if you need pinned versions in production-critical environments; if you are strict about telemetry/auto-updates; if you use an agent other than Claude Code"
+  },
+  "claude-skills-edited": {
+    "subtitle": "shortened, credited one-off snapshot of 59 open Claude Code skills",
+    "verdict_use": "If you want a quick \"which skill do I need?\" scan, a shorter version of bloated skill descriptions, an example of attribution/licensing structure, or inspiration from 6 subagent specs; as a one-off reading/porting reference.",
+    "verdict_skip": "If you need a versioned, up-to-date skill source for production; if you plan to install all 59 at once; if you are distributing commercially where full MIT copyright notices must be preserved; if you plan to run scripted skills like impeccable without reading them."
+  },
+  "ClaudeAnimationBase": {
+    "subtitle": "Starter kit for generating hand-painted 2D cartoons with Claude",
+    "verdict_use": "You want to prototype short, stylized, hand-painted 2D cartoons using a capable agent like Claude Code, and want a solid starting point to learn or fork the pipeline.",
+    "verdict_skip": "You need production-scale, deadline-driven, audio/lip-synced, or 3D work; if you'll be rendering long videos on a machine without a GPU; or if you need a reliably maintained dependency."
+  },
+  "cleanyourtv": {
+    "subtitle": "Open-source toolkit that strips ads and telemetry from Android TV / Google TV over Wi-Fi and switches to an Apple TV-style home screen",
+    "verdict_use": "You own an Android/Google TV, are annoyed by ads and telemetry, are disciplined about toggling ADB on and off, and are willing to accept a potential factory reset—especially if your TV model is already ready in examples/.",
+    "verdict_skip": "The device is your only or critical TV and you don't want to risk warranty/data loss; you don't have a computer or an AI subscription (look at TidyTV); you have a Samsung/LG/Roku/Vizio/Fire TV; you expect in-app ads to disappear; or you only want the \"Apple TV look\" (Projectivy is enough)."
+  },
+  "cmux": {
+    "subtitle": "Ghostty-based macOS terminal for AI coding agents",
+    "verdict_use": "You run multiple AI coding agents in separate panes on macOS and want notifications and CLI automation.",
+    "verdict_skip": "You need Windows/Linux support, a minimal terminal experience, or the freedom to self-host BSL-covered server components in production without restrictions."
+  },
+  "content-skills": {
+    "subtitle": "Free seven-part agent skill pack for writing hooks, scripts, and ideas for TikTok, Reels, and Shorts",
+    "verdict_use": "You produce short-form video and don't have a ready-made \"generate hook/script\" workflow; you want to learn English-language content or US platform mechanics; or you want a free, file-based, forkable starting point.",
+    "verdict_skip": "You plan to use it directly for a Turkish/local account (translation + cultural adaptation are mandatory); you treat its algorithm notes as current ground truth; you don't want embedded product marketing in your outputs; or you need guaranteed metrics and maintenance."
+  },
+  "crisperwhisper-turkce-kelime-zamani": {
+    "subtitle": "Word-level timestamped, verbatim Turkish STT on a 4 GB GPU",
+    "verdict_use": "You generate Turkish word-level subtitles/karaoke, have an NVIDIA card around 4 GB, want local/offline execution, and need verbatim output—provided you have verified that the license is suitable for commercial use.",
+    "verdict_skip": "You plan to embed it in a paid product and ship without obtaining a Nyra Health license; you want verified accuracy on real/noisy recordings; you expect native Windows support; or you are looking for active maintenance and community support."
+  },
+  "daily_stock_analysis": {
+    "subtitle": "Multi-market LLM stock analysis system that pushes daily decision dashboards to chat and email channels",
+    "verdict_use": "You follow Chinese/Asian markets and want an automated, multi-channel summary every morning, and you value serverless setup (Actions) and LLM provider flexibility.",
+    "verdict_skip": "You don't want to deal with Chinese documentation and Chinese data sources; you plan to make investment decisions without verifying LLM output; or you expect automated order execution (this repo only analyzes and pushes alerts)."
+  },
+  "day-trader-skill": {
+    "subtitle": "11-part day-trading toolkit for Claude (scanner, entry timer, risk gate, \"time machine\")",
+    "verdict_use": "You use Claude Code and want to learn day-trading discipline (scan → entry → exit → sizing → risk), practice paper trading, or bring the \"pre-trade probability check\" idea into your own tools.",
+    "verdict_skip": "You expect an automated money-making bot, signal service, non-US/crypto coverage, a guaranteed edge, or active maintenance and updates. It is a single-commit release with unanswered bug reports."
+  },
+  "DeepInfer": {
+    "subtitle": "Open-source core of DeepSeek's production high-performance inference framework built specifically for V4.1-Flash",
+    "verdict_use": "You have an SM100/GB200 or Ascend 950 cluster, plan to serve V4.1-Flash, and have a team to write the KV cache/router/LB, or you are looking for a reference for performance research.",
+    "verdict_skip": "You have H100/A100/RTX GPUs (use vLLM/SGLang); want to try it on a single GPU; expect an out-of-the-box OpenAI API; fall under US federal scope; need release and maintenance guarantees; or want to run V3.x/R1."
+  },
+  "DigUp": {
+    "subtitle": "Fully on-device multimodal semantic search for your files by content (Mac / Windows / Linux)",
+    "verdict_use": "You have an Apple Silicon Mac and want content-based search across photo/PDF/audio/video archives; keeping files off the cloud is critical; you have a multilingual archive; you're comfortable with open-source beta software; you also want code search in the same tool.",
+    "verdict_skip": "You're on an Intel Mac; you work heavily with non-English queries on Windows (#186); you need to index a large archive on a CPU-only machine; you require an encrypted index; enterprise compliance or signed packages are mandatory; you expect a stable release and regular maintenance (no commits in 10 days, single maintainer)."
+  },
+  "DS-Bot": {
+    "subtitle": "Persistent bot teams on DeepSeek Harness: main bot, inter-bot messaging, and group chats",
+    "verdict_use": "You use DSH and want a persistent bot team or group chats; easy Windows installation matters; you want to distribute Office generation and MCP capabilities across bots; you're willing to give feedback knowing it's a 0.2 preview.",
+    "verdict_skip": "You're looking for a stable release and long-term maintenance guarantees; you update DSH frequently (pinned compatibility may break); you can't control API costs; signed packages and audited sandboxing are required for security or enterprise compliance; you don't want single-maintainer risk; you don't want to deal with legacy glibc/FUSE issues on Linux."
+  },
+  "dsh-vision-toolkit": {
+    "subtitle": "Plugin that adds vision tools and skills to text-only DSH models",
+    "verdict_use": "You need visual Q&A, OCR, UI restoration, or GUI coordinates with a text-only DSH model; your DSH version is on the supported list and you've chosen your vision provider intentionally.",
+    "verdict_skip": "You don't want confidential screenshots sent to the default free service; you're running DSH 0.2.1-rc.5 or an unlisted rc; you expect zero setup and zero cost."
+  },
+  "dsh-agent-conductor": {
+    "subtitle": "One-way task handoff from a DSH session to 11 external agent CLIs (not orchestration)",
+    "verdict_use": "You have multiple CLI subscriptions and want second opinions or one-off task handoffs.",
+    "verdict_skip": "You expect multi-agent orchestration or a task board, or don't want unapproved tool execution; you plan to use it daily on Windows."
+  },
+  "dsh-agent-sticky-note": {
+    "subtitle": "Plugin that displays an agent's \"awaiting your decision\" notes as a sticky note in the DSH Web GUI",
+    "verdict_use": "Your agent's background jobs or headless workers await your decisions, you connect to the GUI remotely (Tailscale) and want to see \"what's waiting?\" in a single tab, and a small, auditable, read-only plugin is enough.",
+    "verdict_skip": "You expect to edit/check off notes from the GUI, markdown rendering, an English interface, multi-user access control, or long-term maintenance guarantees, or you don't want to verify compatibility yourself across DSH upgrades."
+  },
+  "dsh-agents-notch": {
+    "subtitle": "Screen notch for Windows showing which DeepSeek Harness sessions are waiting on you",
+    "verdict_use": "You run multiple DSH sessions concurrently on Windows 10/11 x64 and want to see which session is waiting on you without switching windows.",
+    "verdict_skip": "You use macOS or Linux (no support); unsigned binaries are prohibited in your corporate environment; you don't want a plugin tied to internal DSH APIs without version guarantees; or you only work in a single session."
+  },
+  "dsh-anthropic-fonts": {
+    "subtitle": "CSS plugin that switches the DSH web interface to Anthropic's proprietary fonts",
+    "verdict_use": "On a personal machine, if you believe you have the right to use Anthropic's fonts and only want the typography changed.",
+    "verdict_skip": "In a corporate, commercial, or distributed environment; the font license is unclear and the permission notice is merely an author statement."
+  },
+  "dsh-auto-memory": {
+    "subtitle": "An ambitious, alpha-maturity memory system that recalls proactively on its own",
+    "verdict_use": "You're willing to test in a backed-up profile, context continuity across long-running single-machine projects is critical, and you want local, free semantic retrieval.",
+    "verdict_skip": "In production or confidential workloads; if you have zero tolerance for data loss; if you don't want a 350 MB repo and a 12-tab panel; or if you want a stable release and low issue count."
+  },
+  "dsh-auto-review": {
+    "subtitle": "Plugin that decides DSH approval requests with a second model",
+    "verdict_use": "If you want to speed up routine commands in long, unattended runs while keeping a fail-closed safety net; if decisions need to be auditable from the session log; if you are aiming for zero API cost with a local model.",
+    "verdict_skip": "If you expect it to \"automatically review PRs\"; in confidential repos where letting codebase context leave is unacceptable (redaction is not guaranteed); to take humans completely out of the loop for irreversible operations."
+  },
+  "dsh-better-sidebar": {
+    "subtitle": "Plugin that turns DSH's right sidebar into a full workbench for files, git, terminals, and side chats",
+    "verdict_use": "If you spend most of your day in DSH and want files + git + terminal + side chat in one panel; if you can pin your host version; if you want to add tabs to your own plugin.",
+    "verdict_skip": "If you plan to install with @latest on the DSH 0.2.1 line; if you would run it without filesystem boundaries on a multi-user or sensitive machine; if you only check a file once a month and don't want this much surface area."
+  },
+  "dsh-composer-expand": {
+    "subtitle": "One-button toggle that expands the composer to a 70vh writing view",
+    "verdict_use": "If you frequently write long prompts and prefer Enter not to submit.",
+    "verdict_skip": "If you ask short questions, don't want to change your Enter muscle memory, or are looking for a tested plugin."
+  },
+  "dsh-context": {
+    "subtitle": "Plugin for visualizing and managing the context window of DSH sessions",
+    "verdict_use": "For diagnosing context and cost in long or multi-agent DSH sessions, auditing tool schemas, and enforcing a team-wide system prompt standard—provided you are on DSH 0.2.x and can pin versions.",
+    "verdict_skip": "If you are on DSH 0.1.7 or an unsupported version; in shared/remote sessions where session logs shouldn't be displayed on screen; if a simple live fill indicator is all you need."
+  },
+  "dsh-desk-pet": {
+    "subtitle": "a macOS-only, zero-dependency Python desktop pet that displays agent status",
+    "verdict_use": "You use DSH daily on macOS, want to keep an eye on agent status at a glance, and don't mind a 183 MB clone.",
+    "verdict_skip": "You work on Linux/Windows, run in a headless/CI environment, or plan to install it on a production profile before the startup-crashing bug is fixed."
+  },
+  "dsh-file-mentions": {
+    "subtitle": "plugin that turns bare file paths in DSH responses into clickable links; not `@` mentions",
+    "verdict_use": "You frequently open file paths from agent responses on macOS and want to click bare paths not covered by official links.",
+    "verdict_skip": "You only want `@` completion (that's already built-in); or you frequently work with large text files and don't trust DOM-based plugins."
+  },
+  "dsh-guizang-design": {
+    "subtitle": "plugin bundling 歸藏's design and content creation skills for DeepSeek Harness",
+    "verdict_use": "You produce Chinese (or Chinese-aesthetic) content, want a consistent, non-\"AI-slop\" visual language across PPT/card/web outputs, and the AGPL constraint is acceptable.",
+    "verdict_skip": "You want to avoid AGPL risk in a commercial/distributed product; unauthenticated local HTTP endpoints are unacceptable for your setup; you don't want the Node/Playwright/Chrome installation overhead; or you don't want to be tied to Chinese rules for Turkish/English content."
+  },
+  "dsh-hud": {
+    "subtitle": "git status, MCP servers, skills, model, and token/context usage in a single panel",
+    "verdict_use": "You work in a multi-repo workspace on macOS and want to see git status alongside token/context usage at a glance.",
+    "verdict_skip": "You require that your API key is never used for any external call; or you plan to use it daily on Windows."
+  },
+  "dsh-im": {
+    "subtitle": "Plugin that bridges DSH sessions across 13 chat channels, enabling agent control from your phone",
+    "verdict_use": "You want to use the agent from your phone with a small number of trusted users on your own machine; you want a single multi-channel setup; and your DSH is on the 0.2.1-rc.2 line.",
+    "verdict_skip": "You plan to add the bot to a public group or run it on a multi-user server; you have upgraded to DSH 0.2.2-rc.1 (compatibility not declared); or you require license review (UNLICENSED QQ connector, unofficial WhatsApp bridge)."
+  },
+  "dsh-lark-link": {
+    "subtitle": "Bidirectional bridge bringing the DSH agent to Feishu/Lark with message-loss recovery",
+    "verdict_use": "You are on a team using Feishu and want mobile agent access with a dedicated bot and restricted permissions.",
+    "verdict_skip": "You deploy with default full access + open group + empty allowlist; you are connecting a sensitive workspace; or you do not want session logs exported."
+  },
+  "dsh-media-desk": {
+    "subtitle": "Content studio inside DeepSeek Harness spanning idea to script, cover, and storyboard",
+    "verdict_use": "You regularly produce content on Chinese platforms (小红书/Douyin/Bilibili) and want to keep the idea–script–cover–storyboard pipeline in one place with local data storage.",
+    "verdict_skip": "You need a stable, versioned API; you want automated publishing or team workflows; paid third-party data transfer is a dealbreaker; or you expect ready-made templates for a non-Chinese content pipeline."
+  },
+  "dsh-memento": {
+    "subtitle": "Approval-gated, budgeted, and auditable local SQLite memory for DSH",
+    "verdict_use": "You want local, auditable, bounded memory; you require human approval for writes; or you want to bring your CLAUDE.md/AGENTS.md workflow into DSH.",
+    "verdict_skip": "You expect semantic or vector search; you want immediate in-session recall; you run a multi-process setup sharing the same $DSH_HOME; or you want zero maintenance overhead."
+  },
+  "dsh-memory": {
+    "subtitle": "DSH memory infrastructure that turns agent conversations into an auditable plain-markdown memory graph",
+    "verdict_use": "Local, auditable, plain-text memory; multi-host agent setup; layered permissions and \"write-with-evidence\" discipline.",
+    "verdict_skip": "Zero-config, automatic cross-session recall, or encrypted sensitive memory; bleeding-edge DSH rc; or if an 8 MB package and Chinese docs are a problem."
+  },
+  "dsh-meow-cachebilling": {
+    "subtitle": "billing plugin that displays cache and token costs for every API call across three tiers",
+    "verdict_use": "If you want visibility into cache costs to decide when to close the window and are willing to keep the price table up to date.",
+    "verdict_skip": "Anywhere billing/accounting accuracy is required; every figure here is a local estimate."
+  },
+  "dsh-mermaid": {
+    "subtitle": "plugin that renders Mermaid code blocks in DSH web chat into SVG diagrams",
+    "verdict_use": "If your DSH version predates the code-block toolbar or you are willing to apply PR #3.",
+    "verdict_skip": "If you expect it to work out of the box after installation on current DSH."
+  },
+  "dsh-milestone": {
+    "subtitle": "timeline that marks every prompt like a Git graph in long DSH chats",
+    "verdict_use": "If you regularly run 50+ turn sessions and want per-turn TTFT/token metrics.",
+    "verdict_skip": "In a profile where stability on the DSH 0.2.x/0.3 line is mandatory; there is no verification evidence for those versions."
+  },
+  "dsh-openpencil": {
+    "subtitle": "Plugin for previewing, inspecting, and editing real `.op` design files directly in DSH chat",
+    "verdict_use": "If you repeatedly generate UI/product designs inside DSH, need the output to be an editable file, have a strong model and a Node 24.11+ environment, and accept pre-release risk.",
+    "verdict_skip": "If you want a stable API and guaranteed behavior; work with weak/fast models; need rendering on Windows (the fix has not been merged yet); or only plan to generate a few decks/cards—it is overkill for that."
+  },
+  "dsh-output-styles": {
+    "subtitle": "A prompt layer for switching response styles per session in DSH",
+    "verdict_use": "If you want to switch response tone within the same session; are migrating Claude Code style files; or are looking for a lightweight, single-purpose, readable plugin.",
+    "verdict_skip": "If you expect the style to carry over to subagents; if keeping the prompt verbatim is critical (4000-character truncation); or if you want broad community validation and long-term user proof."
+  },
+  "dsh-plugin-choice-refresh": {
+    "subtitle": "A niche UI plugin that adds \"refresh options / more options\" buttons to the `ask_user_question` card",
+    "verdict_use": "If you work frequently with multiple-choice questions and want to try the convenience of \"re-ask from another angle in one click.\"",
+    "verdict_skip": "If you need deterministic results, don't want system messages written into session history, or are looking for an actively maintained plugin."
+  },
+  "dsh-prompt-optimizer": {
+    "subtitle": "a DSH plugin that puts an \"✨ optimize\" button on the send bar, diagnoses drafts across five dimensions, and streams the rewrite via SSE",
+    "verdict_use": "If you are a daily DSH user who wants to quickly tighten messy prompts and see where details are missing, without complex setup.",
+    "verdict_skip": "If you plan to optimize every message in cost- or latency-sensitive batch workflows; are forced to install from a directory on Windows; want it to touch code blocks; or cannot pin your DSH version."
+  },
+  "dsh-skill-picker": {
+    "subtitle": "Plugin that adds a ⚡ panel to the DSH input box to search installed skills",
+    "verdict_use": "If you install many skills, struggle to remember their names, and want shared pinning across mobile and desktop.",
+    "verdict_skip": "If you upgrade DSH very frequently; if you use a custom skill directory; if you want to run with minimal dependencies."
+  },
+  "dsh-skin": {
+    "subtitle": "Plugin adding 7 preset palettes, wallpaper support, and a 奶龙 desktop mascot to the DSH web UI",
+    "verdict_use": "If you run dsh web on a fixed port, don't mind applying PR #20, and like the preset palettes.",
+    "verdict_skip": "If you expect persistent wallpaper/skin in the desktop app; a known, unfixed limitation."
+  },
+  "dsh-spotlight": {
+    "subtitle": "⌘K command palette for DSH Web: slash commands, sessions, visible actions, and plugin settings in one list",
+    "verdict_use": "If you work keyboard-first, open many sessions, and are willing to pin your DSH version and accept minor breakages.",
+    "verdict_skip": "If you're looking for \"install and forget\" stability on the current DSH 0.2.x line; if visible keyboard selection highlighting is essential for you."
+  },
+  "dsh-status-rotator": {
+    "subtitle": "Cosmetic plugin that customizes DSH's status line with 1533 phrases, themes, and animations",
+    "verdict_use": "If you want visual variety and humor in personal DSH Web and don't mind the animation overhead.",
+    "verdict_skip": "If you work on a low-power machine or remote desktop; if you upgrade DSH frequently; if you expect functional info from the status line."
+  },
+  "dsh-theme-plugin": {
+    "subtitle": "Theme studio for the DSH web UI with 5 built-in palettes and 70+ derived tokens",
+    "verdict_use": "You want to quickly try a palette like Nord/Solarized or lock in a brand color via cordis.patch.yml.",
+    "verdict_skip": "You are looking for a long-lived, actively maintained theme infrastructure; there are 0 tests, 0 releases, and three months of inactivity."
+  },
+  "dsh-tui": {
+    "subtitle": "Full-featured TUI for running DSH sessions in the terminal",
+    "verdict_use": "You have an SSH/terminal-heavy workflow, run long sessions, switch between DSH + Claude + Codex and can pin versions, or want to run on Windows without installing Node.",
+    "verdict_skip": "You plan to move to the DSH 0.3.x line (peer pins still stop at 0.2.x); don't want to deal with terminal compatibility; would open an untrusted repo with default danger-full-access permissions; or rely on the LiangShen preset long term."
+  },
+  "dsh-web": {
+    "subtitle": "Plugin suite turning the DSH Web GUI into a full workstation with a task board, cron automation, agent teams, and CDP browser view",
+    "verdict_use": "You want to turn DSH into an always-on workstation (scheduled cards, subtask trees, Issue→PR, phone/SSH access) and are willing to accept the initial setup friction.",
+    "verdict_skip": "You are considering installing the full suite for a single small feature; don't want to deal with the default-open relay and broad permission surface; or are put off by the repo size and Chinese-first docs."
+  },
+  "dsh-workflow": {
+    "subtitle": "Orchestration layer turning DSH's one-off multi-agent calls into persistent, manageable workflows",
+    "verdict_use": "You can pin DSH to an older rc line to make recurring multi-agent workflows auditable, and are prepared to read the code and take over maintenance.",
+    "verdict_skip": "You are running current DSH 0.2.x in production; expect issue responses or releases; or plan to run untrusted trusted-local workflows."
+  },
+  "earshot": {
+    "subtitle": "CPU-only audio analysis and sound synthesis toolkit that gives coding agents \"ears\"",
+    "verdict_use": "You have an agent-assisted audio/SFX workflow; local, CPU-only execution is required; you want to automate measurable checks like sync, loudness, and matching; or you want to build a code-based sound bank with forge.",
+    "verdict_skip": "You expect the agent to make creative sound design decisions; speech/music analysis or content above 14 kHz is critical; you need an actively maintained project (no commits in 14 days); or you want a GUI audio editor."
+  },
+  "ECC": {
+    "subtitle": "A package combining skills, instincts, memory, and security layers under the claim of an \"agent harness operating system\"",
+    "verdict_use": "You want to standardize your agent workflow end-to-end and have time to cherry-pick individual modules and audit the security rules.",
+    "verdict_skip": "You plan to install the entire package as an \"all-in-one\" solution; you want measured proof of benefit; or you would run a package that deeply hooks into your harness without reading it first."
+  },
+  "editonny": {
+    "subtitle": "Local, conversation-driven video editing skill for Claude Code and Codex",
+    "verdict_use": "You prefer local processing, use Claude Code/Codex, and can handle setup and output verification yourself.",
+    "verdict_skip": "You need a zero-setup, mature professional editing system, dedicated timeline tools, or verified enterprise support."
+  },
+  "explainroo": {
+    "subtitle": "Coding agent workflow for generating narrated explainer videos and product demos using local tools",
+    "verdict_use": "You want to produce narrated, graphics-heavy explainer videos or product demos with a coding agent and try a local, reproducible pipeline.",
+    "verdict_skip": "You are looking for a mature UI-based video editor, photorealistic generation, or flawless zero-oversight automation."
+  },
+  "finder-menu": {
+    "subtitle": "Swift extension that adds missing actions like \"New File, Open Terminal Here\" to the macOS Finder context menu",
+    "verdict_use": "You have a daily developer workflow on Mac and frequently open terminals/editors or create files in Finder; you prefer a readable, network-free, small tool; you use Homebrew",
+    "verdict_skip": "Cloud folders like iCloud/Dropbox are your primary workspace (doesn't work); a notarized App Store app is required; you want to add your own custom scripts to the menu; you can't accept the single-developer/6-day-old project risk"
+  },
+  "freqtrade": {
+    "subtitle": "Mature open-source bot for backtesting, optimization, and live trading on crypto exchanges",
+    "verdict_use": "You want to develop a crypto strategy, validate it with backtesting/dry-run, and then go live with small capital; you know Python and GPL-3.0 is not an issue for you.",
+    "verdict_skip": "You want non-crypto assets, a closed-source commercial product, a \"set and profit\" expectation, or a zero-code bot; you mistake backtest results for a guarantee of live performance."
+  },
+  "ftop": {
+    "subtitle": "Single floating \"glass panel\" system monitor for Apple Silicon Macs",
+    "verdict_use": "You have an Apple Silicon Mac and want an on-desktop \"who's eating what\" view during local model runs/builds; lightweight footprint and aesthetics matter; you want a menu bar + panel combo; you are an early adopter",
+    "verdict_skip": "You are on an Intel Mac or below macOS 15; you need history charts or a disk panel (omitted by design); you don't want to grant setuid helper permissions via sudo (process list stays limited); you don't want closed development (no external PRs) and single-developer risk; Mac App Store installation is required"
+  },
+  "git-ai": {
+    "subtitle": "Server-centric Git for hundreds of coding agents: CAS landing, changeset log, and agent identities",
+    "verdict_use": "You run dozens or hundreds of agents on the same branch; you want server-centric landing and conflict resolution; you need agent identity/policy management; you can clear the license with legal; you accept early-stage risk.",
+    "verdict_skip": "You plan commercial use before the license ambiguity is resolved; drop-in compatibility with existing Git hosting/CI is required; you need multi-node/S3 production proof; you can't absorb operational/setup complexity; you're waiting for a stable 1.0 API."
+  },
+  "Glint": {
+    "subtitle": "Native macOS app that displays AI quota status and background agent activity in the notch",
+    "verdict_use": "Worth trying if you want a Turkish UI, local privacy, and an agent approval light in the notch; the Claude/Codex/Antigravity/Grok quartet is enough; and you're okay with the initial launch warning step.",
+    "verdict_skip": "Hold off if you expect a notarized stable release, multi-account tracking, 8+ provider support, or auto-updates; or if you can't rely on cache freshness for quota data."
+  },
+  "hairline": {
+    "subtitle": "33 pointer-reactive isometric line figures; a zero-dependency animation library for React and the DOM",
+    "verdict_use": "If you're looking for a lightweight, accessible, animated visual for landing pages/docs; using React/Next or vanilla DOM; the fine-line isometric aesthetic fits your brand; and zero dependencies matter.",
+    "verdict_skip": "If you expect data/diagram storytelling; require long-term active maintenance (no commits in 3 weeks, single contributor); need the visual to render on SSR's first paint; or need non-5:4 aspect ratios or completely custom illustrations."
+  },
+  "hallmark": {
+    "subtitle": "Design skill that \"refuses to look like AI\": 50 themes, in-browser linting, and layered quality gates",
+    "verdict_use": "If you're generating landing/marketing pages with an agent and want to automate the \"don't look like AI\" threshold; or if you want to enforce contrast and accessibility gates.",
+    "verdict_skip": "If you expect completely bespoke art direction; don't want to carry a 233 MB repo; or need versioned/pinned installs and a long-term maintenance contract."
+  },
+  "harness2": {
+    "subtitle": "Google Research framework that recursively optimizes an agent harness while keeping model weights frozen",
+    "verdict_use": "If you want to improve an agent harness at a research/experimental level; have Linux + Vertex AI + benchmark budget; plan to measure on JobBench/LAB/WorkBuddy; or are considering tuning your own OpenCode/Codex-based workflow.",
+    "verdict_skip": "If you expect release and maintenance guarantees (v0.1.0, 21 commits, 113 open PRs); aren't on Linux; can't absorb API costs and judge quotas; are blocked by the WorkBuddy license/regional restriction; expect quick setup and a stable demo; or need official Google support."
+  },
+  "harp": {
+    "subtitle": "macOS terminal for monitoring Claude Code and Codex sessions in a single sidebar",
+    "verdict_use": "Users who want to manage multiple Claude Code/Codex sessions in a single view on macOS and accept the risks of an early-stage unofficial fork.",
+    "verdict_skip": "If official Warp support, Linux/Windows compatibility, proven stability, or deployment without a permission/compliance review is required."
+  },
+  "hatchzip": {
+    "subtitle": "archive extractor that reuses the disk space occupied by the archive while unpacking",
+    "verdict_use": "If you don't have enough free space to match the archive size and accept the archive being consumed during extraction to save space; use an up-to-date release and keep a backup.",
+    "verdict_skip": "If the archive is your only copy, data loss is unacceptable, or code-signed installers are required; make a copy first or choose a traditional extractor."
+  },
+  "herdr": {
+    "subtitle": "terminal workspace where coding agents live",
+    "verdict_use": "If you run 2+ coding agents in parallel in the terminal, spend your day wondering \"which agent is stuck,\" run agents on remote machines over SSH, and can handle rapid pre-1.0 churn.",
+    "verdict_skip": "If you require a stable, unchanging, community-governed infrastructure; you're under corporate endpoint protection on Windows; or you already manage your agents inside a GUI/IDE."
+  },
+  "humanizer": {
+    "subtitle": "agent writing skill that cleans up formulaic AI phrasing",
+    "verdict_use": "If you want to make an AI draft clearer and less formulaic for human readers; review the output manually for Turkish text.",
+    "verdict_skip": "If you want to bypass AI detectors, automatically \"fix\" human writing, or guarantee claim preservation without source verification."
+  },
+  "hyperframes": {
+    "subtitle": "An open-source, agent-first video rendering framework that turns HTML/CSS pages into deterministic MP4 videos",
+    "verdict_use": "With teams that know HTML/CSS; for automated or scaled video generation with agents; for deterministic motion graphics in CI; when you want to version brand videos as code",
+    "verdict_skip": "For non-coding end users; for end-to-end productions requiring avatars, dubbing, and publishing; for teams invested in React wanting a mature ecosystem; for one-off heavy cinematic 3D projects"
+  },
+  "hyperframes-vs-motionmaxxing": {
+    "subtitle": "A comparison of two agent workflows that generate video from HTML",
+    "verdict_use": "When choosing between the two approaches.",
+    "verdict_skip": "When looking for the current status of a single repo."
+  },
+  "i-have-adhd": {
+    "subtitle": "An output skill that breaks coding agents' habit of burying answers in walls of text",
+    "verdict_use": "If you get lost hunting for the answer in agent output, lose track of progress in multi-step tasks, want to align multiple harnesses on the same output rule, or use Pi (native package, pi --adhd).",
+    "verdict_skip": "If long technical analyses/plans/reports are your primary output, if you require always-on mode in Node-less or desktop Claude Code, if you want zero setup and zero maintenance (an AGENTS.md block is enough), or if you have a strict expectation like \"never show more than five items\" (#96)."
+  },
+  "impeccable": {
+    "subtitle": "A design vocabulary for agents: catches AI slop before shipping with `polish`, `bolder`, `critique`, and `audit` commands",
+    "verdict_use": "If you use multiple agents/tools and want to tie design quality to repeatable commands; if versioned installation and broad agent support matter to you.",
+    "verdict_skip": "If you don't want to delegate design decisions to tool heuristics; if you don't want to carry a 903 MB repo; if you expect \"AI slop\" detection to be measurably or independently verified."
+  },
+  "instagram-agent-skill": {
+    "subtitle": "13 Claude skills that write your Instagram account: 26-formula Reels hook scoring, timed beat sheet, caption linter, swipe research, and humanizer",
+    "verdict_use": "You have Claude Code (paid plan), run a solo account producing Reels/captions, and want to kill weak hooks before filming along with beat/caption linting and swipe research. Worthwhile if you fill out voice.md and review every output yourself before posting.",
+    "verdict_skip": "You expect an auto-posting/comment/DM bot, \"guaranteed viral hooks,\" picking winners by score, active maintenance/releases, or ready-made Turkish formulas. 13.5k stars of hype; the main branch has been dormant for 3 months, and fixes in PRs (paths, disclosure, number parsing) haven't been merged yet."
+  },
+  "jcode": {
+    "subtitle": "A resource-efficiency-focused terminal AI coding agent harness written in Rust",
+    "verdict_use": "You're a terminal-first developer looking to run many parallel agents on the same machine; you run agents in resource-constrained environments (CI, low RAM, servers); you want to manage multiple providers/subscriptions and local models in one interface; or you want an open-source, auditable harness",
+    "verdict_skip": "Enterprise support and maturity are mandatory; you only run a single session (the performance edge isn't noticeable); you can't accept Claude OAuth ban risk; you need IDE integration and HTTP MCP; or you have low tolerance for frequent breaking changes (v0.x)"
+  },
+  "jev-doc-search": {
+    "subtitle": "An open-source sample project that locates the page answering a question in long PDFs without using a vector database",
+    "verdict_use": "You want page-level, traceable search over a single long PDF; you don't want to set up vector infrastructure; you want to learn/prototype the tree-search approach with concrete code; and paying for the two APIs isn't an issue",
+    "verdict_skip": "You need multi-document (corpus) search, fully local/offline privacy, a production SLA, or enterprise support; you expect a maintained pip library; or you need guaranteed ongoing maintenance"
+  },
+  "Kronos": {
+    "subtitle": "An open-source foundation model for financial candlestick (K-line) data: tokenizes OHLCV to generate price trajectories",
+    "verdict_use": "You want to research a financial K-line foundation model, learn the tokenizer + autoregressive architecture, experiment with fine-tuning on your own data, or build a quick prototype with a small model (24.7M)—and you'll use the output with strict validation and backtesting discipline.",
+    "verdict_skip": "You expect ready-made buy/sell signals, guaranteed forecasts, or production capital management; you want active maintenance/updates and issue support; or you have no intention of testing the normalization/mean-reversion claim in #422 against your own data."
+  },
+  "last30days-skill": {
+    "subtitle": "AI agent skill that researches the \"last 30 days\" using social media signals",
+    "verdict_use": "You already use an agent host like Claude Code/Codex/Cursor; for quick pre-meeting person/company research, trend discovery, content research, and weekly monitoring; when you want fresher answers than Google to \"what's being talked about in the last 30 days?\"",
+    "verdict_skip": "You don't want to manage API keys/cookies or can't accept scraping ToS risks in an enterprise environment; you cannot audit instruction-carrying output (synthesis contract) inside an agent chain; standalone without primary-source verification for legal/financial/medical decisions; niche topics not discussed on social media."
+  },
+  "laya": {
+    "subtitle": "open-source decision engine that outputs typed decisions (choice, score, yes/no) in a single pass without generating text",
+    "verdict_use": "You have labeled data and at least one T4-class GPU, and you want high-volume, narrow, structured decisions (triage, routing, scoring, spam/phishing) on your own infrastructure with zero token fees plus probability and uncertainty outputs—and can spare a few engineering days for fine-tuning and calibration.",
+    "verdict_skip": "You're looking for a zero-setup, general-purpose classifier; you need a wide label space with 20+ options, standalone use as a security gate, low-latency CPU-only inference, multi-step reasoning, or text generation; or you don't want a fast-changing dependency without version pinning."
+  },
+  "lintapple": {
+    "subtitle": "UI linter that audits AI-generated interfaces against design rules",
+    "verdict_use": "You build frontends with AI/agents and want a measurable UI quality gate; your design system rules can be expressed in JSON; you have Playwright/CI infrastructure; and you're an early adopter (v0.1.x tolerance)",
+    "verdict_skip": "You need a stable, mature tool; you're looking for subjective design quality (this is a rules linter); you don't have time to add data-ui-* attributes to markup; you don't want to set up Playwright in CI; you won't customize the policy for your own system"
+  },
+  "lucian-uxui-prompt": {
+    "subtitle": "gallery offering 400 interactive UI elements as code or AI prompts",
+    "verdict_use": "Exploring design ideas, testing interactive examples, and adapting starter code into an existing project.",
+    "verdict_skip": "You're looking for a tested, framework-specific, version-guaranteed production component library or a ready-made enterprise design system."
+  },
+  "manimgx": {
+    "subtitle": "An agent-first fast animation engine running Manim's Python API on a Rust+GPU backend",
+    "verdict_use": "If you're generating fast explainer videos with agents; don't want to install LaTeX/FFmpeg; have an existing ManimCE codebase and want speed; need to render animations in the browser or CI; or are building mixed 2D+3D math visualizations",
+    "verdict_skip": "If you have a ManimCE project that depends on plugins or custom LaTeX packages; can't use Python 3.13+; require exact behavioral parity (v0.1.x); plan closed-source distribution without reviewing the GPL license; or expect independently verified benchmarks and a mature ecosystem"
+  },
+  "marketingskills": {
+    "subtitle": "an open-source library of 53 skills that teaches agents to work like a marketing specialist",
+    "verdict_use": "If you run marketing workflows with an agent and want a comprehensive, tested framework that can connect to real accounts; if you work with English content; and if you know how to install skill packs selectively.",
+    "verdict_skip": "If you plan to install all 53 skills at once and bloat your context; expect out-of-the-box compliance with Turkish and Turkish regulations; treat the author's own eval scores as guarantees; or want a neutral recommendation list completely independent of paid partners."
+  },
+  "MemT-1.0": {
+    "subtitle": "a foundation model family aiming to keep conversation history in fixed-size memory",
+    "verdict_use": "To research evolving in-model memory, run controlled benchmarks, or build prototypes in a GPU experiment environment; measure the paper's claims independently.",
+    "verdict_skip": "If you need a commercially permissive license, low hardware cost, verifiable/cited history access, or mature production guarantees."
+  },
+  "monid": {
+    "subtitle": "the open connector layer for the \"OpenRouter for agent tools\" platform",
+    "verdict_use": "To expose your own API in an agent-accessible catalog, study its billing/schema patterns, or test the engine locally.",
+    "verdict_skip": "If you don't want to install Deno, expect the full behavior of the hosted product from this repo, or will process customer personal data without privacy/contractual guarantees."
+  },
+  "motion2code": {
+    "subtitle": "agent skill that converts motion design videos into SVG/GSAP code with comparative verification",
+    "verdict_use": "If you want to convert short, flat-shape motion design into editable web code and verify the output against source frames.",
+    "verdict_skip": "If you expect photorealistic/3D clips, professional editing, or automatic pixel-perfect frame matching."
+  },
+  "motionmaxxing": {
+    "subtitle": "an agent skill that gets AI agents to produce \"motion-designer-crafted-looking\" videos",
+    "verdict_use": "If you use Claude Code (or an agent that reads SKILL.md) and want to quickly produce \"deliberate-looking\" promo films; if you want local, free, editable HTML output; or if you want to learn motion rules or borrow its QA gates.",
+    "verdict_skip": "If you need long-term maintenance/stability guarantees (9-day-old repo, single push); if you cannot take on the GSAP license exception in commercial production without legal approval; if integration into an After Effects / broadcast pipeline is required; or if you want live-action / AI video generation rather than code-rendered film."
+  },
+  "mutracer": {
+    "subtitle": "WebGPU-based physically based (realistic light simulation) path tracing engine in the browser",
+    "verdict_use": "If you want interactive or converged OpenPBR/MaterialX-quality path tracing from a Three.js scene in the browser, and you accept WebGPU as the baseline.",
+    "verdict_skip": "If you require a long-term stable API, multi-developer support, an open project accepting PRs, trouble-free WebGL execution, or real-time 60 fps."
+  },
+  "new-term-radar": {
+    "subtitle": "radar aimed at catching new AI terms before search tools do",
+    "verdict_use": "If you want an experimental radar that aggregates early signals for AI content/product discovery; monitor provider costs and accuracy yourself.",
+    "verdict_skip": "If you expect exact search volumes, guaranteed early warning, or a solution without external API cost or dependency."
+  },
+  "ollaya": {
+    "subtitle": "model server that exposes open decision models over a local API",
+    "verdict_use": "If you want to make fast, structured decisions for agents or applications using local/self-hosted open models, or try out a Jev-compatible endpoint.",
+    "verdict_skip": "If you are looking for a chat model that generates long free-form text responses, or if you plan to automate critical decisions without measuring accuracy on your own data."
+  },
+  "omarchy": {
+    "subtitle": "visually driven, agent-friendly Linux distribution based on Arch + Hyprland + Quickshell",
+    "verdict_use": "If you want an aesthetic, cohesive, out-of-the-box daily driver on Linux; if you are eager to learn Hyprland/Arch; if you want to repurpose an Intel Mac or try it alongside macOS on an M1–M3 Mac (accepting pre-release risk); or if you want agent-era tools in a single panel.",
+    "verdict_skip": "If you are on an M4 or newer Mac (no support); if you cannot risk your only machine or will not take backups; if you do not want to disable Secure Boot; if you need enterprise support/SLA and a long-term single-vendor guarantee; if you do not have time to learn tiling/Wayland; or if you do not want to grant agents broad autonomy."
+  },
+  "omux": {
+    "subtitle": "native terminal for managing fleets of Claude Code and Codex sessions on Mac",
+    "verdict_use": "If you are on macOS 14+ Apple Silicon running multiple Claude Code/Codex sessions in parallel, and worktree isolation, PR/diff review, single-window status tracking, and weekly usage reports save you real time. Stay on 0.12.7 or newer.",
+    "verdict_skip": "If you need to work on an Intel Mac or a Windows/Linux client (universal build was closed), if you need enterprise support/SLA or a long-term stability contract, if you are in a production environment where you cannot accept the risk of actions triggered by content an agent reads, or if you are comfortable with a single session."
+  },
+  "OpenBB": {
+    "subtitle": "\"connect once, consume everywhere\" data integration layer (Python, Excel, Workspace, MCP, REST)",
+    "verdict_use": "If you want to aggregate multi-source financial data into a single interface, share it across Python/Excel/Workspace/MCP, and layer your own data onto an open-source core.",
+    "verdict_skip": "If you plan to use it in a closed commercial product before license terms are clarified; if you do not want a 2.4 GB dependency stack; or if you require enterprise-grade PIT/adjusted data guarantees (which live in the paid tier)."
+  },
+  "openbot": {
+    "subtitle": "open-source, self-hosted \"AI coworker\" platform that gives every AI employee its own computer",
+    "verdict_use": "If you want self-hosted, auditable, policy-controlled AI employees inside your organization; have a platform engineer to operate Docker/K8s; already have agents speaking AG-UI; your security team wants answers to \"which rule blocked this, where did the data go\"; and you have tolerance for alpha software.",
+    "verdict_skip": "If you're looking for a standalone personal assistant; need a turnkey production solution today; don't want fork maintenance and alpha breaking changes; only need a browser automation library; or lack the infrastructure to run Docker/Postgres/Intelligence or have zero tolerance for vendor dependency."
+  },
+  "OpenDots": {
+    "subtitle": "Open-source skeleton for always-on AI coworkers with their own computers",
+    "verdict_use": "If you're prototyping a single-user, self-hosted agent workspace with approval gates and computer access; want to learn the AG-UI/CopilotKit architecture or borrow parts of its codebase; and the CopilotKit Intelligence licensing model works for you.",
+    "verdict_skip": "If you need a multi-user team product, free and fully independent self-hosting, file uploads/collaborative editing, or a production SLA; or if you just want a \"working demo\" without setting up infrastructure."
+  },
+  "openmuse": {
+    "subtitle": "self-hostable personal agent with its own browser, terminal, and files",
+    "verdict_use": "If you're a developer or team prototyping a self-hosted personal agent product, learning approval-gated browser/email/PDF automation architecture, or looking for an MIT-licensed starter skeleton.",
+    "verdict_skip": "If you're looking for a \"set and forget\" daily assistant for a non-technical user, require 100% offline/privacy operation, plan a multi-user deployment, or expect autonomous payments/bookings."
+  },
+  "opus-video-prompts": {
+    "subtitle": "copy-paste prompt and case archive for generating videos with code using Claude Opus 5.5",
+    "verdict_use": "If you have Claude Code + Opus 5.5, make code-generatable work such as motion graphics / explainers / lyric videos, and want a ready-made starter prompt along with a technical roadmap.",
+    "verdict_skip": "If you need realistic live-action footage, can't set up a coding environment, need a clear license for commercial use, or expect a regularly updated library hosting the videos directly."
+  },
+  "orca": {
+    "subtitle": "An open-source agent IDE for running and managing multiple coding agents in parallel",
+    "verdict_use": "If you want to manage multiple CLI agents in parallel, unify code review + bots + worktrees in one place with an MIT-licensed, cross-platform solution, or need remote/mobile control.",
+    "verdict_skip": "If you do routine work with a single agent, want a stable long-term UI/API, require all traffic to stay strictly on your own infrastructure, or want to run models locally."
+  },
+  "owly": {
+    "subtitle": "AirDrop for non-Apple devices: file transfer between Linux and iPhone over AWDL",
+    "verdict_use": "If you have a Linux desktop and an iPhone, your Wi-Fi card is on the supported list, you want fast AirDrop-style transfers without accounts, or you want bar integration via Omdrop/CLI.",
+    "verdict_skip": "If your Wi-Fi card isn't listed, uninterrupted Wi-Fi is mandatory (exclusive mode), you don't want a root service on a corporate/security-sensitive machine, you expect Android/Windows/macOS support, or you need a stable, guaranteed protocol implementation."
+  },
+  "OXR": {
+    "subtitle": "1.3B-parameter open-source document parsing model trained with an RSI loop (Markdown/JSON + layout coordinates)",
+    "verdict_use": "If you have Linux + NVIDIA (≥24 GB), want to convert table/formula-heavy documents into Markdown/JSON, want to swap in your own layout model, accept the license terms, and are in a research/evaluation phase.",
+    "verdict_skip": "If you exceed the commercial revenue/funding threshold without obtaining a separate license, need to run on AMD/Apple Silicon/CPU, require production support with an SLA, need independently verified benchmarks, or expect a versioned, stable API."
+  },
+  "pele": {
+    "subtitle": "Zero-dependency TypeScript library that converts Mermaid diagrams into fast, themeable SVG",
+    "verdict_use": "If you want to keep Mermaid syntax while getting smaller/faster SVGs and CSS theming, care about security and size limits for user-supplied diagrams, can test visual differences against your own diagram set, and accept pinning versions on a fast-moving 1.x project.",
+    "verdict_skip": "If you require pixel-identical output to Mermaid.js, depend on Mermaid plugins/directives, want long-term API guarantees and multiple maintainers, cannot set up visual regression testing, or require identical accessibility/interaction behavior to Mermaid."
+  },
+  "playwright-cli": {
+    "subtitle": "Playwright browser control CLI for coding agents",
+    "verdict_use": "If your coding agent needs to open a local/staging web app in a browser, test it, inspect it, and gather evidence.",
+    "verdict_skip": "If you expect a standalone permanent CI test suite, a strong security boundary, or fully deterministic browser automation."
+  },
+  "playwright-mcp": {
+    "subtitle": "Playwright browser automation over MCP",
+    "verdict_use": "If rich browser context, structured page exploration, and long-running MCP workflows matter.",
+    "verdict_skip": "If you expect minimal token usage, permanent CI testing, or a strong security sandbox; the CLI or Playwright Test directly may be a better fit."
+  },
+  "ponytail": {
+    "subtitle": "a single-file skill giving the agent the \"laziest senior developer in the room\" persona, teaching that the best code is the code you don't write",
+    "verdict_use": "If you work in a codebase where the agent constantly produces unnecessary abstractions/libraries; if you want to back cost and token savings with something measured; if you use Claude Code (for the status band).",
+    "verdict_skip": "If you are building a long-lived architecture known to grow (the ladder cuts out abstractions too); if you expect official support in DSH; if you plan to delegate code review solely to an agent persona."
+  },
+  "rea": {
+    "subtitle": "local MCP server + CLI connecting AI agents to reverse-engineering tools",
+    "verdict_use": "If you are inspecting Electron/JS apps or doing security analysis; if you want to wire Ghidra/Hopper into repeatable workflows with your agent; if you want evidence-backed, auditable answers to \"how does this feature work\"; if you only analyze software you own or are authorized to test",
+    "verdict_skip": "If you expect \"one-click app cracking\" and have no RE background; if your token budget is tight (the tool list eats context); if you need deep native analysis on Windows (P0/read-only); if you plan to analyze third-party software without authorization (legal risk); if you want a stable API (breaking changes are frequent)"
+  },
+  "reason-network": {
+    "subtitle": "Rust daemon connecting coding agent sessions over an end-to-end encrypted peer-to-peer network",
+    "verdict_use": "You want to view your team's coding agent sessions live, exchange messages between them, and are comfortable sharing session metadata.",
+    "verdict_skip": "You require zero metadata sharing, operation without external accounts or infrastructure, or an environment where unvetted agent messages are automatically trusted as safe."
+  },
+  "Reminal": {
+    "subtitle": "zero-port-forwarding remote access tool to manage any machine's terminal, windows, and desktop live from a browser",
+    "verdict_use": "Quick access to your own machine from a phone or another device, closed-lid macOS servers, multi-machine agent monitoring and control, temporary PIN-protected terminal/file sharing, and personal or internal enterprise use (unmodified).",
+    "verdict_skip": "Commercial software where you embed and distribute it (commercial license required), if you expect Wayland desktop streaming, in enterprise environments requiring an independent security audit, or when smooth full-desktop performance is critical (RustDesk/Sunshine are better suited for that)."
+  },
+  "RemoveMacAI": {
+    "subtitle": "native app + CLI that disables Apple Intelligence on macOS 27 and frees ~12 GB of space",
+    "verdict_use": "You run Apple Silicon + macOS 27, have limited disk space or don't want Apple Intelligence, value reversibility and keeping SIP enabled, or are a Mac admin looking to generate MDM profiles.",
+    "verdict_skip": "You are on macOS 26 or earlier (unsupported, PR pending) or an Intel Mac; an unnotarized app and curl | bash installation violate your corporate policy; or you regularly use some Apple Intelligence features (e.g., Writing Tools, Photos Clean Up) and don't want the hassle of re-downloading them."
+  },
+  "replica-skill": {
+    "subtitle": "11 Claude skills that analyze an app and rebuild its features from scratch",
+    "verdict_use": "You build fast MVPs/prototypes with Claude Code, want to learn an app's flows to build your own niche product, like the recon/parity/rebranding discipline, knowingly accept the legal risks, or want to study the skill architecture as an example.",
+    "verdict_skip": "You plan to make a 1:1 copy or \"sell it quickly\" (copyright/trademark/ToS risk), need enterprise compliance, expect plugin installation to work out of the box, want active maintenance and support (no updates for 33 days), expect production-grade backend/security, or want to scrape review sites."
+  },
+  "RSI-Anything": {
+    "subtitle": "Domain-agnostic agent framework that recursively self-improves through world model predictions",
+    "verdict_use": "You are researching RSI, world models, and prediction-guided agents; want to reproduce the paper; want to write a domain adapter to test the same loop in your own field; or are designing scientific optimization loops with expensive feedback (chemistry, laboratory workflows).",
+    "verdict_skip": "You want to embed it directly into a production system (1-week-old project, no external validation); plan to run full experiments (code repair training) without A800-class GPUs; are simply looking for a mature, battle-tested agent framework (such as LangGraph); or are an evaluator waiting for independent proof of the \"RSI claim\"."
+  },
+  "scrapling": {
+    "subtitle": "An all-in-one Python web scraping framework with self-healing selectors, scaling from single requests to full crawls",
+    "verdict_use": "You have regular scraping workloads, target JS-heavy sites, and are tired of maintaining selectors; want to give an agent scraping capabilities; and stay within a Python stack.",
+    "verdict_skip": "You will not use anti-bot bypasses due to site policies (Scrapy/Playwright are lighter in that case); only have small one-off tasks; or do not plan to pin versions and conduct legal reviews in production."
+  },
+  "scroll-craft": {
+    "subtitle": "A skill that teaches AI agents to design distinctive, scroll-driven web pages",
+    "verdict_use": "You want to produce visually ambitious, page-specific scroll experiences with an agent and are willing to invest time in the design and setup workflow.",
+    "verdict_skip": "You want to quickly build a simple, low-motion landing page or are looking for a proven cross-platform workflow."
+  },
+  "security-audit-skill": {
+    "subtitle": "a multi-stage security audit workflow for coding agents",
+    "verdict_use": "You want an agent-assisted, documented-scope, human-supervised code review, and can meet the sandboxing and cost requirements.",
+    "verdict_skip": "You are looking for standalone automated security sign-off, comprehensive dependency CVE scanning, or an audit that executes target code without a sandbox."
+  },
+  "sherlock": {
+    "subtitle": "an OSINT tool that searches for a username across 480+ sites",
+    "verdict_use": "For fast initial scans, auditing your own account footprint, training/demos, embedding into a Python pipeline, and projects requiring an MIT license—as long as you're willing to verify results manually.",
+    "verdict_skip": "If you need legal evidence or definitive results, email/phone lookups, deep scans across 5,000+ sites (Maigret), a continuously updated site list, or enterprise support/SLAs."
+  },
+  "simslim": {
+    "subtitle": "a macOS tool that disables unnecessary background services to run more iOS/tvOS/watchOS/visionOS simulators on one Mac",
+    "verdict_use": "If you run many simulators concurrently on a Mac (agents, parallel UI tests, CI) and your tests do not depend on the disabled services.",
+    "verdict_skip": "If you are testing full system behavior in the simulator such as push/StoreKit/iCloud/HealthKit, targeting Linux/Windows, or tightly managing iOS 27 memory budgets on a macOS 27 / Xcode 27 host (read issue #73 first)."
+  },
+  "skills": {
+    "subtitle": "small, adaptable agent skills for engineering and workflows",
+    "verdict_use": "If you want to bring requirement clarification and TDD habits into your agent workflow and tailor the skills to your team.",
+    "verdict_skip": "If you don't want an extensive interview on every task, expect zero configuration, or treat skill instructions as a guarantee of reliable results."
+  },
+  "juliobsz-skills": {
+    "subtitle": "an agent skill that builds award-caliber websites from a one-line brief",
+    "verdict_use": "If you want an \"award-quality\" portfolio, launch, or showcase site; use a strong agent like Claude Code/Codex paired with a vision-capable model; are okay with a long, token-heavy session; and want automated QA with screenshots and accessibility audits",
+    "verdict_skip": "If you want a quick snippet or minor edit; work with a weak or non-multimodal model; need an established tool with years of maintenance history; or don't have time to supply the site's content (photos, copy)"
+  },
+  "emilkowalski-skills": {
+    "subtitle": "19 skills that teach agents animation and UI taste as rules",
+    "verdict_use": "If you want to systematically raise animation and UI quality in a Web/React/Expo/Swift product, enforce \"taste\" rules on your agent, and standardize motion reviews—and since it's MIT, you can fork it to tune your own thresholds or copy a single SKILL.md into your project.",
+    "verdict_skip": "On out-of-scope platforms like Android/Flutter; if you don't want absolute values that conflict with strict brand/HIG rules; if you expect a versioned, tested dependency with an SLA; or if you expect a \"quality guarantee\" from loading all 19 skills at once in a tight context window."
+  },
+  "sphinx": {
+    "subtitle": "local hook that tests your understanding of code changes before git push",
+    "verdict_use": "If you want a pre-push learning/self-awareness step in agent-assisted development and are comfortable sending code to a model provider.",
+    "verdict_skip": "If you need strict security verification, zero cost, code never leaving the machine, or pushes that must never be blocked."
+  },
+  "t3code": {
+    "subtitle": "control panel to manage coding agents like Claude Code / Codex from a single UI on any device",
+    "verdict_use": "If you manage multiple coding agents (especially Claude Code + Codex) in one place, want remote/mobile approval flows, want to pair git worktree + PR loops with agents, and value MIT licensing and forkability.",
+    "verdict_skip": "If no agent is installed or you're happy with a single provider, if you expect a stable (1.x) tool with zero surprises, if telemetry enabled by default violates your org policy, or if you plan to fork and ship your own product (brand restrictions + 1.2 GB/monorepo overhead)."
+  },
+  "taskfold": {
+    "subtitle": "plugin that summarizes finished tasks and folds the context window in DSH sessions",
+    "verdict_use": "If you run long coding sessions, can get the agent to reliably open and close tasks, and care about token costs.",
+    "verdict_skip": "For short/one-off jobs; if you can't accept summary loss; or if you frequently switch DSH versions without being able to verify cache behavior."
+  },
+  "tendedero": {
+    "subtitle": "A small, free, open-source native macOS app that hangs every screenshot on a \"clothesline\" at the top of your screen",
+    "verdict_use": "You take lots of screenshots and don't want your desktop piling up; quickly dragging an image into a chat or file is part of your workflow; you want a free, local, privacy-friendly, and notarized tool.",
+    "verdict_skip": "You want to tag and archive images or do advanced editing like OCR, annotation, or scrolling capture; you're on a macOS version older than 14; your enterprise environment requires mature, long-maintained software; or you plan to publish a fork without changing the branding."
+  },
+  "thinkrail": {
+    "subtitle": "JetBrains' incubator-status agent-first IDE: the `pi` agent, living specs, and isolated workspaces",
+    "verdict_use": "You want to try an agent-first IDE experience early, stay within the JetBrains ecosystem, and explore the living specs approach; or you're experimenting on a side project.",
+    "verdict_skip": "You plan to put it at the center of critical production workflows; you require maturity, SLAs, and a low issue count; or you can't accept the risk of incubator projects being discontinued."
+  },
+  "tick-stock-panel": {
+    "subtitle": "A self-hosted, single-Docker workbench for A股 strategy development, backtesting, monitoring, and factor mining",
+    "verdict_use": "You want to build and backtest quantitative strategies for A股, screen factors, and monitor them via a single self-hosted service; and you can navigate Chinese documentation.",
+    "verdict_skip": "You expect non-Chinese markets, multi-asset portfolios, or enterprise support; you plan to run production on a daily-changing 0.x release; or you don't have time to manage data-source fragility."
+  },
+  "tolaria": {
+    "subtitle": "An AI-agent-ready desktop knowledge base app that versions Markdown files with Git",
+    "verdict_use": "You already work with Markdown + Git; you want to connect AI CLI agents to your notes; data ownership and offline use are critical to you; and you're looking for a fast, keyboard-first second brain on desktop.",
+    "verdict_skip": "Mobile access and real-time team collaboration are mandatory; Git feels unfamiliar and you don't want to learn it; you expect a massive plugin ecosystem and mature stability; or the AGPL license conflicts with your business model."
+  },
+  "trader-skill": {
+    "subtitle": "11 Claude skills for investor copycatting, screening, and pre-trade risk calculation using public data",
+    "verdict_use": "If you want to organize public US market data, track 13F/Congressional flows, and run pre-trade budget and risk checks, and are willing to start in paper mode while verifying outputs.",
+    "verdict_skip": "If you expect automated profits, real-time insider info, a complete portfolio view, non-US coverage, or personalized tax/investment advice, or need active bug support on a single-commit release."
+  },
+  "TradingAgents": {
+    "subtitle": "Open-source framework for building a \"virtual trading firm\" with LLM agents for stock analysis",
+    "verdict_use": "If you want to study multi-agent finance architectures, build research/prototypes, get a reasoned second opinion on a single stock, or use a point-in-time disciplined backtest skeleton.",
+    "verdict_skip": "Not suitable for live order execution, low-latency signal generation, running with zero LLM cost, or expecting an \"out-of-the-box money-making bot.\""
+  },
+  "tsrs": {
+    "subtitle": "Rust port of the TypeScript 7 compiler: lower memory, faster type checking",
+    "verdict_use": "If you want to cut CI time/RAM in a large TS monorepo, are ready to test compatibility with TypeScript 7 beta, need TS compilation in WASM, or plan to contribute to the oxc/Rust ecosystem.",
+    "verdict_skip": "If 100% production compatibility and a stable API are mandatory, diagnostic differences are unacceptable, you depend on older TypeScript versions, you cannot decide without independently verified benchmarks, or you auto-update without version pinning."
+  },
+  "tstack": {
+    "subtitle": "Agent skills Theo Browne uses daily: PR creation, multi-model review, and autonomous merge",
+    "verdict_use": "If you want PR automation with Claude Code/Codex, like the multi-model review concept, plan to use it in low-risk repos with protected branches and a human gate, and intend to adapt the skills as a starting point.",
+    "verdict_skip": "If you would leave autonomous merge unsupervised in production, require enterprise approval/audit trails, lack multi-provider keys, are looking for an actively maintained project (5 commits, no updates for 8 days), or require test/regression guarantees."
+  },
+  "vegaml": {
+    "subtitle": "Python library that produces pre-typed decisions using a frozen language model + a small physics engine",
+    "verdict_use": "If data privacy / on-prem execution is mandatory; if calibrated probabilities + abstain are needed (guardrails, triage); if fast local decisions on long documents are required; if GPU is constrained (0.8B, ~80 ms); if you are building a few-shot head with few labels",
+    "verdict_skip": "If maximum raw accuracy is the sole priority; if you expect long-term API stability / LTS in production (repo is ~1 week old, solo developer); if you are on a non-Python stack; if text generation or free-form extraction is required; if strict supply-chain audits disallow third-party weights"
+  },
+  "Vibe-Trading": {
+    "subtitle": "open-source trading workspace for natural-language research, backtesting, and (optionally) broker-connected autonomous trading",
+    "verdict_use": "If you want multi-market research + backtesting + paper trading in a single platform; if you want to measure your own trading behavior; if you want to give your agent trading tools via MCP; if you can accept the LLM cost and complexity.",
+    "verdict_skip": "If you are looking for a lightweight, single-file solution; if you see 0.1.x churn and a 20 MB codebase as maintenance overhead; if you do not consider it ready for live autonomous trading; if you would make decisions without verifying numbers in the output."
+  },
+  "VideoTurko": {
+    "subtitle": "memory patches and recipes to run the MiniMax H3 video model on a 4 GB GPU",
+    "verdict_use": "If you have a 4 GB NVIDIA card, want to try H3 locally on Windows, can comply with the license's territorial/publishing restrictions, and are okay with an experimental project.",
+    "verdict_skip": "If you have an 8+ GB card (upstream/ComfyUI is faster), expect a one-click stable setup, live in or plan to publish in the EU/UK/South Korea/US, or want it for production or GPU workloads on Linux (experimental)."
+  },
+  "voicestudio": {
+    "subtitle": "open-source ElevenLabs alternative running on your own machine: cloning, voice design, dubbing, dictation, and audiobooks",
+    "verdict_use": "If audio must never leave your machine, if you want cloning + dubbing + dictation + audiobooks in a single interface, if you have an Apple Silicon or NVIDIA machine, and if you want to experiment with engines to dial in your own quality/speed balance.",
+    "verdict_skip": "If you plan to embed it in a closed-source product or sell it as a network service (AGPL); if enterprise SLA and long-term maintenance guarantees are mandatory; if you expect PyTorch acceleration on Intel Mac or AMD/Intel GPUs; if you do not want to entrust a production pipeline to a 7-month-old project reliant on a single main developer."
+  },
+  "voxcpm2-turkce-ses-tasarimi": {
+    "subtitle": "Turkish TTS tool that designs voices from prompts and runs on a 4 GB GPU",
+    "verdict_use": "If you produce Turkish voiceovers, have a ~4 GB NVIDIA GPU, want to run locally/offline, and find the \"prompt-based voice design\" workflow useful.",
+    "verdict_skip": "If you need production SLAs and long-term support (10-day, solo-developer project); if you plan to run on Apple Silicon/AMD; if you haven't clarified the commercial license; or if you intend to use voice cloning without permission."
+  },
+  "WeKnora": {
+    "subtitle": "Tencent's tri-mode open-source LLM knowledge platform: turns documents into queryable RAG, an autonomous agent, and a self-updating Wiki",
+    "verdict_use": "Technical teams building a multi-department enterprise knowledge base; those in the WeChat/Feishu/WeCom ecosystem; teams wanting RAG + agent + auto-wiki under one roof; those wanting to expose a knowledge base to AI tools via MCP; teams with Docker/K8s and DevOps capacity",
+    "verdict_skip": "Personal/small teams wanting simple Q&A; limited server resources; English documentation is a hard requirement; Google Drive/SharePoint connectors are mandatory; need to ship an MVP in 1–2 days"
+  },
+  "wordcraft": {
+    "subtitle": "Open-source Microsoft Word alternative written in pure Rust (alpha)",
+    "verdict_use": "If you want to try an open-source, local, lightweight word processor; if your documents are simple-to-moderate in complexity; if you are looking for something Word-like on Linux/BSD/WASM; if you are building agent-driven document automation; or if you are willing to give feedback knowing it is alpha.",
+    "verdict_skip": "If complex .docx files, charts/SmartArt, or precise pagination are critical; if you'd rely on it alone for legal/academic documents; if you need team collaboration and cloud sync; if screen-reader accessibility is mandatory; if you want a stable release, support, and SLAs; or if you expect a full drop-in Word replacement."
+  },
+  "youtube-dl-gui": {
+    "subtitle": "Cross-platform Rust/Tauri desktop GUI for yt-dlp",
+    "verdict_use": "If you want the power of yt-dlp without touching the command line and the current release works on the sites you need; if AGPL-3.0 is not an issue for you.",
+    "verdict_skip": "If it's a critical workflow that must stay continuously up to date (no development for 3 months); if you plan to embed it in a commercial closed-source product (AGPL); if you need support for the latest sites only (use the yt-dlp CLI directly)."
+  },
+  "yumurta-stili": {
+    "subtitle": "Code-generated vertical Shorts in a measured style featuring 2D egg-headed characters in a 3D world",
+    "verdict_use": "You want to generate vertical story Shorts end-to-end from code on a single machine with no service fees; you will work with an agent like Claude/Codex; you want a measured visual language and a speech-locked timeline. Render the sample video first to verify render time and visual output on your machine.",
+    "verdict_skip": "You need a production-ready library/SaaS or a multi-contributor tool with test/CI guarantees; you require 60 fps, 4K, or true 3D animation (rigging, physics); or for non-technical users expected to produce videos without editing code."
+  },
+  "z-image-turbo-pascal-4gb": {
+    "subtitle": "A fully benchmarked Windows package running Q8_0 Z-Image-Turbo on a 4 GB Pascal GPU",
+    "verdict_use": "You have a Windows laptop with a 4 GB Pascal GPU (1050 Ti class) + 16 GB RAM, 3–4 minutes per image is acceptable, and local/free generation with measured, reproducible output matters.",
+    "verdict_skip": "You target non-Windows/non-NVIDIA platforms (macOS, Linux, AMD); you need second-level generation speed; you plan to use the machine for other tasks while running; you want a production SLA or long-term support; or you don't want to deal with C++/CUDA builds for a different GPU."
+  },
+  "zero-breach": {
+    "subtitle": "Local, read-only scanner for AdFection/Candiru traces",
+    "verdict_use": "As a supplementary, scoped triage check for local traces of a specific campaign, paired with download verification and expert review.",
+    "verdict_skip": "To prove a device is clean, detect all spyware, or replace a full forensic investigation on its own."
+  },
+  "Zero-Breach-Toolkit": {
+    "subtitle": "Open-source scanner checking computers and phone backups for known commercial spyware traces (Pegasus, Predator, Graphite, Candiru)",
+    "verdict_use": "You are a journalist/activist/NGO worker; you want a quick check for known traces on Windows/macOS/Linux; you have an AndroidQF/iPhone backup; you need a readable report for a non-technical user; and you will interpret the results alongside expert review.",
+    "verdict_skip": "To prove a device is safe; if you expect to catch novel/custom spyware; if full mobile forensics is needed; as a replacement for enterprise EDR/antivirus; if unsigned binaries and AV exclusions are unacceptable; or if using versions 2.0.0–2.0.2."
+  }
+}
