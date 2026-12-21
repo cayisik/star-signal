@@ -1,6 +1,6 @@
 # github-okuma kataloğu
 
-> Üretildi: 2026-12-21 13:59 · Kaynak: `repos/*.md` (229 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-21 14:01 · Kaynak: `repos/*.md` (238 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
@@ -220,6 +220,6 @@ _DeepSeek Harness arayüz ve işlev eklentileri_
 - **dsh-status-rotator** — DSH Web'de bir tur çalışırken görünen "Deep diving…" / "深度求索中…" metnini kendi ifade bankasıyla değiştiriyor. 1533 ifade, 14 tema paketi, daktilo… · [repo](https://github.com/01Virex/dsh-status-rotator) · JavaScript · MIT · ⭐ 241
 - **dsh-theme-plugin** — DSH'nin servis ettiği her index.html dosyasına bir <style> bloğu enjekte ederek renk paletini ve fontlarını değiştiriyor; ayrıca Ayarlar → Theme… · [repo](https://github.com/BeiZi6/dsh-theme-plugin) · JavaScript · MIT · ⭐ 4
 - **dsh-TUI** — DeepSeek Harness (DSH) oturumlarını tarayıcı yerine terminalde çalıştıran React/Ink tabanlı bir arayüz. Aynı oturum deposunu, araçları ve izinleri… · [repo](https://github.com/ccch1mneyyy/dsh-TUI) · TypeScript · MIT · ⭐ 8.631
-- **dsh-web** — DeepSeek Harness'ın web arayüzünü çatallamadan, resmi profile mekanizmasıyla üstüne eklenti takan bir monorepo. @linxin666/dsh-web-all paketi tek… · [repo](https://github.com/zhu1090093659/dsh-web) · TypeScript · Apache-2.0 · ⭐ 10.720
+- **dsh-web** — DeepSeek Harness'ın web arayüzünü çatallamadan, resmi Cordis bundle/profile mekanizmasıyla üstüne eklenti takan bir monorepo. @linxin666/dsh-web-all… · [repo](https://github.com/zhu1090093659/dsh-web) · TypeScript · Apache-2.0 · ⭐ 10.870
 - **dsh_workflow** — DSH'nin yerleşik workflow aracı "bu seferlik birkaç işi paralel koştur" der; dsh_workflow bunun üstüne isimlendirme, saklama, yeniden çalıştırma… · [repo](https://github.com/omdsh-dev/dsh_workflow) · TypeScript · MIT · ⭐ 159
 - **taskfold** — Uzun DSH oturumlarında tamamlanan işleri adlandırılmış görevlere bölüp ham konuşmayı kısa bir özete indiriyor. Ajan task_begin("...") ile aralığı… · [repo](https://github.com/yindf/taskfold) · JavaScript · MIT · ⭐ 12

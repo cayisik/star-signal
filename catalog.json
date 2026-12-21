@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-21 13:59",
+  "generated": "2026-12-21 14:01",
   "source": "repos/*.md",
-  "count": 229,
+  "count": 238,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -496,6 +496,28 @@
       "verdict_skip": "Üretim kalitesi doğrulanmış, lisansı net, uzun vadeli ve bağımsız bir arşiv gerekiyorsa; tek bakımlı ve ticari huniye bağlı bir liste bunu karşılamaz.",
       "theme": "video",
       "file": "repos/awesome-opus5-5-videos.md"
+    },
+    {
+      "slug": "aws-emulator",
+      "name": "aws-emulator",
+      "title": "aws-emulator — AWS API'lerini hesap açmadan kendi makinenizde taklit eden resmî yerel emülatör",
+      "url": "https://github.com/aws/aws-emulator",
+      "language": "Rust",
+      "license": "CC0-1.0",
+      "summary": "AWS Emulator, 200'den fazla AWS servisinin API'sine yerel olarak cevap veren bir sunucu/programdır; AWS CLI ya da SDK'yı AWS_ENDPOINT_URL ile buna yönlendirince uygulamanız gerçek AWS'ye hiç gitmeden çalışır. Hesap, kimlik bilgisi ve ücret gerekmez; durum bellekte tutulur, süreç kapanınca sıfırlanır. Üç modda çalışır: Linux'ta yerel sunucu (https://127.0.0.1:9297), macOS/Windows'ta Docker, ve…",
+      "use_cases": [
+        "Lambda, SQS, DynamoDB, S3 gibi bir serverless/bulut uygulamasını lokalde ve CI'da gerçek AWS faturası ödemeden çalıştırıp uçtan uca test etmek",
+        "Kodlama ajanlarının (Kiro, Claude Code vb.) gerçek AWS hesabına dokunmadan deneme-yanılma döngüsüyle geliştirme yapması",
+        "Rust testlerinde embedded mod ile her test için izole, hızlı ve paralel çalışabilen sahte AWS örneği",
+        "Terraform/CDK gibi altyapı kodlarının ürettiği API çağrılarını sıkıştırmadan denemek",
+        "Farklı SDK sürümleriyle uyumluluğu sınırsız sayıda tekrar denemek (durum bellekte, sıfırlama ücretsiz)"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 11.093 · Açık issue: 636 · Son commit: 2026-12-21 · Son sürüm: v1.0.1347 (2026-12-21) · Oluşturma: 2026-09-11 · Değerlendirme: aktif — günde birden çok sürüm ve commit akıyor (v1.0.1347 aynı gün yayınlandı), kısa sürede 11 bin yıldız; ancak 636 açık issue ve insan review'ı olmaması olgunluk açısından izlenmeli.",
+      "stars": 11093,
+      "verdict_use": "Ücretsiz, hesapsız lokalde/CI'da sık deneme yapmak istiyorsan; kullandığın servislerin sadakat skorları iyiyse; Rust'ta embedded izole testler arıyorsan; lisans kısıtı olmayan, resmî AWS desteği olan bir araç istiyorsan.",
+      "verdict_skip": "IAM/politika veya güvenlik testi yapacaksan; cross-account/cross-region replikasyon test edeceksen; insan tarafından yazılmış, PR ile düzeltilebilen olgun bir proje arıyorsan; Windows/macOS'ta Docker olmadan çalıştırman gerekiyorsa veya disk/kaynak kısıtın varsa.",
+      "theme": "diger",
+      "file": "repos/aws-emulator.md"
     },
     {
       "slug": "betterwispr",
@@ -2031,18 +2053,18 @@
       "url": "https://github.com/zhu1090093659/dsh-web",
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "summary": "DeepSeek Harness'ın web arayüzünü çatallamadan, resmi profile mekanizmasıyla üstüne eklenti takan bir monorepo. @linxin666/dsh-web-all paketi tek komutla ~20 eklentiyi kuruyor: Host tarafında çalışan görev panosu (5 sütun, Cron/tek sefer zamanlama, alt görev ağacı, GitHub Issues ve telefon eşlemesi), \"LiangShen\" modu (minimal persona + kodla araç çağırma), ajan takımları, sağ panelde CDP canlı…",
+      "summary": "DeepSeek Harness'ın web arayüzünü çatallamadan, resmi Cordis bundle/profile mekanizmasıyla üstüne eklenti takan bir monorepo. @linxin666/dsh-web-all paketi tek komutla 23 kardeş paketi + 4 uydu repoyu kuruyor: Host tarafında çalışan görev panosu (5 sütun, Cron/tek sefer zamanlama, 1–3 katman alt görev ağacı, GitHub Issues ve telefon eşlemesi), \"LiangShen\" modu (minimal persona + PTC run_code araç…",
       "use_cases": [
-        "Gece boyu otomasyon: Cron'a bağlı kartların tarayıcı kapalıyken Host'ta çalışması; uyku engelleme (caffeinate / systemd-inhibit) ile sabaha kadar süren bakım işleri.",
-        "Büyük işi alt göreve bölme: 1–3 katmanlı alt görev ağacı, ana kartın kendi kendine subagent dağıtması, bağımsız kartlar için eşzamanlılık sınırı (runLaunchWidth).",
-        "Issue'dan PR'a akış: GitHub Issues senkronu; hatayı kart olarak alıp ajanın düzeltmesi, test koşması ve PR açması.",
-        "Tarayıcı işleri: Sağ paneldeki CDP yayınıyla ajanın gördüğü sayfayı izlemek, 11 tarayıcı aracıyla form ve dolaşım testi yapmak.",
-        "Uzaktan erişim: Telefondan QR ile eşleşip aynı oturumu sürmek; ya da web terminal/SFTP ile sunucuya bağlanmak."
+        "Gece boyu otomasyon: Cron'a bağlı kartların tarayıcı kapalıyken Host'ta çalışması; \"güç koruması\" (caffeinate / systemd-inhibit) ile sabaha kadar süren bakım işleri.",
+        "Büyük işi alt göreve bölme: 1–3 katmanlı alt görev ağacı, ana kartın kendine subagent dağıtması, kart başına token bütçesi (spendBudgetTokens) ve çalıştırma sayısı üst sınırı.",
+        "Issue'dan PR'a akış: GitHub Issues/PR çift yönlü senkronu; hatayı kart olarak alıp ajanın düzeltmesi, test koşması ve PR açması.",
+        "Tarayıcı işleri: Sağ paneldeki CDP yayınıyla ajanın gördüğü sayfayı izlemek; 16 browser_* aracıyla form ve regresyon testi; istenirse kendi açılan Chrome/Edge'ine (realBrowserEnabled) bağlanmak.",
+        "Uzaktan erişim: Telefondan QR ile eşleşip aynı oturumu sürmek, izin onaylarını telefondan vermek; ya da SSH/web terminal/SFTP ile Linux sunuculara bağlanmak."
       ],
-      "health": "Canlı (2026-12-03): Yıldız: 10.720 · Fork: 654 · Açık issue/PR: 0 · Son push: 2026-12-03 · Son sürüm: v0.4.22 (2026-11-24) · Son commit: 17 Kasım 2026 (1d0ee42) · Yıldız: 10.484 · Açık issue: 0 · Son sürüm: v0.4.19 (16 Kasım 2026), 69 sürüm",
-      "stars": 10720,
-      "verdict_use": "DSH'yi gün boyu açık bir iş istasyonuna çevirmek istiyorsan (zamanlanmış kartlar, alt görev ağacı, Issue→PR, telefon/SSH erişimi) ve kurulumun ilk seferdeki sürtünmesini kabul ediyorsan.",
-      "verdict_skip": "Tek bir küçük özellik için tamamını kurmayı düşünüyorsan; varsayılan açık röle ve geniş yetki yüzeyiyle uğraşmak istemiyorsan; repo boyutunu ve Çince öncelikli dokümanı sorun ediyorsan.",
+      "health": "Canlı (2026-12-21): Yıldız: 10.870 · Fork: 657 · Açık issue/PR: 0 · Son push: 2026-12-21 · Son sürüm: v0.4.33 (2026-12-21) · Son commit: 0019bd92 · 21 Aralık 2026 (son 24 saatte ~30 commit) · Yıldız: 10.870 · Açık issue: 0 · Son sürüm: v0.4.33 (21 Aralık 2026), toplam 83 sürüm",
+      "stars": 10870,
+      "verdict_use": "DSH'yi gün boyu açık bir iş istasyonuna çevirmek istiyorsan (zamanlanmış kartlar, alt görev ağacı, Issue→PR, telefon/SSH erişimi) ve kurulumun ilk seferdeki sürtünmesini kabul ediyorsan; günlük sürüm hattını takip edebileceksen.",
+      "verdict_skip": "Tek bir küçük özellik için tamamını kurmayı düşünüyorsan; varsayılan açık röle ve geniş yetki yüzeyiyle uğraşmak istemiyorsan; DSH宿主 sürümünü sabit tutup seyrek güncelliyorsan (sürüm kayması açılışı bozabilir); repo boyutunu ve Çince öncelikli dokümanı sorun ediyorsan.",
       "theme": "dsh",
       "file": "repos/dsh-web.md"
     },
@@ -2111,6 +2133,28 @@
       "verdict_skip": "\"Hepsi bir arada\" diye tamamını kurmayı düşünüyorsan; ölçülmüş fayda kanıtı arıyorsan; harness'a derin müdahale eden bir paketi okumadan çalıştıracaksan.",
       "theme": "ajan",
       "file": "repos/ECC.md"
+    },
+    {
+      "slug": "Edge0",
+      "name": "Edge0",
+      "title": "Edge0 — SSD'den ağırlık akıtarak 145B/120B seyrek MoE modellerini tek tüketici GPU'sunda veya 64 GB Mac'te çalıştıran çıkarım motoru",
+      "url": "https://github.com/Edge0-AI/Edge0",
+      "language": "C++",
+      "license": "Apache-2.0 (kod; modeller ayrı lisanslı)",
+      "summary": "Edge0, seyrek (MoE) büyük dil modellerinin tüm ağırlıklarını belleğe sığdırmak yerine uzman katmanlarını SSD'de tutup yalnızca gerekenleri akıtan bir çıkarım çerçevesi. Bir \"ön yönlendirici\" (prerouter), hangi uzmanların yükleneceğini bir adım önceden tahmin edip diskten okumayı hesaplamayla örtmeye çalışır. edge0-infer motoru; CLI, OpenAI/Anthropic uyumlu yerel sunucu ve Windows/macOS için Edge0…",
+      "use_cases": [
+        "Tek NVIDIA GPU'sunda (CUDA 13; 24 GB VRAM + ~20 GiB RAM bütçesiyle) 120B–145B sınıfı modeli çalıştırıp yerel ajan/kodlama denemek",
+        "64 GB Apple Silicon Mac'te Metal üzerinden aynı modelleri sunmak (serve veya chat, iki kart için ikinci GPU'yu uzman katmanı olarak ekleme)",
+        "Yerel OpenAI/Anthropic uyumlu uç noktayı Open WebUI, IDE veya kendi ajan istemcisine bağlamak",
+        "35B/8B modelleri iOS, Android, macOS ve Windows'ta (CPU/Vulkan/Metal) çalıştırmak",
+        "Görüntülü kullanım: mmproj-BF16.gguf görü kodlayıcısı ile sohbete /image veya image_url göndermek"
+      ],
+      "health": "Canlı 2026-12-21: Son commit: 2026-12-01 · Yıldız: 11.248 · Açık issue/PR: 15 · Son sürüm: v0.3.2 (2026-11-28) · Değerlendirme: aktif — 8 Eylül 2026'da açıldı, ~3,5 ayda 11,2 bin yıldız; son 2 ayda 5+ sürüm ve neredeyse günlük commit; ancak son commit 20 gün önce, açık issue sayısı düşük ve sorunlar ağırlıklı olarak platform/performans raporları",
+      "stars": 11248,
+      "verdict_use": "120B–145B sınıfı seyrek bir modeli elindeki tek 24 GB NVIDIA kartta veya 64 GB Apple Silicon Mac'te denemek istiyorsan; yerel/offline ajan ve araştırma amaçlı deney yapıyorsan; kırıcı değişiklikleri ve kendi derleme/ölçüm sorumluluğunu kabul ediyorsan.",
+      "verdict_skip": "Kararlı, düşük bakım maliyetli bir çıkarım sunucusu arıyorsan; modelin ≤32B olması yeterliyse; bağımsız doğrulanmış benchmark şartıyla tedarik yapıyorsan; ticari kodlama/ofis asistanı veya ücretli model hizmeti planlıyorsan (ayrı lisans izni gerekir); yalnızca AMD GPU veya ARM dışı Windows/Android üzerinde 120B+ istiyorsan.",
+      "theme": "diger",
+      "file": "repos/Edge0.md"
     },
     {
       "slug": "editonny",
@@ -2419,6 +2463,28 @@
       "verdict_skip": "Navigasyon, acil müdahale, tıbbi/yatırım veya güvenlik-kritik kararlarda tek kaynak olarak; paketlenmiş veriyi ticari ürüne MIT lisanslı sanıp gömmek için (TeleGeography verisi ticari olmayan CC BY-NC-SA, ODbL şartları var); 1.0 öncesi bir projede stabil API/uzun vadeli besleme garantisi arıyorsan; GPU'suz/gömülü tarayıcıda kesintisiz 3B performans şartsa.",
       "theme": "diger",
       "file": "repos/gods-eye-view.md"
+    },
+    {
+      "slug": "goutoujunshi",
+      "name": "goutoujunshi",
+      "title": "goutoujunshi — önce duyguyu karşılayıp ilişkiyi analiz eden, aksiyon planı veren Çince Codex \"ilişki danışmanı\" skill'i",
+      "url": "https://github.com/shengjidaguai-china/goutoujunshi",
+      "language": "Python",
+      "license": "MIT",
+      "summary": "Çin'de \"狗头军师\" (Goutoujunshi) adı verilen, Codex ve benzeri kodlama ajanlarına yerel bir Skill olarak kurulan bir ilişki danışmanıdır. Kullanıcının anlattığı veya ekran görüntüsü/sohbet dökümü olarak verdiği durumu önce duygusal olarak karşılar; sonra olgu, tahmin ve bilinmeyeni ayırır, ilişki psikolojisi/hukuk/iletişim alanlarından 135 kaynaklık bir bilgi tabanından yalnızca ilgili 1-3 dosyayı…",
+      "use_cases": [
+        "Bir mesaja nasıl cevap verileceği: önce kopyalanabilir bir yanıt, ardından zamanlama ve olası karşılıklar",
+        "Flört, yeniden iletişim, buluşma daveti, ilişkiyi ilerletme veya netleştirme planı",
+        "Uzun sohbet dökümü/ekran görüntüsü analizi: konuşmacıları kilitleyip olgu-tahmin ayrımı yapma (isteğe bağlı ChatLab entegrasyonu)",
+        "İki kişi arasında seçim, karşılıklılık/gerçekçilik/risk/alternatif maliyet karşılaştırması",
+        "Ayrılık, aldatma, barışma, evlilik ve aile kararları; Çin hukuku ve güvenlik yönlendirmeleri"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 10.953 · Fork: 1.097 · Açık issue: 13 · Son commit: 2026-09-15 (\"docs: make skill installation prompt platform-neutral (#35)\") · Son push: 2026-09-20 · Son sürüm: yok (Releases 404) · Arşivlenmemiş · Değerlendirme: durgun — Temmuz 2026'da açılıp hızla ~11B yıldıza ulaşmış, ancak son 3 aydır commit yok, sürüm yayınlamıyor; içerik olarak kullanılabilir fakat aktif geliştirme desteği beklenmemeli.",
+      "stars": 10953,
+      "verdict_use": "Çince biliyorsan ve Codex/Claude/OpenCode gibi bir ajana günlük ilişki sorularında yapılandırılmış, gerekçeli ve etik sınırları belirli bir danışma akışı eklemek istiyorsan; özellikle Çin bağlamında ilişki/hukuk bilgisi ve rızalı yerel hafıza işine yarayacaksa; MIT lisansı ve offline çalışma önemliyse.",
+      "verdict_skip": "Üretim/otomatik bir ürünün parçası olarak stabil sürüm ve aktif bakım gerekiyorsa (3 aydır commit yok, release yok); Türkçe/Çince dışı kültürde doğrudan tavsiye kalitesi beklenecekse; gerçek chat verisini makinede kalıcı saklama iznin yoksa; ruh sağlığı krizi, hukuk davası veya güvenlik tehdidi gibi ciddi durumlarda profesyonel desteğin yerine kullanılacaksa.",
+      "theme": "diger",
+      "file": "repos/goutoujunshi.md"
     },
     {
       "slug": "grok-build",
@@ -2856,6 +2922,28 @@
       "file": "repos/jev-ultrafast.md"
     },
     {
+      "slug": "kev",
+      "name": "kev",
+      "title": "kev — Qwen tabanlı, kendi cihazında çalıştırıp eğitebileceğin açık kaynak karar (decision) modeli ailesi",
+      "url": "https://github.com/jaredpalmer/kev",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "summary": "Kev, bir metni (destek talebi, sözleşme, e-posta, GitHub issue) ve ona sorulan tipli soruları (evet/hayır noul, çoktan seçmeli choice, puanlama score) tek geçişte okuyup her cevap için kalibre edilmiş olasılık döndüren küçük \"karar modelleri\" ailesidir; metin üretmez, sadece verdiğin seçenekler arasında dağılım verir. 0.8B, 4B, 9B ve 27B olmak üzere dört boyutu var; Qwen3.5/3.8 tabanına eklenen…",
+      "use_cases": [
+        "Destek taleplerini departmana yönlendirme, aciliyet/öfke skorlama ve \"insana eskale?\" kararı (README'deki örnek tam bu senaryo)",
+        "Sözleşme ve uzun dokümanlardan (27B ile 65k token'a kadar) kural bazlı çıkarım: madde var mı, hangi taraf haklı, risk seviyesi ne",
+        "Jev'e bağlı üretim hattını kendi sunucuna taşıma: API uyumlu olduğu için base_url değişimi yeterli, veri dışarı çıkmaz",
+        "Kendi alanına özel etiketlerle ince ayar (destek kategorileri, kendi dilin, kendi politika kuralları) ve uç nokta olarak yayınlama",
+        "Çok sorulu toplu karar: aynı metne 6+ soru tek istekte, sorular birbirini görmeden paketlenir (H100'de ~18 ms model süresi)"
+      ],
+      "health": "Son commit: 20 Aralık 2026 · Yıldız: 10.932 · Fork: 771 · Açık issue: 52 · Son sürüm: kev-1.0 (1 Ekim 2026) · İlk yayın: 17 Eylül 2026 · Arşiv: hayır · Değerlendirme: aktif — dün commit var, 3 ayda ~10,9K yıldız, HN'de 463 puan; ama issue sayısı yıldıza göre yüksek ve tek ana geliştirici görünüyor.",
+      "stars": 10932,
+      "verdict_use": "Destek/talep yönlendirme gibi tipli, çok sorulu kararları veri dışarı çıkarmadan kendi GPU'nda/Mac'inde çalıştırmak istiyorsan; Jev'den çıkmak için API-uyumlu açık bir yol arıyorsan; kendi alanına ince ayar yapacak etiketli verin varsa; 0.8B/4B ile düşük maliyetle yüksek hacim hedefliyorsan.",
+      "verdict_skip": "MMLU-Pro, bilgi soruları veya tarih aritmetiği gibi zor akıl yürütmede Jev seviyesini şartsa; serbest yanıt/gerekçe üretmesini bekliyorsan; 16k+ bağlamı 27B dışında bir modelde istiyorsan; uzun vadeli olgunluk, düşük issue yükü ve stabil API arıyorsan; pip install kev ile tek adım kurulum bekliyorsan (ad çakışması).",
+      "theme": "diger",
+      "file": "repos/kev.md"
+    },
+    {
       "slug": "kimi-k3-in-c",
       "name": "kimi-k3-in-c",
       "title": "kimi-k3-in-c — Kimi K3'ün 2,78 trilyon parametreli modelini tek CPU'da 8 GB RAM'e sığdırıp çalıştıran taşınabilir C99 çıkarım motoru",
@@ -3008,6 +3096,28 @@
       "verdict_skip": "Test edilmiş, framework’e özgü, sürüm garantili üretim bileşen kütüphanesi veya hazır kurumsal tasarım sistemi arıyorsan.",
       "theme": "tasarim",
       "file": "repos/lucian-uxui-prompt.md"
+    },
+    {
+      "slug": "m3e-canvas",
+      "name": "m3e-canvas",
+      "title": "m3e-canvas — tarayıcıda Material 3 Expressive ekranları çizen ve bunları AI kodlama prompt'una dönüştüren taslak aracı",
+      "url": "https://github.com/lnkiai/m3e-canvas",
+      "language": "TypeScript",
+      "license": "MIT",
+      "summary": "m3e-canvas, gerçek Material 3 Expressive bileşenleriyle (buton, FAB, kart, alt sayfa, seçici vb.) telefon ve masaüstü ekranlarını sürükle-bırakla çizmeni sağlayan, tamamen tarayıcıda çalışan bir taslak (sketchpad) aracıdır. Ekranları birbirine bağlayıp tıklayarak akışı önizleyebilir, tema ve renk paletini tek yerden ayarlayabilir ve tasarımın tamamını seçtiğin dilde (Türkçe dahil değil…",
+      "use_cases": [
+        "Yeni bir mobil/web uygulamasına başlarken ajanın önüne net bir ekran ve akış brief'i koymak (\"şu 4 ekran, şu geçişlerle\")",
+        "Material 3 Expressive görünümünü (7 palet, seed renk, açık/koyu, 3 kontrast seviyesi, spring hareket) hızlıca denemek",
+        "Tıklanabilir akış önizlemesiyle paydaşlara/ekibe fikri göstermek (paylaşım linki veya PNG ekran görüntüsü)",
+        "Claude Code / Codex gibi bir ajana MCP üzerinden ekran tasarlatmak, sonra aynı linki geri verip uygulamayı yazdırmak",
+        "Prompt'u hedef platforma (Android veya web) göre düzenleyip kaydetmek; projeleri JSON olarak dışa/içe aktarmak"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 11.250 · Fork: 1.261 · Açık issue: 9 (2 gerçek issue, 7 PR) · Son commit: 25 Kasım 2026 · Son push: 1 Aralık 2026 · Son sürüm: v1.0.0 (23 Kasım 2026) · Değerlendirme: aktif — 2 Eylül 2026'da açıldı, ~3,5 ayda 11 binden fazla yıldız; v1.0.0 yayınlanmış, issue yükü düşük.",
+      "stars": 11250,
+      "verdict_use": "Material 3 (özellikle Expressive) bir Android/web uygulamasını AI kodlama ajanına tarif edeceksen; ekran ve akışı görsel kurup prompt'a çevirmek işini hızlandıracaksa; kurulum/hesap istemeyen, tarayıcıda çalışan hafif bir taslak aracı arıyorsan; ajanı MCP ile tasarım sürecine katmak istiyorsan.",
+      "verdict_skip": "Material 3 dışı bir tasarım sistemi veya iOS hedefliyorsan; Türkçe prompt çıktısı şartsa (desteklenen diller arasında yok); gerçek zamanlı ekip işbirliği, sürüm geçmişi veya vektör/SVG dışa aktarım gerekiyorsa; telefon/tabletten tam düzenleme yapmayı bekliyorsan.",
+      "theme": "diger",
+      "file": "repos/m3e-canvas.md"
     },
     {
       "slug": "manimgx",
@@ -3448,6 +3558,28 @@
       "verdict_skip": "Çok kullanıcılı bir ekip ürünü, ücretsiz ve tamamen bağımsız self-host, dosya yükleme/paylaşımlı düzenleme veya üretim SLA'sı gerekiyorsa; sadece \"çalışan bir demo\" isteyip altyapı kurmak istemiyorsan.",
       "theme": "ajan",
       "file": "repos/OpenDots.md"
+    },
+    {
+      "slug": "openfilm",
+      "name": "openfilm",
+      "title": "openfilm — kodlama ajanını video ajanına çeviren, filmi HTML sayfaları ve düzenlenebilir film.html olarak yazan açık kaynak araç",
+      "url": "https://github.com/openfilm/openfilm",
+      "language": "JavaScript",
+      "license": "MIT",
+      "summary": "OpenFilm, Claude Code, Codex, Cursor gibi herhangi bir kodlama ajanını video yapabilen bir ajana dönüştürür. Bir film aslında bir klasördür: film.html klipleri zaman çizelgesine dizer, her çekim ise tek bir frame(t) fonksiyonuyla o anki kareyi çizen bir web sayfasıdır (CSS, SVG, canvas, WebGL, three.js, video). Ajan bu dosyaları yazarken sen Studio adlı yerel tarayıcı editöründe izler, elle…",
+      "use_cases": [
+        "Claude Code/Codex ile 20 saniyelik ürün tanıtım videosu, başlık animasyonu, sosyal medya klibi üretmek",
+        "Veri görselleştirme ve hareketli grafik (motion graphics) ağırlıklı açıklayıcı videolar",
+        "Şarkı sözü videoları, kurs/ekran kaydı videoları, kendi çektiğin görüntüleri altyazı/müzik/B-roll ile kurgulamak",
+        "Ajanın yaptığı taslağı elle düzeltmek: başlık, renk, font, zamanlama, kırpma, ses, altyazı, renk düzeltme (Color editörü, .cube LUT)",
+        "Çıktıyı Final Cut Pro, Premiere Pro, DaVinci Resolve veya CapCut/剪映 zaman çizelgesi olarak dışa aktarıp profesyonel editörde bitirmek; 4K MP4, GIF, altyazı, ses kanalı (stem) veya şeffaf video almak"
+      ],
+      "health": "Son commit: 21 Aralık 2026 · Yıldız: 11.021 · Açık issue: 34 · Son sürüm: v0.5.8 (18 Aralık 2026) · Fork: 1.137 · Oluşturma: 4 Ekim 2026 · Arşivli: hayır · Değerlendirme: aktif — neredeyse günlük commit, iki günde bir sürüm; proje 2,5 aylık ve çok hızlı büyüyor, kırıcı değişim riski yüksek.",
+      "stars": 11021,
+      "verdict_use": "Zaten bir kodlama ajanı (Claude Code, Codex vb.) kullanıyorsan ve tanıtım videosu, hareketli grafik, veri videosu veya altyazılı sosyal klip üretip ajanın yaptığını elle düzeltmek istiyorsan; MIT lisansı, yerel çalışma ve profesyonel editöre zaman çizelgesi aktarımı önemsiyorsan; v0.x kırılmalarını göze alabilecek teknik bir kullanıcıysan.",
+      "verdict_skip": "Terminal/kodlama ajanı kullanmak istemiyorsan; tek cümleyle fotogerçekçi video bekliyorsan; kararlı API/format ve düşük bakım riski şartsa; kısıtlı bağlam pencereli ucuz bir modelle uzun ajan turlarının maliyetini/gecikmesini göze alamıyorsan; harici ses/görsel servisleri için bütçe ve API anahtarı yoksa.",
+      "theme": "diger",
+      "file": "repos/openfilm.md"
     },
     {
       "slug": "openGym",
@@ -4462,6 +4594,28 @@
       "file": "repos/taskfold.md"
     },
     {
+      "slug": "TelemetryCleaner",
+      "name": "TelemetryCleaner",
+      "title": "TelemetryCleaner — Shizuku, Dhizuku veya Root ile Çin pazarı Android telefonlardaki operatör telemetri/izleme bileşenlerini kaldıran araç",
+      "url": "https://github.com/Eynnzerr/TelemetryCleaner",
+      "language": "Kotlin",
+      "license": "MIT",
+      "summary": "Çin pazarına (国行) satılan OPPO/OnePlus/realme, Xiaomi/Redmi, Huawei/Honor, vivo/iQOO, Samsung, Meizu ve Motorola telefonlarda operatörlerin/üreticilerin önceden yüklediği SystemHelper, RegService, AutoRegistration, OTA gibi veri toplama bileşenlerini tespit eder; her kullanıcı alanındaki (ana alan, XSpace, iş profili vb.) kurulum durumunu ve izinlerini gösterir, ayrıca bu bileşenleri kaldırır ve…",
+      "use_cases": [
+        "Çin pazarı telefonlarda arka planda sessizce veri toplayan operatör/üretici bileşenlerini bulup kaldırmak",
+        "Cihazı Root'lamadan Shizuku ile seçili kullanıcı alanında kurulum durumunu görmek ve bileşeni devre dışı bırakmak/kaldırmak",
+        "Kaldırılan bileşeni sistemin sakladığı APK'dan geri yükleyerek riskli durumdan dönmek",
+        "ColorOS'ta ROM korumalı com.oplus.olc, vivo'da com.vivo.devicereg gibi paketleri Dhizuku güçlendirmesiyle kaldırmayı denemek",
+        "İsteğe bağlı otomatik temizlik: belirlenen aralıkla seçili alanları tarayıp daha önce kaldırılanları tekrar temizlemek"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 10.921 · Fork: 651 · Açık issue/PR: 12 · Son commit: 2026-12-16 · Son sürüm: v1.7 (2026-12-16) · Oluşturma: 2026-11-11 · Arşivlenmemiş · Değerlendirme: aktif — son commit ve son sürüm aynı gün (2026-12-16); 5 haftada 11 sürüm (v1.3'ten v1.7'ye) yayınlanmış.",
+      "stars": 10921,
+      "verdict_use": "Çin pazarı bir Android telefon kullanıyorsanız ve operatör/üretici telemetri bileşenlerini Root'suz, geri alınabilir biçimde tespit edip kaldırmak istiyorsanız; Shizuku'yu kurabiliyorsanız ve cihaz modelinizin topluluk test kayıtlarında doğrulanmış olduğunu gördüyseniz.",
+      "verdict_skip": "Kritik sistem bileşenlerini kaldırmanın sonuçlarına toleransınız yoksa (SIM/VoLTE/veri kesintisi veya bootloop riski); ROM'unuz korumalı paketler için Dhizuku kurulumunu engelliyorsa; Root'suz, cihaza özel doğrulanmış bir garanti arıyorsanız.",
+      "theme": "diger",
+      "file": "repos/TelemetryCleaner.md"
+    },
+    {
       "slug": "tendedero",
       "name": "tendedero",
       "title": "tendedero — macOS'ta her ekran görüntüsünü ekranın üstündeki \"çamaşır ipine\" asan küçük, ücretsiz, açık kaynak bir yerel uygulama",
@@ -4592,6 +4746,28 @@
       "verdict_skip": "Canlı emir yürütmek, düşük gecikmeli sinyal üretmek, sıfır LLM maliyetiyle çalışmak veya \"hazır para kazandıran bot\" beklemek için uygun değil.",
       "theme": "finans",
       "file": "repos/TradingAgents.md"
+    },
+    {
+      "slug": "treg",
+      "name": "treg",
+      "title": "treg — ajanların API anahtarı taşımadan binlerce hazır aracı tek token ve tek adresten çağırmasını sağlayan \"araçlar için OpenRouter\" proxy'si",
+      "url": "https://github.com/superdesigndev/treg",
+      "language": "Python",
+      "license": "Apache-2.0 + ek kısıt (SPDX: NOASSERTION)",
+      "summary": "treg, ajanların ihtiyaç duyduğu dış servisleri (SEO/backlink, kişi–şirket zenginleştirme, reklam, sosyal veri, scraping, görsel/video üretimi) tek bir katalogda toplayıp \"görevi ara, fiyatı gör, çağır\" mantığıyla kullandıran bir araç kayıt defteri (registry) ve çağrı proxy'sidir. Model sağlayıcısı yerine *araç* sağlayıcısı için OpenRouter mantığı: kullanıcı Semrush, Hunter, Crunchbase gibi…",
+      "use_cases": [
+        "Kodlama ajanlarına (Claude Code, Cursor, MiniMax, DSH vb.) MCP/Claude eklentisi veya treg CLI ile katalogdan araç bulma ve çağırma: treg catalog search \"backlinks for a domain\" → treg call ...",
+        "Tek seferlik SEO, lead zenginleştirme, reklam/rakip analizi işleri için pahalı aboneliklerin yerine çağrı başına ödeme",
+        "Ekibin ortak API anahtarlarını merkezî kasada tutup (Fernet/KMS şifreli) ajanlara \"credential injection\" ile açma: treg upload, treg secret add, treg run gh -- pr list",
+        "Takım içi skill, CLI ve tool envanterini paylaşma ve denetim kaydı tutma (treg calls, treg runs, viewer)",
+        "Kendi şirketin için özel bir iç araç kayıt defteri/ proxy'si self-host etmek (tek komutluk tmux dev ortamı, scripts/dev-local.sh up)"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 11.182 · Fork: 1.318 · Açık issue/PR: 671 · Son commit: 2026-12-21 · Son sürüm: v1.3.3 (2026-12-21) · Oluşturma: 2026-07-15 · Boyut: ~181 MB · Değerlendirme: aktif — bugün (21 Aralık 2026) commit ve sürüm var; çok hızlı geliştiriliyor, issue yükü yüksek, arşivlenmemiş.",
+      "stars": 11182,
+      "verdict_use": "Ajanların tek seferlik SEO, zenginleştirme, reklam, scraping işlerini abonelik almadan çağrı başına yapmasını istiyorsan; birden çok sağlayıcıyı tek token/proxy arkasında toplamak, ekip anahtarlarını merkezî ve denetlenebilir tutmak istiyorsan; kendi ekibin için iç kullanımda self-host lisansı sana yetiyorsa; hızlı değişen, aktif bir projeyi takip etmeye hazırsan.",
+      "verdict_skip": "Kodu üçüncü taraflara sunulan bir SaaS/ürün içine gömeceksen (lisans ek kısıtı yüzünden yazılı izin gerekir); olgunluk, düşük issue sayısı ve stabil API arıyorsan; her şeyi kendi altyapında minimal bağımlılıkla yönetmek istiyorsan; sırlarını üçüncü taraf hosted proxy'den geçirmek istemiyorsan; yalnızca tek bir sağlayıcı API'sine ihtiyacın varsa.",
+      "theme": "diger",
+      "file": "repos/treg.md"
     },
     {
       "slug": "tsrs",
@@ -4944,6 +5120,28 @@
       "verdict_skip": "Üretimde replikasyon/failover şartsa, kapalı kaynak Query modeline bağımlı kalmak istemiyorsan, main'den derleyip tüm özelliklerin açık olmasını bekliyorsan veya log analitiğini birinci sınıf bir motor gibi kullanmayı planlıyorsan.",
       "theme": "diger",
       "file": "repos/xerj.md"
+    },
+    {
+      "slug": "youtube-agent-skill",
+      "name": "youtube-agent-skill",
+      "title": "youtube-agent-skill — Claude için bir YouTube kanalını yöneten 11 beceri ve 6 bağımlılıksız Python aracı",
+      "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+      "language": "Python",
+      "license": "MIT",
+      "summary": "Claude'a (Claude Code veya /plugin pazarı üzerinden) kurulan 11 hazır komut dosyası; bir YouTube videosunun senaryosunu 21 hook formülünden beş aday üretip puanlayarak yazar, başlık ve kapak metnini tek uyum olarak denetler, transkriptten kurgu karar listesi ve bölümler çıkarır, YouTube Studio izlenme eğrisi dışa aktarımını okuyup seyircinin tam hangi saniyede bıraktığını söyler, uzun videodaki…",
+      "use_cases": [
+        "Tek bir fikirden senaryo çıkarmak: /yt-script beş hook üretir, hookscore.py ile puanlar, gövdeyi sahne notlarıyla yazar",
+        "Başlık + kapak metnini birlikte tasarlamak ve kırpılma/tekrar/belirsizlik için /yt-package ile denetlemek",
+        "YouTube Studio izlenme eğrisi CSV'sini /yt-retention'a verip ilk 15 saniyedeki kaybı ve düşüş anlarını transkriptle eşleştirmek",
+        "Ham transkripti /yt-edit ile dolgu kelimeler, ölü hava ve tekrarlar için zaman kodlu kurgu listesine çevirmek",
+        "Uzun videodan Shorts adayları çıkarmak (/yt-shorts) ve her biri için yeni açılış cümlesi yazmak"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 10.867 · Fork: 2.857 · Açık issue/PR: 175 (çoğu spam) · Son commit: 2026-09-16 · Son sürüm: yok (release 404) · Oluşturulma: 2026-09-16 · Arşivlenmiş: hayır · Değerlendirme: durgun — 10,8K yıldıza rağmen kurulumdan bir gün sonra bile güncelleme yok, tek commit, sıfır release ve sıfır merge edilmiş PR.",
+      "stars": 10867,
+      "verdict_use": "YouTube kanalı büyüten bir içerik üreticisiysen ve Claude Code ile senaryo/başlık/retention/kurgu hazırlığını hızlandırmak istiyorsan; MIT lisanslı, ücretsiz ve bağımlılıksız bir araç seti arıyorsan; ekstra özellikler için kendi çatalında bakım yapmaya razıysan.",
+      "verdict_skip": "Bakımı düzenli, sürümü olan ve hata düzeltilen bir proje bekliyorsan; YouTube'a otomatik yükleme/zamanlama isteyen bir çözüm arıyorsan; Claude dışı bir ajanla altı Python aracının entegrasyonunu tam istiyorsan; 10,8K yıldızı topluluk onayı sanıp risk almadan üretime koymayı düşünüyorsan.",
+      "theme": "diger",
+      "file": "repos/youtube-agent-skill.md"
     },
     {
       "slug": "youtube-dl-gui",
