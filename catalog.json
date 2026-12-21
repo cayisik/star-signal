@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-21 13:52",
+  "generated": "2026-12-21 13:54",
   "source": "repos/*.md",
-  "count": 203,
+  "count": 212,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -826,6 +826,50 @@
       "verdict_skip": "Hesap askıya alma riskini hiç alamıyorsan; kurumsal/şirket hesabın ve katı ToS politikası varsa; imzasız ikili ve çerez içeren tarayıcı profilini güvenilir olmayan makinede çalıştıracaksan; sıfır konfigürasyon veya garantili kota bekliyorsan.",
       "theme": "diger",
       "file": "repos/codex-chatgpt-web.md"
+    },
+    {
+      "slug": "Codex-Dream-Skin",
+      "name": "Codex-Dream-Skin",
+      "title": "Codex-Dream-Skin — resmi Codex masaüstü uygulamasına duvar kağıdı ve tema giydiren, geri alınabilir açık kaynak \"skin\" aracı",
+      "url": "https://github.com/Fei-Away/Codex-Dream-Skin",
+      "language": "JavaScript",
+      "license": "MIT",
+      "summary": "Codex / ChatGPT masaüstü uygulamasının arayüzüne duvar kağıdı, renk ve sınırlı Safe CSS ekleyerek görünümü kişiselleştirir. Uygulamanın .app / app.asar / WindowsApps dosyalarına ve imzasına dokunmaz; resmi uygulamayı yerel loopback CDP (Chrome DevTools Protocol) bağlantısıyla başlatıp renderer'a tema enjekte eder. Yan menü, kartlar, proje seçici ve giriş kutusu gibi tüm kontroller yerel kalır…",
+      "use_cases": [
+        "Kişisel Mac/Windows makinesinde Codex Desktop'ı duvar kağıdıyla kişiselleştirmek (ör. \"Gothic Void Crusade\" varsayılan tema)",
+        "Kendi sevdiğiniz, arayüz içermeyen bir görseli \"Change Background\" ile tema yapıp menü çubuğundan / sistem tepsisinden hızlıca değiştirmek",
+        "dreamskin.cc galerisindeki topluluk temalarını inceleyip \"Apply\" ile tek tıkla kurmak ya da Studio'da tarayıcıda tema tasarlayıp .zip olarak içe aktarmak",
+        "Tema paketlerini geliştirmek/dağıtmak: manifest.json + theme.json + theme.css + tek görsel içeren ZIP sözleşmesi ve Safe CSS doğrulaması",
+        "Geri alınabilir deneme: sorun çıkınca Restore ile orijinal görünüme dönmek (tema/API ayarları ayrı tutulur)"
+      ],
+      "health": "Canlı (2026-12-21): Son commit: 19 Aralık 2026 · Yıldız: 15.607 · Fork: 1.407 · Açık issue: 70 · Son sürüm: v1.5.26 (9 Aralık 2026, kararlı) · En son beta: v1.6.0-beta.4 (19 Aralık 2026) · Değerlendirme: aktif — 15 Temmuz 2026'da açılmış, 5 ayda 15.6K yıldız; haftalık beta ve hızlı hata düzeltmeleri sürüyor, ancak 70 açık issue ve sürekli değişen Codex arayüzü bakım yükü yaratıyor.",
+      "stars": 15607,
+      "verdict_use": "Kişisel Mac/Windows makinesinde Codex Desktop'ı görsel olarak kişiselleştirmek istiyorsan; loopback CDP'nin yerel riskini kabul ediyor ve imzasız paket onayıyla uğraşabiliyorsan; hazır tema galerisi ve tek tıkla geri alma önemsiyorsan.",
+      "verdict_skip": "Yönetilen/kurumsal veya hassas veri işlenen cihazlarda; imzasız yazılım ve yerel debug portu politikanıza aykırıysa; Codex güncellemeleriyle tema kırılmasına toleransın yoksa; Linux'ta çalışan resmi paket arıyorsan.",
+      "theme": "diger",
+      "file": "repos/Codex-Dream-Skin.md"
+    },
+    {
+      "slug": "codex-security",
+      "name": "codex-security",
+      "title": "codex-security — OpenAI'nin kod tabanındaki güvenlik açıklarını bulan, doğrulayan ve düzelten açık kaynak CLI + TypeScript SDK'sı",
+      "url": "https://github.com/openai/codex-security",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "summary": "OpenAI'nin Codex Security komut satırı aracı ve TypeScript SDK'sıdır: kod tabanını tarayıp tehdit modeli çıkarır, şüpheli bulguları doğrular, saldırı zincirlerini (bir açığın diğerini kullanılabilir kılması) ve bağımlılık ulaşılabilirliğini analiz eder, istenirse yama önerir. Terminalden cs scan . ile, Codex içindeki eklentiyle, GitHub Action ile CI'da veya kendi aracına SDK/MCP üzerinden…",
+      "use_cases": [
+        "Terminalden hızlı tarama: npm i -g @openai/codex-security, cs login, cs scan .; --path src, --exclude-path examples/, --diff origin/main, --mode deep gibi kapsam ve derinlik seçenekleriyle",
+        "CI / GitHub Actions: haftalık workflow, CODEX_SECURITY_API_KEY secret'ı, SARIF/HTML/CSV/JSON export, --fail-on-severity ile PR'ı kırmızıya çevirme",
+        "PR öncesi diff taraması (--diff, --working-tree --base) ve cs patch / --mode multi-pass ile bulguyu düzeltip doğrulama",
+        "TypeScript SDK (new CodexSecurity().run(\".\")) veya MCP modu ile kendi güvenlik otomasyonuna gömme",
+        "Tehdit modeli ve SECURITY.md taslağı üretmek; Semgrep/CodeQL SARIF, Trivy/Grype, ModelScan, HackerOne gibi kaynaklardan gelen bulguları içe alıp doğrulamak"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 14.829 · Fork: 1.216 · Açık issue/PR: 191 · Son commit: 2026-12-21 (bugün) · Son sürüm: v0.15.0 (2026-12-21, npm-v0.15.0 / action-v0.15.0) · Oluşturma: 2026-07-13 · Son push: 2026-12-21 · Arşivli değil · Değerlendirme: aktif — 5 aylık repo; günlük commit, haftalık sürüm, büyük ekip; erken olgunluk aşamasında hızlı hareket ediyor.",
+      "stars": 14829,
+      "verdict_use": "Kod tabanına ajan tabanlı bir güvenlik gözü eklemek istiyorsan ve tarama maliyetini ölçüp göze alabiliyorsan; tehdit modeli + doğrulanmış bulgu + yama önerisi akışını CLI/SDK/GitHub Action ile CI'a bağlamak işini kolaylaştırıyorsa; OpenAI/Codex ekosistemindeysen ve Apache-2.0 resmi bir araç arıyorsan.",
+      "verdict_skip": "Sabit ve öngörülebilir tarama bütçesi şartsa; sadece API anahtarıyla tam repo taramasının engelsiz çalışmasını bekliyorsan (Trusted Access onayı gerekebilir); Ruby/PHP/Kotlin ağırlıklıysa; deploy/runtime yapılandırması ve nesne seviyesi yetkilendirme risklerini kapsaması gerekiyorsa; ekibin Node sürümü 22.22.2 altındaysa; güncel sürümde maliyet/güvenilirlik sorunlarının çözüldüğünü test edecek bütçen yoksa.",
+      "theme": "diger",
+      "file": "repos/codex-security.md"
     },
     {
       "slug": "Compositor",
@@ -2113,6 +2157,28 @@
       "file": "repos/freefall.md"
     },
     {
+      "slug": "FreeHand",
+      "name": "FreeHand",
+      "title": "FreeHand — modele tek bash aracı, ~200 kelimelik prompt ve kendi bağlam yönetimini bırakan minimal ajan harness'i",
+      "url": "https://github.com/microsoft/FreeHand",
+      "language": "Python",
+      "license": "MIT",
+      "summary": "Freehand, kodlama ajanlarına (Codex, Claude Code, OpenCode vb.) alıştığımız \"çok araç + uzun kural prompt'u + otomatik sıkıştırma\" yaklaşımının tersini dener: modele ~200 kelimelik betimleyici bir çalışma ortamı tarifi, tek bir bash aracı ve kendi bağlamını (transcript) düzenleme özgürlüğü verir. Model komut zaman aşımını, neyi hatırlayacağını ve işi nasıl çözeceğini kendisi seçer; her turda…",
+      "use_cases": [
+        "Frontier modellerle (GPT-6-astra, Claude Opus 5.5, Gemini 4 Carbon) uzun, açık uçlu kodlama görevlerinde token maliyetini düşürmek",
+        "Uzun süren komutlarda sabit timeout/polling yerine modelin kendi zaman aşımını belirlemesini istemek (ör. 150 sn süren simülasyon)",
+        "Headless otomasyon: freehand -p \"...\" ile CI/script içinden tek seferlik görev çalıştırmak",
+        "OpenAI (ChatGPT planı), Anthropic, Bedrock, Azure, Vertex AI veya OpenAI-uyumlu gateway arkasındaki modelleri tek arayüzden kullanmak",
+        "Harness araştırması/benchmark: src/freehand/runtime kütüphanesini kendi değerlendirme ortamına gömmek"
+      ],
+      "health": "Son commit: 2026-12-21 · Yıldız: 13.958 · Açık issue: 573 · Son sürüm: v0.1.6 (Preview, 2026-12-19; PyPI 0.1.6) · Fork: 1.168 · Değerlendirme: aktif — 2026-11-17'de açıldı, ilk ayda ~14K yıldız; neredeyse günlük commit ve haftalık preview sürüm.",
+      "stars": 13958,
+      "verdict_use": "Frontier model (Opus 5.5, GPT-6-astra, Gemini 4 Carbon) ile uzun ve pahalı kodlama görevleriniz varsa, token maliyetini düşürmek için kontrollü bir container'da denemek istiyorsanız; minimal harness fikrini araştırma/benchmark için kurcalayacaksanız.",
+      "verdict_skip": "Daha küçük/ucuz modellerle çalışıyorsanız; her komutta onay isteyen veya sandbox'lı bir araç zorunluysa; alpha/Preview yazılımı kritik iş akışına koyacaksanız; imzalı macOS paketi veya native Windows desteği şartsa.",
+      "theme": "diger",
+      "file": "repos/FreeHand.md"
+    },
+    {
       "slug": "freqtrade",
       "name": "freqtrade",
       "title": "freqtrade — kripto borsalarında backtest, optimizasyon ve canlı işlem yapan olgun açık kaynak bot",
@@ -2377,6 +2443,28 @@
       "file": "repos/herdr.md"
     },
     {
+      "slug": "HGhub",
+      "name": "HGhub",
+      "title": "HGhub — JavaScript eklentileriyle farklı kaynakları tek oynatıcıda toplayan Tauri tabanlı video oynatıcı",
+      "url": "https://github.com/Minireel/HGhub",
+      "language": "Rust",
+      "license": "PolyForm Noncommercial 1.0.0 (GitHub API'de NOASSERTION)",
+      "summary": "HGhub, içerik barındırmayan genel amaçlı bir video oynatıcıdır: uygulama boş gelir, izlenecek kaynakları kullanıcı JavaScript eklentisi (HPP protokolü) olarak kendisi içe aktarır. Tarama, arama, oynatma, favoriler, izleme geçmişi ve kaldığın yerden devam etme tek arayüzde toplanır; HLS ve normal video, hat/kalite/çözümleyici (parser) değiştirme desteklenir. Rust + Tauri 2 + React + TypeScript ile…",
+      "use_cases": [
+        "Kendi içerik kaynaklarını (dizi/film/reels/Canlı yayın) tek masaüstü + mobil oynatıcıda birleştirmek isteyenler",
+        "Kendi kaynağına eklenti yazmak: HPP protokolü ve \"Agent ile eklenti geliştirme rehberi\" belgelenmiş",
+        "Windows ve Android'de aynı arayüzle izleme; Linux (.deb/.AppImage), macOS (.dmg) ve imzasız iOS (.ipa) derlemeleri de yayınlanıyor",
+        "Yerel kütüphane yönetimi: favoriler, izleme geçmişi, takip (追更), eklentinin sunduğu bulut listelerini yerele aktarma",
+        "Çevrimdışı/platform dışı akışları onaylı şekilde sistem oynatıcısına devretmek (HTTP(S), magnet, ed2k, rtsp, rtmp)"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 15.155 · Fork: 10.002 · Açık issue: 25 · Son commit: 2026-12-14 · Son push: 2026-12-18 · Son sürüm: v0.0.11 (2026-12-14) · Arşivli: hayır · Değerlendirme: aktif — 3 Kasım 2026'da oluşturuldu, ~7 haftada 15K yıldız ve 10K fork; son sürümden sonra da push devam ediyor, PR'lar düzenli merge ediliyor.",
+      "stars": 15155,
+      "verdict_use": "Kişisel kullanımda, kendi JS eklentilerinle (veya güvendiğin kaynaklarla) Windows/Android'de tek oynatıcıda film/dizi/canlı yayın izlemek istiyorsan; erken aşama ve kırıcı değişiklik riskini kabul ediyorsan; Tauri/Rust + eklenti mimarisiyle katkı vermeyi veya kendi eklentini yazmayı hedefliyorsan.",
+      "verdict_skip": "Ticari üründe veya gelir getiren bir hizmette kullanacaksan (lisans yasaklıyor); stabilite/destek garantisi, çoklu platform (macOS/iOS/Linux tam desteği), TV/IPTV, altyazı (ASS/DASH) şartsa; kurulum sonrası hazır içerik bekliyorsan; tek geliştirici riskini ve üçüncü taraf eklenti kodunun güvenlik yükünü taşımak istemiyorsan.",
+      "theme": "diger",
+      "file": "repos/HGhub.md"
+    },
+    {
       "slug": "HowToLiveBetter",
       "name": "HowToLiveBetter",
       "title": "HowToLiveBetter — 785 tavsiyenin her birini maliyet, fayda, kanıt derecesi ve birincil kaynağıyla yazan, Çin anakarasına göre kaleme alınmış açık kaynak yaşam kılavuzu",
@@ -2540,10 +2628,10 @@
         "Profil (12 maddelik, 100 puanlık rubrik), haftalık plan, carousel/story ve tek uzun içerikten bir haftalık üretim (/ig-repurpose).",
         "Başkalarının gönderilerine yorum, kendi gönderinin altında reply triyajı, keyword DM ve iş birliği pitch'i taslakları."
       ],
-      "health": "Son commit: 13 Eylül 2026 (d03c56b, toplam 2 commit) · Yıldız: 13.569 · Fork: 2.159 · Açık issue/PR: 95 (67 issue + 28 PR) · Son sürüm: yok (GitHub release/tag yok; plugin v1.0.0) · Değerlendirme: durgun / tek seferlik yayın — içerik olgun ve dürüst, ama 3 aydır bakım ve hata yanıtı yok; 26 dosya (13 SKILL.md, 6 Python aracı, hooks/rubric/slop JSON'ları), ana dalda test yok",
-      "stars": 13569,
+      "health": "Canlı (2026-12-21): Son commit: 13 Eylül 2026 (d03c56b, toplam 2 commit) · Yıldız: 13.937 · Fork: 2.217 · Açık issue/PR: 96 (68 issue + 28 PR; kapatılan issue 4) · Son sürüm: yok (GitHub release/tag yok; plugin v1.0.0) · Değerlendirme: durgun / tek seferlik yayın — GitHub API'de archived: false görünüyor (arşiv bayrağı kapalı) ama 13 Eylül'den beri tek push/commit yok, issue/PR yanıtı yok; fiilen arşivlik. 28 dosya (13 SKILL.md, 6 Python aracı, hooks/rubric/slop JSON'ları, voice şablonu, manifest), ana dalda test yok",
+      "stars": 13937,
       "verdict_use": "Claude Code'un var (ücretli plan), Reels/caption üreten tek kişilik bir hesabın var ve istediğin şey zayıf hook'u çekimden önce öldürmek, beat/caption lint'i ve swipe araştırması ise. voice.md'yi doldurup her çıktıyı kendin okuyarak basıyorsan değerli.",
-      "verdict_skip": "Otomatik yayın/yorum/DM botu, \"viral hook garantisi\", skorla kazanan seçme, aktif bakım/release veya Türkçe hazır formül beklentin varsa. 13.5k yıldız hype'ı; ana dal 3 aydır durgun ve PR'lardaki düzeltmeler (yol, disclosure, sayı ayrıştırma) henüz birleşmemiş.",
+      "verdict_skip": "Otomatik yayın/yorum/DM botu, \"viral hook garantisi\", skorla kazanan seçme, aktif bakım/release veya Türkçe hazır formül beklentin varsa. 13.9k yıldız hype'ı; ana dal 3 aydan uzun süredir durgun ve PR'lardaki düzeltmeler (yol, disclosure, sayı ayrıştırma) henüz birleşmemiş.",
       "theme": "ajan",
       "file": "repos/instagram-agent-skill.md"
     },
@@ -2944,6 +3032,28 @@
       "file": "repos/new-term-radar.md"
     },
     {
+      "slug": "no-ai-slop",
+      "name": "no-ai-slop",
+      "title": "no-ai-slop — AI yazımının 20+ klişe kalıbını yazarın sesini bozmadan temizleyen ajan becerisi",
+      "url": "https://github.com/petergyang/no-ai-slop",
+      "language": "Python",
+      "license": "MIT",
+      "summary": "Peter Yang'ın hazırladığı bir ajan becerisi (agent skill): Claude Code, Codex, ChatGPT gibi kodlama/sohbet ajanlarına \"keskin bir insan editör\" gibi davranmayı öğretiyor. skills/no-ai-slop/SKILL.md içindeki kurallar, \"It's not X. It's Y.\", \"What nobody tells you…\", \"Here's the thing\", süslü iki nokta açılışları, \"delve/leverage/robust\" gibi kelimeler, yapay zekâya özgü kapanış cümleleri gibi 20+…",
+      "use_cases": [
+        "Kendi yazdığın bülten, blog, LinkedIn/X taslağını \"AI gibi kokmadan\" düzeltmek (asıl hedef kitle: içerik üreticileri)",
+        "Ajanın ürettiği README, dokümantasyon veya duyuru metnini yayından önce süzgeçten geçirmek",
+        "Bir metinde hangi AI kalıplarının geçtiğini değiştirmeden raporlamak (detect modu)",
+        "Ekipte ortak bir \"yazım hijyeni\" kontrol listesi oluşturmak (eval.md'yi pre-push kontrolüne eklemek)",
+        "Şaka amaçlı: \"Draft an AI slop post about …\" ile kasten en cringe AI gönderisini üretmek (satir)"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 14.355 · Fork: 1.018 · Açık issue/PR: 32 (14 issue + 18 PR) · Son commit: 2026-09-02 · Son sürüm: v1.0.6 (2026-08-01) · Oluşturma: 2026-07-07 · Arşivli değil · Değerlendirme: durgun — 5,5 ayda 14 bin yıldız alan küçük bir Markdown becerisi; Eylül 2026'dan beri commit yok ve issue/PR birikiyor. Kod olmadığı için sık sürüm gerekmez ama topluluk düzeltmeleri birikmiş durumda.",
+      "stars": 14355,
+      "verdict_use": "İngilizce içerik üretiyorsan ve kendi taslaklarındaki AI kokusunu yazarın sesini koruyarak azaltmak istiyorsan; ajan çıktılarına hafif bir yayın öncesi süzgeç arıyorsan; MIT lisanslı, tek dosyalık, hemen kurulabilir bir çözüm yeterliyse.",
+      "verdict_skip": "Türkçe veya çok dilli yazım için doğrudan kullanacaksan (kural seti İngilizce); CI'da deterministik, ölçülebilir bir denetim arıyorsan; AI yazarlığı hakkında kanıt/karar bekliyorsan; düzenli bakım ve issue çözümü istiyorsan (son commit Eylül 2026).",
+      "theme": "diger",
+      "file": "repos/no-ai-slop.md"
+    },
+    {
       "slug": "nxnative",
       "name": "nxnative",
       "title": "nxnative — Switch ve Switch 2 oyunlarını Apple çipi üzerinde yerel olarak çalıştıran (emülatör değil) derleme aracı",
@@ -2964,6 +3074,28 @@
       "verdict_skip": "Eski iPhone/iPad veya Intel Mac kullanıyorsan; rehberli olmayan, test edilmemiş oyunlarda \"çalışır\" garantisi bekliyorsan; ücretsiz hesapla en ağır oyunları kurmak istiyorsan; yasal/ToS riskini göze alamıyorsan; Windows/Android'de oynamak istiyorsan.",
       "theme": "diger",
       "file": "repos/nxnative.md"
+    },
+    {
+      "slug": "Octop",
+      "name": "Octop",
+      "title": "Octop — tek süreçte web konsolu, CLI, IM kanalları ve zamanlanmış görevleri çalıştıran çok kullanıcılı, kendi sunucunda barındırılan AI asistan platformu",
+      "url": "https://github.com/TencentCloud/Octop",
+      "language": "Python",
+      "license": "MIT",
+      "summary": "Octop, Tencent Cloud'un açık kaynak yaptığı ve kendi makinesinde çalıştırdığın bir AI asistan platformu. Tek bir octop run süreci; web paneli, CLI'yı, Telegram/Discord/Feishu/DingTalk/WeChat/QQ gibi sohbet kanallarını ve cron görevlerini ayağa kaldırır; tüm veri ~/.octop/ altında (varsayılan SQLite, istenirse PostgreSQL) durur. Her kullanıcı kendi \"uzman\" ajanlarını (farklı prompt, model, kanal…",
+      "use_cases": [
+        "Ev içi / küçük ekip için ortak AI asistanı: bir admin, üyelere ayrı uzmanlar ve paylaşılan bilgi tabanları",
+        "Şirket içi IM köprüsü: Feishu/DingTalk/WeCom/Telegram gruplarından gelen görevleri ajana yönlendirme",
+        "Kişisel asistan: haftalık rapor, not düzenleme, doğal dille tanımlanan cron hatırlatıcıları",
+        "Geliştirici desteği: ACP ile kodlama görevini OpenCode veya Claude Code'a devretme, tarayıcı içi terminalden hata ayıklama",
+        "Web otomasyonu: headless Chromium ile form doldurma, ekran görüntüsü, uzak masaüstü kontrolü"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 13.727 · Fork: 1.944 · Açık issue/PR: 759 · Son commit: 2026-12-21 · Son sürüm: v1.0.3b12 (2026-12-11) · Oluşturma: 2026-07-08 · Arşivli: hayır · Değerlendirme: aktif — aynı gün commit, 10 gün önce sürüm; 5 ayda ~13.7K yıldız, ancak beta sürüm çizgisi ve yüksek issue sayısı olgunluk öncesi uyarı veriyor.",
+      "stars": 13727,
+      "verdict_use": "Ev/küçük ekip içinde kendi sunucunda çok kullanıcılı, çok kanallı (IM + web + cron) AI asistanı istiyorsan; ACP ile kodlama ajanlarını tek panele bağlamak ve MIT lisansıyla esnek kullanmak istiyorsan; beta riskini kabul edip düzenli güncelleme yapacaksan.",
+      "verdict_skip": "Üretim kritik, 7/24 kesintisiz bir sistem arıyorsan veya kararlı API/olgun sürüm şartsa; güvenlik ekibi olmadan uzak masaüstü ve shell erişimini açacaksan; sadece sade bir sohbet arayüzü yeterliyse (Open WebUI daha güvenli seçim).",
+      "theme": "diger",
+      "file": "repos/Octop.md"
     },
     {
       "slug": "ollaya",
@@ -3384,6 +3516,28 @@
       "file": "repos/photocraft.md"
     },
     {
+      "slug": "pixelfx",
+      "name": "pixelfx",
+      "title": "pixelfx — görüntü dosyası kullanmadan JavaScript ile çizilen 244 hazır pixel art oyun efekti ve kendi efektini yapmak için Claude Code skill'i",
+      "url": "https://github.com/patch-gg/pixelfx",
+      "language": "JavaScript",
+      "license": "MIT",
+      "summary": "pixelfx, oyunlarda kullanılan ateş, patlama, kılıç darbesi, buz, yıldırım, hava durumu, UI ve geçiş efektlerini PNG/sprite sheet yerine küçük JavaScript dosyaları olarak sunar: her efekt src/fx/<kategori>/<ad>.js içinde kodla piksel çizer, palet/ayna/seed ile yeniden renklendirilip canlı oynatılabilir. Tarayıcı oyunlarında (createFx/createAct) doğrudan çalışır; Godot, Unity, GameMaker gibi…",
+      "use_cases": [
+        "Tarayıcı (canvas, Phaser, PixiJS, Kaplay, three.js) pixel art oyunlarına sıfır bağımlılıkla canlı VFX eklemek",
+        "Godot/Unity/GameMaker/Defold/LÖVE/Bevy için tüm kütüphaneyi veya seçili efekti sprite sheet + JSON olarak dışa aktarmak",
+        "Tek bir efektin paletini değiştirip (ör. mavi ateş, pembe şifa) oyunun renk paletine uydurmak",
+        "Claude Code ajanına skills/pixelfx skill'ini kurup oyuna özel efekt ürettirmek/düzenletmek (\"bu vuruş havada kalmış, daha tok yap\")",
+        "Vuruş hissi için karakter animasyonu + temas dondurma + hedef tepkisi zamanlamasını (act verisi) kendi karakterine uyarlamak"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 13.525 · Fork: 1.682 · Açık issue/PR: 26 · Son commit: 2026-11-12 · Son push: 2026-11-13 · Son sürüm: yok (GitHub release 404; package.json 0.3.1) · Arşivli: hayır · Değerlendirme: bakımda — 7 haftada 13.5K yıldız toplayan çok popüler bir lansman, ancak son 5-6 haftadır yeni commit yok ve bilinen export hatası için açılan PR birleştirilmemiş; aktif geliştirme bekleniyorsa riskli.",
+      "stars": 13525,
+      "verdict_use": "Pixel art tarayıcı oyununda hızlıca çeşitli ve yeniden renklendirilebilir VFX istiyorsan; Claude Code/ajanla efekt üretip mevcut 244 efektten referans almak istiyorsan; MIT lisans ve motor bağımsız sprite sheet export önemliyse; kod tabanını okuyup kendi efektini yazmaya hevesliysen.",
+      "verdict_skip": "Uzun süreli bakım/API stabilitesi ve düzenli sürüm sözü arıyorsan; premultiplied alpha hatası düzeltilmiş bir sprite sheet export'una hemen ihtiyacın varsa (PR #17 birleşmemiş); resmi Godot/Unity portu veya npm paketi şartsa; AI aboneliği ve görsel iterasyon olmadan salt hazır asset paketi istiyorsan.",
+      "theme": "diger",
+      "file": "repos/pixelfx.md"
+    },
+    {
       "slug": "playwright-cli",
       "name": "playwright-cli",
       "title": "playwright-cli — kodlama ajanları için Playwright tarayıcı kontrol CLI’si",
@@ -3626,6 +3780,28 @@
       "file": "repos/replica-skill.md"
     },
     {
+      "slug": "rscode",
+      "name": "rscode",
+      "title": "rscode — Visual Studio Code'un Rust ile yeniden yazılmış, Electron'suz yerel sürümü",
+      "url": "https://github.com/rokartur/rscode",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "summary": "RSCode, VS Code 1.151.0'ın arayüzünü, editörünü ve servislerini Electron yerine Rust + GPUI ile baştan yazar; eklentiler ise Bun üzerinde çalışan VS Code extension host'unda değişmeden çalışır. Ayarlarını, kısayollarını ve eklentilerini VS Code'dan taşır (macOS, Linux, Windows); varsayılan eklenti mağazası Open VSX. Telemetri, Microsoft servisleri, AI özellikleri ve uzak bağlantı/tünel desteği…",
+      "use_cases": [
+        "Electron/VS Code'un bellek ve açılış yükünden şikâyetçiyseniz ama VS Code düzenini ve kısayollarını bırakmak istemiyorsanız",
+        "VS Code eklentilerine (özellikle webview kullanmayanlara) ihtiyaç duyup AI/Microsoft servisleri istemiyorsanız",
+        "Telemetrisiz, açık kaynaklı (Apache-2.0, VS Code MIT kodu üzerine) bir editör arayan kurumlar",
+        "Eski/zayıf donanımlı dizüstünde hafif bir editör denemek isteyenler",
+        "Rust/GPUI tabanlı editör geliştirmelerini incelemek veya beslemek isteyen meraklılar"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 14.332 · Fork: 870 · Açık issue/PR: 395 · Son commit: 2026-12-21 · Son sürüm: v1.151.0.5 (2026-12-21) · Oluşturma: 2026-11-25 · Değerlendirme: aktif — açılalı 26 gün olmasına rağmen günlük commit, neredeyse haftada 4 sürüm; ancak tek kişilik ve genç bir proje.",
+      "stars": 14332,
+      "verdict_use": "VS Code düzenini/eklentilerini düşük bellekli, telemetrisiz, açık kaynaklı bir editörde denemek istiyorsan; AI/uzak geliştirme bağımlı olmayan, deneysel ve izole bir geliştirme ortamına açıksan; son sürüm regresyonlarını sorun etmeyecek kadar erken deneme yapmayı planlıyorsan.",
+      "verdict_skip": "Üretimde veya tek kritik geliştirme ortamıysan; devcontainer/SSH remote, AI entegrasyonu veya stabil eklenti uyumluluğu şartsa; sürdürülebilirlik ve uzun vadeli güvenceli bakım (tek kişi + 26 günlük proje) arıyorsan; Windows'ta tam destekli, test edilmiş sürüm gerekliyse.",
+      "theme": "diger",
+      "file": "repos/rscode.md"
+    },
+    {
       "slug": "RSI-Anything",
       "name": "RSI-Anything",
       "title": "RSI-Anything — Dünya modeli (world model) tahminleriyle kendini yinelemeli olarak geliştiren, alan-bağımsız ajan çerçevesi",
@@ -3646,6 +3822,28 @@
       "verdict_skip": "Üretim sistemine hemen gömmek istiyorsanız (1 haftalık proje, dış doğrulama yok); A800 sınıfı GPU'nuz yoksa tam deneyleri (kod onarım eğitimi) planlıyorsanız; sadece olgun, savaş testinden geçmiş bir ajan framework'ü (LangGraph vb.) arıyorsanız; \"RSI iddiası\"nın bağımsız kanıtını bekleyen bir değerlendirmeci iseniz.",
       "theme": "ajan",
       "file": "repos/RSI-Anything.md"
+    },
+    {
+      "slug": "rune",
+      "name": "rune",
+      "title": "rune — Anomaly'nin kendi çizicisi, metin yığını ve yaylarıyla gelen GPU tabanlı native Rust UI çatısı",
+      "url": "https://github.com/anomalyco/rune",
+      "language": "Rust",
+      "license": "MIT",
+      "summary": "Rune, OpenCode ekibinin (Anomaly) Rust ile yazdığı native UI çatısıdır. macOS, Windows, Linux, iOS ve deneysel web hedeflerinde aynı kodla çalışır; kendi GPU çizicisi (Apple'da Metal, diğerlerinde wgpu), Taffy tabanlı düzen motoru, Parley tabanlı metin yığını ve \"spring\" (yay) animasyonları vardır. En ayırt edici yanı: her uygulama başsız (headless) çalışabilir — bir kodlama ajanı arayüzü PNG'ye…",
+      "use_cases": [
+        "Rust ile tek kod tabanından masaüstü + mobil + web hedefleyen native uygulama yazmak (OpenCode Desktop ve Hex bu çatıyla taşınıyor)",
+        "Kodlama ajanına UI yaptırıp çıktıyı PNG, eleman ağacı ve betikli girdiyle otomatik doğrulatmak",
+        "Spring animasyonu ve 120 Hz akıcılık ürünün \"hissi\"nin parçası olan araçlar geliştirmek",
+        "Electron/Chromium kabuğunu hafif native kabukla değiştirmek (bellek ve dağıtım boyutu hedefi)",
+        "rune-kit bileşen kütüphanesi ve rune bundle ile imzalı masaüstü paketi üretmek"
+      ],
+      "health": "Son commit: 21 Aralık 2026 · Yıldız: 13.480 · Açık issue: 149 · Son sürüm: yok (GitHub release/etiket yok; \"no releases yet\", 0.0.0-dev.N crates.io anlık görüntüleri) · Fork: 602 · Oluşturma: 22 Ekim 2026 · Değerlendirme: aktif — son push 21 Aralık 2026, günlük commit; ancak hâlâ pre-release ve release hattı yok.",
+      "stars": 13480,
+      "verdict_use": "Lisansta MIT istiyorsan ve ajanın UI üzerinde başsız PNG/ağaç doğrulamasıyla çalışacağı bir araç/prototip geliştiriyorsan; git pin yönetimini ve kırıcı değişiklik riskini şimdilik göze alabiliyorsan; Anomaly ekosistemine yakınsan.",
+      "verdict_skip": "Kararlı API, release hattı, test kapsamı ve uzun ömürlü üretim desteğine ihtiyaç duyan müşteri ürünleri için; PR ile katkı vermen gerekiyorsa; Linux Vulkan/Windows GPU uyumluluğu sunucu veya zayıf GPU'larda kritikse; ekibin Rust ve GPU arayüz çatılarına yabancıysa.",
+      "theme": "diger",
+      "file": "repos/rune.md"
     },
     {
       "slug": "rust-anything",

@@ -1,6 +1,6 @@
 # github-okuma kataloğu
 
-> Üretildi: 2026-12-21 13:52 · Kaynak: `repos/*.md` (203 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-21 13:54 · Kaynak: `repos/*.md` (212 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
@@ -143,7 +143,7 @@ _Beceriler, metod paketleri, orkestrasyon, terminal_
 - **herdr** — herdr, terminalde çalışan kodlama ajanlarını (Claude Code, Codex, Cursor, OpenCode, Grok vb.) workspace → tab → pane hiyerarşisinde barındıran bir… · [repo](https://github.com/herdrdev/herdr) · Rust · Apache-2.0 · ⭐ 54.012
 - **humanizer** — Humanizer, bir kodlama/yazı ajanına metindeki sık rastlanan AI yazım kalıplarını bulup daha doğal ve doğrudan biçimde yeniden yazması için talimat… · [repo](https://github.com/blader/humanizer) · MIT · ⭐ 76.450
 - **i-have-adhd** — Tek bir SKILL.md dosyasındaki 10 kuralla kodlama ajanının çıktısını yeniden şekillendiriyor: ilk satır yapılacak iş olur, çok adımlı iş numaralanır… · [repo](https://github.com/ayghri/i-have-adhd) · Python (içerik ağırlıklı SKILL.md + Node/sh/PowerShell kancaları; Pi/OMP için TypeScript eklentisi) · MIT · ⭐ 63.830
-- **instagram-agent-skill** — Claude Code'a kurulan 13 skill (/ig-reel, /ig-viral, /ig-caption … /ig-audit) bir Instagram hesabının yazım işlerini yürütür: fikirden Reels… · [repo](https://github.com/Jakeschincariol/instagram-agent-skill) · Python · MIT · ⭐ 13.569
+- **instagram-agent-skill** — Claude Code'a kurulan 13 skill (/ig-reel, /ig-viral, /ig-caption … /ig-audit) bir Instagram hesabının yazım işlerini yürütür: fikirden Reels… · [repo](https://github.com/Jakeschincariol/instagram-agent-skill) · Python · MIT · ⭐ 13.937
 - **jcode** — Terminalde çalışan bir AI kodlama agent'ı (harness): TUI arayüzü, oturum yönetimi, araçlar, hafıza ve çoklu-agent koordinasyonunu sağlar; modeli sen… · [repo](https://github.com/1jehuang/jcode) · Rust · MIT · ⭐ 22.266
 - **marketingskills** — Claude Code, Codex, Cursor gibi ajanlara pazarlama işini yaptıran bir beceri (skill) paketi. 53 ayrı beceri var: dönüşüm oranı iyileştirme (CRO)… · [repo](https://github.com/coreyhaines31/marketingskills) · Markdown (beceriler) + JavaScript (CLI'lar) · MIT · ⭐ 64.089
 - **omux** — omux, birden çok Claude Code / Codex oturumunu tek pencerede toplayan, SwiftUI + SwiftTerm ile yazılmış yerel bir macOS uygulaması. Her proje bir… · [repo](https://github.com/onurozcan/omux) · Swift · MIT · ⭐ 194

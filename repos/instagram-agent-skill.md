@@ -23,7 +23,7 @@ Claude Code'a kurulan 13 skill (`/ig-reel`, `/ig-viral`, `/ig-caption` … `/ig-
 - **Humanizer kapsamı dürüst:** görünmez Unicode karakterleri ve 154 kalıp sözü otomatik temizler; cümle şekli gerektirenleri (üçlü yapılar, "not just X, it's Y") regex'le bozmayıp işaretler. Yerel sezgisel panelin GPTZero vb. olmadığı yazılı.
 
 ## Dezavantajlar
-- **Bakım yok:** repo 13 Eylül 2026'da aynı gün 2 commit ile açılmış, o günden beri (17 Aralık itibarıyla) push yok; release/tag yok (plugin.json'daki v1.0.0 yalnız manifest). Tek katkıcı (otobüs faktörü 1), 13.569 yıldıza karşın 67 açık issue + 28 açık PR, kapatılan issue yalnız 4. Tracker'ın çoğu gürültü ("Karan Bhai", "Telangana Create YouTube"…) ama gerçek düzeltmeler de yanıtsız bekliyor.
+- **Bakım yok:** repo 13 Eylül 2026'da aynı gün 2 commit ile açılmış, o günden beri (21 Aralık 2026 itibarıyla) push yok; release/tag yok (plugin.json'daki v1.0.0 yalnız manifest). Tek katkıcı (otobüs faktörü 1), 13.937 yıldıza karşın 68 açık issue + 28 açık PR, kapatılan issue yalnız 4. Tracker'ın çoğu gürültü ("Karan Bhai", "Telangana Create YouTube"…) ama gerçek düzeltmeler de yanıtsız bekliyor.
 - **Ana dalda doğrulanmış hatalar:** humanizer, ücretli ortaklık (@handle) içeren satırda handle'ı slop sözlüğüne kurban eder — denendi: `@iconic.example` → `@known.example`. Kapanış klişesi silinince sarkan bağlaç kalır: "Stop scrolling and follow for more!" → "And!". Slop sözlüğündeki hashtag ipucu hâlâ "LinkedIn stopped rewarding the wall" diyor (kardeş repodan kopya). `swipe.py` rakam dışı her şeyi sildiği için Instagram'ın "1.2M / 48.3K" gösterimini 12 / 483 okur — outlier sıralaması sessizce bozulur.
 - **Kurulum yol hatası:** dört skill'in talimatları çıplak `python3 hookscore.py …` yazar; Claude Code skill klasöründe değil çalışma dizininde çalıştığı için global/plugin kurulumunda bu komutlar bulunamaz (açık PR #92 ve issue #46). Tam yolla çalıştırmak gerekir; Claude sohbetine tek SKILL.md yapıştırmak da beş aracı kaybettirir (README söyler).
 - **Hook skoru kazanan seçmez:** yazarın kendi verisiyle AUC 0.56. Değeri zayıf hook'u ucuza öldürmekte; iki iyi aday arasında seçim yine senin retention (izleyici tutma) grafiğinle olur. Ölçümün kendisi Instagram'dan değil YouTube Shorts'tan (74 hook) ve ölçüm betiği repoda yok — yeniden üretilemez.
@@ -31,8 +31,8 @@ Claude Code'a kurulan 13 skill (`/ig-reel`, `/ig-viral`, `/ig-caption` … `/ig-
 - **İngilizce merkezli:** 26 hook formülü, 154 sözlüklü slop listesi ve skorlayıcı İngilizce konuşma varsayar; Türkçe üreticide `slop.json` ve `hooks.json` elle uyarlanmadan skorlar anlamsızlaşır.
 
 ## Repo sağlığı
-- Son commit: **13 Eylül 2026** (`d03c56b`, toplam 2 commit) · Yıldız: **13.569** · Fork: **2.159** · Açık issue/PR: **95** (67 issue + 28 PR) · Son sürüm: **yok** (GitHub release/tag yok; plugin v1.0.0)
-- Değerlendirme: **durgun / tek seferlik yayın** — içerik olgun ve dürüst, ama 3 aydır bakım ve hata yanıtı yok; 26 dosya (13 SKILL.md, 6 Python aracı, hooks/rubric/slop JSON'ları), ana dalda test yok
+- Canlı (2026-12-21): Son commit: **13 Eylül 2026** (`d03c56b`, toplam 2 commit) · Yıldız: **13.937** · Fork: **2.217** · Açık issue/PR: **96** (68 issue + 28 PR; kapatılan issue 4) · Son sürüm: **yok** (GitHub release/tag yok; plugin v1.0.0)
+- Değerlendirme: **durgun / tek seferlik yayın** — GitHub API'de `archived: false` görünüyor (arşiv bayrağı kapalı) ama 13 Eylül'den beri tek push/commit yok, issue/PR yanıtı yok; fiilen arşivlik. 28 dosya (13 SKILL.md, 6 Python aracı, hooks/rubric/slop JSON'ları, voice şablonu, manifest), ana dalda test yok
 
 ## Best practices
 - **Senaryo:** İlk kurulum → **Nasıl kullanılır:** Önce `templates/voice.md`'yi `~/.claude/instagram/voice.md` olarak kopyalayıp doldur (veya kendi 3 Reels'ini gönderip "voice.md'mi yaz" de); kanıt/sayı bölümünü boş bırakma, yoksa her taslak `{{your number}}` döner.
@@ -51,4 +51,4 @@ Claude Code'a kurulan 13 skill (`/ig-reel`, `/ig-viral`, `/ig-caption` … `/ig-
 
 ## Karar özeti
 - ✅ **Kullan:** Claude Code'un var (ücretli plan), Reels/caption üreten tek kişilik bir hesabın var ve istediğin şey zayıf hook'u çekimden önce öldürmek, beat/caption lint'i ve swipe araştırması ise. voice.md'yi doldurup her çıktıyı kendin okuyarak basıyorsan değerli.
-- ❌ **Kullanma:** Otomatik yayın/yorum/DM botu, "viral hook garantisi", skorla kazanan seçme, aktif bakım/release veya Türkçe hazır formül beklentin varsa. 13.5k yıldız hype'ı; ana dal 3 aydır durgun ve PR'lardaki düzeltmeler (yol, disclosure, sayı ayrıştırma) henüz birleşmemiş.
+- ❌ **Kullanma:** Otomatik yayın/yorum/DM botu, "viral hook garantisi", skorla kazanan seçme, aktif bakım/release veya Türkçe hazır formül beklentin varsa. 13.9k yıldız hype'ı; ana dal 3 aydan uzun süredir durgun ve PR'lardaki düzeltmeler (yol, disclosure, sayı ayrıştırma) henüz birleşmemiş.
