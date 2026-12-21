@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-21 13:57",
+  "generated": "2026-12-21 13:59",
   "source": "repos/*.md",
-  "count": 220,
+  "count": 229,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -212,6 +212,28 @@
       "file": "repos/ai-job-search.md"
     },
     {
+      "slug": "AIHOT",
+      "name": "AIHOT",
+      "title": "AIHOT — kendi kaynaklarınla LLM destekli günlük sektör bülteni üreten, kendine barındırılan haber sitesi çatısı",
+      "url": "https://github.com/KKKKhazix/AIHOT",
+      "language": "TypeScript",
+      "license": "MIT",
+      "summary": "AIHOT, Çinli içerik üreticisi \"数字生命卡兹克\"ın işlettiği aihot.news AI haber sitesinin motoru. Altı tür kaynaktan (RSS, web listesi, JSON API, X hesabı, WeChat hesapları, betikle itilen içerik) haber toplar; her haberi önce ön elemeden geçirir, sonra aynı puanlama ölçütüyle bağımsız iki kez LLM'e puanlatır, eşiği geçeni seçip Çince başlık/özet yazdırır. Aynı olayı anlatan farklı kaynakları tek…",
+      "use_cases": [
+        "Hukuk, İK, finans, madencilik gibi bir alanda kendi günlük \"sektör nabzı\" bülten sitesini kurmak",
+        "Bir takımın sabah toplantısı öncesi otomatik hazırlanan günlük özet sayfası (web + RSS + e-posta/Feishu/DingTalk/GitHub tarzı push kancaları)",
+        "Ajana beslenecek temiz, kaynağı izlenebilir sektör haberi akışı: MCP sunucusu, /api/v1, RSS, llms.txt ve Agent Markdown çıktıları",
+        "Rakip/ürün takibi: seçili şirket sayfaları ve konu sayfalarıyla (şirket, yön, içerik türü) odaklı izleme",
+        "Editöryal filtreyi sayısallaştırmak: kendi etiketlediğin 100–200 örnekle SelectBench/eval-selection.ts üzerinden puanlama standardını kalibre etmek"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 12.394 · Fork: 2.830 · Açık issue: 0 · Açık PR: 0 (toplam 557 PR açılmış) · Son commit: 2026-12-21 · Son sürüm: yok (tag/release yok) · Son push: 2026-12-21 · Oluşturulma: 2026-09-28 · Ana sayfa: aihot.news · Değerlendirme: aktif — 12 Aralık–21 Aralık arasında 100'den fazla commit (gün içi sık push); 9 issue'nun tamamı kapatılmış; ancak sürüm etiketi yayımlanmıyor ve üst sürüm senkronu garanti edilmiyor.",
+      "stars": 12394,
+      "verdict_use": "Bir sektörde düzenli yayın yapan içerik/intel ekibiysen; kaynak listesi ve \"neyin önemli olduğu\" bilgisi sende varsa; LLM API maliyetini karşılayabiliyor, Docker/PostgreSQL işletebiliyor ve puan kalibrasyonuna emek verebiliyorsan; ajanların da okuyacağı tek kaynaklı bir yayın katmanı istiyorsan.",
+      "verdict_skip": "Sıfır bakımlı bir haber okuyucu uygulaması arıyorsan; LLM maliyeti/anahtar bağımlılığı istemiyorsan; Çince arayüz/dokümantasyonla uğraşmak istemiyorsan; üst sürüm güncellemelerinin düzenli yayımlandığı, sürümlü ve garantili bir kütüphane bekliyorsan; yalnızca 3-5 RSS'i statik olarak özetlemek yeterliyse.",
+      "theme": "diger",
+      "file": "repos/AIHOT.md"
+    },
+    {
       "slug": "anatomy",
       "name": "anatomy",
       "title": "anatomy — Bir fikri \"çalışan bir makine\" olarak çizen agent skill'i (izometrik, interaktif, baskıya hazır)",
@@ -254,6 +276,28 @@
       "verdict_skip": "Hazır, bakımlı ve lisansı net bir çözüm bekliyorsan; tek dosyanın kod kalitesini düzelteceğine inanıyorsan; 6 aydır güncellenmemiş bir metni güncel model davranışı için otorite sayacaksan.",
       "theme": "ajan",
       "file": "repos/andrej-karpathy-skills.md"
+    },
+    {
+      "slug": "anti-slop",
+      "name": "anti-slop",
+      "title": "anti-slop — AI kodlama ajanlarına \"AI kokan\" jenerik arayüz, metin ve kodu filtreleyen kural kitabı",
+      "url": "https://github.com/miqdadbadjuber/anti-slop",
+      "language": "Python",
+      "license": "MIT",
+      "summary": "anti-slop bir stil rehberi değil, bir filtredir: AI ajanı arayüz, web sayfası, kullanıcıya dönük metin veya kod yorumu üretirken/düzenlerken okuduğu kurallarla \"slop\" (jenerik AI çıktısı) kalıplarını eler — mor gradientler, uydurma istatistikler, gereksiz emoji, \"NEXT-GEN\" rozetleri, sahte terminal pencereleri, dolgu yorumlar. Çekirdek dosya üç kademede 40 kural, bir \"Liveliness Toolkit\" ve…",
+      "use_cases": [
+        "Claude Code, Codex, Cursor, Antigravity, Cline, Kimi Code, Pi, OpenCode, DeepSeek Harness gibi 17+ ajanda \"AI slop\" kalıplarını her oturumda devrede tutmak (npx antislop-ai veya npx skills add miqdadbadjuber/anti-slop)",
+        "Var olan bir sayfayı/PR'ı sonradan denetlemek: \"After\" modu numaralı bulgular listesi ve onay sonrası düzeltme raporu verir (--mode after; during inşa sırasında yönlendirir)",
+        "Pazarlama metni, başlık, CTA ve landing sayfası yazımındaki abartıyı ve uydurma rakamları kesmek (antislop-copywriting)",
+        "Erişilebilirlik ve mobil düzen kontrolü: WCAG kontrast denetleyicisi (contrast-check.py, MCP aracı), klavye/odak durumları, taşan ızgaralar, dokunma hedefleri",
+        "AI'ın yazdığı koddaki gürültülü yorumları temizlemek (antislop-code; çalıştırılabilir koda dokunmaz)"
+      ],
+      "health": "Canlı (2026-12-21): Son commit: 21 Aralık 2026 (\"v4.1.3: community maintenance round\") · Yıldız: 11.709 · Fork: 774 · Açık issue/PR: 4 · Son sürüm: v4.1.3 (21 Aralık 2026) · Değerlendirme: aktif — 7 Ağustos 2026'da açıldı, ~4,5 ayda 11,7K yıldız; aynı gün sürüm ve topluluk PR'larıyla günlük bakımda, issue sayısı düşük.",
+      "stars": 11709,
+      "verdict_use": "AI ajanıyla sürekli web arayüzü/landing sayfası/metin üretiyorsanız ve \"AI kokusu\" sürekli geri geliyorsa; DESIGN.md ile kendi tasarım yönünüzü zaten belirleyebiliyorsanız; PASS/FAIL raporu gibi denetlenebilir bir teslim kapısı; 17+ ajanı tek kurulumla kapsamak istiyorsanız; tek dosyalık (antislop.md) denemeyle başlamaktan çekinmiyorsanız.",
+      "verdict_skip": "Tasarım yönünü ajanın üretmesini bekliyorsanız (bu repo tam tersini yapar); kısa oturumlarda ~52 KB çekirdek yükünü kaldıramıyorsanız; kısıtlı izinli, denetlenmiş skill seti şart olan hassas/kurumsal ortamlarda geniş Bash/ağ iznini kabul edemiyorsanız; kanıtlanmış benchmark/olgunluk ve çok geliştiricili sürdürülebilirlik arıyorsanız; yalnız backend/veri işi yapıyorsanız (çekirdek bu işlere zaten uygulanmaz).",
+      "theme": "diger",
+      "file": "repos/anti-slop.md"
     },
     {
       "slug": "anydoc",
@@ -544,22 +588,22 @@
     {
       "slug": "cindy",
       "name": "Cindy",
-      "title": "Cindy — Claude Code, Codex ve modelleri tek yerel AI ajanında birleştiren istemci",
+      "title": "Cindy — Claude Code, Codex ve Pi'yi masaüstü ve telefonda tek çalışma alanında birleştiren açık kaynak AI ajan istemcisi",
       "url": "https://github.com/makecindy/cindy",
       "language": "TypeScript",
-      "license": "Apache-2.0 (istemci deposu; sunucu kodu bu repoda değil)",
-      "summary": "Cindy, Electron masaüstü ve Expo/React Native mobil istemcilerinden oluşan; Claude Code ve Codex gibi ajan altyapılarını, modelleri ve araçları tek çalışma alanında birleştirmeyi amaçlayan açık kaynak bir projedir. Görev sırasında model veya ajan altyapısı değiştirme, paralel ajanlarla çalışma ve yerel dosyalarla etkileşim gibi özellikler sunar. Bu repo istemci kodudur; arka uç ayrı ve açık…",
+      "license": "Apache-2.0 (istemci deposu; sunucu kodları bu repoda değil)",
+      "summary": "Cindy, Electron masaüstü (macOS/Windows/Linux) ve Expo/React Native mobil (iOS/Android) istemcilerinden oluşan açık kaynak bir AI ajan uygulamasıdır. Claude Code, Codex ve Pi ajan altyapılarını (harness) kendi arayüzünde çalıştırır; görev sırasında birinden diğerine geçerken işin özetini (handoff) devreder. Mevcut Claude/ChatGPT abonelikleri, kendi API anahtarları, yerel modeller (Ollama…",
       "use_cases": [
-        "Claude Code ve Codex’i aynı masaüstü/mobil istemcide kullanmak",
-        "Görev sırasında farklı model ve ajan altyapıları arasında geçiş yapmak",
-        "Ajanları planlama, paralel yürütme ve gözden geçirme adımlarında birleştirmek",
-        "Yerel dosyalar ve oturum açılmış uygulamalar üzerinde ajanla çalışmak",
-        "MCP, beceriler ve zamanlanmış işler aracılığıyla araç/otomasyon bağlamak"
+        "Claude Code, Codex ve Pi'yi tek masaüstü/mobil uygulamada kullanmak, görev ortasında harness değiştirmek",
+        "Paralel \"lead + worker\" ajan ekibiyle ayrı Git worktree'lerde çalışıp bağımsız gözden geçirme yapmak",
+        "Açılan PR'ları arka planda izletmek: başarısız CI, yorum ve merge çakışmalarını ajanla çözdürmek (GitHub/GitLab)",
+        "Telefondan masaüstüne bağlanıp aynı oturumu sürdürmek, dosyalara bakmak veya uzak masaüstünü kullanmak",
+        "Masaüstü uygulamaları/tarayıcıyı kullanma, Word/PowerPoint/Excel üretme, görsel/video ve sesli etkileşim"
       ],
-      "health": "Canlı (2026-12-03): Yıldız: 10.952 · Fork: 1.440 · Açık issue/PR: 4.611 · Son push: 2026-12-03 · Son sürüm: v0.1.155 (2026-12-02) · Son commit: 23 Ekim 2026 · Yıldız: 3.320 · Açık issue: 1.906 · Son sürüm: v0.1.115 (23 Ekim 2026)",
-      "stars": 10952,
-      "verdict_use": "Farklı agent altyapılarını ve modelleri tek masaüstü/mobil çalışma alanında birleştirmek istiyor, bulut ve telemetry tercihlerini kabul ediyorsan.",
-      "verdict_skip": "Tam self-hosting, sıfır telemetry/harici servis veya olgun ve düşük değişkenlikli kurumsal platform şartsa.",
+      "health": "Canlı (2026-12-21): Yıldız: 11.362 · Fork: 1.573 · Açık issue: 1.598 (açık PR ile toplam 3.297) · Son commit: 2026-12-21 · Son sürüm: v0.1.192 (2026-12-18; beta v0.1.198-beta, 2026-12-21) · Oluşturma: 2026-07-22 · Değerlendirme: aktif — arşivlenmemiş (canlı API archived=false; kullanıcı listesindeki \"ARCHIVED\" işareti güncel veriyle çelişiyor). Günlük commit ve neredeyse günlük beta sürüm akışı var; yüksek issue/PR hacmi ve ayrı backend uzun vadeli kararlılığı belirsiz kılıyor.",
+      "stars": 11362,
+      "verdict_use": "Farklı ajan altyapılarını ve modelleri tek masaüstü/mobil çalışma alanında birleştirmek, telefondan masaüstüne erişmek ve güçlü otomasyon/paralel ajan akışları istiyor; bulut ve telemetry tercihlerini bilinçli seçip yönetabiliyorsan.",
+      "verdict_skip": "Tam self-hosting, sıfır harici servis/telemetry veya düşük issue yükü ve olgun kurumsal kararlılık şartsa; hafif, hızlı kurulan bir araç arıyorsan.",
       "theme": "ajan",
       "file": "repos/cindy.md"
     },
@@ -606,6 +650,28 @@
       "verdict_skip": "4+ kişilik şirkette v2 Remotion kitini lisanssız kullanacaksanız; gerçekçi yüz/fotoğrafik görüntü şartsa; token bütçesi kısıtlıysa (kör testte ~3 kat maliyet); tek bakımcı riskini üretim bağımlılığında kabul edemiyorsanız; her kayda kredi incelemesi yapacak vaktiniz yoksa.",
       "theme": "diger",
       "file": "repos/cinetic.md"
+    },
+    {
+      "slug": "Claude-Cage",
+      "name": "Claude-Cage",
+      "title": "Claude-Cage — Claude Code ve Claude Desktop'ı ağ ve parmak izi izolasyonlu yerel Debian VM'ine hapseden masaüstü çalışma tezgahı",
+      "url": "https://github.com/Lee-xeo/Claude-Cage",
+      "language": "Go",
+      "license": "MIT",
+      "summary": "Claude Code ve Claude Desktop'ı ana bilgisayardan ayrı, hafif bir Debian 13 sanal makinesinde (Lima + gvisor-tap-vsock) çalıştırır; terminal, tarayıcı, code-server düzenleyici ve Claude Desktop'ı tek pencerede toplar. Ağ trafiğini kendi gömülü Mihomo çekirdeği ve kullanıcının proxy düğümü üzerinden geçirir; zaman dilimi/dil gibi parmak izi ayarlarını proxy IP'siyle eşitler. Amaç, Claude…",
+      "use_cases": [
+        "Claude Code'u ana makinedeki SSH anahtarları, oturum çerezleri ve kişisel dosyalardan ayrı bir VM'de koşturmak.",
+        "Aynı çalışma tezgahında terminal + tarayıcı + düzenleyici ile proje geliştirmek; proje klasörünü bilinçli olarak paylaştırmak.",
+        "Birden çok Claude Code aboneliğini yönetmek: kota takibi, yeni oturuma hesap atama, yetkiyle geçmiş oturumu sürdürme.",
+        "Farklı çıkış IP'si ve parmak izi gereken senaryolarda Clash/Mihomo aboneliklerini içe alıp zincirleme proxy kurmak; kritik ağ kontrolü başarısızsa ortam çevrimdışı kalır.",
+        "Telefondan (Android/iPhone) masaüstündeki oturumu sürdürmek, araç onaylarını vermek veya uzaktaki tarayıcıyı kullanmak."
+      ],
+      "health": "Yıldız: 12.192 · Fork: 1.413 · Açık issue: 221 (9 açık PR) · Son commit: 2026-12-21 · Son sürüm: v0.2.7 (2026-12-19) · Ön sürüm: v0.2.8-rc (2026-12-20) · Oluşturma: 2026-10-31 · Arşivde değil · MIT lisansı; gömülü Mihomo GPL-3.0 · Değerlendirme: aktif — kurulduğundan 7 haftada 12 binden fazla yıldız; commit'ler ve sürümler birkaç günlük aralıklarla sürüyor, issue yükü hızlı büyüyor.",
+      "stars": 12192,
+      "verdict_use": "Claude Code/Desktop'u ana makineden ağır biçimde ayırmak, farklı çıkış IP'si ve parmak izi kullanmak, birden çok Claude aboneliğini tek yerden yönetmek veya telefondan oturumu sürdürmek istiyorsan; hazır proxy düğümün varsa ve 0.2.x sürümlerinin kırılganlığını göze alıyorsan.",
+      "verdict_skip": "Proxy/hesap yönetimi istemiyor, yalnızca basit dosya sandbox'ı arıyorsan; üretim ortamında kararlı, API'si oturmuş ve düşük issue yükü olan bir araç şartsa; her projeyi ayrı güvenlik sınırıyla izole etmeyi zorunlu tutuyorsan (aynı yapılandırmada projeler aynı VM'i paylaşır).",
+      "theme": "diger",
+      "file": "repos/Claude-Cage.md"
     },
     {
       "slug": "claude-code-aso-skill",
@@ -804,6 +870,28 @@
       "verdict_skip": "Windows/Linux desteği, sade terminal deneyimi veya BSL kapsamındaki sunucu bileşenlerini serbestçe üretimde self-host etme şartın varsa.",
       "theme": "ajan",
       "file": "repos/cmux.md"
+    },
+    {
+      "slug": "cn-math-taxonomy",
+      "name": "cn-math-taxonomy",
+      "title": "cn-math-taxonomy — Çin K–12 müfredatına hizalı 13 derslik JSON bilgi grafiği, ön koşul ağı ve soru bankası",
+      "url": "https://github.com/xiaoyang111222/cn-math-taxonomy",
+      "language": "Python",
+      "license": "CC BY-NC 4.0 (API'de NOASSERTION; LICENSE ve package.json CC BY-NC 4.0 diyor)",
+      "summary": "Çin'deki ilk ve orta öğretim (1–12. sınıf) için 13 dersin (matematik, Çince, İngilizce, fizik, kimya, biyoloji, tarih, coğrafya, siyaset, ahlak-hukuk, fen, yapay zekâ okuryazarlığı, programlama) öğrenme noktalarını, aralarındaki \"önce bunu bil\" (ön koşul) bağlarını ve her nokta için soruları JSON olarak sunar. Resmî müfredat standartlarına ve People's Education Press (PEP) / birleştirilmiş baskı…",
+      "use_cases": [
+        "Çince K–12 içeriği için alıştırma/quiz uygulamasında öğrenme haritası ve \"eksik ön koşulu bul\" tanı akışı",
+        "Eğitim analitiği ve öğrenme yolu (learning path) önerisi: dependencies.json üzerinden topolojik sıralama, eksik kavram tespiti",
+        "LLM/RAG tabanlı öğretmen asistanına ders, sınıf ve bölüm etiketiyle yapılandırılmış müfredat bağlamı beslemek",
+        "Kendi soru bankanı veya kitap eşlemesini ekleyip mevcut 4.422 noktalık grafiğe bağlamak (mappings/, id-aliases.json, scripts/validate.py)",
+        "Çin müfredat standartlarıyla hizalama araştırması: 1.158 müfredat maddesi ve her noktadaki standards referansları"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 11.373 · Fork: 3.076 · Açık issue/PR: 14 · Son commit: 2026-12-21 · Son sürüm: v2026.12.11 (2026-12-11) · Canlı ek: Açılış 2026-10-18 · Son push 2026-12-21 · 369 commit · 57 izleyici · GitHub lisans alanı NOASSERTION, LICENSE dosyası CC BY-NC 4.0 · CI: ci.yml var",
+      "stars": 11373,
+      "verdict_use": "Çince K–12 içeriği için bilgi grafiği/ön koşul verisi arıyorsan; bütçesi sıfır, JSON tabanlı, kendi denetimini yapacak teknik ekip varsa; ticari olmayan araştırma, prototip, eğitim aracı veya LLM RAG bağlamı kuracaksan; tarihli sürüm ve doğrulama betikleriyle şeffaf kaynak istiyorsan.",
+      "verdict_skip": "Ücretli uygulama/kurs gibi ticari kullanım düşünüyorsan (CC BY-NC 4.0, ayrı izin şart); öğretmen onaylı, hazır soru bankasını olduğu gibi üretime alacaksan; Türkçe/İngilizce hazır müfredat arıyorsan; hazır web/diagnostik uygulama kodu bekliyorsan (özel depoya taşındı); düşük yıldız/az bilinen farklı bir proje arıyorsan bu proje 11 bin yıldızlı ve topluluk ilgisi yüksek.",
+      "theme": "diger",
+      "file": "repos/cn-math-taxonomy.md"
     },
     {
       "slug": "codex-chatgpt-web",
@@ -2047,6 +2135,28 @@
       "file": "repos/editonny.md"
     },
     {
+      "slug": "everything",
+      "name": "everything",
+      "title": "everything — Puter'in tescilli yazılımların yerine geçecek 50+ açık kaynak uygulamayı tek monorepoda topladığı iddialı koleksiyon",
+      "url": "https://github.com/HeyPuter/everything",
+      "language": "JavaScript",
+      "license": "MIT",
+      "summary": "Puter ekibinin \"dünyanın yazılımını sıfırdan yeniden yazıp açık kaynağa açma\" iddiasıyla başlattığı monorepo. Excel, Word, PowerPoint, Photoshop, Slack, AutoCAD, CRM, muhasebe ve hatta satranç gibi onlarca uygulamanın web tabanlı alternatifini src/<uygulama> altında ayrı ayrı barındırıyor. Her uygulama Node.js 22.12+ ile npm install && npm run dev diyerek çalıştırılabiliyor; çoğunun *.puter.com…",
+      "use_cases": [
+        "Excel/Sheets, Word/Docs, PowerPoint/Slides, PDF, Notes, Whiteboard gibi ofis işleri için tarayıcıda çalışan MIT lisanslı alternatifler",
+        "Photo Studio, Video Studio, Vector Studio, Audio/Music Studio, 3D Studio ile medya düzenleme",
+        "CAD, building-design, circuits, parametric gibi mühendislik araçları",
+        "CRM, Help Desk, POS, Inventory, Hiring, Shifts, Childcare, Legal, Fleet, Property Management gibi iş uygulamaları",
+        "Puter ekosistemine (barındırma, dosya sistemi, kullanıcı hesapları) bağlanan örnek web uygulaması kaynağı"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 11.261 · Fork: 1.268 · Açık issue/PR: 76 · Son commit: 2026-12-18 · Son sürüm: yok (release 404) · Oluşturulma: 2026-10-13 · Değerlendirme: aktif — 2 aylık proje, son commit 3 gün önce, düzenli geliştirme; ancak sürüm ve olgunluk sinyalleri henüz yok.",
+      "stars": 11261,
+      "verdict_use": "MIT lisanslı, tarayıcı tabanlı ofis/üretkenlik uygulamalarının kaynağını incelemek, çatallamak veya prototip için başlangıç noktası aramak istiyorsan; Puter ekosistemine yatırım yapıyorsan; genç ve hareketli bir projeye katkı vermek istiyorsan.",
+      "verdict_skip": "Üretimde kritik iş yükünü emanet edeceksen (sürüm ve olgunluk yok); Photoshop/CAD/Slack gibi \"alternatif\" iddialarını ciddiye alıp doğrudan taşınacaksan; bağımsız topluluk kanıtı ve kararlı API arıyorsan; Puter bağımlılığı istemiyorsan.",
+      "theme": "diger",
+      "file": "repos/everything.md"
+    },
+    {
       "slug": "experiential",
       "name": "experiential",
       "title": "experiential — Ajan iş akışları için OpenAI uyumlu açık kaynak LLM gateway'i ve trafikten öğrenen model yönlendiricisi",
@@ -3230,6 +3340,28 @@
       "file": "repos/omux.md"
     },
     {
+      "slug": "open-higgsfield",
+      "name": "open-higgsfield",
+      "title": "open-higgsfield — tek prompt çubuğundan 38 görsel/video modelini çağıran kendi kendine barındırılan üretim stüdyosu",
+      "url": "https://github.com/wide-trace/open-higgsfield",
+      "language": "TypeScript",
+      "license": "yok",
+      "summary": "Higgsfield AI'nin açık kaynak alternatifi olarak sunulan Next.js 16 tabanlı bir web stüdyosu: tek prompt kutusundan 8 görsel + 30 video modelini (Soul 2, Kling 3, Seedance 2.5, Flux, Wan, Ideogram vb.) seçip üretim yapıyor, her modelin kendi ayarlarını (oran, çözünürlük, süre, ses, batch) katalogdan okuyup arayüzü ona göre kuruyor. Sonuçlar galeride (Görsel/Video/Varlık/Favoriler) toplanıyor…",
+      "use_cases": [
+        "Higgsfield benzeri tek ekranda çok modelli görsel/video üretim arayüzü kurmak",
+        "Kendi anahtarınla üretim yapıp sonuçları favori/arşiv olarak tarayıcıda saklamak",
+        "Tekrarlayan prompt + ayarları \"Reuse\" ile geri yükleyip varyasyon üretmek",
+        "Küçük ekipler için hosted sürümü (openhiggsfield.ai) deneyip kendi sunucuna taşımayı değerlendirmek",
+        "Next.js 16 / React 19 / Zustand ile çok modelli bir \"model kataloğu\" arayüzü için kod örneği almak"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 11.880 · Fork: 1.851 · Açık issue/PR: 62 · Son commit: 2026-09-17 · Son sürüm: yok (tag/release yok) · Değerlendirme: durgun — 26 Ağustos 2026'da açıldı, 3 commit ve tek katkıcı; ~3 aydır commit yok, 62 issue birikmiş.",
+      "stars": 11880,
+      "verdict_use": "Çok modelli üretim arayüzü için hazır, şık bir Next.js kodu arıyorsan; hosted sürümü veya doğru HF_API_BASE_URL'i bildiğin bir gateway ile denemek istiyorsan; lisans belirsizliğini göze alıyorsan.",
+      "verdict_skip": "Üretimi dış platforma ödemeden/anahtar olmadan yerelde çalıştırmak istiyorsan; ticari ürün veya fork planlıyorsan (lisans yok); aktif bakım, sürüm ve hata düzeltmesi bekliyorsan.",
+      "theme": "diger",
+      "file": "repos/open-higgsfield.md"
+    },
+    {
       "slug": "open-seo-mcp-claude-skills",
       "name": "open-seo-mcp-claude-skills",
       "title": "open-seo-mcp-claude-skills — Claude için SEO/GEO denetim, anahtar kelime ve sıralama becerileri (canlı veri Ryze'ın ücretli MCP bağlayıcısından gelir)",
@@ -3714,6 +3846,28 @@
       "file": "repos/qm.md"
     },
     {
+      "slug": "rakazo",
+      "name": "rakazo",
+      "title": "rakazo — kendi sunucunda çalışan, her botuna ayrı bilgisayar ve hafıza veren açık kaynaklı AI takım arkadaşı platformu",
+      "url": "https://github.com/elie222/rakazo",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "summary": "Rakazo, Grok Bot / OpenClaw tarzı barındırılan AI ajanlarına açık kaynaklı, self-hosted bir alternatif. Her bota bir \"iş\" verirsin; botun kendi hafızası, zamanlanmış rutinleri (routine), bağlı uygulamaları ve içinde tarayıcı, terminal, dosyalar ve masaüstü olan kendi bilgisayarı olur. Modeli sen seçersin (OpenRouter veya kendi API anahtarların), sandbox'ı sen seçersin (yerel Docker, E2B, Daytona…",
+      "use_cases": [
+        "Kişisel AI asistanı: Gmail/Slack/GitHub/Notion/Linear bağlantılarıyla e-posta özetleme, takvim ve görev takibi, webhook veya e-postadan tetiklenen rutinler",
+        "\"Bilgisayarı olan bot\" senaryoları: bot kendi tarayıcısında gezinir, terminalde komut çalıştırır, masaüstünde iş yapar; gerektiğinde kontrolü devralıp giriş kodu yazarsın",
+        "Takım içi bot grupları: birden çok botu aynı gruba koyup @mention ile işi bölüştürmek, birbirini kontrol ettirmek, alt görev (subagent) devretmek",
+        "Botun ürettiği canlı dashboard ve dokümanları (\"Pages\") linkle paylaşmak",
+        "Sohbet asistanın ötesinde haftalık rapor, SEO/veri toplama gibi zamanlanmış otomasyonlar (kendi OpenAI/Anthropic/yerel model anahtarlarınla)"
+      ],
+      "health": "Son commit: 2026-12-21 · Yıldız: 12.266 · Açık issue: 310 (ayrıca 314 açık PR, toplam 624) · Son sürüm: v0.39.0 (2026-12-21) · Fork: 2.204 · Oluşturma: 2026-08-13 · Archived: hayır · Değerlendirme: aktif — günde birden fazla commit/sürüm, canlı PR akışı; ancak genç, tek kişi ağırlıklı ve issue yükü yüksek.",
+      "stars": 12266,
+      "verdict_use": "Her bota kendi tarayıcı/masaüstü/bilgisayarını ve hafızasını veren, modelini ve sandbox'ını kendin seçtiğin bir AI takım arkadaşı platformu arıyorsan; Docker/VPS işletmeyi biliyorsan; Apache-2.0 ve verinin kendinde kalması önemliyse; hızlı değişen genç bir projeye ayak uydurabiliyorsan.",
+      "verdict_skip": "Üretimde kararlı API/şema ve düşük issue sayısı şartsa; ağır altyapı (Docker + Postgres + sandbox sağlayıcı) ve güvenlik sertleştirmesi istemiyorsan; sadece basit bir sohbet arayüzü veya workflow otomasyonu yeterliyse; tek geliştirici riskini kabul edemiyorsan.",
+      "theme": "diger",
+      "file": "repos/rakazo.md"
+    },
+    {
       "slug": "rattle",
       "name": "rattle",
       "title": "rattle — Rust benzeri sözdizimine sahip, bağımlı tipli ve uçtan uca doğrulanmış (verified) sistem programlama dili",
@@ -3998,6 +4152,28 @@
       "verdict_skip": "Basit ve düşük hareketli landing page’i hızlıca yapmak veya kanıtlanmış çapraz platform iş akışı arıyorsan.",
       "theme": "tasarim",
       "file": "repos/scroll-craft.md"
+    },
+    {
+      "slug": "scroll-world",
+      "name": "scroll-world",
+      "title": "scroll-world — markayı scroll ile içine dalınan, kesintisiz AI üretimi 3D dünya açılış sayfasına çeviren ajan becerisi",
+      "url": "https://github.com/oso95/scroll-world",
+      "language": "JavaScript",
+      "license": "MIT",
+      "summary": "Claude Code, Codex ve SKILL.md uyumlu ajanlar için hazırlanmış bir \"beceri\" paketidir: Apple ürün sayfalarındaki gibi, sayfayı kaydırdıkça kameranın dışarıdan sahneye dalıp kesintisiz biçimde sonraki sahneye uçtuğu bir tanıtım sayfası üretir. Görüntü gerçek zamanlı 3D değildir; AI ile üretilmiş izometrik diorama durakları ve kamera videoları, scroll konumuna göre zamanı ilerletilen (scrub) bir…",
+      "use_cases": [
+        "Marka hikâyesi ve ürün lansmanı açılış sayfaları: üretim hattını sahneler boyunca tek uçuşla anlatmak (Pearl & Co. çay dükkânı, BELVEDERE konut demo)",
+        "Fiziksel mekânı olan işletmeler için etkileşimli tanıtım: otel, restoran zinciri, fabrika, lojistik, gayrimenkul",
+        "Tasarım stüdyoları ve ajanslar için teklif öncesi hızlı, etkileyici ön izleme/prototip",
+        "Mobil için ayrıca 9:16 dikey klip zinciri üretip telefonlarda kırpılmış görüntü yerine doğal çerçeve sunmak",
+        "Next.js, Vue, düz HTML veya Python ile sunulan sayfalara bağımsız scrub-engine.js dosyasını taşımak (çerçeve bağımsız)"
+      ],
+      "health": "Son commit: 29 Temmuz 2026 · Yıldız: 11.958 · Açık issue: 11 · Son sürüm: yok (release 404) · Değerlendirme: durgun — 6 Temmuz 2026'da açıldı, ~5 aydır yeni commit yok; 11 açık issue içinde CSP/prefers-reduced-motion ve kare oranı uyumsuzluğu gibi gerçek hatalar yanıtsız duruyor.",
+      "stars": 11958,
+      "verdict_use": "Fiziki sahnesi olan marka için etkileyici bir açılış sayfası prototipi istiyorsan, AI görüntü/video üretim bütçesi (en az onlarca dolar) ve bekleme süresi sorun değilse; Claude Code/Codex ile kurup kare hizalı dikiş ve maliyet kapısı prosedürünü doğrudan devralmak istiyorsan.",
+      "verdict_skip": "Ücretsiz/yerel çözüm veya sık güncellenen içerik gerekiyorsa; dış servis faturalarına ve durgun bakım riskine tahammül yoksa; gerçek zamanlı etkileşim/veri/form gerekiyorsa; uzun süreli aktif bakım ve sürüm güvencesi arıyorsan.",
+      "theme": "diger",
+      "file": "repos/scroll-world.md"
     },
     {
       "slug": "sculta",
@@ -4812,6 +4988,28 @@
       "verdict_skip": "Devreye hazır bir kütüphane/SaaS ya da çok katkıcılı, test/CI garantili bir üretim aracı arıyorsanız; 60 fps, 4K veya gerçek 3B animasyon (rig, fizik) gerekiyorsa; kod düzenlemeden video üretmesi beklenen teknik olmayan kullanıcılar için.",
       "theme": "video",
       "file": "repos/yumurta-stili.md"
+    },
+    {
+      "slug": "YunX",
+      "name": "YunX",
+      "title": "YunX — Android'de Çin bulut disklerinin ve video platformlarının paylaşım linklerini çözüp paralel indiren açık kaynak uygulama",
+      "url": "https://github.com/CYQawa/YunX",
+      "language": "Kotlin",
+      "license": "AGPL-3.0",
+      "summary": "YunX (云析), Android için bir paylaşım linki çözümleyici ve indirme yöneticisidir. Panoya kopyaladığın linki tanır, Çin bulut disklerinin (Quark, UC, Xunlei, Baidu, 139, 123, 115, GuangYa, Lanzou) paylaşımlarını açıp gerekirse dosya listesini gösterir; Douyin, Xiaohongshu, Kuaishou, Weibo, AcFun, Bilibili ve Pixiv linklerinden de video/görsel galerisi çıkarır. İndirme Range parçalı ve paralel (en…",
+      "use_cases": [
+        "Quark/UC/123/Lanzou gibi disklerdeki paylaşım linklerini, dosyayı kendi hesabına aktarmadan telefona indirmek",
+        "Baidu/Xunlei/GuangYa paylaşımlarından tek seferlik dosya çekip geçici aktarımı otomatik temizlemek",
+        "Douyin, Bilibili, Xiaohongshu vb. platformlardan videosuz dosyayı (video/görsel galerisi) tek uygulamada indirip önizlemek",
+        "Birden çok hesabı olan kullanıcının çerez/JWT yedeğini AES-GCM şifreli dosyaya alıp yeni cihaza taşımak",
+        "Çin servislerine bağımlı bir Android kullanıcısının telif/kişisel kullanım sınırları içinde arşiv çekmesi"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 11.286 · Fork: 531 · Açık issue: 107 · Son commit: 15 Aralık 2026 · Son sürüm: v1.3.1 (31 Ekim 2026) · Değerlendirme: aktif — 6 Ağustos 2026'da açıldı; 223 commit, 15 sürüm, 14 katkıcı, 128 kapatılmış issue ve 5 açık PR var. Son commit güvenlik odaklı (15 Aralık); sürüm kadansı Ekim'den sonra yavaşlamış olsa da geliştirme sürüyor, issue yükü yüksek.",
+      "stars": 11286,
+      "verdict_use": "Android'de Çin bulut diskleri ve video platformlarının linklerini sık kullanıyorsan; açık kaynak, reklamsız, ücretsiz ve toplu indirme/önizleme akışı istiyorsan; Baidu dışındaki hesaplarınla, küçük ve kritik olmayan indirmelerle başlayacaksan.",
+      "verdict_skip": "Ana arşivin Baidu'da ise veya hesap güvenliği kritikse; PC'de çalışması şartsa; Çin dışı platformlardan indirme bekliyorsan; Play Store üzerinden güncelleme ve düşük issue yükü gibi olgunluk sinyalleri arıyorsan; AGPL-3.0'ın copyleft şartlarını uygulayamıyorsan.",
+      "theme": "diger",
+      "file": "repos/YunX.md"
     },
     {
       "slug": "z-image-turbo-pascal-4gb",

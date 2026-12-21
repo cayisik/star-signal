@@ -1,6 +1,6 @@
 # github-okuma kataloğu
 
-> Üretildi: 2026-12-21 13:57 · Kaynak: `repos/*.md` (220 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-21 13:59 · Kaynak: `repos/*.md` (229 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
@@ -130,7 +130,7 @@ _Beceriler, metod paketleri, orkestrasyon, terminal_
 - **ai-job-search** — Claude Code'u tam kapsamlı bir iş başvuru asistanına dönüştüren şablon repo. Profilini bir kez dolduruyorsun; sistem ilanları tarayıp uyum puanlıyor… · [repo](https://github.com/ai-job-search-dev/ai-job-search) · Python (portal CLI'ları TypeScript/Bun, CV'ler LaTeX) · MIT · ⭐ 74.398
 - **andrej-karpathy-skills** — Tek bir CLAUDE.md dosyası. Andrej Karpathy'nin LLM'lerin kod yazarken yaptığı hatalara dair gözlemlerinden türetilmiş kuralları içeriyor: modellerin… · [repo](https://github.com/multica-ai/andrej-karpathy-skills) · — (Markdown) · yok · ⭐ 238.163
 - **app-store-connect-cli-skills** — Bu repo, Rorkai’nin asc komut satırı aracını kullanarak App Store Connect ve Apple Ads işlerini otomatikleştirmeye yönelik Agent Skills koleksiyonu.… · [repo](https://github.com/rorkai/app-store-connect-cli-skills) · Python (GitHub ana dili beyanı; içerik ağırlıkla Agent Skills yönergeleri/Markdown) · MIT · ⭐ 1.165
-- **Cindy** — Cindy, Electron masaüstü ve Expo/React Native mobil istemcilerinden oluşan; Claude Code ve Codex gibi ajan altyapılarını, modelleri ve araçları tek… · [repo](https://github.com/makecindy/cindy) · TypeScript · Apache-2.0 (istemci deposu; sunucu kodu bu repoda değil) · ⭐ 10.952
+- **Cindy** — Cindy, Electron masaüstü (macOS/Windows/Linux) ve Expo/React Native mobil (iOS/Android) istemcilerinden oluşan açık kaynak bir AI ajan uygulamasıdır.… · [repo](https://github.com/makecindy/cindy) · TypeScript · Apache-2.0 (istemci deposu; sunucu kodları bu repoda değil) · ⭐ 11.362
 - **claude-code-aso-skill** — Bu repo, iOS App Store ve Google Play için ASO (mağaza araması ve sayfa dönüşümünü iyileştirme) araştırma iş akışını Claude Code ajanları ve bir… · [repo](https://github.com/alirezarezvani/claude-code-aso-skill) · Python · MIT (repo beyanı; GitHub API lisans alanı NOASSERTION döndürüyor) · ⭐ 477
 - **claude-seo** — Claude Code için yazılmış, SEO denetimi yapan bir eklenti/skill paketi. 26 alt beceri ve 19 uzmanlaşmış ajandan oluşuyor; teknik SEO, Core Web… · [repo](https://github.com/AgriciDaniel/claude-seo) · Python · MIT · ⭐ 34.352
 - **claude-show-your-work** — Claude Code'un ürettiği görselleri ve ekran kayıtlarını, kitty grafik protokolünü destekleyen terminallerde (Ghostty, kitty, Warp vs.) doğrudan… · [repo](https://github.com/iamumeransari/claude-show-your-work) · TypeScript · MIT · ⭐ 331
