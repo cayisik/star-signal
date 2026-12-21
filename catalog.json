@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-21 13:50",
+  "generated": "2026-12-21 13:52",
   "source": "repos/*.md",
-  "count": 193,
+  "count": 203,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -144,6 +144,28 @@
       "verdict_skip": "Ek daemon/port altyapısı istemiyorsan; tek ajan + tek repoda CLAUDE.md yeterliyse; API stabilitesi ve düşük issue sayısı gibi olgunluk sinyalleri arıyorsan; Windows'ta WSL2/Docker olmadan çalışması şartsa.",
       "theme": "hafiza",
       "file": "repos/agentmemory.md"
+    },
+    {
+      "slug": "ai-design-skills",
+      "name": "ai-design-skills",
+      "title": "ai-design-skills — AI kodlama ajanlarına Tailwind tabanlı, tek markalı landing page ve Figma tasarım kuralları öğreten hazır skill koleksiyonu",
+      "url": "https://github.com/elayadesign/ai-design-skills",
+      "language": "Python (doğrulama scriptleri; içerik Markdown)",
+      "license": "MIT",
+      "summary": "Claude Code, Cursor, Codex, Windsurf gibi ajanların çıktısı olan web sayfaları genelde birbirine benzeyen \"AI şablonu\" görünümünde olur. Bu repo, ajanın kurallar dosyası olarak okuyacağı SKILL.md paketleri sunar: en ünlüsü landing-page-design, bir landing page'i baştan sona (müşteri görüşmesi soruları → sayfa bölüm sırası → kopya yazımı → Tailwind tipografi/boşluk/radius/motion sistemi) kurallara…",
+      "use_cases": [
+        "Sıfırdan tek teklifli landing page, waitlist veya ürün tanıtım sayfası kurdurmak (hero, bölüm sırası, CTA ve kopya iskeleti hazır gelir)",
+        "Landing page'lerin \"generic AI görünümü\"nden şikayetçi ekiplerde ajanı tek tipografi, Tailwind ölçekleri ve sabit easing eğrisine zorlamak",
+        "Figma MCP ile çalışan ajanın dosyada spacing/radius değişkenleri, iki katmanlı renk token'ı, text style ve state'li component üretmesini sağlamak",
+        "Kendi marka değerlerini enjekte etmek: font/renk/boşluk/motion değerleri dosyanın sonundaki tek bölümde toplandığı için fork edip o bölümü değiştirmek yeterli",
+        "Ajan çıktısını değerlendirmek: \"Scope → A1-A8 → B1-B11 → checklist\" yapısı bir tasarım inceleme listesi olarak kullanılabilir"
+      ],
+      "health": "Canlı (2026-12-21): Son commit: 2026-11-01 · Yıldız: 17.826 · Açık issue/PR: 16 (3 issue + 13 PR) · Son sürüm: yok (release yok) · Değerlendirme: bakımda — Temmuz 2026'da açılıp 4 ayda 17,8K yıldıza ulaşmış; Ekim sonu–Kasım başı yoğun, sonrasında ~7 haftadır commit yok ve topluluk PR'ları birikmiş.",
+      "stars": 17826,
+      "verdict_use": "Tek kişilik ekip olarak sıfırdan sade, Tailwind tabanlı bir landing page üretiyorsan ve ajanın font/boşluk/motion değerlerini kendisinin uydurmasını istemiyorsan; MIT + tek dosya + kanıtlanmış kurulum kolaylığı yeterliyse; çıktıyı yayına almadan önce kopya ve gerçekliği sen denetleyeceksen.",
+      "verdict_skip": "Hazır marka tasarım sisteminiz varsa veya ajanın yalnızca belirli sayfalarda tetiklenmesini istiyorsan; sayfada kullanılacak verinin kaynağı yoksa (uydurma rakam riski); kör testte modelin kendi çıktısından üstün olmasını bekliyorsan; aktif bakım, PR yanıtı ve sürüm disiplini arıyorsan.",
+      "theme": "diger",
+      "file": "repos/ai-design-skills.md"
     },
     {
       "slug": "ai-iso-skill",
@@ -476,6 +498,28 @@
       "file": "repos/CCBaga.md"
     },
     {
+      "slug": "cdyforever-how-to-live-better",
+      "name": "cdyforever-how-to-live-better",
+      "title": "cdyforever-how-to-live-better — Çin'de 2026'da patlayan \"高性价比人生指南\" kitabını tek dosyalık, çevrimdışı çalışan mobil okuma sayfasına çeviren otomatik yansıtıcı",
+      "url": "https://github.com/cdyforever/how-to-live-better",
+      "language": "HTML",
+      "license": "yok (README: Unlicense / kamu malı)",
+      "summary": "Bu repo yeni bir içerik üretmez; eternity4719/HowToLiveBetter (arşivde: repos/HowToLiveBetter.md) kitabını tek bir index.html dosyasına derleyip yayınlar. Sayfa sıfır dış bağımlılıkla (CDN yok, font yok, fetch yok) açılır; her maddeyi başlık, kanıt derecesi (A/B/C), maliyet-etkililik etiketi ve \"insan diliyle\" özet kartı olarak gösterir; tam metin arama, \"sadece A\" ve \"sadece insan dili\"…",
+      "use_cases": [
+        "Çince yaşam/önleme rehberini telefonun tarayıcısında, internet olmadan okumak (uçak, metro)",
+        "Kitabı yorucu uzun bir doküman yerine aranabilir/filtrelenebilir tek panelde taramak",
+        "USB/klavye ile tek .html dosyasını paylaşıp başkasının bilgisayarında açtırma",
+        "Yazıcıya doğrudan döküp A4 kağıttan çalışma",
+        "Upstream güncellemelerini kendisi takip etmeyen okurlara hep güncel bir yansı"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 15.633 · Fork: 1.159 · Açık issue/PR: 11 · Son push: 2026-12-21 · Son commit: 2026-12-21 · Yıldız: 15.633 · Açık issue: 11 · Son sürüm: yok (release 404)",
+      "stars": 15633,
+      "verdict_use": "Çince \"yüksek maliyet-etkililikli yaşam rehberi\"ni telefonda/çevrimdışı, aranabilir ve filtrelenebilir bir arayüzle okumak veya tek HTML dosyası olarak paylaşmak istiyorsan; upstream'e bakmadan otomatik güncel erişim işini görüyorsa.",
+      "verdict_skip": "Sana kaynak kod/editörlük, garanti lisans netliği, sürüme bağlı sürüm/API veya Türkçe/İngilizce içerik gerekiyorsa; sorunların hızlı kapatıldığı olgun bir topluluk repoyu bekliyorsan (bu bir ayna/sunum katmanı; asıl iş upstream'de).",
+      "theme": "diger",
+      "file": "repos/cdyforever-how-to-live-better.md"
+    },
+    {
       "slug": "chat-demo",
       "name": "chat-demo",
       "title": "chat-demo — DeepSeek API'siyle konuşan, sunucusuz statik sohbet arayüzü",
@@ -760,6 +804,28 @@
       "verdict_skip": "Windows/Linux desteği, sade terminal deneyimi veya BSL kapsamındaki sunucu bileşenlerini serbestçe üretimde self-host etme şartın varsa.",
       "theme": "ajan",
       "file": "repos/cmux.md"
+    },
+    {
+      "slug": "codex-chatgpt-web",
+      "name": "codex-chatgpt-web",
+      "title": "codex-chatgpt-web — ChatGPT Web modellerini (Pro dahil) Codex'in kendi model seçicisine yerleştiren resmî olmayan başlatıcı",
+      "url": "https://github.com/miuuyy/codex-chatgpt-web",
+      "language": "TypeScript",
+      "license": "MIT",
+      "summary": "Gömülü tarayıcısı olan bir Electron başlatıcı (launcher) ile ChatGPT Web hesabındaki modelleri Codex'in model/Effort listesine ekler; mesajlar ChatGPT Web oturumundan gider, Codex kotası harcanmaz. \"Full harness\" modu, resmi openai/tunnel-client üzerinden dışa dönük bir tünel ve MCP köprüsüyle ChatGPT'yi o Codex görevinin dosya, terminal, araç ve onaylarına bağlar. \"Zero Risk\" modu ise tarayıcı…",
+      "use_cases": [
+        "ChatGPT Web modelini (README'ye göre Free/Go'da Luna/Think; ücretli hesaplarda Sol/Pro sürümleri) Codex görevlerinde kullanıp Codex yerine ChatGPT Web limitlerini tüketmek",
+        "Kodlama görevinde ChatGPT'ye yerel dosya, terminal, araç ve onay erişimi vermek (Full harness + MCP)",
+        "Tarayıcı otomasyonundan çekinenler için elle yapıştır-gönder akışı (Zero Risk)",
+        "Codex içinden Web'den Web'e alt görev devri (Compatibility V1 / Native subagent protokolleri)",
+        "Geçmişi kirletmeden deneme yapmak (Temporary Chat varsayılan açık)"
+      ],
+      "health": "Son commit: 7 Aralık 2026 · Yıldız: 16.262 · Fork: 1.250 · Açık issue: 14 (12 issue + 2 PR) · Son sürüm: v6.2.2 (7 Aralık 2026) · Değerlendirme: aktif — 26 Temmuz 2026'da açıldı, ~4,5 ayda 16,2K yıldız; haftalık sürüm ve üç platform CI var; karşı tarafta açık issue'ların bir kısmı hesap güvenliği/kısıtlaması konusunda",
+      "stars": 16262,
+      "verdict_use": "Elinde ChatGPT (Pro) aboneliği varsa ve Codex'te kendi kotan yerine Web modelini araç erişimiyle aynı arayüzde kullanmak istiyorsan; resmî olmama ve hesap kısıtlaması riskini bilinçli kabul ediyorsan; MIT lisanslı, aktif geliştirilen ve üç platformda paketlenmiş bir çözüm arıyorsan.",
+      "verdict_skip": "Hesap askıya alma riskini hiç alamıyorsan; kurumsal/şirket hesabın ve katı ToS politikası varsa; imzasız ikili ve çerez içeren tarayıcı profilini güvenilir olmayan makinede çalıştıracaksan; sıfır konfigürasyon veya garantili kota bekliyorsan.",
+      "theme": "diger",
+      "file": "repos/codex-chatgpt-web.md"
     },
     {
       "slug": "Compositor",
@@ -1959,6 +2025,28 @@
       "file": "repos/explainroo.md"
     },
     {
+      "slug": "ffmpeg-skill",
+      "name": "ffmpeg-skill",
+      "title": "ffmpeg-skill — kodlama ajanlarına yerel FFmpeg ile video kurgulama, altyazı ve platform çıktısı veren Agent Skill",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "language": "Python",
+      "license": "MIT",
+      "summary": "Claude Code, Cursor, Codex veya herhangi bir MCP istemcisine \"video editörü\" kazandırır: 41 adet tipli Python aracı (kesme, birleştirme, sessizlik atma, 9:16 kırpma, yakma altyazı, gürlük normalizasyonu, HDR→SDR, platform ön ayarları, proje render'ı, toplu iş) kendi makinendeki ffmpeg/ffprobe ile çalıştırır. Ajan ham FFmpeg komutu yazmak yerine probe → düzenle (mümkünse kayıpsız) → ölç → doğrula…",
+      "use_cases": [
+        "Uzun konuşma/podcast kaydından sessizlik ve dolgu sözcük (--filler, transkript şartıyla) atıp jump-cut yapmak",
+        "16:9 konuşmayı 9:16 Reels/TikTok/Shorts'a kırpıp altyazıyı platform güvenli alanına yakmak (render.py --template tiktok --cues cues.txt)",
+        "Çok kameralı kayıtları ses korelasyonuyla senkronlayıp (sync.py, multicam.py) kesme listesine göre birleştirmek",
+        "FFmpeg'i tanımayan birine bırakılacak teslim paketi: check.py --platform youtube|reels|tiktok|podcast ile süre, gürlük, true peak ve format denetimi",
+        "Hücreli/mentor kamerası odaklı MCP kurulumu: video düzenlemeyi ajanın araç kutusuna eklemek (mcp/server.py)"
+      ],
+      "health": "Son commit: 19 Aralık 2026 · Yıldız: 18.247 (fork: 1.385) · Açık issue: 14 (API'de 18, 4'ü PR) · Son sürüm: v4.40.43 (19 Aralık 2026) · Değerlendirme: aktif — 3 Eylül 2026'da açıldı, ~3,5 ayda 18,2K yıldız ve 356 sürüm; neredeyse günlük geliştirme, ama çok yüksek sürüm/API değişim hızı ve tek yazarlı bakım riski taşıyor.",
+      "stars": 18247,
+      "verdict_use": "Claude Code/Cursor/Codex ile yerel video düzenlemeyi (kesme, sessizlik, dikey kırpma, yakma altyazı, gürlük, platform denetimi) tekrar eden bir iş akışına dönüştüreceksen; medya buluta çıkmadan ajanın kendi çıktısını ölçmesini istiyorsan; sürüm pinleyip MCP yüzeyini daraltmaya razıysan.",
+      "verdict_skip": "Yüz/özne takibi, otomatik reframe, konuşmacı tanıma veya \"en iyi anı\" seçimi gibi görsel/yaratıcı kararları araçtan bekliyorsan; FFmpeg bakımıyla uğraşmak istemiyorsan; API'si birkaç yıl sabit kalacak olgun, çok katkılı bir proje arıyorsan; GUI'li insan editörü yeterliyse.",
+      "theme": "diger",
+      "file": "repos/ffmpeg-skill.md"
+    },
+    {
       "slug": "Filee",
       "name": "Filee",
       "title": "Filee — Sürükle-bırakla, çevrimdışı çalışan ücretsiz dosya dönüştürücü",
@@ -2856,6 +2944,28 @@
       "file": "repos/new-term-radar.md"
     },
     {
+      "slug": "nxnative",
+      "name": "nxnative",
+      "title": "nxnative — Switch ve Switch 2 oyunlarını Apple çipi üzerinde yerel olarak çalıştıran (emülatör değil) derleme aracı",
+      "url": "https://github.com/seedds/nxnative",
+      "language": "Objective-C",
+      "license": "MIT",
+      "summary": "nxnative bir emülatör değildir: sahip olduğun Switch oyun dosyalarını (.nsp, .xci, .nsz, .xcz + prod.keys) Mac'te bir kez işleyip oyunun kendi ARM64 kodunu Apple çipinde koşan, grafiklerini NVN → Metal'e taşıyan bir uygulamaya çevirir. Çıktı ya Apple silicon Mac için .app, ya da iPhone/iPad için imzasız bir IPA'dır (AltStore/Sideloadly gibi araçlarla sideload edilir). Switch 2 oyunları ise .nup…",
+      "use_cases": [
+        "Kendi Switch kütüphanesindeki test edilmiş oyunları iPhone 15 Pro+/iOS 26 veya M1+ iPad'de yerel uygulama olarak oynamak",
+        "Aynı oyunu --platform mac-app ile Apple silicon Mac'te Finder'dan açılan bir .app olarak çalıştırmak",
+        "Switch 2 oyunlarını (Donkey Kong Bananza, Mario Kart World, Cyberpunk 2077 vb.) Mac'te .nup üzerinden paketlemek",
+        "Hızlı denemeler ve ileri ayarlar için --show-fps, --romfs separate, --prepare-xcode gibi seçeneklerle özelleştirilmiş derleme yapmak",
+        "Terminal istemeyenler için repodaki minimal macOS GUI (gui/, Releases'te .dmg) veya topluluk ön yüzleri (NX2Apple, Cartouche, LumaNX, nxnative Easy) kullanmak"
+      ],
+      "health": "Canlı (21 Aralık 2026): Son commit: 21 Aralık 2026 · Yıldız: 17.947 · Çatal: 3.309 · Açık issue/PR: 249 · Son sürüm: gui-v1.0.202612211004 (21 Aralık 2026) · Oluşturulma: 13 Ekim 2026 · Push: 21 Aralık 2026 · Değerlendirme: aktif — 2 ayda ~18K yıldız, günlük commit ve aynı gün çoklu sürüm; yüksek issue yükü hızlı büyümenin işareti.",
+      "stars": 17947,
+      "verdict_use": "Apple silicon Mac'in ve iPhone 15 Pro+/M1+ iPad'in varsa, oyunlarını kendin dump'ladıysan, iyi test edilmiş oyunlarda emülatörden daha akıcı yerel bir deneyim istiyorsan ve Switch 2 oyunlarını Mac'te denemeye açıksan.",
+      "verdict_skip": "Eski iPhone/iPad veya Intel Mac kullanıyorsan; rehberli olmayan, test edilmemiş oyunlarda \"çalışır\" garantisi bekliyorsan; ücretsiz hesapla en ağır oyunları kurmak istiyorsan; yasal/ToS riskini göze alamıyorsan; Windows/Android'de oynamak istiyorsan.",
+      "theme": "diger",
+      "file": "repos/nxnative.md"
+    },
+    {
       "slug": "ollaya",
       "name": "Ollaya",
       "title": "Ollaya — açık karar modellerini yerel API üzerinden sunan model sunucusu",
@@ -3008,6 +3118,28 @@
       "verdict_skip": "Sıfır kurulumla kolay başlamak istiyorsan (play store uygulaması yeterli), ticari bir ürün inşa edip AGPL + gymvisual medya kısıtı istemiyorsan, veritabanı tabanlı yüksek ölçekli altyapı veya düşük issue yükü olan olgun bir proje arıyorsan.",
       "theme": "diger",
       "file": "repos/openGym.md"
+    },
+    {
+      "slug": "openidea",
+      "name": "openidea",
+      "title": "openidea — IntelliJ IDEA'nın tuş düzeni ve çalışma biçimini Rust çekirdekli masaüstü IDE'ye taşıyan açık kaynak deneme",
+      "url": "https://github.com/l0ng-ai/openidea",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "summary": "OpenIDEA, IntelliJ IDEA kullanıcılarının alıştığı tuş haritasını, araç pencerelerini ve \"her yerde ara\" akışını korumayı hedefleyen çapraz platform (macOS, Windows, Linux) bir masaüstü IDE. Editör, kod içgörüsü, hata ayıklayıcı, Git, terminal, veritabanı ve HTTP istemcisini 60+ dil için tek uygulamada topluyor; eklentileri kum havuzlu WebAssembly bileşenleri olarak çalışıyor. Tanıtımına göre…",
+      "use_cases": [
+        "IntelliJ alışkanlıklarını bırakmadan daha hafif bir editör denemek isteyen geliştiriciler",
+        "Aynı pencerede editör + Git + terminal + veritabanı + HTTP istemcisi isteyen küçük/orta proje çalışmaları",
+        "Python, Java/Kotlin, JS/TS gibi dillerde açılış hızı ve bellek tüketimini karşılaştırmak isteyenler",
+        "WASM eklenti yazmayı veya tema/dil eklentisi denemeyi planlayanlar (eklenti API'si hâlâ önizleme)",
+        "Rust/Tauri tabanlı masaüstü IDE mimarisini merak edip kaynak kodunu inceleyecekler"
+      ],
+      "health": "Son commit: 21 Aralık 2026 · Yıldız: 16.114 · Fork: 1.589 · Açık issue/PR: 525 · Son sürüm: v0.1.62 (21 Aralık 2026) · Değerlendirme: aktif — Son push ve son sürüm aynı gün; günlük gece sürümleri ve sık ana sürüm var, ancak issue yükü yüksek ve proje henüz 2 aylık.",
+      "stars": 16114,
+      "verdict_use": "IntelliJ kısayollarına alışkınsın, hafif/tek pencerede çok araç denemek istiyorsun ve deneysel bir projeyi küçük repoda test etmeye açıksın; Rust/Tauri masaüstü IDE mimarisini incelemek veya erken geri bildirim vermek istiyorsan.",
+      "verdict_skip": "Üretimde büyük kurumsal kod tabanında günlük ana IDE olarak; Java/Kotlin'de derin analiz ve olgun eklenti ekosistemi gerekiyorsa; topluluk güveni ve uzun vadeli bakım istikrarı senin için belirleyiciyse; \"Rust native\" iddiasını veya benchmark sayılarını sorgusuz kabul edeceksen.",
+      "theme": "diger",
+      "file": "repos/openidea.md"
     },
     {
       "slug": "openmuse",
@@ -3164,6 +3296,28 @@
       "file": "repos/pdfcraft.md"
     },
     {
+      "slug": "peach",
+      "name": "peach",
+      "title": "peach — yerel disk ve bulut sürücülerindeki video kütüphanesini tarayıp kodlardan metadata çeken self-hosted medya yöneticisi",
+      "url": "https://github.com/peach-mitao/peach",
+      "language": "Python",
+      "license": "AGPL-3.0",
+      "summary": "Peach, kişisel video arşivini (yerel diskler, SMB paylaşımları, bağlı bulut sürücüleri ve PikPak) tek bir kütüphanede toplayan, local-first bir medya yöneticisi ve oynatıcıdır. Dosya adlarındaki video kodlarını tanır, NFO dosyalarını okur, birden çok kaynaktan başlık, oyuncu, stüdyo ve kapak bilgisi çeker; kullanıcının elle düzelttiği alanların üzerine yazmaz. Windows/macOS masaüstü uygulaması…",
+      "use_cases": [
+        "Kod (番号) ile tanınan yetişkin video arşivini otomatik kapak/başlık/oyuncu bilgisiyle kataloglamak",
+        "Windows/macOS'ta masaüstü uygulaması ya da NAS'ta Docker Compose ile tarayıcıdan izlenen kişisel medya sunucusu kurmak",
+        "SMB, CloudDrive2 bağlı bulut diskleri ve PikPak kütüphanelerini tek arayüzde birleştirmek; klasöre göre arama, taşıma, yeniden adlandırma yapmak",
+        "115, PikPak veya qBittorrent'e kod/magnet gönderip inen dosyaları kütüphaneye düzenli biçimde almak",
+        "Oyuncu/stüdyo takibi, istek listesi (want list), istatistikler ve izleme geçmişi tutmak"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 16.126 · Fork: 1.864 · Açık issue/PR: 145 (101 issue + 44 PR) · Son commit: 6 Aralık 2026 (docs(readme): 下载直链指向 v0.65.0) · Son push: 21 Aralık 2026 · Son sürüm: v0.65.0 (6 Aralık 2026, prerelease) · Oluşturma: 19 Ağustos 2026 · Değerlendirme: aktif — 4 ayda 16 bin yıldız, neredeyse her hafta birden çok sürüm; ancak tüm sürümler ön sürüm ve hata yükü yüksek.",
+      "stars": 16126,
+      "verdict_use": "Yetişkin video arşivini kodlardan otomatik kataloglamak istiyorsan; NAS/Docker veya masaüstünde yerel-first, ücretsiz, AGPL lisanslı ve aktif geliştirilen bir çözüm arıyorsan; sık sürüm ve imzasız paket riskini yedek alarak göze alabiliyorsan.",
+      "verdict_skip": "Kararlı sürüm, düşük hata yükü ve uzun vadeli API/veri şeması garantisi şartsa; çok kullanıcılı, dışarıya açık bir medya sunucusu gerekiyorsa; 18+ içerik odaklı olmayan genel bir film/dizi kütüphanesi istiyorsan (Stash veya Jellyfin daha uygun).",
+      "theme": "diger",
+      "file": "repos/peach.md"
+    },
+    {
       "slug": "pele",
       "name": "Pele",
       "title": "Pele — Mermaid diyagramlarını hızlı, temalanabilir SVG'ye çeviren sıfır bağımlılıklı TypeScript kitaplığı",
@@ -3294,6 +3448,28 @@
       "verdict_skip": "Uzun ömürlü, büyüyeceği bilinen bir mimari kuruyorsan (merdiven soyutlamayı da keser); DSH'de resmî destek bekliyorsan; review'u tek başına ajan personasına devretmeyi düşünüyorsan.",
       "theme": "ajan",
       "file": "repos/ponytail.md"
+    },
+    {
+      "slug": "qm",
+      "name": "qm",
+      "title": "qm — Y Combinator'ın Slack ve web üzerinden ekipça çalışan çok kişilikli (multiplayer) ajan altyapısı",
+      "url": "https://github.com/yc-software/qm",
+      "language": "TypeScript",
+      "license": "MIT",
+      "summary": "qm, ekip arkadaşlarının Slack veya kendi web arayüzünden bir AI ajana mesaj atarak kod çalıştırmasını, bağlı araçları sorgulamasını, iç web uygulaması yayınlamasını ve zamanlanmış/webhook tetiklemeli işleri otomatikleştirmesini sağlayan, kendi bulutunuzda barındırılan (self-host) bir ajan altyapısıdır. Her kişi, kanal, paylaşımlı sohbet ve bot kendi izole kapsamına (hafıza, dosya, izinler, cron…",
+      "use_cases": [
+        "Slack kanalında ekipçe bir ajana iş devretmek: repo testleri çalıştırma, PR açma, hata triyajı",
+        "Kişisel kapsamda kod çalıştırma ve dosya saklama (herkesin kendi izole sandbox'ı)",
+        "Ajanın yayınladığı iç web uygulamaları (yalnızca seçilen kişilere veya yetenek linkine açık)",
+        "Cron ve gelen webhook'larla arka plan işleri: gelen kutusu tasnifi, kanal güncellemeleri",
+        "MCP bağlayıcıları ve paylaşılabilir \"skill\" paketleriyle şirket içi bilgi/araç erişimi"
+      ],
+      "health": "Son commit: 2026-12-21 · Yıldız: 16.687 · Açık issue/PR: 1.381 · Son sürüm: desktop-v0.1.16 (2026-12-17; npm paketi 0.1.18) · Değerlendirme: aktif",
+      "stars": 16687,
+      "verdict_use": "Küçük/orta bir ekip Slack ve web'den ortak, kendi bulutunda barındırılan, kapsam izolasyonlu bir ajana ihtiyaç duyuyorsa; kendi model anahtarınızı ve veri yerinizi korumak istiyorsanız; cron/webhook/MCP/skill gibi kurumsal özellikleri tek çatı altında arıyorsanız.",
+      "verdict_skip": "Tek kişilik geliştiriciyseniz veya Docker + Postgres + Node 24 altyapısı kurmak istemiyorsanız; \"erken, deneysel\" uyarısı ve 1.381 açık issue/PR sizin için risk ise; sertleştirilmiş çok kiracılı güvenlik garantisi gerekiyorsa; klasik kod PR'ı akışıyla katkı vermek istiyorsanız.",
+      "theme": "diger",
+      "file": "repos/qm.md"
     },
     {
       "slug": "rattle",
@@ -3470,6 +3646,28 @@
       "verdict_skip": "Üretim sistemine hemen gömmek istiyorsanız (1 haftalık proje, dış doğrulama yok); A800 sınıfı GPU'nuz yoksa tam deneyleri (kod onarım eğitimi) planlıyorsanız; sadece olgun, savaş testinden geçmiş bir ajan framework'ü (LangGraph vb.) arıyorsanız; \"RSI iddiası\"nın bağımsız kanıtını bekleyen bir değerlendirmeci iseniz.",
       "theme": "ajan",
       "file": "repos/RSI-Anything.md"
+    },
+    {
+      "slug": "rust-anything",
+      "name": "rust-anything",
+      "title": "rust-anything — Mevcut uygulamanın davranışını kaydedip Rust portunu aynı çağrılarla karşılaştıran migrasyon doğrulama aracı",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "language": "Rust",
+      "license": "MIT",
+      "summary": "rust-anything, eski bir programın (TypeScript/JS, Python, Go, Ruby, Java, C, C#, PHP, Kotlin, PowerShell, Swift) gerçek girdilere ne döndürdüğünü/neyi fırlattığını kaydeder (record). Sen veya kodlama ajanın Rust portunu yazar; araç aynı kaydı iki tarafta oynatıp farkları gösterir (diff), sonra biçim, derleyici uyarısı, test ve bilinen istisnaları kontrol eden gate kapısından geçirir. Amaç kod…",
+      "use_cases": [
+        "Büyük bir JS/TS, Python veya Go kod tabanında yalnızca sıcak (hot) fonksiyonu/modu parça parça Rust'a taşımak",
+        "Kodlama ajanına (Claude Code, Codex vb.) \"kayıt dışına çıkma\" kuralıyla denetlenebilir port işi vermek",
+        "Portun gerçekten hızlandırıp hızlandırmadığını ölçmek: worth-it tavanı, bench köprü maliyeti, profile sıcak noktalar",
+        "CLI/sunucu düzeyinde kademeli geçiş: app capture/record ile HTTP trafiği ve yan etkileri kaydedip app replay ile eşleşme ve eski koda düşme oranını izlemek",
+        "CI'da \"kayıt hâlâ geçerli mi\" ve \"port hâlâ uyumlu mu\" kontrolü (diff, gate, drift)"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 17.808 · Fork: 1.504 · Açık issue (API, PR dahil): 63 (bunun 54'ü açık PR, 9'u normal issue) · Son commit: 2026-12-21 (#2817) · Son sürüm: v6.3.0 (2026-12-18) · Arşivli: hayır · Değerlendirme: aktif — 16 Kasım 2026'da açıldı, 35 günde ~17,8K yıldız ve v6.3.0; push aynı gün, günlük denebilecek hızda commit ve sürüm, açık normal issue sayısı düşük.",
+      "stars": 17808,
+      "verdict_use": "Ölçülmüş bir darboğazı parça parça Rust'a taşıyorsan, gerçek çağıran girdilerini toplayabiliyorsan ve ajan üretimi koda \"davranış aynı mı\" kanıtı arayan bir ekip/kapı istiyorsan; özellikle JS/TS/Python/Go/Ruby/Java'da birim düzeyi portta.",
+      "verdict_skip": "Üretim kritik bir geçişi tek başına \"yeşil gate\"e emanet edeceksen; nesne/IO/rastgelelik içeren arayüzleri olan, kaydedilebilir girdisi az bir kod tabanında; kararlı komut satırı sözleşmesi ve uzun vadeli destek geçmişi arıyorsan; Linux sandbox veya Windows desteğini bugün garantiye alman gerekiyorsa; ticari üst katmana hiç bulaşmak istemiyorsan.",
+      "theme": "diger",
+      "file": "repos/rust-anything.md"
     },
     {
       "slug": "scrapling",
@@ -4042,6 +4240,28 @@
       "verdict_skip": "8+ GB kartın varsa (upstream/ComfyUI daha hızlı), tek tıkla kararlı kurulum bekliyorsan, AB/UK/Güney Kore/ABD'de yaşıyor veya orada yayınlayacaksan, üretim ortamı için veya Linux'ta GPU işi için (deneysel).",
       "theme": "video",
       "file": "repos/VideoTurko.md"
+    },
+    {
+      "slug": "vodka",
+      "name": "vodka",
+      "title": "vodka — GTA VI'nın Xbox Series sürümünü Windows PC'de D3D12 üzerinden çalıştıran resmî olmayan uyumluluk katmanı",
+      "url": "https://github.com/skuza-oss/vodka",
+      "language": "HLSL (Rust + TypeScript ağırlıklı)",
+      "license": "GPL-3.0",
+      "summary": "VODKA, larp (LarpCity) projesinin çatalı olan bağımsız bir Windows x64 uyumluluk katmanıdır: kullanıcının kendi sağladığı Xbox Series oyun kopyasını (topluluk açıklamalarına göre GTA VI; README oyunun adını anmaz) Direct3D 12 üzerinden PC'de çalıştırır. Repo ve sürüm ZIP'leri oyun dosyası, SDK veya asset içermez; shader çevirisi ve el yazımı HLSL değiştirmeleriyle (25 binden fazla doğrulanmış…",
+      "use_cases": [
+        "Xbox Series sürümüne sahip olan PC oyuncusunun oyunu 1080p/1440p/4K'da DLSS/FSR ve kare üretimiyle oynaması",
+        "Series S / Series X / PS5 Pro kalite profilleri arasında karşılaştırma yapmak, F9/F10 ile FPS, kare süresi ve hitching ölçmek",
+        "Ultrawide (21:9/32:9) monitörde HUD ölçekli oyun, HDR kalibrasyonu, klavye-fare ve kol düzeni özelleştirmesi",
+        "Offline shader ön-ısıtma (prepare-shaders) ve kalıcı shader cache ile güncelleme sonrası bekleme süresini kısaltmak",
+        "Mod (.dll/.asi) ve VISE/Luau eklentileriyle topluluk düzeltmelerini denemek (yalnız güvenilir kaynaklardan)"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 16.583 · Fork: 1.964 · Açık issue: 2.086 (+ 1.258 açık PR) · Son commit: 2026-12-19 · Son sürüm: v0.8.1 (2026-12-19; ön sürüm v0.9.0-rc.4 aynı gün) · 47 sürüm, 515 commit, ~12 katkıcı · Değerlendirme: aktif — 6 Aralık 2026'da açıldı, 15 günde ~16,6K yıldız; neredeyse günlük commit/sürüm, arşivli değil, ancak issue/PR birikimi ve kırıcı değişim temposu yüksek.",
+      "stars": 16583,
+      "verdict_use": "Oyunun Xbox Series kopyasına sahipsen, RTX (tercihen 3070+/8 GB+) bir Windows PC'n varsa ve D3D12/SM6.6 bilgisi olan meraklı biriysen; en yeni performans, ultrawide/HDR ve hazır başlatıcı deneyimini denemek istiyorsan; sorunları log/overlay ile takip edip geri dönmeye razıysan.",
+      "verdict_skip": "Oyunun konsol kopyasını yasal olarak sağlayamıyorsan veya lisans şartları konusunda tereddütlüysen; AMD Radeon/Linux'ta kararlı bir deneyim arıyorsan (deneysel); tek bakımcı ve 2 binden fazla açık issue varken uzun ömürlü/istikrarlı oyun kurulumu istiyorsan; haftalık kırıcı güncelleme ve shader yeniden derleme kabul etmiyorsan.",
+      "theme": "diger",
+      "file": "repos/vodka.md"
     },
     {
       "slug": "voicestudio",
