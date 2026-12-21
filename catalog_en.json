@@ -778,5 +778,465 @@
     "subtitle": "Open-source scanner checking computers and phone backups for known commercial spyware traces (Pegasus, Predator, Graphite, Candiru)",
     "verdict_use": "You are a journalist/activist/NGO worker; you want a quick check for known traces on Windows/macOS/Linux; you have an AndroidQF/iPhone backup; you need a readable report for a non-technical user; and you will interpret the results alongside expert review.",
     "verdict_skip": "To prove a device is safe; if you expect to catch novel/custom spyware; if full mobile forensics is needed; as a replacement for enterprise EDR/antivirus; if unsigned binaries and AV exclusions are unacceptable; or if using versions 2.0.0–2.0.2."
+  },
+  "ai-design-skills": {
+    "subtitle": "Pre-built skill collection teaching AI coding agents Tailwind-based, single-brand landing page and Figma design rules",
+    "verdict_use": "You're a solo team building a clean, Tailwind-based landing page from scratch and don't want the agent making up font, spacing, or motion values; MIT + single file + proven ease of setup is enough; and you'll audit copy and factual accuracy before shipping.",
+    "verdict_skip": "You already have a brand design system or only want the agent triggered on specific pages; you lack real data sources for the page (risk of fabricated numbers); you expect it to beat the raw model in blind tests; or you need active maintenance, PR responses, and release discipline."
+  },
+  "anydoc": {
+    "subtitle": "Firecrawl's fast Rust library for converting office documents and PDFs into a single Markdown output",
+    "verdict_use": "You need to convert mixed office documents into fast, consistent Markdown; at least one of Rust, Node, Python, or WASM is in your stack; you want a deterministic, CPU-only solution for structured documents without OCR; or you want to give agents document-reading capabilities.",
+    "verdict_skip": "Scanned/image-based PDFs or handwriting are your primary input; preserving exact number formatting in financial spreadsheets is critical; layout analysis (multi-column, forms, charts) is required; you need to open encrypted files; or as of December 2026 you don't want to bet on a stalled project expecting frequent releases and fast responses."
+  },
+  "Argus": {
+    "subtitle": "Fast, modern Windows 10/11-only Task Manager and system monitor written in Rust and GPUI Kit",
+    "verdict_use": "You're a Windows user frustrated by the built-in Task Manager's 60-second graph and blindness to file locks and ports; 30-day history, lock/port lookup, and a snappy UI would genuinely speed up your workflow; and you're willing to try the portable build first.",
+    "verdict_skip": "macOS/Linux support is required; you don't want to hand over Task Manager replacement and a kernel driver on a critical work machine to a pre-1.0, two-month-old project; the AGPL restriction doesn't fit embedding your code; or you don't want to deal with antivirus IFEO alerts."
+  },
+  "Arke": {
+    "subtitle": "Lag-free, GPU-accelerated Windows file explorer written in Rust and GPUI",
+    "verdict_use": "You're tired of Windows 10/11 File Explorer lagging and freezing; responsiveness in huge or slow folders matters to you; you accept the risks of an early 0.x tool and can keep up with updates; and you want telemetry-free, AGPL-licensed, auditable open source.",
+    "verdict_skip": "You can't entrust critical production workflows to a solo-developer project that doesn't accept external PRs; you can't deal with unsigned exes/SmartScreen; you expect fast bug fixes despite 747 open issues; your primary OS isn't Windows (Linux is beta, no macOS); or a plugin ecosystem or cloud/tagging features are mandatory."
+  },
+  "artemis": {
+    "subtitle": "Google agent that turns natural-language instructions into automation running on real Android devices",
+    "verdict_use": "You want natural-language automation and exploratory testing on real Android devices; you want to give IDE agents like Claude Code, Codex, or Antigravity phone access via MCP; you're looking for an Apache-2.0, Google-backed starting point; and you can absorb API key costs.",
+    "verdict_skip": "Fully local, free, keyless execution is mandatory; you need stable releases, a PyPI package, and an active maintenance commitment; a mature, non-flaky CI test stack (Appium/Maestro) already covers your needs; or your environment is too restricted to install an accessibility service on the device."
+  },
+  "awesome-dsh-plugin": {
+    "subtitle": "Community plugin directory and marketplace index for DeepSeek Harness (dsh)",
+    "verdict_use": "You're looking for plugins in DeepSeek Harness, need a broad and up-to-date community catalog, or want to consume a machine-readable plugin index for the DSH ecosystem—provided you're willing to inspect sources before installing and test unfamiliar or risky plugins in isolation.",
+    "verdict_skip": "You mistake the directory for a security audit; you plan to run unvetted third-party plugins directly on a machine holding user keys in production; or you need a small, hand-curated list or a versioned/immutable distribution."
+  },
+  "cdyforever-how-to-live-better": {
+    "subtitle": "Automated mirror converting China's viral 2026 book \"高性价比人生指南\" into a single-file, offline-ready mobile reading page",
+    "verdict_use": "You want to read the Chinese \"high cost-effectiveness life guide\" on your phone or offline in a searchable, filterable interface, or share it as a single HTML file—and automated up-to-date access without checking upstream works for you.",
+    "verdict_skip": "You need source editing/authorship, unambiguous licensing, versioned releases/APIs, or Turkish/English content—or you expect a mature community repo with fast issue resolution (this is a mirror/presentation layer; the real work happens upstream)."
+  },
+  "codex-chatgpt-web": {
+    "subtitle": "Unofficial launcher that injects ChatGPT Web models (including Pro) into Codex's native model picker",
+    "verdict_use": "You already have a ChatGPT (Pro) subscription and want to use the Web model with tool access inside Codex's interface instead of your Codex quota; you knowingly accept the unofficial status and account-restriction risks; and you want an MIT-licensed, actively developed tool packaged for all three platforms.",
+    "verdict_skip": "You can't risk an account suspension; you're on a corporate/company account with strict ToS policies; you'd be running an unsigned binary and a cookie-holding browser profile on an untrusted machine; or you expect zero configuration or guaranteed quota."
+  },
+  "Compositor": {
+    "subtitle": "Open-source, Photoshop-style layered image editor built for Apple silicon Macs",
+    "verdict_use": "You're on an Apple silicon Mac + macOS 26, your work is screen/RGB compositing and retouching, you're used to Photoshop shortcuts, and you want a free, open-source app with AI agent integration—and you're willing to test your PSD archive and transition gradually.",
+    "verdict_skip": "CMYK prepress work, lossless round-trips of smart-object/vector PSDs, or generative AI features are mandatory; your team uses Windows, Linux, or Intel Macs; or you need long-term enterprise support and maturity (solo developer, 3-month-old project)."
+  },
+  "Concat": {
+    "subtitle": "Fully local, MCP-enabled open-source CapCut alternative video editor",
+    "verdict_use": "You need a modern, completely local editor (captions, stem/voice separation, cloning) without watermarks, accounts, or subscriptions—especially for short vertical videos and MCP-driven agent automation.",
+    "verdict_skip": "You can't tolerate beta risks, you require a mature and extensive template library, signed builds or Windows ARM support are mandatory, or you're moving into professional color-grading workflows."
+  },
+  "context-mode": {
+    "subtitle": "Cross-agent context-saving plugin that processes tool output locally without flooding the context window",
+    "verdict_use": "In macOS/Linux workflows where long, output-heavy sessions (tests, logs, browser, large JSON/API) bloat context and hit compaction; install it in one project and verify actual savings with /ctx-stats before rolling it out.",
+    "verdict_skip": "For short, code-only sessions; on Windows if you have zero tolerance for hangs/cancellation bugs; if ELv2 conflicts with your licensing policy; if you mistake the sandbox for a real security boundary; or on projects pinned below Node 24.15.0 without upgrading."
+  },
+  "craft-anything": {
+    "subtitle": "Open-source Rust desktop app and CLI/MCP engine that inspects a website, app, or game and drives an AI coding agent to build a clean-room replica",
+    "verdict_use": "If you want to understand how a site, app, or game works and build a clean-room replica using your own coding agent; if you want evidence-backed inspection and measured comparisons; or if you want to expose the inspection engine to your own agent via CLI/MCP.",
+    "verdict_skip": "If you need a production-ready, stable tool (it's early alpha); if you don't have a signed-in coding agent on your machine or don't want to cover agent subscription costs; if you'd be analyzing software you don't have permission to inspect in Deep mode; or if a full reverse-engineering engine is overkill for copying a simple template or site."
+  },
+  "deepseek-harness": {
+    "subtitle": "Fully composable open-source agent runtime where models, tools, session logs, and even the agent loop itself are plugins",
+    "verdict_use": "If you're building agent infrastructure or multi-agent systems; if swapping every layer including the loop, auditable session logging, and modes like PTC/Creator are useful to you; and if you're willing to accept preview risk and higher token costs.",
+    "verdict_skip": "If you need a stable, polished agent for coding today; if you're using it on deadline-driven work; or if plugin security and sandbox boundaries (especially network/exfiltration) are critical to you—wait 3–6 months for the ecosystem to settle."
+  },
+  "DroidDeck": {
+    "subtitle": "Open-source Steam/Proton launcher bringing a rootless SteamOS-like gaming experience to Android phones and handhelds",
+    "verdict_use": "If you have a Snapdragon 8 Gen 1+ (Adreno 730+) phone or handheld, want to play your Steam library offline without rooting, can tolerate setup friction and thermals, and are willing to contribute/give feedback to a fast-moving open-source project.",
+    "verdict_skip": "If your device uses sub-Adreno 730, Mali/Xclipse/PowerVR, or Adreno 710; if it's your only device and would be your primary launcher where stability and low risk matter; if you won't sideload APKs outside the Play Store; or if you plan to embed it in a commercial closed-source product (GPL-3.0)."
+  },
+  "dsh-our-free-model": {
+    "subtitle": "DSH plugin and desktop client aggregating keyless free model pools, existing account quotas, and your own API keys into one local OpenAI-compatible gateway",
+    "verdict_use": "If you use DSH and want quick experimentation with keyless free models, unified subscription quotas, and multi-tool routing via a single local API—for non-sensitive code, in an isolated profile, with a fallback chain backed by your own API keys.",
+    "verdict_skip": "For production, customer data, or trade secrets; if you treat the free tier as a permanent primary backend; if you'd be sending confidential content over EAC; if corporate license compliance requires a clean MIT/SPDX verification; or if a signed, officially supported macOS build is mandatory."
+  },
+  "dsh-purge": {
+    "subtitle": "Community local plugin for DeepSeek Harness: 73 host patches, prompt/preset management, diagnostics, and backup-rollback",
+    "verdict_use": "If you use DeepSeek Harness Desktop/Web heavily and want fewer repetitive approval loops plus backup/rollback-safe prompt and preset management; if you're ready to track DSH versions and run selfcheck/diagnose after updates; and if any jailbreak/red-team drills are run in an authorized, isolated environment.",
+    "verdict_skip": "If corporate security policy or terms of service prohibit bypass/jailbreak tools; if you want a stable, zero-maintenance setup on Windows; if you won't allow patching DSH's host files; or if an officially supported, signed plugin trust chain is required."
+  },
+  "dsh-superagent-prototype": {
+    "subtitle": "Proactive coding agent prototype watching a single GitHub repo that acts only when authorized users or written rules request work",
+    "verdict_use": "If you want to study super-agent design (router/worker, attention budgets, observe→auto authorization) or borrow patterns for your own agent; and you're ready to experiment on a low-risk test repo with a separate OS account and a separate GitHub bot account.",
+    "verdict_skip": "If you need an agent that runs continuously in production with regular maintenance, releases, and issue tracking; if you want simple setup; on a sensitive repo where you can't give workers unconfirmed shell access; or if GitHub Enterprise or a model provider outside DeepSeek Harness is required."
+  },
+  "experiential": {
+    "subtitle": "Open-source OpenAI-compatible LLM gateway for agent workflows and traffic-trained model router",
+    "verdict_use": "If you want to consolidate multiple providers and agents behind one OpenAI-compatible endpoint, enforce identity/budget controls, and experiment with training a cost-optimal router from your own traffic—and Apache-2.0 self-hosting with fast iteration works for you.",
+    "verdict_skip": "If you need a mature, stable API with low issue volume on a production critical path; if a simple proxy is all you need (LiteLLM is the safer pick); if Windows or Intel Mac support is required for the desktop app/capture; or if you don't want data flowing to a VC-backed platform."
+  },
+  "Filee": {
+    "subtitle": "Free, offline drag-and-drop file converter",
+    "verdict_use": "If you convert files frequently and want privacy without opening heavy apps; if you need to convert office formats like DOCX/PDF/HWP without installing Office; and if you're on Windows or Linux.",
+    "verdict_skip": "If you require a stable, notarized macOS build (currently in preview); if you expect a full drag-gesture experience on Linux Wayland; if you don't want to rely on a brand-new, fast-changing project for critical workflows; or if a mature, single-purpose tool for one format is enough."
+  },
+  "freefall": {
+    "subtitle": "Open-source desktop agent that listens to your voice, sees your screen, and clicks/types for you (an alternative to OpenAI Skydive)",
+    "verdict_use": "If you want voice-driven screen automation on Mac while picking your own cloud or local model—without Skydive's Pro pricing or single-vendor lock-in—and you're willing to start risk-free with Dry-run/Guide before running in Background mode.",
+    "verdict_skip": "If you can't send sensitive data to cloud models and don't trust local model quality; if you're on an Intel Mac; if you require a signed, mature product with low issue counts and Windows/Linux stability; or if you don't want permission/approval overhead for simple one-off tasks."
+  },
+  "gods-eye-view": {
+    "subtitle": "open-source spatial intelligence simulator that unifies real public signals (flights, ships, satellites, cameras, earthquakes, weather) in a single cockpit on a photorealistic 3D globe in the browser",
+    "verdict_use": "If you want to monitor public flight/ship/satellite/camera/earthquake/weather feeds on a single explorable globe, record presentation/demo tours, let agents query the live picture via MCP, or inspect each layer as a separate module to add your own source; and if keyless local startup and very active development matter to you.",
+    "verdict_skip": "As a sole source for navigation, emergency response, medical/investment, or safety-critical decisions; if you plan to embed bundled data into a commercial product assuming it is MIT-licensed (TeleGeography data is non-commercial CC BY-NC-SA, and ODbL terms apply); if you need a stable API or long-term feed guarantees in a pre-1.0 project; or if smooth 3D performance in a GPU-less/embedded browser is mandatory."
+  },
+  "grok-build": {
+    "subtitle": "SpaceXAI's (formerly xAI) Rust-based terminal coding agent and agent runtime with a full-screen TUI",
+    "verdict_use": "If you want an open-source, inspectable terminal agent; want to migrate Claude Code/Codex settings and sessions; or want to run local-first with your own model or try the $8 entry plan.",
+    "verdict_skip": "If its security track record and default-off sandbox concern you on sensitive/production repos; if top coding quality benchmarks are required; if you expect an open path to contribute or file issues on the repo; or if you want release and quota transparency."
+  },
+  "HowToLiveBetter": {
+    "subtitle": "open-source life guide tailored to mainland China that documents 785 recommendations each with cost, benefit, evidence grade, and primary source",
+    "verdict_use": "If you can read Chinese and especially live/work in China; if you want to see the evidence and cost first for a health, money, or legal question; or if you want to localize the same template for another country or use it as a reference book for an AI skill.",
+    "verdict_skip": "If you are looking for a guide directly applicable to Turkish regulations; if you want to make medication, supplement, or legal decisions without seeing a doctor/lawyer; or if you mistake an old PDF copy for current or stress yourself out trying to \"complete the entire list.\""
+  },
+  "hypit": {
+    "subtitle": "SVML video system that clones viral videos with AI coding agents into word-anchored, re-runnable video workflows",
+    "verdict_use": "For teams already using Claude Code/Codex that regularly produce short-form video and want to generate host/product/language variants of the same structure; if you want an editable, re-runnable project and word-anchored revisions.",
+    "verdict_skip": "If you want a one-off video, expect a point-and-click editor, need beat/frame-accurate editing, or don't want 0.x instability or conditional license risk; or if you intend to clone someone else's face/voice from a reference without consent."
+  },
+  "jev-ultrafast": {
+    "subtitle": "Fast web agent that selects from numbered page elements without looking at screenshots",
+    "verdict_use": "For new products, Browser Use's built-in ultrafast mode; also this repo to study, fork, or prototype narrow single-step form/search flows using the System One / \"select, don't write\" approach.",
+    "verdict_skip": "If you are looking for a mature, independently maintained library with releases; if running without paid external APIs like TypeSafe/OpenRouter is required; or if you will automate complex multi-step production workflows involving iframes, canvas, or file uploads."
+  },
+  "learnharness": {
+    "subtitle": "local AI tutor app that starts from where you stopped understanding and teaches subjects using a persistent knowledge graph",
+    "verdict_use": "If you want a tutor app that starts \"where your understanding stops,\" tracks across sessions, and keeps your data and keys on your device; if AGPL-3.0 works for you (personal/educational use); and if you want a fast-evolving tool with free model choice and plugin extensibility.",
+    "verdict_skip": "If you plan to embed it in a closed-source commercial product (AGPL); if you need maturity signals like plugin/file-format stability and low issue load (2 months old, 1,027 open items); if you don't want unsigned installers/SmartScreen warnings on Windows; if fully offline operation is mandatory; or if you don't want to install a heavy desktop/agent distribution just to ask a one-off question."
+  },
+  "misterdownloadmanager": {
+    "subtitle": "open-source download manager written from scratch in Rust with an IDM-like interface",
+    "verdict_use": "If you are looking for a free, open-source, feature-packed download manager similar to IDM; want video + torrent + browser capture in one app; or plan to automate with CLI/MCP/aria2 RPC and are willing to pilot it knowing early-release risks.",
+    "verdict_skip": "If stability and code-signed installers are mandatory for you; if you need seamless screen reader/Flatpak integration on macOS or Linux; if you are in a corporate environment where antivirus warnings are unacceptable; or if you don't want to stray from a proven tool that has matured over years."
+  },
+  "nxnative": {
+    "subtitle": "recompilation tool (not an emulator) that runs Switch and Switch 2 games natively on Apple silicon",
+    "verdict_use": "If you own an Apple silicon Mac and an iPhone 15 Pro+/M1+ iPad, dumped your games yourself, want a smoother native experience than an emulator on well-tested titles, and are open to trying Switch 2 games on Mac.",
+    "verdict_skip": "If you use an older iPhone/iPad or an Intel Mac; if you expect a \"just works\" guarantee on unguided, untested games; if you want to install the heaviest games with a free account; if you cannot accept legal/ToS risks; or if you want to play on Windows/Android."
+  },
+  "openGym": {
+    "subtitle": "self-hosted open-source workout and body-weight tracker with mobile apps",
+    "verdict_use": "If you want your data to stay on your own home server, want comprehensive workout logging + progress analytics, can set up Docker/HTTPS, and want a community-backed project with regular releases.",
+    "verdict_skip": "If you want an easy zero-setup start (a Play Store app is enough), want to build a commercial product without AGPL + gymvisual media restrictions, or are looking for a database-backed high-scale infrastructure or a mature project with low issue load."
+  },
+  "openidea": {
+    "subtitle": "open-source experiment bringing IntelliJ IDEA's keymap and workflow to a desktop IDE with a Rust core",
+    "verdict_use": "If you are used to IntelliJ shortcuts, want to try a lightweight/multi-tool-in-one-window setup, and are open to testing an experimental project on a small repo; or if you want to inspect a Rust/Tauri desktop IDE architecture or give early feedback.",
+    "verdict_skip": "As your daily primary IDE on a large enterprise codebase in production; if deep Java/Kotlin analysis and a mature plugin ecosystem are required; if community trust and long-term maintenance stability are decisive for you; or if you take the \"Rust native\" claim or benchmark figures at face value."
+  },
+  "openwiki": {
+    "subtitle": "CLI that generates a source-grounded, self-updating Markdown wiki for agents from your codebase",
+    "verdict_use": "Your coding agents (Claude Code, Codex, OpenCode, etc.) frequently lose context in a large or multi-repo codebase; you want to use the agent's own model session without extra cost or account management; you value keeping the wiki as plain Markdown in git, grounded in evidence, and updated in CI.",
+    "verdict_skip": "AGENTS.md is enough for a single small repo; you want to avoid token costs or Node 22 + native dependency setup; you need cross-version API/schema stability and a low issue load; you don't want to set up this infrastructure without an independent benchmark proving quality gains; team sharing of personal mode is a hard requirement."
+  },
+  "pdfcraft": {
+    "subtitle": "open-source PDF reader and editor written from scratch in pure Rust",
+    "verdict_use": "You want a free, local, open-source PDF reader/editor with redaction and agent integration; you plan to do non-critical everyday work on backed-up files; you want an Acrobat alternative on Linux/FreeBSD.",
+    "verdict_skip": "You need guaranteed accuracy on legal or financial documents (alpha + critical bug reports); you require strong existing-text editing, non-English OCR, or lossless Word conversion; you expect low issue load and mature stability; you don't want to grant agents unrestricted filesystem access."
+  },
+  "peach": {
+    "subtitle": "self-hosted media manager that scans video libraries across local disks and cloud drives and scrapes metadata by code",
+    "verdict_use": "You want to automatically catalog an adult video archive by code; you're looking for a local-first, free, AGPL-licensed, actively developed solution on NAS/Docker or desktop; you can accept frequent releases and unsigned-binary risks by keeping backups.",
+    "verdict_skip": "You require stable releases, low bug load, and long-term API/data-schema guarantees; you need a multi-user, internet-facing media server; you want a general movie/TV library not focused on 18+ content (Stash or Jellyfin is a better fit)."
+  },
+  "phonebox": {
+    "subtitle": "turns an old Android phone into a desktop dashboard and touch control deck for your computer",
+    "verdict_use": "You have a working spare Android phone/tablet and want PC stats + AI coding quotas/approvals + smart home controls on one touch desk panel; you're an individual or hobbyist looking for an MIT license, local-only data, and easy setup.",
+    "verdict_skip": "You need physical-button hardware reliability or enterprise support/SLA; it will be used from a browser rather than iPhone/iPad; you don't want to run an unsigned agent on Windows or grant access to your ~/.claude token; you target Alpine/musl Linux or don't want to carry \"solo developer, very young project\" risk."
+  },
+  "photocraft": {
+    "subtitle": "open-source photo editor written from scratch in pure Rust, preserving Photoshop's layout and PSD files",
+    "verdict_use": "You want to try a free, offline editor with a Photoshop layout, inspect PSD structure, script batch basic edits via CLI/MCP, or contribute to a Rust/WASM editor architecture.",
+    "verdict_skip": "You need client deliverables, complex PSD interchange, professional workflows requiring Camera Raw/plugins/generative AI, or \"install and forget\" maturity — by its own account, the project is still in early alpha (≈45% ready)."
+  },
+  "qm": {
+    "subtitle": "Y Combinator's self-hosted multiplayer agent infrastructure for teams across Slack and the web",
+    "verdict_use": "A small or mid-sized team needs a shared, self-hosted, scope-isolated agent across Slack and the web; you want to keep your own model keys and data residency; you want enterprise-style features like cron/webhooks/MCP/skills under one roof.",
+    "verdict_skip": "You're a solo developer or don't want to run Docker + Postgres + Node 24 infrastructure; the \"early, experimental\" disclaimer and 1,381 open issues/PRs feel too risky; you require hardened multi-tenant security guarantees; you want to contribute via standard code PRs."
+  },
+  "rattle": {
+    "subtitle": "dependently typed, end-to-end verified systems programming language with Rust-like syntax",
+    "verdict_use": "You're researching formal verification, dependent types, or verified compilers; you can spare 32 GiB RAM and several hours; you want to study and learn from Rattle examples, AnTT, or the x86 model; you want an early look at proof-assisted coding in the LLM era.",
+    "verdict_skip": "Production, safety-critical, or untrusted code verification (explicitly forbidden by the README); you need a maintained project with releases and open contributions; you need non-x86-64 Linux targets or prebuilt binaries/a package manager; low-resource machines or fast turnaround work."
+  },
+  "rea-video": {
+    "subtitle": "agent skill that analyzes a video frame by frame to reverse-engineer how each scene was made (filmed / AI / code) and how to reproduce it",
+    "verdict_use": "You want to extract the production recipe of a reference video (camera count, which scenes are AI/code/live-action, subtitle/rhythm/audio breakdown) into a budgeted reproduction plan; you have the original video or can supply a paid vision model or let the agent inspect frames; your team runs agents like Claude Code or Codex.",
+    "verdict_skip": "You need definitive legal or copyright-grade proof of \"is this video AI?\"; you expect a one-click tool that generates a similar video; your production pipeline requires API/schema maturity and low maintenance risk; you can't tolerate accuracy loss on re-compressed platform videos; it must run on Windows without extra setup."
+  },
+  "rust-anything": {
+    "subtitle": "migration verification tool that records an existing app's behavior and compares a Rust port against the same calls",
+    "verdict_use": "You're incrementally porting a measured bottleneck to Rust, can collect real caller inputs, and want a team gate proving behavioral parity for agent-written code—especially for unit-level ports in JS/TS/Python/Go/Ruby/Java.",
+    "verdict_skip": "You'd rely solely on a \"green gate\" for a production-critical migration; your codebase has object/IO/randomness-heavy interfaces with few recordable inputs; you need a stable CLI contract and long-term support history; you need guaranteed Linux sandbox or Windows support today; you want nothing to do with a commercial upper tier."
+  },
+  "sculta": {
+    "subtitle": "lightweight, headless 3D modeling engine in pure Rust for AI agents via CLI/MCP",
+    "verdict_use": "An AI agent needs to generate many small, precisely dimensioned, watertight mechanical parts (flanges, brackets, enclosures) and self-correct from short text reports; GLB/STEP/3MF output in a lightweight serverless/edge environment is a must.",
+    "verdict_skip": "You need full Blender scenes, animation/rigging, or artistic rendering; true NURBS CAD precision is required; the GPL-3.0 license doesn't fit your product; you can't tolerate weekly-release churn and 322 open issues."
+  },
+  "solidcraft": {
+    "subtitle": "open-source parametric 3D CAD written in pure Rust, with desktop + web + MCP support",
+    "verdict_use": "You want to learn free, open-source parametric CAD or model parts/enclosures for 3D printing; you want to experiment with CAD automation via AI agents or scripts; MIT/Apache licensing and a single-file portable design format matter to you.",
+    "verdict_skip": "You need production-pipeline outputs like CAM, FEM, mature technical drawings, or complex freeform surfaces; you require a stable API/file format and low issue volume; you don't want to get stuck without ecosystem/community support."
+  },
+  "unslop": {
+    "subtitle": "an agent skill for Claude Code, Codex, and Antigravity that turns AI-smelling (vibecoded) UIs into product-specific designed screens",
+    "verdict_use": "An agent-generated screen screams \"AI made this\" and plain prompts aren't enough; you want an audit and direction sign-off first, followed by a nine-pass cleanup that preserves content; you use Claude Code, Codex, or Antigravity.",
+    "verdict_skip": "You'll ship the output without anyone reviewing it (risk of fabricated numbers); you have an established brand and design system and plan to run it without saying \"preserve the brand\"; promotional hype is part of your conversion strategy; you require strict release discipline and a long track record."
+  },
+  "video-shotcraft": {
+    "subtitle": "an agent skill for Claude Code and Codex that builds editable product promo videos from real screenshots using Remotion",
+    "verdict_use": "You use Claude Code/Codex and want a crisp, on-brand launch/promo video from real product pages; having editable source code alongside the video and picking shots by name is valuable to you.",
+    "verdict_skip": "Your company has more than 3 people and you don't want to pay for a Remotion license; you need fast, one-click, zero-hassle vertical Reels/TikTok videos; you expect voiceover narration or painless Windows setup."
+  },
+  "vodka": {
+    "subtitle": "an unofficial compatibility layer running the Xbox Series version of GTA VI on Windows PC over D3D12",
+    "verdict_use": "You own an Xbox Series copy of the game, have an RTX Windows PC (ideally 3070+ / 8 GB+), and are an enthusiast familiar with D3D12/SM6.6; you want to try the latest performance, ultrawide/HDR, and turnkey launcher experience; you're willing to track issues via logs/overlay and roll back when needed.",
+    "verdict_skip": "You cannot legally supply a console copy of the game or have concerns about licensing terms; you want a stable experience on AMD Radeon or Linux (experimental); you want a long-lived/stable game setup despite a single maintainer and 2,000+ open issues; you aren't willing to deal with weekly breaking updates and shader recompilation."
+  },
+  "watermarks-remover": {
+    "subtitle": "a privacy-focused agent skill and local Python service aimed at scrubbing multi-vendor AI provenance traces (invisible Unicode, statistical text watermarks, C2PA/EXIF metadata) from content you own",
+    "verdict_use": "You want to scrub AI provenance traces from your own content locally and auditably for privacy; you want to gate agent-written files via hooks or pre-commit; you want to add it as a skill in your Claude Code/Codex/Cursor workflow.",
+    "verdict_skip": "You require guarantees on statistical watermark removal, need a zero-service one-click solution, intend to strip traces where provenance disclosure is mandatory, or are thinking about removing markers from someone else's content."
+  },
+  "xerj": {
+    "subtitle": "a single-Rust-binary local search engine and MCP server that returns passages instead of grep results to coding agents",
+    "verdict_use": "You want to cut agent token costs on private/niche/unmemorized code, combine ES-compatible hybrid search + agent memory in a single binary on one machine, and pilot it by pinning a version despite the RC churn.",
+    "verdict_skip": "You require replication/failover in production, don't want to depend on a closed-source Query model, expect all features to be available when building from `main`, or plan to use it as a first-class log analytics engine."
+  },
+  "ai-pose-gallery-zh": {
+    "subtitle": "Resource that translates pose, outfit, and portrait reference galleries into Chinese and pairs them with a ComfyUI plugin and AI image generation workbench",
+    "verdict_use": "You're an individual creator in AI character/illustration generation who wants separate control over pose, outfit, and portrait; you already have a ComfyUI + ControlNet Depth workflow and want to plug in a large, ready-made Chinese-labeled reference library; and downloading ~1.1 GB and accepting the licensing risk isn't an issue for you.",
+    "verdict_skip": "You need licensing guarantees for a commercial product/distribution (images are outside MIT, redistribution is prohibited); you'd be placing a repo containing 18+ content on a corporate or shared machine; disk/bandwidth is limited or you only want a lightweight ComfyUI node (look at the standalone port); or you expect generation quality from the tool itself (this is a reference + prompt helper, not a model)."
+  },
+  "AIHOT": {
+    "subtitle": "Self-hosted news site framework that generates LLM-powered daily industry briefings from your own sources",
+    "verdict_use": "You're a content/intel team publishing regularly in a vertical; you have the source list and domain sense of \"what matters\"; you can cover LLM API costs, operate Docker/PostgreSQL, and invest effort in score calibration; and you want a single-source publishing layer that agents can read too.",
+    "verdict_skip": "You're looking for a zero-maintenance news reader app; you don't want LLM costs or key dependencies; you don't want to deal with Chinese UI/docs; you expect a versioned, guaranteed library with regular upstream releases; or statically summarizing just 3–5 RSS feeds is enough."
+  },
+  "android-ad-cleaner": {
+    "subtitle": "Rootless ADB automation tool that disables system ads on Chinese Android phones (肉呆去广告)",
+    "verdict_use": "You have a Chinese-edition Xiaomi/OPPO/vivo/Honor etc. phone and your model has a verified entry in the recipe list; you want to batch-disable system ads and marketing notifications reversibly without rooting; and Chinese docs/UI aren't a barrier for you.",
+    "verdict_skip": "You're running a Global/EU ROM or a non-Chinese UI; you don't want to take risks on a critical device (work phone, banking/2FA); you need regular maintenance, fast bug fixes, and a low issue backlog; or you can't read Chinese and won't be able to run the automation on your own."
+  },
+  "anti-slop": {
+    "subtitle": "Rulebook that filters generic \"AI-smelling\" UI, copy, and code from AI coding agents",
+    "verdict_use": "You continuously generate web UIs/landing pages/copy with an AI agent and \"AI smell\" keeps returning; you can already define your own design direction with DESIGN.md; you want an auditable delivery gate like a PASS/FAIL report; you want to cover 17+ agents with one install; and you don't mind starting with a single-file (antislop.md) trial.",
+    "verdict_skip": "You expect the agent to produce the design direction (this repo does the exact opposite); you can't afford ~52 KB of core overhead in short sessions; you can't accept broad Bash/network permissions in sensitive/corporate environments requiring restricted, audited skill sets; you want proven benchmarks/maturity and multi-developer sustainability; or you only do backend/data work (core doesn't apply there anyway)."
+  },
+  "arc-task-gen": {
+    "subtitle": "Evaluation tool that generates original test tasks matching the ARC-AGI-1 distribution",
+    "verdict_use": "You want to distinguish whether a model's ARC-AGI-1 score relies on memorization, you have budget for an OpenAI-compatible model/LLM, you're willing to spot-check outputs with humans and keep the set private, and you already have an evaluation harness using the standard ARC format.",
+    "verdict_skip": "You're looking for a regularly maintained project with releases, tests, and CI; a fully programmatically verified synthetic set (with solvability proven for every task) is mandatory; you don't want LLM API costs/dependencies; or a one-off static benchmark set already meets your needs."
+  },
+  "aws-emulator": {
+    "subtitle": "Official local emulator that mimics AWS APIs on your own machine without creating an account",
+    "verdict_use": "You want free, account-free frequent testing locally or in CI; the services you use have strong fidelity scores; you want isolated embedded tests in Rust; or you want an officially AWS-backed tool with no licensing restrictions.",
+    "verdict_skip": "You need IAM/policy or security testing; you need to test cross-account/cross-region replication; you want a mature, human-written project that can be patched via PRs; or you have to run on Windows/macOS without Docker or face disk/resource constraints."
+  },
+  "Claude-Cage": {
+    "subtitle": "Desktop workbench that confines Claude Code and Claude Desktop inside a network- and fingerprint-isolated local Debian VM",
+    "verdict_use": "You want heavy separation of Claude Code/Desktop from your host machine, a distinct exit IP and fingerprint, single-pane management of multiple Claude subscriptions, or session handoff from your phone; you already have a proxy node and can tolerate the fragility of 0.2.x releases.",
+    "verdict_skip": "You don't want proxy/account management and only need a simple file sandbox; you require a stable, API-settled production tool with low issue load; or you enforce isolating every project behind its own security boundary (projects in the same config share the same VM)."
+  },
+  "cn-math-taxonomy": {
+    "subtitle": "13-subject JSON knowledge graph, prerequisite network, and question bank aligned with China's K–12 curriculum",
+    "verdict_use": "You're looking for knowledge graph/prerequisite data for Chinese K–12 content; you have a zero-budget technical team ready to do its own QA on JSON data; you're building non-commercial research, a prototype, an educational tool, or an LLM RAG context; and you want a transparent source with dated releases and validation scripts.",
+    "verdict_skip": "You're considering commercial use like a paid app/course (CC BY-NC 4.0, separate permission required); you plan to take a teacher-approved, ready-made question bank straight to production; you want ready-made Turkish/English curricula; you expect ready web/diagnostic app code (moved to a private repo); or you're looking for a low-star, lesser-known project—this one has 11K stars and high community interest."
+  },
+  "Codex-Dream-Skin": {
+    "subtitle": "Reversible open-source \"skin\" tool that applies wallpapers and themes to the official Codex desktop app",
+    "verdict_use": "You want to visually customize Codex Desktop on a personal Mac/Windows machine; you accept the local risk of loopback CDP and can deal with approving unsigned packages; and you value a ready-made theme gallery and one-click restore.",
+    "verdict_skip": "On managed/corporate machines or devices processing sensitive data; if unsigned software and local debug ports violate your policies; if you have no tolerance for themes breaking with Codex updates; or if you need an official package that runs on Linux."
+  },
+  "codex-security": {
+    "subtitle": "OpenAI's open-source CLI + TypeScript SDK that finds, validates, and fixes vulnerabilities in a codebase",
+    "verdict_use": "You want to add an agentic security eye to your codebase and can measure and accept the scan cost; wiring threat model + validated findings + patch suggestions into CI via CLI/SDK/GitHub Action makes your workflow easier; or you're in the OpenAI/Codex ecosystem and want an official Apache-2.0 tool.",
+    "verdict_skip": "Fixed, predictable scanning budgets are mandatory; you expect full-repo scans to run unobstructed with just an API key (Trusted Access approval may be required); your codebase is heavily Ruby/PHP/Kotlin; you need coverage for deploy/runtime config and object-level authorization risks; your team runs below Node 22.22.2; or you don't have the budget to test whether cost/reliability issues are resolved in the latest release."
+  },
+  "crm": {
+    "subtitle": "Open-source \"agentic-first\" CRM with an AI agent running autonomously in the background",
+    "verdict_use": "You are on a small, technical sales team; you want to delegate email-based research to an auditable agent, keep data on your own Vercel/Postgres infrastructure, and fork and extend an MIT-licensed core.",
+    "verdict_skip": "You need a hosted or multi-company/multi-tenant CRM; custom fields, multiple pipelines, and mature filtering are required; it must run on a plain VPS without Vercel dependencies; or you want a project with a proven maintenance cadence and release frequency."
+  },
+  "dsh-wallpaper-engine": {
+    "subtitle": "Plugin that brings Wallpaper Engine wallpapers behind the DeepSeek Harness chat interface",
+    "verdict_use": "You want to customize the DSH UI with Wallpaper Engine wallpapers and liquid glass, can install Node 22.12+/pnpm, want a single package for Mac/Windows/Linux, and are willing to monitor GUI performance—especially for Video/static image and lightweight Scene wallpapers.",
+    "verdict_skip": "Minimal GPU/CPU footprint and small bundle size are critical, you only want a desktop wallpaper, you expect to run Application-type wallpapers, you want direct WE integration on macOS without library management, or you are in an enterprise environment requiring reliable silent-save and accessibility guarantees."
+  },
+  "Edge0": {
+    "subtitle": "Inference engine that runs 145B/120B sparse MoE models on a single consumer GPU or 64 GB Mac by streaming weights from SSD",
+    "verdict_use": "You want to try a 120B–145B-class sparse model on an existing single 24 GB NVIDIA card or 64 GB Apple Silicon Mac; you are experimenting with local/offline agents and research; and you accept breaking changes and the responsibility of building and benchmarking it yourself.",
+    "verdict_skip": "You need a stable, low-maintenance inference server; a ≤32B model is sufficient; procurement requires independently verified benchmarks; you plan to build a commercial coding/office assistant or paid model service (requires separate license permission); or you need 120B+ on AMD GPUs only or non-ARM Windows/Android."
+  },
+  "effectcraft": {
+    "subtitle": "Open-source motion graphics and compositing studio written in pure Rust (After Effects alternative)",
+    "verdict_use": "You want to learn After Effects or do personal title/logo/intro work; you need layer-based motion graphics on Linux; Lottie export or agent-driven video automation via MCP/CLI appeals to you; or you value a transparent architecture like .ecproj JSON and pure Rust codecs.",
+    "verdict_skip": "You are delivering client work on deadlines; you need .aep files or AE plugins like Trapcode/Element 3D; hardware-accelerated encoding, mature stability, and low bug rates are mandatory; or you need long-term maintenance guarantees and a mature community ecosystem."
+  },
+  "everything": {
+    "subtitle": "Ambitious monorepo where Puter collects 50+ open-source browser apps meant to replace proprietary software",
+    "verdict_use": "You want to inspect, fork, or use as a prototyping starting point the source code of MIT-licensed browser-based office/productivity apps; you are investing in the Puter ecosystem; or you want to contribute to a young, fast-moving project.",
+    "verdict_skip": "You plan to entrust critical production workloads to it (no releases or maturity); you take \"alternatives\" to Photoshop/CAD/Slack literally for an immediate migration; you need independent community validation and stable APIs; or you want to avoid Puter dependencies."
+  },
+  "ffmpeg-skill": {
+    "subtitle": "Agent Skill giving coding agents local FFmpeg video editing, subtitles, and platform-ready exports",
+    "verdict_use": "You want to turn local video editing (trimming, silence removal, vertical cropping, burned-in subtitles, loudness, platform checks) with Claude Code/Cursor/Codex into a repeatable workflow; you want the agent to measure its own output without media leaving for the cloud; and you are willing to pin versions and narrow the MCP surface.",
+    "verdict_skip": "You expect the tool to make visual/creative decisions like face/subject tracking, auto-reframe, speaker recognition, or \"best moment\" selection; you do not want to maintain FFmpeg; you need a mature, multi-maintainer project whose API stays frozen for years; or a human GUI editor suffices."
+  },
+  "FreeHand": {
+    "subtitle": "Minimal agent harness that leaves the model with a single bash tool, a ~200-word prompt, and its own context management",
+    "verdict_use": "You have long, expensive coding tasks with frontier models (Opus 5.5, GPT-6-astra, Gemini 4 Carbon) and want to test reducing token costs inside a controlled container; or you want to experiment with the minimal-harness concept for research/benchmarking.",
+    "verdict_skip": "You work with smaller/cheaper models; a per-command approval prompt or built-in sandbox is mandatory; you would put alpha/Preview software into critical workflows; or a signed macOS bundle or native Windows support is required."
+  },
+  "goutoujunshi": {
+    "subtitle": "Chinese Codex \"relationship advisor\" skill that validates emotions first, analyzes the relationship, and outputs an action plan",
+    "verdict_use": "You speak Chinese and want to add a structured, reasoned, and ethically bounded advisory workflow for daily relationship questions to an agent like Codex/Claude/OpenCode; especially if China-context relationship/legal knowledge and consent-based local memory are useful, and MIT licensing and offline operation matter.",
+    "verdict_skip": "You need stable releases and active maintenance as part of a production/automated product (no commits for 3 months, no releases); you expect direct advice quality for non-Chinese/Turkish cultures; you are not permitted to persist real chat data on the machine; or you plan to use it instead of professional support for serious situations like mental health crises, legal disputes, or safety threats."
+  },
+  "HGhub": {
+    "subtitle": "Tauri-based video player that aggregates diverse sources into one player via JavaScript plugins",
+    "verdict_use": "You want to watch movies/series/live streams in a single player on Windows/Android for personal use with your own JS plugins (or trusted sources); you accept early-stage and breaking-change risks; or you aim to contribute to a Tauri/Rust + plugin architecture or write your own plugin.",
+    "verdict_skip": "You plan to use it in a commercial product or revenue-generating service (prohibited by the license); stability/support guarantees, full cross-platform support (macOS/iOS/Linux), TV/IPTV, or ASS/DASH subtitles are required; you expect ready-made content out of the box; or you do not want to carry single-developer risk and the security burden of third-party plugin code."
+  },
+  "hydradb": {
+    "subtitle": "Distributed graph database engine written in Rust, running on S3-compatible object storage",
+    "verdict_use": "You want to store a graph in S3-compatible object storage and scale compute independently; you are looking for an experimental/analytical graph layer compatible with Neo4j Bolt drivers; and you are ready to pilot with Docker while accepting an OpenCypher subset and 0.x breaking changes.",
+    "verdict_skip": "Production requires a stable, fully Cypher-compatible graph database with low issue volume; ELv2's hosted-service restriction conflicts with your business model; you do not want to deal with system dependencies for building from source; or you only need agent memory (evaluate the cloud product/alternatives first)."
+  },
+  "kev": {
+    "subtitle": "Qwen-based open-source decision model family you can run and fine-tune locally",
+    "verdict_use": "You want to run typed, multi-question decisions like support/ticket routing on your own GPU/Mac without sending data out; you're looking for an API-compatible open path off Jev; you have labeled data to fine-tune for your domain; you're targeting high volume at low cost with 0.8B/4B.",
+    "verdict_skip": "You require Jev-level performance on hard reasoning like MMLU-Pro, knowledge questions, or date arithmetic; you expect free-form responses or rationale generation; you need 16k+ context in a model other than 27B; you need long-term maturity, low issue load, and a stable API; you expect a one-step install via pip install kev (name collision)."
+  },
+  "kimi-k3-in-c": {
+    "subtitle": "Portable C99 inference engine that fits and runs Kimi K3's 2.78-trillion-parameter model in 8 GB RAM on a single CPU",
+    "verdict_use": "You want to learn byte-by-byte how the model is squeezed into memory; you have 8 GB+ RAM and ~1.7 TB of NVMe and want a \"slow but offline giant model\" running in the background; you're looking for a verified reference and test gate for your own C/AVX2/NEON inference port.",
+    "verdict_skip": "You want interactive chat, agent/tool use, or production serving (no HTTP, tools, vision, or chunked prefill; 0.03–0.18 tok/s); you're on a machine without a disk or without 1.7 TB of free space; you want fast local K3 on GPU (Colibri / GPU vLLM); you're just browsing to see if it \"flies\" without spending time to learn."
+  },
+  "m3e-canvas": {
+    "subtitle": "Browser-based sketching tool that draws Material 3 Expressive screens and converts them into AI coding prompts",
+    "verdict_use": "You're describing a Material 3 (especially Expressive) Android/web app to an AI coding agent; visually laying out screens and flows to turn into a prompt will speed up your workflow; you want a lightweight, browser-based sketching tool with no setup or account required; you want to involve an agent in the design process via MCP.",
+    "verdict_skip": "You're targeting a design system other than Material 3 or iOS; Turkish prompt output is required (not among supported languages); you need real-time team collaboration, version history, or vector/SVG export; you expect full editing capabilities from a phone or tablet."
+  },
+  "nectarlink": {
+    "subtitle": "Local-first bridge uniting Android phones with Windows, Linux, and macOS PCs in a single app",
+    "verdict_use": "You want comprehensive, local, account-free integration between Android and Windows/Linux (macOS preview); you accept unsigned installer/sideloaded APK warnings and early-project risk; you're ready to try a fast-moving open-source tool.",
+    "verdict_skip": "You're required to use only signed/store-approved apps; you need a stable API and clear licensing in an enterprise environment; you use an iPhone; file transfer alone is enough (LocalSend is simpler); default telemetry or macOS preview limitations are dealbreakers for you."
+  },
+  "no-ai-slop": {
+    "subtitle": "Agent skill that strips 20+ AI writing clichés without flattening the author's voice",
+    "verdict_use": "You produce English content and want to reduce AI-isms in your drafts while preserving the author's voice; you want a lightweight pre-publish filter for agent outputs; an MIT-licensed, single-file, instant-install solution is enough.",
+    "verdict_skip": "You want to use it directly for Turkish or multilingual writing (the rule set is English); you want deterministic, measurable auditing in CI; you expect proof/verdicts on AI authorship; you want active maintenance and issue resolution (last commit September 2026)."
+  },
+  "NX2Apple": {
+    "subtitle": "Point-and-click converter that runs your own Switch game copies as native apps on Apple silicon Macs, iPhones, and iPads",
+    "verdict_use": "You have an Apple silicon Mac and a relatively recent iPhone/iPad, already own legal dumps/keys for your games, and want to try profiled games (especially on Mac) with a point-and-click tool; you knowingly accept the legal risk.",
+    "verdict_skip": "You use an Intel Mac or an older iPhone/iPad; you only care about unlisted games; you don't want 7-day re-signing with a free Apple ID; you want zero legal risk given Nintendo's emulator lawsuits; you're looking for a stable, low-issue, long-established tool."
+  },
+  "Octop": {
+    "subtitle": "Multi-user, self-hosted AI assistant platform running a web console, CLI, IM channels, and scheduled tasks in a single process",
+    "verdict_use": "You want a self-hosted, multi-user, multi-channel (IM + web + cron) AI assistant for a home or small team; you want to wire coding agents into a single dashboard via ACP with MIT-licensed flexibility; you accept beta risk and plan to update regularly.",
+    "verdict_skip": "You need a production-critical, 24/7 uninterrupted system, or require a stable API and mature release; you'd be exposing remote desktop and shell access without a security team; a simple chat UI alone is enough (Open WebUI is a safer pick)."
+  },
+  "open-higgsfield": {
+    "subtitle": "Self-hosted generation studio calling 38 image/video models from a single prompt bar",
+    "verdict_use": "You want ready-made, polished Next.js code for a multi-model generation UI; you want to test the hosted version or pair it with a gateway whose HF_API_BASE_URL you know; you're okay with the license ambiguity.",
+    "verdict_skip": "You want to run generation locally without paying an external platform or needing API keys; you're planning a commercial product or fork (no license); you expect active maintenance, releases, and bug fixes."
+  },
+  "open-seo-mcp-claude-skills": {
+    "subtitle": "SEO/GEO audit, keyword, and rank-tracking skills for Claude (live data comes from Ryze's paid MCP connector)",
+    "verdict_use": "You do SEO/GEO analysis with Claude Code and already have access to the Ryze ecosystem (or a trial plan); or you want to use the skills strictly as Markdown instructions with your own metrics/CSV exports; you want ready-made, readable, MIT-licensed workflow templates.",
+    "verdict_skip": "You expect a free, standalone, intermediary-free open-source SEO tool; you don't want to authorize a third-party MCP to access your accounts for live data; you treat the star count as a signal of maturity and plan to embed it in production/enterprise workflows; you require versioned releases, CI, and a broad contributor community."
+  },
+  "openfilm": {
+    "subtitle": "Open-source tool that turns a coding agent into a video agent, authoring films as HTML pages and an editable film.html",
+    "verdict_use": "You already use a coding agent (Claude Code, Codex, etc.) and want to produce promo videos, motion graphics, data videos, or captioned social clips while manually tweaking what the agent builds; you value MIT licensing, local execution, and timeline export to pro editors; you're a technical user comfortable with v0.x breakage.",
+    "verdict_skip": "You don't want to use a terminal or coding agent; you expect photorealistic video from a single sentence; you require a stable API/format and low maintenance risk; you can't absorb the cost/latency of long agent loops on cheap models with limited context windows; you lack budget and API keys for external audio/image services."
+  },
+  "pixelfx": {
+    "subtitle": "244 ready-made pixel art game effects drawn in JavaScript with no image files, plus a Claude Code skill for creating your own",
+    "verdict_use": "You want fast, varied, recolorable VFX for a pixel art browser game; you want to generate effects with Claude Code/an agent using the existing 244 effects as reference; an MIT license and engine-agnostic sprite sheet export matter to you; you're eager to read the codebase and write your own effects.",
+    "verdict_skip": "You need long-term maintenance/API stability and regular release promises; you immediately need sprite sheet export with the premultiplied alpha bug fixed (PR #17 is unmerged); an official Godot/Unity port or npm package is a must; you just want a ready-made asset pack without an AI subscription or visual iteration."
+  },
+  "rakazo": {
+    "subtitle": "an open-source, self-hosted AI teammate platform that gives every bot its own computer and memory",
+    "verdict_use": "You're looking for an AI teammate platform that gives each bot its own browser/desktop/computer and memory while letting you choose your own models and sandboxes; you know how to operate Docker/VPS infrastructure; Apache-2.0 licensing and keeping data on your own servers matter; you can keep up with a fast-moving young project.",
+    "verdict_skip": "Production stability with a stable API/schema and low issue count are mandatory; you don't want heavy infrastructure (Docker + Postgres + sandbox provider) and security hardening; a simple chat UI or workflow automation is enough; you can't accept single-maintainer bus-factor risk."
+  },
+  "rscode": {
+    "subtitle": "a native, Electron-free rewrite of Visual Studio Code in Rust",
+    "verdict_use": "You want to try the VS Code layout and extensions in a low-memory, telemetry-free, open-source editor; you're open to an experimental, isolated dev environment that doesn't rely on AI or remote development; you're planning early evaluation and don't mind regressions in recent releases.",
+    "verdict_skip": "It would be your production or sole critical dev environment; devcontainers/SSH remote, AI integration, or rock-solid extension compatibility are mandatory; you need long-term sustainability and guaranteed maintenance (solo author + 26-day-old project); you need a fully supported, battle-tested Windows build."
+  },
+  "rune": {
+    "subtitle": "Anomaly's GPU-based native Rust UI framework with its own renderer, text stack, and springs",
+    "verdict_use": "You want an MIT license and are building a tool or prototype where an agent works on the UI using headless PNG/tree verification; you can tolerate git pin management and breaking changes for now; you're close to the Anomaly ecosystem.",
+    "verdict_skip": "For customer-facing products requiring a stable API, release pipeline, test coverage, and long-term production support; if you need to contribute via PRs; if Linux Vulkan/Windows GPU compatibility on servers or weak GPUs is critical; if your team is unfamiliar with Rust and GPU UI frameworks."
+  },
+  "scroll-world": {
+    "subtitle": "an agent skill that turns a brand into a seamless, scroll-driven AI-generated 3D world landing page",
+    "verdict_use": "You want an impressive landing page prototype for a brand with physical spaces, and AI image/video generation budgets (at least tens of dollars) plus wait times aren't an issue; you want to set it up with Claude Code/Codex and adopt the frame-aligned seam and cost-gate workflow directly.",
+    "verdict_skip": "You need a free/local solution or frequently updated content; you can't tolerate external service bills and stalled maintenance risk; you need real-time interaction, data, or forms; you're looking for long-term active maintenance and release guarantees."
+  },
+  "SoduWork": {
+    "subtitle": "a self-hosted platform uniting multiple agent harnesses in a single team workspace with a \"ticket → agent → independent AI review → human approval\" workflow",
+    "verdict_use": "You're a small team or agency looking to run multiple harnesses/models under one roof with an \"acceptance criteria → independent AI review → human approval\" flow and plugin-based knowledge sharing; you want a self-hosted, auditable layer and run a non-Anthropic/Claude model stack.",
+    "verdict_skip": "Your organization uses Claude/Claude Code or requires an OSI-approved open-source license; you need maturity signals like production stability and a low PR backlog; you want a lightweight single-command tool; you only work with one agent on one repo and don't need this governance layer."
+  },
+  "stickman-video-director": {
+    "subtitle": "an Agent Skill that lets an AI agent produce stickman explainer videos from a single prompt",
+    "verdict_use": "You use a strong coding agent like Codex/Claude Code, want to consistently produce stickman explainer videos for a faceless channel, and want local Style B rendering without paying video-model credits plus 20 styles to experiment with.",
+    "verdict_skip": "Your agent can't write code or you plan to use a model weak at Style B coding like Gemini; you expect fluid, cinematic character animation (Mode B doesn't deliver that); the disk/dependency footprint is too heavy; you'd be installing it in a corporate environment with security scanners without auditing it first."
+  },
+  "tailremote": {
+    "subtitle": "a 0.5 MB native remote desktop server that opens your desktop in any browser over Tailscale or LAN",
+    "verdict_use": "You already use Tailscale or LAN/VPN and want to manage macOS (Apple Silicon) / Windows x64 / Omarchy machines from a browser with no accounts and no relays; a 0.5 MB auditable codebase and daily development are advantages for you.",
+    "verdict_skip": "You need to provide code-based remote support to non-technical users; you run Debian/Ubuntu/GNOME/KDE/X11 on Linux; you want HDR, 4:4:4 chroma, or game streaming; enterprise SLA, multi-maintainer support, and long-term API stability are required."
+  },
+  "TelemetryCleaner": {
+    "subtitle": "a tool that removes carrier telemetry/tracking components on Chinese-market Android phones via Shizuku, Dhizuku, or Root",
+    "verdict_use": "You use a Chinese-market Android phone and want to detect and reversibly remove carrier/OEM telemetry components without Root; you can set up Shizuku and have verified your device model in the community test logs.",
+    "verdict_skip": "You can't tolerate the consequences of removing critical system components (SIM/VoLTE/data loss or bootloop risk); your ROM blocks Dhizuku setup for protected packages; you need a device-specific, verified guarantee without Root."
+  },
+  "tinycast": {
+    "subtitle": "a local, open-source macOS application launcher written in Swift",
+    "verdict_use": "You have a macOS 26+ Apple silicon Mac, want a free, open-source, telemetry-free local alternative to Raycast/Alfred, and want clipboard history, window management, and snippets in a single palette.",
+    "verdict_skip": "You're on pre-macOS 26 or an Intel Mac; AGPL-3.0 is unsuitable for proprietary/closed commercial derivatives; encrypted clipboard history is a requirement; you depend on Raycast's full extension ecosystem or need solid IME/non-US keyboard support."
+  },
+  "treg": {
+    "subtitle": "An \"OpenRouter for tools\" proxy that lets agents call thousands of ready-made tools from a single token and endpoint without carrying API keys",
+    "verdict_use": "You want agents to run one-off SEO, enrichment, ads, and scraping tasks on a pay-per-call basis without buying subscriptions; you want to consolidate multiple providers behind a single token/proxy and keep team keys centralized and auditable; the self-host license for internal team use meets your needs; and you are ready to keep up with a fast-moving, active project.",
+    "verdict_skip": "You plan to embed the code into a third-party SaaS/product (requires written permission due to the extra license restriction); you want maturity, a low issue count, and a stable API; you want to manage everything in your own infrastructure with minimal dependencies; you don't want secrets passing through a third-party hosted proxy; or you only need a single provider's API."
+  },
+  "Turnitout-Humanizer": {
+    "subtitle": "A closed-source-engine web tool claiming to bypass AI and similarity detectors like Turnitin and GPTZero via rule-based text perturbation",
+    "verdict_use": "You only want to run a free \"lower similarity/AI score\" experiment via the web UI on public or non-sensitive text; you accept closed-source code and unverified claims; or you want to test its format-preservation claims (DOCX/LaTeX/code comments) on your own files.",
+    "verdict_skip": "You want to inspect source code, self-host, or run via Docker (the engine is closed and proprietary); you will process unpublished or sensitive documents; you expect \"guaranteed results\" for institutional Turnitin evasion (lack of independent proof and contrary user reports); or you are at an institution governed by academic integrity rules."
+  },
+  "universal-modder": {
+    "subtitle": "A skill pack that equips AI coding agents to mod PC games, reverse-engineer engines, and generate game assets",
+    "verdict_use": "You want to experiment with modding single-player PC games you own using an AI agent, port an existing mod, or extract engine reverse-engineering notes; and you accept fal/ComfyUI costs and are willing to audit the code before installing.",
+    "verdict_skip": "You intend to use it in multiplayer/anti-cheat games or distribute content violating a game's license; you don't want paid API keys and heavy dependencies (Blender, ffmpeg, .NET, Ghidra); or you need a pinned-version, low-risk setup."
+  },
+  "vectorcraft": {
+    "subtitle": "An open-source vector drawing app written from scratch in pure Rust, modeled after Illustrator's UI",
+    "verdict_use": "You want to create SVG/PDF posters, icons, diagrams, and figures for free in a familiar Illustrator-style interface; you want a native Illustrator-like editor on Linux; or you want to try driving a live vector editor via an agent over MCP or batch-exporting from the CLI.",
+    "verdict_skip": "You need reliable .ai file round-tripping with clients, pre-press CMYK/color management is critical, or you depend on JSX scripts or full 3D/Materials support; you want zero-surprise mature software with a low issue count; or you expect browser-only MCP agent drawing."
+  },
+  "youtube-agent-skill": {
+    "subtitle": "11 skills and 6 zero-dependency Python tools for Claude to run a YouTube channel",
+    "verdict_use": "You are a creator growing a YouTube channel and want to speed up scripting, packaging, retention analysis, and edit prep with Claude Code; you want an MIT-licensed, free, zero-dependency toolkit; and you are willing to maintain your own fork for extra features.",
+    "verdict_skip": "You expect a regularly maintained, versioned project with active bug fixes; you want automated YouTube uploading/scheduling; you want full integration of the six Python tools in a non-Claude agent; or you mistake 10.8K stars for community endorsement and plan to put it in production without risk checks."
+  },
+  "YunX": {
+    "subtitle": "An open-source Android app that resolves share links from Chinese cloud drives and video platforms and downloads them in parallel",
+    "verdict_use": "You frequently use share links from Chinese cloud drives and video platforms on Android; you want an open-source, ad-free, free batch-download and preview workflow; and you plan to start with small, non-critical downloads using accounts other than Baidu.",
+    "verdict_skip": "Your main archive is on Baidu or account security is critical; PC support is mandatory; you expect downloads from non-Chinese platforms; you want maturity signals like Play Store updates and a low issue count; or you cannot comply with AGPL-3.0's copyleft terms."
   }
 }

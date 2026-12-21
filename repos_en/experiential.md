@@ -1,0 +1,52 @@
+# experiential — Open-source OpenAI-compatible LLM gateway for agent workflows and traffic-trained model router
+
+**Repo:** https://github.com/experientiallabs/experiential · **Language:** Python · **License:** Apache-2.0
+
+## What does it do?
+Experiential is an open-source gateway and router that serves hosted, BYOK (bring your own key), and local models behind a single OpenAI/Anthropic-compatible API. It enforces who can use which model for which task and at what spend, and collects production traffic (OpenTelemetry traces) so you can train a custom router or fine-tune your own model for cost, speed, and quality. `pip install experiential` + `exp` brings it up on localhost; the hosted version claims zero per-token markup (BYOK passthrough is free). It also ships with a Pi-based `exp code` terminal agent and a beta desktop app.
+
+## Use cases
+- Routing coding agents like Claude Code, Cursor, Codex, and Aider through one gateway for model, identity, and budget control
+- Proxying OpenAI, Anthropic, Gemini, Azure, Bedrock, Fireworks, and OpenRouter keys behind a single BYOK endpoint
+- Enforcing per-user/per-agent spend caps and model access policies (such as a `$50` command budget)
+- Collecting live agent traffic as OTLP traces to run simulations and optimize a router with `exp build`
+- Fine-tuning an open-source model you own with Tinker based on your traffic (`exp optimize model`)
+- Running an open-source coding agent in the terminal with `exp code` or capturing Claude Code/Codex traffic with `exp capture`
+
+## Pros
+- Single endpoint + OpenAI and Anthropic Messages compatibility; existing SDKs and agents work almost unchanged
+- Apache-2.0, self-hostable; shares the same API as the hosted platform, so you can stay on the local gateway if you prefer
+- More than a proxy: combines identity/budget controls, trace-based router training, and a model fine-tuning pipeline
+- Very fast development: daily commits, weekly releases, CI with latency badges
+- Copy-paste setup instructions in `SETUP.md` that can be handed off directly to a coding agent
+- Telemetry is anonymous and can be disabled (`exp config telemetry disable`)
+
+## Cons
+- High issue load: 239 open issues/PRs; launched in June 2026 and hit 25K stars in 6 months, so maturity is still unproven
+- Very broad, fast-moving scope (gateway + CLI + desktop + capture + fine-tuning); interfaces can break, and parts are beta (desktop app, `exp capture` marked "experimental")
+- `exp capture` requires macOS + Python 3.13+, needs certificate/extension approval, and macOS network reliability is still under investigation (per the README's own warning)
+- Desktop app supports only Apple Silicon Macs and x64 Linux; `exp code` also requires Node.js 22.19+
+- Backed by a commercial company (YC-backed Experiential Labs): nudges toward the hosted platform and introduces provider lock-in (Tinker, PostHog) for "custom model training" features
+- Sparse independent community reviews; most sources are launch and marketing materials, with no independent benchmarks
+
+## Repo health
+- **Live (2026-12-21):** Stars: **25,104** · Forks: **394** · Open issues/PRs: **239** · Last commit: 2026-12-21 · Latest release: **exp-code-v0.1.17** (2026-12-16; newest tag `exp-code-desktop-v0.2.1`, 2026-12-21) · License: Apache-2.0 · Not archived
+- Assessment: **active** — multiple commits per day, weekly releases, live CI, and active issue traffic; still a young, fast-moving project.
+
+## Best practices
+- **Pilot setup:** `pip install experiential` → configure a single provider key and a small budget in the `exp` wizard → verify `curl /v1/chat/completions` with `export EXP_GATEWAY_KEY=...` → then point one agent at the gateway. Don't migrate all agents at once.
+- **Connecting your coding agent:** Pass the prompt in `SETUP.md` to Claude Code/Cursor/Codex; the agent walks through account/BYOK/setup itself, reducing manual config errors.
+- **Cost control:** Define per-model identities and budgets on the gateway (e.g., a `$50` command budget); route BYOK keys through the gateway and monitor per-model spend in the dashboard.
+- **Testing the router:** Run `exp build <project>` on the sample `traces.otel.jsonl` dataset first; if simulation results look promising, collect your own OTLP traffic and rebuild.
+- **Privacy:** Run `exp config telemetry disable` for sensitive traffic; only use `exp capture` on a test machine (requires cert/extension approval).
+
+## Alternatives
+- **LiteLLM** — mature Python proxy/routing layer known for broad provider coverage and enterprise features, if stability and community track record come first
+- **OpenRouter** — if you don't want to self-host and instant access to many providers via one API is enough
+- **Portkey / Helicone** — if observability, logging, and guardrails matter more than a bare gateway
+- **Vercel AI Gateway / Cloudflare AI Gateway** — if you want a managed gateway on your cloud provider's infrastructure
+- **Langfuse** — if your primary need is tracing/telemetry and prompt management rather than training a router
+
+## Verdict summary
+- ✅ **Use:** If you want to consolidate multiple providers and agents behind one OpenAI-compatible endpoint, enforce identity/budget controls, and experiment with training a cost-optimal router from your own traffic—and Apache-2.0 self-hosting with fast iteration works for you.
+- ❌ **Skip:** If you need a mature, stable API with low issue volume on a production critical path; if a simple proxy is all you need (LiteLLM is the safer pick); if Windows or Intel Mac support is required for the desktop app/capture; or if you don't want data flowing to a VC-backed platform.

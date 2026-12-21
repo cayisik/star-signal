@@ -1,0 +1,50 @@
+# Concat — Fully local, MCP-enabled open-source CapCut alternative video editor
+
+**Repo:** https://github.com/jub0t/Concat · **Language:** Rust · **License:** AGPL-3.0
+
+## What does it do?
+Concat is a local video editor running on macOS, Windows, Linux, and Android with no watermarks, accounts, subscriptions, or uploads. It offers auto-captions, audio separation, text-to-speech and voice cloning, background removal, keyframes, 100+ effects/transitions, and exports up to 4K; once downloaded, AI models run offline and footage never leaves your disk. An embedded MCP server (`concat --mcp`) and JSON-RPC API also let AI agents and scripts edit videos programmatically. It is still in beta (README: "it works, though it still has rough edges"). Building from source requires Rust 1.93+, FFmpeg 7+ dev libraries, cmake, and a C++ compiler.
+
+## Use cases
+- Cutting short vertical videos for TikTok, Reels, and Shorts without watermarks or accounts
+- Editing YouTube videos, tutorials, and screen recordings on a multi-track timeline
+- Applying auto-captions and voice cleanup (isolating speech from noise/music) to talking-head videos
+- Clipping podcasts and adding voiceovers via text-to-speech or voice cloning
+- Having AI agents (Claude, etc.) assemble video edits programmatically over MCP
+- Processing privacy-sensitive recordings completely locally without cloud uploads
+
+## Pros
+- Truly local and free: no watermarks, no accounts, no subscriptions, no uploads—everything comes with the installer
+- On-device CapCut-style AI tools: auto-captions, voice isolation, voice cloning, and background removal/chroma key/masks—models download once, then work offline
+- Rich editing suite: multi-track and multi-timeline layout, keyframe curve editor, speed ramps, freeze/reverse, 100+ effects/transitions, and smooth 4K preview via proxies
+- Hardware-accelerated exports in H.264, HEVC, and AV1, up to 4K 60fps and 10-bit color
+- Automation-ready via MCP + JSON-RPC: agents and scripts can edit without opening the UI
+- UI in 27 languages (including Turkish) and cross-platform compatible project files
+
+## Cons
+- Beta and fast-moving: on 0.2.x releases with a high open-issue count (406); reports of export hangs and crashes exist (such as software render device loss on older Intel HD graphics, some resolved in newer builds)
+- No signed builds: you'll have to bypass Windows SmartScreen and macOS quarantine warnings (e.g., `xattr -dr com.apple.quarantine`); Windows ARM builds are paused (#326)
+- Smaller effects/template library and user community compared to mature editors; professional color and grading workflows still belong in DaVinci Resolve
+- Licensing nuance: AGPL-3.0-or-later copyleft; using the codebase without the name/logo under a free license is capped at $100,000 USD annual revenue, above which a paid commercial license is required
+- Building from source isn't trivial: requires the Rust + FFmpeg 7+ + cmake toolchain
+- Platform note: official support covers macOS/Windows/Linux/Android; some promo mentions of "iPhone" don't match the README
+
+## Repo health
+- Last commit: 2026-12-18 · Stars: **28,845** · Open issues: 406 · Latest release: **v0.2.14** (2026-12-09) · Last push: 2026-12-21 · Not archived
+- Assessment: active — created August 25, 2026, hit 28,845 stars in ~4 months; near-daily commits and regular releases, though the 0.2.x beta tag and 406 open issues signal maturity risk.
+
+## Best practices
+- **Short-form video production:** Download auto-captions locally and calibrate once → add TTS/voice cloning → export 4K in H.264; with no watermarks or subscription gates, it fits batch production pipelines well.
+- **Privacy-sensitive work:** Work offline by default; download models once via Settings and disconnect from the network—your footage stays on disk.
+- **Agent-assisted editing:** Start the MCP server with `concat --mcp` to hand timeline work to an agent, or wire your own scripts to the JSON-RPC API.
+- **Risk mitigation:** Run a short test export first on large projects, turn on proxies, verify you're on the latest release (v0.2.14+), and try changing the output filename if an export stalls.
+
+## Alternatives
+- **CapCut** — if you want ready-made templates, stock assets, and cloud workflows without subscription, watermark, or privacy concerns
+- **Shotcut** — if you want a more mature, general-purpose FFmpeg/MLT-based editor independent of fast-moving hype
+- **Kdenlive** — if you want a mature, free editor in the KDE ecosystem with a large effects library
+- **DaVinci Resolve (free)** — if professional color grading, audio, and multi-cam workflows are your top priority
+
+## Verdict summary
+- ✅ **Use:** You need a modern, completely local editor (captions, stem/voice separation, cloning) without watermarks, accounts, or subscriptions—especially for short vertical videos and MCP-driven agent automation.
+- ❌ **Skip:** You can't tolerate beta risks, you require a mature and extensive template library, signed builds or Windows ARM support are mandatory, or you're moving into professional color-grading workflows.
