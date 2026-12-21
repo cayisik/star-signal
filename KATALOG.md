@@ -1,6 +1,6 @@
 # github-okuma kataloğu
 
-> Üretildi: 2026-12-21 13:54 · Kaynak: `repos/*.md` (212 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-21 13:57 · Kaynak: `repos/*.md` (220 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
@@ -67,7 +67,7 @@ _Analiz, backtest, işlem botları_
 
 - **aurelio-finance** — Aurelio, kayıtlarını senin bilgisayarında (tek bir SQLite dosyasında) tutan bir servet yönetimi ve finansal planlama uygulamasıdır. Banka/broker… · [repo](https://github.com/LosaLosSantos/aurelio-finance) · Python (backend) + TypeScript (frontend) · MIT · ⭐ 338
 - **daily_stock_analysis** — A股, Hong Kong, ABD, Japonya, Kore ve Tayvan hisselerinden oluşan takip listesini her gün otomatik olarak çok kaynaklı veriyle (fiyat, haber, duygu)… · [repo](https://github.com/ZhuLinsen/daily_stock_analysis) · Python · MIT · ⭐ 75.791
-- **day-trader-skill** — Bir gün içi işlemin (day trade) etrafındaki işleri 11 ayrı Claude skill'ine böler: grafik tarayıcı, haber takibi, giriş zamanlayıcı, çıkış… · [repo](https://github.com/Jakeschincariol/day-trader-skill) · Python · MIT · ⭐ 10.741
+- **day-trader-skill** — Bir gün içi işlemin (day trade) etrafındaki işleri 11 ayrı Claude skill'ine böler: grafik tarayıcı, haber takibi, giriş zamanlayıcı, çıkış… · [repo](https://github.com/Jakeschincariol/day-trader-skill) · Python · MIT · ⭐ 12.845
 - **freqtrade** — 2017'den beri geliştirilen, Python ile yazılmış bir kripto işlem botu. Strateji sınıfı yazıp geçmiş veriyle backtest edebiliyor, hiperparametre… · [repo](https://github.com/freqtrade/freqtrade) · Python · GPL-3.0 · ⭐ 57.513
 - **Kronos** — Kronos, genel amaçlı zaman serisi modellerinden farklı olarak doğrudan finansal mum verisi (OHLCV) üzerine eğitilmiş bir decoder-only temel model… · [repo](https://github.com/shiyu-coder/Kronos) · Python · MIT · ⭐ 48.428
 - **OpenBB** — OpenBB, kamuya açık (public) veriyi tek bir Python arayüzünde toplayan bir Açık Veri Platformu (ODP). pip install openbb sonrası… · [repo](https://github.com/openbq-org/OpenBB) · Python · Özel (NOASSERTION, OSI onaylı değil) · ⭐ 76.009
@@ -153,7 +153,7 @@ _Beceriler, metod paketleri, orkestrasyon, terminal_
 - **orca** — Orca, kendi aboneliklerinle kullandığın CLI kodlama ajanlarını (Claude Code, Codex, OpenCode, Grok, Cursor ve daha fazlası) aynı arayüzden başlatıp… · [repo](https://github.com/stablyai/orca) · TypeScript (yanında Rust, Swift, Kotlin) · MIT
 - **ponytail** — Tek bir prompt'u (skills/ponytail/SKILL.md) yirmiye yakın ajana aynı şekilde yerleştiren bir beceri. Ajanın işi anlamasını engellemiyor; çözümü… · [repo](https://github.com/DietrichGebert/ponytail) · JavaScript (asıl ürün tek bir prompt) · MIT · ⭐ 203.891
 - **Reason Network** — Reason Network, ekip arkadaşlarının bilgisayarlarındaki coding agent oturumlarının görünmesini ve birbirine mesaj göndermesini sağlayan yerel daemon… · [repo](https://github.com/reason-machines/reason-network) · Rust · MIT veya Apache-2.0 · ⭐ 1.862
-- **replica-skill** — Claude Code için yazılmış 11 parçalı bir "uygulama klonlama" hattı: /replica-recon hedef uygulamanın ekranlarını, akışlarını ve veri modelini… · [repo](https://github.com/Jakeschincariol/replica-skill) · Python (yardımcı araçlar) · MIT · ⭐ 11.242
+- **replica-skill** — Claude Code için yazılmış 11 parçalı bir "uygulama klonlama" hattı: /replica-recon hedef uygulamanın ekranlarını, akışlarını ve veri modelini… · [repo](https://github.com/Jakeschincariol/replica-skill) · Python (yardımcı araçlar) · MIT · ⭐ 12.688
 - **RSI-Anything** — Kodun bir aday çözüm üretmesini, bir "dünya modeli"nin (JEPA-Anything) bu adayların sonuçlarını tahmin etmesini ve gerçek geri bildirimle en iyisinin… · [repo](https://github.com/Gen-Verse/RSI-Anything) · Python (repo istatistiğinde HTML önde; ağırlık doküman/şekillerde) · Apache-2.0 · ⭐ 1.226
 - **skills** — Matt Pocock’un kişisel iş akışlarından derlenmiş, kodlama ajanları için beceri koleksiyonu. Gereksinimleri soru-cevapla netleştirme (grilling), proje… · [repo](https://github.com/mattpocock/skills) · MIT · ⭐ 338.163
 - **Sphinx** — Sphinx, Git hook’u olarak push öncesi değişiklikle ilgili bir yapay zekâ gözden geçiricisinden soru üretir; kullanıcı kodun davranışı, arıza… · [repo](https://github.com/parthh01/sphinx) · JavaScript · MIT · ⭐ 512

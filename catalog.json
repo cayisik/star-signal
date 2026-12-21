@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-21 13:54",
+  "generated": "2026-12-21 13:57",
   "source": "repos/*.md",
-  "count": 212,
+  "count": 220,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -1004,6 +1004,28 @@
       "file": "repos/crisperwhisper-turkce-kelime-zamani.md"
     },
     {
+      "slug": "crm",
+      "name": "crm",
+      "title": "crm — AI ajanının arka planda kendi kendine çalıştığı, açık kaynak \"agentic-first\" CRM",
+      "url": "https://github.com/trycompai/crm",
+      "language": "TypeScript",
+      "license": "MIT",
+      "summary": "Comp AI'ın geliştirdiği, MIT lisanslı, kendi sunucunda çalıştırdığın bir CRM: kişiler, şirketler ve anlaşmalar (deal) için klasik tablo/görünümlerin yanında, ayrı bir servis olarak çalışan bir araştırma ajanı var. Ajan kendi iş kuyruğundan görev alır, gelen kutusu ve takvimdeki e-postaları/imza bloklarını okur, kişi ve şirket kayıtlarını doldurur, zayıf kanıtı tahmin yerine insan onayına sunar ve…",
+      "use_cases": [
+        "Küçük teknik satış ekiplerinin e-postadan kişi/şirket kaydını otomatik çıkarması (\"yeni biriyle yazışma → kişi + şirket kartı\")",
+        "Satış öncesi araştırmayı ajana devretmek: unvan, işveren, LinkedIn ve şirket bilgisi için kanıt toplama",
+        "Her kaydın \"Agent\" sekmesinde ajanın adımlarını, elediği lead'leri ve sorularını görmek; insanın zayıf kanıtlı önerileri onaylaması",
+        "Kendi sitesindeki formları takip scriptiyle CRM'e kişi olarak aktarmak",
+        "MCP/entegrasyon bağlantılarını (Slack, HubSpot vb.) salt okunur veya okuma-yazma olarak yönetip ajanlara araç bazlı yetki vermek"
+      ],
+      "health": "Canlı (2026-12-21): Son commit: 22 Ekim 2026 (release; main 28 Ekim 2026) · Yıldız: 12.504 · Fork: 1.864 · Açık issue/PR: 23 · Son sürüm: v1.16.0 (22 Ekim 2026) · Son push (herhangi bir dal): 1 Kasım 2026 (dependabot) · Değerlendirme: bakımda — Temmuz 2026'da açılıp 5 ayda 12,5K yıldıza ulaştı; Ekim sonundan beri ana dallarda commit yok, Aralık'ta hâlâ topluluk PR'ları geliyor ve issue'lar açılıyor, yani ölü değil ama tempo belirgin şekilde yavaş.",
+      "stars": 12504,
+      "verdict_use": "Küçük, teknik bir satış ekibindeysen; e-posta tabanlı araştırmayı denetlenebilir bir ajana devretmek, veriyi kendi Vercel/Postgres altyapında tutmak ve MIT lisanslı bir çekirdeği çatallayıp geliştirmek istiyorsan.",
+      "verdict_skip": "Hazır (hosted) veya çok şirketli/çok kiracılı bir CRM arıyorsan; özel alan, çoklu pipeline ve olgun filtreleme şart ise; Vercel bağımlılığı olmadan sade bir VPS'te çalışması gerekiyorsa; bakım temposu ve release sıklığı kanıtlanmış bir proje istiyorsan.",
+      "theme": "diger",
+      "file": "repos/crm.md"
+    },
+    {
       "slug": "daily_stock_analysis",
       "name": "daily_stock_analysis",
       "title": "daily_stock_analysis — LLM ile çok pazarlı hisse analizi yapıp her gün karar panosunu kanallara iten sistem",
@@ -1040,10 +1062,10 @@
         "Paper trading alışkanlığı kurmak; broker bağlamadan uçtan uca akışı denemek.",
         "Bilanço ve haber akışını tek yerde toplamak (SEC EDGAR 8-K/10-Q, Yahoo başlıkları)."
       ],
-      "health": "Canlı (2026-12-03): Yıldız: 10.741 · Fork: 2.586 · Açık issue/PR: 81 · Son push: 2026-10-20 · Son sürüm: yok · Son commit: 2026-10-20 (tek commit, 3d0f4ef) · Yıldız: 4.360 · Fork: 1.038 · Açık issue: 42 · Son sürüm: yok · Dosya: 85 (~1 MB, 24 .py)",
-      "stars": 10741,
-      "verdict_use": "Claude Code kullanıyorsan gün içi işlem disiplinini (tarama → giriş → çıkış → boyut → risk) öğrenmek, paper trading pratiği yapmak veya \"işlem öncesi olasılık kontrolü\" fikrini kendi araçlarına taşımak istiyorsan.",
-      "verdict_skip": "Otomatik para kazandıran bot, sinyal servisi, ABD dışı/kripto kapsamı, garantili avantaj veya aktif bakım-güncelleme bekliyorsan. Tek commit'lik bir yayın; hata raporları yanıtsız.",
+      "health": "Canlı (2026-12-21): Yıldız: 12.845 · Fork: 3.127 · Açık issue/PR: 92 (58 issue + 34 PR) · Son push: 2026-10-20 · Son sürüm: yok (release yok) · GitHub archived: false · Son commit: 2026-10-20 (tek commit, 3d0f4ef) · Yıldız: 12.845 · Açık issue: 92 · Kapatılan kayıt: 10 · Son sürüm: yok · Dosya: 85 (~1,1 MB, 24 .py, 14 test dosyası)",
+      "stars": 12845,
+      "verdict_use": "Claude Code kullanıyorsan gün içi işlem disiplinini (tarama → giriş → çıkış → boyut → risk) öğrenmek, paper trading pratiği yapmak veya \"işlem öncesi olasılık kontrolü\" fikrini kendi araçlarına taşımak istiyorsan. MIT, sıfır kurulum ve offline test paketi hâlâ değerli.",
+      "verdict_skip": "Otomatik para kazandıran bot, sinyal servisi, ABD dışı/kripto kapsamı, garantili avantaj veya aktif bakım-güncelleme bekliyorsan. Tek commit'lik bir yayın, 2 aydır yanıtsız 92 açık kayıt ve bilinen risk kontrolü hatası var.",
       "theme": "finans",
       "file": "repos/day-trader-skill.md"
     },
@@ -2509,6 +2531,28 @@
       "file": "repos/humanizer.md"
     },
     {
+      "slug": "hydradb",
+      "name": "HydraDB",
+      "title": "HydraDB — S3 uyumlu nesne deposu üzerinde çalışan, Rust ile yazılmış dağıtık graf veritabanı motoru",
+      "url": "https://github.com/hydra-db/hydradb",
+      "language": "Rust",
+      "license": "ELv2 (Elastic License 2.0, kaynak-açık)",
+      "summary": "HydraDB, graf verisini (düğüm, etiket, tipli ilişki ve özellikler) S3 uyumlu nesne deposunda kalıcı tutan bir graf veritabanı motorudur. Kalıcı katman SlateDB (WAL, manifest, SST) ve değişmez CSC indeks nesillerinden oluşur; graph-node ve graph-indexer süreçleri yalnızca atılabilir bellek/SSD önbelleği tutar, böylece sorgu ve indeksleme katmanları bağımsız ölçeklenir. İstemciler Neo4j Bolt 5.x…",
+      "use_cases": [
+        "S3 üzerinde graf tutmak isteyen altyapı ekipleri: ayrı bir graf veritabanı kümesi işletmeden nesne deposu + hesaplama ölçekleme",
+        "Neo4j sürücüleriyle uyumlu kalmak isteyen mevcut uygulamalar (Bolt 5.x, neo4j:// ve TLS ile neo4j+s://)",
+        "GraphRAG / ajan hafızası gibi ilişki ağırlıklı AI iş yükleri (projenin hedeflediği asıl senaryo; ancak bulut tarafı ayrı ürün)",
+        "Snapshot tutarlı okuma ve grafik yolu sorguları (algo.SPpaths, algo.SSpaths, algo.MSpaths, algo.degree) gerektiren analitik sorgular",
+        "Docker ile hızlı yerel deneme: ghcr.io/hydra-db/hydradb (linux/amd64 ve arm64), Bolt 7687 / HTTP 8443 / admin 9090"
+      ],
+      "health": "Son commit: 18 Aralık 2026 · Yıldız: 13.164 · Fork: 5.323 · Açık issue: 223 · Son sürüm: v0.6.0 (15 Aralık 2026) · Değerlendirme: aktif — 3 Temmuz 2026'da açıldı, son 6 ayda 5 sürüm çıktı, son commit 3 gün önce; ekip destekli ($6,5M yatırım duyurusu) ama ürün henüz 0.x ve issue yükü yüksek.",
+      "stars": 13164,
+      "verdict_use": "Grafı S3 uyumlu nesne deposunda tutup hesaplamayı ayrı ölçeklemek istiyorsan; Neo4j Bolt sürücüleriyle çalışan deneysel/analitik bir graf katmanı arıyorsan; OpenCypher alt kümesi ve 0.x kırılmalarını kabul edip Docker ile pilot yapmaya hazırsan.",
+      "verdict_skip": "Üretimde kararlı, tam Cypher uyumlu ve düşük issue yüklü bir graf veritabanı şartsa; ELv2'nin hosted hizmet yasağı iş modeline uymuyorsa; kaynaktan derleme için sistem bağımlılıklarıyla uğraşmak istemiyorsan veya yalnızca ajan hafızası istiyorsan (önce bulut ürününü/alternatiflerini değerlendir).",
+      "theme": "diger",
+      "file": "repos/hydradb.md"
+    },
+    {
       "slug": "hyperframes",
       "name": "hyperframes",
       "title": "hyperframes — HTML/CSS ile yazılan sayfaları deterministik MP4 videoya çeviren açık kaynak, ajan-öncelikli video render framework'ü",
@@ -2700,6 +2744,28 @@
       "verdict_skip": "Release'li, olgun ve bağımsız bakımı süren bir kütüphane arıyorsan; TypeSafe/OpenRouter gibi ücretli dış API'lersiz çalışması şartsa; çok adımlı, iframe/canvas/dosya yükleme içeren karmaşık iş akışlarını üretimde otomatikleştireceksen.",
       "theme": "diger",
       "file": "repos/jev-ultrafast.md"
+    },
+    {
+      "slug": "kimi-k3-in-c",
+      "name": "kimi-k3-in-c",
+      "title": "kimi-k3-in-c — Kimi K3'ün 2,78 trilyon parametreli modelini tek CPU'da 8 GB RAM'e sığdırıp çalıştıran taşınabilir C99 çıkarım motoru",
+      "url": "https://github.com/FareedKhan-dev/kimi-k3-in-c",
+      "language": "C",
+      "license": "Apache-2.0",
+      "summary": "Kimi K3'ün 1,56 TB'lık (2,78T parametre) resmî checkpoint'ini, Mixture-of-Experts seyrekliğinden yararlanarak tek CPU üzerinde en az 8,24 GB RAM ile çalıştırır. Her token'da 896 uzmandan yalnızca 16'sı ateşlendiği için uzman ağırlıkları RAM'e hiç alınmaz; NVMe'den doğrudan 4-bit paketli haliyle okunup çarpılır. Motor 6 C dosyası + libm/OpenMP ile ~176 KB'lık bir ikiliye derlenir; BLAS, framework…",
+      "use_cases": [
+        "Sessiz/çevrimdışı ortamda 8 GB RAM'lik sıradan dizüstünde dev bir modeli \"bir gün boyunca cevap üretsin\" mantığıyla arka planda koşturmak (uç durum)",
+        "MoE yönlendirme, MLA/KDA dikkat, MXFP4 ağırlık paketleme ve NVMe'den streaming deyimlerinin bayt düzeyinde öğrenilmesi (README Part II tam bir ders kitabı)",
+        "32 GB+ RAM'li üst segment dizüstü / 64-128 GB'lık iş istasyonlarında hız RAM'e sığdıkça artacak şekilde kendi donanımına göre --preset seçip benchmark yapmak",
+        "Çevrimdışı/air-gapped ortamda, internet zorunluluğu olmadan XTML sohbet formatında çıkarım denemek",
+        "C99 çıkarım çekirdeklerini (AVX2/NEON, KDA/MLA, safetensors okuyucu) kendi projesine referans olarak almak veya test kapılarını (make test) kendi portun için doğrulama ölçütü yapmak"
+      ],
+      "health": "Son commit: 2026-11-16 · Yıldız: 13.426 · Açık issue: 8 · Son sürüm: v2.0.0 (2026-11-15) · Fork: 2.084 · Oluşturma: 2026-08-01 · Değerlendirme: aktif — Ağustos 2026'da açıldı, ~3,5 ayda 13 bin yıldız; v1.0.0 → v2.0.0 iki büyük sürüm, son push ~5 hafta önce; açık issue'ların çoğu PR/duyuru/öneri niteliğinde, yıkıcı bakım borcu görünmüyor.",
+      "stars": 13426,
+      "verdict_use": "Modelin belleğe nasıl sığdırıldığını bayt düzeyinde öğrenmek istiyorsan; elinde 8 GB+ RAM ve ~1,7 TB NVMe varsa ve \"yavaş da olsa çevrimdışı bir dev model\" arka planda çalışsın istiyorsan; kendi C/AVX2/NEON çıkarım portun için doğrulanmış referans ve test kapısı arıyorsan.",
+      "verdict_skip": "Etkileşimli sohbet, ajan/araç kullanımı veya üretim servisi istiyorsan (HTTP, araç, vision, chunked prefill yok; 0,03-0,18 tok/sn); diski olmayan ya da 1,7 TB boş yer bulamayan bir makinedeysen; GPU ile hızlı yerel K3 arıyorsan (Colibri / GPU vLLM); sadece \"uçmazsa\" diye bakacak, öğrenmeye zaman ayırmayacak bir kullanıcıysan.",
+      "theme": "diger",
+      "file": "repos/kimi-k3-in-c.md"
     },
     {
       "slug": "Kronos",
@@ -3162,6 +3228,28 @@
       "verdict_skip": "Intel Mac veya Windows/Linux istemcisinde çalışman gerekiyorsa (evrensel sürüm kapandı), kurumsal destek/SLA ya da uzun vadeli kararlılık sözleşmesi arıyorsan, ajanın okuduğu içerikten tetiklenen eylem riskini taşıyamayacağın bir üretim ortamındaysan, veya tek oturumla rahat ediyorsan.",
       "theme": "ajan",
       "file": "repos/omux.md"
+    },
+    {
+      "slug": "open-seo-mcp-claude-skills",
+      "name": "open-seo-mcp-claude-skills",
+      "title": "open-seo-mcp-claude-skills — Claude için SEO/GEO denetim, anahtar kelime ve sıralama becerileri (canlı veri Ryze'ın ücretli MCP bağlayıcısından gelir)",
+      "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+      "language": "Shell",
+      "license": "MIT",
+      "summary": "Ryze AI'nın yayınladığı 8 adet Claude \"skill\" (SKILL.md talimat dosyası): site denetimi, anahtar kelime araştırması, sıralama takibi, rakip kelime farkı, backlink kontrolü, içerik brief'i, SEO vs reklam karşılaştırması ve AI kaynaklı trafik analizi. Beceriler MIT lisanslı ve Search Console/GA4 CSV dışa aktarmalarıyla çevrimdışı da çalışabiliyor; ancak canlı Google Search Console, GA4, Google Ads…",
+      "use_cases": [
+        "Claude Code içinde \"sitemde SEO denetimi yap\" diyerek Search Console + GA4 verisinden indeksleme, CTR anomalisi, düşen sayfa ve hızlı kazanım raporu çıkarmak",
+        "Rakibin sıralandığı ama sizin sıralanmadığınız kelimeleri (competitor-gap) ve backlink profilini karşılaştırmak",
+        "GA4'teki ChatGPT/Perplexity/Claude/Gemini yönlendirmelerinden AI görünürlüğü (GEO) ölçmek",
+        "Organik sıralandığınız kelimelere reklamda fazla ödeme yapıp yapmadığınızı seo-vs-ads ile bulmak",
+        "Ryze hesabı olmadan yalnızca Search Console/GA4 CSV çıktılarıyla \"kanıta dayalı\" denetim yapmak"
+      ],
+      "health": "Son commit: 2026-12-03 · Yıldız: 13.082 · Fork: 431 · Açık issue/PR: 5 · Son sürüm: yok (release/tag 0; plugin.json 0.2.0) · Dil: Shell · Lisans: MIT · Değerlendirme: bakımda — 2026-08-29'da açıldı, toplam 18 commit ve 2 katkıcı; son commit 3 Aralık 2026, sürüm/CI yok, issue trafiği büyük ölçüde dışarıdan tanıtım/PR talepleri.",
+      "stars": 13082,
+      "verdict_use": "Claude Code ile SEO/GEO analizi yapıyorsan ve Ryze ekosistemine (veya deneme planına) zaten erişimin varsa; ya da becerileri yalnızca Markdown talimatı olarak kendi göstergelerinizle/CSV çıktılarınızla kullanmak istiyorsan. Hazır, okunabilir ve MIT lisanslı akış şablonları arıyorsan.",
+      "verdict_skip": "Ücretsiz, aracısız ve bağımsız bir açık kaynak SEO aracı bekliyorsan; canlı veri için üçüncü taraf MCP'ye hesap yetkilendirmek istemiyorsan; yıldız sayısını olgunluk göstergesi sayıp üretim/kurumsal iş akışına gömmeyi planlıyorsan; sürümlü sürümler, CI ve geniş katkı topluluğu şartın varsa.",
+      "theme": "diger",
+      "file": "repos/open-seo-mcp-claude-skills.md"
     },
     {
       "slug": "OpenBB",
@@ -3772,10 +3860,10 @@
         "Tasarım sistemi çıkarımı: ekran görüntüsünden renk/tipografi/boşluk token'ları üretmek.",
         "Teknik borç temizliği: kendi klonunda orijinalin adı/domaini/rengi kaldı mı diye taramak (sweep.py)."
       ],
-      "health": "Canlı (2026-12-03): Yıldız: 11.242 · Fork: 2.071 · Açık issue/PR: 48 · Son push: 2026-10-03 · Son sürüm: yok · Son commit: 3 Ekim 2026 · Yıldız: 7.667 · Fork: 1.359 · Açık issue: 10 (19 sayısı PR'lar dahil) · Açık PR: 10 (birleşmiş: 0)",
-      "stars": 11242,
+      "health": "Canlı (2026-12-21): Yıldız: 12.688 · Fork: 2.311 · Açık issue: 43 (PR dahil 61) · Açık PR: 18 (birleşmiş: 0) · Son commit: 3 Ekim 2026 · Son sürüm: yok · Arşivli: hayır (archived: false) · Depo boyutu: 66 KB · Değerlendirme: durgun — arşivlenmemiş (API'de archived: false) ama 79 gündür tek commit'te donmuş, hiçbir PR birleşmemiş; yıldız ve fork ilgisi yüksek, bakım yok.",
+      "stars": 12688,
       "verdict_use": "Claude Code ile hızlı MVP/prototip çıkarıyorsan; bir uygulamanın akışlarını öğrenip kendi niş ürününü kurmak istiyorsan; recon/parite/yeniden markalama disiplini hoşuna gidiyorsa; hukuki riski bilinçli üstleniyorsan; skill mimarisini örnek alacaksan.",
-      "verdict_skip": "Birebir kopya veya \"hızlıca sat\" planı yapıyorsan (telif/marka/ToS riski); kurumsal uyum gerekiyorsa; plugin kurulumunun sorunsuz olmasını bekliyorsan; bakım ve destek arıyorsan (33 gündür güncelleme yok); üretim kalitesinde backend/güvenlik bekliyorsan; review sitelerini kazımak istiyorsan.",
+      "verdict_skip": "Birebir kopya veya \"hızlıca sat\" planı yapıyorsan (telif/marka/ToS riski); kurumsal uyum gerekiyorsa; plugin kurulumunun sorunsuz olmasını bekliyorsan; bakım ve destek arıyorsan (79 gündür güncelleme yok); üretim kalitesinde backend/güvenlik bekliyorsan; review sitelerini kazımak istiyorsan.",
       "theme": "ajan",
       "file": "repos/replica-skill.md"
     },
@@ -4110,6 +4198,28 @@
       "file": "repos/sphinx.md"
     },
     {
+      "slug": "stickman-video-director",
+      "name": "stickman-video-director",
+      "title": "stickman-video-director — AI ajanına tek mesajla çubuk adam (stickman) anlatım videosu çektiren Agent Skill",
+      "url": "https://github.com/doorlessai/stickman-video-director",
+      "language": "Python",
+      "license": "MIT",
+      "summary": "Claude Code, Codex gibi dosya okuyup komut çalıştırabilen AI ajanlarına kurulan bir \"beceri\" (skill) paketi: konu, makale, link veya senaryo verirsin, ajan senaryo + seslendirme + altyazı + ses efektli, 16:9 ya da 9:16 bir çubuk adam videosunu uçtan uca üretir. İki yol var: A (Model Engine) video üretim modellerine (Google Flow öneriliyor) sahne sahne prompt/clip üretir; B (Code Engine) hiç video…",
+      "use_cases": [
+        "Yüz göstermeyen YouTube/Shorts/TikTok kanalları için haftalık çubuk adam anlatım videosu üretmek",
+        "Blog yazısı, haber linki veya kaba bir fikri 60 saniyelik senaryo + sahne planına çevirmek",
+        "Video modeli kredisi harcamadan, mevcut Codex/Claude Code kotasıyla yerelde B stilinde video render etmek",
+        "B9 ile VideoScribe/Doodly benzeri tahta animasyon, B3/B7/B9 gibi sıfır API'li saf kod stilleri denemek",
+        "Biten videoya kapak görseli, başlık, açıklama ve sabit yorum paketi üretmek (Thumbnail & Publishing Kit)"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 12.947 · Fork: 2.141 · Açık issue: 2 · Son commit: 2026-12-21 · Son sürüm: v2026.12.21 (2026-12-21) · Oluşturma: 2026-08-03 · Arşiv: hayır · Değerlendirme: aktif — açılışından bu yana ~4,5 ayda 12,9K yıldız; günlük commit, neredeyse günlük sürüm, düşük açık issue.",
+      "stars": 12947,
+      "verdict_use": "Codex/Claude Code gibi güçlü bir kodlama ajanı kullanıyorsan, yüz göstermeyen kanal için düzenli çubuk adam anlatım videosu üretmek istiyorsan, video modeli kredisi ödemeden yerelde B stilinde çıktı almayı ve 20 stil denemeyi istiyorsan.",
+      "verdict_skip": "Ajan kod yazamıyorsa veya Gemini gibi B kodunda zayıf bir modelle çalışacaksan; akıcı, sinematik karakter animasyonu bekliyorsan (B modu bunu vermez); disk/bağımlılık yükü ağır geliyorsa; kurumsal güvenlik tarayıcısı olan bir ortamda inceleme yapmadan kuracaksan.",
+      "theme": "diger",
+      "file": "repos/stickman-video-director.md"
+    },
+    {
       "slug": "t3code",
       "name": "t3code",
       "title": "t3code — Claude Code / Codex gibi kodlama ajanlarını tek arayüzden, herhangi bir cihazdan yöneten kontrol paneli",
@@ -4130,6 +4240,28 @@
       "verdict_skip": "Ajan kurulu değilse ya da tek sağlayıcıyla mutluysan, kararlı (1.x) bir araç ve sıfır sürpriz bekliyorsan, telemetri varsayılan açık olması kurumsal kuralına takılıyorsa, ya da fork edip kendi ürününü çıkarmayı planlıyorsan (marka kısıtı + 1.2 GB/monorepo yükü).",
       "theme": "ajan",
       "file": "repos/t3code.md"
+    },
+    {
+      "slug": "tailremote",
+      "name": "tailremote",
+      "title": "tailremote — Tailscale veya LAN üzerinden masaüstünü herhangi bir tarayıcıda açan 0,5 MB'lık yerel uzak masaüstü sunucusu",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "language": "C",
+      "license": "AGPL-3.0",
+      "summary": "Kontrol edilecek makineye (macOS, Windows veya Omarchy/Arch+Hyprland) yalnızca yarım megabaytlık yerel bir host kurarsın; görüntüleyen tarafta uygulama gerekmez. Host, ekranı donanımsal HEVC/H.264 ile 120 fps'e kadar yakalar ve kendi yazdığı C11 WebRTC motoru (TailRTC) ile Tailscale WireGuard tüneli ya da LAN/VPN üzerinden doğrudan tarayıcıya P2P yayınlar. Bulut hesabı, satıcı relay'i veya…",
+      "use_cases": [
+        "Tailscale ağındaki ev iş istasyonuna, Mac mini'ye veya Windows PC'ye telefondan/iPad'den tarayıcıyla erişmek",
+        "Monitörsüz (headless) Mac ve Windows makinelerde sanal HiDPI ekran açıp uzaktan masaüstü kullanmak",
+        "Omarchy/Hyprland kullanan Arch Linux makinelerini PipeWire sesi ve pano senkronuyla tarayıcıdan yönetmek",
+        "Kendi sunucusuna/hedefline kaçışmasız, aboneliksiz ve hesapsız uzak erişim isteyen homelab kullanıcıları",
+        "Pano yapıştırma, sürükle-bırak dosya aktarımı ve uzaktan kilit ekranı/UAC açma gereken günlük masaüstü işleri"
+      ],
+      "health": "Son commit: 19 Aralık 2026 · Yıldız: 12.686 · Fork: 1.082 · Açık issue: 66 · Son sürüm: v2.3.2 (19 Aralık 2026; toplam 13 sürüm) · Oluşturulma: 2 Aralık 2026 · Değerlendirme: aktif — günde birden fazla commit ve sürüm var, issue'lara hızlı yanıt veriliyor; ancak tek bakımcı ve 19 günlük yaş nedeniyle olgunluk henüz yok.",
+      "stars": 12686,
+      "verdict_use": "Zaten Tailscale veya LAN/VPN kullanıyorsan, macOS (Apple Silicon) / Windows x64 / Omarchy makinelerini hesapsız, relay'siz ve tarayıcıdan yönetmek istiyorsan; 0,5 MB'lık denetlenebilir kaynak ve günlük geliştirme senin için avantajsa.",
+      "verdict_skip": "Teknik olmayan kullanıcılara kodla destek vermen gerekiyorsa; Linux'ta Debian/Ubuntu/GNOME/KDE/X11 kullanıyorsan; HDR, 4:4:4 veya oyun akışı istiyorsan; kurumsal SLA, çok bakımcılı bakım ve uzun vadeli API stabilitesi şartsa.",
+      "theme": "diger",
+      "file": "repos/tailremote.md"
     },
     {
       "slug": "taskfold",
@@ -4330,6 +4462,28 @@
       "file": "repos/tstack.md"
     },
     {
+      "slug": "Turnitout-Humanizer",
+      "name": "Turnitout-Humanizer",
+      "title": "Turnitout-Humanizer — Kural tabanlı metin bozarak Turnitin/GPTZero gibi AI ve benzerlik dedektörlerini atlatmayı iddia eden, motoru kapalı kaynak web aracı",
+      "url": "https://github.com/AhmadHassan-BTed/Turnitout-Humanizer",
+      "language": "HTML",
+      "license": "yok (özel/proprietary lisans)",
+      "summary": "Turnitout, \"AI kullanmadan\" (100% kural tabanlı) metinleri yeniden yazarak AI dedektörlerinde (Turnitin, GPTZero, CopyLeaks, ZeroGPT) ve benzerlik raporlarında skoru düşürmeyi iddia eden bir araç. README'ye göre .docx, .tex, .md, .xlsx, kaynak kodu dosyaları ve .zip paketlerini işleyip n-gram dizilerini bozuyor, görünmez zero-width Unicode karakterlerini ve C2PA metadata'sını temizliyor, kod…",
+      "use_cases": [
+        "Akademik metinlerde benzerlik/AI skorunu düşürme denemesi (makale, tez, ödev — etik risklerine dikkat)",
+        "LaTeX (.tex) ve Word (.docx) belgelerinde biçimi/denklemleri bozmadan toplu yeniden yazım",
+        "Kaynak kod dosyalarındaki yorum ve docstring'leri farklı bir tonda (başlangıç/orta/kıdemli geliştirici) yeniden yazma",
+        "Metinlere otomatik atıf ekleme ve BibTeX/LaTeX/JSON referans paketi üretme",
+        "Tarayıcıdan kurulum yapmadan (Streamlit web arayüzü) tek dosya veya ZIP içindeki çok dosyalı projeleri işleme"
+      ],
+      "health": "Son commit: 17 Aralık 2026 · Yıldız: 13.214 · Fork: 395 · Açık issue: 1 (özellik isteği #21) · Son sürüm: yok (GitHub release/tag yok; README'de \"Engine v2.8\" rozeti) · Değerlendirme: aktif — 10 Temmuz 2026'da açılmış, 5 ayda 13.2K yıldız; son push 17 Aralık 2026. Ancak son dönemdeki hareket ağırlıkla tanıtım sitesi/dokümantasyon PR'ları; motor kapalı ve sürüm etiketlenmiyor.",
+      "stars": 13214,
+      "verdict_use": "Yalnızca web arayüzünde, kamuya açık veya önemsiz metinlerde ücretsiz bir \"benzerlik/AI skoru düşürme\" denemesi yapmak istiyorsan; kapalı kaynak ve doğrulanmamış iddiaları göze alıyorsan; DOCX/LaTeX/kod yorumu gibi format koruması iddialarını kendi dosyalarında test edeceksen.",
+      "verdict_skip": "Kaynak kodu incelemek, self-host etmek veya Docker ile çalıştırmak istiyorsan (motor kapalı, lisans proprietary); yayınlanmamış/hassas belgeleri işleyeceksen; kurumsal Turnitin atlatmasında \"garantili sonuç\" bekliyorsan (kullanıcı raporları ve bağımsız kanıt yokluğu); akademik dürüstlük kurallarına tabi bir kurumdaysan.",
+      "theme": "diger",
+      "file": "repos/Turnitout-Humanizer.md"
+    },
+    {
       "slug": "unslop",
       "name": "unslop",
       "title": "unslop — Claude Code, Codex ve Antigravity için, AI kokan (vibecoded) arayüzü ürüne özgü tasarlanmış bir ekrana çeviren ajan skill'i",
@@ -4350,6 +4504,28 @@
       "verdict_skip": "Çıktıyı kimse denetlemeden yayına alacaksan (uydurma rakam riski); markan ve tasarım sistemin zaten oturmuşsa \"markayı koru\" demeden çalıştıracaksan; promosyon atmosferi dönüşümün parçasıysa; sürüm disiplini ve uzun geçmiş arıyorsan.",
       "theme": "diger",
       "file": "repos/unslop.md"
+    },
+    {
+      "slug": "vectorcraft",
+      "name": "VectorCraft",
+      "title": "VectorCraft — saf Rust ile sıfırdan yazılmış, Illustrator arayüzünü taklit eden açık kaynak vektör çizim uygulaması",
+      "url": "https://github.com/storytold/vectorcraft",
+      "language": "Rust",
+      "license": "Apache-2.0 (README: MIT veya Apache-2.0)",
+      "summary": "VectorCraft, Adobe Illustrator'ın düzenini, araçlarını, panellerini ve kısayollarını örnek alan bir vektör grafik editörü. ArtCraft ekibi tarafından klon kod kullanmadan saf Rust ile yazılıyor; macOS, Windows, Linux, FreeBSD ve tarayıcıda (WebAssembly) çalışıyor. Kalem/seçim araçları, Pathfinder, gradyanlar, Appearance paneli, gelişmiş tipografi, 3D Revolve, perspektif ızgarası, ölçülendirme…",
+      "use_cases": [
+        "Poster, sosyal medya görseli, simge, logo, bilimsel figür ve şema çizmek (ücretsiz Illustrator benzeri akış arayanlar için)",
+        "Illustratordan gelen alışkanlıkları bırakmadan Linux/Windows/macOS'ta çalışan yerel vektör editörü istemek",
+        "Yapay zeka ajanlarının (Claude Code vb.) MCP üzerinden canlı uygulamada çizim yapıp dışa aktarması",
+        "Komut satırından (vectorcraft-cli run --export) taslakları toplu SVG/PDF/PNG'ye çevirmek",
+        "Kod gibi sürüm kontrolüne girebilen okunur JSON .vectorcraft dosyalarıyla üretim hattı kurmak"
+      ],
+      "health": "Son commit: 21 Aralık 2026 · Yıldız: 12.672 · Fork: 5.896 · Açık issue: 1.466 · Son sürüm: v0.26.0 (16 Aralık 2026) · Oluşturma: 30 Eylül 2026 · Arşivli: hayır · Değerlendirme: aktif — 3 aylık repo, son commit bugün, 5 gün önce sürüm; sürüm kadansı haftada birden sık (v0.25.2 → v0.26.0 arası 2 haftada 4 sürüm)",
+      "stars": 12672,
+      "verdict_use": "Ücretsiz, Illustrator'a alışkın olduğun arayüzde SVG/PDF tabanlı poster, ikon, şema, figür üretmek istiyorsan; Linux'ta yerel çalışan Illustrator benzeri bir editör arıyorsan; bir ajanın MCP ile canlı vektör editörünü sürmesini denemek veya CLI'dan toplu dışa aktarma yapmak istiyorsan.",
+      "verdict_skip": "Müşterilerle .ai dosyası round-trip edeceksen, baskı öncesi CMYK/renk yönetimi kritikse, JSX script'lerine veya tam 3D/Materials desteğine bağlıysan; sıfır sürprizli, oturmuş bir yazılım ve düşük issue yükü arıyorsan; sadece tarayıcıda MCP destekli ajan çizimi bekliyorsan.",
+      "theme": "diger",
+      "file": "repos/vectorcraft.md"
     },
     {
       "slug": "vegaml",
