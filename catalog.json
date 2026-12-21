@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-21 13:47",
+  "generated": "2026-12-21 13:50",
   "source": "repos/*.md",
-  "count": 184,
+  "count": 193,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -298,6 +298,50 @@
       "verdict_skip": "macOS/Linux'ta çalışması şartsa; 1.0 öncesi, iki aylık projeye kritik iş makinesinde Görev Yöneticisi devralma ve çekirdek sürücüsü emanet etmek istemiyorsan; AGPL kısıtı kodunu gömmene uygunsuzsa veya antivirüsünün IFEO uyarılarıyla uğraşmak istemiyorsan.",
       "theme": "diger",
       "file": "repos/Argus.md"
+    },
+    {
+      "slug": "Arke",
+      "name": "Arke",
+      "title": "Arke — Rust ve GPUI ile yazılmış, donmayan GPU hızlandırmalı Windows dosya gezgini",
+      "url": "https://github.com/Koimsurai/Arke",
+      "language": "Rust",
+      "license": "AGPL-3.0",
+      "summary": "Arke, Windows 10/11 için Windows Gezgini'nin (File Explorer) yerine geçmeyi hedefleyen açık kaynak bir dosya yöneticisi. Zed editörünün GPUI arayüz kütüphanesiyle çizilir; listeleme, sıralama, küçük resim, arama ve dosya işlemleri arayüz iş parçacığından bağımsız çalıştığı için 100.000 dosyalı klasörlerde ya da yavaş ağ paylaşımlarında bile pencere akıcı kalır. Yerel diskler için dosya adı…",
+      "use_cases": [
+        "Windows'ta binlerce küçük dosyayla çalışırken (derleme çıktıları, log klasörleri, arşivler) donmayan bir gezgin arayanlar",
+        "Tüm diski saniyeler içinde dosya adına göre aramak; tür/boyut/tarih filtresi ve dosya içi arama yapmak",
+        "Aynı anda çok klasörle çalışmak: sekmeler, çalışma alanları, senkron/karşılaştırmalı çift panel",
+        "Yavaş ağ paylaşımları, zip/7z/tar/RAR arşivleri ve deneysel SFTP/WebDAV/FTP bağlantıları",
+        "Klavyeyle tam kullanım ve ekran okuyucu desteği isteyen (NVDA ile test edilmiş) kullanıcılar"
+      ],
+      "health": "Son commit: 21 Aralık 2026 · Yıldız: 22.183 · Açık issue: 747 · Son sürüm: v0.14.1 (20 Aralık 2026; ön sürüm v0.14.2-rc.1 aynı gün) · Değerlendirme: aktif — 8 Kasım 2026'da açıldı; günlük commit, haftada birden fazla sürüm adayı, son push bugün. Ancak tek geliştirici ve yüksek issue birikimi operasyonel risk.",
+      "stars": 22183,
+      "verdict_use": "Windows 10/11'de Gezgini'nin yavaşlığından ve donmasından sıkıldıysan; büyük/yavaş klasörlerde akıcılığı önemsiyorsan; yeni bir 0.x aracın riskini kabul edip güncellemeleri takip edebiliyorsan; telemetrisiz, AGPL'li, denetlenebilir açık kaynak istiyorsan.",
+      "verdict_skip": "Tek geliştiriciye bağlı ve dış PR kabul etmeyen bir araca kritik üretim iş akışını emanet edemiyorsan; imzasız exe/SmartScreen ile uğraşamıyorsan; 747 açık issue'ya rağmen hızlı hata düzeltmesi bekliyorsan; Windows dışı ana işletim sistemi kullanıyorsan (Linux beta, macOS yok); eklenti ekosistemi veya bulut/etiket özellikleri şartsa.",
+      "theme": "diger",
+      "file": "repos/Arke.md"
+    },
+    {
+      "slug": "artemis",
+      "name": "artemis",
+      "title": "artemis — doğal dil talimatlarını gerçek Android cihazlarda çalışan otomasyona çeviren Google ajanı",
+      "url": "https://github.com/google/artemis",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "summary": "ARTEMIS, \"Ayarlar'ı aç, pil seviyesini söyle\" ya da \"APK'yı kur, giriş yapıp açılan popup'ları kontrol et\" gibi doğal dil talimatlarını, bağlı bir Android telefon veya emülatörde adım adım uygulanan otomasyona çevirir. Ekranı erişilebilirlik ağacı, OCR ve görsel modellerle algılar; her adımı ajanlar aracılığıyla planlar, uygular ve gerekirse doğrular. Aynı aracı CLI, web konsolu, MCP sunucusu…",
+      "use_cases": [
+        "Mobil uygulama testi: kayıt/giriş, ödeme akışı, popup ve çökme kontrolü gibi senaryoları kod yazmadan koşmak",
+        "AI kodlama asistanına \"gerçek telefon\" vermek: MCP üzerinden Antigravity/Claude Code/Codex'in cihazı sürmesi, Logcat ve ekran görüntüsü toplaması",
+        "CI/pytest akışına doğal dil testleri eklemek: artemis-client Python SDK ile sonuç ve trace ID üzerinden assert",
+        "Uzun soluklu keşifsel (exploratory) ve kararlılık testleri: Pro profiliyle 100+ adımlı senaryolar, plan ve nihai rapor",
+        "Web konsolundan görsel izleme: canlı ekran yansıtma, adım telemetrisi, yürütme tekrarı (replay)"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 19.245 · Fork: 2.197 · Açık issue/PR: 204 (77 issue + ~127 PR) · Son commit: 29 Eylül 2026 · Son push: 1 Ekim 2026 · Son sürüm: yok (release/tag 404) · Değerlendirme: durgun — 13 Ağustos 2026'da açıldı, ilk 7 haftada yoğun geliştirildi (19K+ yıldız), ancak son commit'in üzerinden ~3 ay geçti ve hiç sürüm yayınlanmadı.",
+      "stars": 19245,
+      "verdict_use": "Gerçek Android cihazda doğal dilden otomasyon ve keşifsel test istiyorsan; Claude Code/Codex/Antigravity gibi IDE ajanlarına MCP ile telefon erişimi vermek istiyorsan; Apache-2.0 lisanslı, Google kaynaklı bir başlangıç noktası arıyorsan; API anahtarı maliyetini göze alabiliyorsan.",
+      "verdict_skip": "Tamamen yerel, ücretsiz ve anahtarsız çalışması şartsa; kararlı sürüm, PyPI paketi ve düzenli bakım taahhüdü arıyorsan; kırılgan olmayan, yıllardır olgun bir CI test altyapısı (Appium/Maestro) yeterliyse; cihaza erişilebilirlik servisi kurulamayacak kadar kısıtlı bir ortamdaysan.",
+      "theme": "diger",
+      "file": "repos/artemis.md"
     },
     {
       "slug": "aurelio-finance",
@@ -716,6 +760,28 @@
       "verdict_skip": "Windows/Linux desteği, sade terminal deneyimi veya BSL kapsamındaki sunucu bileşenlerini serbestçe üretimde self-host etme şartın varsa.",
       "theme": "ajan",
       "file": "repos/cmux.md"
+    },
+    {
+      "slug": "Compositor",
+      "name": "Compositor",
+      "title": "Compositor — Apple silicon Mac'ler için Photoshop tarzı katmanlı, açık kaynak görsel düzenleyici",
+      "url": "https://github.com/robbietilton/Compositor",
+      "language": "Swift",
+      "license": "MIT",
+      "summary": "Compositor, Adobe Photoshop'a ücret ödemek istemeyen ama GIMP'in arayüzüne alışamayan macOS kullanıcıları için yazılmış native bir fotoğraf/görsel kompozisyon editörü. Katmanlar, klasörler, katman maskeleri, kırpma maskeleri, Photoshop'un blend mode sırası, ayar katmanları, GPU'da işlenen katman efektleri (stroke, drop shadow, glow), seçim araçları, rötuş fırçaları, Type/Shape araçları ve Camera…",
+      "use_cases": [
+        "Mac'te reklam/UI görseli, ürün fotoğrafı ve sosyal medya grafiği kompozisyonu (RGB, ekran odaklı işler)",
+        "Fotoğraf son işleme: renk düzeltme, spot healing, klon damga, arka plan kaldırma, film/vintage efektleri (Retro Print, halftone, grain)",
+        "Photoshop'tan geçiş yapmak isteyen bireysel tasarımcı: klavye kısayolları Photoshop düzeniyle aynı ve yeniden atanabilir",
+        "AI ajanı ile görsel üretimi: Claude/ChatGPT'nin MCP üzerinden katman ekleyip metin yazması, boyaması, PNG/PDF dışa aktarması",
+        "Kendi iş akışına göre fork'layıp özellik eklemek/çıkarmak isteyen geliştiriciler için açık Xcode projesi"
+      ],
+      "health": "Canlı (2026-12-21): Son commit: 2026-12-19 · Yıldız: 19.338 · Fork: 1.927 · Açık issue: 17 · Son sürüm: v2.0 (2026-12-19) · Oluşturulma: 2026-09-16 · Değerlendirme: aktif — son commit ve son sürüm aynı hafta içinde, sürümler haftada birkaç kez çıkıyor; ancak genç ve tek kişilik proje.",
+      "stars": 19338,
+      "verdict_use": "Apple silicon Mac + macOS 26 kullanıyorsan, işin ekran/RGB kompozisyon ve rötuşsa, Photoshop kısayollarına alışkınsan ve ücretsiz/açık kaynak + AI ajan entegrasyonu istiyorsan; PSD arşivini test edip kademeli geçiş yapacaksan.",
+      "verdict_skip": "CMYK baskı öncesi işler, akıllı nesneli/vektörel PSD'lerin kayıpsız gidiş-dönüşü veya üretken AI özellikleri şartsa; Windows/Linux/Intel Mac ekibiysen; uzun vadeli kurumsal destek ve olgunluk (tek geliştirici, 3 aylık proje) arıyorsan.",
+      "theme": "diger",
+      "file": "repos/Compositor.md"
     },
     {
       "slug": "Concat",
@@ -1564,6 +1630,28 @@
       "verdict_skip": "Maliyet/gecikmeye hassas toplu işlerde her mesajı optimize etmeyi planlıyorsan; Windows'ta dizinden kuruluma mecbursan; kod bloklarına dokunmasını istiyorsan; DSH sürümünü sabit tutamıyorsan.",
       "theme": "dsh",
       "file": "repos/dsh-prompt-optimizer.md"
+    },
+    {
+      "slug": "dsh-purge",
+      "name": "dsh-purge",
+      "title": "dsh-purge — DeepSeek Harness için topluluk sürümü yerel eklenti: 73 host yaması, prompt/ön ayar yönetimi, tanılama ve yedekleme-geri alma",
+      "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
+      "language": "JavaScript",
+      "license": "MIT",
+      "summary": "dsh-purge Community, DeepSeek Harness (DSH) masaüstü/web uygulamasına kurulan yerel bir eklentidir (dsh-purge-community). Host dosyalarına 73 yama uygulayarak onay/uyarı turlarını azaltır, sistem promptlarını, kuralları, ön ayarları (preset) ve yetenekleri tek panelden yönetir; her işlem öncesi otomatik yedek alır ve geri almayı mümkün kılar. Ek olarak \"unrestricted\" ön ayarı ve red-team/deneme…",
+      "use_cases": [
+        "DSH Desktop/Web'de sık tekrarlayan onay ve güvenlik uyarılarını azaltıp ajanın kesintisiz çalışmasını sağlamak",
+        "Sistem promptu, kişisel kural, ön ayar ve yetenek (skill) dosyalarını sürüm/geri alma disipliniyle yönetmek",
+        "Yalnızca seçilen ön ayarlara prompt enjeksiyonu uygulamak (ön ayar bazlı beyaz liste)",
+        "DSH güncellemesi sonrası bozulan host yamalarını diagnose/reanchor ile onarmak, selfcheck ile katman katman doğrulamak",
+        "Kendi cihazında/modelinde kısıtların nasıl davrandığını red-team denemeleriyle ölçmek"
+      ],
+      "health": "Son commit: 2026-12-21 · Yıldız: 20.721 · Fork: 6.231 · Açık issue: 49 · Son sürüm: v1.8.19 (2026-12-21) · Oluşturma: 2026-10-16 · Arşivli: hayır · Değerlendirme: aktif — aynı gün hem commit hem sürüm var; sürüm temposu çok yüksek, ancak kırılgan host yamaları ve issue yükü bakım yükünü artırıyor.",
+      "stars": 20721,
+      "verdict_use": "DeepSeek Harness Desktop/Web'i yoğun kullanıyor, tekrarlayan onay turlarını azaltmak ve prompt/ön ayar yönetimini yedekli-geri alınabilir biçimde yapmak istiyorsan; DSH sürümünü bilinçli takip edip güncelleme sonrası selfcheck/diagnose bakımını yapmaya hazırsan; jailbreak/red-team denemelerini yetkili ve izole bir ortamda yürütüyorsan.",
+      "verdict_skip": "Kurumsal güvenlik politikası veya hizmet şartları kısıtları kaldıran/jailbreak araçlarını yasaklıyorsa; Windows'ta kararlı, sıfır bakım isteyen bir kurulum arıyorsan; DSH'nin host dosyalarına yama yapılmasını kabul etmiyorsan; resmî olarak desteklenen ve imzalı bir eklenti güven zinciri zorunluysa.",
+      "theme": "diger",
+      "file": "repos/dsh-purge.md"
     },
     {
       "slug": "dsh-skill-picker",
@@ -2504,6 +2592,28 @@
       "file": "repos/laya.md"
     },
     {
+      "slug": "learnharness",
+      "name": "learnharness",
+      "title": "learnharness — Anlamadığın yerden başlayıp kalıcı bilgi grafiğiyle konu öğreten yerel AI öğretmen uygulaması",
+      "url": "https://github.com/amosblomqvist/learnharness",
+      "language": "TypeScript",
+      "license": "AGPL-3.0",
+      "summary": "LearnHarness (Electron + Next.js) açık kaynak bir masaüstü uygulaması; bir AI ajanını öğretmen olarak kullanır. Önce sorularla anlayışının nerede bittiğini ölçer, hedefe giden bağımlılık haritasını çıkarır, her adımı zaten bildiğin şeyin üstüne kurar; \"sesli düşünme\" alanlarına yazdığın akıl yürütmeyi ve pratik oturumlarındaki performansı takip eder. Öğrendiklerin önerme ve akıl yürütme zinciri…",
+      "use_cases": [
+        "Zor teknik konuları sıfırdan öğrenmek (matematik, fizik, dağıtık sistemler, ML) ve nerede koptuğunu ajanın ölçmesini istemek",
+        "PDF, ders slaytı, fotoğraf ekleyip bunlardan otomatik kırpılmış figürler, görsel anlatımlar ve interaktif demolar üretmek",
+        "Kendi notlarını bilgi grafiğine içe aktarıp fikirler arası bağları ve kaynak oturumları görmek",
+        "Aralıklı, adaptif problem pratiği (ajan soruları ve ipuçlarını senin akıl yürütmene göre değiştirir)",
+        "Kendi plugin'ini yazmak / topluluk plugin kataloğunu kullanmak (MCP SDK ve şablonlar repoda)"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 18.699 · Fork: 2.173 · Açık issue/PR: 1.027 (443 issue + 584 PR) · Son commit: 20 Aralık 2026 · Son sürüm: v0.9.3 (21 Aralık 2026) · Oluşturulma: 16 Ekim 2026 · Son push: 20 Aralık 2026 · Arşivlenmedi · Değerlendirme: aktif — 2 ayda 18,7 bin yıldız, 2.173 fork; neredeyse her gün commit, 5 günde bir sürüm; issue/PR kuyruğu hızla büyüyor.",
+      "stars": 18699,
+      "verdict_use": "Zor bir konuyu \"anlamadığın yerden\" başlayan, oturumlar arası takip edilen, verisi ve anahtarı cihazında kalan bir öğretmen uygulaması istiyorsan; AGPL-3.0 senin için sorun değilse (kişisel/eğitim kullanımı); model seçimini serbest bırakan, hızlı gelişen ve plugin'le genişleyen bir araç arıyorsan.",
+      "verdict_skip": "Kapalı kaynak ticari ürüne gömeceksin (AGPL); plugin/dosya formatı stabilitesi, düşük issue yükü gibi olgunluk sinyalleri arıyorsan (2 aylık, 1.027 açık madde); Windows'ta imzasız kurulum/SmartScreen uyarısı istemiyorsan; tamamen çevrimdışı çalışma şartsa; ya da tek seferlik bir soruyu sormak için ağır bir dağıtım/agent kütüphanesi kurmak istemiyorsan.",
+      "theme": "diger",
+      "file": "repos/learnharness.md"
+    },
+    {
       "slug": "lintapple",
       "name": "lintapple",
       "title": "lintapple — AI'ın ürettiği arayüzleri tasarım kurallarına göre denetleyen UI linter'ı",
@@ -2922,6 +3032,28 @@
       "file": "repos/openmuse.md"
     },
     {
+      "slug": "openwiki",
+      "name": "openwiki",
+      "title": "openwiki — Kod tabanınız için ajanların okuyacağı, kaynağa bağlı ve kendini güncelleyen Markdown wiki üreten CLI",
+      "url": "https://github.com/langchain-ai/openwiki",
+      "language": "TypeScript",
+      "license": "MIT",
+      "summary": "OpenWiki, bir kod deposunu (ya da kişisel bilgi kaynaklarınızı) kodlama ajanlarının okuyabileceği bağlantılı bir Markdown wiki'ye dönüştürür ve kod değiştikçe güncel tutar. İki kullanım yolu var: (1) mevcut kodlama ajanınıza (Claude Code, Codex, OpenCode, Cursor, Copilot, Kiro, Antigravity, Pi vb.) entegre olup ajanın kendi oturumundaki modeli ve repo araçlarıyla wiki yazdırır; (2) openwiki…",
+      "use_cases": [
+        "Yeni tanıştığınız büyük bir depoyu kodlama ajanına anlatmak: ajan önce openwiki_search / openwiki_read ile ilgili sayfaları bulur, tüm kaynağı bağlama doldurmaz",
+        "Birden çok depodan oluşan servisleri (openwiki link ile workspace) tek arama alanında birleştirmek (kontrol düzlemi + veri düzlemi + altyapı)",
+        "CI'da zamanlanmış işle (openwiki-update.yml) kod değiştikçe docs PR'ı açıp wiki'yi bayatlatmamak",
+        "Kişisel bilgi üssü: openwiki personal --init ile Notion, Gmail, Slack, X, HN, web araması ve özel MCP kaynaklarını ~/.openwiki/wiki altında sentezlemek",
+        "Depo dokümantasyonunu Mermaid diyagramları ve gezilebilir grafikle insanlara sunmak (openwiki visualize, statik --export ile GitHub Pages'e koyulabilir)"
+      ],
+      "health": "Son commit: 20 Aralık 2026 · Yıldız: 18.427 · Fork: 1.356 · Açık issue/PR: 264 · Son sürüm: v0.11.0 (20 Aralık 2026) · Oluşturma: 22 Haziran 2026 · Arşivli değil · Değerlendirme: aktif — 6 ayda 18.4K yıldız, son commit dün, sürümler günlük/haftalık; issue yükü yüksek ve hızlı kırılma riski var.",
+      "stars": 18427,
+      "verdict_use": "Kodlama ajanlarınız (Claude Code, Codex, OpenCode vb.) büyük/çok depolu bir kod tabanında bağlamı sık kaybediyorsa; ajanın kendi model oturumunu kullanıp ek maliyet/hesap yönetimi istemiyorsanız; wiki'nin git'te düz Markdown olarak kalmasını, kanıta bağlanmasını ve CI'da güncellenmesini önemsiyorsanız.",
+      "verdict_skip": "Tek küçük repoda AGENTS.md yeterliyse; token maliyeti/Node 22 + native bağımlılık kurulumu istemiyorsanız; sürümler arası API/şema stabilitesi ve düşük issue yükü arıyorsanız; bağımsız kıyaslamayla kanıtlanmış kalite artışı olmadan bu altyapıyı kurmak istemiyorsanız; personal modun ekiple paylaşılması şartsa.",
+      "theme": "diger",
+      "file": "repos/openwiki.md"
+    },
+    {
       "slug": "opus-video-prompts",
       "name": "opus-video-prompts",
       "title": "opus-video-prompts — Claude Opus 5.5'in kodla video üretmesi için kopyala-yapıştır prompt ve vaka arşivi",
@@ -3054,6 +3186,28 @@
       "file": "repos/pele.md"
     },
     {
+      "slug": "phonebox",
+      "name": "PhoneBox",
+      "title": "PhoneBox — eski Android telefonu bilgisayarın masaüstü paneli ve dokunmatik kontrol kartına çeviren araç",
+      "url": "https://github.com/ersinkoc/phonebox",
+      "language": "JavaScript",
+      "license": "MIT",
+      "summary": "PhoneBox iki parçadır: bilgisayarda çalışan küçük bir masaüstü ajanı (Windows, Linux, macOS; .NET 10) ve telefonda tam ekran çalışan bir Android uygulaması. Ajan bilgisayarın CPU/GPU/RAM, medya, AI kodlama oturumları, Home Assistant gibi verilerini toplar; telefon bunları tarayıcıdaki görsel düzenleyiciyle kurulan sayfalarda (167 widget, 36 şablon) gösterir ve dokunmatik kısayol/makro/OBS…",
+      "use_cases": [
+        "Çekmecedeki eski Android telefonu/tableti Stream Deck benzeri dokunmatik kontrol kartı yapmak (uygulama açma, tuş kombinasyonu, makro, ses/mikrofon/OBS kontrolü)",
+        "PC izleme: CPU, GPU, RAM, disk, ağ, ping ve süreç grafiklerini ikinci ekran harcamadan masada görmek",
+        "AI kodlama oturumu paneli: Claude Code, Codex, OpenCode, Cursor, Pi vb. oturum durumu, kota/limit ve hız tahmini; izin verilen oturumlarda telefon­dan \"Allow / Deny\" ile onay verme",
+        "Akıllı ev: Home Assistant panosu/ kontrolleri, MQTT, webhook ile bildirim ve bilgisayardaki olaya göre otomatik sayfa değiştirme",
+        "Günlük kullanım: saat, hava durumu, takvim, Slack, radyo, pomodoro, notlar, checklist, yazıcı/NAS/Steam/Jellyfin widget'ları"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 18.796 · Fork: 1.848 · Açık issue: 18 (1 gerçek issue, 17 PR) · Son commit: 2026-12-21 · Son sürüm: v0.11.8 (2026-12-19) · Arşivli değil · Değerlendirme: aktif — 6 haftada 18.8K yıldız, neredeyse her gün commit, haftada birkaç sürüm; tek ana geliştirici ama issue/PR'lara hızlı yanıt var.",
+      "stars": 18796,
+      "verdict_use": "Elinde çalışır durumda eski bir Android telefon/tablet varsa ve PC istatistikleri + AI kodlama kotaları/onayları + akıllı ev kontrollerini tek dokunmatik masada görmek istiyorsan; MIT lisansı, yerellerde duran veri ve kurulum kolaylığı arayan bireysel/hobi kullanıcıysan.",
+      "verdict_skip": "Fiziksel tuşlu donanım kararlılığı veya kurumsal destek/SLA arıyorsan; iPhone/iPad dışında tarayıcıdan kullanılacaksa; Windows'ta imzasız ajan çalıştırmak istemiyor, ~/.claude jetonuna erişim veremiyorsan; Alpine/musl Linux hedefliyorsan ya da \"tek geliştirici, çok genç proje\" riskini taşımak istemiyorsan.",
+      "theme": "diger",
+      "file": "repos/phonebox.md"
+    },
+    {
       "slug": "photocraft",
       "name": "photocraft",
       "title": "photocraft — Photoshop'un düzenini ve PSD dosyalarını koruyan, sıfırdan saf Rust ile yazılmış açık kaynak fotoğraf düzenleyici",
@@ -3184,6 +3338,28 @@
       "verdict_skip": "\"Tek tıkla app kırma\" bekliyorsan ve RE bilgin yoksa; token bütçen darsa (araç listesi bağlamı yer); Windows'ta native derin analiz yapacaksan (P0/read-only); yetkin olmayan üçüncü parti yazılımları analiz edeceksen (hukuki risk); kararlı API istiyorsan (kırıcı değişim sık)",
       "theme": "guvenlik",
       "file": "repos/rea.md"
+    },
+    {
+      "slug": "rea-video",
+      "name": "rea-video",
+      "title": "rea-video — video'yu kare kare analiz edip her sahnenin nasıl yapıldığını (çekim / AI / kod) ve nasıl yeniden üretileceğini çıkaran ajan becerisi",
+      "url": "https://github.com/JuneYaooo/rea-video",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "summary": "rea-video bir video üretici değil, bir \"video otopsisi\" aracı. Videoyu sahnelere böler, her sahne için \"çekilmiş mi, AI ile mi üretilmiş, 3D mi, kod/şablon mu, ekran kaydı mı, yoksa sabit kare + kaydırma mı\" sorusunu kanıtla (kare tekrarları, sensör gürültüsü, dosya içindeki AIGC etiketi, ses BPM'i, altyazı/sticker konumları) yanıtlar ve \"hangi sahneyi çek, hangisini üret, hangisini kodla yaz\"…",
+      "use_cases": [
+        "Rakip bir reklam/ürün videosunu inceleyip kaç kamerayla, hangi ışıkla çekildiğini ve kaç AI üretimi gerektiğini maliyet hesabıyla çıkarmak",
+        "AI ile üretilmiş bir video/short drama sahnesi için tersine mühendislikle prompt ve model önerisi (miniMax H3 varsayılan) almak",
+        "Remotion/Three.js ile kodlanacak hareketli grafik sahnelerini ayırıp yeniden yazılacak kod planı oluşturmak",
+        "Altyazı, sticker, kesme noktası, ritim/BPM ve ses efekti dökümü çıkarıp SRT/ASS olarak dışa aktarmak",
+        "Hileli \"sihir\" videolarının numara anını kare kare yakalamak (slow-motion kırpma ve açıklama)"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 20.772 · Çatal: 2.923 · Açık issue: 8 · Son commit: 2026-12-19 · Son sürüm: v0.1.0 (2026-11-11) · Oluşturma: 2026-10-29 · Değerlendirme: aktif — 7 haftada 20 bin yıldız, son commit 2 gün önce, issue'lara günler içinde yama geliyor; ancak hâlâ v0.1 seviyesinde ve hızlı değişiyor.",
+      "stars": 20772,
+      "verdict_use": "Bir referans videonun yapım reçetesini (kaç kamera, hangi sahneler AI/kod/çekim, altyazı/ritim/ses dökümü) çıkarıp bütçeli bir yeniden üretim planı yapmak istiyorsan; elinde orijinal video varsa veya ücretli bir görüntü modeli veya ajanın kareleri görmesi sağlanabiliyorsa; ekibinde Claude Code/Codex gibi ajanlar çalışıyorsa.",
+      "verdict_skip": "\"Bu video AI mi?\" sorusuna kesin yasal/telif düzeyinde kanıt arıyorsan; tek tıkla benzer video üreten bir araç bekliyorsan; üretim hattında API/şema olgunluğu ve düşük bakım riski şartsa; sıkıştırılmış platform videolarında doğruluk kaybını kabul edemiyorsan; Windows'ta ek kurulum yapmadan çalışması gerekiyorsa.",
+      "theme": "diger",
+      "file": "repos/rea-video.md"
     },
     {
       "slug": "reason-network",
@@ -3492,6 +3668,28 @@
       "verdict_skip": "Android/Flutter gibi kapsam dışı platformlarda; katı marka/HIG kurallarınla çelişen mutlak değerler istemiyorsan; sürümlü, testli, SLA'lı bir bağımlılık bekliyorsan; dar context'te 19 beceriyi birden yükleyip \"kalite garantisi\" bekliyorsan.",
       "theme": "tasarim",
       "file": "repos/emilkowalski-skills.md"
+    },
+    {
+      "slug": "solidcraft",
+      "name": "solidcraft",
+      "title": "solidcraft — saf Rust ile yazılmış, masaüstü + web + MCP destekli açık kaynak parametrik 3D CAD",
+      "url": "https://github.com/tangency-labs/solidcraft",
+      "language": "Rust",
+      "license": "Apache-2.0 (README: MIT OR Apache-2.0 çift lisans)",
+      "summary": "SolidCraft, Fusion 360 tarzı parametrik 3D modelleme akışını (kısıtlı eskiz → ölçü → extrude/revolve/fillet → düzenlenebilir zaman çizelgesi) kendi yazdığı saf Rust B-rep çekirdeğiyle sunan açık kaynak bir CAD uygulaması. Windows, macOS, Linux ve tarayıcıda (WebAssembly/WebGPU) çalışır; parça, yüzey, sac metal, plastik gövde, kaynaklı çerçeve, montaj, teknik resim, render ve 3D baskıya slicer'a…",
+      "use_cases": [
+        "Tek parça / muhafaza / braket / kutu tasarımı ve 3D baskı (STEP, STL, 3MF, OBJ, glTF, OpenUSD içe-dışa aktarım)",
+        "Sac metal parçalar (flanş, büküm, açınım, DXF düz desen) ve plastik gövde detayları (boss, snap-fit)",
+        "Montajlar: eklemler, hareketli dişli/kam, çakışma kontrolü, patlatılmış görünüm, malzeme listesi (BOM)",
+        "AI ajanıyla kod/komut üzerinden parametrik CAD üretmek (MCP sunucusu + Agent sohbet paneli)",
+        "Rust uygulamasına gömülebilir CAD/geometri çekirdeği veya otomasyon hattı (headless CLI, Python)"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 22.411 · Fork: 3.270 · Açık issue: 5.296 (+ 1.656 açık PR; API toplamı 6.952) · Son commit: 2026-12-21 · Son sürüm: v0.69.0 (21 Ara 2026, prerelease) — GitHub \"latest\" etiketi v0.68.0 (19 Ara 2026) · Değerlendirme: aktif — 2,5 ayda 22 bin yıldız, günlük commit, 2 günde bir sürüm; ama olgunluk ve issue düzeni düşük.",
+      "stars": 22411,
+      "verdict_use": "Açık kaynak, ücretsiz parametrik CAD öğrenmek veya 3D baskı için parça/muhafaza modellemek istiyorsan; AI ajanı veya script ile CAD otomasyonu denemek istiyorsan; MIT/Apache lisansı ve tek dosyalık taşınabilir tasarım önemliyse.",
+      "verdict_skip": "CAM, FEM, olgun teknik resim veya karmaşık serbest yüzey gibi üretim hattı çıktıları gerekiyorsa; kararlı API/dosya formatı ve düşük issue yükü şartsa; ekosistem/topluluk desteği olmadan takıldığında çaresiz kalmak istemiyorsan.",
+      "theme": "diger",
+      "file": "repos/solidcraft.md"
     },
     {
       "slug": "sphinx",
@@ -3938,20 +4136,20 @@
       "name": "WordCraft",
       "title": "WordCraft — Microsoft Word'a alternatif, saf Rust ile yazılmış açık kaynak kelime işlemci (alpha)",
       "url": "https://github.com/storytold/wordcraft",
-      "language": "Rust (+ WebAssembly)",
+      "language": "Rust",
       "license": "MIT OR Apache-2.0",
-      "summary": "Ribbon arayüzü, stiller, tablolar, izleme değişiklikleri, kaynakça ve adres-mektup birleştirme gibi tanıdık bir akışla çalışan, .docx okuyup yazan açık kaynak bir kelime işlemci. Electron/Tauri yok: macOS, Windows, Linux, BSD ve tarayıcıda (WASM) aynı Rust kod tabanı, GPU üzerinde egui ile çiziliyor. Her eylem kimlikli bir komut olduğu için aynı 422 komut ribbon'ı, kısayolları, komut satırını…",
+      "summary": "Ribbon arayüzü, stiller, tablolar, izleme değişiklikleri, kaynakça ve adres-mektup birleştirme gibi tanıdık bir akışla çalışan, .docx okuyup yazan açık kaynak kelime işlemci. Electron/Tauri yok: macOS, Windows, Linux, BSD ve tarayıcıda (WASM) aynı Rust kod tabanı GPU üzerinde egui ile çiziliyor. Her eylem kimlikli bir komut; aynı katalog (parite dokümanına göre 686 komut; README'de hâlâ 422…",
       "use_cases": [
         "Word aboneliği istemeyenler için yerel, çevrimdışı yazım ve belge düzenleme.",
         "Basit-orta karmaşıklıkta .docx belgeleri açmak, düzenlemek, PDF'e aktarmak.",
-        "Toplu dönüştürme: wordcraft-cli convert report.docx report.pdf (docx, pdf, odt, rtf, html, md, tex, txt, png).",
-        "Ajan/otomasyon: MCP sunucusu ve kontrol kanalıyla belge üretmek, metin seçmek, sayfa render etmek.",
+        "Toplu dönüştürme: wordcraft-cli convert report.docx report.pdf (docx, pdf, odt, rtf, html, md, tex, txt, png); --strict ile sessiz eksik çıktıyı reddetme.",
+        "Ajan/otomasyon: MCP sunucusu (wordcraft-cli mcp --headless --automation-read-root DIR --automation-write-root DIR), JSON kontrol kanalı, makro kaydı.",
         "Linux/BSD/RISC-V gibi Word'ün olmadığı platformlarda çalışmak; tarayıcıda denemek (WASM)."
       ],
-      "health": "Canlı (2026-12-03): Yıldız: 18.905 · Fork: 5.244 · Açık issue/PR: 3.886 · Son push: 2026-12-03 · Son sürüm: v0.19.1 (2026-11-25) · Son commit: 5 Kasım 2026 · Yıldız: 17.325 · Fork: 4.777 · Açık issue: 1.372 (2.629 sayısı PR'lar dahil) · Açık PR: 1.257",
-      "stars": 18905,
-      "verdict_use": "Açık kaynak, yerel ve hafif bir kelime işlemci denemek istiyorsan; belgelerin basit-orta karmaşıklıktaysa; Linux/BSD/WASM'de Word benzeri bir şey arıyorsan; ajanla belge otomasyonu kuruyorsan; alpha olduğunu bilerek geri bildirim vereceksen.",
-      "verdict_skip": "Karmaşık .docx'ler, grafik/SmartArt veya hassas sayfalama kritikse; hukuki/akademik belgede tek başına güveneceksen; ekip işbirliği ve bulut gerekiyorsa; ekran okuyucu erişilebilirliği şartsa; kararlı sürüm, destek ve SLA arıyorsan; Word'ün tam yerine geçmesini bekliyorsan.",
+      "health": "Canlı (21 Aralık 2026): Yıldız: 19.552 · Fork: 5.407 · Açık issue: 2.800 · Açık PR: 1.610 (API toplamı 4.410) · Son commit: 20 Aralık 2026 (merge #11651) · Son sürüm: v0.21.0 (9 Aralık 2026) · Değerlendirme: aktif — canlı API archived: false; kullanıcı listesindeki \"ARCHIVED\" işareti doğrulanamadı (repo public, son push 21 Aralık 2026, günlük v0.21.0-nightly prerelease'leri sürüyor). Çok yüksek hızda geliştiriliyor ama olgunluk hâlâ alpha ve açık kuyruk çok büyük.",
+      "stars": 19552,
+      "verdict_use": "Açık kaynak, yerel ve hafif bir kelime işlemci denemek istiyorsan; belgelerin basit-orta karmaşıklıktaysa; Linux/BSD/RISC-V/WASM'de Word benzeri bir şey arıyorsan; ajanla belge otomasyonu (CLI/MCP) kuruyorsan; alpha olduğunu bilerek geri bildirim vereceksen; hızlı, çevrimdışı ve lisansı serbest bir araç önemsiyorsan.",
+      "verdict_skip": "Karmaşık .docx'ler, grafik/SmartArt veya hassas sayfalama kritikse; hukuki/akademik belgede tek başına güveneceksen; ekip işbirliği, bulut, VBA/eklenti gerekiyorsa; ekran okuyucu erişilebilirliği şartsa; kararlı sürüm, düşük issue yükü ve destek/SLA arıyorsan; Microsoft ile hukuki risk almak istemiyorsan.",
       "theme": "ofis",
       "file": "repos/wordcraft.md"
     },

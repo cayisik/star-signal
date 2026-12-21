@@ -1,54 +1,49 @@
 # WordCraft — Microsoft Word'a alternatif, saf Rust ile yazılmış açık kaynak kelime işlemci (alpha)
 
-**Repo:** https://github.com/storytold/wordcraft · **Dil:** Rust (+ WebAssembly) · **Lisans:** MIT OR Apache-2.0
+**Repo:** https://github.com/storytold/wordcraft · **Dil:** Rust · **Lisans:** MIT OR Apache-2.0
 
 ## Ne işe yarar?
-Ribbon arayüzü, stiller, tablolar, izleme değişiklikleri, kaynakça ve adres-mektup birleştirme gibi tanıdık bir akışla çalışan, .docx okuyup yazan açık kaynak bir kelime işlemci. Electron/Tauri yok: macOS, Windows, Linux, BSD ve tarayıcıda (WASM) aynı Rust kod tabanı, GPU üzerinde egui ile çiziliyor. Her eylem kimlikli bir komut olduğu için aynı 422 komut ribbon'ı, kısayolları, komut satırını, JSON kontrol kanalını ve MCP sunucusunu besliyor — yani ajanlar da belgeyi sürebiliyor. ArtCraft ekibinin "Crafting Apps" serisinin bir parçası; proje kendini **alpha** olarak tanımlıyor.
+Ribbon arayüzü, stiller, tablolar, izleme değişiklikleri, kaynakça ve adres-mektup birleştirme gibi tanıdık bir akışla çalışan, .docx okuyup yazan açık kaynak kelime işlemci. Electron/Tauri yok: macOS, Windows, Linux, BSD ve tarayıcıda (WASM) aynı Rust kod tabanı GPU üzerinde egui ile çiziliyor. Her eylem kimlikli bir komut; aynı katalog (parite dokümanına göre 686 komut; README'de hâlâ 422 yazıyor) ribbon'ı, kısayolları, komut satırını, JSON kontrol kanalını ve MCP sunucusunu besliyor — yani ajanlar da belgeyi sürebiliyor. Proje kendini hâlâ **alpha** olarak tanımlıyor.
 
 ## Kullanım alanları
 - Word aboneliği istemeyenler için yerel, çevrimdışı yazım ve belge düzenleme.
 - Basit-orta karmaşıklıkta .docx belgeleri açmak, düzenlemek, PDF'e aktarmak.
-- Toplu dönüştürme: `wordcraft-cli convert report.docx report.pdf` (docx, pdf, odt, rtf, html, md, tex, txt, png).
-- Ajan/otomasyon: MCP sunucusu ve kontrol kanalıyla belge üretmek, metin seçmek, sayfa render etmek.
+- Toplu dönüştürme: `wordcraft-cli convert report.docx report.pdf` (docx, pdf, odt, rtf, html, md, tex, txt, png); `--strict` ile sessiz eksik çıktıyı reddetme.
+- Ajan/otomasyon: MCP sunucusu (`wordcraft-cli mcp --headless --automation-read-root DIR --automation-write-root DIR`), JSON kontrol kanalı, makro kaydı.
 - Linux/BSD/RISC-V gibi Word'ün olmadığı platformlarda çalışmak; tarayıcıda denemek (WASM).
 - Açık kaynak ofis yazılımına katkı: Rust, egui, OOXML ve PDF hattı.
 
 ## Avantajlar
-- **Gerçek çapraz platform:** Windows x64/arm64/x86 (MSI + portable), macOS universal DMG (imzalı ve notarized), Linux x86_64/aarch64/riscv64 (AppImage, Flatpak, deb, rpm, tar.gz), FreeBSD, WebAssembly; CLI ayrı paket.
-- **Geniş özellik yüzeyi:** 422 komut; ribbon, stiller, çok düzeyli listeler, tablolar, bölümler, üstbilgi/altbilgi, içindekiler, dipnot, kaynakça (APA/MLA/Chicago/IEEE), izleme değişiklikleri, yorumlar, adres-mektup birleştirme.
-- **Dosya desteği:** .docx okuma/yazma, eski .doc içe aktarma, .odt/.rtf/.html/.md/.tex/.txt, seçilebilir metinli PDF dışa aktarma; 27 arayüz dili.
-- **Hız iddiası:** paragraf yerleşimi önbellekli; 188 sayfalık belgede yazma başına ~1,4 ms yeniden yerleşim (projenin ölçümü).
-- **Ajan dostu:** komut kimlikleri, `wordcraft-cli mcp`, `--control` kanalı, `inspect_document` ile ekran görüntüsü olmadan doğrulama; klasör kısıtlaması (`--automation-read-root/write-root`).
-- **Mühendislik disiplini:** ~800 test, 8 CI iş akışı (Linux/Windows/FreeBSD/Nix/paketleme/printing), SonarCloud, CodeRabbit, minisign imzalı sürümler ve `SHA256SUMS.txt`.
-- **Şeffaflık:** ROADMAP ve `docs/gaps.md` kendi eksiklerini puanlıyor (hazırlık %60, kararlılık %50, erişilebilirlik %35, grafik/SmartArt %3).
-- **Çift lisans (MIT/Apache-2.0) ve çevrimdışı çalışma:** bulut hesabı yok, veri dışarı gitmiyor.
+- **Gerçek çapraz platform:** Windows x64/arm64/x86 (MSI + portable), macOS DMG (imzalı ve notarized), Linux x86_64/aarch64/riscv64 (AppImage, Flatpak, deb, rpm, tar.gz), FreeBSD 15.1+, WebAssembly; CLI ayrı paket; v0.21.0'da 52 indirilebilir dosya.
+- **Geniş özellik yüzeyi:** 517/529 özellik kataloğu (%97,7); ribbon, stiller, çok düzeyli listeler, tablolar, bölümler, üstbilgi/altbilgi, içindekiler, dipnot, kaynakça (APA/MLA/Chicago/IEEE), izleme değişiklikleri, yorumlar, adres-mektup birleştirme.
+- **Dosya desteği:** .docx okuma/yazma, eski .doc içe aktarma, .odt/.rtf/.html/.md/.tex/.txt, seçilebilir metinli PDF dışa aktarma; Türkçe dahil 30 arayüz dili.
+- **Hız iddiası:** paragraf yerleşimi önbellekli; 188 sayfalık belgede yazma başına ~1,4 ms yeniden yerleşim (projenin ölçümü); bir dev.to testinde 203 sayfa CLI ile 0,16 s'de PDF'e aktarıldı.
+- **Ajan dostu:** `inspect_document` ile ekran görüntüsü olmadan doğrulama; klasör kısıtlaması (`--automation-read-root/write-root`); MCP stdio sunucusu; komut kimlikleri.
+- **Mühendislik disiplini:** 7.595 `#[test]` + 5 proptest, ~466.300 satır Rust, 15 CI iş akışı, SonarCloud, CodeRabbit, imzalı sürümler ve `SHA256SUMS.txt`; ROADMAP ve `docs/gaps.md` kendi eksiklerini puanlıyor.
+- **Lisans ve gizlilik:** MIT/Apache-2.0 çift lisans, çevrimdışı çalışma, bulut hesabı yok.
 
 ## Dezavantajlar
-- **Alpha ve kendi ölçümüyle %60:** "gerçek iş için hazır" tahmini ~%60, profesyonelin haftalık işi için ~%55, günlük temel ihtiyaçlar için ~%63. Gerçek dünya .docx dosyaları hiç test edilmemiş; grafik/SmartArt/OLE turları kaybolabiliyor, sayfalama sadakati %55.
-- **Kararlılık ve hata yükü:** 1.372 açık issue, 1.257 açık PR; sürüm numarası bir ayda 0.15'e geldi. HN'de kullanıcılar "alpha için bile fazla buggy", "pazarlama üründen önde" diyor.
-- **Grafik/SmartArt/çizim neredeyse yok (%3):** Word belgesindeki grafikler, SmartArt, OLE ve mürekkep korunmuyor; PDF çıktısında "atlanan" içerik log'a yazılıyor.
-- **Yazdırma ve erişilebilirlik zayıf:** yerel yazdırma ancak 12 Ekim'de craft-print ile geldi ve hâlâ beta listesinde; arayüz erişilebilirliği %35 (ekran okuyucu/klavye kapsamı sınırlı).
-- **İşbirliği yok:** gerçek zamanlı ortak düzenleme, bulut, sürüm geçmişi ve mobil uygulama yok; web sürümü tek kullanıcılı statik WASM.
-- **Yapay zekâ ağırlıklı geliştirme:** yol haritası "Opus 5.5 ajan saat"iyle bütçeleniyor, katkıcılar arasında `claude` var (134 commit). HN'de "clean-room" iddiasının eğitim verisiyle çeliştiği ve projenin "AI slop" olabileceği tartışıldı; kod inceleme derinliği ve mimari istikrarı belirsiz.
-- **Devasa topluluk yükü:** 29 günde 2.802 commit, 249 katkıcı, 1.524 birleşmiş PR — ama açık kuyruk (1.372 issue + 1.257 PR) bakım kapasitesinin çok üzerinde; destek Discord'a bağlı.
-- **Kurulum sürtünmesi:** Rust derlemesi; çeviriler için ayrı `craft-i18n` checkout'u; Wayland'de XWayland (dosya sürükle-bırak) veya `WORDCRAFT_WAYLAND=1`; Windows'ta GPU arka ucu seçimi (`WGPU_BACKEND`).
-- **Hukuki/tisari belirsizlik:** "clean-room" ve OOXML uyumluluğu savunulabilir olsa da marka varlıkları lisans dışı (fork'lar kaldırmak zorunda); kurumsal kullanımda hukuk kontrolü önerilir.
-- **Ekosistem pazarlaması:** ArtCraft serisinin parçası; HN'de "astroturfing" ve ileride ücretlendirme endişeleri dile getirildi.
+- **Alpha ve kendi ölçümüyle ~%63:** "gerçek iş için hazır" ~%63, tipik profesyonelin haftalık işi için ~%56, günlük temel ihtiyaçlar için ~%62 (docs/target-app-parity.md, 14 Aralık 2026). Beta için #1–#7 arası engeller kapatılmalı (~175–275 saat).
+- **Gerçek dünya .docx kapsamı yok:** `gaps.md` #1'e göre Word/Google Docs/LibreOffice/Pages dosyalarından oluşan bir corpus hiç açılıp Word ile sayfa sayfa karşılaştırılmadı; testler sentetik fixture.
+- **Kararlılık ve bellek sınırı:** Intel UHD'de açılış çökmesi (#170) ve macOS 12.7.6 Intel çökmesi (#979) açık; 1,3 GB açılmış boyutlu .docx "package expands to more than 536870912 bytes" hatasıyla reddediliyor, sınır yapılandırılamıyor ve GUI hata göstermiyor (#11409); Windows GPU/sürücü takılma epiği (#11253) ve düşük donanım gerilemesi (#11251) sürüyor.
+- **Word'den farklar:** sayfalama sadakati ve gerçek dosyalarla ölçüm eksik; Word'den gelen grafikler salt-okunur, SmartArt düzenleme sınırlı; ekran okuyucu erişilebilirliği gerçek ekran okuyucularla denenmemiş; VBA, Office eklentisi, bulut, gerçek zamanlı ortak düzenleme ve PDF Reflow yok; yerleşik yazım/gramer 10 dilde, diğerleri dil paketi ister.
+- **Devasa topluluk yükü:** 2.800 açık issue + 1.610 açık PR (toplam 4.410); kuyruk bakım kapasitesinin çok üzerinde. Son commit bir bot merge'i (`autocraft-bot`); 298 katkıcı listeleniyor.
+- **Yapay zekâ ağırlıklı geliştirme ve hukuki/etik soru işaretleri:** HN'de "Ask HN: Will Microsoft sue vibe coded wordcraft for copying its Word GUI?" başlıklı tartışma açıldı; yorumlarda "AI clone of Word" ve "potansiyel hukuki/etik sorunlar bir yana" ifadeleri geçiyor. "Clean-room" iddiasına rağmen marka varlıkları lisans dışı (fork'lar kaldırmak zorunda); kurumsal kullanımda hukuk kontrolü önerilir.
+- **Topluluk geri bildirimleri:** WPS ve dev.to testleri hızı överken garfnet.org.uk, üstbilgisinde grafik olan ODF belgelerinin içe aktarımında "tam bir keşmekeş" olduğunu yazdı; cuthub incelemesi "alpha, ~%60 hazır" diyor. Bağımsız övgüler çoğunlukla tek belge testi; kurumsal doğrulama yok.
+- **Kurulum sürtünmesi:** Rust derlemesi; çeviriler için ayrı `craft-i18n` checkout'u; Wayland'de XWayland veya `WORDCRAFT_WAYLAND=1`; Windows'ta GPU arka ucu seçimi (`WGPU_BACKEND`).
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **18.905** · Fork: **5.244** · Açık issue/PR: **3.886** · Son push: 2026-12-03 · Son sürüm: **v0.19.1** (2026-11-25)
-- Son commit: **5 Kasım 2026** · Yıldız: **17.325** · Fork: 4.777 · Açık issue: **1.372** (2.629 sayısı PR'lar dahil) · Açık PR: **1.257**
-- Son sürüm: **v0.15.2 (5 Kasım 2026)**, toplam 16 · 2.802 commit · 249 katkıcı · 1.048 dosya · 15 crate · ~44,9 MB repo · ~17,5 MB Rust kaynağı
-- İlk commit: 6 Ekim 2026 · Değerlendirme: **çok aktif / yüksek hızlı alpha** — sürümler haftalık, CI ve imzalı paketler var; ancak topluluk ölçeği (issue+PR kuyruğu) projenin olgunluğunun önünde.
+- **Canlı (21 Aralık 2026):** Yıldız: **19.552** · Fork: **5.407** · Açık issue: **2.800** · Açık PR: **1.610** (API toplamı 4.410) · Son commit: **20 Aralık 2026** (merge #11651) · Son sürüm: **v0.21.0** (9 Aralık 2026)
+- Değerlendirme: **aktif** — canlı API `archived: false`; kullanıcı listesindeki "ARCHIVED" işareti doğrulanamadı (repo public, son push 21 Aralık 2026, günlük `v0.21.0-nightly` prerelease'leri sürüyor). Çok yüksek hızda geliştiriliyor ama olgunluk hâlâ alpha ve açık kuyruk çok büyük.
+- Diğer: 44 sürüm · 298 katkıcı · v0.21.0'da 52 asset · ilk commit 7 Ekim 2026 · 7.595 test · 517/529 özellik · ~466.300 satır Rust · açık issue+PR 4.410.
 
 ## Best practices
-- **Senaryo:** Denemek → **Nasıl kullanılır:** İmzalı paketi indir (macOS DMG notarized), örnek belgeyle aç; kritik dosyayı açmadan önce kopyasını al ve `wordcraft.log`u incele (sorunlu parçalar oraya yazılır).
-- **Senaryo:** .docx uyumluluğu → **Nasıl kullanılır:** Belgeyi aç, PDF'e aktar, aynı belgeyi Word/LibreOffice'te aç ve sayfa sayısı/yerleşimi karşılaştır; grafik/SmartArt varsa kaybı baştan kabul et veya Word'de düzenle.
-- **Senaryo:** Üretimde kullanmak → **Nasıl kullanılır:** Yalnızca basit-orta belgelerde, otomatik yedekle (recovery klasörü) ve haftalık sürümleri pinle; hukuki/akademik kritik belgelerde çapraz kontrol yap.
-- **Senaryo:** Ajanla belge üretmek → **Nasıl kullanılır:** `wordcraft-cli mcp --automation-read-root DIR --automation-write-root DIR` ile klasörü kısıtla; sonucu `inspect_document` ile doğrula; `--control` portunu güvenilmeyen ağa açma.
-- **Senaryo:** Toplu dönüştürme → **Nasıl kullanılır:** `wordcraft-cli convert` ile docx→pdf; çıktıları tek tek kontrol et, log'daki "left out" satırlarını raporla.
-- **Senaryo:** Katkı → **Nasıl kullanılır:** `AGENTS.md`/`CLAUDE.md` kurallarını oku, `cargo xtask ci` çalıştır, büyük PR'dan önce issue aç; `docs/parity-checklist.md` ve `docs/gaps.md` üzerinden ilerle.
-- **Senaryo:** Güncelleme → **Nasıl kullanılır:** AppImage otomatik güncellemesini (zsync) kontrollü kullan; sürüm notlarını oku, 0.x'te geriye dönük uyumluluk beklenmemeli.
+- **Senaryo:** Denemek → **Nasıl kullanılır:** İmzalı paketi indir (macOS DMG notarized, Windows code-signed), `--sample` ile örnek belgeyi aç; kritik dosyanın kopyasında çalış ve `wordcraft.log`u incele (okunamayan parçalar ve atlanan görseller oraya yazılır).
+- **Senaryo:** .docx uyumluluğu → **Nasıl kullanılır:** Belgeyi aç, PDF'e `--strict` ile aktar (eksik karakter/görsel varsa çıkış 1, dosya yazılmaz), aynı belgeyi Word/LibreOffice'te açıp sayfa sayısı/yerleşimi karşılaştır; grafik/SmartArt kaybını baştan kabul et.
+- **Senaryo:** Üretimde kullanmak → **Nasıl kullanılır:** Yalnız basit-orta belgelerde, otomatik yedekle ve sürümleri pinle (0.x'te geriye dönük uyumluluk beklenmez); hukuki/akademik kritik belgelerde çapraz kontrol yap; 512 MB açılmış boyut sınırını büyük dosyalarda hesaba kat.
+- **Senaryo:** Ajanla belge üretmek → **Nasıl kullanılır:** `wordcraft-cli mcp --headless --automation-read-root DIR --automation-write-root DIR` ile klasörü kısıtla; sonucu `inspect_document` ile doğrula; `--control` portunu güvenilmeyen ağa açma.
+- **Senaryo:** Toplu dönüştürme → **Nasıl kullanılır:** `wordcraft-cli convert` ile docx→pdf; `--strict` kullan, çıktıları tek tek kontrol et ve log'daki "left out" satırlarını raporla.
+- **Senaryo:** Katkı → **Nasıl kullanılır:** `AGENTS.md`/`CLAUDE.md` kurallarını oku, `cargo xtask ci` çalıştır (biçim, clippy, testler, wasm); büyük PR'dan önce issue aç; `docs/gaps.md` ve `docs/parity-checklist.md` üzerinden ilerle.
 
 ## Alternatifler
 - **LibreOffice Writer** — olgun, ücretsiz, .docx uyumluluğu geniş; arayüz ağır ve eski.
@@ -58,8 +53,7 @@ Ribbon arayüzü, stiller, tablolar, izleme değişiklikleri, kaynakça ve adres
 - **AbiWord** — hafif kelime işlemci; bakımı neredeyse durmuş.
 - **Typst / LaTeX** — yapısal, kod tabanlı doküman; WYSIWYG değil.
 - **Apple Pages** — macOS'ta yerel, ücretsiz; Windows/Linux yok.
-- **DeckCraft / GridCraft** — aynı ekibin sunum/tablo uygulamaları; benzer olgunlukta.
 
 ## Karar özeti
-- ✅ **Kullan:** Açık kaynak, yerel ve hafif bir kelime işlemci denemek istiyorsan; belgelerin basit-orta karmaşıklıktaysa; Linux/BSD/WASM'de Word benzeri bir şey arıyorsan; ajanla belge otomasyonu kuruyorsan; alpha olduğunu bilerek geri bildirim vereceksen.
-- ❌ **Kullanma:** Karmaşık .docx'ler, grafik/SmartArt veya hassas sayfalama kritikse; hukuki/akademik belgede tek başına güveneceksen; ekip işbirliği ve bulut gerekiyorsa; ekran okuyucu erişilebilirliği şartsa; kararlı sürüm, destek ve SLA arıyorsan; Word'ün tam yerine geçmesini bekliyorsan.
+- ✅ **Kullan:** Açık kaynak, yerel ve hafif bir kelime işlemci denemek istiyorsan; belgelerin basit-orta karmaşıklıktaysa; Linux/BSD/RISC-V/WASM'de Word benzeri bir şey arıyorsan; ajanla belge otomasyonu (CLI/MCP) kuruyorsan; alpha olduğunu bilerek geri bildirim vereceksen; hızlı, çevrimdışı ve lisansı serbest bir araç önemsiyorsan.
+- ❌ **Kullanma:** Karmaşık .docx'ler, grafik/SmartArt veya hassas sayfalama kritikse; hukuki/akademik belgede tek başına güveneceksen; ekip işbirliği, bulut, VBA/eklenti gerekiyorsa; ekran okuyucu erişilebilirliği şartsa; kararlı sürüm, düşük issue yükü ve destek/SLA arıyorsan; Microsoft ile hukuki risk almak istemiyorsan.

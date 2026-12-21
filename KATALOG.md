@@ -1,6 +1,6 @@
 # github-okuma kataloğu
 
-> Üretildi: 2026-12-21 13:47 · Kaynak: `repos/*.md` (184 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-21 13:50 · Kaynak: `repos/*.md` (193 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
@@ -186,7 +186,7 @@ _Masaüstü, terminal, sistem araçları_
 _Kelime işlemci, PDF, diyagram_
 
 - **Pele** — Mermaid metnini SVG'ye çeviriyor; ama Mermaid.js'in kendisini kullanmıyor: kendi parser, layout ve görsel stili var. Küçük, senkron, çalışma anında… · [repo](https://github.com/obsidianmd/pele) · TypeScript · MIT · ⭐ 4.965
-- **WordCraft** — Ribbon arayüzü, stiller, tablolar, izleme değişiklikleri, kaynakça ve adres-mektup birleştirme gibi tanıdık bir akışla çalışan, .docx okuyup yazan… · [repo](https://github.com/storytold/wordcraft) · Rust (+ WebAssembly) · MIT OR Apache-2.0 · ⭐ 18.905
+- **WordCraft** — Ribbon arayüzü, stiller, tablolar, izleme değişiklikleri, kaynakça ve adres-mektup birleştirme gibi tanıdık bir akışla çalışan, .docx okuyup yazan… · [repo](https://github.com/storytold/wordcraft) · Rust · MIT OR Apache-2.0 · ⭐ 19.552
 
 ## DSH eklentileri (32)
 _DeepSeek Harness arayüz ve işlev eklentileri_
