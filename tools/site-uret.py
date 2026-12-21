@@ -154,7 +154,7 @@ I18N = {
         "foot_desc": "Tek tek okunmuş açık kaynak depo arşivi. Yıldız sayısına değil, ne işe yaradığına bakıyoruz.",
         "foot_links": "Bağlantılar",
         "foot_gh": "GitHub deposu ↗",
-        "foot_meta": f'{TOTAL_COUNT} analiz · 14 tema · Türkçe · <span class="foot-ver">Star Signal · yapı 7.1</span>',
+        "foot_meta": f'{TOTAL_COUNT} analiz · 14 tema · Türkçe · <span class="foot-ver">Star Signal · yapı 7.2</span>',
         "foot_src": 'Kaynak: <code>repos/*.md</code> · <span class="foot-joke">yıldız sayısı bir öneri değildir</span>',
         "to_top": "Yukarı dön",
         "seal_text": f"STAR SIGNAL ✦ {TOTAL_COUNT} ANALİZ ✦ 14 TEMA ✦ KULLAN / KULLANMA ✦ TEK TEK OKUNDU ✦ ",
@@ -226,7 +226,7 @@ I18N = {
         "foot_desc": "Hand-reviewed open-source archive. We look at utility, not hype.",
         "foot_links": "Links",
         "foot_gh": "GitHub repository ↗",
-        "foot_meta": f'{TOTAL_COUNT} reviews · 14 themes · EN/TR · <span class="foot-ver">Star Signal · yapı 7.1</span>',
+        "foot_meta": f'{TOTAL_COUNT} reviews · 14 themes · EN/TR · <span class="foot-ver">Star Signal · yapı 7.2</span>',
         "foot_src": 'Source: <code>repos/*.md</code> · <span class="foot-joke">stars are not a recommendation</span>',
         "to_top": "Back to top",
         "seal_text": f"STAR SIGNAL ✦ {TOTAL_COUNT} REVIEWS ✦ 14 THEMES ✦ SHIP / SKIP ✦ READ BEFORE YOU STAR ✦ ",
@@ -454,6 +454,8 @@ def shell_head(
     path: str = "/",
     alt_tr: str | None = None,
     alt_en: str | None = None,
+    json_ld: dict | None = None,
+    modified_iso: str | None = None,
 ) -> str:
     canonical = f"{SITE_URL}{path}"
     og_locale = "en_US" if lang == "en" else "tr_TR"
@@ -466,6 +468,15 @@ def shell_head(
     if alt_en:
         hreflangs.append(f'  <link rel="alternate" hreflang="en" href="{SITE_URL}{alt_en}">')
     hreflang_block = ("\n" + "\n".join(hreflangs)) if hreflangs else ""
+    mod_meta = (
+        f'\n  <meta property="article:modified_time" content="{esc(modified_iso)}">'
+        if (page == "detail" and modified_iso)
+        else ""
+    )
+    ld_block = ""
+    if json_ld:
+        ld_json = json.dumps(json_ld, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+        ld_block = f'\n  <script type="application/ld+json">{ld_json}</script>'
     return f"""<!doctype html>
 <html lang="{lang}" data-lang="{lang}" data-page="{page}" data-build="{asset_ver('app')}">
 <head>
@@ -481,11 +492,11 @@ def shell_head(
   <meta property="og:title" content="{esc(title)}">
   <meta property="og:description" content="{esc(description)}">
   <meta property="og:url" content="{esc(canonical)}">
-  <meta property="og:image" content="{esc(og_img)}">
+  <meta property="og:image" content="{esc(og_img)}">{mod_meta}
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{esc(title)}">
   <meta name="twitter:description" content="{esc(description)}">
-  <meta name="twitter:image" content="{esc(og_img)}">
+  <meta name="twitter:image" content="{esc(og_img)}">{ld_block}
   <script>!function(){{try{{var t=localStorage.getItem('go-theme');if(t!=='dark'&&t!=='light')t='light';document.documentElement.dataset.theme=t;}}catch(e){{document.documentElement.dataset.theme='light';}}}}();</script>
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="/assets/fonts/fraunces-normal-300_900-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
@@ -623,7 +634,48 @@ def make_footer(lang: str = "tr") -> str:
 def build_index(catalog: dict, repos: list[dict], themes: dict, theme_order: list[str], lang: str = "tr") -> str:
     t = I18N[lang]
     path = "/en/" if lang == "en" else "/"
-    head = shell_head(t["home_title"], t["home_desc"], lang=lang, page="home", path=path, alt_tr="/", alt_en="/en/")
+    home_ld = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Organization",
+                "@id": f"{SITE_URL}/#organization",
+                "name": "Star Signal",
+                "url": f"{SITE_URL}/",
+                "logo": f"{SITE_URL}/assets/favicon.svg",
+                "sameAs": ["https://github.com/cayisik/github-okuma"],
+            },
+            {
+                "@type": "WebSite",
+                "@id": f"{SITE_URL}/#website",
+                "name": "Star Signal",
+                "url": f"{SITE_URL}{path}",
+                "inLanguage": lang,
+                "description": t["home_desc"],
+                "publisher": {"@id": f"{SITE_URL}/#organization"},
+            },
+            {
+                "@type": "CollectionPage",
+                "@id": f"{SITE_URL}{path}#collection",
+                "name": t["home_title"],
+                "description": t["home_desc"],
+                "url": f"{SITE_URL}{path}",
+                "inLanguage": lang,
+                "numberOfItems": len(repos),
+                "isPartOf": {"@id": f"{SITE_URL}/#website"},
+            },
+        ],
+    }
+    head = shell_head(
+        t["home_title"],
+        t["home_desc"],
+        lang=lang,
+        page="home",
+        path=path,
+        alt_tr="/",
+        alt_en="/en/",
+        json_ld=home_ld,
+    )
     theme_label = lambda k: themes[k]["labelEn"] if lang == "en" else themes[k]["label"]
 
     ticker_words = list(t["ticker"]) + [theme_label(k) for k in theme_order[:6]]
@@ -704,6 +756,24 @@ def build_index(catalog: dict, repos: list[dict], themes: dict, theme_order: lis
         </div>
       </div>
     </section>"""
+
+    # SSR catalog grid: visible to non-JS crawlers (Googlebot, OAI-SearchBot, Claude-SearchBot, PerplexityBot)
+    ssr_sorted = sorted(repos, key=lambda x: -(x.get("stars") or 0))
+    repo_prefix = "/en/repos/" if lang == "en" else "/repos/"
+    no_lic = "No license" if lang == "en" else "Lisans yok"
+    ssr_cards = "".join(
+        f'<a class="repo-card" href="{repo_prefix}{r["slug"]}/" style="--ad:{themes[r["theme"]]["colorDark"]};--al:{themes[r["theme"]]["colorLight"]};--rd:{themes[r["theme"]]["rgbDark"]};--rl:{themes[r["theme"]]["rgbLight"]}">'
+        f'<div class="rc-top"><div class="rc-left"><span class="rc-no">#{str(r["idx"]).zfill(3)}</span>'
+        f'<span class="rc-theme"><i></i>{esc(theme_label(r["theme"]))}</span></div>'
+        f'<span class="rc-stars"><span aria-hidden="true">★</span>{fmt_num(r.get("stars"))}</span></div>'
+        f'<h3 class="rc-name">{esc(r["name"])}</h3>'
+        f'<p class="rc-sub">{esc(r["subtitle_en"] if lang == "en" else r["subtitle"])}</p>'
+        f'<div class="rc-verdict"><span class="rc-vbadge">{esc(t["verdict_yes"])}</span>'
+        f'<p class="rc-vtext">{esc(r["verdict_use_en"] if lang == "en" else r["verdict_use"])}</p></div>'
+        f'<div class="rc-foot"><div class="rc-tags"><span>{esc(r.get("language") or "—")}</span><span>·</span><span>{esc(r.get("license") or no_lic)}</span></div>'
+        f'<span class="rc-arrow" aria-hidden="true">↗</span></div></a>'
+        for r in ssr_sorted
+    )
 
     total_stars = sum((r.get("stars") or 0) for r in catalog["repos"])
     stars_initial = "4.4M" if lang == "en" else "4,4 Mn"
@@ -826,7 +896,7 @@ def build_index(catalog: dict, repos: list[dict], themes: dict, theme_order: lis
               </div>
             </div>
 
-            <div class="catalog-grid" id="repoGrid" aria-live="polite"></div>
+            <div class="catalog-grid" id="repoGrid" aria-live="polite">{ssr_cards}</div>
             <div class="empty-state" id="emptyState" hidden>
               <span class="empty-star" aria-hidden="true">✦</span>
               <h3>{esc(t['empty_title'])}</h3>
@@ -904,14 +974,77 @@ def build_detail(repo: dict, idx: int, sections: list[dict], related: list[dict]
     )
     tr_path = f"/repos/{repo['slug']}/"
     en_path = f"/en/repos/{repo['slug']}/"
+    cur_path = en_path if lang == "en" else tr_path
+    mod_date = date.today().isoformat()
+    about_node: dict = {
+        "@type": "SoftwareSourceCode",
+        "name": name,
+        "codeRepository": repo["url"],
+        "description": subtitle,
+    }
+    if repo.get("language"):
+        about_node["programmingLanguage"] = repo["language"]
+    if repo.get("license"):
+        about_node["license"] = repo["license"]
+
+    detail_ld = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Catalog" if lang == "en" else "Katalog",
+                        "item": f"{SITE_URL}{home_href}",
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": theme_label,
+                        "item": f"{SITE_URL}{home_href}#katalog",
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 3,
+                        "name": name,
+                        "item": f"{SITE_URL}{cur_path}",
+                    },
+                ],
+            },
+            {
+                "@type": "TechArticle",
+                "headline": f"{name} — {subtitle}",
+                "description": subtitle,
+                "url": f"{SITE_URL}{cur_path}",
+                "inLanguage": lang,
+                "dateModified": mod_date,
+                "author": {
+                    "@type": "Organization",
+                    "name": "Star Signal",
+                    "url": f"{SITE_URL}/",
+                },
+                "publisher": {
+                    "@type": "Organization",
+                    "name": "Star Signal",
+                    "url": f"{SITE_URL}/",
+                    "logo": {"@type": "ImageObject", "url": f"{SITE_URL}/assets/favicon.svg"},
+                },
+                "about": about_node,
+            },
+        ],
+    }
     head = shell_head(
         f"{name} — {subtitle} | Star Signal",
         subtitle,
         lang=lang,
         page="detail",
-        path=en_path if lang == "en" else tr_path,
+        path=cur_path,
         alt_tr=tr_path,
         alt_en=en_path,
+        json_ld=detail_ld,
+        modified_iso=mod_date,
     )
     back_label = "← Catalog" if lang == "en" else "← Katalog"
     gh_label = "Open on GitHub ↗" if lang == "en" else "GitHub'da aç ↗"
@@ -1230,11 +1363,55 @@ def build() -> None:
 </svg>"""
     (assets / "og-card.svg").write_text(og_svg, encoding="utf-8")
 
-    # robots.txt + sitemap.xml (TR + EN)
+    # robots.txt (explicit AI search citability bots allowed per claude-seo seo-geo)
     (DIST / "robots.txt").write_text(
-        f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n",
+        "# Search & AI Search citability crawlers\n"
+        "User-agent: Googlebot\nAllow: /\n\n"
+        "User-agent: OAI-SearchBot\nAllow: /\n\n"
+        "User-agent: Claude-SearchBot\nAllow: /\n\n"
+        "User-agent: PerplexityBot\nAllow: /\n\n"
+        "User-agent: Applebot\nAllow: /\n\n"
+        "User-agent: *\nAllow: /\n\n"
+        f"Sitemap: {SITE_URL}/sitemap.xml\n",
         encoding="utf-8",
     )
+
+    # llms.txt (curated index for LLM tools/agents that fetch /llms.txt)
+    top_llms = sorted(ordered, key=lambda x: -(x.get("stars") or 0))[:25]
+    llms_lines = [
+        "# Star Signal",
+        "",
+        "> Hand-reviewed open-source repository archive (TR & EN). Read before you star.",
+        f"> {len(ordered)} repositories reviewed one by one across {len(theme_order)} themes, each with a clear Ship / Skip (TR: Kullan / Kullanma) verdict.",
+        "",
+        "## Entry Points",
+        f"- [Turkish Archive (Kullan / Kullanma)]({SITE_URL}/)",
+        f"- [English Archive (Ship / Skip)]({SITE_URL}/en/)",
+        f"- [XML Sitemap ({len(ordered) * 2 + 2} URLs)]({SITE_URL}/sitemap.xml)",
+        "",
+        "## Top 25 Reviewed Repositories (English)",
+    ]
+    for r in top_llms:
+        llms_lines.append(f"- [{r['name']}]({SITE_URL}/en/repos/{r['slug']}/): {r['subtitle_en']}")
+    llms_lines += [
+        "",
+        "## Source",
+        "- GitHub: https://github.com/cayisik/github-okuma",
+    ]
+    (DIST / "llms.txt").write_text("\n".join(llms_lines) + "\n", encoding="utf-8")
+
+    # Security & caching headers for Cloudflare Workers Static Assets
+    (DIST / "_headers").write_text(
+        "/*\n"
+        "  X-Content-Type-Options: nosniff\n"
+        "  X-Frame-Options: DENY\n"
+        "  Referrer-Policy: strict-origin-when-cross-origin\n"
+        "  Permissions-Policy: camera=(), microphone=(), geolocation=()\n\n"
+        "/assets/fonts/*\n"
+        "  Cache-Control: public, max-age=31536000, immutable\n",
+        encoding="utf-8",
+    )
+
     today = date.today().isoformat()
     url_entries = []
 
@@ -1243,7 +1420,8 @@ def build() -> None:
             url_entries.append(
                 f'  <url><loc>{SITE_URL}{loc}</loc><lastmod>{today}</lastmod><priority>{prio}</priority>'
                 f'<xhtml:link rel="alternate" hreflang="tr" href="{SITE_URL}{tr_p}"/>'
-                f'<xhtml:link rel="alternate" hreflang="en" href="{SITE_URL}{en_p}"/></url>'
+                f'<xhtml:link rel="alternate" hreflang="en" href="{SITE_URL}{en_p}"/>'
+                f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE_URL}{tr_p}"/></url>'
             )
 
     add_pair("/", "/en/", "1.0")
