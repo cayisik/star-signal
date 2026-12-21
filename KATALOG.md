@@ -1,6 +1,6 @@
 # github-okuma kataloğu
 
-> Üretildi: 2026-12-21 13:00 · Kaynak: `repos/*.md` (157 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-21 13:41 · Kaynak: `repos/*.md` (165 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
@@ -114,7 +114,7 @@ _ML modelleri, çıkarım, veri işleme_
 
 - **DeepInfer** — DeepSeek'in kendi büyük ölçekli servisini çalıştıran çıkarım motorunun açık kaynak sürümü. Yalnızca DeepSeek-V4.1-Flash'ı destekliyor ve NVIDIA SM100… · [repo](https://github.com/deepseek-ai/DeepInfer) · Python (+ C++/CUDA) · Apache-2.0 · ⭐ 27.598
 - **Harness² (harness2)** — Bir ajanın etrafındaki sistemi (system prompt, guardrails, memory, tool guidance, subagents, skills, scripts, plugins) "harness" olarak ele alıp… · [repo](https://github.com/google-research/harness2) · Python · Apache-2.0 · ⭐ 26.593
-- **laya** — Laya bir dil modeli gibi metin yazmıyor; verdiğin metni (talep, e-posta, ilan, JSON) ve tanımladığın tipli soruları okuyup etiket + olasılık… · [repo](https://github.com/NandhaKishorM/laya) · Python (TS/Go/Rust/Java/C#/C++ SDK'ları da var) · Apache-2.0 · ⭐ 36.151
+- **laya** — Laya bir dil modeli gibi metin yazmıyor; verdiğin metni (talep, e-posta, ilan, JSON) ve tanımladığın tipli soruları okuyup etiket + olasılık… · [repo](https://github.com/NandhaKishorM/laya) · Python (TS/Go/Rust/Java/C#/C++ SDK'ları da var) · Apache-2.0 · ⭐ 36.454
 - **MemT-1.0** — MemT-1.0, geçmiş konuşmayı her sorguda yeniden bağlama eklemek yerine model içinde evrilen bir bellek durumunda tutmayı amaçlayan model mimarisi ve… · [repo](https://github.com/MemTensor/MemT-1.0) · Python · Yazılım için PolyForm Noncommercial 1.0.0 (ticari kullanım izni vermez); makale CC BY-NC-SA 4.0. Model ağırlıkları ve veri setleri bu lisanslarla otomatik kapsanmaz. · ⭐ 653
 - **Ollaya** — Ollaya, metin üretmeyen karar modellerini (sınıflandırma, skor ve seçenek seçimi yapan modelleri) bilgisayarında veya kendi sunucunda çalıştırır.… · [repo](https://github.com/ollaya-dev/ollaya) · Rust · Apache-2.0 (sunucu; indirilen modellerin lisansları ayrıca değişebilir) · ⭐ 1.498
 - **OXR** — PDF ve doküman görüntülerini ajanların kullanabileceği yapıya çeviriyor: Markdown veya JSON, 13 öğe türü (paragraf, tablo, formül, kod, kimyasal… · [repo](https://github.com/SoMarkAI/OXR) · Python · OXR Open Source License (Apache-2.0 tabanlı, ek koşullu — ticari eşik ve rakip API kısıtı) · ⭐ 4.388
@@ -172,7 +172,7 @@ _İndirme, dönüştürme, transfer_
 _Masaüstü, terminal, sistem araçları_
 
 - **CCBaga** — İki uygulamadan oluşan bir macOS/Linux/Windows masaüstü araç seti. CCBaga-A yerel Claude kimliklerini arşivleyip değiştiriyor, sistem dilini/saat… · [repo](https://github.com/liseami/CCBaga) · Rust + Tauri (React arayüz) · MIT · ⭐ 3.839
-- **CleanYourTV (cleanyourtv)** — Android TV ve Google TV'nin açık ADB köprüsünü kullanarak markanın reklam, telemetri ve hazır uygulamalarını pm disable-user ile kapatıyor… · [repo](https://github.com/Gathin23/cleanyourtv) · Python (araçlar) + Java/Kotlin (launcher) · MIT · ⭐ 62.691
+- **cleanyourtv** — Android TV ve Google TV'nin ADB köprüsünü kullanarak markanın reklam, telemetri ve hazır uygulamalarını pm disable-user ile kapatıyor (silmeden)… · [repo](https://github.com/Gathin23/cleanyourtv) · Python · MIT · ⭐ 65.759
 - **finder-menu** — macOS Finder'a kurulan bir Finder Sync uzantısı + küçük yardımcı uygulama. Klasörde boş alana sağ tıkladığında Finder'ın kendi menüsüne şu… · [repo](https://github.com/nikgrbn/finder-menu) · Swift · MIT · ⭐ 583
 - **ftop** — Apple Silicon Mac'ler için native bir sistem monitörü: masaüstünde istediğin yere bırakabileceğin, kenarından sürükleyip istediğin boyuta… · [repo](https://github.com/Nongfsq/ftop) · Swift · MIT · ⭐ 456
 - **Glint** — Glint, Mac ekranının üst ortasındaki çentiğe (notch, kameranın olduğu siyah alan) yerleşen küçük bir gösterge uygulaması. ChatGPT/Codex, Claude… · [repo](https://github.com/Aetherixdevtr/Glint) · Swift (AppKit) · MIT · ⭐ 2

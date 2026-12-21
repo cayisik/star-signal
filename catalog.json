@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-21 13:00",
+  "generated": "2026-12-21 13:41",
   "source": "repos/*.md",
-  "count": 157,
+  "count": 165,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -609,22 +609,22 @@
     },
     {
       "slug": "cleanyourtv",
-      "name": "CleanYourTV (cleanyourtv)",
-      "title": "CleanYourTV (cleanyourtv) — Android TV / Google TV'yi Wi-Fi üzerinden reklam ve telemetriden arındırıp Apple TV görünümlü bir ana ekrana geçiren açık kaynak araç seti",
+      "name": "cleanyourtv",
+      "title": "cleanyourtv — Android TV / Google TV'yi Wi-Fi üzerinden reklam ve telemetriden arındırıp Apple TV görünümlü, sade bir ana ekrana geçiren açık kaynak debloat araç seti",
       "url": "https://github.com/Gathin23/cleanyourtv",
-      "language": "Python (araçlar) + Java/Kotlin (launcher)",
+      "language": "Python",
       "license": "MIT",
-      "summary": "Android TV ve Google TV'nin açık ADB köprüsünü kullanarak markanın reklam, telemetri ve hazır uygulamalarını pm disable-user ile kapatıyor (silmiyor), yerine ~572 KB'lık kendi launcher'ını kuruyor. TV'nin geliştirici seçeneklerini açıp aynı Wi-Fi'deki bilgisayardan çalıştırıyorsun; root, kablo veya sıfırlama gerekmiyor, tek satırlık restore.sh her adımı geri alıyor. Asıl çekici yanı: repo, 433 TV…",
+      "summary": "Android TV ve Google TV'nin ADB köprüsünü kullanarak markanın reklam, telemetri ve hazır uygulamalarını pm disable-user ile kapatıyor (silmeden), yerine ~609 KB'lık kendi launcher'ını kuruyor. TV'de geliştirici seçeneklerinden USB/wireless debugging'i açıp aynı Wi-Fi'deki bilgisayardan repodaki PROMPT.md'yi bir kodlama asistanına (Claude Code, Codex, Gemini CLI vb.) veriyorsun; root, kablo ve…",
       "use_cases": [
         "Reklam ve öneri satırlarıyla dolu Google TV ana ekranından kurtulmak.",
-        "Eski/zayıf TV'yi (1 GB RAM hedefiyle) hızlandırmak, açılışı sadeleştirmek.",
-        "Telemetri ve ACR (izleme verisi) yüzeyini küçültmek; privacy.py ile kanıtlı denetim.",
-        "Yeni TV'de kurulum öncesi gereksiz ön yüklemeleri kapatmak.",
-        "Uzaktaki bir yakının TV'sini Tailscale üzerinden temizlemek (desteklenen senaryo)."
+        "Eski/zayıf TV'yi hızlandırmak, açılışı ve ana ekranı sadeleştirmek.",
+        "Telemetri ve ACR (izleme verisi) yüzeyini küçültmek.",
+        "Yeni TV'de gereksiz ön yüklemeleri kurulum öncesi kapatmak.",
+        "Uzaktaki bir yakının TV'sini aynı ağ/Tailscale üzerinden temizlemek."
       ],
-      "health": "Canlı (2026-12-03): Yıldız: 62.691 · Fork: 8.305 · Açık issue/PR: 185 · Son push: 2026-12-01 · Son sürüm: v3.6.0 (2026-11-20) · Son commit: 4 Kasım 2026 · Yıldız: 52.167 · Açık issue: 133 (266 = PR'lar dahil) · Son sürüm: v3.3.0 (1 Kasım 2026), toplam 11",
-      "stars": 62691,
-      "verdict_use": "Android/Google TV sahibiysen, reklam ve telemetriden rahatsızsan, ADB'yi açıp kapatma disiplinin varsa ve olası bir fabrika sıfırlamasını göze alıyorsan; özellikle TV modelin examples/ içinde hazırsa.",
+      "health": "Son commit: 2026-12-17 · Yıldız: 65.759 · Açık issue: 171 · Son sürüm: v3.7.0 (2026-12-08) · Değerlendirme: aktif — canlı API'de archived: false; kullanıcı listesindeki \"ARCHIVED\" işareti güncel değil. Açılış 2026-10-17, son push 2026-12-17, fork: 8.758. Lisans dosyası MIT metni taşıyor (API spdx: NOASSERTION).",
+      "stars": 65759,
+      "verdict_use": "Android/Google TV sahibiysen, reklam ve telemetriden rahatsızsan, ADB'yi açıp kapatma disiplinin varsa ve olası bir fabrika sıfırlamasını göze alabiliyorsan; özellikle TV modelin examples/ içinde hazırsa.",
       "verdict_skip": "Cihaz tek ve kritikse, garanti/veri kaybı riskini taşımak istemiyorsan; bilgisayarın veya AI aboneliğin yoksa (TidyTV'ye bak); Samsung/LG/Roku/Vizio/Fire TV ise; uygulama içi reklamların kalkmasını bekliyorsan; sadece \"Apple TV gibi görünsün\" istiyorsan (Projectivy yeter).",
       "theme": "sistem",
       "file": "repos/cleanyourtv.md"
@@ -694,6 +694,28 @@
       "verdict_skip": "Kısa, kod-only oturumlarda, Windows'ta iptal/takılma toleransı yoksa, ELv2'yi lisans politikayla çeliştiği için, ya da kum havuzunu gerçek güvenlik sınırı sanacaksan; Node 24.15.0 altına sabitlenmiş projede sürümü yükseltmeden.",
       "theme": "diger",
       "file": "repos/context-mode.md"
+    },
+    {
+      "slug": "craft-anything",
+      "name": "craft-anything",
+      "title": "craft-anything — Bir site, uygulama veya oyunu inceleyip kendi temiz-oda (clean room) kopyasını yapay zekâ kodlama ajanına ürettiren, Rust ile yazılmış açık kaynak masaüstü uygulaması ve CLI/MCP motoru",
+      "url": "https://github.com/storytold/craft-anything",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "summary": "Craft Anything bir hedefi (web sitesi, masaüstü/telefon uygulaması, oyun veya dosya) işaret edip \"bunu yeniden yap\" dediğinizde dört aşamalı işler: İncele → İnşa et → Karşılaştır → Hazır. İnceleme aşamasında gerçek araçlar hedefi inceler (sayfalar her genişlikte, kod, dosyalar, oyun kendi kendini testi); inşa aşamasında bilgisayarınızda kurulu bir kodlama ajanı (öncelikli olarak Claude Code)…",
+      "use_cases": [
+        "Bir web sitesini clean-room yöntemle (kaynağa bakmadan, yalnızca görünür davranıştan) yeniden üretmek ve sayfa sayfa benzerlik kontrolü yaptırmak",
+        "Bir oyunun oynanışını (Unity/Unreal/Godot veya Rust) yeniden inşa edip oynanabilir sürümü hemen denemek",
+        "Kendi (veya inceleme izniniz olan) bir programı Deep modda analiz etmek: fonksiyonlar, stringler, pseudo-C, disassembly, çağrı grafikleri ve kanıt kayıtlarıyla",
+        "Masaüstü uygulamasını yalnızca inceletmek (\"Just look inside\") — inşa etmeden sorular sormak",
+        "Kendi kodlama ajanınla Craft Anything'in 320 aracını CLI/MCP üzerinden sürmek: craft-anything-cli rebuild https://... \"...\" veya craft-anything-cli mcp"
+      ],
+      "health": "Son commit: 19 Aralık 2026 · Yıldız: 54.566 · Fork: 10.712 · Açık issue: 714 · Son sürüm: v0.7.0 (8 Aralık 2026) · Değerlendirme: aktif — 31 Ekim 2026'da açılıp ~7 haftada 54.566 yıldıza ulaştı; günlük commit ve alpha sürümleri sürüyor, ancak issue yükü yüksek ve proje hâlâ erken alpha.",
+      "stars": 54566,
+      "verdict_use": "Bir site/uygulama/oyunun nasıl çalıştığını anlamak ve clean-room kopyasını kendi kodlama ajanınla üretmek istiyorsan; incelemeyi kanıtlarla, karşılaştırmayı ölçerek yapmak istiyorsan; CLI/MCP üzerinden kendi ajanına inceleme motoru sunmak istiyorsan.",
+      "verdict_skip": "Üretime hazır, stabil bir araç arıyorsan (erken alpha); bilgisayarında giriş yapılmış bir kodlama ajanın yoksa veya ajan aboneliği maliyetini üstlenmek istemiyorsan; incelemeye iznin olmayan bir yazılımı Deep modda analiz edeceksen; yalnızca basit bir şablon/site kopyası için tam bir tersine mühendislik motoru gereksizse.",
+      "theme": "diger",
+      "file": "repos/craft-anything.md"
     },
     {
       "slug": "crisperwhisper-turkce-kelime-zamani",
@@ -782,6 +804,28 @@
       "verdict_skip": "H100/A100/RTX'in varsa (vLLM/SGLang); tek GPU'da denemek istiyorsan; kutudan çıkınca OpenAI API bekliyorsan; ABD federal kapsamındaysan; sürüm ve bakım garantisi arıyorsan; V3.x/R1 çalıştırmak istiyorsan.",
       "theme": "veri",
       "file": "repos/DeepInfer.md"
+    },
+    {
+      "slug": "deepseek-harness",
+      "name": "deepseek-harness",
+      "title": "deepseek-harness — Model, araçlar, oturum kaydı ve hatta ajan döngüsünün bile eklenti (plugin) olduğu, tamamen bileştirilebilir açık kaynaklı bir ajan çalışma zamanı",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "language": "TypeScript",
+      "license": "MIT",
+      "summary": "deepseek-harness (dsh), DeepSeek AI'ın 13 Ağustos 2026'da yayımladığı, Cordis eklenti çerçevesi üzerine kurulu bir ajan \"iskeleti\" (harness). İddiası adında gizli: \"Everything is a Plugin\" — model bağdaştırıcısından araç kayıt defterine, oturum kaydından kum kutusuna (sandbox), arayüzden ajan döngüsünün kendisine kadar her şey değiştirilebilir bir eklenti. Yani hazır bir kodlama ajanı değil, bir…",
+      "use_cases": [
+        "Ajan altyapısı geliştirmek: döngüyü, araçları veya politikayı değiştirerek kendi ajanını monte etmek",
+        "Harness araştırması / kontrollü karşılaştırmalar: Minimal mod bir baz çizgi, PTC (\"Code Mode\") toplu/rutin iş için",
+        "Çok ajanlı sistemler: alt ajanlara iş dağıtma, hatta Claude Code / Codex'i alt ajan olarak çağırma (varsayılan kapalı)",
+        "Denetlenebilir, tekrar oynanabilir (replay) ajan çalıştırmaları: eklemeli (append-only) oturum kaydı, \"modele görünen = kaydedilen\" kuralı",
+        "Creator modu: ajanın sohbet üzerinden kendi eklentisini yazıp çalışma anında takması"
+      ],
+      "health": "Son commit: 17 Aralık 2026 · Yıldız: 298.155 · Açık issue: 0 (Issues kapalı, Discussions kullanılıyor — backlog buradan okunamıyor) · Son sürüm: yok (GitHub Release yayınlanmamış; alpha etiketleri var, releases/latest 404) · Oluşturma: 13 Ağustos 2026 · Arşivlenmedi · Değerlendirme: aktif — 4 ayda ~298K yıldız ve günlük commit; ancak \"aktif\" ile \"üretime hazır\" aynı şey değil, preview etiketi sürüyor",
+      "stars": 298155,
+      "verdict_use": "Ajan altyapısı veya çok ajanlı sistem kuruyorsan; döngü dahil her parçayı değiştirebilmek, denetlenebilir oturum kaydı ve PTC/Creator gibi modlar işine yarıyorsa; preview riskini ve token maliyetini göze alıyorsan.",
+      "verdict_skip": "Bugün kod yazacak kararlı, cilalı bir ajan arıyorsan; son teslimi olan işte kullanacaksan; eklenti güvenliği ve kum kutusu kapsamı (özellikle ağ/dışa sızma) senin için kritikse — önce 3-6 ay bekle, ekosistemin oturduğunu gör.",
+      "theme": "diger",
+      "file": "repos/deepseek-harness.md"
     },
     {
       "slug": "DigUp",
@@ -1325,6 +1369,28 @@
       "file": "repos/dsh-openpencil.md"
     },
     {
+      "slug": "dsh-our-free-model",
+      "name": "dsh-our-free-model",
+      "title": "dsh-our-free-model — Anahtar gerektirmeyen ücretsiz model havuzlarını, mevcut hesap kotalarını ve kendi API anahtarlarını tek yerel OpenAI uyumlu ağ geçidinde toplayan DSH eklentisi ve masaüstü istemcisi",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "language": "JavaScript",
+      "license": "NOASSERTION",
+      "summary": "Our Free Model (OFM), DeepSeek Harness (DSH) içinde eklenti olarak, masaüstü uygulamasında (Windows x64, macOS Apple Silicon için imzalanmamış topluluk derlemesi) veya bağımsız yerel servis (npm run start:standalone, varsayılan port 18900) olarak çalışan yerel bir model ağ geçididir. OpenCode'un anahtarsız ücretsiz ağ geçidi ve Kilo'nun herkese açık ücretsiz havuzuna hesapsız, anahtarsız…",
+      "use_cases": [
+        "Anahtar API almadan DSH veya diğer araçlarda öncü ücretsiz modellerle deneme (OpenCode anahtarsız hattı, Kilo ücretsiz havuzu)",
+        "Zaten sahip olduğun abonelik/hesap kotalarını tek model seçici ve tek yerel API altında toplamak",
+        "Kendi API anahtarlarını provider/model biçiminde ekleyip tüm araçlarda aynı yapılandırmayı paylaşmak",
+        "Birden çok modeli combo:<ad> düşüş zincirinde sıralamak; ilk içerikten önceki başarısızlık sessizce sıradakine geçer",
+        "Araç çıktısındaki token israfını azaltmak: tool_result gönderim öncesi yerelde yeniden yazılır (40 KB'lık bir git diff'te ~%90 bayt azalması iddiası, projenin kendi ölçümü)"
+      ],
+      "health": "Son commit: 2026-12-21 · Yıldız: 100.445 · Açık issue: 86 · Fork: 2.925 · Son sürüm: v3.2.1 (2026-12-21) · Arşivlenmemiş, 2026-09-24'te açıldı · Değerlendirme: aktif — Eylül 2026'da açıldı, ~3 ayda 100.445 yıldız; neredeyse günlük commit ve sık sürüm (v3.2.x), ancak acil düzeltme sürümleri ve güvenlik/gizlilik tartışmaları olgunluk işaretlerinde temkin gerektiriyor.",
+      "stars": 100445,
+      "verdict_use": "DSH kullanıyorsan ve anahtarsız ücretsiz modellerle hızlı deneme, mevcut abonelik kotalarını birleştirme ve yerel tek-API ile çoklu araç çalıştırma istiyorsan; hassas olmayan kodda, izole profilde ve kendi anahtarlı yedekli düşüş zinciriyle.",
+      "verdict_skip": "Üretim, müşteri verisi veya ticari sır içeren işlerde; ücretsiz hattı kalıcı ana kaynak sayıyorsan; EAC üzerinden gizli içerik gönderiyorsan; şirket lisans uyumu için net MIT/SPDX onayı arıyorsan; macOS'ta imzalı, resmi desteklenen bir derleme şartsa.",
+      "theme": "diger",
+      "file": "repos/dsh-our-free-model.md"
+    },
+    {
       "slug": "dsh-output-styles",
       "name": "dsh-output-styles",
       "title": "dsh-output-styles — DSH'de yanıt stilini oturum bazında değiştiren prompt katmanı",
@@ -1651,6 +1717,28 @@
       "file": "repos/explainroo.md"
     },
     {
+      "slug": "Filee",
+      "name": "Filee",
+      "title": "Filee — Sürükle-bırakla, çevrimdışı çalışan ücretsiz dosya dönüştürücü",
+      "url": "https://github.com/KnifeLemon/Filee",
+      "language": "C#",
+      "license": "MIT",
+      "summary": "Filee, internete yüklemeden bilgisayarında dosya dönüştüren açık kaynaklı (C#/.NET + Avalonia) bir masaüstü aracı. Bir tuşa basılı tutup dosyayı sürüklediğinde imlecin yanında bir \"donut\" (halka) menü açılır; dosyayı hedef formatın üzerine bırakırsın, dönüşüm biter. Görüntü, PDF, Word/Excel/PowerPoint, Korece HWP/HWPX belgeleri, video, ses, e-kitap, arşiv, font, CAD/3D dahil yüzlerce formatı…",
+      "use_cases": [
+        "Gizlilik hassas dosyaları bulut dönüştürücülerine göndermeden çevirme (müşteri PDF'i, fotoğraf, belge); sonuç orijinalin yanına kaydedilir, her şey çevrimdışı",
+        "Tarayıcıdan sürükleme: Chrome/Edge/Firefox/Safari'den görseli, dosya bağlantısını veya indirilen dosyayı donut'a bırakıp anında dönüştürme",
+        "Ofis belgesi dönüşümü: DOCX↔PDF, XLSX, PPTX ve Office'siz HWP/HWPX akışları (çok adımlı rotalar otomatik bulunur)",
+        "Toplu ve paralel çevirme; izlenen klasöre (watch folder) düşen her dosyayı otomatik dönüştürme",
+        "Görüntü işleri: HEIC/RAW açma ve geliştirme, kırpma, PII (e-posta/telefon/kart no) karartma ve metadata temizleme"
+      ],
+      "health": "Son commit: 17 Aralık 2026 · Yıldız: 38.154 · Açık issue: 160 · Son sürüm: v2.7.0 (2026-12-17) · Son push: 2026-12-18 · Arşivlenmemiş · Değerlendirme: aktif — Eylül 2026'da açılmasına rağmen Aralık'ta hâlâ haftalık sürüm yayımlıyor; ancak yaşına göre sıra dışı yıldız hızı, uzun vadeli bakım geçmişinin henüz olmadığını gösteriyor.",
+      "stars": 38154,
+      "verdict_use": "Dosyaları sık sık, gizliliği bozmadan ve uygulama açmadan çeviriyorsan; DOCX/PDF/HWP gibi ofis formatlarını Office kurmadan dönüştürmen gerekiyorsa; Windows veya Linux kullanıyorsan.",
+      "verdict_skip": "macOS'ta kararlı/notarize sürüm şartsa (şu an önizleme); Linux Wayland'da tam sürükle deneyimi bekliyorsan; çok yeni ve hızla değişen bir projeye kritik iş akışını emanet etmek istemiyorsan; yalnızca tek format için olgun, dar odaklı bir araç yeterliyse.",
+      "theme": "diger",
+      "file": "repos/Filee.md"
+    },
+    {
       "slug": "finder-menu",
       "name": "finder-menu",
       "title": "finder-menu — macOS Finder'a sağ tık menüsüne \"New File, Open Terminal Here\" gibi eksik aksiyonları ekleyen Swift uzantısı",
@@ -1671,6 +1759,28 @@
       "verdict_skip": "iCloud/Dropbox gibi cloud klasörleri ana çalışma alanınsa (çalışmaz); notarize edilmiş App Store uygulaması şartsa; kendi özel script'lerini menüye eklemek istiyorsan; tek geliştirici/6 günlük proje riskini alamıyorsan",
       "theme": "sistem",
       "file": "repos/finder-menu.md"
+    },
+    {
+      "slug": "freefall",
+      "name": "freefall",
+      "title": "freefall — Sesle konuşup ekranı izleyen, tuş/fareyle tıklayan açık kaynak masaüstü ajanı (OpenAI Skydive'a alternatif)",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "language": "Python",
+      "license": "MIT",
+      "summary": "Freefall, macOS'ta (Windows/Linux önizlemede) ses veya yazıyla verdiğiniz görevi ekranı görerek kendi yapan bir masaüstü ajandır: ⌃Space'i basılı tutar (\"Talk, it clicks\") ya da popover'a yazarsınız, konuşmanız bitmeden planlamaya başlar, ekran görüntüsü + erişilebilirlik metnini seçtiğiniz modele gönderir, her komut satırını güvenlik kapısından geçirip fare/klavye eylemine çevirir. Model kilidi…",
+      "use_cases": [
+        "Sesle gündelik masaüstü işleri: \"Rehberde Jev'i bul\", sekme açma, kaydırma, uygulama/klasör açma, tarayıcıda arama yapma",
+        "Uygulamalar arası tekrarlı tıklama/yazma işleri (form doldurma, liste tarama, hazır şablon yazma)",
+        "Eller-serbest kullanım: fareyi hiç oynatmadan Background modunda siz başka iş yaparken arka planda eylem",
+        "Guide modu: ajan ekranı işaretleyip çizer, hiç tıklamaz — eğitim/destek anlatımı için",
+        "Diğer kodlama ajanlarından MCP üzerinden ekran görevi başlatmak (Claude Code, Codex, Cursor; aynı güvenlik kapısından)"
+      ],
+      "health": "Son commit: 2026-12-18 · Yıldız: 37.363 · Açık issue: 2247 · Son sürüm: v0.3.0 (2026-12-17) · Açıldı: 2026-12-15, arşivli değil · Değerlendirme: aktif — 6 günde 37 bin yıldız, günlük push ve 17 Aralık'ta v0.3.0; ama aynı hızda 2.247 açık issue birikmiş durumda, olgunluk değil viral ilgi göstergesi",
+      "stars": 37363,
+      "verdict_use": "Skydive'ın Pro ücretine/tek model kilidine takılmadan, kendi modelini (bulut ya da yerel) seçerek Mac'te sesle ekran işi yaptırmak istiyorsan; önce Dry-run/Guide ile risksiz başlayıp Background modda çalıştıracaksan.",
+      "verdict_skip": "Hassas veriyi bulut modele gönderemiyorsan ve yerel model kalitesine güvenmiyorsan; Intel Mac'in varsa; imzalı/olgun ürün, düşük issue sayısı ve Windows/Linux'ta istikrar şartsa; tek seferlik basit iş için bile izin+onay yükünü istemiyorsan.",
+      "theme": "diger",
+      "file": "repos/freefall.md"
     },
     {
       "slug": "freqtrade",
@@ -1759,6 +1869,28 @@
       "verdict_skip": "Notarize edilmiş stabil sürüm, çoklu hesap izleme, 8+ sağlayıcı desteği veya otomatik güncelleme bekliyorsan; kota verisindeki önbellek tazeliğine güvenemeyeceksen bekle.",
       "theme": "sistem",
       "file": "repos/Glint.md"
+    },
+    {
+      "slug": "gods-eye-view",
+      "name": "gods-eye-view",
+      "title": "gods-eye-view — tarayıcıda fotorealistik 3B kürede gerçek kamuya açık sinyalleri (uçuş, gemi, uydu, kamera, deprem, hava durumu) tek kokpitte birleştiren açık kaynak uzamsal istihbarat simülatörü",
+      "url": "https://github.com/bilawalsidhu/gods-eye-view",
+      "language": "JavaScript",
+      "license": "MIT (kod; GitHub API NOASSERTION — veri/lisanslar ayrı, aşağıya bak)",
+      "summary": "Casus uydu simülatörü görünümünde ama verisi gerçek: Cesium/WebGL tabanlı 3B kürede uçak transponderları, gemi beacon'ları (AIS), uydu yörünge öğeleri (TLE), kamuya açık kameralar, sismograflar, hava durumu, yangınlar, roket fırlatışları ve radyo yayınlarını aynı haritada tıklayıp izleyebilirsin. Yerelde tarayıcıda çalışır, kaynak kodu incelenebilir; her katman ayrı modüldür, kendi veri kaynağını…",
+      "use_cases": [
+        "Küresel farkındalık / OSINT keşfi: uçuş, gemi, uydu, deprem, yangın, fırtına ve halka açık kameraları tek kürede gezmek, bir nesneye tıklayıp izlemek",
+        "Olay takibi: yangın çevresine kutu çizip Sentinel-2 görüntülerini anahtarsız çekmek, hava durumu animasyonunu zaman ekseninde geri/ileri oynatmak, transit/radyo katmanlarını izlemek",
+        "Sunum ve demo çekimi: Director Mode ile sinematik kamera turları, çizim/rota eklemeleri ve paylaşılabilir sahne URL'leri (kamera, katman ve izlenen hedefi serileştirir)",
+        "Ajanlarla çalışma: MCP üzerinden kodlama/araştırma ajanlarına aynı canlı resmi sorgulatmak, bulguları ortak tuvale ekletmek",
+        "Kendi katmanını ekleme: her veri kaynağı ayrı modül; SDR/RF alıcısı bağlayıp tespitlerini küre üzerinde görselleştirmek, 3B filo modellerinden (125 prosedürel model) yararlanmak"
+      ],
+      "health": "Son commit: 2026-12-20 · Yıldız: 69.875 · Açık issue: 423 · Son sürüm: v0.4.0 (2026-12-04) · Arşivde değil, 2026-06-22'de açıldı · Değerlendirme: aktif — yaşamının ilk ~6 ayında 69.875 yıldız, neredeyse günlük commit, 16 günde bir sürüm; fakat 1.0 öncesi ve 423 açık issue ile yüksek hareketli bir proje",
+      "stars": 69875,
+      "verdict_use": "Kamuya açık uçuş/gemi/uydu/kamera/deprem/hava beslemelerini tek keşfedilebilir kürede izlemek, sunum/demo turları çekmek, MCP ile ajanlara canlı resmi sorgulatmak veya her katmanı ayrı modül olarak inceleyip kendi kaynağını eklemek istiyorsan; anahtarsız yerel başlangıç ve çok aktif gelişim senin için önemliyse.",
+      "verdict_skip": "Navigasyon, acil müdahale, tıbbi/yatırım veya güvenlik-kritik kararlarda tek kaynak olarak; paketlenmiş veriyi ticari ürüne MIT lisanslı sanıp gömmek için (TeleGeography verisi ticari olmayan CC BY-NC-SA, ODbL şartları var); 1.0 öncesi bir projede stabil API/uzun vadeli besleme garantisi arıyorsan; GPU'suz/gömülü tarayıcıda kesintisiz 3B performans şartsa.",
+      "theme": "diger",
+      "file": "repos/gods-eye-view.md"
     },
     {
       "slug": "hairline",
@@ -1891,6 +2023,28 @@
       "verdict_skip": "Kararlı, değişmeyen ve topluluk yönetiminde bir altyapı şartın varsa; Windows'ta kurumsal endpoint koruması altındasın; veya ajanlarını zaten bir GUI/IDE içinden yönetiyorsan.",
       "theme": "ajan",
       "file": "repos/herdr.md"
+    },
+    {
+      "slug": "HowToLiveBetter",
+      "name": "HowToLiveBetter",
+      "title": "HowToLiveBetter — 785 tavsiyenin her birini maliyet, fayda, kanıt derecesi ve birincil kaynağıyla yazan, Çin anakarasına göre kaleme alınmış açık kaynak yaşam kılavuzu",
+      "url": "https://github.com/eternity4719/HowToLiveBetter",
+      "language": "HTML",
+      "license": "CC-BY-4.0",
+      "summary": "Çince \"高性价比人生指南\" (Yüksek maliyet-etkililikli yaşam kılavuzu): uzun ömür ve hastalıktan korunmadan acil duruma, para biriktirmeden hukuki kırmızı çizgilere, işsizlik ve iş kazasından evlenip çocuk yapmaya, yurt dışına çıkmadan meslek öğrenmeye kadar 35 bölümde 785 madde. Her madde aynı kalıpla yazılır: maliyet (para/zaman/çaba), düz dille özet, araştırmanın ham rakamı, kanıt derecesi (A/B/C) ve…",
+      "use_cases": [
+        "Çince okuyabilen ve Çin'de yaşayan/çalışanlar için: işten çıkarma tazminatı, sağlık sigortası, ev kiralama, evlilik ve çocuk gibi konularda adım adım kontrol — kitaptaki maddelerin çoğu Çin'deki kuruma, belgeye ve süreye bağlıdır",
+        "Belirli bir karar öncesi hızlı kontrol: \"bu takviyeyi almalı mıyım\", \"arkadaşa kefil imzası atmalı mıyım\", \"CPR biliyor muyum\" gibi sorularda önce ilgili bölümü açıp rakamı ve kaynağı görmek",
+        "Aile hazırlık listeleri: acil durum ve ilk yardım (bölüm 13, 35), ev ilaçları (bölüm 34), yeni doğan öncesi/sonrası evrak, yaşlı ebeveyn ve vasiyet (bölüm 17, 25)",
+        "Kitaptaki maddeleri tarayıp yapay zekâya sordurmak: skills/life-decision-guide becerisi Claude Code, Codex ve DeepSeek Harness'ta önce kitabı tarayıp bölüm/madde numarasıyla cevap verir, bulamazsa uydurmaz",
+        "Başka ülke için benzer bir kılavuz yapmak isteyenler: tek tip madde kalıbı, kanıt derecelendirmesi ve doğrulama kayıtları bir şablon olarak kopyalanabilir"
+      ],
+      "health": "Son commit: 2026-12-21 · Yıldız: 79.800 · Fork: 7.075 · Açık issue: 15 · Son sürüm: epub-latest (yayımlanma 2026-09-18, otomatik güncellenen EPUB/PDF/HTML/Anki paketi) · Oluşturulma: 2026-09-07 · Arşivlenmemiş · Değerlendirme: aktif — 7 Eylül 2026'da açıldı, ~3,5 ayda 79.800 yıldız ve bugün (21 Aralık 2026) taze commit; ancak yıldızların büyük kısmı GitHub dışından (WeChat/Weibo/Xiaohongshu/Bilibili üzerinden PDF yayılımı) geldi ve bakım tek yazara + Claude Code'a dayanıyor",
+      "stars": 79800,
+      "verdict_use": "Çince okuyabiliyorsan ve özellikle Çin'de yaşıyor/çalışıyorsan; bir sağlık, para veya hukuk sorusunda önce kanıtı ve maliyeti görmek istiyorsan; aynı kalıbı başka ülke için yerelleştirmek ya da yapay zekâ becerisine kaynak kitabı yapmak istiyorsan.",
+      "verdict_skip": "Türkiye mevzuatına doğrudan uygulanacak bir rehber arıyorsan; doktora/avukata gitmeden ilaç, takviye veya dava kararı almak istiyorsan; eski bir PDF kopyasını güncel sanıyorsan ya da \"tüm listeyi eksiksiz yapacağım\" diyerek kendini görev baskısına sokuyorsan.",
+      "theme": "diger",
+      "file": "repos/HowToLiveBetter.md"
     },
     {
       "slug": "humanizer",
@@ -2114,18 +2268,18 @@
       "url": "https://github.com/NandhaKishorM/laya",
       "language": "Python (TS/Go/Rust/Java/C#/C++ SDK'ları da var)",
       "license": "Apache-2.0",
-      "summary": "Laya bir dil modeli gibi metin yazmıyor; verdiğin metni (talep, e-posta, ilan, JSON) ve tanımladığın tipli soruları okuyup etiket + olasılık döndürüyor. Üç soru tipi var: choice (seçeneklerden biri), score (sıralı ölçek) ve noul (evet/hayır olasılığı). ModernBERT/mmBERT tabanlı küçük bir encoder'a karar başlığı eklenmiş; İngilizce ve çok dilli kontrol noktası arasında alfabe tespitiyle…",
+      "summary": "Laya bir dil modeli gibi metin yazmıyor; verdiğin metni (talep, e-posta, ilan, JSON) ve tanımladığın tipli soruları okuyup etiket + olasılık döndürüyor. Üç soru tipi var: choice (seçeneklerden biri), score (sıralı ölçek) ve noul (evet/hayır olasılığı). Classic encoder'lar (ModernBERT/mmBERT + alfabe tespitiyle yönlendiren router) yanında v0.6.0 ile varsayılan laya.Agent() yine İngilizce encoder'a…",
       "use_cases": [
         "Destek talebi triyajı: departman seçimi + aciliyet puanı + \"iptal eder mi?\" sorusu tek çağrıda",
-        "LLM'den önce kapı: spam/phishing/jailbreak kontrolü, gereksiz pahalı çağrıları eleme",
+        "LLM'den önce kapı: spam/phishing/jailbreak kontrolü, gereksiz pahalı çağrıları eleme (tek başına güvenlik kapısı olarak değil, bkz. Dezavantajlar)",
         "Çok dilli form/başvuru yönlendirme (51 dilde ölçülmüş, 48/51 dil rastgeleliğin 3 katı üstünde; \"100+ dil\" iddiası var)",
-        "İnsan incelemesine düşecek kayıtları ayıklama: abstain, prediction_set, route=review",
+        "İnsan incelemesine düşecek kayıtları ayıklama: abstain, prediction_set, route=review ile ham güvene bakmadan yönlendirme",
         "Yüksek hacimli toplu etiketleme/ön etiketleme; sonra kendi verinle fine-tune"
       ],
-      "health": "Canlı (2026-12-03): Yıldız: 36.151 · Fork: 3.233 · Açık issue/PR: 119 · Son push: 2026-12-02 · Son sürüm: v0.5.12 (2026-12-02) · Son commit: 9 Kasım 2026 (bugün) · Yıldız: 35.265 · Açık issue: 50 (+51 açık PR) · Son sürüm: v0.4.30 (8 Kasım 2026)",
-      "stars": 36151,
-      "verdict_use": "Etiketli verin ve en az bir T4 sınıfı GPU'n varsa; yüksek hacimli, dar ve yapılandırılmış kararları (triyaj, yönlendirme, puanlama, spam/phishing) kendi altyapında, token ücreti ödemeden ve olasılık + belirsizlik çıktısıyla almak istiyorsan. Fine-tune ve kalibrasyon için birkaç mühendislik günü ayırabiliyorsan.",
-      "verdict_skip": "Sıfır kurulumla genel amaçlı sınıflandırıcı arıyorsan; 20+ seçenekli geniş etiket uzayı, güvenlik kapısı olarak tek başına kullanım, CPU-only düşük gecikme, çok adımlı akıl yürütme veya metin üretimi gerekiyorsa; sürüm sabitlemeden sürekli değişen bir bağımlılık istemiyorsan.",
+      "health": "Canlı (2026-12-21): Yıldız: 36.454 · Fork: 3.260 · Açık issue: 125 · Son commit: 19 Aralık 2026 · Son sürüm: v0.6.0 (9 Aralık 2026) · Son push: 19 Aralık 2026 · Önceki kayıt (2026-12-03): Yıldız: 36.151 · Son sürüm: v0.5.12 (2 Aralık 2026)",
+      "stars": 36454,
+      "verdict_use": "Etiketli verin ve en az bir T4 sınıfı GPU'n varsa; yüksek hacimli, dar ve yapılandırılmış kararları (triyaj, yönlendirme, puanlama, spam/phishing) kendi altyapında, token ücreti ödemeden ve olasılık + \"emin değilim\" çıktısıyla almak istiyorsan. Fine-tune ve kalibrasyon için birkaç mühendislik günü ayırabiliyorsan.",
+      "verdict_skip": "Sıfır kurulumla genel amaçlı sınıflandırıcı arıyorsan; 20+ seçenekli geniş etiket uzayı, tek başına güvenlik kapısı, CPU-only düşük gecikme, çok adımlı akıl yürütme veya metin üretimi gerekiyorsa; sürüm sabitlemeden sürekli değişen bir bağımlılık istemiyorsan.",
       "theme": "veri",
       "file": "repos/laya.md"
     },
@@ -2612,6 +2766,28 @@
       "verdict_skip": "Mermaid.js ile piksel düzeyinde aynı çıktı gerekiyorsa; Mermaid eklentilerine/directive'larına bağımlıysan; uzun vadeli API garantisi ve çok bakımcı istiyorsan; görsel regresyon testi kuramayacaksan; erişilebilirlik/etkileşim davranışının Mermaid ile aynı olması şartsa.",
       "theme": "ofis",
       "file": "repos/pele.md"
+    },
+    {
+      "slug": "photocraft",
+      "name": "photocraft",
+      "title": "photocraft — Photoshop'un düzenini ve PSD dosyalarını koruyan, sıfırdan saf Rust ile yazılmış açık kaynak fotoğraf düzenleyici",
+      "url": "https://github.com/storytold/photocraft",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "summary": "PhotoCraft, Adobe Photoshop'un \"temiz oda\" (clean-room) yeniden yazımı: menüler, kısayollar, paneller ve araçlar Photoshop'takine benzer; katmanlar, maskeler, 16 canlı ayar katmanı, katman stilleri, metin, vektör şekiller, fırçalar ve gerçek .psd dosyalarını okuma/yazma sunar. Electron değil, tamamen yerel Rust uygulaması; GPU sentezi wgpu (Metal/Vulkan/DX12/WebGPU) üzerinde, çevrimdışı çalışır…",
+      "use_cases": [
+        "Photoshop düzenine alışkın kullanıcının aboneliksiz, çevrimdışı fotoğraf/grafik düzenleme denemesi (katmanlı PSD açıp düzenleyip dışa aktarma)",
+        ".psd dosyalarını açma, katman/maske/ayar katmanı yapısını koruma ve geri kaydetme (projenin kendi ölçümüne göre 309 test dosyasından 307'si yeniden kaydetmede aynı görünüyor)",
+        "Toplu görüntü işleri: CLI/MCP üzerinden eğri, bulanıklaştırma, format dönüşümü gibi işlemleri betikle çalıştırma",
+        "Gizlilik gereken işler: akıllı seçim (Select Subject, Object Selection) bulut yerine yerelde çalışıyor",
+        "Rust/WASM ile masaüstü editör mimarisi incelemek, ArtCraft ailesindeki diğer \"Craft\" uygulamalarına katkı/evrim izlemek"
+      ],
+      "health": "Son commit: 2026-12-21 · Yıldız: 85.363 · Açık issue: 6.223 · Son sürüm: v0.24.6 (2026-12-10) · Değerlendirme: aktif — 30 Eylül 2026'da açıldı; bugün push/commit var, arşivli değil. Yıldız sayısı olgunluk değil, ilgi göstergesi; proje kendini \"early alpha\" olarak etiketliyor.",
+      "stars": 85363,
+      "verdict_use": "Photoshop düzeninde ücretsiz/çevrimdışı bir editör denemek, PSD yapısını incelemek, CLI/MCP ile toplu temel düzenlemeler yapmak veya Rust/WASM editör mimarisine katkı vermek istiyorsan.",
+      "verdict_skip": "Müşteri teslimleri, karmaşık PSD değişimi, Camera Raw/eklenti/üretken yapay zekâ gerektiren profesyonel akışlar veya \"kur ve unut\" olgunluğu arıyorsan — proje kendi ifadesiyle henüz erken alfada (≈%45 hazır).",
+      "theme": "diger",
+      "file": "repos/photocraft.md"
     },
     {
       "slug": "playwright-cli",
