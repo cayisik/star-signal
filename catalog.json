@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-21 13:41",
+  "generated": "2026-12-21 13:42",
   "source": "repos/*.md",
-  "count": 165,
+  "count": 174,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -254,6 +254,28 @@
       "verdict_skip": "Apple hesap yetkilerini ajana vermek istemiyorsan, komut/plan incelemesi olmadan canlı değişiklik bekliyorsan veya yalnızca basit ASO metni üretmek istiyorsan.",
       "theme": "ajan",
       "file": "repos/app-store-connect-cli-skills.md"
+    },
+    {
+      "slug": "Argus",
+      "name": "Argus",
+      "title": "Argus — Rust ve GPUI Kit ile yazılmış, hızlı ve Windows 10/11'e özel modern bir Görev Yöneticisi ve sistem izleme uygulaması",
+      "url": "https://github.com/Ray-lea/Argus",
+      "language": "Rust",
+      "license": "AGPL-3.0",
+      "summary": "Argus, yerleşik Windows Görev Yöneticisi'ne alternatif; süreçleri, performansı, geçmişi, ağ bağlantılarını, hizmetleri ve başlangıç öğelerini tek pencerede gösteren Rust tabanlı bir Windows uygulamasıdır. Kendi ölçümlerine göre sayfa geçişi ve sıralama yerleşik Görev Yöneticisi'nden belirgin hızlıdır ve 30 günlük kaynak geçmişi tutar. İsteğe bağlı olarak Görev Yöneticisi'ni devralabilir…",
+      "use_cases": [
+        "Kasan, donan, yavaşlayan programı bulup süreç ağacını tek seferde kapatmak; öncelik ve verimlilik modunu her açılışta uygulayan kurallar tanımlamak",
+        "\"Dün 15:05'te bilgisayar neden yavaşladı?\" sorusunu geçmiş sayfasından geçmiş saatin en yoğun süreçleriyle cevaplamak (varsayılan 30 gün saklama)",
+        "Sürükle-bırak ile hangi sürecin dosyayı/kaydı kilitlediğini bulmak; port/8080 gibi bir portu dinleyen ya da bağlanan süreci bulup bağlantıyı koparmak",
+        "CPU çekirdek başına frekans/sıcaklık/güç, GPU, bellek, SMART disk sağlığı ve ağ hızını tek performans sayfasında izlemek",
+        "Hizmetleri ve başlangıç öğelerini (sistem dışı planlı görevler dahil) etkinleştirip devre dışı bırakmak veya silmek"
+      ],
+      "health": "Son commit: 2026-12-21 · Yıldız: 30.222 · Fork: 1.005 · Açık issue: 194 · Son sürüm: v0.9.1 (2026-12-17) · Arşivlenmemiş, oluşturma: 2026-10-12 · Değerlendirme: aktif — bugün commit, dört gün önce sürüm; ancak proje ~2 aylık ve 1.0 öncesi, bu yüzden hız olgunluk yerine \"hızlı hareket eden genç proje\" olarak okunmalı",
+      "stars": 30222,
+      "verdict_use": "Windows kullanıcısısın, yerleşik Görev Yöneticisi'nin 60 saniyelik grafiği ve dosya/port körlüğü canını sıkıyorsa; 30 günlük geçmiş, kilit/port bulma ve hızlı arayüz işini gerçekten kolaylaştıracaksa; taşınabilir sürümü önce denemeye razıysan.",
+      "verdict_skip": "macOS/Linux'ta çalışması şartsa; 1.0 öncesi, iki aylık projeye kritik iş makinesinde Görev Yöneticisi devralma ve çekirdek sürücüsü emanet etmek istemiyorsan; AGPL kısıtı kodunu gömmene uygunsuzsa veya antivirüsünün IFEO uyarılarıyla uğraşmak istemiyorsan.",
+      "theme": "diger",
+      "file": "repos/Argus.md"
     },
     {
       "slug": "aurelio-finance",
@@ -650,6 +672,28 @@
       "verdict_skip": "Windows/Linux desteği, sade terminal deneyimi veya BSL kapsamındaki sunucu bileşenlerini serbestçe üretimde self-host etme şartın varsa.",
       "theme": "ajan",
       "file": "repos/cmux.md"
+    },
+    {
+      "slug": "Concat",
+      "name": "Concat",
+      "title": "Concat — MCP destekli, tamamen yerel çalışan açık kaynak CapCut alternatifi video editörü",
+      "url": "https://github.com/jub0t/Concat",
+      "language": "Rust",
+      "license": "AGPL-3.0",
+      "summary": "Concat; macOS, Windows, Linux ve Android'de çalışan, filigran/üyelik/abonelik/yükleme gerektirmeyen yerel bir video editörüdür. Otomatik altyazı, ses ayırma, metinden konuşmaya ve ses klonlama, arka plan kaldırma, keyframe'ler, 100'den fazla efekt/geçiş ve 4K'a kadar dışa aktarma sunar; yapay zekâ modelleri ilk indirmeden sonra çevrimdışı çalışır, görüntü diskinizden çıkmaz. Ayrıca gömülü bir MCP…",
+      "use_cases": [
+        "TikTok, Reels ve Shorts için kısa dikey videoları filigran ve hesap derdi olmadan kesmek",
+        "YouTube videoları, eğitim kayıtları ve ekran görüntülerini çok kanallı zaman çizelgesinde düzenlemek",
+        "Konuşma videolarına otomatik altyazı ve ses temizleme (gürültü/müzikten ses ayırma) uygulamak",
+        "Podcast kliplerini kesip metinden konuşma veya ses klonuyla seslendirme eklemek",
+        "Yapay zekâ ajanlarına (Claude vb.) MCP üzerinden programatik video kurgusu yaptırmak"
+      ],
+      "health": "Son commit: 2026-12-18 · Yıldız: 28.845 · Açık issue: 406 · Son sürüm: v0.2.14 (2026-12-09) · Son push: 2026-12-21 · Arşivlenmemiş · Değerlendirme: aktif — 25 Ağustos 2026'da açıldı, ~4 ayda 28.845 yıldız; neredeyse günlük commit ve düzenli sürümler var, ancak 0.2.x beta etiketi ve 406 açık issue olgunluk riskini gösteriyor.",
+      "stars": 28845,
+      "verdict_use": "Filigran, hesap ve abonelik olmadan, tamamen yerelde çalışan modern (altyazı, ses ayırma, klonlama) bir editöre ihtiyacın varsa; özellikle kısa dikey videolar ve MCP ile ajan destekli otomasyon için.",
+      "verdict_skip": "Beta riskini kaldıramayacaksan, olgun ve geniş şablon kütüphanesi şartsa, imzalı derleme/Windows ARM zorunluysa ya da profesyonel renk derecelendirme iş akışına geçiyorsan.",
+      "theme": "diger",
+      "file": "repos/Concat.md"
     },
     {
       "slug": "content-skills",
@@ -1893,6 +1937,28 @@
       "file": "repos/gods-eye-view.md"
     },
     {
+      "slug": "grok-build",
+      "name": "grok-build",
+      "title": "grok-build — SpaceXAI'nin (eski xAI) Rust ile yazılmış, tam ekran TUI'lı terminal kodlama ajanı ve ajan çalışma zamanı",
+      "url": "https://github.com/xai-org/grok-build",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "summary": "Grok Build (grok), SpaceXAI'nin terminal tabanlı yapay zekâ kodlama ajanıdır: kod tabanını anlar, dosya düzenler, shell komutu çalıştırır, web'de arar ve uzun süren işleri yönetir. Aynı ajan üç yüzeyde çalışır — etkileşimli tam ekran/mouse destekli TUI, script/CI için headless mod ve editörlere gömülmek için ACP (Agent Client Protocol). Bu repo, grok CLI/TUI'sinin ve ajan çalışma zamanının Rust…",
+      "use_cases": [
+        "Repoda etkileşimli ajanla çalışmak: plan çıkarma, kod düzenleme, komut çalıştırma, checkpoint'lerle geri alma",
+        "Headless modda (grok -p) script ve CI pipeline'larında tek seferlik görevler çalıştırmak",
+        "ACP üzerinden uyumlu editörlerde (örn. Zed) ajanı editörün içinde kullanmak",
+        "~/.grok/config.toml ile kendi modelini (yerel/Ollama dahil herhangi bir model) tanımlayıp aynı model seçiciden kullanmak",
+        "Mevcut Claude Code / Codex oturumlarını ve ayarlarını (AGENTS.md, hooks, skill'ler, MCP sunucuları) yeniden kurulum yapmadan sürdürmek"
+      ],
+      "health": "Son commit: 29 Eylül 2026 (\"Synced from monorepo\") · Yıldız: 28.342 · Fork: 5.311 · Açık issue: 0 (issue'lar kapalı; has_issues=false) · Son sürüm: GitHub release yok · Repo oluşturulma: 14 Temmuz 2026 · Değerlendirme: bakımda — Ürün aktif ve hızla gelişiyor (Kasım 2026'da Cursor ile birleşti), ancak bu repo kapalı monorepo'nun dönemsel aynası; son senkron 29 Eylül 2026'da kaldı ve güncel birleşik CLI'ın bu kaynakla ilişkisi dokümante değil.",
+      "stars": 28342,
+      "verdict_use": "Açık kaynaklı, incelenebilir bir terminal ajanı istiyorsan; Claude Code/Codex ayarlarını ve oturumlarını taşımak istiyorsan; kendi modelinle yerel-first çalıştırmak veya $8'lık giriş planıyla denemek istiyorsan.",
+      "verdict_skip": "Hassas/üretim repolarında güvenlik geçmişi ve varsayılan kapalı sandbox seni rahatsız ediyorsa; en yüksek kod kalitesi benchmark'ları şartsa; repo'ya katkı/issue açma yolu bekliyorsan; sürüm ve kota şeffaflığı arıyorsan.",
+      "theme": "diger",
+      "file": "repos/grok-build.md"
+    },
+    {
       "slug": "hairline",
       "name": "hairline",
       "title": "hairline — İşaretçiye tepki veren 33 izometrik çizgi figürü; React ve DOM için sıfır bağımlılıklı animasyon kitaplığı",
@@ -1938,23 +2004,23 @@
     },
     {
       "slug": "harness2",
-      "name": "Harness² (harness2)",
-      "title": "Harness² (harness2) — Model ağırlıklarını sabit tutup ajan harness'ını özyinelemeli olarak optimize eden Google Research çerçevesi",
+      "name": "harness2",
+      "title": "harness2 — Model ağırlıklarını sabit tutup ajan harness'ını özyinelemeli olarak optimize eden Google Research çerçevesi",
       "url": "https://github.com/google-research/harness2",
       "language": "Python",
       "license": "Apache-2.0",
-      "summary": "Bir ajanın etrafındaki sistemi (system prompt, guardrails, memory, tool guidance, subagents, skills, scripts, plugins) \"harness\" olarak ele alıp, model ağırlıklarına dokunmadan bu harness'ı göreve göre kendi kendine iyileştiriyor. İki seviyeli özyineleme var: görev düzeyinde Propose–Probe–Compose ile aday düzenlemeler denenip davranış farklarından yeni harness birleştiriliyor; harnessing…",
+      "summary": "Bir ajanın etrafındaki sistemi (system prompt, guardrails, memory, tool guidance, subagents, skills, scripts, plugins) \"harness\" olarak ele alıp, model ağırlıklarına dokunmadan bu harness'ı göreve göre kendi kendine iyileştiren bir araştırma çerçevesi. İki seviyeli özyineleme var: görev düzeyinde Propose–Probe–Compose ile aday düzenlemeler denenip davranış farklarından yeni harness…",
       "use_cases": [
-        "Ajan harness'ını (prompt, araç rehberi, hafıza, beceri, alt-ajan) ölçülebilir biçimde iyileştirmek.",
-        "JobBench (mesleki iş), LAB (hukuk) ve WorkBuddy (ofis/web/kod) üzerinde harness denemeleri.",
-        "Yeni bir modelde (GLM-5, Gemini 3.5 Flash) mevcut harness'ın ne kadar kazandırdığını ölçmek.",
-        "OpenCode ile Codex yürütücülerini aynı görevlerde karşılaştırmak.",
-        "Araştırma: ground-truth olmadan, karşılaştırmalı kanıtla ajan sistemi optimizasyonu (DSPy/GEPA hattının genişletilmişi)."
+        "Ajan harness'ını (prompt, araç rehberi, hafıza, beceri, alt-ajan) ölçülebilir biçimde, model değiştirmeden iyileştirmek",
+        "JobBench (mesleki iş), LAB (hukuk) ve WorkBuddy (ofis/web/kod) üzerinde harness denemeleri yapmak",
+        "Yeni bir modelde (GLM-5, Gemini 3.5 Flash) mevcut harness'ın ne kadar kazandırdığını ölçmek",
+        "OpenCode ile Codex yürütücülerini aynı görevlerde karşılaştırmak",
+        "Araştırma: ground-truth olmadan, karşılaştırmalı kanıtla ajan sistemi optimizasyonu (DSPy/GEPA hattının genişletilmişi)"
       ],
-      "health": "Canlı (2026-12-03): Yıldız: 26.593 · Fork: 2.651 · Açık issue/PR: 200 · Son push: 2026-11-02 · Son sürüm: yok · Son commit: 2 Kasım 2026 · Yıldız: 22.716 · Fork: 2.262 · Açık issue: 38 (151 sayısı PR'lar dahil) · Açık PR: 113",
-      "stars": 26593,
+      "health": "Yıldız: 31.431 · Son commit: 2 Kasım 2026 · Açık issue: 57 (176 açık PR ile birlikte toplam 233) · Son sürüm: yok (release 404; paket v0.1.0) · Fork: 3.119 · 21 commit · 11 katkıcı · 6 Ekim 2026'da oluşturuldu · Değerlendirme: durgun — arşivde değil (archived: false) ancak son push 2 Kasım 2026; ~7 haftadır commit yok, sürüm ve CI yok, 176 açık PR birikmiş durumda.",
+      "stars": 31431,
       "verdict_use": "Ajan harness'ını araştırma/deney düzeyinde iyileştirmek istiyorsan; Linux + Vertex AI + benchmark bütçen varsa; JobBench/LAB/WorkBuddy'den birinde ölçüm yapacaksan; OpenCode/Codex tabanlı kendi iş akışını tune etmeyi düşünüyorsan.",
-      "verdict_skip": "Sürüm ve bakım garantisi arıyorsan (v0.1.0, 21 commit, 113 açık PR); Linux'ta değilsen; API maliyeti ve judge kotası sorun olacaksa; WorkBuddy lisansı/bölgesel kısıtlama uymuyorsa; hızlı kurulum ve kararlı bir demo bekliyorsan; resmî Google desteği arıyorsan.",
+      "verdict_skip": "Sürüm, CI ve bakım garantisi arıyorsan (v0.1.0, 21 commit, 176 açık PR, ~7 haftadır commitsiz); Linux'ta değilsen; API maliyeti ve judge kotası sorun olacaksa; WorkBuddy lisansı/bölgesel kısıtlama uymuyorsa; bağımsız doğrulanmış kazanç veya resmî Google desteği bekliyorsan.",
       "theme": "veri",
       "file": "repos/harness2.md"
     },
@@ -2106,6 +2172,28 @@
       "verdict_skip": "Tek bir reponun güncel durumunu arıyorsan.",
       "theme": "video",
       "file": "repos/hyperframes-vs-motionmaxxing.md"
+    },
+    {
+      "slug": "hypit",
+      "name": "hypit",
+      "title": "hypit — viral videoları AI kodlama ajanlarıyla klonlayıp kelimeye çıpalı, yeniden çalıştırılabilir video iş akışlarına çeviren SVML video sistemi",
+      "url": "https://github.com/hypit-ai/hypit",
+      "language": "TypeScript",
+      "license": "NOASSERTION (Hypit Open Source License — Apache-2.0 + ek şartlar)",
+      "summary": "Hypit, Claude Code ve Codex gibi kodlama ajanlarına video üretimi için bir dil ve sistem verir. Bir referans video bıraktığınızda ajan, görüntü/altyazı/B-roll/efektleri saniyeye değil konuşulan kelimelere çıpalayan SVML (semantic video markup language) kaynağıyla düzenlenebilir ve yeniden çalıştırılabilir bir iş akışına dönüştürür; aynı yapıdan sunucu, ürün, dil veya en-boy oranı değiştirilerek…",
+      "use_cases": [
+        "Ödemeli sosyal reklamlar: kazanan bir reklam formatını kendi ürününüzle klonlayıp aynı gün onlarca kanca/varyant üretmek",
+        "TikTok/Reel/Short viral formatları: sunucuyu, ürün adını, dili veya en-boy oranını değiştirip seriyi sürdürmek",
+        "TikTok Shop ve affiliate videoları: dönen yapıyı sabit tutup her gün yeni SKU, fiyat ve CTA ile video çıkarmak",
+        "AI UGC, konuşan kafa, podcast ve röportaj klipleri: kelime hizalı altyazı, bölünmüş ekran, konuşmacıya duyarlı B-roll ve müzik senkronu",
+        "Lokalizasyon/dublaj: aynı kurguyu başka dile taşıyıp zamanlamayı metnin kendiliğinden yeniden akmasına bırakmak"
+      ],
+      "health": "Son commit: 2026-12-09 · Yıldız: 33.294 · Açık issue: 146 · Son sürüm: v0.3.8 (2026-12-07) · Değerlendirme: aktif — 2026-07-29'da açıldı, archived: false, son push 2026-12-21; fork: 3.993. Yıldız patlaması büyük ölçüde \"viral video klonlama\" vaadi ve Trendshift görünürlüğünden geliyor; topluluk incelemeleri klon kalitesini güçlü ama yavaş ve pahalı buluyor.",
+      "stars": 33294,
+      "verdict_use": "Zaten Claude Code/Codex kullanan, kısa formatlı videoyu düzenli üreten ve aynı yapının sunucu/ürün/dil varyantlarını çıkarmak isteyen ekipler için; düzenlenebilir, yeniden çalıştırılabilir proje ve kelimeye çıpalı revizyon kazancı arıyorsanız.",
+      "verdict_skip": "Tek seferlik video, tıklamalı editör beklentisi, ritim/kare hassasiyetli kurgu, 0.x sürüm istikrarsızlığı veya koşullu lisans riski istemiyorsanız; ya da referansın başkasına ait yüz/sesini izin almadan klonlamak niyetindeyseniz.",
+      "theme": "diger",
+      "file": "repos/hypit.md"
     },
     {
       "slug": "i-have-adhd",
@@ -3032,6 +3120,28 @@
       "file": "repos/scroll-craft.md"
     },
     {
+      "slug": "sculta",
+      "name": "sculta",
+      "title": "sculta — AI ajanları için saf Rust, CLI/MCP üzerinden çalışan hafif ve headless 3D modelleme motoru",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "language": "Rust",
+      "license": "GPL-3.0",
+      "summary": "Sculta, AI ajanlarının Blender'ın ağır Python arayüzü (bpy) yerine kısa bir bildirim diliyle (Sculta-Pipe: box(4, 2, 0.4) | cut(cyl(0.5, 1))) su geçirmez 3D parçalar üretmesini sağlayan tek ikili (binary) bir modelleme motorudur. CLI, npm/WASM paketi ve 4 araçlı bir MCP sunucusu olarak çalışır; modelin sonucunu kısa metin raporuyla bildirir (hacim, delik sayısı, manifold durumu), GLB/STEP/3MF/STL…",
+      "use_cases": [
+        "Kodlama ajanlarıyla flanş, braket, kutu/muhafaza, adaptör gibi parametrik mekanik parçalar üretmek (kesin ölçüler, delik desenleri, mm birimi)",
+        "3D baskıya hazır su geçirmez katı üretimi ve .3mf/.stl/.step dışa aktarımı",
+        "20 format arasında dönüştürme: GLB, USDZ, FBX, STEP, DXF/SVG 2B↔3B ekstrüzyon ve kesit çıkarma dahil",
+        "Agent döngüsünde hızlı deneme-yanılma: katı (strict) modda hatalı boolean'u geri alma, lint ile temas/gediği denetimi",
+        "Edge/serverless ve hava boşluklu (air-gapped) ortamlarda WASM ile önizleme üretimi (Cloudflare Workers, tarayıcı, lambda)"
+      ],
+      "health": "Son commit: 2026-12-21 · Yıldız: 34.672 · Açık issue: 322 · Son sürüm: v0.4.7 (2026-12-14) · Değerlendirme: aktif — 2026-12-02'de açıldı, arşivlenmemiş; fork: 2.653; günlük push ve birkaç günde bir sürüm var, ancak proje henüz haftalar mertebesinde yaşında ve 322 açık issue yüksek",
+      "stars": 34672,
+      "verdict_use": "AI ajanı çok sayıda küçük, kesin ölçülü ve su geçirmez mekanik parça (flanş, braket, muhafaza) üretmeli ve kısa metin raporlarıyla kendi hatasını düzeltmeli; hafif sunucusuz/edge ortamda GLB-STEP-3MF çıktısı şartsa.",
+      "verdict_skip": "Tam Blender sahnesi, animasyon/rigging veya sanatsal render gerekiyorsa; hassas NURBS CAD doğruluğu şartsa; GPL-3.0 lisansı ürünle bağdaşmıyorsa; haftalık-sürüm hızına ve 322 açık issue'ya tahammül edemeyeceksen.",
+      "theme": "diger",
+      "file": "repos/sculta.md"
+    },
+    {
       "slug": "security-audit-skill",
       "name": "security-audit-skill",
       "title": "security-audit-skill — kodlama ajanları için çok aşamalı güvenlik denetimi iş akışı",
@@ -3406,6 +3516,28 @@
       "file": "repos/tstack.md"
     },
     {
+      "slug": "unslop",
+      "name": "unslop",
+      "title": "unslop — Claude Code, Codex ve Antigravity için, AI kokan (vibecoded) arayüzü ürüne özgü tasarlanmış bir ekrana çeviren ajan skill'i",
+      "url": "https://github.com/heydamir/unslop",
+      "language": "JavaScript",
+      "license": "CC-BY-4.0",
+      "summary": "unslop bir uygulama kütüphanesi değil, kodlama ajanına yüklenen talimatlar + yardımcı script'lerden oluşan bir skill'dir. Ekrandaki \"slop\" işaretlerini (mor degrade, parlama/glow, emoji ikonlar, bağıran metinler, düzensiz aralıklar) önce konumuyla denetler, üründen bir tasarım yönü (karakter, dünya, rengi taşıyacak 1-2 an, imza detay) çıkarıp onaylatır, sonra ekranı dokuz ardışık geçişle (aralık…",
+      "use_cases": [
+        "Claude Code/Codex ile üretilmiş, \"AI tarafından yapılmış\" hissi veren dashboard, uygulama ekranı veya landing page'i tasarlanmış görünüme çevirmek",
+        "Kod sahibi olmadığın canlı sitenin kopyasını snapshot.mjs ile alıp yeniden tasarlamak ve sonucu site sahibine teslim etmek",
+        "Ekipte birden çok kişinin vibecode yaptığı projede tek UI kalite tabanı (audit listesi + token değerleri) dayatmak",
+        "Onay sonrası ekranın kendi kendini düzeltmesini gösteren 10 saniyenin altında story videosu üretip paylaşmak",
+        "Hazır ekranın zaten iyi olup olmadığını denetletmek; hafif slop'ta yalnız bulunanları düzeltip (polish modu) markayı bozmak, slop yoksa dokunmamak"
+      ],
+      "health": "Son commit: 2026-12-18 · Yıldız: 32.423 · Açık issue: 5 · Fork: 2.185 · Son sürüm: yok (release yayımlanmamış) · Değerlendirme: aktif — Ekim 2026'da açılıp ~7 haftada 32 bini aşan yıldız, Aralık ortasına kadar düzenli commit; ancak 2 aylık, sürümsüz ve tek yazarlı bir proje olduğu unutulmamalı",
+      "stars": 32423,
+      "verdict_use": "Ajana yaptırdığın ekran \"bunu da AI yapmış\" hissi veriyorsa ve düz prompt yetmiyorsa; önce denetim ve yön onayı isteyip içeriği koruyarak dokuz geçişle temizlemek istiyorsan; Claude Code/Codex/Antigravity kullanıyorsan.",
+      "verdict_skip": "Çıktıyı kimse denetlemeden yayına alacaksan (uydurma rakam riski); markan ve tasarım sistemin zaten oturmuşsa \"markayı koru\" demeden çalıştıracaksan; promosyon atmosferi dönüşümün parçasıysa; sürüm disiplini ve uzun geçmiş arıyorsan.",
+      "theme": "diger",
+      "file": "repos/unslop.md"
+    },
+    {
       "slug": "vegaml",
       "name": "vegaml",
       "title": "vegaml — Donmuş bir dil modeli + küçük bir fizik motoruyla, önceden tiplenmiş kararlar üreten Python kütüphanesi",
@@ -3448,6 +3580,28 @@
       "verdict_skip": "Hafif, tek dosyalık bir çözüm arıyorsan; 0.1.x hareketliliğini ve 20 MB'lık kod tabanını bakım yükü olarak görüyorsan; canlı otonom işlem için hazır olduğunu düşünmüyorsan; çıktıdaki sayıları doğrulamadan karar vereceksen.",
       "theme": "finans",
       "file": "repos/Vibe-Trading.md"
+    },
+    {
+      "slug": "video-shotcraft",
+      "name": "video-shotcraft",
+      "title": "video-shotcraft — Claude Code ve Codex için, gerçek ekran görüntülerinden Remotion ile düzenlenebilir ürün tanıtım filmi yapan ajan becerisi",
+      "url": "https://github.com/Vincentwei1021/video-shotcraft",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "summary": "Claude Code veya Codex'e \"ürünüm için bir tanıtım filmi yap\" demek yeterli: beceri gerçek sayfalarınızı yakalar, 124 hazır çekim kartından (toplam 150 çekim) uygun hareket tariflerini seçer, senaryo tahtasını kurar, Remotion ile her kareyi kodla çizer, ritme göre kesip ses tasarımını ekler, kare kare kontrol edip bitmiş MP4'ü teslim eder. Yapay zekâ ile video üretmez; her kare kendi ekran…",
+      "use_cases": [
+        "Yazılım ürünü lansmanı için 1920×1080, 30 fps, müzikli ve ses efektli tanıtım filmi (tek MP4 + tam Remotion kaynağı)",
+        "Hazır \"Ink Press\" şablonuna kendi ekran görüntüleri, metinleri ve logosunu yerleştirerek hızlı üretim",
+        "Galeriden (vincentwei1021.github.io/video-shotcraft) ismen çekim seçerek belirli bir hareketi kendi ürününe uyarlama",
+        "Teslim sonrası Motion Workbench'te çekim/metin/altyazı/ses parçalarını düzenleyip yeniden dışa aktarma",
+        "İsteğe bağlı: JianYing (CapCut Çin sürümü) düzenlenebilir taslak çıktısı veya Upload-Post ile sosyal medyada yayınlama"
+      ],
+      "health": "Son commit: 2026-12-21 · Yıldız: 28.180 · Açık issue: 8 · Son sürüm: showcase-media (2026-09-01, sürüm etiketi değil medya etiketi) · Fork: 2.560 · Değerlendirme: aktif — 19 Temmuz 2026'da açıldı, beş ayda 28.180 yıldıza ulaştı, son commit bugün (2026-12-21); Ekim 2026'da çekim kitaplığı yenilendi, Eylül'de Motion Workbench, Ağustos'ta JianYing dışa aktarımı geldi.",
+      "stars": 28180,
+      "verdict_use": "Claude Code/Codex kullanıyorsan, gerçek ürün sayfalarından keskin ve markaya uygun bir lansman/tanıtım filmi istiyorsan; filmin düzenlenebilir kaynak koduyla birlikte gelmesi ve çekimleri isimle seçebilmek senin için değerliyse.",
+      "verdict_skip": "Şirketin 3 kişiden kalabalık ve Remotion lisans ücreti ödemek istemiyorsan; dikey Reels/TikTok filmini tek tıkla, hızlı ve ek uğraşsız çıkarmak şartsa; seslendirmeli film ya da Windows'ta sorunsuz kurulum bekliyorsan.",
+      "theme": "diger",
+      "file": "repos/video-shotcraft.md"
     },
     {
       "slug": "VideoTurko",
@@ -3516,6 +3670,28 @@
       "file": "repos/voxcpm2-turkce-ses-tasarimi.md"
     },
     {
+      "slug": "watermarks-remover",
+      "name": "watermarks-remover",
+      "title": "watermarks-remover — Sahip olduğunuz içerikten çok satıcılı AI köken izlerini (görünmez Unicode, istatistiksel metin filigranları, C2PA/EXIF meta verisi) temizlemeye amaçlayan gizlilik-odaklı ajan skill'i ve yerel Python servisi",
+      "url": "https://github.com/guillaumemeyer/watermarks-remover",
+      "language": "Python",
+      "license": "MIT",
+      "summary": "Kendi içeriğinizde AI üretimi olduğunu ele veren izleri kaldırmak için tasarlanmış bir araç: agent skill'i (Claude Code, Codex, Cursor, Grok, Cowork gibi hostlarda çalışan ince istemci) yerel bir Python servisini HTTP üzerinden sürer. Katman A görünmez Unicode, egzotik boşluklar, bidi ve tag karakterlerini deterministik script'lerle temizler; Katman B istatistiksel (token-örnekleme) metin…",
+      "use_cases": [
+        "Kodlama ajanının yazdığı dosyaları commit/publish öncesi AI izlerinden arındırmak (hook check/clean veya pre-commit kapısı, CI'da SARIF çıktısı)",
+        "Kendi metinlerinizden (taslak, dokümantasyon, web kopyası) görünmez Unicode ve istatistiksel izleri temizleme",
+        "Kendi görsel/belge dosyalarınızdan C2PA ve EXIF/XMP meta verisini sıyırarak paylaşmadan önce gizlilik temizliği (/inspect ile önce denetim)",
+        "Claude Code plugin marketplace veya install_skill.py ile kişisel/proje skill kurulumu (Codex, Cursor, Cowork dahil)",
+        "Servissiz sadece-metn sürümü: paketteki clean-user-facing-text skill'ini bulut/Cowork oturumunda kullanma"
+      ],
+      "health": "Son commit: 2026-12-17 · Yıldız: 30.967 · Fork: 3.433 · Açık issue: 46 · Son sürüm: v0.7.0 (2026-09-03) · Değerlendirme: aktif — Ağustos 2026'da açıldı, aralıksız commit alıyor ve sürümleri yayımlanıyor; ancak sürüm aralığı commit temposunun gerisinde.",
+      "stars": 30967,
+      "verdict_use": "Kendi içeriğinizden AI köken izlerini gizlilik amaçlı, yerel ve denetlenebilir biçimde temizlemek istiyorsanız; ajanın yazdığı dosyaları hook/pre-commit ile kapıya bağlayacaksanız; Claude Code/Codex/Cursor iş akışına skill olarak ekleyecekseniz.",
+      "verdict_skip": "İstatistiksel filigranlarda garanti arıyorsanız, servissiz tek-tık çözümü şartsa, köken beyanının zorunlu olduğu içeriklerde iz silmek istiyorsanız veya başkasının içeriğindeki işaretleri kaldırmayı düşünüyorsanız.",
+      "theme": "diger",
+      "file": "repos/watermarks-remover.md"
+    },
+    {
       "slug": "WeKnora",
       "name": "WeKnora",
       "title": "WeKnora — Tencent'in üç modlu açık kaynak LLM bilgi platformu: dokümanları sorgulanabilir RAG'e, otonom ajana ve kendi kendini güncelleyen Wiki'ye çevirir",
@@ -3558,6 +3734,28 @@
       "verdict_skip": "Karmaşık .docx'ler, grafik/SmartArt veya hassas sayfalama kritikse; hukuki/akademik belgede tek başına güveneceksen; ekip işbirliği ve bulut gerekiyorsa; ekran okuyucu erişilebilirliği şartsa; kararlı sürüm, destek ve SLA arıyorsan; Word'ün tam yerine geçmesini bekliyorsan.",
       "theme": "ofis",
       "file": "repos/wordcraft.md"
+    },
+    {
+      "slug": "xerj",
+      "name": "xerj",
+      "title": "xerj — Kodlama ajanlarına grep yerine pasaj döndüren tek Rust binary'lik yerel arama motoru ve MCP sunucusu",
+      "url": "https://github.com/xerj-org/xerj",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "summary": "XERJ, tek bir Rust binary'si içinde BM25 tam-metin + vektör + hibrit arama, kod/doc/log/PDF/CSV/JSONL indeksleme, ajan hafızası (/_memory) ve Elasticsearch uyumlu API sunan yerel-first (yerelde çalışan) bir arama motorudur. xerj autoindex <klasör> klasörü otomatik tarar, türünü çıkarır (kodda tree-sitter ile sembol + satır numarası), her veri setine bir indeks kurar; ajan CLI veya MCP üzerinden…",
+      "use_cases": [
+        "Reference coding: probleme yakın açık kaynak repoları klonlayıp indeksleyerek ajanın kod yazmadan önce çözümü görmesi (projenin ana kullanım senaryosu)",
+        "Kod tabanı soru-cevap / RAG:repoda mekanizmayı sor, tanım ve pasajları file:line ile al (xerj def <sembol>, xerj search \"...\")",
+        "Ajan hafızası: /_memory/{namespace} ile oturumlar arası öğrenilenleri saklama ve anlamla geri çağırma",
+        "Log / olay analizi ve güvenlik denetimi: karışık formatlı ağaçlarda sink paternleri, sırlar, tehlikeli çağrıları tek sorguda arama",
+        "Elasticsearch istemci/dashbord'larını JVM'siz, tek node'da çalıştırma (ES 8.x REST API uyumu, conformance: 1448/1458, 0 failed iddiası)"
+      ],
+      "health": "Son commit: 2026-12-14 · Yıldız: 28.018 · Fork: 1.357 · Açık issue: 48 · Son sürüm: v1.0.0-rc.107 (2026-12-13) · Son push: 2026-12-21 · Oluşturulma: 2026-06-30 · Arşivlenmemiş · Değerlendirme: aktif — 6 ayda 28 binden fazla yıldız ve 107 RC; çok hızlı ilerliyor ama 1.0 finali yok ve değişiklik hızı üretimde sürüm sabitlemeyi zorunlu kılıyor",
+      "stars": 28018,
+      "verdict_use": "Özel/niş/henüz ezbere alınmamış kodda ajan token maliyetini düşürmek, tek makinede ES uyumlu hibrit arama + ajan hafızasını tek binary'de toplamak ve RC hızına rağmen sürümü sabitleyerek pilotlamak istiyorsan.",
+      "verdict_skip": "Üretimde replikasyon/failover şartsa, kapalı kaynak Query modeline bağımlı kalmak istemiyorsan, main'den derleyip tüm özelliklerin açık olmasını bekliyorsan veya log analitiğini birinci sınıf bir motor gibi kullanmayı planlıyorsan.",
+      "theme": "diger",
+      "file": "repos/xerj.md"
     },
     {
       "slug": "youtube-dl-gui",

@@ -1,6 +1,6 @@
 # github-okuma kataloğu
 
-> Üretildi: 2026-12-21 13:41 · Kaynak: `repos/*.md` (165 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-21 13:42 · Kaynak: `repos/*.md` (174 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
@@ -113,7 +113,7 @@ _Ajan hafızası, RAG, doküman arama, ikinci beyin_
 _ML modelleri, çıkarım, veri işleme_
 
 - **DeepInfer** — DeepSeek'in kendi büyük ölçekli servisini çalıştıran çıkarım motorunun açık kaynak sürümü. Yalnızca DeepSeek-V4.1-Flash'ı destekliyor ve NVIDIA SM100… · [repo](https://github.com/deepseek-ai/DeepInfer) · Python (+ C++/CUDA) · Apache-2.0 · ⭐ 27.598
-- **Harness² (harness2)** — Bir ajanın etrafındaki sistemi (system prompt, guardrails, memory, tool guidance, subagents, skills, scripts, plugins) "harness" olarak ele alıp… · [repo](https://github.com/google-research/harness2) · Python · Apache-2.0 · ⭐ 26.593
+- **harness2** — Bir ajanın etrafındaki sistemi (system prompt, guardrails, memory, tool guidance, subagents, skills, scripts, plugins) "harness" olarak ele alıp… · [repo](https://github.com/google-research/harness2) · Python · Apache-2.0 · ⭐ 31.431
 - **laya** — Laya bir dil modeli gibi metin yazmıyor; verdiğin metni (talep, e-posta, ilan, JSON) ve tanımladığın tipli soruları okuyup etiket + olasılık… · [repo](https://github.com/NandhaKishorM/laya) · Python (TS/Go/Rust/Java/C#/C++ SDK'ları da var) · Apache-2.0 · ⭐ 36.454
 - **MemT-1.0** — MemT-1.0, geçmiş konuşmayı her sorguda yeniden bağlama eklemek yerine model içinde evrilen bir bellek durumunda tutmayı amaçlayan model mimarisi ve… · [repo](https://github.com/MemTensor/MemT-1.0) · Python · Yazılım için PolyForm Noncommercial 1.0.0 (ticari kullanım izni vermez); makale CC BY-NC-SA 4.0. Model ağırlıkları ve veri setleri bu lisanslarla otomatik kapsanmaz. · ⭐ 653
 - **Ollaya** — Ollaya, metin üretmeyen karar modellerini (sınıflandırma, skor ve seçenek seçimi yapan modelleri) bilgisayarında veya kendi sunucunda çalıştırır.… · [repo](https://github.com/ollaya-dev/ollaya) · Rust · Apache-2.0 (sunucu; indirilen modellerin lisansları ayrıca değişebilir) · ⭐ 1.498
