@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-21 13:42",
+  "generated": "2026-12-21 13:47",
   "source": "repos/*.md",
-  "count": 174,
+  "count": 184,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -234,6 +234,28 @@
       "file": "repos/andrej-karpathy-skills.md"
     },
     {
+      "slug": "anydoc",
+      "name": "anydoc",
+      "title": "anydoc — Firecrawl'ın ofis belgelerini ve PDF'leri tek bir Markdown çıktısına çeviren hızlı Rust kütüphanesi",
+      "url": "https://github.com/firecrawl/anydoc",
+      "language": "Rust",
+      "license": "MIT",
+      "summary": "Word, PowerPoint, Excel (eski .doc/.xls/.ppt dahil), OpenDocument, RTF, EPUB, CSV ve metin tabanlı PDF'leri yerelde, tek bir ortak belge modeli üzerinden GitHub-Flavored Markdown'a çevirir. Rust çekirdeği; Node.js, Python, WebAssembly (tarayıcı) paketleri ve komut satırı aracı olarak dağıtılır; ajanlara npx skills add firecrawl/anydoc ile Agent Skill olarak da kurulabilir. Firecrawl'ın kendi…",
+      "use_cases": [
+        "RAG / LLM besleme hattında karışık ofis dosyalarını (docx, pptx, xlsx, odt, rtf, epub, pdf) tek bağımlılıkla Markdown'a çevirmek",
+        "Kodlama ajanlarına (Claude Code, Codex, Cursor, OpenCode) belge okuma yeteneği kazandırmak: Agent Skill veya CLI (anydoc rapor.docx -o rapor.md)",
+        "Node.js servisinde dosya yükleme uç noktasında olay döngüsünü (event loop) bloklamadan dönüştürme (libuv thread pool)",
+        "Python'da toplu arşiv işleme: GIL serbest bırakıldığı için thread havuzuyla paralel dönüştürme",
+        "Tarayıcıda gizli belge dönüştürme: @firecrawl/anydoc-wasm ile dosyalar makineden çıkmaz"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 24.068 · Fork: 1.584 · Son commit: 2026-11-18 · Son sürüm: v0.2.5 (2026-11-18) · Açık issue: 65 (+ 93 açık PR) · Açılış: 2026-08-03 · Değerlendirme: bakımda — Ağustos–Kasım arası hızlı geliştirme, son sürüm ve commit 18 Kasım; aralıkta commit yok, 93 PR yanıt bekliyor.",
+      "stars": 24068,
+      "verdict_use": "Karışık ofis belgelerini hızlı ve tutarlı Markdown'a çevirmen gerekiyorsa; Rust/Node/Python/WASM'den en az biri iş akışındaysa; OCR gerektirmeyen yapısal belgelerde deterministik, CPU-only bir çözüm istiyorsan; ajanlara belge okuma yeteneği eklemek istiyorsan.",
+      "verdict_skip": "Taranmış/görüntü tabanlı PDF'ler veya el yazısı ana girdiyse; finansal e-tablolarda sayı biçiminin birebir korunması kritikse; düzen analizi (çok sütun, form, grafik) gerekiyorsa; şifreli dosyaları açman gerekiyorsa; aralık 2026 itibarıyla sık sürüm ve hızlı yanıt bekleyen, duraklamış bir proje riskini almak istemiyorsan.",
+      "theme": "diger",
+      "file": "repos/anydoc.md"
+    },
+    {
       "slug": "app-store-connect-cli-skills",
       "name": "app-store-connect-cli-skills",
       "title": "app-store-connect-cli-skills — App Store Connect işlerini `asc` CLI ile ajanlara yaptıran beceri paketi",
@@ -320,6 +342,28 @@
       "verdict_skip": "Anlamsal/çok dilli arama zorunluysa, tek komutla kurulup hiç dokunulmayacak bir araç arıyorsanız, macOS izinlerini/hook onaylarını yönetemeyecekseniz, kurumsal olarak SECURITY.md/CODE_OF_CONDUCT.md gibi belgeleri şart koşuyorsanız veya sık sürüm değişikliği istemiyorsanız.",
       "theme": "hafiza",
       "file": "repos/avenoxbeyin.md"
+    },
+    {
+      "slug": "awesome-dsh-plugin",
+      "name": "awesome-dsh-plugin",
+      "title": "awesome-dsh-plugin — DeepSeek Harness (dsh) için topluluk eklenti dizini ve eklenti marketi endeksi",
+      "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin",
+      "language": "JavaScript",
+      "license": "CC0-1.0",
+      "summary": "DeepSeek Harness (dsh) için topluluk tarafından geliştirilen eklentilerin küratörlü listesidir. 16.705 eklentiyi 23 kategoride (UI, bellek, araçlar, güvenlik, tema, oturum yönetimi, eklenti marketleri vb.) İngilizce ve Çince açıklamalarla sunar. Her eklenti dsh.bundle manifesti bildiren ve dsh plugin add ile kurulabilen bir paket olmalıdır; liste aynı zamanda jsDelivr üzerinden servis edilen…",
+      "use_cases": [
+        "dsh içinde eklenti aramak: dsh 0.2.1+ → Plugins → Discover → Index sources → https://cdn.jsdelivr.net/npm/dsh-plugin-catalog/index.json",
+        "dsh-market market arayüzünde (Settings içinde arama, tek tıkla kurulum/güncelleme) listelenen eklentileri görmek",
+        "Kategori bazında keşif: UI geliştirmeleri, bellek, ses, tarayıcı, Git/kod inceleme, uzaktan mobil erişim, güvenlik/izinler vb.",
+        "Kendi eklentisini listeye eklemek: data/plugins/<owner>__<repo>.yml dosyasıyla PR açmak",
+        "Site/araç geliştiricileri için veri kaynağı: README, count.json, market endeksi ve yıldız/indirme verileri"
+      ],
+      "health": "Son commit: 21 Aralık 2026 · Yıldız: 26.956 · Fork: 12.126 · Açık issue: 1.020 (23 issue + 997 PR) · Son sürüm: yok (GitHub Release yayınlanmamış) · Değerlendirme: aktif — 13 Ağustos 2026'da oluşturuldu, yaklaşık 4 ayda 26.9K yıldız; son commit bugün ve veri/README güncellemeleri günlük sürüyor.",
+      "stars": 26956,
+      "verdict_use": "DeepSeek Harness'ta eklenti arıyorsan, geniş ve güncel bir topluluk kataloğuna ihtiyacın varsa veya DSH ekosistemi için makine-okunur bir eklenti endeksi tüketiyorsan. Kurulumdan önce kaynağı incelemeyi ve riskli/yabancı eklentileri izole denemeyi kabul ediyorsan.",
+      "verdict_skip": "Listeyi güvenlik onayı sanıyorsan; üretim ortamında denetlenmemiş üçüncü taraf eklentilerini kullanıcı anahtarlarının bulunduğu makinede doğrudan çalıştıracaksan; küçük, elle seçilmiş bir listeye veya sürümlü/immutable bir dağıtıma ihtiyacın varsa.",
+      "theme": "diger",
+      "file": "repos/awesome-dsh-plugin.md"
     },
     {
       "slug": "awesome-opus5-5-videos",
@@ -892,6 +936,28 @@
       "verdict_skip": "Intel Mac'teysen; Windows'ta İngilizce dışı ağırlıklı çalışıyorsan (#186); büyük arşivi CPU-only makinede indeksleyeceksen; indeksin şifreli olması gerekiyorsa; kurumsal uyum/imzalı paket şartsa; kararlı sürüm ve düzenli bakım bekliyorsan (10 gündür commit yok, tek bakımcı).",
       "theme": "hafiza",
       "file": "repos/DigUp.md"
+    },
+    {
+      "slug": "DroidDeck",
+      "name": "DroidDeck",
+      "title": "DroidDeck — Android telefona ve elde taşınır cihaza kök gerektirmeden SteamOS benzeri oyun deneyimi getiren açık kaynak Steam/Proton çalıştırıcısı",
+      "url": "https://github.com/Droid-Deck/DroidDeck",
+      "language": "Kotlin",
+      "license": "GPL-3.0",
+      "summary": "DroidDeck, Android üzerinde kendi başlatıcısı (launcher) olarak çalışır ve içine kurduğu Linux çalışma zamanı + Proton/FEX katmanıyla gerçek Steam istemcisini ve Windows PC oyunlarını cihazın kendisinde açar. Steam'in oyun modu (Big Picture) arayüzünü, tam bir Linux masaüstünü, GOG/Epic Games/Xbox/Battle.net gibi diğer mağazaları, emülatörleri ve deneysel SteamVR/Android XR desteğini tek pakette…",
+      "use_cases": [
+        "Snapdragon/Adreno 730+ telefon veya el konsolunu (AYN Thor, Retroid vb.) Steam Deck benzeri cihaza çevirmek",
+        "Steam kütüphanesindeki Windows oyunlarını çevrimdışı, yerel kurulumla oynamak (bulut kayıtlarıyla senkron)",
+        "GOG, Epic Games, Xbox, Battle.net, Humble Bundle gibi Steam dışı mağazalardaki oyunları tek arayüzden yönetmek",
+        "Aynı cihazda oyun modundan çıkıp Kubuntu tabanlı Linux masaüstünde terminal/uygulama kullanmak",
+        "Geliştirme/merak: FEX, DXVK, VKD3D-Proton ve Proton yamaları üzerinde deney yapmak, XR/VR (Quest, akıllı gözlük) kurulumlarını test etmek"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 25.412 · Fork: 1.303 · Açık issue: 688 (ayrıca 347 açık PR; API toplamı 1.035) · Son commit: 2026-12-21 · Son sürüm: 0.8.0085 (2026-12-11) · 2026-09-24'te açıldı, yaklaşık 3 ayda 25.4K yıldız; son haftalarda neredeyse günlük commit.",
+      "stars": 25412,
+      "verdict_use": "Snapdragon 8 Gen 1+ (Adreno 730+) bir telefon/el konsolun varsa, root atmadan Steam kütüphaneni çevrimdışı oynamak istiyorsan ve kurulum ve ısınma zorluklarını göze alıyorsan; hızlı gelişen, açık kaynak bir projeye katkı/geri bildirim vermeye istekliysen.",
+      "verdict_skip": "Adreno 730 altı, Mali/Xclipse/PowerVR veya Adreno 710 cihazdaysan; tek cihazın ve birincil launcher'ın olacaksa, kararlılık ve düşük risk şartsa; Play Store dışı APK kurmak istemiyorsan veya ticari kapalı bir ürüne gömmeyi planlıyorsan (GPL-3.0).",
+      "theme": "diger",
+      "file": "repos/DroidDeck.md"
     },
     {
       "slug": "DS-Bot",
@@ -1586,6 +1652,28 @@
       "file": "repos/dsh-status-rotator.md"
     },
     {
+      "slug": "dsh-superagent-prototype",
+      "name": "dsh-superagent-prototype",
+      "title": "dsh-superagent-prototype — tek GitHub deposuna bakan, yalnızca yetkili kişi veya yazılı kural isteyince iş yapan proaktif kodlama ajanı prototipi",
+      "url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+      "language": "TypeScript",
+      "license": "MIT",
+      "summary": "DeepSeek Harness (DSH) için bir eklenti paketi (bundle) olarak yayınlanmış deneysel bir ajan: tek bir GitHub deposunu dinler, isteğe bağlı Feishu bağlanır. Yetkili bir kişi iş istediğinde ya da yazılı bir kural izin verdiğinde bir iş kaydı (Ticket) açar, işi kendi ajan oturumu ve çalışma dizininde yürütür, sonucu (ör. pull request) istemin geldiği konuşmaya yazar. İnsanın dikkatini en aza…",
+      "use_cases": [
+        "Bir depoda issue/PR/sohbet üzerinden gelen istekleri yarı otonom karşılayıp PR açan \"her zaman açık\" bakım ajanı denemek",
+        "\"Dikkat bütçesi\" yaklaşımını (observe → auto kademeli yetkilendirme, politika sürümleme) kendi ajan sistemine örnek almak",
+        "Router (kalıcı oturum, iş dağıtır) + Worker (izole oturum, tam araç seti) mimarisini incelemek ve kendi orkestrasyonuna uyarlamak",
+        "Feishu/Lark üzerinden ekip sohbetinden tetiklenen kod değişikliği akışı kurmak (isteğe bağlı lark-cli botu)",
+        "DSH profilini ayrı tutup web panelinden onay politikalarını, kaynakları ve çalışma dizinlerini yönetmek"
+      ],
+      "health": "Canlı (2026-12-21): Son commit: 31 Ekim 2026 · Yıldız: 25.652 · Fork: 3.272 · Açık issue: 0 (issue sekmesi kapalı) · Son sürüm: yok (sürüm etiketi/release yok, package.json 0.1.0 private) · Son push: 3 Kasım 2026 · Oluşturma: 31 Ekim 2026 · Değerlendirme: durgun — tek commit'lik araştırma prototipi olarak yayınlanmış, ~7 haftadır yeni commit/sürüm yok; yıldız ve fork ilgisi yüksek ama aktif bakım veya sorun takibi görünmüyor.",
+      "stars": 25652,
+      "verdict_use": "Super-agent tasarımını (router/worker, dikkat bütçesi, observe→auto yetkilendirme) öğrenmek veya kendi ajanına örnek almak istiyorsan; riski düşük bir deneme deposunda, ayrı OS hesabı ve ayrı GitHub ajan hesabıyla deney yapmaya hazırsan.",
+      "verdict_skip": "Üretimde kesintisiz çalışacak, düzenli bakım/sürüm ve sorun takibi beklenen bir ajan arıyorsan; kurulumu basit istiyorsan; worker'lara onaysız kabuk erişimi veremeyeceğin hassas bir depoda çalıştıracaksan; GitHub Enterprise veya DeepSeek Harness dışı bir model sağlayıcısı şartsa.",
+      "theme": "diger",
+      "file": "repos/dsh-superagent-prototype.md"
+    },
+    {
       "slug": "dsh-theme-plugin",
       "name": "dsh-theme-plugin",
       "title": "dsh-theme-plugin — DSH web arayüzü için 5 hazır paletli, 70+ türetilmiş token üreten tema stüdyosu",
@@ -1737,6 +1825,28 @@
       "verdict_skip": "Kurulumsuz, olgun profesyonel kurgu sistemi, belirli zaman çizelgesi araçları veya doğrulanmış kurumsal destek gerekiyorsa.",
       "theme": "video",
       "file": "repos/editonny.md"
+    },
+    {
+      "slug": "experiential",
+      "name": "experiential",
+      "title": "experiential — Ajan iş akışları için OpenAI uyumlu açık kaynak LLM gateway'i ve trafikten öğrenen model yönlendiricisi",
+      "url": "https://github.com/experientiallabs/experiential",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "summary": "Experiential, barındırılan (hosted), kendi API anahtarınla (BYOK) ve yerel modelleri tek bir OpenAI/Anthropic uyumlu API üzerinden sunan açık kaynak bir gateway ve router'dır. Kimin hangi modeli hangi iş için ne kadar harcayarak kullanabileceğini sınırlar, üretim trafiğini (OpenTelemetry izleri) toplayıp maliyet/hız/kalite için özel bir router veya kendi modelini ince ayar yapmanı sağlar. pip…",
+      "use_cases": [
+        "Claude Code, Cursor, Codex, Aider gibi kodlama ajanlarını tek gateway'e yönlendirip model/kimlik/bütçe kontrolü altına almak",
+        "BYOK ile OpenAI, Anthropic, Gemini, Azure, Bedrock, Fireworks, OpenRouter anahtarlarını tek uç noktadan geçirmek",
+        "Kullanıcı/ajan bazlı harcama limiti ve model erişim politikası uygulamak ($50 komut bütçesi gibi)",
+        "Mevcut ajan trafiğini OTLP izleri olarak toplayıp simülasyon kurmak ve router'ı exp build ile optimize etmek",
+        "Trafiğe göre kendi sahip olduğun açık kaynak modeli Tinker ile ince ayar yapmak (exp optimize model)"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 25.104 · Fork: 394 · Açık issue/PR: 239 · Son commit: 2026-12-21 · Son sürüm: exp-code-v0.1.17 (2026-12-16; en yeni etiket exp-code-desktop-v0.2.1, 2026-12-21) · Lisans: Apache-2.0 · Arşivlenmemiş · Değerlendirme: aktif — günde birden çok commit, haftalık sürüm, canlı CI ve aktif issue trafiği; ancak genç ve hızlı hareket eden bir proje.",
+      "stars": 25104,
+      "verdict_use": "Birden çok sağlayıcı ve ajanı tek OpenAI uyumlu uç noktada toplamak, kimlik/bütçe kontrolü uygulamak ve kendi trafiğinden maliyet-optimal router çıkarmayı denemek istiyorsan; Apache-2.0 self-host ve hızlı iterasyon senin için sorun değilse.",
+      "verdict_skip": "Üretim kritik yolda olgun, düşük issue yükü ve stabil API arıyorsan; yalnızca basit bir proxy yeterliyse (LiteLLM daha güvenli seçim); masaüstü uygulaması/capture için Windows veya Intel Mac desteği şartsa; şirket destekli platforma veri akışı istemiyorsan.",
+      "theme": "diger",
+      "file": "repos/experiential.md"
     },
     {
       "slug": "explainroo",
@@ -2306,6 +2416,28 @@
       "file": "repos/jev-doc-search.md"
     },
     {
+      "slug": "jev-ultrafast",
+      "name": "jev-ultrafast",
+      "title": "jev-ultrafast — Ekrana bakmadan, numaralı sayfa elemanları arasından seçim yapan hızlı web ajanı",
+      "url": "https://github.com/browser-use/jev-ultrafast",
+      "language": "Python",
+      "license": "MIT",
+      "summary": "Klasik tarayıcı ajanları ekran görüntüsünü okuyup eylem metni yazar; bu deneme ise her adımda sayfadaki görünür kontrolleri [1] button · Change ticket type gibi numaralı bir tabloya çevirir ve TypeSafe'in Jev modeline tek istekte \"hangi işlem + hangi eleman\" sorusunu sorar. Metin üretimi yalnızca TYPE_TEXT seçildiğinde küçük bir LLM'e düşer; geri kalan her şey tıklama, seçme, kaydırma, bekleme…",
+      "use_cases": [
+        "Tek adımlık, net hedefli form ve arama akışları: uçuş arama, otel filtreleme, Wikipedia makalesi açma",
+        "Hızlı web ajanı fikrini ve \"yazmak yerine seç\" (System One modeli) mimarisini incelemek, fork'lamak",
+        "Kendi tarayıcı ajanına düşük gecikmeli bir eylem katmanı prototipi kurmak (toplam ~6 dosyalık okunabilir çekirdek)",
+        "Yerel bir gözlemci arayüzüyle (port 8766) her adımda işlem/eleman olasılıklarını izleyip hata ayıklamak",
+        "TypeSafe Jev + açık kaynak küçük metin modeli kombinasyonunu kendi senaryonda denemek"
+      ],
+      "health": "Son commit: 2026-11-30 · Yıldız: 25.111 · Fork: 1.920 · Açık issue/PR: 214 · Son sürüm: yok (release/tag yok) · Oluşturma: 2026-09-16 · Son push: 2026-11-30 (GitHub API, 2026-12-21) · Değerlendirme: bakımda — GitHub'da arşivli işaretli değil ve 3 hafta önce commit var, ancak README projeyi açıkça browser-use içine taşınmış \"özgün deneme\" olarak konumluyor; standalone geliştirme fiilen durmuş.",
+      "stars": 25111,
+      "verdict_use": "Yeni ürün için Browser Use'ın yerleşik ultrafast modu; ayrıca System One / \"seç, yazma\" yaklaşımını öğrenmek, fork'lamak veya dar kapsamlı tek adımlı form arama akışlarını prototiplemek için bu depo.",
+      "verdict_skip": "Release'li, olgun ve bağımsız bakımı süren bir kütüphane arıyorsan; TypeSafe/OpenRouter gibi ücretli dış API'lersiz çalışması şartsa; çok adımlı, iframe/canvas/dosya yükleme içeren karmaşık iş akışlarını üretimde otomatikleştireceksen.",
+      "theme": "diger",
+      "file": "repos/jev-ultrafast.md"
+    },
+    {
       "slug": "Kronos",
       "name": "Kronos",
       "title": "Kronos — finansal mum (K-line) verisi için açık kaynak temel model: OHLCV'yi token'a çevirip fiyat patikası üretiyor",
@@ -2480,6 +2612,28 @@
       "verdict_skip": "Ticari kullanıma açık lisans, düşük donanım maliyeti, kaynak gösterilebilir/kanıtlı geçmiş erişimi veya olgun üretim garantisi gerekiyorsa.",
       "theme": "veri",
       "file": "repos/MemT-1.0.md"
+    },
+    {
+      "slug": "misterdownloadmanager",
+      "name": "misterdownloadmanager",
+      "title": "misterdownloadmanager — IDM benzeri arayüzle çalışan, Rust ile sıfırdan yazılmış açık kaynak indirme yöneticisi",
+      "url": "https://github.com/anefzaoui/misterdownloadmanager",
+      "language": "Rust",
+      "license": "GPL-3.0",
+      "summary": "Mister Download Manager (MDM), Internet Download Manager'ın (IDM) pencere düzenini seven kullanıcılar için sıfırdan Rust ve egui ile yazılmış ücretsiz bir indirme yöneticisidir. Dosyayı birden çok bağlantıya bölerek indirir, kesintiden sonra kaldığı yerden devam eder; tarayıcı eklentisiyle indirmeleri yakalar. Aynı uygulamada yt-dlp/ffmpeg ile video ve galeri indirme, BitTorrent/magnet, deneysel…",
+      "use_cases": [
+        "Windows, Linux veya macOS'ta IDM tarzı ücretsiz bir indirme yöneticisi aramak",
+        "Büyük dosyaları (ISO, model, arşiv) bağlantı bölerek ve kuyruklayarak indirmek",
+        "YouTube ve benzeri sitelerden kalite/altyazı seçerek video indirmek (yt-dlp + gömülü ffmpeg)",
+        "Torrent/magnet dosyalarını seçili dosyalarla ve önceliklendirerek indirmek, izlemek",
+        "Chrome/Firefox/Edge/Brave eklentisiyle tarayıcı indirmelerini otomatik yakalamak"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 26.233 · Fork: 2.148 · Açık issue: 109 · Son commit: 2026-12-20 · Son sürüm: v0.6.1 (2026-12-20) · Arşivli: hayır · Değerlendirme: aktif — açılışından ~7 hafta içinde 26B+ yıldız, neredeyse günlük commit ve sürüm; hızlı büyüme dönemi, issue yükü yüksek.",
+      "stars": 26233,
+      "verdict_use": "IDM benzeri ücretsiz, açık kaynak ve özellik dolu bir indirme yöneticisi arıyorsan; video + torrent + tarayıcı yakalamayı tek uygulamada istiyorsan; CLI/MCP/aria2 RPC ile otomasyon planlıyorsan ve erken sürüm riskini bilerek pilot kullanacaksan.",
+      "verdict_skip": "Kararlılık ve kod imzalı kurulum senin için şartsa; macOS veya Linux'ta sorunsuz ekran okuyucu/Flatpak entegrasyonu gerekiyorsa; antivirüs uyarılarının olamayacağı kurumsal ortamdaysan; kanıtlanmış, yıllardır olgun bir araç dışına çıkmak istemiyorsan.",
+      "theme": "diger",
+      "file": "repos/misterdownloadmanager.md"
     },
     {
       "slug": "monid",
@@ -2724,6 +2878,28 @@
       "file": "repos/OpenDots.md"
     },
     {
+      "slug": "openGym",
+      "name": "openGym",
+      "title": "openGym — kendi sunucunda çalışan, mobil uygulamalı açık kaynak antrenman ve vücut ağırlığı takipçisi",
+      "url": "https://github.com/DuarteSantos8/openGym",
+      "language": "JavaScript",
+      "license": "AGPL-3.0",
+      "summary": "Spor salonu antrenmanlarını planlamak, setleri kaydetmek ve ilerlemeyi (1RM, kas haritası, vücut ağırlığı) takip etmek için tasarlanmış kapsamlı bir uygulama. Tek docker compose up ile kendi sunucunda (veya yalnız telefonunda) çalışır; veriler ./data altında senin klasöründe JSON olarak durur, abonelik/hesap/telemetri yoktur. 5.600+ hareket kütüphanesi, pas anahtarı (passkey) girişi, cihazlar…",
+      "use_cases": [
+        "Kişisel antrenman günlüğü: haftalık rutin, rotasyon, superset, drop set, ısınma seti, RIR/RPE kolonu, dinlenme sayacı.",
+        "İlerleme analizi: tahmini 1RM eğrileri, yıllık aktivite ısı haritası, kas bazlı hacim ve toparlanma haritası, vücut ağırlığı hedef çizgisi.",
+        "Veri taşıma: FitNotes, Strong, Hevy (CSV veya API anahtarı), Anneal ve Apple Health içe/dışa aktarım.",
+        "Ev sunucusu / NAS / Kubernetes üzerinde aile veya arkadaşlarla çok profilli kullanım (davetiye, admin paneli, oturum kaydı).",
+        "İsteğe bağlı AI koç (kendi Anthropic/OpenAI/Gemini/Ollama anahtarınla) ve Claude Desktop için MCP sunucusu ile antrenman geçmişi sorgulama."
+      ],
+      "health": "Yıldız: 27.197 (2026-12-21 canlı API) · Çatallanma: 3736 · Son commit: 2026-12-13 · Açık issue/PR: 514 (256 issue + 258 PR) · Son sürüm: v1.4.7 (2026-12-13) · Değerlendirme: aktif",
+      "stars": 27197,
+      "verdict_use": "Verilerin kendi ev sunucunda kalsın istiyorsan, kapsamlı antrenman kaydı + ilerleme analizi arıyorsan, Docker/HTTPS kurabiliyorsan ve düzenli sürüm veren topluluk destekli bir projeysen.",
+      "verdict_skip": "Sıfır kurulumla kolay başlamak istiyorsan (play store uygulaması yeterli), ticari bir ürün inşa edip AGPL + gymvisual medya kısıtı istemiyorsan, veritabanı tabanlı yüksek ölçekli altyapı veya düşük issue yükü olan olgun bir proje arıyorsan.",
+      "theme": "diger",
+      "file": "repos/openGym.md"
+    },
+    {
       "slug": "openmuse",
       "name": "OpenMuse",
       "title": "OpenMuse — kendi tarayıcısı, terminali ve dosyalarıyla çalışan, kendi sunucunda barındırabileceğin kişisel ajan",
@@ -2834,6 +3010,28 @@
       "file": "repos/OXR.md"
     },
     {
+      "slug": "pdfcraft",
+      "name": "PdfCraft",
+      "title": "PdfCraft — saf Rust ile sıfırdan yazılmış açık kaynak PDF okuyucu ve düzenleyici",
+      "url": "https://github.com/storytold/pdfcraft",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "summary": "PdfCraft, Adobe Acrobat'ın ücretsiz ve açık kaynak alternatifi olarak konumlanan, saf Rust ile yazılmış bir masaüstü PDF okuyucu/düzenleyicidir. PDF görüntüleme, metin arama, sayfa düzenleme (birleştirme, bölme, döndürme), yorum ekleme, form doldurma, imzalama, şifreleme, redaksiyon (gizleme) ve hafif metin düzenlemeyi tek uygulamada yapar; macOS, Windows, Linux, FreeBSD ve web'de çalışır. Aynı…",
+      "use_cases": [
+        "Linux/FreeBSD gibi Acrobat'ın olmadığı ortamlarda günlük PDF okuma, not alma, form doldurma ve imzalama",
+        "Sözleşme, fatura, rapor gibi belgelerde sayfa birleştirme/bölme, yeniden sıralama ve döndürme",
+        "Hassas belgelerde kalıcı redaksiyon (metin çıkarımından da silen) ve \"sahte redaksiyon\" denetimi",
+        "Ajan iş akışları: Claude vb. AI ajanlarına pdfcraft-cli mcp ile PDF okuyup yorum ekletme, form doldurtma",
+        "Toplu işlemler: pdfcraft-cli run --script steps.json --root ./work ile JSON betiğiyle seri PDF işlemleri"
+      ],
+      "health": "Son commit: 2026-12-21 · Yıldız: 24.126 · Fork: 8.153 · Açık issue: 4.557 · Son sürüm: v0.23.2 (2026-12-02) · Değerlendirme: aktif — 30 Eylül 2026'da açıldı, 3 ayda 24K+ yıldız; bugün de commit alıyor, aylık sürümler ve gecelik build'ler yayınlanıyor.",
+      "stars": 24126,
+      "verdict_use": "Ücretsiz, yerel, açık kaynak PDF okuma/düzenleme/redaksiyon ve ajan entegrasyonu arıyorsan; riskli olmayan günlük işleri yedekli dosyalarda yapacaksan; Linux/FreeBSD'de Acrobat alternatifi istiyorsan.",
+      "verdict_skip": "Hukuki/mali belgelerde kesin doğruluk gerekiyorsa (alpha + kritik hata raporları); güçlü metin düzenleme, İngilizce dışı OCR veya kayıpsız Word dönüşümü şartsa; düşük issue yükü ve olgun kararlılık bekliyorsan; ajanlara sınırsız dosya erişimi vermek istemiyorsan.",
+      "theme": "diger",
+      "file": "repos/pdfcraft.md"
+    },
+    {
       "slug": "pele",
       "name": "Pele",
       "title": "Pele — Mermaid diyagramlarını hızlı, temalanabilir SVG'ye çeviren sıfır bağımlılıklı TypeScript kitaplığı",
@@ -2942,6 +3140,28 @@
       "verdict_skip": "Uzun ömürlü, büyüyeceği bilinen bir mimari kuruyorsan (merdiven soyutlamayı da keser); DSH'de resmî destek bekliyorsan; review'u tek başına ajan personasına devretmeyi düşünüyorsan.",
       "theme": "ajan",
       "file": "repos/ponytail.md"
+    },
+    {
+      "slug": "rattle",
+      "name": "rattle",
+      "title": "rattle — Rust benzeri sözdizimine sahip, bağımlı tipli ve uçtan uca doğrulanmış (verified) sistem programlama dili",
+      "url": "https://github.com/anthropics/rattle",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "summary": "Anthropic'in araştırma önizlemesi olarak yayınladığı Rattle, Rust'a benzeyen ama bağımlı tipler (dependent types) ekleyen bir dildir: fonksiyonlara requires/ensures sözleşmeleri yazılıyor, bu sözleşmeler AnTT adlı ispat yardımcısıyla kanıtlanıyor ve derleyicinin backend'i kanıtı taşınabilir dosyanın baytlarına, yani x86-64 Linux çalıştırılabilirine kadar indiriyor. Hedefi, LLM'lerin yazdığı kodun…",
+      "use_cases": [
+        "Biçimsel doğrulanmış programlama araştırması: sözleşme yazma, MIR üzerinde ispat yükümlülükleri, taktik/elle ispat",
+        "Rust koduna yakın sözdizimiyle bellek güvenliği kanıtlanmış düşük seviyeli sistem kodu öğrenmek",
+        "Örnek doğrulanmış uygulamaları incelemek: doğrulanmış zlib (~libdeflate hızında), doğrulanmış ışın izleyici (ray tracer), küçük bir ifade dili için doğrulanmış derleyici",
+        "AnTT ile ispat mekanizasyonu: Lean Mathlib'in 230.000+ teoremini ve Genelleştirilmiş Riemann Hipotezi kanıtını denetleyen proof checker'ı denemek",
+        "x86-64/Linux biçimsel modeli üzerinde Linux çekirdeği önyüklemesi, GCC/Python/Java/Doom çalıştırma denemeleri"
+      ],
+      "health": "Canlı (2026-12-21): Yıldız: 27.700 · Fork: 2.168 · Açık issue/PR: 522 · Son commit: 17 Aralık 2026 · Son sürüm: yayınlanmış sürüm yok (releases 404) · Oluşturma: 17 Aralık 2026 · Değerlendirme: durgun — dört günlük yeni bir araştırma önizlemesi, ancak README bakım yapılmayacağını ve katkı alınmayacağını açıkça söylüyor; son push 17 Aralık 2026'da kalmış, sürüm çıkarılmıyor.",
+      "stars": 27700,
+      "verdict_use": "Biçimsel doğrulama, bağımlı tipler veya doğrulanmış derleyici araştırması yapıyorsan; 32 GiB RAM ve saatler ayırabiliyorsan; Rattle örneklerini, AnTT'yi veya x86 modelini inceleyip öğrenmek istiyorsan; LLM çağında ispat destekli kod geliştirme yönünü erken denemek istiyorsan.",
+      "verdict_skip": "Üretim, güvenlik açısından kritik veya güvenilmeyen kod doğrulaması için (README açıkça yasaklıyor); bakımı sürecek, sürüm çıkan, katkı alan bir proje arıyorsan; x86-64 Linux dışı hedef veya hazır binary/paket yöneticisi istiyorsan; düşük kaynaklı makinede veya kısa sürede sonuç gereken işlerde.",
+      "theme": "diger",
+      "file": "repos/rattle.md"
     },
     {
       "slug": "rea",

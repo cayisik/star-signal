@@ -1,6 +1,6 @@
 # github-okuma kataloğu
 
-> Üretildi: 2026-12-21 13:42 · Kaynak: `repos/*.md` (174 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-21 13:47 · Kaynak: `repos/*.md` (184 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
