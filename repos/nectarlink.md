@@ -29,8 +29,8 @@ NectarLink, Android telefonun bildirimlerini, mesajlarını, aramalarını, pano
 - Tek geliştirici (thtbee) ve hızlı issue birikimi; macOS tarafı önizleme ve özellikleri sınırlı, iPhone desteği yok
 
 ## Repo sağlığı
-- Son commit: **2026-12-21** · Yıldız: **10.464** · Fork: **822** · Açık issue/PR: **118** · Son sürüm: **v0.1.7** (2026-12-14)
-- Değerlendirme: **aktif** — 4 Ekim 2026'da oluşturulmuş, son sürüm 7 gün önce, son commit aynı gün; yoğun geliştirme ve yüksek issue trafiği sürüyor.
+- **Canlı (2026-12-22):** Yıldız: **10.529** · Fork: **826** · Açık issue/PR: **137** · Son commit: **2026-12-22** · Son sürüm: **v0.1.7** (2026-12-14) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit ve son push 2026-12-22 (bugün), son sürüm 2026-12-14 (v0.1.7); 10.529 yıldız ve 137 açık issue/PR ile yoğun geliştirme sürüyor.
 
 ## Best practices
 - **İlk kurulum:** Resmi GitHub Releases sayfasından indirip SHA-256 özetini doğrula; Windows'ta SmartScreen için "More info → Run anyway", macOS'ta imzasız derleme uyarısını bilinçli aş. Mümkünse Microsoft Store sürümünü tercih et.

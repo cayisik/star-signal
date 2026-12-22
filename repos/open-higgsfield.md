@@ -28,8 +28,8 @@ Higgsfield AI'nin açık kaynak alternatifi olarak sunulan Next.js 16 tabanlı b
 - Vercel Blob'a bağımlı yükleme akışı; Vercel dışı ortamda ek uyarlama gerekir
 
 ## Repo sağlığı
-- **Canlı (2026-12-21):** Yıldız: **11.880** · Fork: **1.851** · Açık issue/PR: **62** · Son commit: 2026-09-17 · Son sürüm: yok (tag/release yok)
-- Değerlendirme: **durgun** — 26 Ağustos 2026'da açıldı, 3 commit ve tek katkıcı; ~3 aydır commit yok, 62 issue birikmiş.
+- **Canlı (2026-12-22):** Yıldız: **12.080** · Fork: **1.863** · Açık issue/PR: **62** · Son commit: **2026-09-17** · Son sürüm: **yok** · Son push: 2026-09-17 · Arşiv: hayır
+- Değerlendirme: **durgun** — Son commit ve son push 2026-09-17'de kalmış (96 gün önce), hiç GitHub sürümü yok; 12.080 yıldıza karşın ~3 aydır geliştirme durmuş ve 62 issue birikmiş.
 
 ## Best practices
 - **Senaryo:** Yerelde deneme yapmak istiyorsun → **Nasıl kullanılır:** Önce hosted sürümde anahtarını dene; kendi sunucunda `pnpm install && pnpm dev` çalıştırdıktan sonra `HF_API_BASE_URL` için sağlayıcının/gateway'in doğru origin'ini doğrula; issue #4'teki `POST {base}/{model}` + `GET {base}/requests/{id}/status` şemasını karşılayan bir uç yoksa üretim çalışmaz.

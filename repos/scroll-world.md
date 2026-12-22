@@ -28,10 +28,8 @@ Claude Code, Codex ve `SKILL.md` uyumlu ajanlar için hazırlanmış bir "beceri
 - Her siteye uymaz: gerçek zamanlı etkileşim, veri, form veya sık değişen içerik gereken SaaS/kurumsal siteler için pahalı bir gösteriş; en az 5–7 güçlü fiziki sahne hikâyesi gerekir
 
 ## Repo sağlığı
-- Son commit: 29 Temmuz 2026 · Yıldız: **11.958** · Açık issue: **11** · Son sürüm: yok (release 404)
-- Değerlendirme: durgun — 6 Temmuz 2026'da açıldı, ~5 aydır yeni commit yok; 11 açık issue içinde CSP/`prefers-reduced-motion` ve kare oranı uyumsuzluğu gibi gerçek hatalar yanıtsız duruyor.
-- Repo hacmi çok küçük (~49 KB skill, 13 commit): tek bakımcılı, hızlı parlayıp durmuş bir proje.
-
+- **Canlı (2026-12-22):** Yıldız: **11.966** · Fork: **1.262** · Açık issue/PR: **11** · Son commit: **2026-07-29** · Son sürüm: **yok** · Son push: 2026-07-29 · Arşiv: hayır
+- Değerlendirme: **durgun** — Son commit ve push 2026-07-29 (146 gün önce); 11.966 yıldız ve 1.262 forka rağmen ~5 aydır hiçbir geliştirme ve sürüm yok, 11 açık issue/PR yanıtsız.
 ## Best practices
 - **İlk denemeyi küçük tut:** 3 sahne + yalnız masaüstü ile başla; maliyet tahmini onay ekranını gör, akışı (uçuş, metin, CTA) doğrulamadan mobil 9:16 zinciri açma.
 - **Sanat yönetimini sabitle:** Onaylamadan önce tüm sahne duraklarını üret ve tutarlılığı (stil öneki, ışık, palet) denetle; beğenmediklerini video üretimine geçmeden yeniden dene.

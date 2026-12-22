@@ -31,8 +31,8 @@ EffectCraft, Adobe After Effects'in katman/keyframe mantığını taklit eden ü
 - **Köken ve sürdürülebilirlik soru işareti:** 13 uygulamalı ArtCraft ailesinin parçası, büyük ölçüde AI ajanlarıyla (Claude Opus 5.5) 10 günde üretildi; Hacker News'te "bir yıl sonra bakımı sürer mi belirsiz" türü eleştiriler var (topluluk görüşü, kanıt değil)
 
 ## Repo sağlığı
-- Son commit: 2026-12-20 · Yıldız: **10.023** · Açık issue: 1.677 (1.090 issue + 587 PR) · Son sürüm: **v0.27.0** (2026-12-20; günlük nightly'ler sürüyor)
-- Değerlendirme: aktif — 1 Ekim 2026'da açıldı, ~2,5 ayda 10.023 yıldız ve 4.883 fork; son push 2026-12-21, sürüm temposu haftalık.
+- **Canlı (2026-12-22):** Yıldız: **10.058** · Fork: **4.892** · Açık issue/PR: **1.621** · Son commit: **2026-12-22** · Son sürüm: **v0.27.0** (2026-12-20) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit bugün (2026-12-22), son sürüm v0.27.0 2 gün önce (2026-12-20); günlük geliştirme ve sık sürüm temposu sürüyor.
 
 ## Best practices
 - **Senaryo:** AE'yi bırakmak isteyen kişisel motion graphics → **Nasıl kullanılır:** Önce getartcraft.com/apps/effectcraft veya Releases'tan kendi platformunun kurulumunu indir (macOS Apple silicon/Intel, Windows MSI, Linux AppImage/Flatpak/deb). İşi `.ecproj` JSON olarak sakla, böylece bozulursa diff'leyip geri dönebilirsin.

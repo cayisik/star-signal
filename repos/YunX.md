@@ -31,8 +31,8 @@ YunX (云析), Android için bir paylaşım linki çözümleyici ve indirme yön
 - Proje yeni (Ağustos 2026'da açıldı) ve yüksek yıldız artışı hype kaynaklı olabilir; API olgunluğu ve uzun vadeli bakım garantisi yok
 
 ## Repo sağlığı
-- Canlı (2026-12-21): Yıldız: **11.286** · Fork: **531** · Açık issue: **107** · Son commit: 15 Aralık 2026 · Son sürüm: **v1.3.1** (31 Ekim 2026)
-- Değerlendirme: aktif — 6 Ağustos 2026'da açıldı; 223 commit, 15 sürüm, 14 katkıcı, 128 kapatılmış issue ve 5 açık PR var. Son commit güvenlik odaklı (15 Aralık); sürüm kadansı Ekim'den sonra yavaşlamış olsa da geliştirme sürüyor, issue yükü yüksek.
+- **Canlı (2026-12-22):** Yıldız: **11.325** · Fork: **532** · Açık issue/PR: **107** · Son commit: **2026-12-15** · Son sürüm: **v1.3.1** (2026-10-31) · Son push: 2026-12-15 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit ve son push 7 gün önce (2026-12-15), son sürüm 31 Ekim 2026 (v1.3.1); geliştirme sürüyor ama sürüm kadansı yavaşlamış.
 
 ## Best practices
 - **Şüpheli linkten önce pilot:** Küçük, önemsiz bir dosyayla Quark/UC/Lanzou'dan indirmeyi dene; hızı ve çözümlemeyi doğrula, sonra düzenli kullanıma geç. Baidu hesabını asla ana arşivinle test etme.

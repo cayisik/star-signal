@@ -31,10 +31,8 @@ Tek bir prompt'u (`skills/ponytail/SKILL.md`) yirmiye yakın ajana aynı şekild
 - **Sahte kopya uyarısı:** README "sadece GitHub/npm'den kur, `.exe`/`.dll` taşıyan kopya benim değil" diyor — isim benzeri paketlere karşı dikkat gerekiyor.
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **203.891** · Fork: **11.690** · Açık issue/PR: **374** · Son push: 2026-11-22 · Son sürüm: **v5.3.3** (2026-10-29)
-- Son commit: **29 Ekim 2026** (`v5.3.3` sonrası docs) · Yıldız: **192.639** · Açık issue: **43** (PR dahil 254) · Son sürüm: **v5.3.3 (29 Ekim 2026)**, 30 sürüm
-- Kuruluş: 12 Haziran 2026 · ~13 MB · 100+ katkıcı · MIT · desteklenen ~20 ajan
-- Değerlendirme: **çok aktif ve popüler** — ama v5 "sıfırdan yeniden yazım" sonrası hızlı değişim ve band tarafında biriken hata yükü var
+- **Canlı (2026-12-22):** Yıldız: **217.904** · Fork: **12.865** · Açık issue/PR: **451** · Son commit: **2026-12-14** · Son sürüm: **v5.4.0** (2026-12-12) · Son push: 2026-12-14 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit 8 gün önce (2026-12-14), son sürüm v5.4.0 (2026-12-12) ve 217.904 yıldızla 30 gün eşiği içinde düzenli bakım sürüyor.
 
 ## Best practices
 - **Senaryo:** İlk deneme → **Nasıl kullanılır:** Claude Code'da `/plugin marketplace add DietrichGebert/ponytail` + `/plugin install ponytail@ponytail`; başka bir ajanda `AGENTS.md`'yi depo köküne kopyala. Tek seferde `ultra` ile başlama, `full` ile başla.

@@ -30,9 +30,8 @@ Bu repo yeni bir içerik üretmez; `eternity4719/HowToLiveBetter` (arşivde: `re
 - Dekont: yalnızca Çince; çok sayfalı okuma arayüzü isteyenler için VitePress önerisi hâlâ açık issue (#8)
 
 ## Repo sağlığı
-- **Canlı (2026-12-21):** Yıldız: **15.633** · Fork: **1.159** · Açık issue/PR: **11** · Son push: 2026-12-21
-- Son commit: 2026-12-21 · Yıldız: 15.633 · Açık issue: 11 · Son sürüm: yok (release 404)
-- Değerlendirme: **aktif** — 2026-09-18'de açıldı, son commit bugün; ama geliştirme büyük ölçüde otomatik yeniden üretim (bot commit'i) ve PR'lar bakımcıdan cevap bekliyor.
+- **Canlı (2026-12-22):** Yıldız: **15.646** · Fork: **1.159** · Açık issue/PR: **11** · Son commit: **2026-12-22** · Son sürüm: **yok** · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit ve son push bugün (2026-12-22); 2026-09-18'de açılan repo 15.646 yıldıza ulaştı, otomatik yeniden üretim akışı çalışıyor ama release/sürüm etiketi yok.
 
 ## Best practices
 - **Senaryo:** İnternetsiz yolculukta okumak istiyorsun → **Nasıl kullanılır:** repo ana sayfasından `index.html`'i indir (raw), telefona at, tarayıcıda aç; kitap uygulaması gerekmez.

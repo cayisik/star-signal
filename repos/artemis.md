@@ -30,8 +30,8 @@ ARTEMIS, "Ayarlar'ı aç, pil seviyesini söyle" ya da "APK'yı kur, giriş yap�
 - Bakım durağanlaşmış görünüyor: Eylül sonundan beri commit yok, 77 açık issue ve ~127 açık PR birikmiş; Aralık'ta açılan hata bildirimleri yanıtsız
 
 ## Repo sağlığı
-- **Canlı (2026-12-21):** Yıldız: **19.245** · Fork: **2.197** · Açık issue/PR: **204** (77 issue + ~127 PR) · Son commit: **29 Eylül 2026** · Son push: 1 Ekim 2026 · Son sürüm: **yok** (release/tag 404)
-- Değerlendirme: **durgun** — 13 Ağustos 2026'da açıldı, ilk 7 haftada yoğun geliştirildi (19K+ yıldız), ancak son commit'in üzerinden ~3 ay geçti ve hiç sürüm yayınlanmadı.
+- **Canlı (2026-12-22):** Yıldız: **19.266** · Fork: **2.204** · Açık issue/PR: **204** · Son commit: **2026-09-29** · Son sürüm: **yok** · Son push: 2026-10-01 · Arşiv: hayır
+- Değerlendirme: **bakımda** — son commit 29 Eylül 2026 (84 gün önce) ve son push 1 Ekim 2026 (82 gün önce), hiç sürüm yok; 90 günlük durgun eşiğine 6 gün kaldı.
 
 ## Best practices
 - **İlk deneme (tek cihaz, düşük risk):** USB hata ayıklaması açık bir emülatör/telefon bağla → `./start.sh` → `uv run artemis doctor` ile ortamı doğrula → `uv run artemis run "Open Settings, find Battery and tell me current level" --profile flash` ile basit görevi dene.

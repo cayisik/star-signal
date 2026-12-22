@@ -30,9 +30,8 @@ Concat; macOS, Windows, Linux ve Android'de çalışan, filigran/üyelik/aboneli
 - Platform notu: resmi destek macOS/Windows/Linux/Android; bazı tanıtımlardaki "iPhone" iddiası README ile uyuşmuyor
 
 ## Repo sağlığı
-- Son commit: 2026-12-18 · Yıldız: **28.845** · Açık issue: 406 · Son sürüm: **v0.2.14** (2026-12-09) · Son push: 2026-12-21 · Arşivlenmemiş
-- Değerlendirme: aktif — 25 Ağustos 2026'da açıldı, ~4 ayda 28.845 yıldız; neredeyse günlük commit ve düzenli sürümler var, ancak 0.2.x beta etiketi ve 406 açık issue olgunluk riskini gösteriyor.
-
+- **Canlı (2026-12-22):** Yıldız: **29.029** · Fork: **3.536** · Açık issue/PR: **409** · Son commit: **2026-12-18** · Son sürüm: **v0.2.14** (2026-12-09) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit 2026-12-18 (4 gün önce), son push 2026-12-21, son sürüm v0.2.14 (2026-12-09); 4 ayda 29.029 yıldız.
 ## Best practices
 - **Kısa video üretimi:** Otomatik altyazıyı yerelden indirip bir kez kalibre edin → metinden konuşmayı/klonlamayı ekleyin → H.264 ile 4K dışa aktarın; filigran ve abonelik adımı olmadığı için toplu üretim hattına uygundur.
 - **Gizlilik duyarlı işler:** Ağırlıklı olarak çevrimdışı çalışın; modelleri bir kez Settings üzerinden indirip sonra ağ bağlantısını kesin, görüntüleriniz diskinizden çıkmaz.

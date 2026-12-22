@@ -35,10 +35,8 @@ HKU Data Intelligence Lab'ın (HKUDS) geliştirdiği, finans sorularını çalı
 - Backtest ≠ canlı performans; araç yatırım tavsiyesi vermiyor, karar sende.
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **39.548** · Fork: **6.430** · Açık issue/PR: **72** · Son push: 2026-12-03 · Son sürüm: **v0.1.20** (2026-12-02)
-- Son commit: **1 Kasım 2026** (`61d20c9`) · Yıldız: **37.397** · Fork: 6.048 · Açık issue: **22** · Katkıcı: **100** (üst sınır)
-- Son sürüm: **v0.1.18 (21 Ekim 2026)** · Oluşturulma: 1 Nisan 2026 · ~2.288 Python dosyası, ~20 MB
-- Değerlendirme: **çok aktif** — günlük commit, haftalık sürüm, ciddi CI; olgunluk ise erken (0.1.x)
+- **Canlı (2026-12-22):** Yıldız: **41.900** · Fork: **6.713** · Açık issue/PR: **73** · Son commit: **2026-12-22** · Son sürüm: **v0.1.21** (2026-12-18) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit ve push bugün (2026-12-22), son sürüm v0.1.21 4 gün önce (2026-12-18); yıldız 39.548 → 41.900, açık issue/PR 72 → 73.
 
 ## Best practices
 - **Senaryo:** İlk deneme → **Nasıl kullanılır:** Docker Compose ile ayağa kaldır, `pip install vibe-trading-ai` yolunu sonraya bırak; önce Web UI'da tek hisse için araştırma + backtest çalıştır, broker konnektörü **hiç** bağlama.

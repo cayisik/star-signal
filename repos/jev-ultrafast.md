@@ -31,8 +31,8 @@ Klasik tarayıcı ajanları ekran görüntüsünü okuyup eylem metni yazar; bu 
 - Bazı sahada raporlanan davranışlar: katalog gezinmesinde döngüye girme (ürünleri sıralamak yerine geziniyor) gibi görev-başarısızlığı issue'ları
 
 ## Repo sağlığı
-- Son commit: **2026-11-30** · Yıldız: **25.111** · Fork: 1.920 · Açık issue/PR: **214** · Son sürüm: **yok** (release/tag yok) · Oluşturma: 2026-09-16 · Son push: 2026-11-30 (GitHub API, 2026-12-21)
-- Değerlendirme: **bakımda** — GitHub'da arşivli işaretli değil ve 3 hafta önce commit var, ancak README projeyi açıkça `browser-use` içine taşınmış "özgün deneme" olarak konumluyor; standalone geliştirme fiilen durmuş.
+- **Canlı (2026-12-22):** Yıldız: **25.119** · Fork: **1.923** · Açık issue/PR: **214** · Son commit: **2026-11-30** · Son sürüm: **yok** · Son push: 2026-11-30 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit ve son push 22 gün önce (2026-11-30) olduğu için 30 gün eşiğinin içinde; ancak release yok ve README projeyi `browser-use` içine taşınmış deneme olarak konumluyor.
 
 ## Best practices
 - **Yeni projede:** Bu depoyu klonlamak yerine `pip install browser-use` → `Agent(task, mode='ultrafast')` (veya bulutta `model: "bu-ultrafast"`) kullan; aynı fikir daha uzun çok adımlı görevlerle birlikte geliyor.

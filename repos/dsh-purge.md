@@ -30,9 +30,8 @@ dsh-purge Community, DeepSeek Harness (DSH) masaüstü/web uygulamasına kurulan
 - **Belge ve kapsam:** Dokümantasyon ağırlıklı Çince (İngilizce README mevcut); README'nin ortasında aynı yazarın başka bir ürününün (Deepfall) tanıtımı yer alıyor. Orijinal proje 2026-10-27'de kapatıldığı için bu çatal gelecekte bakımsız kalabilir
 
 ## Repo sağlığı
-- Son commit: 2026-12-21 · Yıldız: **20.721** · Fork: 6.231 · Açık issue: 49 · Son sürüm: **v1.8.19** (2026-12-21) · Oluşturma: 2026-10-16 · Arşivli: hayır
-- Değerlendirme: aktif — aynı gün hem commit hem sürüm var; sürüm temposu çok yüksek, ancak kırılgan host yamaları ve issue yükü bakım yükünü artırıyor.
-
+- **Canlı (2026-12-22):** Yıldız: **20.916** · Fork: **6.246** · Açık issue/PR: **48** · Son commit: **2026-12-22** · Son sürüm: **v1.8.20** (2026-12-21) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit 2026-12-22 (bugün), son sürüm v1.8.20 (2026-12-21); günlük commit ve neredeyse günlük sürüm temposu sürüyor.
 ## Best practices
 - **Senaryo:** DSH'yi günlük iş için kullanıyorsun, uyarı turları sinir bozuyor → **Nasıl kullanılır:** Önce `--dry-run` ile topluluk betiğini çalıştır, DSH sürümünü `docs/compatibility.md` ile karşılaştır; kurulumdan sonra `purge-community selfcheck --json` çıktısında her katmanın `ok` olduğunu doğrula, ardından DSH'yi elle (⌘Q / sistem tepsisi) yeniden başlat.
 - **Senaryo:** DSH güncellemesi sonrası panel "yamalar uygulanmadı" diyor → **Nasıl kullanılır:** `purge-community diagnose` ile dosya/satır ve aday çapaları incele, onayladıktan sonra `reanchor` ile yerel geçersiz kılma kaydet; gerekirse panelde "还原" (geri yükle) veya "完全停用" (tamamen devre dışı) seçeneğini kullan, asla `Resources/app` üzerine elle yazma.

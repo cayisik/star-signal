@@ -30,8 +30,8 @@ goose, kod önerisinin ötesine geçen açık kaynaklı bir AI ajanı: komut kur
 - **`oi-kit` hâlâ alpha:** Kendi ajanını Rust'tan gömmek istersen sürüm eşleştirmesine ve olgunlaşmaya dikkat; Python/Kotlin bağları yalnızca temel parçaları kapsıyor.
 
 ## Repo sağlığı
-- Son commit: **2026-12-18** · Yıldız: **58.018** · Fork: **6.827** · Açık issue: **660** · Son sürüm: **v1.64.0** (2026-12-17)
-- Değerlendirme: **aktif** — son push bugün (2026-12-22), haftalık sürümler (v1.62.0 4 Ara → v1.63.0 10 Ara → v1.64.0 17 Ara), ~740 katkıçı. Durgunluk riski yok; tempo yüksek olduğu için değişiklikleri izlemek gerekli.
+- **Canlı (2026-12-22):** Yıldız: **58.019** · Fork: **6.827** · Açık issue/PR: **660** · Son commit: **2026-12-18** · Son sürüm: **v1.64.0** (2026-12-17) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son push bugün (2026-12-22), son sürüm 5 gün önce (v1.64.0, 2026-12-17); haftalık sürüm temposu sürüyor.
 
 ## Best practices
 - **Senaryo:** Günlük kod işi, model seçimi serbest → **Nasıl kullanılır:** Masaüstü uygulamasını kur, sağlayıcıyı seç (ör. Anthropic/OpenRouter veya yerel model), `.goosehints`/`AGENTS.md` ile proje kurallarını yaz; kritik komutlarda onay modunu aç. Aynı kurulumu CLI'da `goose run` ile CI'a taşı.

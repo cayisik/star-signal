@@ -30,9 +30,8 @@ Gömülü tarayıcısı olan bir Electron başlatıcı (launcher) ile ChatGPT We
 - Bakım tek geliştiriciye bağlı (394 katkı; diğer katkılar az sayıda) ve config ağır: Full harness için Developer Mode, workspace yönetici izni, tünel + API anahtarı + "Codex Native2" connector (~adım adım video anlatımlı) gerekir
 
 ## Repo sağlığı
-- Son commit: 7 Aralık 2026 · Yıldız: **16.262** · Fork: **1.250** · Açık issue: **14** (12 issue + 2 PR) · Son sürüm: **v6.2.2** (7 Aralık 2026)
-- Değerlendirme: **aktif** — 26 Temmuz 2026'da açıldı, ~4,5 ayda 16,2K yıldız; haftalık sürüm ve üç platform CI var; karşı tarafta açık issue'ların bir kısmı hesap güvenliği/kısıtlaması konusunda
-
+- **Canlı (2026-12-22):** Yıldız: **16.270** · Fork: **1.249** · Açık issue/PR: **14** · Son commit: **2026-12-07** · Son sürüm: **v6.2.2** (2026-12-07) · Son push: 2026-12-07 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit ve son sürüm aynı gün: 2026-12-07 (15 gün önce), 16.270 yıldız; son 15 gündür yeni commit yok.
 ## Best practices
 - **İlk kurulum:** Releases'ten platformuna uygun dosyayı (veya `install-launcher.sh` / `install-launcher.ps1`, manifest doğrulamalı) indir → gömülü tarayıcıda ChatGPT'ye giriş yap → browser smoke test → modelleri yükle → Codex'i bir kez yeniden başlat.
 - **Riskten kaçınan başlangıç:** Önce Browser-only; araç erişimi gerekince Full harness. Hesap güvenliği öncelikliyse Zero Risk modunu seç (sayfa otomasyonu yok, prompt'u sen yapıştırıp gönderirsin).

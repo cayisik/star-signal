@@ -33,10 +33,8 @@ Kronos, genel amaçlı zaman serisi modellerinden farklı olarak doğrudan finan
 - **Finansal tavsiye değil:** model olasılık dağılımı üretir, garanti değil; tek başına al/sat sinyali olarak kullanılmamalı.
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **48.428** · Fork: **8.021** · Açık issue/PR: **302** · Son push: 2026-04-13 · Son sürüm: yok
-- Son commit: **13 Nisan 2026** (`67b630e`) · Yıldız: **45.522** · Fork: 7.515 · Açık issue: **295** · Son sürüm: **yok**
-- Oluşturulma: 1 Temmuz 2025 · 92 dosya, ~16 MB (ağırlığı `figures`) · AAAI 2026 kabulü (10 Kasım 2025)
-- Değerlendirme: **durgun** — kod ve ağırlıklar açık ama 6 aydır güncelleme yok, 295 issue yanıtsız
+- **Canlı (2026-12-22):** Yıldız: **50.477** · Fork: **8.286** · Açık issue/PR: **319** · Son commit: **2026-04-13** · Son sürüm: **yok** · Son push: 2026-04-13 · Arşiv: hayır
+- Değerlendirme: **durgun** — Son commit ve son push 253 gün önce (2026-04-13) kalmış, release yok ve 319 açık issue/PR birikmiş; yıldız 50 bini aşsa da 8 aydır kod güncellemesi yok.
 
 ## Best practices
 - **Senaryo:** İlk deneme → **Nasıl kullanılır:** `requirements.txt` ile kur, önce `examples/prediction_example.py` çalıştır, sonra WebUI'da kendi BTC/ETH verinle bir tahmin üret. `lookback` değerini 512'nin altında tut.

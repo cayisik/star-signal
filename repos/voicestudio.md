@@ -1,6 +1,6 @@
 # VoiceStudio — kendi makinenizde çalışan, açık kaynak ElevenLabs alternatifi: klonlama, ses tasarımı, dublaj, dikte ve sesli kitap
 
-**Repo:** https://github.com/debpalash/voicestudio · **Dil:** Python (Electron/TypeScript masaüstü arayüzü) · **Lisans:** AGPL-3.0
+**Repo:** https://github.com/debpalash/VoiceStudio · **Dil:** Python (Electron/TypeScript masaüstü arayüzü) · **Lisans:** AGPL-3.0
 
 ## Ne işe yarar?
 Sesi buluta göndermeden, kendi bilgisayarında konuşma üreten bir masaüstü uygulaması. Kısa bir kayıttan ses klonluyor ("3 saniye yeter" iddiası), tarifle sıfırdan ses tasarlıyor, videoyu altyazılayıp çevirip aynı zamanlamayla yeniden seslendiriyor (dublaj), dikte ve transkripsiyon yapıyor, uzun metinleri bölümlü sesli kitaba çeviriyor. Motorlar takılıp çıkarılabiliyor: varsayılan k2-fsa/OmniVoice, ayrıca CosyVoice 3, IndexTTS 2.5, GPT-SoVITS, VoxCPM2, MOSS-TTS, KittenTTS gibi 20'den fazla TTS; WhisperX, Faster-Whisper, Parakeet, Moonshine gibi 9+ ASR motoru.
@@ -32,10 +32,8 @@ Sesi buluta göndermeden, kendi bilgisayarında konuşma üreten bir masaüstü 
 - **"646 dil" motorun iddiası:** Dil sayısı ve kalite motordan motora değişiyor; Türkçe kalitesi seçtiğin motora bağlı, sabit değil.
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **121.986** · Fork: **13.638** · Açık issue/PR: **16** · Son push: 2026-12-03 · Son sürüm: **v0.5.8** (2026-11-12)
-- Son commit: **18 Kasım 2026** · Yıldız: **113.796** · Açık issue/PR: **49** (gerçek issue'ların çoğu son 4 günün hata bildirimleri) · Son sürüm: **v0.5.8** (12 Kasım 2026; `v0.5.9-beta.6` yolda)
-- Kuruluş: 9 Nisan 2026 · 12.660 fork · 169 katkıcı · siteye göre 596 bin indirme, 103 bin Docker çekimi · Trendshift ayın #1 reposu
-- Değerlendirme: **aktif** — günlük commit, haftalık beta, hızlı issue triyajı; olgunluk ve uzun vadeli kararlılık henüz kanıtlanmadı
+- **Canlı (2026-12-22):** Yıldız: **133.540** · Fork: **14.999** · Açık issue/PR: **24** · Son commit: **2026-12-22** · Son sürüm: **v0.6.1** (2026-12-12) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit ve push bugün (2026-12-22), son sürüm v0.6.1 10 gün önce (2026-12-12), yıldız 121.986 → 133.540; taşındı: debpalash/voicestudio → debpalash/VoiceStudio (yalnızca harf büyüklüğü).
 
 ## Best practices
 - **Senaryo:** Apple Silicon Mac'te ilk kurulum → **Nasıl kullanılır:** `brew tap debpalash/tap && brew install --cask debpalash/tap/voicestudio`; açtıktan sonra Settings → Performance → Device bölümünde `mps` ve "GPU active" gördüğünü doğrula. İlk açılışta yalnız varsayılan OmniVoice modelini indir, diğer motorları ihtiyaç oldukça ekle.

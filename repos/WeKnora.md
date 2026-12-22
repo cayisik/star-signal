@@ -30,9 +30,8 @@ WeChat ekibinden çıkan, açık kaynaklı bir LLM bilgi platformu. Yüklediğin
 - **Güvenlik sizin sorumluluğunuz:** Kayıt varsayılan açık, README üretimde iç ağda çalıştırmanızı öneriyor; öğrenme eğrisi dik
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **38.738** · Fork: **5.490** · Açık issue/PR: **1.380** · Son push: 2026-12-02 · Son sürüm: **v0.9.1** (2026-11-24)
-- Son commit: **2026-10-15 (bugün)** · Yıldız: **34.1k** · Açık issue: **376** (+288 açık PR) · Son sürüm: **v0.8.3 (14 Eki 2026)**
-- Değerlendirme: **aktif** — neredeyse her gün commit, ~3 haftada bir sürüm
+- **Canlı (2026-12-22):** Yıldız: **39.813** · Fork: **5.720** · Açık issue/PR: **1.670** · Son commit: **2026-12-22** · Son sürüm: **v0.9.1** (2026-11-24) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit ve push bugün (2026-12-22), son sürüm v0.9.1 (2026-11-24); yıldız 38.738 → 39.813, açık issue/PR 1.380 → 1.670.
 
 ## Best practices
 - **Senaryo:** Verisi şirket dışına çıkmayacak iç bilgi tabanı → **Nasıl kullanılır:** Docker Compose ile self-host edin, `.env`'de `WEKNORA_VERSION`'ı sabitleyin, iç ağda çalıştırın; model için Ollama veya kurumsal API anahtarı bağlayın.

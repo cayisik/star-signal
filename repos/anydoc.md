@@ -32,8 +32,8 @@ Word, PowerPoint, Excel (eski `.doc`/`.xls`/`.ppt` dahil), OpenDocument, RTF, EP
 - **Resmî binding sınırı:** Rust, Node, Python, WASM var; Go/Java/Ruby için resmî paket yok, CLI çağrılır
 
 ## Repo sağlığı
-- **Canlı (2026-12-21):** Yıldız: **24.068** · Fork: **1.584** · Son commit: **2026-11-18** · Son sürüm: **v0.2.5 (2026-11-18)** · Açık issue: **65** (+ 93 açık PR) · Açılış: 2026-08-03
-- Değerlendirme: **bakımda** — Ağustos–Kasım arası hızlı geliştirme, son sürüm ve commit 18 Kasım; aralıkta commit yok, 93 PR yanıt bekliyor.
+- **Canlı (2026-12-22):** Yıldız: **24.072** · Fork: **1.584** · Açık issue/PR: **158** · Son commit: **2026-11-18** · Son sürüm: **v0.2.5** (2026-11-18) · Son push: 2026-11-18 · Arşiv: hayır
+- Değerlendirme: **bakımda** — son commit ve son sürüm v0.2.5 18 Kasım 2026 (34 gün önce); bir aydır yeni commit yok ve 158 açık issue/PR birikmiş durumda.
 
 ## Best practices
 - **Karışık ofis arşivini RAG'e hazırlamak:** `anydoc` CLI ya da Python'da `anydoc.to_markdown_bytes(data)` kullan; her dosyanın hatasını yakalayıp `Encrypted`, `NeedsOcr`, `Unsupported`'ı ayrı kuyruğa at, `Malformed`/`Io`'yu kaydedip devam et. Dönüşümü thread havuzunda çalıştır (GIL serbest).

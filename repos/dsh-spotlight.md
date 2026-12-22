@@ -29,10 +29,8 @@ DSH'de komutlar, oturumlar, ayarlar ve eklenti envanteri ayrı yüzeylerde duruy
 - Git'ten kurulum `prepare` ile yerelde derleme yapıyor; betikler kapalıysa 0.0.2 npm sürümüne mahkûlsun.
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **23** · Fork: **7** · Açık issue/PR: **8** · Son push: 2026-08-24 · Son sürüm: yok
-- Son commit: **24 Ağustos 2026** · Yıldız: **23** · Açık issue: **2** (6 açık PR) · Son sürüm: **yok** (npm 0.0.2)
-- Değerlendirme: **durgun** — 23 yıldız ve 7 fork'a rağmen 2,5 aydır commit yok, altı PR yanıtsız; 3 katkıcı, ana geliştirici 12 commit.
-
+- **Canlı (2026-12-22):** Yıldız: **23** · Fork: **7** · Açık issue/PR: **8** · Son commit: **2026-08-24** · Son sürüm: **yok** · Son push: 2026-08-24 · Arşiv: hayır
+- Değerlendirme: **durgun** — Son commit ve push 2026-08-24'te (120 gün önce), GitHub sürümü yok; 8 açık issue/PR birikmiş durumda.
 ## Best practices
 - **Senaryo:** Hızlı kurulum → **Nasıl kullanılır:** `dsh plugin --profile web add "@0xsline/dsh-spotlight"` ile npm sürümünü kur, `prepare` derlemesiyle uğraşma; sonra `dsh --profile web` başlat.
 - **Senaryo:** Kısayol çakışması → **Nasıl kullanılır:** Paleti aç, alt bilgideki **Shortcut** denetimine tıklayıp yeni kombinasyonu kaydet; sıfırlamak için **Reset**.

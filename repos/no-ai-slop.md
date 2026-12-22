@@ -29,8 +29,8 @@ Peter Yang'ın hazırladığı bir ajan becerisi (agent skill): Claude Code, Cod
 - Yazarın kişisel sisteminden çıkarılmış tek kişinin kulağına dayalı bir stil rehberi; ücretsiz MIT olsa da README ücretli bülten/kursa yönlendiriyor. Tespit modu AI yazarlık kanıtı değildir; denetim/güvenlik kararlarında kullanılamaz
 
 ## Repo sağlığı
-- **Canlı (2026-12-21):** Yıldız: **14.355** · Fork: **1.018** · Açık issue/PR: **32** (14 issue + 18 PR) · Son commit: 2026-09-02 · Son sürüm: **v1.0.6** (2026-08-01) · Oluşturma: 2026-07-07 · Arşivli değil
-- Değerlendirme: **durgun** — 5,5 ayda 14 bin yıldız alan küçük bir Markdown becerisi; Eylül 2026'dan beri commit yok ve issue/PR birikiyor. Kod olmadığı için sık sürüm gerekmez ama topluluk düzeltmeleri birikmiş durumda.
+- **Canlı (2026-12-22):** Yıldız: **14.364** · Fork: **1.020** · Açık issue/PR: **32** · Son commit: **2026-09-02** · Son sürüm: **v1.0.6** (2026-08-01) · Son push: 2026-09-02 · Arşiv: hayır
+- Değerlendirme: **durgun** — Son commit ve son push 2026-09-02'den (111 gün önce) beri hareket yok, son sürüm 2026-08-01 (v1.0.6); 14.364 yıldıza rağmen 32 açık issue/PR birikmiş durumda.
 
 ## Best practices
 - **Kendi metnini düzeltirken:** Önce taslağı elle yaz, sonra ajana `/no-ai-slop (taslağın)` ver; "detect" modunu sadece bulguları görmek istediğinde kullan, kararı sen ver. Ajanın ürettiği metinlerde ise edit modunu yayından önce rutin haline getir (kaynak blogun AGENTS.md'sindeki desen).

@@ -29,9 +29,8 @@ agent-skills, kodlama ajanlarına bir özelliği fikir aşamasından canlıya al
 - Yıldız ve popülerlik, üretilen kodun kalitesi ya da güvenliği için kanıt değildir
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **122.261** · Fork: **12.722** · Açık issue/PR: **102** · Son push: 2026-12-03 · Son sürüm: **0.6.19** (2026-12-03)
-- Son commit: **13 Ekim 2026** · Yıldız: **111.076** · Açık issue: **177** · Son sürüm: **0.6.13 (13 Ekim 2026)**
-- Değerlendirme: **Aktif ve çok görünür**, ancak repo 15 Şubat 2026’da açılmış ve hızlı gelişiyor. Ekip içinde sabit sürüme pinleyip kendi kod tabanınızda değerlendirmek uygun olur.
+- **Canlı (2026-12-22):** Yıldız: **126.127** · Fork: **13.117** · Açık issue/PR: **122** · Son commit: **2026-12-19** · Son sürüm: **0.6.20** (2026-12-19) · Son push: 2026-12-19 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit ve 0.6.20 sürümü 2026-12-19'da aynı gün yayımlandı (3 gün önce); 126.127 yıldızla geliştirme hızlı sürüyor.
 
 ## Best practices
 - **Yeni ürün özelliği:** `/spec` ile kapsamı ve kabul ölçütlerini netleştir; `/plan` çıktısını inceleyip onayladıktan sonra `/build` kullan.

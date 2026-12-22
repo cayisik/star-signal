@@ -28,9 +28,8 @@ Reason Network, ekip arkadaşlarının bilgisayarlarındaki coding agent oturuml
 - Proje ve sürüm çok yeni; güvenilirlik, ölçek ve bakım geçmişi henüz sınırlı
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **1.862** · Fork: **166** · Açık issue/PR: **69** · Son push: 2026-12-02 · Son sürüm: **v0.12.17** (2026-10-30)
-- Son commit: 23 Ekim 2026 · Yıldız: 1.116 · Açık issue: 4 · Son sürüm: v0.12.11 (23 Ekim 2026)
-- Değerlendirme: **Aktif, erken aşamada** — son commit ve sürüm aynı gün; sık sürüm yayımlanıyor. Yine de uzun dönemli işletim ve güvenlik geçmişi kısa. Veriler 23 Ekim 2026 tarihli GitHub API görünümünden alınmıştır.
+- **Canlı (2026-12-22):** Yıldız: **1.927** · Fork: **175** · Açık issue/PR: **59** · Son commit: **2026-12-19** · Son sürüm: **v0.12.18** (2026-12-18) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit 2026-12-19 (3 gün önce), son sürüm v0.12.18 (2026-12-18) ile sürüm hattı yeniden hareketlendi; 1.927 yıldızlı proje 2 aylık olduğu için uzun dönemli işletim geçmişi hâlâ kısa.
 
 ## Best practices
 - **Senaryo:** Küçük geliştirme ekibini bağlama → **Nasıl kullanılır:** Önce test ağı kur; hangi oturum metaverilerinin paylaşılacağını ekiple belirle ve kişisel klasörleri ağa kapat.

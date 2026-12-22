@@ -30,9 +30,8 @@ DSH'de sandbox sınırını aşan her araç çağrısı normalde insan onayına 
 - Tek pakette onay answerer + `dsh-eval` + MCP sunucusu + Web paneli var. DSH `0.2.1-rc` hattına bağlı ve rc host'larda `ignorable` marker yazılamadığı için denetim kaydı bellek içi aynaya düşüyor.
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **256** · Fork: **10** · Açık issue/PR: **4** · Son push: 2026-12-01 · Son sürüm: **v0.15.5** (2026-11-23)
-- Son commit: **4 Kasım 2026** · Yıldız: **247** · Açık issue: **1** · Son sürüm: **v0.15.0 (28 Ekim 2026)**, toplam 47
-- Değerlendirme: **aktif** — neredeyse haftalık sürüm ritmi var, son commit bir gün önce; tek açık issue son sürümün bilinen regresyonu.
+- **Canlı (2026-12-22):** Yıldız: **262** · Fork: **12** · Açık issue/PR: **7** · Son commit: **2026-12-21** · Son sürüm: **v0.16.7** (2026-12-21) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit ve son sürüm 21 Aralık 2026'da (v0.16.7, 1 gün önce), son push da aynı gün; 23 Kasım'daki v0.15.5'ten bu yana v0.16.x serisine geçilmiş ve 7 açık issue/PR takip ediliyor.
 
 ## Best practices
 - **Senaryo:** İlk kurulum → **Nasıl kullanılır:** `dsh plugin --profile web add dsh-auto-review`, sonra `dsh --profile web --dump-config | grep -A4 'id: auto-review'` ile satırı doğrula; `edit`'i `ai` yapma.

@@ -35,9 +35,8 @@ DeepSeek Harness (DSH) oturumlarını tarayıcı yerine terminalde çalıştıra
 - **Tek kişi ağırlıklı:** En büyük katkıcı 960 commit ile kurucu; hızlı sürüm temposu ve terminal uyumluluk matrisi (tmux, ConPTY, sixel, extended keys) bakım yükünü artırıyor.
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **8.631** · Fork: **403** · Açık issue/PR: **167** · Son push: 2026-12-03 · Son sürüm: **v0.20.2** (2026-11-19)
-- Son commit: **17 Kasım 2026** (`2d6c9a1`) · Yıldız: **7.846** · Açık issue: **52** (PR dahil 158) · Son sürüm: **v0.20.1** (14 Kasım 2026, 40 sürüm)
-- Değerlendirme: **çok aktif** — 74 katkıcı, günlük commit, 2–3 günde bir sürüm; risk topluluk değil sürüm hattı: DSH rc temposuna yetişme ve issue/PR birikimi.
+- **Canlı (2026-12-22):** Yıldız: **9.290** · Fork: **439** · Açık issue/PR: **116** · Son commit: **2026-12-18** · Son sürüm: **v0.21.3** (2026-12-15) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit 2026-12-18 (4 gün önce), son sürüm 2026-12-15'te v0.21.3 ve son push 2026-12-22; 116 açık issue/PR'ye rağmen sürüm ve commit temposu düzenli.
 
 ## Best practices
 - **Senaryo:** İlk kurulum → **Nasıl kullanılır:** `npm install -g @deepseek-ai/dsh @deepseek-harness-tui/dsh-tui`; ardından `dsh-tui doctor` ile ortamı denetle, `dsh-tui` (veya `dst`) başlat. Açılmazsa `dsh-tui safe` çalıştır, gerekirse `dsh-tui safe --rescue` ile temiz kurtarma profili kur.

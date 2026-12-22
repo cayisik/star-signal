@@ -33,8 +33,8 @@ Bir ajanın etrafındaki sistemi (system prompt, guardrails, memory, tool guidan
 - **Resmî ürün değil:** Google'ın resmî desteklediği ürün değil, bakım garantisi yok; arşivde de değil ama aktifliği zayıflamış görünüyor.
 
 ## Repo sağlığı
-- Yıldız: **31.431** · Son commit: **2 Kasım 2026** · Açık issue: **57** (176 açık PR ile birlikte toplam 233) · Son sürüm: **yok** (release 404; paket v0.1.0) · Fork: **3.119** · 21 commit · 11 katkıcı · 6 Ekim 2026'da oluşturuldu
-- Değerlendirme: durgun — arşivde değil (archived: false) ancak son push 2 Kasım 2026; ~7 haftadır commit yok, sürüm ve CI yok, 176 açık PR birikmiş durumda.
+- **Canlı (2026-12-22):** Yıldız: **31.862** · Fork: **3.158** · Açık issue/PR: **236** · Son commit: **2026-11-02** · Son sürüm: **yok** · Son push: 2026-11-02 · Arşiv: hayır
+- Değerlendirme: **bakımda** — son commit ve son push 2 Kasım 2026 (50 gün önce), sürüm yok ve 236 açık issue/PR birikmiş; 30 gün eşiği aşıldığı için artık aktif sayılmaz.
 
 ## Best practices
 - **Senaryo:** Kurulumu doğrulamak → **Nasıl kullanılır:** `uv venv --python 3.12 .venv && uv pip install -e '.[render]'`, sonra `harness2-demo --output runs/demo --k 2` çalıştır; demo kimlik istemez (önceki `--k 2` hatası #185 kapatıldı).

@@ -30,8 +30,8 @@ Freefall, macOS'ta (Windows/Linux önizlemede) ses veya yazıyla verdiğiniz gö
 - Kurulum/izin karmaşası: Screen Recording, Accessibility, Microphone izinlerinin Freefall.app'in kendisine verilmesi gerekir (terminaldeki izin işe yaramaz), Screen Recording sonrası Quit & Reopen şart; ekran ajanı özünde kırılgan — piksel hedefi şaşabilir, yanlış uygulamada tıklayabilir; onaylar ayardan kapatılabilir
 
 ## Repo sağlığı
-- Son commit: 2026-12-18 · Yıldız: **37.363** · Açık issue: 2247 · Son sürüm: v0.3.0 (2026-12-17) · Açıldı: 2026-12-15, arşivli değil
-- Değerlendirme: aktif — 6 günde 37 bin yıldız, günlük push ve 17 Aralık'ta v0.3.0; ama aynı hızda 2.247 açık issue birikmiş durumda, olgunluk değil viral ilgi göstergesi
+- **Canlı (2026-12-22):** Yıldız: **38.928** · Fork: **6.547** · Açık issue/PR: **2.362** · Son commit: **2026-12-18** · Son sürüm: **v0.3.0** (2026-12-17) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit 4 gün önce (2026-12-18), son push 2026-12-21 ve son sürüm v0.3.0 (2026-12-17); hızlı tempo sürerken 2.362 açık issue/PR birikmiş durumda.
 
 ## Best practices
 - **Senaryo:** İlk deneme, güven kazanma → **Nasıl kullanılır:** Anahtarsız Demo ya da **See it work first** dry-run ile açın; sonra Dry-run modunda gerçek ekranda tek adımlık, geri alınabilir bir görev ("örnek listede X'i bul") verin, planı izleyin, tıklama görmeden Drive'a geçmeyin

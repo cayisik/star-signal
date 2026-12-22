@@ -32,10 +32,8 @@ Claude Code için yazılmış, SEO denetimi yapan bir eklenti/skill paketi. 26 a
 - Toplu değişiklik önerileri tehlikeli olabilir: yüzlerce URL'de otomatik düzenleme, indeksleme kaybına yol açabilir.
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **34.352** · Fork: **4.263** · Açık issue/PR: **57** · Son push: 2026-12-01 · Son sürüm: **v2.7.1** (2026-12-01)
-- Son commit: **22 Ekim 2026** (`6be93f4`) · Yıldız: **25.637** · Fork: 3.365 · Açık issue: **79** · Son sürüm: **v2.5.0 (22 Ekim 2026)**, toplam 30
-- Oluşturulma: 7 Şubat 2026 · 467 dosya · ~6,9 MB
-- Değerlendirme: **aktif** — sürümlü ve düzenli; tek kişilik bakım ve ticari katman dikkat notu
+- **Canlı (2026-12-22):** Yıldız: **36.520** · Fork: **4.779** · Açık issue/PR: **58** · Son commit: **2026-12-16** · Son sürüm: **v3.0.0** (2026-12-14) · Son push: 2026-12-16 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit 2026-12-16 (6 gün önce), son sürüm v3.0.0 2026-12-14'te yayımlandı; 36.520 yıldızla büyüme sürüyor.
 
 ## Best practices
 - **Senaryo:** İlk denetim → **Nasıl kullanılır:** Tek bir alt dizinde (ör. blog) başlat, çıkan bulguları Search Console ve PageSpeed Insights ile çapraz doğrula; raporu olduğu gibi müşteriye gönderme.

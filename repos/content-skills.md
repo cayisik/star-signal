@@ -31,11 +31,8 @@ Kısa video üreticileri için yazılmış, SKILL.md standardına uyan yedi bece
 - **Küçük topluluk:** 353 yıldız, 53 fork, 2 izleyici; hata bildirimi ve geri bildirim döngüsü zayıf.
 
 ## Repo sağlığı
-- **Canlı (2026-12-06):** Yıldız: **353** · Fork: **53** · Açık issue/PR: **0** · Son push: **2026-06-22** · Son sürüm: **yok** (0 release)
-- Son 3 gündeki değişim: 338 → 353 yıldız, 50 → 53 fork (2026-12-03'e göre); kodda hiç hareket yok.
-- Kuruluş: 17 Haziran 2026 · 306 KB · 84 dosya (81'i `skills/` altında) · 1 katkıcı (`niko047`) · MIT · 10 topic · `skills.sh` listesinde kayıtlı
-- Değerlendirme: **durgun** — içerik olarak zengin, ama 5,5 aydır tek commit yok; algoritma bilgisi için tazelik riski yüksek
-
+- **Canlı (2026-12-22):** Yıldız: **454** · Fork: **71** · Açık issue/PR: **0** · Son commit: **2026-06-22** · Son sürüm: **yok** · Son push: 2026-06-22 · Arşiv: hayır
+- Değerlendirme: **durgun** — Son commit ve son push 2026-06-22 (183 gün önce), hiç release yok; 6 aydır kodda hareket yok, yalnız yıldız 353 → 454 artmış.
 ## Best practices
 - **Senaryo:** Hızlı kanca üretimi → **Nasıl kullanılır:** Yalnızca `viral-hooks` becerisini kur, ajana konuyu + hedef kitleyi + platformu ver, "10 kanca, en az üç farklı arketipten" diye iste. Sonucu kendi hesabının ilk 3 saniye verisiyle karşılaştır.
 - **Senaryo:** Tutmayan video teşhisi → **Nasıl kullanılır:** `viral-short-form` + ilgili platform becerisini birlikte yükle; senaryoyu ve izlenme/tamamlanma metriklerini ver, "nerede bıraktığını saniye saniye işaretle" de. `references/anti-patterns.md` ve `references/retention-math.md` dosyalarını ayrıca aç, özetle yetinme.

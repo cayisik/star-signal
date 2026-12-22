@@ -32,10 +32,8 @@ DeepSeek Harness ile OpenPencil'i (açık kaynak, Rust ile yazılmış AI-native
 - Yerel daemon, loopback proxy ve imzalı yetki akışı güvenlik açısından iyi düşünülmüş olsa da saldırı yüzeyini büyütüyor; hata ayıklaması sıradan bir eklentiye göre zor
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **271** · Fork: **16** · Açık issue/PR: **0** · Son push: 2026-11-10 · Son sürüm: yok
-- Son commit: **28 Ekim 2026** · Yıldız: **220** · Açık issue: **1** (+1 açık PR) · Son sürüm: **v0.1.0-rc.14 (28 Ekim 2026)**
-- Değerlendirme: **Aktif, ama ön sürüm.** Son 100 commit üç hesap arasında dağılıyor; Ağustos'tan bu yana 11 release çıkmış. Son commit'in üzerinden 11 gün geçmiş — sürüm hattı ilerliyor olsa da tempo yavaşlamış görünüyor. Üretimde kullanacaksan sürümü sabitle.
-
+- **Canlı (2026-12-22):** Yıldız: **274** · Fork: **18** · Açık issue/PR: **2** · Son commit: **2026-12-18** · Son sürüm: **yok** · Son push: 2026-12-18 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit 2026-12-18 (4 gün önce), son push aynı gün; yıldız 271'den 274'e çıktı, açık issue/PR 2 ve GitHub sürümü yayınlanmamış.
 ## Best practices
 - **Basit iş:** Tek satırlık "bir landing page tasarla" isteğinde `openpencil_new` yolunu kullan; üretim kalitesi gereken işlerde iki partili `pipeline_begin → batch → finish` akışına geç.
 - **Model seçimi:** Tasarım turlarını hızlı/flash katmanda değil, reasoning açık güçlü bir modelde çalıştır; profil varsayılanını buna göre ayarla, yoksa sözleşme ihlalleri ve boşa giden partiler artar.

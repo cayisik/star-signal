@@ -29,8 +29,8 @@ Claude'a (Claude Code veya `/plugin` pazarı üzerinden) kurulan 11 hazır komut
 - Puanlama sezgisel: hook skorunun düşük olması yeniden bakma nedeni, yüksek olması izlenme garantisi değil; veri olmadan içerik üretme riski Claude'a bırakılan bir disiplin
 
 ## Repo sağlığı
-- **Canlı (2026-12-21):** Yıldız: **10.867** · Fork: **2.857** · Açık issue/PR: **175** (çoğu spam) · Son commit: 2026-09-16 · Son sürüm: yok (release 404) · Oluşturulma: 2026-09-16 · Arşivlenmiş: hayır
-- Değerlendirme: **durgun** — 10,8K yıldıza rağmen kurulumdan bir gün sonra bile güncelleme yok, tek commit, sıfır release ve sıfır merge edilmiş PR.
+- **Canlı (2026-12-22):** Yıldız: **10.946** · Fork: **2.885** · Açık issue/PR: **176** · Son commit: **2026-09-16** · Son sürüm: **yok** · Son push: 2026-09-16 · Arşiv: hayır
+- Değerlendirme: **durgun** — Son commit 2026-09-16'dan beri (97 gün) hiç güncelleme yok, sürüm yok; 10,9K yıldıza rağmen repo hareketsiz.
 
 ## Best practices
 - **İlk kurulum:** Claude Code'daysan `/plugin marketplace add Jakeschincariol/youtube-agent-skill` + `/plugin install youtube-agent` de; global kopyalama `~/.claude/skills/yt-*` ise `templates/voice.md`'i doldurup `~/.claude/youtube/voice.md` yap. On dakikalık bu adım tüm çıktıların kalitesini belirler.

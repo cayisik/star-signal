@@ -31,8 +31,8 @@ Claude Code ve Claude Desktop'ı ana bilgisayardan ayrı, hafif bir Debian 13 sa
 - Linux dağıtımında ek kurulum adımları ve Intel Mac'lerde ayrı doğrulama akışı var; hızlı hareket eden bir proje olduğundan kırıcı değişiklik riski yüksek.
 
 ## Repo sağlığı
-- Yıldız: **12.192** · Fork: **1.413** · Açık issue: **221** (9 açık PR) · Son commit: **2026-12-21** · Son sürüm: **v0.2.7** (2026-12-19) · Ön sürüm: v0.2.8-rc (2026-12-20) · Oluşturma: 2026-10-31 · Arşivde değil · MIT lisansı; gömülü Mihomo GPL-3.0
-- Değerlendirme: **aktif** — kurulduğundan 7 haftada 12 binden fazla yıldız; commit'ler ve sürümler birkaç günlük aralıklarla sürüyor, issue yükü hızlı büyüyor.
+- **Canlı (2026-12-22):** Yıldız: **12.262** · Fork: **1.424** · Açık issue/PR: **240** · Son commit: **2026-12-21** · Son sürüm: **v0.2.8** (2026-12-22) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit 2026-12-21, son sürüm v0.2.8 2026-12-22'de (bugün) yayımlandı; 7 haftada 12.262 yıldız ve 240 açık issue/PR'lik büyüme sürüyor.
 
 ## Best practices
 - **Riskli hesapla ilk deneme:** Önce hassas olmayan bir proje klasörü ve yeni bir Claude hesabıyla dene; Cage'in içindeki ağ ve izolasyon kontrol panelinde tüm kritik kontrollerin "geçti" göründüğünü doğrula. Dış ağın gerçekten proxy IP'sinden çıktığını kontrol ilkesiyle karşılaştır.

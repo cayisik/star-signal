@@ -30,8 +30,8 @@ Grok Build (`grok`), SpaceXAI'nin terminal tabanlı yapay zekâ kodlama ajanıd�
 - GitHub'da hiç release yok (404); sürüm takibi için `x.ai/build/changelog` sayfasına bakmak gerekiyor
 
 ## Repo sağlığı
-- Son commit: 29 Eylül 2026 ("Synced from monorepo") · Yıldız: **28.342** · Fork: 5.311 · Açık issue: 0 (issue'lar kapalı; `has_issues=false`) · Son sürüm: GitHub release yok · Repo oluşturulma: 14 Temmuz 2026
-- Değerlendirme: **bakımda** — Ürün aktif ve hızla gelişiyor (Kasım 2026'da Cursor ile birleşti), ancak bu repo kapalı monorepo'nun dönemsel aynası; son senkron 29 Eylül 2026'da kaldı ve güncel birleşik CLI'ın bu kaynakla ilişkisi dokümante değil.
+- **Canlı (2026-12-22):** Yıldız: **28.363** · Fork: **5.312** · Açık issue/PR: **0** · Son commit: **2026-09-29** · Son sürüm: **yok** · Son push: 2026-09-29 · Arşiv: hayır
+- Değerlendirme: **bakımda** — Son commit ve son push 84 gün önce (2026-09-29); 90 günlük durgunluk eşiğine 6 gün kala aynalama durmuş, GitHub release yok.
 
 ## Best practices
 - **Senaryo:** İlk deneme, ana reponun kopyası üstünde → **Nasıl kullanılır:** Hazır binary'yi kur (`curl -fsSL https://x.ai/cli/install.sh | bash`), tek seferlik bir iş için headless `grok -p "..."` çalıştırıp izin/checkpoint davranışını izle; üretim repona ancak güvendiğinde geç.

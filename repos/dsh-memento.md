@@ -30,10 +30,8 @@ DeepSeek Harness oturumları arasında hatırlanması gereken olguları tutan bi
 - Tek geliştirici (163 commit) ve aynı anda `0.1.2`–`0.2.2` arası çok sayıda sürüm aralığını destekleme çabası ciddi bakım yükü. Snapshot donmuş olduğu için oturum içinde eklenen hafıza o oturumda prompt'a yansımıyor.
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **147** · Fork: **4** · Açık issue/PR: **4** · Son push: 2026-12-01 · Son sürüm: **v0.5.34** (2026-11-23)
-- Son commit: **5 Kasım 2026** · Yıldız: **142** · Açık issue: **0** · Son sürüm: **v0.5.30 (5 Kasım 2026)**, toplam 36
-- Değerlendirme: **aktif** — neredeyse günlük sürüm, sıfır açık issue ve 187 test; ancak sürüm numarası hâlâ 0.x ve destek matrisi geniş.
-
+- **Canlı (2026-12-22):** Yıldız: **147** · Fork: **4** · Açık issue/PR: **3** · Son commit: **2026-12-21** · Son sürüm: **v0.6.6** (2026-12-21) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit 21 Aralık 2026 (dün) ve v0.6.6 aynı gün yayınlandı; neredeyse günlük sürüm temposu sürüyor, 3 açık issue/PR var.
 ## Best practices
 - **Senaryo:** İlk kurulum → **Nasıl kullanılır:** `dsh plugin --profile web add dsh-memento`; `dsh --profile web --dump-config | grep -A3 'id: memento'` ile satırı doğrula ve `$DSH_HOME/dsh-memento/memory.db` dosyasının `0600` olduğunu kontrol et.
 - **Senaryo:** Yazma politikası → **Nasıl kullanılır:** Başlangıçta `writePolicy: ask` bırak; güven kazandıkça `writePolicies` ile yalnızca `agent/workspace` için `auto` yap.

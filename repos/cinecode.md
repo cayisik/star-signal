@@ -32,12 +32,8 @@ Claude Code, Cursor ya da Codex gibi bir kodlama ajanına kurulan bir beceri (sk
 - **Sürüm yönetimi yok:** release/tag yok, kurulum hep `main`'in ucundan. "cinecode'u güncelle" dediğinizde ne aldığınızın garantisi yok.
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **3.338** · Fork: **549** · Açık issue/PR: **30** · Son push: 2026-11-12 · Son sürüm: yok
-- Son commit: **12 Kasım 2026** (16 gün sessiz) · Yıldız: **3.158** · Fork: 522 · Açık kayıt: **8 issue + 13 PR** · Son sürüm: **yok**
-- Açılış 3 Kasım 2026 → ilk 6 günde ~1.600, sonraki 3 haftada ~3.150 yıldız. 168 dosya, ~13,6 MB (11 MB'ı tanıtım GIF'i), 0 sürüm etiketi, 9 commit.
-- Katkı: 9 commit'in tamamı sarpstar + claude + cursoragent. Topluluk yalnızca PR gönderiyor; birleştirme trafiği yok.
-- Testler: 3 test dosyası, her push'ta Windows + Ubuntu; macOS testleri değişiklikten önce elle.
-- **Değerlendirme: aktif lansman, kırılgan bakım.** Kod olgun, belgeler olağanüstü; ama tek bakımcı + biriken PR kuyruğu, üretim bağımlılığı kurmadan önce cevaplanması gereken asıl risk.
+- **Canlı (2026-12-22):** Yıldız: **3.571** · Fork: **582** · Açık issue/PR: **22** · Son commit: **2026-12-08** · Son sürüm: **yok** · Son push: 2026-12-08 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit 14 gün önce (2026-12-08), 12 Kasım'dan sonraki ilk hareket; yıldız 3.338'den 3.571'e yükseldi, release etiketi hâlâ yok.
 
 ## Best practices
 - **İlk deneme:** boş bir klasörde Hızlı mod + 30 sn + 9:16 isteyin. "İki sahne" kapısında erken onay verin — adımların çoğu revizyonda harcanıyor, ilk turda az not en büyük tasarruf.

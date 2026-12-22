@@ -32,8 +32,8 @@ AIHOT, Çinli içerik üreticisi "数字生命卡兹克"ın işlettiği aihot.ne
 - Kendi kendine barındırma gerçek: 2 çekirdek/4 GB başlangıç, PostgreSQL yedeği, Docker/Compose, tek yönetici hesabı, çok kiracılı değil; sıfır bakım isteyen okuyucu uygulaması değil
 
 ## Repo sağlığı
-- **Canlı (2026-12-21):** Yıldız: **12.394** · Fork: **2.830** · Açık issue: **0** · Açık PR: **0** (toplam 557 PR açılmış) · Son commit: **2026-12-21** · Son sürüm: **yok (tag/release yok)** · Son push: 2026-12-21 · Oluşturulma: 2026-09-28 · Ana sayfa: aihot.news
-- Değerlendirme: **aktif** — 12 Aralık–21 Aralık arasında 100'den fazla commit (gün içi sık push); 9 issue'nun tamamı kapatılmış; ancak sürüm etiketi yayımlanmıyor ve üst sürüm senkronu garanti edilmiyor.
+- **Canlı (2026-12-22):** Yıldız: **12.422** · Fork: **2.835** · Açık issue/PR: **0** · Son commit: **2026-12-21** · Son sürüm: **yok** · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit ve push 2026-12-21 (dün); açık issue/PR yok, ancak sürüm etiketi/release yayımlanmıyor.
 
 ## Best practices
 - **Sıfır maliyetli deneme:** `git clone … && node scripts/init-env.ts --llm-key <anahtar> && docker compose up -d --build` → `localhost:3000`. İlk 1-2 dakikada içerik gelir, ilk 100+ haber ~30 dakikada işlenir. Model olarak DeepSeek/Qwen/Zhipu (OpenAI uyumlu) seç; akıl yürütme modunu kapat veya `LLM_REASONING_TOKENS` ayır.

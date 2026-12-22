@@ -25,9 +25,8 @@ DSH ajanının kendine yeterli tek bir görevi Codex, Claude Code, TraeCode, Ope
 - Windows PATH/PATHEXT ve UTF-8 sorunları için açık PR (#2) var; depo Windows'ta test edilmemiş.
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **19** · Fork: **3** · Açık issue/PR: **2** · Son push: 2026-12-03 · Son sürüm: **v0.4.1** (2026-11-17)
-- Son commit: **30 Ekim 2026** · Yıldız: **14** · Açık issue: **0** (1 açık PR) · Son sürüm: **v0.3.1 (30 Eylül 2026)**, toplam 3 release
-- Değerlendirme: **aktif ama düşük tempoda** — beş haftada üç release çıkmış, son commit altı gün önce; 2 katkıcı, bakım tek kişide.
+- **Canlı (2026-12-22):** Yıldız: **22** · Fork: **5** · Açık issue/PR: **3** · Son commit: **2026-12-16** · Son sürüm: **v0.8.0** (2026-12-15) · Son push: 2026-12-16 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit 16 Aralık (6 gün önce), son sürüm v0.8.0 15 Aralık'ta çıkmış; 17 Kasım'daki v0.4.1'den bu yana dört minor adım ilerlemiş ve düzenli tempo sürüyor.
 
 ## Best practices
 - **Senaryo:** İlk kurulum → **Nasıl kullanılır:** `python3 skills/conductor/scripts/dispatch.py doctor` çalıştır; yalnız "✅" olanları kullan, eksik CLI'nin `npm i -g` komutunu kullanıcıya sor.

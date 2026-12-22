@@ -30,9 +30,8 @@ MuTracer, Three.js sahnesini alıp tarayıcıda WebGPU (yoksa WebGL 2 yedeğiyle
 - Megakernel (tek geçişte tüm sıçramalar) mimarisi GPU'da ışın ıraksaması yaratabilir; zaman içinde-sürekli (temporal) yeniden kullanım yok
 
 ## Repo sağlığı
-- Son commit: 15 Aralık 2026 · Yıldız: 217 · Açık issue: 4 · Son sürüm: v0.4.0 (18 Kasım 2026)
-- Fork: 33 · Oluşturulma: 8 Ekim 2026 · Katkıcı: esasen tek kişi
-- Değerlendirme: **Çok aktif ama çok yeni ve tek geliştiricili** — iki ayda 0.1.5'ten 0.4.0'a çıktı, sık commit/release var; süreklilik riski tek kişiye bağlı.
+- **Canlı (2026-12-22):** Yıldız: **275** · Fork: **36** · Açık issue/PR: **4** · Son commit: **2026-12-15** · Son sürüm: **v0.4.0** (2026-11-18) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit 2026-12-15, son push 2026-12-22 ve son sürüm 2026-11-18 (v0.4.0); tek geliştiriciye rağmen düzenli aylık tempo sürüyor.
 
 ## Best practices
 - **Senaryo:** glTF ürün görüntüleyici → **Nasıl kullanılır:** `THREESync` ile sahneyi bağla, `RenderLoop` başlat; gerekiyorsa `loop.final.setDenoiser({ type: 'oidn' })` ile yakınsayan kareyi temizle.

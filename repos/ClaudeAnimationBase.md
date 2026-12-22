@@ -31,9 +31,8 @@ p5.js ve p5.brush üzerine kurulu; "Clawd" karakterinin 31 hazır duygu pozu, 5 
 - "Clawd" Anthropic maskotu; kod MIT olsa da görsel/marka kullanımı ticari işte ayrıca kontrol edilmeli.
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **3.428** · Fork: **334** · Açık issue/PR: **8** · Son push: 2026-09-24 · Son sürüm: yok
-- Son commit: 24 Eyl 2026 · Yıldız: ~1.456 · Fork: 137 · Açık issue/PR: 7 · Son sürüm: yok
-- Değerlendirme: **aktif ama kırılgan** — lansman günü 15 commit gelmiş, sonrasında kod durmuş; topluluk ilgisi yüksek (2 issue + 5 PR) fakat birleştirme trafiği yok.
+- **Canlı (2026-12-22):** Yıldız: **3.747** · Fork: **386** · Açık issue/PR: **8** · Son commit: **2026-09-24** · Son sürüm: **yok** · Son push: 2026-09-24 · Arşiv: hayır
+- Değerlendirme: **bakımda** — son commit 2026-09-24 (89 gün önce), release yok; lansman sonrası kod durmuş, 8 açık issue/PR birikmiş.
 
 ## Best practices
 - **Senaryo:** 15 saniyelik tek fikirli klip → **Nasıl kullanılır:** önce `STORYBOARD.md` yazdır (logline, dünya, motif, shot listesi ve her shot için "reads"); kod yazdırmadan storyboard'u onayla.

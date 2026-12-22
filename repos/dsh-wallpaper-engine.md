@@ -31,8 +31,8 @@ Bilgisayardaki Wallpaper Engine duvar kağıtlarını (Scene, Web, Video, Pictur
 - Birçok ayar (altı sekme, cam/renk/font/preset) öğrenme eğrisini ve yanlış yapılandırma yüzeyini artırıyor; diğer UI/tema eklentileriyle çakışma riski var
 
 ## Repo sağlığı
-- Son commit: 20 Aralık 2026 · Yıldız: **10.370** · Çatal: 148 · Açık issue: 15 · Son sürüm: **v1.5.4** (13 Aralık 2026) · İlk yayın: 16 Ağustos 2026
-- Değerlendirme: **aktif** — 4 ayda 10 bin+ yıldız, son commit sürümden bir hafta sonra; issue ve PR'lar etiketlenip yanıtlanıyor, haftalık sürüm ritmi sürüyor.
+- **Canlı (2026-12-22):** Yıldız: **10.430** · Fork: **149** · Açık issue/PR: **14** · Son commit: **2026-12-21** · Son sürüm: **v1.5.4** (2026-12-13) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit ve son push 2026-12-21 (1 gün önce), son sürüm 2026-12-13'te v1.5.4; 4 ayda ~10,4 bin yıldıza ulaşmış ve 14 açık issue ile haftalık sürüm ritmi sürüyor.
 
 ## Best practices
 - **İlk kurulum (temiz profil):** DSH'yi tamamen kapat → `dsh plugin --profile desktop add dsh-plugin-wallpaper-engine` (web için `web`) → açıp `Ayarlar → Wallpaper Engine → Duvar Kağıdı Kitaplığı`'ndan önce hafif bir Video veya tek görsel dene; Scene'yi sonra test et. Sorun olursa `wallpaper-engine-glass` alt paketini kapatıp yalıt.

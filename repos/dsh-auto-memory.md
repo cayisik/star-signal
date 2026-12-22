@@ -30,9 +30,8 @@ DSH için "proaktif çağrışımsal hafıza" iddiasındaki bir eklenti. Modelin
 - `engines` alanı yok, DSH sürüm uyumu README'de garanti edilmiyor; Python katmanı ayrı venv ve 563 MB model istiyor, kaldırması elle `rm -rf ~/.dsh/python-engine` gerektiriyor.
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **215** · Fork: **22** · Açık issue/PR: **36** · Son push: 2026-12-01 · Son sürüm: **v3.4.6** (2026-11-26)
-- Son commit: **31 Ekim 2026** (main) · Yıldız: **186** · Açık issue: **14** (+3 PR) · Son sürüm: **v3.4.0-alpha.5 (2 Kasım 2026)**, toplam 12
-- Değerlendirme: **aktif ama alpha** — haftalık alpha sürümleri ve veri kaybı düzeltmeleri sürüyor; üretim kullanımı için kararlı değil.
+- **Canlı (2026-12-22):** Yıldız: **217** · Fork: **24** · Açık issue/PR: **30** · Son commit: **2026-12-16** · Son sürüm: **v3.4.10** (2026-12-16) · Son push: 2026-12-19 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit ve son sürüm 16 Aralık 2026'da (v3.4.10, 6 gün önce), son push 19 Aralık'ta; 26 Kasım'daki v3.4.6'dan v3.4.10'a dört patch adımı ilerlemiş, 30 açık issue/PR kuyruğu sürüyor.
 
 ## Best practices
 - **Senaryo:** İlk deneme → **Nasıl kullanılır:** npm'deki kararlı 3.3.17'yi kur (`pnpm add @a9i5k4/dsh-auto-memory@latest`); alpha'yı yedekli ayrı profilde dene.

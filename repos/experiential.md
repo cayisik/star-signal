@@ -30,8 +30,8 @@ Experiential, barındırılan (hosted), kendi API anahtarınla (BYOK) ve yerel m
 - Bağımsız topluluk yorumu/değerlendirmesi seyrek; çoğu kaynak lansman ve pazarlama içeriği, bağımsız benchmark yok
 
 ## Repo sağlığı
-- **Canlı (2026-12-21):** Yıldız: **25.104** · Fork: **394** · Açık issue/PR: **239** · Son commit: 2026-12-21 · Son sürüm: **exp-code-v0.1.17** (2026-12-16; en yeni etiket exp-code-desktop-v0.2.1, 2026-12-21) · Lisans: Apache-2.0 · Arşivlenmemiş
-- Değerlendirme: **aktif** — günde birden çok commit, haftalık sürüm, canlı CI ve aktif issue trafiği; ancak genç ve hızlı hareket eden bir proje.
+- **Canlı (2026-12-22):** Yıldız: **25.322** · Fork: **399** · Açık issue/PR: **241** · Son commit: **2026-12-21** · Son sürüm: **exp-code-v0.1.17** (2026-12-16) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit dün (2026-12-21), son push 2026-12-22, son sürüm exp-code-v0.1.17 2026-12-16'da; günlük commit ve haftalık sürüm temposu sürüyor.
 
 ## Best practices
 - **Pilot kurulum:** `pip install experiential` → `exp` sihirbazında tek bir sağlayıcı anahtarı ve küçük bir bütçe tanımla → `export EXP_GATEWAY_KEY=...` ile `curl /v1/chat/completions` çağrısını doğrula → sonra bir ajanı bu gateway'e yönlendir. Tüm ajanları birden taşıma.

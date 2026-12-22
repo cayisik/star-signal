@@ -31,10 +31,8 @@ DeepSeek Harness'ın kenar çubuğuna bir "içerik masası" sayfası ekliyor: te
 - Ürün Çin platformları etrafında kurgulanmış: hazır yazar profilleri, kart boyutları ve akış 小红书/Douyin alışkanlıklarına göre; Çince dışı içerikte "kendi stilin" ayarını elle kurmak gerekiyor
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **1.837** · Fork: **210** · Açık issue/PR: **16** · Son push: 2026-11-18 · Son sürüm: **v2.7.0** (2026-11-11)
-- Son commit: **8 Kasım 2026** · Yıldız: **492** · Açık issue: **0** (+1 açık PR) · Son sürüm: **v2.6.2 (8 Kasım 2026)**
-- Değerlendirme: **Çok aktif ama çok yeni.** 6 günde 24 commit, 4 dış katkıcı, 8 issue/PR'ın aynı hafta kapatılması olumlu; buna karşılık sürüm numarası 2.x olsa da ürün 1 haftalık. "Olgun ve kararlı" değil, "hızlı gelişen ve yazarın destek verdiği" bir proje olarak değerlendir.
-
+- **Canlı (2026-12-22):** Yıldız: **1.981** · Fork: **233** · Açık issue/PR: **15** · Son commit: **2026-12-14** · Son sürüm: **v2.9.0** (2026-12-14) · Son push: 2026-12-14 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit ve v2.9.0 sürümü 14 Aralık 2026'da (8 gün önce) çıktı; 3 Aralık'taki 1.837 yıldızdan 1.981'e yükselişle hızlı büyüme sürüyor.
 ## Best practices
 - **Günlük üretim:** Eklentiyi kurduktan sonra sağ üstten "örnek veriyi temizle" ile demo kartları sil; fikirleri tek satırla duvara at, gün sonunda en iyiyi seçip "tek tuşla taslak" üret ve script'i doğrudan düzenle.
 - **Maliyet kontrolü:** Ayarlarda görsel sayısını 9'dan 3-4'e düşür, sağlayıcıyı "test görseli çiz" ile bir kez doğrula. Zaten ChatGPT/abonelik ödüyorsan "DSH üretim aracı" kaynağını seçip ikinci bir API anahtarı masrafından kaçın; abonelik yoksa ucuz bir OpenAI-uyumlu sağlayıcıda küçük model kullan.

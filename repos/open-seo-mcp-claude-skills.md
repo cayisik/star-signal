@@ -28,8 +28,8 @@ Ryze AI'nın yayınladığı 8 adet Claude "skill" (SKILL.md talimat dosyası): 
 - Bakım sinyali zayıf: sürüm etiketi yok, `plugin.json` "0.2.0" diyor; README'deki kurulum komutu eski repo adını (`ryze-open-seo-mcp-claude-skills`) kullanıyor, GitHub yönlendirmesi olmadan kırılır
 
 ## Repo sağlığı
-- Son commit: 2026-12-03 · Yıldız: **13.082** · Fork: **431** · Açık issue/PR: **5** · Son sürüm: **yok** (release/tag 0; plugin.json 0.2.0) · Dil: Shell · Lisans: MIT
-- Değerlendirme: **bakımda** — 2026-08-29'da açıldı, toplam 18 commit ve 2 katkıcı; son commit 3 Aralık 2026, sürüm/CI yok, issue trafiği büyük ölçüde dışarıdan tanıtım/PR talepleri.
+- **Canlı (2026-12-22):** Yıldız: **13.088** · Fork: **432** · Açık issue/PR: **5** · Son commit: **2026-12-03** · Son sürüm: **yok** · Son push: 2026-12-03 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit ve son push 19 gün önce (2026-12-03); sürüm/CI yok ve toplam 18 commitlik düşük tempolu bir bakım olsa da 30 gün eşiğinin içinde.
 
 ## Best practices
 - **Ücretsiz deneme senaryosu:** Claude Code'da `claude plugin install open-seo-mcp-skills@ryze-open-seo` kurun, ama önce yalnızca `seo-audit` becerisini kendi Search Console CSV dışa aktarmalarınızla çalıştırın; canlı bağlayıcıyı ancak tek bir mülk (property) için deneme süresinde açın.

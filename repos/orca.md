@@ -30,8 +30,8 @@ Orca, kendi aboneliklerinle kullandığın CLI kodlama ajanlarını (Claude Code
 - Dokümantasyon hızlı değişimi yakalamakta zorlanabilir
 
 ## Repo sağlığı
-- Son commit: 2026-12-07 · Yıldız: 162.223 · Açık issue: 11.524 · Son sürüm: v1.4.295 (2026-12-07)
-- Değerlendirme: aktif (çok aktif; günde birden fazla sürüm çıkıyor)
+- **Canlı (2026-12-22):** Yıldız: **202.953** · Fork: **13.161** · Açık issue/PR: **15.352** · Son commit: **2026-12-22** · Son sürüm: **v1.4.318** (2026-12-22) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit ve son push 2026-12-22'de (bugün), aynı gün v1.4.318 sürümü yayınlandı; 202.953 yıldızlı repo günde birden çok sürüm çıkarıyor ve 15.352 açık issue/PR birikmiş durumda.
 
 ## Best practices
 - **Senaryo:** Tek repoda 3-4 bağımsız görev → her görevi ayrı worktree'ye ver; aynı dosyaya dokunacaklarsa tek koordinatör ajanda topla.

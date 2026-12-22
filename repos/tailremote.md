@@ -33,8 +33,8 @@ Kontrol edilecek makineye (macOS, Windows veya Omarchy/Arch+Hyprland) yalnızca 
 - AGPL-3.0: kodu değiştirip hizmet olarak sunarsan kaynak açma yükümlülüğü var
 
 ## Repo sağlığı
-- Son commit: 19 Aralık 2026 · Yıldız: **12.686** · Fork: 1.082 · Açık issue: 66 · Son sürüm: **v2.3.2** (19 Aralık 2026; toplam 13 sürüm) · Oluşturulma: 2 Aralık 2026
-- Değerlendirme: **aktif** — günde birden fazla commit ve sürüm var, issue'lara hızlı yanıt veriliyor; ancak tek bakımcı ve 19 günlük yaş nedeniyle olgunluk henüz yok.
+- **Canlı (2026-12-22):** Yıldız: **13.115** · Fork: **1.123** · Açık issue/PR: **46** · Son commit: **2026-12-21** · Son sürüm: **v2.4.0** (2026-12-21) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit ve sürüm v2.4.0 1 gün önce (2026-12-21); 20 günlük repoda 13.115 yıldız ve 1.123 fork ile günlük commit/sürüm temposu sürüyor.
 
 ## Best practices
 - **İlk kurulum (ev ofisi):** Tailscale Admin Console'da HTTPS Certificates'i aç → hedef makineye imzalı DMG/EXE/paketi kur → tarayıcıdan `https://<makine>.ts.net:7443` aç. Kısıtlı ACL varsa görüntüleyenden hedefe `tcp:7443` + `udp:*` izni ver, aksi halde ICE takılır.

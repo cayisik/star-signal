@@ -28,8 +28,8 @@ Kendi içeriğinizde AI üretimi olduğunu ele veren izleri kaldırmak için tas
 - İstisna glob'ları (örn. ajan hafıza dosyaları) ayarlama­dan hook geniş yüzeyde çalışır; temizleme sonrası her çıktının elle doğrulanması gerekir
 
 ## Repo sağlığı
-- Son commit: 2026-12-17 · Yıldız: **30.967** · Fork: **3.433** · Açık issue: 46 · Son sürüm: **v0.7.0** (2026-09-03)
-- Değerlendirme: aktif — Ağustos 2026'da açıldı, aralıksız commit alıyor ve sürümleri yayımlanıyor; ancak sürüm aralığı commit temposunun gerisinde.
+- **Canlı (2026-12-22):** Yıldız: **31.009** · Fork: **3.433** · Açık issue/PR: **47** · Son commit: **2026-12-17** · Son sürüm: **v0.7.0** (2026-09-03) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit 2026-12-17 (5 gün önce) ve son push 2026-12-21; son sürüm v0.7.0 (2026-09-03) hâlâ Eylül'de, sürüm temposu commit'lerin gerisinde; yıldız 30.967 → 31.009.
 
 ## Best practices
 - **Senaryo:** Yerel Claude Code projesinde ajan çıktılarını temizlemek → **Nasıl kullanılır:** `make serve` ile servisi başlat, skill'i kur (tercihen plugin marketplace), hook'u önce `check` modunda açıp bulguları gözden geçir; ancak sonra `clean` moduna geç ve hafıza gibi yolları exclude glob'larıyla dışla.

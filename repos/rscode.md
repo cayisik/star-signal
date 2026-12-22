@@ -30,8 +30,8 @@ RSCode, VS Code 1.151.0'ın arayüzünü, editörünü ve servislerini Electron 
 - Yalnızca kendi ölçümünde (README/benchmark) VS Code ve Zed'den hızlı; bağımsız üçüncü taraf ölçüm yok
 
 ## Repo sağlığı
-- **Canlı (2026-12-21):** Yıldız: **14.332** · Fork: **870** · Açık issue/PR: **395** · Son commit: **2026-12-21** · Son sürüm: **v1.151.0.5** (2026-12-21) · Oluşturma: 2026-11-25
-- Değerlendirme: **aktif** — açılalı 26 gün olmasına rağmen günlük commit, neredeyse haftada 4 sürüm; ancak tek kişilik ve genç bir proje.
+- **Canlı (2026-12-22):** Yıldız: **14.600** · Fork: **898** · Açık issue/PR: **407** · Son commit: **2026-12-21** · Son sürüm: **v1.151.0.5** (2026-12-21) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit ve son sürüm v1.151.0.5 (2026-12-21) ile günlük commit temposu sürüyor; 27 günlük projede 14.600 yıldız ve 407 açık issue/PR, tek kişilik bakım riskini de beraberinde getiriyor.
 
 ## Best practices
 - **İlk deneme (izole):** `brew install --cask rscode` (veya `scoop install extras/rscode`) → mevcut VS Code ayarlarını import et → bir hafta kendi repo'nla, tamamlayıcı/Cursor/Claude eklentilerinle çalıştır. Eklentilerin webview'larını tek tek test et; kırılanları kaydet.

@@ -29,9 +29,8 @@ Playwright MCP, bir MCP istemcisine tarayıcı kontrol araçları verir. Ajan sa
 - **Bilinen açık issue:** Sayfa event listener’ı hata fırlatınca MCP sunucusunun exit code 1 ile kapanabildiği raporlanmış
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **40.458** · Fork: **3.529** · Açık issue/PR: **2** · Son push: 2026-12-01 · Son sürüm: **v0.0.86** (2026-11-18)
-- Son commit: **22 Ekim 2026** · Yıldız: **38.709** · Açık issue: **1** · Son sürüm: **v0.0.83 (28 Eylül 2026)**
-- Değerlendirme: **Aktif ve yaygın, sürüm numarası hâlâ 0.0.x.** Son commit release’ten sonra gelmiş; Playwright bağımlılığı da alpha olduğundan kritik akışlarda sürümü sabitleyip kendi istemcin ve browser’ında doğrula.
+- **Canlı (2026-12-22):** Yıldız: **41.325** · Fork: **3.653** · Açık issue/PR: **0** · Son commit: **2026-12-21** · Son sürüm: **v0.0.88** (2026-12-17) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit dün (2026-12-21), son sürüm 5 gün önce (v0.0.88, 2026-12-17) ve açık issue/PR 0; Microsoft bakımı düzenli sürüyor.
 
 ## Best practices
 - **Coding agent ile hızlı QA:** Yalnızca gereken MCP araçlarını etkinleştir; snapshot kapsamını küçült veya gerekmeyen yanıtlarda `--snapshot-mode none` kullan.

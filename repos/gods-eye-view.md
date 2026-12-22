@@ -28,8 +28,8 @@ Casus uydu simülatörü görünümünde ama verisi gerçek: Cesium/WebGL tabanl
 - **Ticari anahtar karmaşıklığı ve paylaşım riski:** Fotorealistik 3B için Cesium ion token'ı (kişisel/ticari olmayan) veya ücretli Google Maps anahtarı gerekir; örneklemeyi genişletirsen Provider Settings anahtarları da dışarı açar — README güvenlik notlarını oku, `.env`'i elle koy
 
 ## Repo sağlığı
-- Son commit: 2026-12-20 · Yıldız: **69.875** · Açık issue: 423 · Son sürüm: **v0.4.0** (2026-12-04) · Arşivde değil, 2026-06-22'de açıldı
-- Değerlendirme: **aktif** — yaşamının ilk ~6 ayında 69.875 yıldız, neredeyse günlük commit, 16 günde bir sürüm; fakat 1.0 öncesi ve 423 açık issue ile yüksek hareketli bir proje
+- **Canlı (2026-12-22):** Yıldız: **69.938** · Fork: **13.942** · Açık issue/PR: **420** · Son commit: **2026-12-22** · Son sürüm: **v0.4.0** (2026-12-04) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit ve son push bugün (2026-12-22), son sürüm 18 gün önce (v0.4.0, 2026-12-04); açılışının ~6. ayında 69.938 yıldızla çok yüksek tempolu hareket sürüyor.
 
 ## Best practices
 - **Tek tık kurulum:** Pinokio 8.2+ ile kur → başlat. Küre gömülü pencerede takılırsa sunucu URL'sini kopyalayıp normal (GPU hızlandırmalı) tarayıcıda aç (issue #365'teki çözüm)

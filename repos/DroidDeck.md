@@ -28,9 +28,8 @@ DroidDeck, Android üzerinde kendi başlatıcısı (launcher) olarak çalışır
 - APK yalnızca GitHub Releases'ten geliyor, Play Store yok; kurulum ve güncelleme kullanıcı sorumluluğunda
 
 ## Repo sağlığı
-- **Canlı (2026-12-21):** Yıldız: **25.412** · Fork: **1.303** · Açık issue: **688** (ayrıca 347 açık PR; API toplamı 1.035) · Son commit: 2026-12-21 · Son sürüm: **0.8.0085** (2026-12-11)
-- 2026-09-24'te açıldı, yaklaşık 3 ayda 25.4K yıldız; son haftalarda neredeyse günlük commit.
-- Değerlendirme: **aktif** — yoğun geliştirme ve düzenli sürüm var; ancak yüksek issue/PR hacmi ve deneysel donanım desteği nedeniyle "olgun kararlı araç" değil, hızlı ilerleyen proje.
+- **Canlı (2026-12-22):** Yıldız: **25.493** · Fork: **1.303** · Açık issue/PR: **847** · Son commit: **2026-12-22** · Son sürüm: **0.8.0085** (2026-12-11) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit 2026-12-22 (bugün), son sürüm 0.8.0085 (2026-12-11); yoğun geliştirme sürüyor, açık issue/PR 847'ye çıkmış.
 
 ## Best practices
 - **Pilot kurulum (yedek cihazda):** APK'yı Releases'ten yükle → Geliştirici seçeneklerinden gerekli kısıtlamayı kapat → Linux çalışma zamanını kur → Steam girişi yap ve önce kütüphanedeki bir-iki eski/basit oyunla dene. Ana telefonunu ilk günden birincil launcher yapma.

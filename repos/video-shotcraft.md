@@ -28,8 +28,8 @@ Claude Code veya Codex'e "ürünüm için bir tanıtım filmi yap" demek yeterli
 - Sayılara dikkat: etiketli semver sürüm yok, son release etiketi görsel amaçlı `showcase-media`; güvenilir kullanım için commit sabitlemek gerekebilir
 
 ## Repo sağlığı
-- Son commit: 2026-12-21 · Yıldız: **28.180** · Açık issue: 8 · Son sürüm: showcase-media (2026-09-01, sürüm etiketi değil medya etiketi) · Fork: 2.560
-- Değerlendirme: aktif — 19 Temmuz 2026'da açıldı, beş ayda 28.180 yıldıza ulaştı, son commit bugün (2026-12-21); Ekim 2026'da çekim kitaplığı yenilendi, Eylül'de Motion Workbench, Ağustos'ta JianYing dışa aktarımı geldi.
+- **Canlı (2026-12-22):** Yıldız: **28.314** · Fork: **2.568** · Açık issue/PR: **8** · Son commit: **2026-12-21** · Son sürüm: **showcase-media** (2026-09-01) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit ve son push 2026-12-21 (bir gün önce); son GitHub release'i sürüm etiketi değil, 2026-09-01 tarihli showcase-media medya etiketi; yıldız 28.180 → 28.314.
 
 ## Best practices
 - **Hızlı ilk film (şablon yolu):** "Ink Press şablonuyla lansman filmi yap" deyin → ekran görüntüleri, metin ve logo doğrulanmış şablona yerleşir; sıfırdan senaryo uğraşından hızlıdır.

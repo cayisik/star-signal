@@ -31,9 +31,8 @@ Tek bir `SKILL.md` dosyasındaki 10 kuralla kodlama ajanının çıktısını ye
 - **Zaman tahmini kuralı (6) ajanda garip duruyor:** süreyi tahmin eden taraf ajan değil; istisna 6 bunu kısmen düzeltiyor ama ilk turda "15 dakika" gibi uydurma süreler çıkabiliyor.
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **63.830** · Fork: **3.764** · Açık issue/PR: **91** (29 issue + 62 PR) · Son push: 2026-12-01 · Son sürüm: **v0.4.1** (2026-10-19)
-- Kuruluş 13 Mayıs 2026 · 59 katkıcı · son 30 günde 12 commit · tek etiket (**v0.4.1**), tek release
-- Değerlendirme: **aktif, ama PR kuyruğu birikmiş** — 7 ayda 63 bin yıldız alan bir "tek dosyalık fikir" için normal; sürüm çıkışı yavaş, review hızı düşük
+- **Canlı (2026-12-22):** Yıldız: **67.378** · Fork: **3.977** · Açık issue/PR: **50** · Son commit: **2026-12-10** · Son sürüm: **v0.5.0** (2026-12-06) · Son push: 2026-12-10 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit ve son push 12 gün önce (2026-12-10), son sürüm v0.5.0 2026-12-06'da çıkmış; açık issue/PR 91'den 50'ye inmiş, 7 ayda 67 bin yıldıza ulaşmış.
 
 ## Best practices
 - **Senaryo:** Modu denemek, kurulumla uğraşmadan → **Nasıl kullanılır:** Pi'de `pi install https://github.com/ayghri/i-have-adhd`, yeni oturum, `/i-have-adhd`; footer'da `● ADHD ON` yoksa mod açılmamış. Geri almak için `/i-have-adhd off`. Toplam ~2 dakika.

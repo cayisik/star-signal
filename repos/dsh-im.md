@@ -28,10 +28,8 @@ DSH'ye mesajlaşma köprüsü kurar: QR kod, App Manifest veya hazır bot bilgil
 - **Ayak izi büyük.** Depo ~240 MB; `lib/index.js` tek başına 10 MB'lık gömülü paket (Baileys, Lark SDK, protobufjs dahil). Grup geçmişi varsayılan **açık** ve 14 gün diskte; görseller çalışma alanına kaydediliyor; çift yönlü senkron Web mesajlarını DM'e taşıyor.
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **3.964** · Fork: **429** · Açık issue/PR: **179** · Son push: 2026-12-02 · Son sürüm: **v5.11.0** (2026-12-02)
-- Son commit: **3 Kasım 2026** · Yıldız: **3.250** · Açık issue: **80** · Son sürüm: **v5.10.0**
-- Değerlendirme: **aktif** — 116 sürüm ve iki platformlu CI var; ancak tempo çok yüksek ve erişim varsayılanları tartışmalı.
-
+- **Canlı (2026-12-22):** Yıldız: **4.172** · Fork: **458** · Açık issue/PR: **166** · Son commit: **2026-12-14** · Son sürüm: **v5.14.1** (2026-12-14) · Son push: 2026-12-14 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit ve v5.14.1 sürümü 14 Aralık 2026'da (8 gün önce) çıktı; yüksek sürüm temposu sürüyor, 166 açık issue/PR birikmiş durumda.
 ## Best practices
 - **Senaryo:** İlk kurulum → **Nasıl kullanılır:** `dsh plugin --profile web add -w @xmanrui/dsh-im` (Desktop'ta `--profile desktop`); `dsh web`'i yeniden başlatıp tarayıcıyı yenileyin, sonra `Ayarlar → IM机器人`'yı açın.
 - **Senaryo:** Telegram/WhatsApp'ı güvenli açmak → **Nasıl kullanılır:** bot kartından Telegram'ı **Safe mode**'a alıp sayısal kullanıcı ID'lerini beyaz listeye ekleyin; WhatsApp'ta varsayılan **Only me** kalsın, gerekirse **Selected contacts** kullanın.

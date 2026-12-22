@@ -31,8 +31,8 @@ anti-slop bir stil rehberi değil, bir filtredir: AI ajanı arayüz, web sayfas�
 - Ad karışıklığı: npm'deki `antislop` paketi bu proje değil, `antislop-ai` kullanılmalı; projeyle ilgisiz kripto/token dolandırıcılıkları için README'de ayrı uyarı var
 
 ## Repo sağlığı
-- **Canlı (2026-12-21):** Son commit: 21 Aralık 2026 ("v4.1.3: community maintenance round") · Yıldız: **11.709** · Fork: **774** · Açık issue/PR: **4** · Son sürüm: **v4.1.3** (21 Aralık 2026)
-- Değerlendirme: **aktif** — 7 Ağustos 2026'da açıldı, ~4,5 ayda 11,7K yıldız; aynı gün sürüm ve topluluk PR'larıyla günlük bakımda, issue sayısı düşük.
+- **Canlı (2026-12-22):** Yıldız: **11.735** · Fork: **778** · Açık issue/PR: **2** · Son commit: **2026-12-21** · Son sürüm: **v4.1.4** (2026-12-21) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit 21 Aralık 2026 (1 gün önce) ve aynı gün çıkan v4.1.4 sürümüyle günlük bakım sürüyor, açık issue/PR yalnız 2.
 
 ## Best practices
 - **Pilot kurulum (küçük bir landing sayfası):** Repoyu klonla veya `npx antislop-ai` çalıştır → kapsam olarak proje klasörünü seç → önce çekirdek + `antislop-ui` kur, `CLAUDE.md`/`AGENTS.md` sonuna eklenen işaretli bloğu kontrol et → ajanın ilk UI görevinde "during" mı "after" mı sormasını bekle.

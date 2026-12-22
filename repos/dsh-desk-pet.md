@@ -28,9 +28,8 @@
 - Sürekli çalışan süreç ve ekran alanı tüketiyor; paket adı ile depo adı farklı, güncellemede `@latest` yazılmazsa yeni sürüm alınmıyor.
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **6** · Fork: **1** · Açık issue/PR: **1** · Son push: 2026-08-20 · Son sürüm: **v0.3.0** (2026-08-19)
-- Son commit: **20 Ağustos 2026** · Yıldız: **6** · Açık issue: **1** · Son sürüm: **v0.3.0 (19 Ağustos 2026)**, toplam 3 release
-- Değerlendirme: **durgun** — üç sürüm de 19 Ağustos'ta çıkmış, o günden beri yalnız README düzeltmesi var; açılışı düşüren hata açık.
+- **Canlı (2026-12-22):** Yıldız: **6** · Fork: **1** · Açık issue/PR: **1** · Son commit: **2026-08-20** · Son sürüm: **v0.3.0** (2026-08-19) · Son push: 2026-08-20 · Arşiv: hayır
+- Değerlendirme: **durgun** — Son commit 20 Ağustos 2026 (124 gün önce), son sürüm v0.3.0 (19 Ağustos); o günden beri güncelleme yok ve 1 açık issue duruyor.
 
 ## Best practices
 - **Senaryo:** İlk kurulum → **Nasıl kullanılır:** `dsh plugin --profile web add deepseek-desk-pet@latest` çalıştır, `dsh web` başlat; `@latest` olmadan eski sürümde kalırsın.

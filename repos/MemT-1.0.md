@@ -28,9 +28,8 @@ MemT-1.0, geçmiş konuşmayı her sorguda yeniden bağlama eklemek yerine model
 - Repo çok yeni ve GitHub Release yok; bakım ve saha kullanımı geçmişi kısıtlı
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **653** · Fork: **51** · Açık issue/PR: **9** · Son push: 2026-11-20 · Son sürüm: yok
-- Son commit: 20 Ekim 2026 · Yıldız: 366 · Açık issue: 4 · Son sürüm: Yok
-- Değerlendirme: **Aktif, erken aşamada** — repo 19 Ekim 2026’da açılmış, son commit bir gün sonra yapılmış; henüz GitHub Release görünmüyor. Veriler 23 Ekim 2026’da GitHub API’den alındı.
+- **Canlı (2026-12-22):** Yıldız: **677** · Fork: **53** · Açık issue/PR: **4** · Son commit: **2026-12-21** · Son sürüm: **yok** · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit ve son push 2026-12-21 (1 gün önce) ile canlı, ancak hiç GitHub release yok.
 
 ## Best practices
 - **Senaryo:** Uzun sohbetli ajan prototipi → **Nasıl kullanılır:** Önce kendi görevlerinle bellekten geri çağırma ve yanlış hatırlama testleri yaz; yalnızca hız/depolama değil, kritik ayrıntı kaybını da ölç.

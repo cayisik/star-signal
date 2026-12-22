@@ -28,10 +28,8 @@ scroll-craft, Codex, Claude Code ve benzeri kodlama ajanlarına uzun, etkileşim
 - Repo 22 Ağustos 2026’da açılmış; son commit 30 Eylül 2026. Uzun dönem bakım desteği henüz net değil
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **5.688** · Fork: **796** · Açık issue/PR: **33** · Son push: 2026-09-30 · Son sürüm: yok
-- Son commit: **30 Eylül 2026** · Yıldız: **4.114** · Açık issue: **11** · Son sürüm: **GitHub Release yok** (son etiket `nateherk-design--v0.2.0`; README’de 0.3.0 özellikleri anlatılıyor)
-- Değerlendirme: **Erken aşama; son kod güncellemesi yaklaşık bir ay önce.** Yıldız ve örnek siteler ilgi gösteriyor, fakat düzenli bakım ve uzun dönem kullanım tecrübesi sınırlı.
-
+- **Canlı (2026-12-22):** Yıldız: **6.620** · Fork: **933** · Açık issue/PR: **35** · Son commit: **2026-09-30** · Son sürüm: **yok** · Son push: 2026-09-30 · Arşiv: hayır
+- Değerlendirme: **bakımda** — Son commit ve push 2026-09-30 (83 gün önce); 6.620 yıldız ve 933 forka rağmen o tarihten beri yeni commit ya da sürüm yok, 35 açık issue/PR duruyor.
 ## Best practices
 - **Yeni marka sitesi:** Ürün gerçeklerini, hedef kitleyi ve marka kılavuzunu ver; örnek sitelerin metin/varlıklarını kopyalamadan tasarım ilkelerini uygula.
 - **Kurulum:** İlk üretimden önce `doctor.mjs` ve `workspace.mjs --ensure` çalıştır; ffmpeg ve Playwright’ın doğru bulunduğunu doğrula.

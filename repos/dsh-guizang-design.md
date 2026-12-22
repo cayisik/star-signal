@@ -31,10 +31,8 @@
 - **Skill anlık görüntüleri sabit commit'te:** bağımsız repolardaki gelişmeler eklentiye gecikmeli yansıyor; `skills/` dizinini elle düzenlemek desteklenmiyor
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **1.195** · Fork: **67** · Açık issue/PR: **8** · Son push: 2026-11-30 · Son sürüm: yok
-- Son commit: **5 Kasım 2026** · Yıldız: **638** · Açık issue: **2** · Son sürüm: **npm 0.1.4** (GitHub release yok)
-- Değerlendirme: **Aktif ama kırılgan.** Yıldız ve forklama hızı yüksek, son commit üç gün önce; öte yandan tek kişi, sıfır release, açık güvenlik önerisi ve 0.1.x sürüm. "Üretimde kullanılır" demek için erken.
-
+- **Canlı (2026-12-22):** Yıldız: **1.291** · Fork: **69** · Açık issue/PR: **11** · Son commit: **2026-11-30** · Son sürüm: **yok** · Son push: 2026-11-30 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit 30 Kasım 2026 (22 gün önce); yıldız 1.291'e ulaşmış, ancak GitHub release yok ve 11 açık issue/PR var.
 ## Best practices
 - **İlk kurulum:** Eklentiyi arayüzden kur, "hemen etkinleştir"e bas (kapatırsan eklenti kurulu ama kapalı kalır). Ardından `npx playwright install chromium` çalıştır ve PDF gerekiyorsa `CHROME_PATH`'i ayarla; ilk gerçek işten önce küçük bir deneme kartı üret.
 - **Tek tema, üç çıktı:** "Bir makale, üç çıkış" iş akışını kullan; web sayfasını önce üret, kartları aynı temadan türet. Böylece üç ayrı konuşmada tema kaçırma derdi olmaz.

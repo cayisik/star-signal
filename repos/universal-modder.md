@@ -31,8 +31,8 @@ universal-modder, Claude Code, Codex, Cursor, Gemini CLI, Copilot ve OpenCode gi
 - Yasal sınır: oyun içeriğini port etmek/dağıtmak oyunun kendi lisansına tabi; online/anti-cheat'li oyunlarda kullanılmamalı
 
 ## Repo sağlığı
-- **Canlı (2026-12-21):** Yıldız: **10.272** · Açık issue/PR: **68** · Son commit: 19 Kasım 2026 (son push 21 Aralık 2026) · Son sürüm: **yok** (GitHub release yayınlanmamış) · Arşiv: hayır
-- Değerlendirme: **aktif** — 30 Eylül 2026'da açıldı, ~3 ayda 10.3K yıldız; son push bugün, issue/PR trafiği sürüyor.
+- **Canlı (2026-12-22):** Yıldız: **10.277** · Fork: **1.178** · Açık issue/PR: **68** · Son commit: **2026-11-19** · Son sürüm: **yok** · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son push bugün (2026-12-22) olduğu için aktif sayılıyor, ancak son commit 2026-11-19 (33 gün önce) ve sürüm yok; kod hareketi yavaşlamış görünüyor.
 
 ## Best practices
 - **İlk deneme (tek oyun, tek oyunculu):** Oyunu yedekle → `um scan` ile motor/sürüm/anti-cheat çıkar → `um kb search "<oyun>"` ile önceki notlara bak → `mod-any-game` skill'iyle tek küçük dilim (ör. bir silah) yap ve oyunda doğrula.

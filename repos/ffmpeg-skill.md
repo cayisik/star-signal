@@ -30,8 +30,8 @@ Claude Code, Cursor, Codex veya herhangi bir MCP istemcisine "video editörü" k
 - **Tek yazarlı ekosistem riski:** depo ve çevresindeki 10+ kardeş "skill" (remotion-ffmpeg, subtitle, thumbnail, qc…) tek geliştiricinin (kajisho5); Windows'ta gerçek cihaz korpusu tam doğrulanmamış (issue #143). Bağımsız/kritik topluluk incelemesi bulunamadı; mevcut yazılar tanıtım ve blog incelemeleri
 
 ## Repo sağlığı
-- Son commit: 19 Aralık 2026 · Yıldız: **18.247** (fork: 1.385) · Açık issue: 14 (API'de 18, 4'ü PR) · Son sürüm: v4.40.43 (19 Aralık 2026)
-- Değerlendirme: aktif — 3 Eylül 2026'da açıldı, ~3,5 ayda 18,2K yıldız ve 356 sürüm; neredeyse günlük geliştirme, ama çok yüksek sürüm/API değişim hızı ve tek yazarlı bakım riski taşıyor.
+- **Canlı (2026-12-22):** Yıldız: **18.439** · Fork: **1.387** · Açık issue/PR: **24** · Son commit: **2026-12-19** · Son sürüm: **v4.40.43** (2026-12-19) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit ve son sürüm v4.40.43 2026-12-19'da, son push 2026-12-22; neredeyse günlük geliştirme sürüyor.
 
 ## Best practices
 - **Kurulumu doğrula:** `npx ffmpeg-skill setup` → `npx ffmpeg-skill doctor --json`. `ok: false` tek eksik filtre yüzünden yanıltıcı olabilir; `tools` alanındaki aracın `usable` değerine bak (ör. `caption` "no" ise macOS'ta `brew install ffmpeg-full`).

@@ -31,8 +31,8 @@ Rakazo, Grok Bot / OpenClaw tarzı barındırılan AI ajanlarına açık kaynakl
 - Ücretsiz self-host seçeneği yanında rakazo.com üzerinde bulut/sunucu planları var (üçüncü taraf incelemelerde ~$15/ay bandı geçiyor); özelliklerin bir kısmı cloud'da daha kolay
 
 ## Repo sağlığı
-- Son commit: 2026-12-21 · Yıldız: **12.266** · Açık issue: **310** (ayrıca 314 açık PR, toplam 624) · Son sürüm: **v0.39.0** (2026-12-21) · Fork: 2.204 · Oluşturma: 2026-08-13 · Archived: hayır
-- Değerlendirme: **aktif** — günde birden fazla commit/sürüm, canlı PR akışı; ancak genç, tek kişi ağırlıklı ve issue yükü yüksek.
+- **Canlı (2026-12-22):** Yıldız: **12.337** · Fork: **2.210** · Açık issue/PR: **635** · Son commit: **2026-12-22** · Son sürüm: **v0.40.0** (2026-12-22) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit, push ve sürüm v0.40.0 hepsi bugün (2026-12-22); günde birden fazla commit/sürüm akışı sürüyor.
 
 ## Best practices
 - **Senaryo:** İlk deneme, hassas olmayan iş → **Nasıl kullanılır:** Docker'ı olan bir makinede `install-images.sh` ile kaldır, `http://127.0.0.1:5173`'ten hesap aç, OpenRouter veya kendi model anahtarını bağla; önce sadece okuma ağırlıklı tek bir bot/rutin kur, 1-2 hafta çalışmasını izle.

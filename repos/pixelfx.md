@@ -31,8 +31,8 @@ pixelfx, oyunlarda kullanılan ateş, patlama, kılıç darbesi, buz, yıldırı
 - Stok efektlerin süresi/ölçeği oyunun tempo ve kamerasına uymayabilir; hızlı dövüşte kırpmak neredeyse zorunlu (bağımsız inceleme)
 
 ## Repo sağlığı
-- **Canlı (2026-12-21):** Yıldız: **13.525** · Fork: **1.682** · Açık issue/PR: **26** · Son commit: 2026-11-12 · Son push: 2026-11-13 · Son sürüm: **yok** (GitHub release 404; package.json **0.3.1**) · Arşivli: hayır
-- Değerlendirme: **bakımda** — 7 haftada 13.5K yıldız toplayan çok popüler bir lansman, ancak son 5-6 haftadır yeni commit yok ve bilinen export hatası için açılan PR birleştirilmemiş; aktif geliştirme bekleniyorsa riskli.
+- **Canlı (2026-12-22):** Yıldız: **13.627** · Fork: **1.693** · Açık issue/PR: **26** · Son commit: **2026-11-12** · Son sürüm: **yok** · Son push: 2026-11-13 · Arşiv: hayır
+- Değerlendirme: **bakımda** — son commit 40 gün, son push 39 gün önce (2026-11-12/13) ve yayınlanmış GitHub release yok; 13.6K yıldıza rağmen geliştirme 6 haftadır durmuş görünüyor.
 
 ## Best practices
 - **Tarayıcı oyununa hızlı VFX:** `npm i github:patch-gg/pixelfx` → `createFrame`/`ImageData` kur → `createFx(effect, {x, y, palette, flip})` ile `fx.update(dt)` + `fx.draw(frame, "back"|"front")` + `composite(...)` döngüsü; karakterli vuruşlarda `createAct` kullanıp `act.shake` değerini kameraya uygula.

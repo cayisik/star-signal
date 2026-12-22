@@ -31,8 +31,8 @@ rea-video bir video üretici değil, bir "video otopsisi" aracı. Videoyu sahnel
 - Kendi başına video üretmez; yeniden üretim için ek araç (capsule-cinema / Hypit / Remotion) ve ilgili model maliyeti gerekir
 
 ## Repo sağlığı
-- **Canlı (2026-12-21):** Yıldız: **20.772** · Çatal: 2.923 · Açık issue: 8 · Son commit: 2026-12-19 · Son sürüm: **v0.1.0** (2026-11-11) · Oluşturma: 2026-10-29
-- Değerlendirme: **aktif** — 7 haftada 20 bin yıldız, son commit 2 gün önce, issue'lara günler içinde yama geliyor; ancak hâlâ v0.1 seviyesinde ve hızlı değişiyor.
+- **Canlı (2026-12-22):** Yıldız: **20.949** · Fork: **2.944** · Açık issue/PR: **7** · Son commit: **2026-12-22** · Son sürüm: **v0.1.0** (2026-11-11) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit bugün (2026-12-22), son sürüm v0.1.0 (2026-11-11) bir aydan uzun süredir aynı; 20.949 yıldız ve 2.944 fork ile ilgi sürüyor ama proje hâlâ v0.1 seviyesinde.
 
 ## Best practices
 - **Önce ücretsiz pilot:** Kısa (30-60 sn) ve elinde orijinal dosyası olan bir video ile `decompose` çalıştır; `report.html` içindeki güven değerlerine bak. %60 altındaki sahneler için görüntü modeli bağlamayı düşün.

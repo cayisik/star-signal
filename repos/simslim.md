@@ -30,9 +30,8 @@ Yeni açılan bir iOS simülatörü Siri, Spotlight indeksleme, fotoğraf analiz
 - Genç proje (Temmuz 2026'da açıldı): CLI/API hızlı değişiyor, Xcode/simülatör güncellemeleriyle kırılmalar olabilir; yarım kalan bir işlem ardından ara durum için dokümante çözüm `off` + tekrar denemektir.
 
 ## Repo sağlığı
-- Son commit: 2026-11-30 · Yıldız: ~4.541 · Açık issue: 6 · Son sürüm: v0.15.0 (2026-11-17)
-- Değerlendirme: aktif (düzenli commit ve sürüm; iOS 27 bellek sorunları issue #73'te takipte)
-
+- **Canlı (2026-12-22):** Yıldız: **5.103** · Fork: **199** · Açık issue/PR: **1** · Son commit: **2026-12-18** · Son sürüm: **v0.18.0** (2026-12-18) · Son push: 2026-12-18 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit 2026-12-18 (4 gün önce) ve aynı gün v0.18.0 sürümü yayınlanmış; 1 açık issue ile düzenli sürüm temposu sürüyor.
 ## Best practices
 - **Senaryo:** CI'da her iş için 10 simülatör açmak → **Nasıl kullanılır:** Bir kez slim'leyip simülatörü cache'leyin (maintainer önerisi; `mobai-ci sim prepare`), her koşuda sıfırdan slim'lemek yerine cache'ten boot edin.
 - **Senaryo:** Push/StoreKit/universal-link test eden bir suite → **Nasıl kullanılır:** `--except store,web` (veya `--keep com.apple.apsd`) kullanın; iş başında `simslim doctor <udid> --requires push,storekit,universal-links` ile preflight yapın.

@@ -31,10 +31,8 @@ DeepSeek'in kendi büyük ölçekli servisini çalıştıran çıkarım motorunu
 - **Doğrulama pahalı:** iddia edilen verim 64 GPU'lu kümede; küçük ekip aynı ölçümü tekrarlayamaz.
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **27.598** · Fork: **3.396** · Açık issue/PR: **315** · Son push: 2026-12-02 · Son sürüm: yok
-- Son commit: **3 Kasım 2026** · Yıldız: **25.412** · Açık PR: **215** (issue tracker kapalı) · Son sürüm: **yok (v0.1.0)**
-- 16 Ekim 2026'da oluşturuldu · ilk commit 20 Ekim · 6 commit · 4 katkıcı · 3.104 fork · 342 dosya · ~3,2 MB · Apache-2.0
-- Değerlendirme: **erken aşama / kod bırakımı** — yoğun topluluk ilgisi ve PR trafiği var, ama sürüm yok ve birleştirme hızı düşük.
+- **Canlı (2026-12-22):** Yıldız: **28.192** · Fork: **3.538** · Açık issue/PR: **336** · Son commit: **2026-12-16** · Son sürüm: **yok** · Son push: 2026-12-16 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit 2026-12-16 (6 gün önce), yıldız 28.192 ve açık issue/PR 336 ile topluluk trafiği sürüyor; ancak hâlâ release yok.
 
 ## Best practices
 - **Senaryo:** Kurup denemek → **Nasıl kullanılır:** Ubuntu 24.04 + CUDA 13.2 + GCC 13 + Python 3.12; `git submodule update --init --recursive`, `export DEEPINFER_ACCELERATOR=nvidia`, `./build.sh`; derleme kırılırsa `requirements-nvidia.txt` içindeki torch/flash-attn pinlerine dön.

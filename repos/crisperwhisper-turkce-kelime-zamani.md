@@ -33,10 +33,8 @@ Konuşmayı **olduğu gibi** yazan (verbatim) bir konuşma-metin hattı: dolgu s
 - **Dil kapsamı test edilmemiş:** Türkçe ve İngilizce ölçülmüş; diğer diller "deneysel" ve hizalama modeli indirmesi gerekiyor. Japonca örnekte CER %9,4.
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **132** · Fork: **23** · Açık issue/PR: **0** · Son push: 2026-11-27 · Son sürüm: yok
-- Son commit: **23 Ekim 2026** (`2ca4b16`) · Yıldız: **103** · Fork: 11 · Açık issue: **0** · Son sürüm: **yok**
-- Oluşturulma: 23 Ekim 2026 · 40 dosya · ~239 KB · Python · Apache-2.0 (kod)
-- Değerlendirme: **durgun/yeni** — tek günlük yayın, 10 gündür hareket yok; dokümantasyon olgunluğu repo geçmişinden yüksek
+- **Canlı (2026-12-22):** Yıldız: **134** · Fork: **23** · Açık issue/PR: **0** · Son commit: **2026-12-21** · Son sürüm: **yok** · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit ve push 2026-12-21 (1 gün önce); yıldız 134'te, açık issue yok, release yok — küçük ama canlı bir repo.
 
 ## Best practices
 - **Senaryo:** Lisans kontrolü → **Nasıl kullanılır:** Ticari ürün planlıyorsan önce `NOTICE` ve `THIRD_PARTY.md`'yi oku, Nyra Health ile lisans görüşmesi yap; Apache-2.0 kod lisansına güvenip yayına çıkma.

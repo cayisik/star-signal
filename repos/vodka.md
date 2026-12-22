@@ -29,8 +29,8 @@ VODKA, `larp` (LarpCity) projesinin çatalı olan bağımsız bir Windows x64 uy
 - Kapalı kodlu runtime indirir ve `.dll` mod yükler; modlar dosyalara erişip kod çalıştırır, "PC recommendations" yönetici onayı ve yeniden başlatma ister — güvenlik yüzeyi geniş
 
 ## Repo sağlığı
-- **Canlı (2026-12-21):** Yıldız: **16.583** · Fork: **1.964** · Açık issue: **2.086** (+ 1.258 açık PR) · Son commit: **2026-12-19** · Son sürüm: **v0.8.1** (2026-12-19; ön sürüm v0.9.0-rc.4 aynı gün) · 47 sürüm, 515 commit, ~12 katkıcı
-- Değerlendirme: **aktif** — 6 Aralık 2026'da açıldı, 15 günde ~16,6K yıldız; neredeyse günlük commit/sürüm, arşivli değil, ancak issue/PR birikimi ve kırıcı değişim temposu yüksek.
+- **Canlı (2026-12-22):** Yıldız: **17.421** · Fork: **2.052** · Açık issue/PR: **3.541** · Son commit: **2026-12-19** · Son sürüm: **v0.8.1** (2026-12-19) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit 2026-12-19 (3 gün önce), son push 2026-12-21, son sürüm v0.8.1 (2026-12-19); yıldız 16.583 → 17.421 ve açık issue/PR 2.086'dan 3.541'e (API toplamı) çıktı.
 
 ## Best practices
 - **Önce doğrula, sonra kur:** Yalnız resmî GitHub Releases (veya `git.gtahub.st/skuza/vodka` mirror'ı) kullan; `vodka-win64.zip` ya da `VODKA-Setup.exe` SHA-256'sını `SHA256SUMS.txt` ile karşılaştır. Oyun klasörünü ZIP'in dışına aç, ayarlar/save/cache yollarını **Settings → Launcher → Folders**'dan ver.

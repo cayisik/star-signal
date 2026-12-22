@@ -34,10 +34,8 @@
 - Bağımsız bir testte Jev'in doğruluğu sınır modellere göre geride (72.5% vs ~84%) — zor sorularda yanlış sayfa riski var
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **171** · Fork: **9** · Açık issue/PR: **0** · Son push: 2026-10-03 · Son sürüm: yok
-
-- Son commit: 2 Ekim 2026 · Yıldız: 150 · Açık issue: 0 · Son sürüm: yok (release/tag hiç yok)
-- Değerlendirme: aktif (ama "tamamlanmış demo" niteliğinde — 30 Eylül 2026'da açılmış, 3 günde olgunlaşmış; muhtemelen içerik güncellemesi seyrek olacak)
+- **Canlı (2026-12-22):** Yıldız: **172** · Fork: **10** · Açık issue/PR: **0** · Son commit: **2026-10-02** · Son sürüm: **yok** · Son push: 2026-10-03 · Arşiv: hayır
+- Değerlendirme: **bakımda** — Son commit 81 gün önce (2026-10-02) ve son push 2026-10-03; 30 gün eşiği aşılmış ama 90 gün içinde, release yok ve açık issue 0.
 
 ## Best practices
 

@@ -27,10 +27,8 @@ DSH'nin tema çalışma zamanına 7 küratörlü palet kaydediyor ve **Ayarlar �
 - Maskot işlevsel değil, ekran alanı kaplıyor. Türkçe arayüz yok.
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **19** · Fork: **7** · Açık issue/PR: **4** · Son push: 2026-08-18 · Son sürüm: yok
-- Son commit: **18 Ağustos 2026** · Yıldız: **17** · Açık issue: **4** (+1 açık PR) · Son sürüm: **yok** (release yayınlanmamış; `package.json` 0.4.0)
-- Değerlendirme: **durgun** — Ağustos'tan beri commit yok, açık PR kritik bir uyumluluk düzeltmesi taşıyor ve iki bildirilmiş kalıcılık hatası yanıtsız.
-
+- **Canlı (2026-12-22):** Yıldız: **19** · Fork: **7** · Açık issue/PR: **4** · Son commit: **2026-08-18** · Son sürüm: **yok** · Son push: 2026-08-18 · Arşiv: hayır
+- Değerlendirme: **durgun** — Son commit ve push 2026-08-18'de (126 gün önce), GitHub sürümü yok; 4 açık issue/PR yanıtsız duruyor.
 ## Best practices
 - **Kurulum:** `dsh plugin --profile web add -w /yol/dsh-skin` — `-w` zorunlu; profildeki `pnpm-workspace.yaml` yüzünden düz `add` `ERR_PNPM_ADDING_TO_ROOT` veriyor. Ardından `dsh web`.
 - **Uyumluluk:** DSH 0.1.3+ kullanıyorsanız önce PR #20'yi uygulayın (`gh pr checkout 20`, `package.json` içindeki `inject` alanını `@deepseek-ai/dsh-client-store` yapın), yoksa eklenti hiç yüklenmez.

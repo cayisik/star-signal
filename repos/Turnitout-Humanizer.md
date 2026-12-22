@@ -30,8 +30,8 @@ Turnitout, "AI kullanmadan" (100% kural tabanlı) metinleri yeniden yazarak AI d
 - **Sürüm karmaşası:** GitHub release/tag yok; README "Engine v2.8" rozeti taşırken changelog 1.6.0'da (31 Temmuz 2026) duruyor. Ayrıca #24'te DOCX biçimini bozduğu bildirilmiş
 
 ## Repo sağlığı
-- Son commit: 17 Aralık 2026 · Yıldız: **13.214** · Fork: 395 · Açık issue: 1 (özellik isteği #21) · Son sürüm: yok (GitHub release/tag yok; README'de "Engine v2.8" rozeti)
-- Değerlendirme: aktif — 10 Temmuz 2026'da açılmış, 5 ayda 13.2K yıldız; son push 17 Aralık 2026. Ancak son dönemdeki hareket ağırlıkla tanıtım sitesi/dokümantasyon PR'ları; motor kapalı ve sürüm etiketlenmiyor.
+- **Canlı (2026-12-22):** Yıldız: **13.223** · Fork: **395** · Açık issue/PR: **1** · Son commit: **2026-12-17** · Son sürüm: **yok** · Son push: 2026-12-17 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit ve son push 2026-12-17 (5 gün önce); hareket sürüyor ancak GitHub release/tag hâlâ yok.
 
 ## Best practices
 - **Denemeden önce kendi kurumunuzun dedektörüyle doğrulayın:** Aracın çıktısını GPTZero/QuillBot/Turnitin benzeri bir kontrolle deneyin; issue'lardaki %100 AI şikâyetleri nedeniyle "kesin atlatır" iddiasına güvenmeyin.

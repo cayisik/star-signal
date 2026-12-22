@@ -29,8 +29,8 @@ deepseek-harness (`dsh`), DeepSeek AI'ın 13 Ağustos 2026'da yayımladığı, C
 - Bilinen preview hataları: `CLAUDE.md` + `AGENTS.md` ikisi birden okunduğu için özdeş dosyalar bağlamı iki kez enjekte ediyor; üçüncü taraf uyumluluk listesi ince (41 uyumlu / 219 dikkat gerektiriyor)
 
 ## Repo sağlığı
-- Son commit: **17 Aralık 2026** · Yıldız: **298.155** · Açık issue: **0** (Issues kapalı, Discussions kullanılıyor — backlog buradan okunamıyor) · Son sürüm: **yok** (GitHub Release yayınlanmamış; alpha etiketleri var, `releases/latest` 404) · Oluşturma: 13 Ağustos 2026 · Arşivlenmedi
-- Değerlendirme: **aktif** — 4 ayda ~298K yıldız ve günlük commit; ancak "aktif" ile "üretime hazır" aynı şey değil, preview etiketi sürüyor
+- **Canlı (2026-12-22):** Yıldız: **298.483** · Fork: **37.620** · Açık issue/PR: **0** · Son commit: **2026-12-17** · Son sürüm: **yok** · Son push: 2026-12-17 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit 2026-12-17 (5 gün önce); yıldız 298.483'e ulaşmış, Issues kapalı ve GitHub release hâlâ yok.
 
 ## Best practices
 - **Pilot kurulum (izole makine/VM):** Üretim kimlik bilgisi, SSH anahtarı, tarayıcı profili olmayan tek kullanımlık bir VM veya konteynerde çalıştır → önce token tüketimini küçük görevde ölç, sonra dene.

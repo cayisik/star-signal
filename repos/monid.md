@@ -30,8 +30,8 @@ Monid, AI ajanlarının tek bir bakiye ve anahtarla 2.000'den fazla ücretli ara
 - Eylül 2026 itibarıyla gizlilik politikası/şartlar eksikliği ve anahtar başına harcama limiti olmaması ciddi kurumsal engeller (sonradan kısmen düzelmiş olabilir).
 
 ## Repo sağlığı
-- Son commit: 2026-12-03 · Yıldız: ~6.236 · Açık issue: 267 · Son sürüm: catalog-v0.0.5 (2026-11-03)
-- Değerlendirme: aktif (Aralık 2026 itibarıyla düzenli commit, hızlı büyüyen ekip)
+- **Canlı (2026-12-22):** Yıldız: **6.070** · Fork: **831** · Açık issue/PR: **258** · Son commit: **2026-12-21** · Son sürüm: **catalog-v0.0.5** (2026-11-03) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit 2026-12-21 ve son push 2026-12-21 ile günlük geliştirme sürüyor; 6.070 yıldız ve 258 açık issue/PR hızlı büyümeyi gösteriyor (son sürüm 2026-11-03).
 
 ## Best practices
 - **Senaryo:** Kendi API'nizi kataloğa eklemek → **Nasıl kullanılır:** `connectors/exa` konektörünü şablon alın, `provider.ts` + `endpoints/<ad>/endpoint.ts` yazın, fixture kaydedip `deno task check && deno task test` ile ağsız doğrulayın.

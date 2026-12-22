@@ -30,9 +30,8 @@ Agent Reach, tek bir CLI ve agent skill üzerinden web araması/okuması ile You
 - PyPI’de aynı adlı paketin bu repo olmadığı konusunda özellikle uyarıyor; yanlış kaynaktan kurulum riski var
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **116.828** · Fork: **10.546** · Açık issue/PR: **180** · Son push: 2026-11-24 · Son sürüm: **v1.6.1** (2026-11-01)
-- Son commit: **25 Ekim 2026** · Yıldız: **104.830** · Açık issue: **257** · Son sürüm: **v1.6.0 (23 Ekim 2026)**
-- Değerlendirme: **Çok aktif ve hızlı gelişiyor**, fakat popülerlik kararlı kanal davranışı demek değil. Sürüm 1.6’da bazı platformlar için yakın tarihli hata raporları var; kanal bazında kontrol etmek gerekir.
+- **Canlı (2026-12-22):** Yıldız: **122.792** · Fork: **11.157** · Açık issue/PR: **269** · Son commit: **2026-12-22** · Son sürüm: **v1.6.2** (2026-12-12) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit ve push 2026-12-22 (bugün); 122.792 yıldıza ulaşan repo 2026-12-12'de v1.6.2 sürümünü yayımladı.
 
 ## Best practices
 - **İlk kurulum:** Yalnızca resmi GitHub release/install yönergesini kullan; PyPI’deki `agent-reach` paketini kurma. `agent-reach setup` sonrasında `agent-reach channels` ve `agent-reach doctor --text` ile durumu incele.

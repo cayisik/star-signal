@@ -30,10 +30,8 @@ PDF ve doküman görüntülerini ajanların kullanabileceği yapıya çeviriyor:
 - **Dil/ekosistem:** dokümantasyon ağırlıklı Çince/İngilizce; WeChat/Discord merkezli destek; kurumsal SLA yok.
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **4.388** · Fork: **306** · Açık issue/PR: **33** · Son push: 2026-11-06 · Son sürüm: yok
-- Son commit: **24 Ekim 2026** · Yıldız: **3.353** · Fork: 236 · Açık issue: **19** · Açık PR: 6 · Birleşmiş PR: 3
-- Sürüm: **yok** · 14 commit · 2 katkıcı · HF'de OXR-1.0 ağırlıkları · Docker/vLLM kurulumu
-- Değerlendirme: **erken araştırma/model yayını** — kod ve ağırlık var, üretim desteği ve sürüm disiplini yok; hızlı denemek için uygun, üretim için riskli.
+- **Canlı (2026-12-22):** Yıldız: **4.729** · Fork: **332** · Açık issue/PR: **33** · Son commit: **2026-11-06** · Son sürüm: **yok** · Son push: 2026-11-06 · Arşiv: hayır
+- Değerlendirme: **bakımda** — Son commit ve son push 2026-11-06'da (46 gün önce), yayınlanmış sürüm yok; 5 Ekim 2026'da açılan araştırma deposu 4.729 yıldıza ulaştı ama 1,5 aydır yeni commit almıyor.
 
 ## Best practices
 - **Senaryo:** Hızlı deneme → **Nasıl kullanılır:** Ücretsiz API/demo ile çıktı kalitesini kendi belgelerinizde ölçün; sonra Docker all-in-one ile 24 GB GPU'da düşük eşzamanlılıkta çalıştırın.

@@ -30,8 +30,8 @@ SolidCraft, Fusion 360 tarzı parametrik 3D modelleme akışını (kısıtlı es
 - Web sürümü tarayıcı deposuna yazar; önemli işi dışa aktarmadan arşivlemek riskli
 
 ## Repo sağlığı
-- **Canlı (2026-12-21):** Yıldız: **22.411** · Fork: **3.270** · Açık issue: **5.296** (+ 1.656 açık PR; API toplamı 6.952) · Son commit: 2026-12-21 · Son sürüm: **v0.69.0** (21 Ara 2026, prerelease) — GitHub "latest" etiketi **v0.68.0** (19 Ara 2026)
-- Değerlendirme: **aktif** — 2,5 ayda 22 bin yıldız, günlük commit, 2 günde bir sürüm; ama olgunluk ve issue düzeni düşük.
+- **Canlı (2026-12-22):** Yıldız: **22.507** · Fork: **3.289** · Açık issue/PR: **7.105** · Son commit: **2026-12-22** · Son sürüm: **v0.69.1** (2026-12-22) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit ve son sürüm v0.69.1 aynı gün (2026-12-22) çıkmış; yıldız 1 günde 22.411'den 22.507'ye, açık issue/PR 6.952'den 7.105'e ulaşmış.
 
 ## Best practices
 - **İlk deneme:** Tarayıcıda `solidcraft.io/app` aç → paketli örnek tasarımı yükle → bir parametreyi değiştirip zaman çizelgesinin yeniden kurulmasını izle → beğenirsen masaüstü sürümünü kur. Kurulumdan önce 10 dakikalık değerlendirme yeter.

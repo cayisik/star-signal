@@ -29,8 +29,8 @@ HGhub, içerik barındırmayan genel amaçlı bir video oynatıcıdır: uygulama
 - **Dağıtım/güven sinyalleri:** yalnızca Çince doküman; iOS IPA imzasız; repo 2026-11-03'te oluşturulmuş — topluluk (NodeSeek) bunun daha önce silinen HGhub'un "yeniden doğuşu"/yeniden yazımı olduğunu söylüyor; eski API/şifre çözme kodu kaldırılmış, eski hesaplar/geçmiş taşınmıyor
 
 ## Repo sağlığı
-- **Canlı (2026-12-21):** Yıldız: **15.155** · Fork: **10.002** · Açık issue: **25** · Son commit: 2026-12-14 · Son push: 2026-12-18 · Son sürüm: **v0.0.11** (2026-12-14) · Arşivli: hayır
-- Değerlendirme: aktif — 3 Kasım 2026'da oluşturuldu, ~7 haftada 15K yıldız ve 10K fork; son sürümden sonra da push devam ediyor, PR'lar düzenli merge ediliyor.
+- **Canlı (2026-12-22):** Yıldız: **15.199** · Fork: **10.011** · Açık issue/PR: **25** · Son commit: **2026-12-14** · Son sürüm: **v0.0.11** (2026-12-14) · Son push: 2026-12-18 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit 14 Aralık 2026 (8 gün önce), son push 18 Aralık 2026; 3 Kasım 2026'da açılan repo ~7 haftada 15,2K yıldız ve 10K forka ulaştı.
 
 ## Best practices
 - **Önce hassas olmayan bir cihazda deneme:** Windows 11 x64 veya Android 14 (API 35) APK kur; eklentisiz aç, eklenti merkezinde bir eklentiyi dosyadan içe aktar, oynatmayı ve geçmişin kaydedildiğini kontrol et. Ana platformlar dışında (macOS/iOS/Linux) davranışı doğrulanmış sayma.

@@ -30,10 +30,8 @@ Manim Community Edition'ın (3Blue1Brown'un matematik animasyonlarının arkası
 - Ekip geçmişinde tartışma: Haziran 2026'da kapalı kaynak tarayıcı editörleri HN/Reddit'te "açık kaynağı yeniden yazıp kapatanlar" eleştirisi aldı; ekip motoru sıfırdan yazdıklarını açıkladı — bu repo MIT açık kaynak olsa da topluluk şüpheciliği sürüyor
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **2.992** · Fork: **214** · Açık issue/PR: **42** · Son push: 2026-11-30 · Son sürüm: **v0.1.1** (2026-10-07)
-- Son commit: 15 Eki 2026 (bugün) · Yıldız: ~1,3k · Fork: ~85 · Açık issue: 0 · Açık PR: 8
-- Son sürüm: v0.1.x (Eki 2026; PyPI + npm'de yayında) · 190 commit · Ekip ~7 aydır geliştiriyor, public lansman 10 Eki 2026
-- Değerlendirme: **aktif ama çok genç** (0 açık issue + yoğun CI/test altyapısı bakımın ciddi olduğunu gösteriyor; ama v0.1.x ve API olgunluğu henüz kanıtlanmadı)
+- **Canlı (2026-12-22):** Yıldız: **3.133** · Fork: **228** · Açık issue/PR: **51** · Son commit: **2026-10-24** · Son sürüm: **v0.1.1** (2026-10-07) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son push 2026-12-21 yalnız dependabot dalına; varsayılan dal main'in son commit'i 2026-10-24 (59 gün önce) ve son sürüm v0.1.1 (2026-10-07) — main üzerinde bakım durmuş görünüyor.
 
 ## Best practices
 - **Senaryo:** Agent'la hızlı açıklayıcı video üretimi → **Nasıl kullanılır:** Agent'a `https://manimgx.academa.ai/llms.txt` adresini gösterip "ManimGX kur, X konusunda 3D animasyon yap ve aç" de; her iterasyonda `manimgx inspect` ile storyboard ve layout hatalarını (kesilen içerik, üst üste binen metin) kontrol ettir

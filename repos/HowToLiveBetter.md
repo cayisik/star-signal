@@ -30,8 +30,8 @@
 - "Biliyorum ama yapamıyorum" sorunu çözülmez: yazar da envanterin çoğunu yapmadığını söyler; kitap bir bilgi aracıdır, alışkanlık değiştirme aracı değildir
 
 ## Repo sağlığı
-- Son commit: 2026-12-21 · Yıldız: **79.800** · Fork: **7.075** · Açık issue: **15** · Son sürüm: **epub-latest** (yayımlanma 2026-09-18, otomatik güncellenen EPUB/PDF/HTML/Anki paketi) · Oluşturulma: 2026-09-07 · Arşivlenmemiş
-- Değerlendirme: aktif — 7 Eylül 2026'da açıldı, ~3,5 ayda 79.800 yıldız ve bugün (21 Aralık 2026) taze commit; ancak yıldızların büyük kısmı GitHub dışından (WeChat/Weibo/Xiaohongshu/Bilibili üzerinden PDF yayılımı) geldi ve bakım tek yazara + Claude Code'a dayanıyor
+- **Canlı (2026-12-22):** Yıldız: **79.851** · Fork: **7.082** · Açık issue/PR: **15** · Son commit: **2026-12-21** · Son sürüm: **epub-latest** (2026-09-18) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit 21 Aralık 2026 (1 gün önce), 79.851 yıldız; epub-latest sürümü 18 Eylül 2026'da kalmış olsa da içerik güncellemeleri commit olarak akıyor.
 
 ## Best practices
 - **Çin'de yaşıyorsan, belirli bir karardan önce:** Online tarama sayfasında maliyet "para yok" ve çaba "yok" filtreleriyle başla, ardından kanıt derecesine ve "kime yarar" sütununa bak; rakamı görmeden maddeyi 'yaptım' sayma

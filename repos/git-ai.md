@@ -31,10 +31,8 @@ Klasik Git, saatlerce çalışıp tek push yapan insanlar için tasarlandı; bin
 - **Benchmark tekrarlanmamış:** 0.3.0 ağacında iki koşu; 0.4.0 için tekrarlanmamış.
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **935** · Fork: **95** · Açık issue/PR: **4** · Son push: 2026-11-22 · Son sürüm: **v0.4.2** (2026-11-05)
-- Son commit: **5 Kasım 2026** · Yıldız: **1.036** · Fork: 106 · Açık issue: **1** (lisans) · Açık PR: 1 · Birleşmiş PR: 5
-- Son sürüm: **v0.4.0 (23 Ekim 2026)**, toplam 5 · 403 commit · 4 katkıcı · ~30 MB repo
-- Değerlendirme: **aktif ama erken** — hızlı geliştirme ve ciddi test var; lisans sorunu ve ölçek kanıtı üretim öncesi çözülmeli.
+- **Canlı (2026-12-22):** Yıldız: **871** · Fork: **95** · Açık issue/PR: **4** · Son commit: **2026-11-05** · Son sürüm: **v0.4.2** (2026-11-05) · Son push: 2026-11-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son push tam 30 gün önce (2026-11-22) ile eşikte kaldığı için aktif; ancak varsayılan daldaki son commit 47 gün önce (2026-11-05) ve son sürüm v0.4.2 (2026-11-05), tempo belirgin yavaşladı.
 
 ## Best practices
 - **Senaryo:** Denemek → **Nasıl kullanılır:** `examples/graft/quickstart.sh` ile tek makinede sunucu+cache+iki ajan+land akışını çalıştır; `_build/bin/graft` komutlarını keşfet.

@@ -29,8 +29,8 @@ NX2Apple, kendi Switch oyun dökümlerinizi (NSP/XCI ve kendi `prod.keys` dosyan
 - **Disk maliyeti ve issue yükü:** oyun başına GB'larca `romfs.img` + boru hattı arşivi (ör. yaklaşık 2 GB ek); 2 aylık projede 101 açık issue ve yüksek trafik, çatal upstream'e bağımlı
 
 ## Repo sağlığı
-- **Canlı (2026-12-21):** Yıldız: **10.718** · Fork: **1.261** · Açık issue/PR: **101** · Son commit: **2026-12-20** · Son sürüm: **v1.5.5** (2026-12-20) · Son push: 2026-12-21 · Oluşturulma: 2026-10-20 · Lisans MIT, arşivlenmemiş
-- Değerlendirme: **aktif** — 2 ayda 10.7K yıldız, haftalık sürüm, PR tabanlı katkı; ancak hızlı değişen, issue yükü yüksek genç bir proje.
+- **Canlı (2026-12-22):** Yıldız: **10.761** · Fork: **1.264** · Açık issue/PR: **104** · Son commit: **2026-12-20** · Son sürüm: **v1.5.5** (2026-12-20) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit 2026-12-20, son push 2026-12-22, son sürüm 2026-12-20 (v1.5.5); 2 ayda 10.761 yıldıza ulaşan haftalık sürüm temposu sürüyor.
 
 ## Best practices
 - **Senaryo:** İlk deneme, tek oyun (ör. Hades II veya Animal Crossing) → **Nasıl kullanılır:** Sürümü indir, sağ tık→Aç ile başlat, kurulumda "Download repository" ile `~/NX2Apple` klonunu çek, Xcode 27.2'yi ayrı isimle kurup Settings→Tools'tan seç, önce **This Mac** hedefiyle derle; stabilse aynı oyunu iPhone/iPad hedefiyle derle.

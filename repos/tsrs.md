@@ -31,10 +31,8 @@ TypeScript 7'nin (Go ile yazılmış `tsgo`) **fonksiyon fonksiyon Rust portu**;
 - **Ölçüm bağımsızlığı:** performans grafiği projenin kendi benchmark'ı; kendi kod tabanınızda ölçmeden karar vermeyin.
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **3.561** · Fork: **89** · Açık issue/PR: **87** · Son push: 2026-12-03 · Son sürüm: **v7.1.0-beta.tsrs9** (2026-12-03)
-- Son commit: **5 Kasım 2026** · Yıldız: **2.786** · Fork: 59 · Açık issue: **16** · Açık PR: 22 · Birleşmiş PR: **586**
-- Son sürüm: **v0.22.0 (5 Kasım 2026)**, toplam 8 · 2.070 commit · 13 katkıcı · ~42,7 MB repo
-- Değerlendirme: **çok aktif ve ciddi** — haftalık sürüm, gerçek uyum kapıları; ancak 0.x ve beta TypeScript hedefiyle üretimde temkinli olunmalı.
+- **Canlı (2026-12-22):** Yıldız: **3.794** · Fork: **98** · Açık issue/PR: **126** · Son commit: **2026-12-21** · Son sürüm: **v7.1.0** (2026-12-18) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit 2026-12-21, son push 2026-12-22 ve son sürüm v7.1.0 (2026-12-18) ile haftalık sürüm temposu sürüyor.
 
 ## Best practices
 - **Senaryo:** CI'da hız → **Nasıl kullanılır:** Önce `tsrs --noEmit` (varsayılan, TypeScript davranışı), sonra `--fast` ile süre/bellek ölçün; tanılama farkı çıkarsa fast'i yalnızca güvenli projelerde kullanın ve iki modu ayrı job'larda çalıştırın.

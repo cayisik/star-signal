@@ -31,9 +31,8 @@ SoduWork, kodlama ajanı harness'larını (Pi, OpenCode, DeepSeek Harness, Qwen 
 - Bağımsız değerlendirme yok denecek kadar az: topluluk yorumları ağırlıkla lansman/derleme sitelerinden; tarafsız kullanıcı deneyimi veya benchmark bulunmuyor
 
 ## Repo sağlığı
-- Son commit: 2026-12-21 · Yıldız: **10.435** · Açık issue: 94 (15 issue + 79 PR) · Son sürüm: **v1.14.2** (2026-12-10)
-- Değerlendirme: **aktif** — Son push 2026-12-21, günlük merge trafiği var, 11 release yayınlanmış; ancak repo 2026-10-29 doğumlu, açık PR yükü yüksek ve lisansı bugün değişti. Fork: 1.053 · Lisans: MITNC-1.0 (source-available, NOASSERTION)
-
+- **Canlı (2026-12-22):** Yıldız: **10.435** · Fork: **1.054** · Açık issue/PR: **93** · Son commit: **2026-12-22** · Son sürüm: **v1.14.2** (2026-12-10) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit ve push bugün (2026-12-22), son sürüm v1.14.2 12 gün önce (2026-12-10); 10.435 yıldız ve 93 açık issue/PR ile tempolu geliştirme sürüyor.
 ## Best practices
 - **İlk deneme (tek kişi, hassas olmayan repo):** Kaynaktan `sh start.sh --desktop` → admin şifresi belirle → Model catalog'da sağlayıcı ekle, ardından aynı sağlayıcıda **Add model** ile sohbet modelini tanımla → küçük bir görevle Pi'de dene. Kendi Hub adresini seç ki trafik barındırılan servise gitmesin.
 - **Ekip kurulumu:** `python3 ops/self-host/deploy.py up` + `credentials` → Hub'ın önüne HTTPS ters vekil koy → runner'ları yalnızca güvendiğin Hub'a bağla. Runner'ları sandbox sanma; ayrı kullanıcı/makinede çalıştır.

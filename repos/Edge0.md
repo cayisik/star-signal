@@ -31,9 +31,8 @@ Edge0, seyrek (MoE) büyük dil modellerinin tüm ağırlıklarını belleğe s�
 - Bilinen açık hatalar: M2 Ultra'da Metal sürümünün prefill sırasında çıkması (#322), Windows'ta araç içeren isteklerde çökme (#244), Windows imzasız çalıştırılabilir dosyalarını engellemesi (#207), AMD/Vulkan talebi (#197) ve iOS örnek uygulama donmaları (#363)
 
 ## Repo sağlığı
-- **Canlı 2026-12-21:** Son commit: 2026-12-01 · Yıldız: **11.248** · Açık issue/PR: 15 · Son sürüm: **v0.3.2** (2026-11-28)
-- Değerlendirme: aktif — 8 Eylül 2026'da açıldı, ~3,5 ayda 11,2 bin yıldız; son 2 ayda 5+ sürüm ve neredeyse günlük commit; ancak son commit 20 gün önce, açık issue sayısı düşük ve sorunlar ağırlıklı olarak platform/performans raporları
-- Diğer: 1.505 fork · 666 izleyici · 1 açık PR · varsayılan dal `main` · GitHub Releases'te Windows/macOS uygulaması
+- **Canlı (2026-12-22):** Yıldız: **11.429** · Fork: **1.509** · Açık issue/PR: **16** · Son commit: **2026-12-01** · Son sürüm: **v0.3.2** (2026-11-28) · Son push: 2026-12-01 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit ve son push 2026-12-01 (21 gün önce), son sürüm 2026-11-28'de v0.3.2; 8 Eylül 2026'da açılan repo 3,5 ayda 11.429 yıldız ve 1.509 fork'a ulaşmış, 30 gün eşiği içinde.
 
 ## Best practices
 - **İlk deneme (tek NVIDIA kart):** Depoyu klonla, `edge0-strata` için Linux/Windows derleme adımlarını, ardından `edge0-infer` derlemesini izle; model klasörünü (ör. `Edge0-145B-q3k`) tek başına `edge0-infer serve --model ...` komutuna ver, `Listening: http://127.0.0.1:8000` satırını gör, `curl` ile `edge0_145b` model adını kullanarak duman testi yap.

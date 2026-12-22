@@ -30,10 +30,8 @@ AI ajanları görüntüyü ve kodu üretebiliyor ama ürettikleri sesi "duyamıy
 - **GUI yok:** Çıktı terminal/JSON; tasarım ekibi için görsel bir dinleme arayüzü yok (gallery statik sayfa).
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **6.351** · Fork: **468** · Açık issue/PR: **3** · Son push: 2026-11-22 · Son sürüm: **v1.0.0** (2026-11-20)
-- Son commit: **22 Ekim 2026** · Yıldız: **3.921** · Fork: 248 · Açık issue: **4** · Açık PR: **10** · Birleşmiş PR: 3
-- Son sürüm: **v0.4.0 (22 Ekim 2026)**, toplam 3 · 40 commit · 1 katkıcı · 5.751 indirme
-- Değerlendirme: **durgunlaşmış / erken** — ilk sürümden bu yana hızlı çıkmış, sonra durmuş; PR kuyruğu birikmiş.
+- **Canlı (2026-12-22):** Yıldız: **7.624** · Fork: **624** · Açık issue/PR: **8** · Son commit: **2026-12-19** · Son sürüm: **v1.0.0** (2026-11-20) · Son push: 2026-12-19 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit ve son push 2026-12-19 (3 gün önce), son sürüm 2026-11-20'de v1.0.0; 6,3 binden 7.624 yıldız ve 624 fork'a çıkmış, 8 açık issue/PR ile yeniden hareketlenmiş.
 
 ## Best practices
 - **Senaryo:** Ajanın ses seçimini doğrulamak → **Nasıl kullanılır:** `earshot match dosya.ogg "derin tok mekanik tuş sesi" --alts "..."` ile verdict ve z'yi oku; "strong" sonucu tek başına yeterli sayma, alternatifleri de karşılaştır.

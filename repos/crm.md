@@ -31,8 +31,8 @@ Comp AI'ın geliştirdiği, MIT lisanslı, kendi sunucunda çalıştırdığın 
 - "AI slop" eleştirisi ve durability iddiasına dair bağımsız soru işaretleri var (topluluk yorumları); e-posta gönderme, gelişmiş filtre/kayıtlı liste yok
 
 ## Repo sağlığı
-- **Canlı (2026-12-21):** Son commit: 22 Ekim 2026 (release; main 28 Ekim 2026) · Yıldız: **12.504** · Fork: 1.864 · Açık issue/PR: 23 · Son sürüm: **v1.16.0** (22 Ekim 2026) · Son push (herhangi bir dal): 1 Kasım 2026 (dependabot)
-- Değerlendirme: **bakımda** — Temmuz 2026'da açılıp 5 ayda 12,5K yıldıza ulaştı; Ekim sonundan beri ana dallarda commit yok, Aralık'ta hâlâ topluluk PR'ları geliyor ve issue'lar açılıyor, yani ölü değil ama tempo belirgin şekilde yavaş.
+- **Canlı (2026-12-22):** Yıldız: **12.509** · Fork: **1.866** · Açık issue/PR: **23** · Son commit: **2026-10-22** · Son sürüm: **v1.16.0** (2026-10-22) · Son push: 2026-11-01 · Arşiv: hayır
+- Değerlendirme: **bakımda** — Son commit 2026-10-22 (61 gün önce), son push 2026-11-01 (dependabot); son sürüm v1.16.0'dan beri ana dalda yeni commit yok, açık issue/PR 23.
 
 ## Best practices
 - **İlk deneme (üretim verisi değil):** `release` dalını klonla, `.env`'e en az `BETTER_AUTH_SECRET`, `ALLOWED_SIGN_IN` ve Google/Microsoft OAuth çiftini koy, `docker compose up -d` + `bun run db:deploy` + `bun run db:seed` ile örnek pipeline'ı aç. Ajanın yazdıklarını bir hafta Agent sekmesinden izlemeden gerçek müşteri verisi bağlama.

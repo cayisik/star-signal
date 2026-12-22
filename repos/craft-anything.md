@@ -30,9 +30,8 @@ Craft Anything bir hedefi (web sitesi, masaüstü/telefon uygulaması, oyun veya
 - **Yüksek giriş eşiği:** Rust 1.97+ (kaynak derlemede), Debian/Ubuntu'da çok sayıda sistem paketi; Deep modda Ghidra gibi harici araçlar ayrıca kurulur
 
 ## Repo sağlığı
-- Son commit: 19 Aralık 2026 · Yıldız: **54.566** · Fork: **10.712** · Açık issue: **714** · Son sürüm: **v0.7.0** (8 Aralık 2026)
-- Değerlendirme: aktif — 31 Ekim 2026'da açılıp ~7 haftada 54.566 yıldıza ulaştı; günlük commit ve alpha sürümleri sürüyor, ancak issue yükü yüksek ve proje hâlâ erken alpha.
-
+- **Canlı (2026-12-22):** Yıldız: **54.787** · Fork: **10.742** · Açık issue/PR: **683** · Son commit: **2026-12-22** · Son sürüm: **v0.7.0** (2026-12-08) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit 2026-12-22 (bugün), son sürüm v0.7.0 (2026-12-08); 31 Ekim 2026'dan beri 7 haftada 54.787 yıldız, 683 açık issue birikmiş.
 ## Best practices
 - **Küçük hedefle pilot:** Önce tek sayfalık bir site veya basit bir oyunu (ör. yılan oyunu) Clean room modunda başlatın → karşılaştırma listesini okuyun → farkları tek tek onaylayın. Büyük hedefe ilk denemede Deep ile girmeyin.
 - **Ajanı önce hazırlayın:** `craft-anything-cli doctor` çalıştırıp eksik ajan/motoru görün → Claude Code girişinin çalıştığını doğrulayın; sonra `rebuild` komutunu terminalden deneyin.

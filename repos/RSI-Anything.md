@@ -30,9 +30,8 @@ Kodun bir aday çözüm üretmesini, bir "dünya modeli"nin (JEPA-Anything) bu a
 - Yıldız sayısı (735) henüz kod kullanımına değil, arXiv makalesinin popülaritesine işaret ediyor; üretim kullanımı için olgunluk kanıtı yok
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **1.226** · Fork: **129** · Açık issue/PR: **4** · Son push: 2026-10-13 · Son sürüm: **assets-v1** (2026-10-10)
-- Son commit: 13 Eki 2026 (2 gün önce) · Yıldız: 735 · Açık issue: 4 · Son sürüm: `assets-v1` (10 Eki 2026, "Code repair reproduction assets v1")
-- Değerlendirme: **aktif** — haftalık commit temposu, hızlı PR/issue yanıtları; ancak proje henüz 1 haftalık, "durgunluk" mu "ivme" mi ayrımı için erken
+- **Canlı (2026-12-22):** Yıldız: **1.267** · Fork: **133** · Açık issue/PR: **5** · Son commit: **2026-10-13** · Son sürüm: **assets-v1** (2026-10-10) · Son push: 2026-10-13 · Arşiv: hayır
+- Değerlendirme: **bakımda** — Son commit ve son push 2026-10-13 (70 gün önce), son sürüm assets-v1 (2026-10-10); 1.267 yıldız ve 5 açık issue/PR ile 2 aydır yeni commit yok.
 
 ## Best practices
 - **Senaryo:** Makaleyi derinlemesine anlamak → **Nasıl kullanılır:** Önce GitHub + arXiv 2610.13912'i okuyun, sonra `docs/benchmarks.md` ile metrik tanımlarını ve `docs/reproduction.en.md`'deki A800 donanım uyarılarını kontrol edin; `recorded` modunun GPU mimarisine duyarlı olduğunu baştan bilin.

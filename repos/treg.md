@@ -29,8 +29,8 @@ treg, ajanların ihtiyaç duyduğu dış servisleri (SEO/backlink, kişi–şirk
 - **Bağımsız topluluk kanıtı zayıf:** Proje çok yeni (~5 ay); ilk elden kullanıcı şikâyeti/incelemesi neredeyse yok, mevcut yazılar tanıtım ve tedarikçi blog'ları ağırlıklı
 
 ## Repo sağlığı
-- **Canlı (2026-12-21):** Yıldız: **11.182** · Fork: **1.318** · Açık issue/PR: **671** · Son commit: 2026-12-21 · Son sürüm: **v1.3.3** (2026-12-21) · Oluşturma: 2026-07-15 · Boyut: ~181 MB
-- Değerlendirme: **aktif** — bugün (21 Aralık 2026) commit ve sürüm var; çok hızlı geliştiriliyor, issue yükü yüksek, arşivlenmemiş.
+- **Canlı (2026-12-22):** Yıldız: **11.213** · Fork: **1.325** · Açık issue/PR: **674** · Son commit: **2026-12-22** · Son sürüm: **v1.3.3** (2026-12-21) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit bugün (2026-12-22) ve son sürüm v1.3.3 (2026-12-21); çok hızlı geliştirme sürüyor, 674 açık issue/PR yükü dikkat çekiyor.
 
 ## Best practices
 - **Önce hosted pilot, sonra self-host:** `curl -fsSL https://treg.to/install.sh | sh` → `treg login` → `treg catalog search "..."` → `treg call ...` → `treg balance`. Hosted'da maliyet ve kaliteyi bir hafta ölçmeden kendi sunucunuza (Fernet anahtarı, Postgres, backup, dashboard build) geçmeyin.

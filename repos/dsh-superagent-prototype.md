@@ -28,8 +28,8 @@ DeepSeek Harness (DSH) için bir eklenti paketi (bundle) olarak yayınlanmış d
 - Model sağlayıcısı DSH profiline bağlı; diğer arka uçlar doğrulanmamış, topluluk geri bildirimi (HN gönderisi 9 puan, yorum yok) yıldız sayısının çok altında
 
 ## Repo sağlığı
-- **Canlı (2026-12-21):** Son commit: 31 Ekim 2026 · Yıldız: **25.652** · Fork: 3.272 · Açık issue: 0 (issue sekmesi kapalı) · Son sürüm: yok (sürüm etiketi/release yok, package.json 0.1.0 private) · Son push: 3 Kasım 2026 · Oluşturma: 31 Ekim 2026
-- Değerlendirme: **durgun** — tek commit'lik araştırma prototipi olarak yayınlanmış, ~7 haftadır yeni commit/sürüm yok; yıldız ve fork ilgisi yüksek ama aktif bakım veya sorun takibi görünmüyor.
+- **Canlı (2026-12-22):** Yıldız: **25.659** · Fork: **3.275** · Açık issue/PR: **0** · Son commit: **2026-10-31** · Son sürüm: **yok** · Son push: 2026-11-03 · Arşiv: hayır
+- Değerlendirme: **bakımda** — Son commit 2026-10-31 (52 gün önce), son push 2026-11-03 (49 gün önce) ve sürüm yok; tek commit'lik araştırma prototipi 25.659 yıldıza ulaşmış olsa da 31–90 gün aralığında yalnızca hafif bakım görünümünde.
 
 ## Best practices
 - **Dikkat bütçesi ve yetkiyi ayırmak:** `000-philosophy.md` + `002-authorization.md`'yi (≈10 dk) oku, kendi triage botunda önce `observe` benzeri "kaydet ama uygulama" modu ekle → sonra izin listesini daralt.

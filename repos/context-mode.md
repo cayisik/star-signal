@@ -28,9 +28,8 @@ Context Mode, kodlama ajanının okuduğu dosyaları, çalıştırdığı komutl
 - **Sözcüksel arama, anlamsal değil:** FTS5 kelime eşleştirir, anlam değil. Sorguyu `grep` gibi yazmak gerekir; yanlış kelime seçimi gürültülü veya eksik sonuç verir. Ayrıca her ajana hook+MCP+skill kurmak, ajan tuhaflaştığında debug edilecek bir parça daha demek.
 
 ## Repo sağlığı
-- Son commit: 2026-12-21 · Yıldız: 43.484 · Fork: 2.867 · Açık issue: 34 · Son sürüm: v2.2.23 (2026-12-21)
-- Değerlendirme: **aktif** — Şubat 2026'da açıldı, bugün hem sürüm hem commit var, CI 11 ajanı Linux/macOS/Windows'ta gerçek binary ile sınıyor; ancak tek ana geliştirici ve çok hızlı sürüm temposu risk.
-
+- **Canlı (2026-12-22):** Yıldız: **43.747** · Fork: **2.880** · Açık issue/PR: **42** · Son commit: **2026-12-22** · Son sürüm: **v2.2.23** (2026-12-21) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit 2026-12-22 (bugün), son sürüm v2.2.23 (2026-12-21, 1 gün önce); 43.747 yıldızla hızlı sürüm temposu sürüyor.
 ## Best practices
 - **Senaryo:** Büyük log/test çıktısı ayıklamak → **Nasıl kullanılır:** Ajanın tam çıktıyı okumasına izin verme; `ctx_execute` ile sayma/filtreleme scripti yazdır (ör. "authentication failure say, en çok gelen 3 hostu ver"), dönen kısa cevabı `ctx_search` ile doğrula. İlk işin sonunda `/ctx-stats` (OpenCode'da "Call ctx_stats and show me the report") ile tasarrufu kendin ölç; 10 KB altı satırların manşete dahil olmadığını unutma.
 - **Senaryo:** Doküman/API/büyük dosya araştırması → **Nasıl kullanılır:** WebFetch ve büyük `Read` hook tarafından kum havuzuna gönderilir; gerekirse `ctx_index` ile sayfayı/dosyayı dizine alıp `ctx_search` sorgularını grep mantığıyla (tam ifade, alan adı) yaz. Arama sonucu gürültülüyse sorguyu daralt, tüm çıktıyı bağlama geri dökme.

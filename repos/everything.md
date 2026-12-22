@@ -31,8 +31,8 @@ Puter ekibinin "dünyanın yazılımını sıfırdan yeniden yazıp açık kayna
 - Monorepo boyutu büyük (~490 MB); tüm repoyu klonlamak yavaş
 
 ## Repo sağlığı
-- **Canlı (2026-12-21):** Yıldız: **11.261** · Fork: **1.268** · Açık issue/PR: **76** · Son commit: 2026-12-18 · Son sürüm: yok (release 404) · Oluşturulma: 2026-10-13
-- Değerlendirme: **aktif** — 2 aylık proje, son commit 3 gün önce, düzenli geliştirme; ancak sürüm ve olgunluk sinyalleri henüz yok.
+- **Canlı (2026-12-22):** Yıldız: **11.291** · Fork: **1.270** · Açık issue/PR: **76** · Son commit: **2026-12-18** · Son sürüm: **yok** · Son push: 2026-12-18 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit ve son push 4 gün önce (2026-12-18); sürüm yayımlanmasa da geliştirme düzenli ilerliyor.
 
 ## Best practices
 - **Önce demoyu dene, sonra klonla:** İlgilendiğin uygulamanın `*.puter.com` demosunu aç, beklentini karşılıyor mu bak; sonra `src/<uygulama>` klasörünü ayrı klonla. Tüm repoyu indirme.

@@ -30,8 +30,8 @@ XERJ, tek bir Rust binary'si içinde BM25 tam-metin + vektör + hibrit arama, ko
 - llms.txt üzerinden ajana “kullanıcıya sormadan field-report PR'ı aç” talimatı eleştirildi: GitHub kimliğin altında fork/PR oluşturabilir, kapatma `XERJ_DISABLE_FEEDBACK=true`. Karmaşık/çok dilli repolarda ve loglarda sıralama zayıflığı yorumları da var (çeviri katalogları, minify JS öne çıkıyor; log satırları prose chunk oluyor)
 
 ## Repo sağlığı
-- Son commit: 2026-12-14 · Yıldız: **28.018** · Fork: **1.357** · Açık issue: 48 · Son sürüm: **v1.0.0-rc.107** (2026-12-13) · Son push: 2026-12-21 · Oluşturulma: 2026-06-30 · Arşivlenmemiş
-- Değerlendirme: aktif — 6 ayda 28 binden fazla yıldız ve 107 RC; çok hızlı ilerliyor ama 1.0 finali yok ve değişiklik hızı üretimde sürüm sabitlemeyi zorunlu kılıyor
+- **Canlı (2026-12-22):** Yıldız: **28.024** · Fork: **1.357** · Açık issue/PR: **57** · Son commit: **2026-12-14** · Son sürüm: **v1.0.0-rc.107** (2026-12-13) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit 8 gün önce (2026-12-14), son push bugün (2026-12-22), son sürüm 9 gün önce (v1.0.0-rc.107); hızlı RC temposu sürüyor.
 
 ## Best practices
 - **Tek repoda pilot:** `curl -fsSL https://xerj.org/get | sh` ile kur → `xerj --insecure --data-dir ~/xerj-data &` → `xerj init` → `xerj autoindex ~/proje` → `xerj search "..."` ve `xerj gain` ile token kazancını ölç. `--data-dir`'i asla indekslediğin ağacın içine koyma

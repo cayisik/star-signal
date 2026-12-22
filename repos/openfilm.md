@@ -32,8 +32,8 @@ OpenFilm, Claude Code, Codex, Cursor gibi herhangi bir kodlama ajanını video y
 - 34 açık issue ve yüksek değişim hızı; ücretli OpenFilm hesabı/kredi modelinin fiyatları açıkça yayınlanmıyor
 
 ## Repo sağlığı
-- Son commit: 21 Aralık 2026 · Yıldız: **11.021** · Açık issue: **34** · Son sürüm: **v0.5.8** (18 Aralık 2026) · Fork: 1.137 · Oluşturma: 4 Ekim 2026 · Arşivli: hayır
-- Değerlendirme: **aktif** — neredeyse günlük commit, iki günde bir sürüm; proje 2,5 aylık ve çok hızlı büyüyor, kırıcı değişim riski yüksek.
+- **Canlı (2026-12-22):** Yıldız: **11.059** · Fork: **1.146** · Açık issue/PR: **12** · Son commit: **2026-12-21** · Son sürüm: **v0.5.8** (2026-12-18) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit ve son push dün (2026-12-21), son sürüm 4 gün önce (v0.5.8, 2026-12-18); neredeyse günlük commit ve sık sürüm temposu sürüyor.
 
 ## Best practices
 - **Senaryo:** Claude Code/Codex ile ilk tanıtım videosu → **Nasıl kullanılır:** Önce `npx skills add openfilm/openfilm` kur, boş bir klasörde "Make a 20-second launch video for my CLI, with music" gibi net bir brief ver. Çıktıyı `npx openfilm open` ile Studio'da aç, `look`/check ile kareleri doğrula; 6-20 saniyelik tek parçayla başla.

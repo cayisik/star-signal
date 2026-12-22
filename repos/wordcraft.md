@@ -33,9 +33,8 @@ Ribbon arayüzü, stiller, tablolar, izleme değişiklikleri, kaynakça ve adres
 - **Kurulum sürtünmesi:** Rust derlemesi; çeviriler için ayrı `craft-i18n` checkout'u; Wayland'de XWayland veya `WORDCRAFT_WAYLAND=1`; Windows'ta GPU arka ucu seçimi (`WGPU_BACKEND`).
 
 ## Repo sağlığı
-- **Canlı (21 Aralık 2026):** Yıldız: **19.552** · Fork: **5.407** · Açık issue: **2.800** · Açık PR: **1.610** (API toplamı 4.410) · Son commit: **20 Aralık 2026** (merge #11651) · Son sürüm: **v0.21.0** (9 Aralık 2026)
-- Değerlendirme: **aktif** — canlı API `archived: false`; kullanıcı listesindeki "ARCHIVED" işareti doğrulanamadı (repo public, son push 21 Aralık 2026, günlük `v0.21.0-nightly` prerelease'leri sürüyor). Çok yüksek hızda geliştiriliyor ama olgunluk hâlâ alpha ve açık kuyruk çok büyük.
-- Diğer: 44 sürüm · 298 katkıcı · v0.21.0'da 52 asset · ilk commit 7 Ekim 2026 · 7.595 test · 517/529 özellik · ~466.300 satır Rust · açık issue+PR 4.410.
+- **Canlı (2026-12-22):** Yıldız: **19.568** · Fork: **5.416** · Açık issue/PR: **4.415** · Son commit: **2026-12-22** · Son sürüm: **v0.21.0** (2026-12-09) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit ve son push bugün (2026-12-22), son sürüm 13 gün önce (v0.21.0); yüksek hızlı geliştirme ve gecelemeler sürüyor.
 
 ## Best practices
 - **Senaryo:** Denemek → **Nasıl kullanılır:** İmzalı paketi indir (macOS DMG notarized, Windows code-signed), `--sample` ile örnek belgeyi aç; kritik dosyanın kopyasında çalış ve `wordcraft.log`u incele (okunamayan parçalar ve atlanan görseller oraya yazılır).

@@ -28,9 +28,8 @@ explainroo, Claude Code, Codex ve diğer kodlama ajanlarına konu anlatımı vey
 - Çizim ve UI demo estetiğine uygundur; fotogerçekçi video veya klasik video düzenleyici değildir
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **1.569** · Fork: **168** · Açık issue/PR: **11** · Son push: 2026-11-30 · Son sürüm: **v0.6.2** (2026-11-21)
-- Son commit: **20 Ekim 2026** · Yıldız: **661** · Açık issue: **0** · Son sürüm: **v0.4.1 (20 Ekim 2026)**
-- Değerlendirme: **Aktif fakat erken aşama.** Ekim içinde hızlı sürüm çıkarmış; son commit ve sürüm aynı tarihte. GitHub sayfasındaki güncellenme zamanı yeni kod commit’i anlamına gelmiyor.
+- **Canlı (2026-12-22):** Yıldız: **1.714** · Fork: **195** · Açık issue/PR: **12** · Son commit: **2026-11-26** · Son sürüm: **v0.6.2** (2026-11-21) · Son push: 2026-11-30 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit 26 gün önce (2026-11-26), son push 2026-11-30 ve son sürüm v0.6.2 (2026-11-21); 30 gün eşiğine yaklaşmış ama hâlâ aktif.
 
 ## Best practices
 - **Eğitici video:** Önce kısa senaryo taslağı oluştur; sahne metnini ve telaffuzu yayın öncesi dinleyip düzelt.

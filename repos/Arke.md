@@ -31,8 +31,8 @@ Arke, Windows 10/11 için Windows Gezgini'nin (File Explorer) yerine geçmeyi he
 - AGPL-3.0: evde/işte kullanmak serbest, ama Arke'yi değiştirip dağıtır veya ağ üzerinden servis edersen kaynak açma yükümlülüğü doğar
 
 ## Repo sağlığı
-- Son commit: 21 Aralık 2026 · Yıldız: **22.183** · Açık issue: 747 · Son sürüm: v0.14.1 (20 Aralık 2026; ön sürüm v0.14.2-rc.1 aynı gün)
-- Değerlendirme: **aktif** — 8 Kasım 2026'da açıldı; günlük commit, haftada birden fazla sürüm adayı, son push bugün. Ancak tek geliştirici ve yüksek issue birikimi operasyonel risk.
+- **Canlı (2026-12-22):** Yıldız: **23.236** · Fork: **923** · Açık issue/PR: **791** · Son commit: **2026-12-21** · Son sürüm: **v0.14.1** (2026-12-20) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit 21 Aralık 2026 (1 gün önce), son sürüm v0.14.1 20 Aralık 2026'da; günlük commit temposu sürerken 791 açık issue/PR birikimi büyüyor.
 
 ## Best practices
 - **Pilot geçiş:** Önce kurulum yerine taşınabilir (portable) `arke.exe`'yi bir klasörden çalıştır; "Open folders in Arke" ayarını kapalı tutup birkaç gün 100K dosyalı klasörlerde dene, memnun kalırsan varsayılan yapıcıyı aç. Geri dönmek istersen `arke --restore-explorer`.

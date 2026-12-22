@@ -32,10 +32,8 @@ Agent skill'i (Claude Code, Antigravity, OpenCode, Codex, MiniMax Code): tek sat
 - **Kurulum boyutu:** örneklerle birlikte ~10 MB; issue tracker'da kalite gürültüsü de var (#141 gibi "AI iş değeri raporu" başlıkları).
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **30.259** · Fork: **2.581** · Açık issue/PR: **72** · Son push: 2026-10-18 · Son sürüm: **v1.1.0** (2026-10-12)
-- Son commit: **18 Ekim 2026** · Yıldız: **24.998** · Fork: 2.081 · Açık issue: **15** (71 sayısı PR'lar dahil) · Açık PR: **56**
-- Son sürüm: **v1.1.0 (12 Ekim 2026)**, toplam 2 · 153 commit · 13 katkıcı · 8 Ekim 2026'da oluşturuldu · ~12,8 MB
-- Değerlendirme: **launch sonrası durgunlaşmış** — ilk 10 günde 153 commit ve 25 bin yıldız, son 18 günde commit yok; PR/issue birikiyor, sürüm çıkmıyor. Yeni özellikler (yazdırma, Antigravity/MiniMax) yalnızca main'de, etiketsiz.
+- **Canlı (2026-12-22):** Yıldız: **32.421** · Fork: **2.779** · Açık issue/PR: **76** · Son commit: **2026-10-18** · Son sürüm: **v1.1.0** (2026-10-12) · Son push: 2026-10-18 · Arşiv: hayır
+- Değerlendirme: **bakımda** — son commit 2026-10-18'den (65 gün önce) beri geliştirme durdu, 76 açık issue/PR birikmiş ve v1.1.0 sonrası yeni sürüm çıkmadı.
 
 ## Best practices
 - **Senaryo:** Blog/docs için figür → **Nasıl kullanılır:** `/anatomy "<fikir> + gerçek sayılar"` (TTL 60s, 10 bağlantı) + nerede yaşayacağını (standalone HTML / .svg / React) ve temayı söyle; "fikri söyle, çizimi değil" — makineyi skill icat etsin.

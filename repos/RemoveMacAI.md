@@ -30,9 +30,8 @@ macOS 27, Apple Intelligence'ı kapatmak için tek bir ana anahtar sunmuyor ve i
 - Yapılandırma profili (MDM) yüklemeyi gerektiriyor; profilin cihazda kalıcı izi konusunda kullanıcı soruları var
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **6.442** · Fork: **181** · Açık issue/PR: **10** · Son push: 2026-12-03 · Son sürüm: **v1.3.0** (2026-11-30)
-- Son commit: 15 Ekim 2026 (bugün) · Yıldız: 4.727 · Açık issue: 11 (+1 açık PR) · Son sürüm: v1.1.0 (11 Ekim 2026)
-- Değerlendirme: **Aktif** — 2,5 haftada 68 commit, hızlı sürüm döngüsü, issue'lara hızlı yanıt. Ancak proje yaşını göz önünde bulundurarak uzun vadeli bakım riskini hesaba katın.
+- **Canlı (2026-12-22):** Yıldız: **6.885** · Fork: **194** · Açık issue/PR: **15** · Son commit: **2026-12-21** · Son sürüm: **v1.5.0** (2026-12-21) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit 2026-12-21, son sürüm v1.5.0 (2026-12-21) ve son push 2026-12-22; 6.885 yıldız ve 15 açık issue/PR ile hızlı sürüm döngüsü sürüyor, ancak 3 aylık genç proje.
 
 ## Best practices
 - **Tek seferlik büyük temizlik:** Yeni veya yeni güncellenmiş Mac'te önce CLI ile `removemacai clean` çalıştır → ne kadar yer açılabileceğini gör, sonra istediğin öğeleri isim vererek Trash'e taşı (dosyalar boşaltılana dek silinmiş sayılmaz).

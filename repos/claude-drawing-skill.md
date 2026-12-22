@@ -29,8 +29,8 @@ Midjourney/DALL·E gibi görüntü üretim modellerine hiç bulaşmadan, Claude 
 - Claude Code'a göre tasarlanmış (`~/.claude/skills/` kurulumu ve tetikleyici cümleler); başka ajan harness'ında kurulum yolu ve tetikleme uyarlanmalı.
 
 ## Repo sağlığı
-- Son commit: 2026-11-08 · Yıldız: **613** · Açık issue: 2 · Son sürüm: yok
-- Değerlendirme: bakımda (Eylül–Kasım 2026 arası 45 commit ile hızlı büyümüş, son committen bu yana ~1 ay geçmiş; tek geliştirci, release yok, test/CI yok)
+- **Canlı (2026-12-22):** Yıldız: **723** · Fork: **90** · Açık issue/PR: **3** · Son commit: **2026-11-08** · Son sürüm: **yok** · Son push: 2026-11-08 · Arşiv: hayır
+- Değerlendirme: **bakımda** — son commit 2026-11-08 (44 gün önce), release yok; Eylül–Kasım arasındaki hızlı büyümenin ardından ~1,5 aydır sessiz.
 
 ## Best practices
 - **Senaryo:** Reels/video için "adım adım çizilen" bir illüstrasyon → **Nasıl kullanılır:** `python3 examples/moon_river.py out.png --stages stages/` ile her aşamanın karesini alıp kareleri GIF'e çevirin (bkz. `docs/GIFS.md`).

@@ -30,8 +30,8 @@ PhoneBox iki parçadır: bilgisayarda çalışan küçük bir masaüstü ajanı 
 - **Donanım riski:** sürekli şarjda kalan eski telefonlarda pil şişmesi/ısınma riski toplulukta (Reddit) dile getiriliyor; her eski modelde akıcı çalışma garanti değil
 
 ## Repo sağlığı
-- **Canlı (2026-12-21):** Yıldız: **18.796** · Fork: **1.848** · Açık issue: **18** (1 gerçek issue, 17 PR) · Son commit: 2026-12-21 · Son sürüm: **v0.11.8** (2026-12-19) · Arşivli değil
-- Değerlendirme: **aktif** — 6 haftada 18.8K yıldız, neredeyse her gün commit, haftada birkaç sürüm; tek ana geliştirici ama issue/PR'lara hızlı yanıt var.
+- **Canlı (2026-12-22):** Yıldız: **19.011** · Fork: **1.819** · Açık issue/PR: **12** · Son commit: **2026-12-22** · Son sürüm: **v0.12.0** (2026-12-21) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit ve push bugün (2026-12-22), son sürüm v0.12.0 dün çıkmış (2026-12-21); 6 haftada ~19K yıldıza ulaşan hızlı geliştirme sürüyor.
 
 ## Best practices
 - **Pilot kurulum (USB):** `setup.sh`/`setup.ps1` öncesi betikleri oku → resmî releases'ten indir → USB hata ayıklamayı aç → önce USB ile bağlan, paneli ve ayarları `http://127.0.0.1:8765`'te doğrula; Wi-Fi'yi ancak USB çalıştıktan sonra aç.

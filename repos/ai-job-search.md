@@ -32,9 +32,8 @@ Claude Code'u tam kapsamlı bir iş başvuru asistanına dönüştüren şablon 
 - Otomatik başvuru yok (bilinçli tasarım): gönderim her zaman elle yapılıyor
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **74.398** · Fork: **23.694** · Açık issue/PR: **17** · Son push: 2026-12-02 · Son sürüm: **v2.2.0** (2026-11-30)
-- Son commit: 18 Ekim 2026 (bugün) · Yıldız: ~52.3k · Açık issue: 6 (açık PR: 29) · Son sürüm: v1.7.2 (29 Eylül 2026)
-- Değerlendirme: **çok aktif** — Mart 2026'da açıldı, 361 commit, düzenli sürümlü release'ler, CI ve katkı kuralları işliyor
+- **Canlı (2026-12-22):** Yıldız: **76.784** · Fork: **24.164** · Açık issue/PR: **14** · Son commit: **2026-12-21** · Son sürüm: **v2.4.0** (2026-12-21) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit ve v2.4.0 sürümü 2026-12-21'de (dün) yayımlandı; 14 açık issue/PR ile düzenli bakım sürüyor.
 
 ## Best practices
 - **Yeni başlayan → İlk kurulum:** Fork etme; SETUP.md §8'deki tarifle private repo + upstream remote kur (fork'lar sonradan private yapılamıyor) → `tools/install_portal_clis.py` çalıştır → `/setup` ile profili doldur.

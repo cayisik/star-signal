@@ -30,8 +30,8 @@ Tinycast, macOS'ta tek kısayolla açılan komut paletidir: uygulama başlatır,
 - AGPL-3.0 lisansı ticari/gizli türev ürünler için kısıtlayıcı; proje genç (6 aylık) ve hızlı değişiyor
 
 ## Repo sağlığı
-- **Canlı (2026-12-21):** Yıldız: **10.636** · Fork: **699** · Açık issue: **6** · Son commit: 2026-12-20 · Son sürüm: **v0.22.0** (2026-12-18) · Oluşturulma: 2026-06-29 · Archived: hayır
-- Değerlendirme: aktif — neredeyse günlük commit, 2 günde bir sürüm, düşük issue sayısı ve canlı dokümantasyon.
+- **Canlı (2026-12-22):** Yıldız: **10.658** · Fork: **706** · Açık issue/PR: **5** · Son commit: **2026-12-21** · Son sürüm: **v0.22.0** (2026-12-18) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit 2026-12-21 (1 gün önce), son sürüm v0.22.0 (2026-12-18) ve son push 2026-12-21 ile neredeyse günlük commit ve 3 günde bir sürüm temposu sürüyor.
 
 ## Best practices
 - **Raycast'ten geçiş denemesi:** Önce Raycast'i silmeden `brew install --cask tinycast` ile kur → Raycast v2 `.rayconfig` dosyanı içe aktar → kritik uzantılarını tek tek dene; eksik olanlar için Raycast'i bir süre daha tut.

@@ -30,10 +30,8 @@ Tek bir `CLAUDE.md` dosyası. Andrej Karpathy'nin LLM'lerin kod yazarken yaptı�
 - **Yanlış güven hissi:** iyi yazılmış bir prompt, kötü bir mimariyi veya test eksikliğini telafi etmez.
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **238.163** · Fork: **23.639** · Açık issue/PR: **139** · Son push: 2026-04-20 · Son sürüm: yok
-- Son commit: **20 Nisan 2026** (`2c60614`) · Yıldız: **228.112** · Fork: 22.750 · Açık issue: **138** · Son sürüm: **yok**
-- Oluşturulma: 27 Ocak 2026 · **9 dosya, 20 KB** · lisans dosyası yok
-- Değerlendirme: **durgun** — içerik statik ve kısa; 6 aydır güncelleme yok
+- **Canlı (2026-12-22):** Yıldız: **242.511** · Fork: **24.146** · Açık issue/PR: **142** · Son commit: **2026-04-20** · Son sürüm: **yok** · Son push: 2026-04-20 · Arşiv: hayır
+- Değerlendirme: **durgun** — son commit ve son push 20 Nisan 2026'dan (246 gün önce) beri hiç güncelleme yok ve hiç sürüm yayınlanmamış; 242.511 yıldıza karşın bakım sinyali bulunmuyor.
 
 ## Best practices
 - **Senaryo:** Kullanmak → **Nasıl kullanılır:** Dosyayı olduğu gibi kopyalama; ilkeleri al, projenin diline/mimarisine ve ekibin gerçek acı noktalarına göre yeniden yaz. Kaynağı ve tarihi not düş.

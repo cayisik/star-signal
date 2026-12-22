@@ -31,8 +31,8 @@ nxnative bir emülatör değildir: sahip olduğun Switch oyun dosyalarını (`.n
 - Depo çok büyük (~1,9 GB; araç zinciri ikilileri repoda) ve yeni bir proje olmasına rağmen 249 açık issue var; hızlı geliştirme sık breaking change getirebilir; Android ve Windows'ta oynama yok
 
 ## Repo sağlığı
-- **Canlı (21 Aralık 2026):** Son commit: 21 Aralık 2026 · Yıldız: **17.947** · Çatal: 3.309 · Açık issue/PR: 249 · Son sürüm: **gui-v1.0.202612211004** (21 Aralık 2026) · Oluşturulma: 13 Ekim 2026 · Push: 21 Aralık 2026
-- Değerlendirme: **aktif** — 2 ayda ~18K yıldız, günlük commit ve aynı gün çoklu sürüm; yüksek issue yükü hızlı büyümenin işareti.
+- **Canlı (2026-12-22):** Yıldız: **17.982** · Fork: **3.317** · Açık issue/PR: **235** · Son commit: **2026-12-22** · Son sürüm: **gui-v1.0.202612220600** (2026-12-22) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit ve son push 2026-12-22 (bugün), son sürüm 2026-12-22 (gui-v1.0.202612220600); günlük commit ve aynı gün sürüm temposu 17.982 yıldızla sürüyor.
 
 ## Best practices
 - **Derleme öncesi uyumluluk kontrolü:** `heyflorin.github.io/nx-game-list` ve `dm/games/README.md` tablosundan oyunun test edildiği sürümü doğrula; klasördeki update dosya adının o sürümle eşleşmesi şart (BotW gibi test edilmiş bir oyunla başla).

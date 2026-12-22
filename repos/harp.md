@@ -27,9 +27,8 @@ Harp, açık kaynak Warp terminalinin gayriresmî bir fork’udur. Sekme çubuğ
 - İndirilen uygulamanın davranışına güvenmeden önce kaynak, imza ve ağ özellikleri değerlendirilmelidir; Harp’ın kendi sunucusu olmaması, upstream Warp hizmetlerinin kullanılmadığı anlamına gelmiyor
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **726** · Fork: **45** · Açık issue/PR: **9** · Son push: 2026-11-10 · Son sürüm: **v0.1.8** (2026-10-29)
-- Son commit: 21 Ekim 2026 · Yıldız: 589 · Açık issue: 8 · Son sürüm: v0.1.3 (21 Ekim 2026)
-- Değerlendirme: **Aktif, fakat erken aşamada** — yeni oluşturulmuş repo ve hızlı değişim işaretleri var; kararlılık ve uzun dönemli destek henüz kanıtlanmış değil. Veriler 23 Ekim 2026’da GitHub API’den alındı.
+- **Canlı (2026-12-22):** Yıldız: **732** · Fork: **45** · Açık issue/PR: **9** · Son commit: **2026-11-10** · Son sürüm: **v0.1.8** (2026-10-29) · Son push: 2026-11-10 · Arşiv: hayır
+- Değerlendirme: **bakımda** — son commit 10 Kasım 2026 (42 gün önce), son sürüm 29 Ekim 2026; 6 haftadır yeni commit/sürüm yok, 9 açık issue/PR duruyor.
 
 ## Best practices
 - **Senaryo:** macOS’ta Claude Code ve Codex’i paralel çalıştırma → **Nasıl kullanılır:** Önce ayrı bir test ortamında kur; “needs you” ve tamamlandı durumlarını gerçek görevlerle doğrula.

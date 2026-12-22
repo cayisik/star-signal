@@ -31,10 +31,8 @@
 - Çok sayıda açık PR birikmiş (14 açık issue/PR'nin çoğu PR); katkı kabulü yavaş olabilir. Depo 369 commit'in 357'si tek yazar
 
 ## Repo sağlığı
-- **Canlı (2026-12-21):** Yıldız: **11.373** · Fork: **3.076** · Açık issue/PR: **14** · Son commit: 2026-12-21 · Son sürüm: **v2026.12.11** (2026-12-11)
-- **Canlı ek:** Açılış 2026-10-18 · Son push 2026-12-21 · 369 commit · 57 izleyici · GitHub lisans alanı NOASSERTION, LICENSE dosyası CC BY-NC 4.0 · CI: `ci.yml` var
-- Değerlendirme: **aktif** — 2 ayda 11.373 yıldız; veri neredeyse günlük güncelleniyor, tarihli release'ler çıkıyor, CI ve testler mevcut; ancak içerik denetimi ve kapsam boşlukları devam ediyor.
-
+- **Canlı (2026-12-22):** Yıldız: **11.421** · Fork: **3.088** · Açık issue/PR: **14** · Son commit: **2026-12-21** · Son sürüm: **v2026.12.11** (2026-12-11) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit 2026-12-21 (1 gün önce), son sürüm v2026.12.11 (2026-12-11); 2 ayda 11.421 yıldıza ulaşmış ve veri neredeyse günlük güncelleniyor.
 ## Best practices
 - **Senaryo: kendi sınav/quiz uygulamana Çin müfredatı haritası eklemek** → `gh api repos/xiaoyang111222/cn-math-taxonomy/releases/latest` ile tarihli zip'i indir, `data/topics.json` + `data/dependencies.json` + `data/questions/<ders>.json` dosyalarını al; `main` dalı release'ten daha yeni olabilir, üretimde tag'li sürümü sabitle.
 - **Senaryo: veri bütünlüğünü doğrulamak** → repo kökünde `python3 scripts/validate.py` çalıştır; ticari/üretim öncesi `npm test` (validate + `check_figures` + `verify_questions` + `check_doc_numbers`) çalıştır. Sadece standart kütüphane gerekir.

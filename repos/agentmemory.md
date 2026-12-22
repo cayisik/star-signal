@@ -29,9 +29,8 @@ Kodlama ajanları (Claude Code, Cursor, Codex, Gemini CLI, OpenCode, Copilot CLI
 - 54 MCP tool + otomatik capture = geniş izin yüzeyi; hassas repolarda neyin yakalandığının denetlenmesi şart
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **30.747** · Fork: **2.751** · Açık issue/PR: **412** · Son push: 2026-12-03 · Son sürüm: **v0.9.34** (2026-11-28)
-- Son commit: 14 Ekim 2026 (dün) · Yıldız: ~29.5K · Açık issue: 572 · Son sürüm: v0.9.30 (6 Ekim 2026)
-- Değerlendirme: **aktif** — Şubat 2026'da açıldı, 8 ayda ~29.5K yıldız; günlük geliştiriliyor, issue yükü yüksek.
+- **Canlı (2026-12-22):** Yıldız: **31.050** · Fork: **2.782** · Açık issue/PR: **303** · Son commit: **2026-12-21** · Son sürüm: **v0.9.39** (2026-12-20) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit 2026-12-21, v0.9.39 sürümü 2026-12-20'de çıktı; geliştirme günlük sürüyor ancak 303 açık issue/PR yükü yüksek.
 
 ## Best practices
 - **Pilot kurulum (hassas olmayan tek repo):** Sunucuyu başlat → `demo` komutuyla recall'ı doğrula → viewer'da (3113) yakalananları bir hafta izle → yanlış anıları sil. Otomatik enjeksiyonu (`AGENTMEMORY_INJECT_CONTEXT`) ancak hafıza güvenilir olunca aç.

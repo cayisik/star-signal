@@ -30,9 +30,8 @@ Android TV ve Google TV'nin ADB köprüsünü kullanarak markanın reklam, telem
 - **Kapsam sınırı:** Samsung (Tizen), LG (webOS), Roku, Vizio, Hisense VIDAA desteklenmiyor; Fire TV'de debloat çalışırken Home değişmiyor, bazı Çin TCL'leri launcher kabul etmiyor. Uygulama içi reklamlar (YouTube vb.) yine duruyor.
 
 ## Repo sağlığı
-- Son commit: **2026-12-17** · Yıldız: **65.759** · Açık issue: **171** · Son sürüm: **v3.7.0** (2026-12-08)
-- Değerlendirme: **aktif** — canlı API'de `archived: false`; kullanıcı listesindeki "ARCHIVED" işareti güncel değil. Açılış 2026-10-17, son push 2026-12-17, fork: **8.758**. Lisans dosyası MIT metni taşıyor (API spdx: NOASSERTION).
-- Not: Hızlı büyüme güven sinyali ama olgunluk değil; tek ana sürdürürücü ve AI-ajanına yaslanan iş akışı, liste doğruluğunu cihaz/firmware kombinasyonuna bağlıyor.
+- **Canlı (2026-12-22):** Yıldız: **65.898** · Fork: **8.783** · Açık issue/PR: **190** · Son commit: **2026-12-21** · Son sürüm: **v3.8.0** (2026-12-21) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit 2026-12-21, son sürüm v3.8.0 aynı gün yayımlandı; 17 Ekim'deki açılıştan beri 65.898 yıldıza ulaştı.
 
 ## Best practices
 - **Senaryo:** TV'n listede var → **Nasıl kullanılır:** `examples/<model>/debloat.txt`'yi uygula; aynı model numarasının farklı üretim varyantı olabileceğini başlık notlarından kontrol et.

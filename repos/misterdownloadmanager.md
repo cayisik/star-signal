@@ -30,8 +30,8 @@ Mister Download Manager (MDM), Internet Download Manager'ın (IDM) pencere düze
 - 87 dilin çevirileri çoğunlukla makine çevirisi; GPL-3.0 türev çalışmalarda copyleft yükümlülüğü getirir
 
 ## Repo sağlığı
-- **Canlı (2026-12-21):** Yıldız: **26.233** · Fork: **2.148** · Açık issue: **109** · Son commit: 2026-12-20 · Son sürüm: **v0.6.1** (2026-12-20) · Arşivli: hayır
-- Değerlendirme: aktif — açılışından ~7 hafta içinde 26B+ yıldız, neredeyse günlük commit ve sürüm; hızlı büyüme dönemi, issue yükü yüksek.
+- **Canlı (2026-12-22):** Yıldız: **26.403** · Fork: **2.174** · Açık issue/PR: **83** · Son commit: **2026-12-22** · Son sürüm: **v0.6.1** (2026-12-20) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit 2026-12-22 (bugün) ve son sürüm v0.6.1 (2026-12-20); 26,4 bin yıldız ve 83 açık issue/PR ile hızlı büyüme sürüyor.
 
 ## Best practices
 - **IDM'den geçiş:** Önce `winget install AhmedNefzaoui.MisterDownloadManager` (veya sürüm sayfasından `-setup.exe`) kur; tarayıcı eklentisini mağazadan ekle; indirme kategorilerini ve kuyruğu eski düzenine göre ayarla. Büyük dosyalarda bağlantı sayısını 8'de bırak — bağımsız test 16 bağlantının daha yavaş olduğunu göstermiş.

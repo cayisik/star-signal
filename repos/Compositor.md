@@ -31,10 +31,8 @@ Compositor, Adobe Photoshop'a ücret ödemek istemeyen ama GIMP'in arayüzüne a
 - 17 açık issue düşük görünse de erken aşamada bazı temel istekler (perspektif düzeltme, tuvale göre döndürme vb.) hâlâ açık olabiliyor; yıldız artışı hızlı, olgunluk kanıtı değil
 
 ## Repo sağlığı
-- **Canlı (2026-12-21):** Son commit: 2026-12-19 · Yıldız: **19.338** · Fork: **1.927** · Açık issue: **17** · Son sürüm: **v2.0** (2026-12-19) · Oluşturulma: 2026-09-16
-- Değerlendirme: **aktif** — son commit ve son sürüm aynı hafta içinde, sürümler haftada birkaç kez çıkıyor; ancak genç ve tek kişilik proje.
-- Not: issue sayısı GitHub'ın `open_issues_count` değeri (PR'ları da içerebilir). Lisans MIT, arşivlenmemiş, varsayılan dal `main`.
-
+- **Canlı (2026-12-22):** Yıldız: **19.357** · Fork: **1.930** · Açık issue/PR: **17** · Son commit: **2026-12-22** · Son sürüm: **v2.1.1** (2026-12-22) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit ve son sürüm aynı gün: 2026-12-22 (bugün, v2.1.1); haftada birkaç sürüm çıkıyor.
 ## Best practices
 - **Pilot dönüşüm (PSD arşivi olan ekip):** Bir temsili PSD'nin kopyasını aç → dönüşüm raporunu oku → maskeleri, efektleri ve metni kontrol et → PNG/JPEG dışa aktarıp orijinalle piksel karşılaştırması yap. Orijinali her zaman sakla; `.comp`'a taşımadan önce doğrula.
 - **AI ajanıyla kullanım:** Compositor → Settings → General → "Allow MCP control" aç; Claude Code için "Copy Setup" çıktısını Terminal'e yapıştır. Önce `list_projects`/`get_project` ile aktif projeyi doğrula, işi `preview` + `undo/redo` ile denetle; güvenmediğin AI uygulamasını bağlama (ayar hesabındaki tüm AI uygulamaları için geçerli).

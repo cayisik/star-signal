@@ -29,9 +29,8 @@ Gerekli mi? Sorun gerçek ama küçük: uzun prompt yazan için 336px can sıkı
 - Lexical geçişi gibi composer değişikliklerinde kırılmaya açık; geçmişte 0.1.2-alpha.1+ için ayrı düzeltme çıkmış.
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **6** · Fork: **0** · Açık issue/PR: **0** · Son push: 2026-11-27 · Son sürüm: yok
-- Son commit: **16 Ekim 2026** · Yıldız: **6** · Açık issue: **0** · Son sürüm: **yok** (npm 0.1.4, 5 Eylül 2026)
-- Değerlendirme: **bakımda** — tek geliştirici artı bir katkıcı, üç haftadır commit yok; issue/PR trafiği hiç oluşmamış.
+- **Canlı (2026-12-22):** Yıldız: **6** · Fork: **0** · Açık issue/PR: **0** · Son commit: **2026-11-27** · Son sürüm: **yok** · Son push: 2026-11-27 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit ve son push 27 Kasım 2026 (25 gün önce) olduğundan 30 günlük eşiğin içinde; ancak GitHub release yok, 0 açık issue ve 6 yıldızla küçük tek kişilik bir eklenti.
 
 ## Best practices
 - **Senaryo:** Uzun prompt → **Nasıl kullanılır:** `dsh plugin --profile web add dsh-composer-expand` ile kur, ⬆'ye bas; Ctrl/Cmd+Enter alışkanlığını edin.

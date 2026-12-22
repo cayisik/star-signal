@@ -30,8 +30,8 @@ Cindy, Electron masaüstü (macOS/Windows/Linux) ve Expo/React Native mobil (iOS
 - Farklı modeller, hesaplar, izinler ve (opsiyonel) uzak masaüstü devrede; hassas veride kullanmadan önce dış servis ve araç izinleri doğrulanmalı
 
 ## Repo sağlığı
-- **Canlı (2026-12-21):** Yıldız: **11.362** · Fork: **1.573** · Açık issue: **1.598** (açık PR ile toplam **3.297**) · Son commit: 2026-12-21 · Son sürüm: **v0.1.192** (2026-12-18; beta **v0.1.198-beta**, 2026-12-21) · Oluşturma: 2026-07-22
-- Değerlendirme: aktif — arşivlenmemiş (canlı API `archived=false`; kullanıcı listesindeki "ARCHIVED" işareti güncel veriyle çelişiyor). Günlük commit ve neredeyse günlük beta sürüm akışı var; yüksek issue/PR hacmi ve ayrı backend uzun vadeli kararlılığı belirsiz kılıyor.
+- **Canlı (2026-12-22):** Yıldız: **11.379** · Fork: **1.576** · Açık issue/PR: **3.324** · Son commit: **2026-12-22** · Son sürüm: **v0.1.198** (2026-12-21) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit ve son push bugün (2026-12-22), son sürüm v0.1.198 dün (2026-12-21) çıktı; 3.324 açık issue/PR yüksek hacim olarak sürüyor.
 
 ## Best practices
 - **Senaryo:** Kişisel değerlendirme → **Nasıl kullanılır:** Önce "Skip Sign-In" ile yerel ajanları (Claude Code/Codex/Pi) dene; hangi özelliklerin bulut hesabı ve ücretli model servisi istediğini ayır.

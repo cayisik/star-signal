@@ -30,9 +30,8 @@ Opus 5.5'in video dosyası üretmediğini, bunun yerine HTML Canvas, p5.js, Thre
 - Kodsuz kullanıcı için uygun değil: Claude Code, Node.js, Chrome ve FFmpeg kurulumu gerekiyor.
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **1.320** · Fork: **133** · Açık issue/PR: **0** · Son push: 2026-09-27 · Son sürüm: yok
-- Son commit: 27 Eylül 2026 (repo ile aynı gün, tek commit) · Yıldız: 610 · Açık issue: 0 · Son sürüm: Yok
-- Değerlendirme: **Yeni ve durgun** — 24 günde hiç güncelleme yok, sürüm/etiket yok. İçerik kaliteli ama "yaşayan arşiv" değil, donmuş bir anlık görüntü.
+- **Canlı (2026-12-22):** Yıldız: **1.459** · Fork: **151** · Açık issue/PR: **0** · Son commit: **2026-09-27** · Son sürüm: **yok** · Son push: 2026-09-27 · Arşiv: hayır
+- Değerlendirme: **bakımda** — Son commit ve son push 2026-09-27'de (86 gün önce, tek commit), yayınlanmış sürüm yok; içerik değişmiyor ve 90 gün eşiği 2026-12-26'da dolunca durgun sınıfına geçecek.
 
 ## Best practices
 - **Senaryo:** 30 saniyelik işletme tanıtımı → **Nasıl kullanılır:** 07 numaralı şablonu al, köşeli parantezdeki iş/renk alanlarını doldur, tek HTML sayfası olarak oynat ve ekran kaydı al; düzeltmeleri tek tek ("biraz yavaşlat", "fiyat sahnesi ekle") iste.

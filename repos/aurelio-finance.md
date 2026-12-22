@@ -32,10 +32,8 @@ Aurelio, kayıtlarını senin bilgisayarında (tek bir SQLite dosyasında) tutan
 - 3.4k yıldızın neredeyse tamamı son 9 günde geldi — viral sıçrama, olgunluk değil
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **338** · Fork: **68** · Açık issue/PR: **0** · Son push: 2026-10-30 · Son sürüm: yok
-- Son commit: 14 Ekim 2026 (güncel) · Yıldız: 3.372 · Açık issue: 0 · Fork: 448 · Son sürüm: yok
-- Not: 79 commit, düzenli CI; issue'ya hiç kayıt düşmemiş
-- Değerlendirme: **Aktif, ancak çok genç** (9 günlük proje)
+- **Canlı (2026-12-22):** Yıldız: **332** · Fork: **46** · Açık issue/PR: **0** · Son commit: **2026-10-30** · Son sürüm: **yok** · Son push: 2026-10-30 · Arşiv: hayır
+- Değerlendirme: **bakımda** — son commit ve son push 30 Ekim 2026 (53 gün önce), sürüm yok ve açık issue/PR 0; 332 yıldız/46 fork ile iki aydır geliştirme durmuş.
 
 ## Best practices
 - **Aurelio'yu değerlendirmek isteyen yeni kullanıcı:** `./start.sh --demo` ile icat edilmiş hanede dene; kendi verini girmeden arayüz ve rakamlara güvenip güvenemeyeceğine karar ver.

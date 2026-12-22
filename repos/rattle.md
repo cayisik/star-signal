@@ -30,8 +30,8 @@ Anthropic'in araştırma önizlemesi olarak yayınladığı Rattle, Rust'a benze
 - **Topluluk tepkisi:** Repoda "No Thanks" başlıklı, tüm depoyu silmeyi öneren PR #27 açık ve 1.473 yorum almış durumda (17-21 Aralık 2026 arası); Hacker News'te de projeye yönelik sert tartışmalar var. Repo hızla yıldız toplasa da benimsenme sinyali değil, tartışma sinyali
 
 ## Repo sağlığı
-- **Canlı (2026-12-21):** Yıldız: **27.700** · Fork: **2.168** · Açık issue/PR: **522** · Son commit: 17 Aralık 2026 · Son sürüm: yayınlanmış sürüm yok (releases 404) · Oluşturma: 17 Aralık 2026
-- Değerlendirme: **durgun** — dört günlük yeni bir araştırma önizlemesi, ancak README bakım yapılmayacağını ve katkı alınmayacağını açıkça söylüyor; son push 17 Aralık 2026'da kalmış, sürüm çıkarılmıyor.
+- **Canlı (2026-12-22):** Yıldız: **30.256** · Fork: **2.459** · Açık issue/PR: **618** · Son commit: **2026-12-17** · Son sürüm: **yok** · Son push: 2026-12-17 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit 5 gün önce (2026-12-17) ve 30.256 yıldız var; ancak yayınlanmış sürüm yok (releases 404) ve README bakım yapılmayacağını söylüyor.
 
 ## Best practices
 - **Önce ispat yardımcısını dene:** Tüm derleyiciyi kurmadan `antt/` klasörünü Cargo ile derle (16 dakika civarı, yazara göre) ve doğru/yanlış iddiaları denetleyerek AnTT'nin ne yaptığını gör; 32 GiB RAM'lik Rattle bootstrap'ına ancak araştırma hedefin netse gir.

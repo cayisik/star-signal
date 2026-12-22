@@ -30,8 +30,8 @@ Hypit, Claude Code ve Codex gibi kodlama ajanlarına video üretimi için bir di
 - Hak ve rıza riski kullanıcıda: yüz/ses değiştirme ve klonlama özellikleri var; bir incelemede repoda rıza/likeness diline rastlanmadığı eleştirildi. Referans videodaki yüz, ses, görüntü ve müziğin hakları sahiplerindedir — formatı öğrenip kendi materyalinizle yeniden yapmak ile başkasının görüntüsünü yayımlamak farklı şeyler
 
 ## Repo sağlığı
-- Son commit: 2026-12-09 · Yıldız: **33.294** · Açık issue: 146 · Son sürüm: v0.3.8 (2026-12-07)
-- Değerlendirme: aktif — 2026-07-29'da açıldı, `archived: false`, son push 2026-12-21; fork: 3.993. Yıldız patlaması büyük ölçüde "viral video klonlama" vaadi ve Trendshift görünürlüğünden geliyor; topluluk incelemeleri klon kalitesini güçlü ama yavaş ve pahalı buluyor.
+- **Canlı (2026-12-22):** Yıldız: **33.352** · Fork: **3.998** · Açık issue/PR: **144** · Son commit: **2026-12-09** · Son sürüm: **v0.3.8** (2026-12-07) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit 13 gün önce (2026-12-09), son push dün (2026-12-21) ve son sürüm v0.3.8 2026-12-07'de çıkmış; 33 bin yıldız ve 3.998 forkluk ilgi sürüyor.
 
 ## Best practices
 - **Senaryo:** Tek ürün için aynı reklam formatından çok varyant → **Nasıl kullanılır:** Önce referansı bir kez klonlayın, sonra yalnızca değişen kanca/ürün/fiyat kısmını değiştirip yeniden çalıştırın (tüm gövdeyi her seferinde yeniden üretmeyin)

@@ -30,9 +30,8 @@ qm, ekip arkadaşlarının Slack veya kendi web arayüzünden bir AI ajana mesaj
 - Güvenlik modeli "ajan sizin kimliğinizle her şeyi yapabilir" varsayımına dayanır; hassas hesaplara bağlamadan önce dikkatli yapılandırma şart
 
 ## Repo sağlığı
-- Son commit: 2026-12-21 · Yıldız: **16.687** · Açık issue/PR: 1.381 · Son sürüm: desktop-v0.1.16 (2026-12-17; npm paketi 0.1.18)
-- Değerlendirme: aktif
-- Ek: 2026-07-29'da açıldı, ~5 ayda 16.7K yıldız ve 2.067 fork; arşivlenmemiş, günlük geliştirme sürüyor.
+- **Canlı (2026-12-22):** Yıldız: **16.691** · Fork: **2.069** · Açık issue/PR: **1.421** · Son commit: **2026-12-22** · Son sürüm: **desktop-v0.1.16** (2026-12-17) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit ve push bugün (2026-12-22), son sürüm 5 gün önce (desktop-v0.1.16, 2026-12-17); günlük geliştirme sürerken 1.421 açık issue/PR birikmiş.
 
 ## Best practices
 - **Senaryo:** Küçük ekip, Slack'te ortak ajan → **Nasıl kullanılır:** `qm init . --org <slug> --target docker` ile iskelet kur, `qm.config.jsonc` içinde `sandbox.backend: "local"` seç, `qm setup` + `qm up` + `qm admin-login` ile ilk oturumu aç. Önce tek kanalda pilot yap.

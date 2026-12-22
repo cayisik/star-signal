@@ -34,10 +34,8 @@ OpenBB, kamuya açık (public) veriyi tek bir Python arayüzünde toplayan bir A
 - **Workspace ticari:** görsel arayüz ve kurumsal özellikler ücretli; açık kaynak kısmı veri katmanıyla sınırlı.
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **76.009** · Fork: **7.947** · Açık issue/PR: **115** · Son push: 2026-11-29 · Son sürüm: **ODP** (2026-09-30)
-- Son commit: **1 Kasım 2026** (`53d4dcc`) · Yıldız: **75.009** · Fork: 7.832 · Açık issue: **102** · Son sürüm: **openbb-v5.0.0 / Open-Data-Platform-v2.0.0 (30 Eylül 2026)**
-- Oluşturulma: 20 Aralık 2020 · 100+ katkıcı · ~2.4 GB repo · Varsayılan dal: `develop`
-- Değerlendirme: **aktif** — düzenli sürüm ve katkı trafiği; lisans ve org değişikliği ayrıca doğrulanmalı
+- **Canlı (2026-12-22):** Yıldız: **76.752** · Fork: **8.053** · Açık issue/PR: **137** · Son commit: **2026-11-29** · Son sürüm: **ODP** (2026-09-30) · Son push: 2026-11-29 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit ve son push 23 gün önce (2026-11-29) ile 30 gün eşiği içinde; ancak son sürüm etiketi ODP 2026-09-30 tarihli olup ~3 aydır yeni sürüm yayınlanmadı.
 
 ## Best practices
 - **Senaryo:** İlk kurulum → **Nasıl kullanılır:** `pip install openbb` ile resmî PyPI paketini kur; GitHub URL'sini doğrudan klonlayıp kurmak yerine paket yolunu tercih et. Lisans metnini (`LICENSE`) kullanım amacına göre oku.

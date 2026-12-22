@@ -30,10 +30,8 @@ Yerel bir MCP sunucusu ve CLI. Kodlama agent'ını (Claude Code, Codex, Cursor, 
 - Riskler: analiz edilen binary'den prompt injection mümkün (tuzak binary AI'ya talimat verebilir); çok genç ve aşırı hızlı star artışı şüphe çekiyor; öğrenme eğrisi dik (RE + MCP + JSON kontratı)
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **487.799** · Fork: **118.040** · Açık issue/PR: **1.192** · Son push: 2026-12-03 · Son sürüm: **rea-agents-7.0.0** (2026-11-30)
-- Son commit: 15 Eki 2026 (bugün) · Yıldız: ~252,8k · Fork: ~63,5k · Açık issue: 567 · Açık PR: 336
-- Son sürüm: rea-agents 6.4.0 (npm, 11 Eki 2026) · 3.264 commit · Nisan 2026'da kuruldu, 6 ayda 250k+ yıldız
-- Değerlendirme: **hiper aktif** (bir günde 25k+ yıldız aldığı dönem oldu; yüksek issue/PR sayısı hızın ve gençliğin işareti; kırıcı değişim riski yüksek)
+- **Canlı (2026-12-22):** Yıldız: **507.023** · Fork: **120.946** · Açık issue/PR: **1.177** · Son commit: **2026-12-22** · Son sürüm: **rea-agents-7.2.0** (2026-12-17) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit ve push bugün (2026-12-22), son sürüm rea-agents-7.2.0 5 gün önce (2026-12-17); 507.023 yıldız ve 120.946 fork ile hiper aktif tempoda ilerliyor.
 
 ## Best practices
 - **Senaryo:** Rakip Electron uygulamasında bir özelliği anlama → **Nasıl kullanılır:** `npx rea-agents setup` sonrası agent'a "şu app'te X nasıl çalışıyor, kanıtlarıyla göster" sor; önce iyi bildiğin bir uygulamada kör noktalarını öğren, sonra bilmediğinde kullan

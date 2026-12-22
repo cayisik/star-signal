@@ -30,10 +30,8 @@ DSH Web/Desktop giriş kutusunun yanına ⚡ düğmesi ekliyor; tıklayınca kur
 - **Tek ana geliştirici:** 3 katkıcı kaydının ikisi aynı hesap; açık PR (Rusça çeviri) 13 Ekim'den beri bekliyor; TUI desteği yok, yalnızca web/desktop.
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **46** · Fork: **7** · Açık issue/PR: **6** · Son push: 2026-10-27 · Son sürüm: **v0.5.29** (2026-10-27)
-- Son commit: **27 Ekim 2026** · Yıldız: **43** · Açık issue: **1** (0 issue + 1 PR) · Son sürüm: **v0.5.29 (27 Ekim 2026)**, toplam 13 release
-- Değerlendirme: **aktif** — son sürüm 9 gün önce ve 12 issue kapatılmış; ancak açık PR ve tek kişilik bakım temposu yavaş.
-
+- **Canlı (2026-12-22):** Yıldız: **46** · Fork: **7** · Açık issue/PR: **11** · Son commit: **2026-12-14** · Son sürüm: **v0.5.30** (2026-12-06) · Son push: 2026-12-14 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit 2026-12-14 (8 gün önce), son sürüm v0.5.30 (2026-12-06); açık issue/PR 6'dan 11'e çıktı ama haftalık bakım sürüyor.
 ## Best practices
 - **Senaryo:** Kurulum → **Nasıl kullanılır:** `dsh plugin --profile web add dsh-skill-picker@0.5.29`; `dsh web`'i yeniden başlat, tarayıcıda `Ctrl+F5`. Çıplak ad yerine sürüm pinle.
 - **Senaryo:** Beceri düzeni → **Nasıl kullanılır:** proje becerilerini `<çalışma alanı>/.dsh/skills`, kişisel olanları `~/.dsh/skills` altında tut; ortak set için `.agents/skills` kullan.

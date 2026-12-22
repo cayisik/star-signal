@@ -30,8 +30,8 @@ OpenWiki, bir kod deposunu (ya da kişisel bilgi kaynaklarınızı) kodlama ajan
 - Personal mod yalnızca yerel `~/.openwiki/wiki`'ye yazar; ekip paylaşımı ve ajan entegrasyonları personal brain'i henüz desteklemiyor
 
 ## Repo sağlığı
-- Son commit: 20 Aralık 2026 · Yıldız: **18.427** · Fork: 1.356 · Açık issue/PR: 264 · Son sürüm: v0.11.0 (20 Aralık 2026) · Oluşturma: 22 Haziran 2026 · Arşivli değil
-- Değerlendirme: aktif — 6 ayda 18.4K yıldız, son commit dün, sürümler günlük/haftalık; issue yükü yüksek ve hızlı kırılma riski var.
+- **Canlı (2026-12-22):** Yıldız: **18.435** · Fork: **1.358** · Açık issue/PR: **265** · Son commit: **2026-12-20** · Son sürüm: **v0.11.0** (2026-12-20) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit 2026-12-20, aynı gün v0.11.0 sürümü yayınlandı ve son push 2026-12-21; 22 Haziran 2026'da açılan repo 18.435 yıldıza ulaştı ve haftalık sürüm temposu sürüyor.
 
 ## Best practices
 - **İlk deneme (ajan entegrasyonu):** `npm i -g openwiki` → `openwiki integrations install claude` (veya codex/opencode) → ajanı yeniden başlat → "Initialize this repository's OpenWiki from the current source and tests." Bu yol ek API anahtarı istemez ve repo başına `openwiki/` altında temiz bir wiki üretir. Global kurulum istemiyorsan Pi için `pi install --local npm:openwiki`.

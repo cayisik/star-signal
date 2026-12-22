@@ -31,12 +31,8 @@ Notlarınız Markdown dosyası olarak Obsidian kasasında kalır; ajan (Claude C
 - **Bakım yüzeyi geniş:** 53 modül, tek başına 8,2 bin satırlık `beyin_v3_yakala.py`; tam test paketi 13 dakika sürüyor ve CI'da macOS/Ubuntu timeout'u 15 dakika — dar pay, yavaş bir runner'da kırılabilir. Hata ayıklamak için Türkçe doküman okumak gerekiyor.
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **938** · Fork: **106** · Açık issue/PR: **88** · Son push: 2026-12-03 · Son sürüm: **v3.20.0** (2026-12-01)
-- Son commit: **7 Kasım 2026** · Yıldız: **368** · Fork: 68 · Açık issue: **30** (+31 açık PR) · Son sürüm: **v3.12.0 (20 Ekim 2026)**
-- 29 Haziran 2026'da açıldı → ~4,5 ayda 1.506 commit (günde ~11). Haftalık commit: 88 → 158 → 115 → 295 → 268 → 258 → 161 → 123 (son 8 hafta).
-- 164 kapatılmış issue, 394 kapatılmış/merge edilmiş PR. Testler: `evaluate_v3.py` 10/10 + 6/6; tam `unittest` paketi 2.908 test / 13 dk / 0 hata (bu makine, Python 3.13). Kapalı issue'larda ilk yanıt medyanı ~52 saat (13 örnek); yanıtların bir kısmı maintainer değil topluluktan.
-- `CONTRIBUTING.md` ayrıntılı (risk sınıfına göre inceleme, RED→GREEN test beklentisi, RFC eşiği). Buna karşılık `SECURITY.md` ve `CODE_OF_CONDUCT.md` yok.
-- **Değerlendirme: aktif ve disiplinli, ama tek kişilik ve hızlı değişen.** Kod ve test olgunluğu yıldız sayısının çok üstünde; kurumsal benimseme için yönetişim belgeleri ve sürüm stabilizasyonu eksik.
+- **Canlı (2026-12-22):** Yıldız: **1.505** · Fork: **150** · Açık issue/PR: **140** · Son commit: **2026-12-19** · Son sürüm: **v3.29.0** (2026-12-19) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit 3 gün önce (2026-12-19) ve son sürüm v3.29.0 aynı gün çıktı; son push bugün, yıldız 15 günde 938'den 1.505'e çıktı.
 
 ## Best practices
 - **Senaryo:** Mevcut Obsidian kasanız var, Claude Code kullanıyorsunuz → **Nasıl kullanılır:** Önce `install_v3.py --vault <kasa> --plan` ile yazılacak 76 dosyayı görün; kurulumdan sonra `git status` ile yalnız `CLAUDE.md`, `AGENTS.md` ve `.agents/`, `.claude/` altının değiştiğini doğrulayın.

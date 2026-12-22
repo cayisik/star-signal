@@ -31,10 +31,8 @@
 - **Güven modeli:** kimlik kasası ve tarayıcı profili yerelde hassas veri tutuyor; kaynak kodu denetlenmeden kurumsal makinede çalıştırılmamalı.
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **3.839** · Fork: **389** · Açık issue/PR: **19** · Son push: 2026-11-15 · Son sürüm: **v0.2.50** (2026-10-28)
-- Son commit: **1 Kasım 2026** · Yıldız: **3.428** · Fork: 350 · Açık issue: **3** (7 sayısı PR'lar dahil) · Açık PR: 4 · Birleşmiş PR: 48
-- Son sürüm: **v0.2.50 (28 Ekim 2026)**, toplam 4 · 157 commit · 11 katkıcı · 36.280 indirme
-- Değerlendirme: **aktif** — sürüm ve indirme hacmi yüksek; ancak ToS riski ve tek platform bağımlılığı üretim/kurumsal kullanımı sınırlıyor.
+- **Canlı (2026-12-22):** Yıldız: **3.880** · Fork: **397** · Açık issue/PR: **23** · Son commit: **2026-10-28** · Son sürüm: **v0.2.50** (2026-10-28) · Son push: 2026-12-06 · Arşiv: hayır
+- Değerlendirme: **aktif** — son push 2026-12-06 (16 gün önce) sınıfı koruyor; ancak varsayılan daldaki son commit 2026-10-28 ve son sürüm v0.2.50'de (28 Ekim) takılı, asıl geliştirme yavaşladı.
 
 ## Best practices
 - **Senaryo:** Yalnızca kendi hesabını yönetmek → **Nasıl kullanılır:** Değişiklikten önce kimliği arşivle, çalışma klasörünü yedekle; parmak izi/bölge değişimini hesap güvenliği için değil, ortam tutarlılığı için kullan.

@@ -30,8 +30,8 @@ DeepSeek Harness (`dsh`) için topluluk tarafından geliştirilen eklentilerin k
 - Liste kalite sıralaması yapmaz: bir eklentinin listede olması güvenilir veya iyi olduğu anlamına gelmez; DeepSeek ile resmi bağlantı yoktur
 
 ## Repo sağlığı
-- Son commit: 21 Aralık 2026 · Yıldız: **26.956** · Fork: **12.126** · Açık issue: **1.020** (23 issue + 997 PR) · Son sürüm: yok (GitHub Release yayınlanmamış)
-- Değerlendirme: aktif — 13 Ağustos 2026'da oluşturuldu, yaklaşık 4 ayda 26.9K yıldız; son commit bugün ve veri/README güncellemeleri günlük sürüyor.
+- **Canlı (2026-12-22):** Yıldız: **26.974** · Fork: **12.206** · Açık issue/PR: **953** · Son commit: **2026-12-21** · Son sürüm: **yok** · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit ve son push dün (2026-12-21); 13 Ağustos 2026'da açılan repo ~4 ayda 26,9 bin yıldıza ulaştı ve günlük veri/README güncellemeleri sürüyor.
 
 ## Best practices
 - **Hızlı arama:** README'yi taramak yerine `dsh` içinde Discover'a jsDelivr endeksini ekle veya `dsh plugin --profile web add dshmarket` ile market arayüzünü kur.

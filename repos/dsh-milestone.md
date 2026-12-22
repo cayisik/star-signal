@@ -26,10 +26,8 @@ DSH web arayüzünün sağına, her kullanıcı mesajı için bir nokta çizen b
 - Açık issue'ların hiçbiri hata raporu değil: #4 (sürüklenen top) v0.7.0'da uygulanmış ama kapatılmamış; #1 ve #3 dizin listeleme talebi. Arayüz yalnızca Çince/İngilizce.
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **26** · Fork: **1** · Açık issue/PR: **2** · Son push: 2026-09-12 · Son sürüm: **v0.7.2** (2026-09-12)
-- Son commit: **12 Eylül 2026** · Yıldız: **24** · Açık issue: **3** · Son sürüm: **v0.7.2 (12 Eylül 2026, toplam 9 sürüm)**
-- Değerlendirme: **durgun** — 9 sürüm ve 459 testlik olgun bir taban var ama iki aydır commit yok ve güncel DSH hattında doğrulanmamış.
-
+- **Canlı (2026-12-22):** Yıldız: **25** · Fork: **1** · Açık issue/PR: **2** · Son commit: **2026-09-12** · Son sürüm: **v0.7.2** (2026-09-12) · Son push: 2026-09-12 · Arşiv: hayır
+- Değerlendirme: **durgun** — Son commit ve son sürüm 2026-09-12'de kaldı (101 gün önce), o tarihten beri push yok; 25 yıldız ve 2 açık issue/PR ile taban sabit.
 ## Best practices
 - **Kurulum:** `dsh plugin --profile web add dsh-milestone` → `dsh web`. Kaynaktan: `github:SnowCrescenter-tech/dsh-milestone#main`.
 - **Uzun oturum:** Önce "tüm sorular" listesini açıp orada filtrele; nokta nokta gezmek yerine liste + `Enter` çok daha hızlı.

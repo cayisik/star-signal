@@ -33,10 +33,8 @@ Bilgisayarındaki fotoğraf, PDF, belge, ses, video ve kodu **ne gösterdiklerin
 - **Kapsam dışı:** bulut senkronizasyonu, mobil, ekip/paylaşım, sunucu modu yok; tek makine, tek kullanıcı. Resmî olmayan sitelerden indirme uyarısı da marka taklidi riskine işaret ediyor.
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **6.620** · Fork: **528** · Açık issue/PR: **102** · Son push: 2026-10-26 · Son sürüm: **v0.6.2** (2026-10-21)
-- Son commit: **26 Ekim 2026** · Yıldız: **6.247** · Fork: 494 · İzleyici: 22 · Açık issue: **73** (91 sayısı PR'lar dahil) · Açık PR: **18** (birleşmiş: 10)
-- Son sürüm: **v0.7.0-beta.3 (22 Ekim 2026, Windows/Linux)**, Mac **v0.6.2 (21 Ekim)**; toplam 6 sürüm · 204 commit · 13 katkıcı · ~16 MB repo · 20.769 indirme
-- İlk commit: 9 Ekim 2026 · Değerlendirme: **aktif ama erken beta** — hızlı başladı, 10 gündür commit yok; tek bakımcı ve beta etiketiyle üretim için riskli.
+- **Canlı (2026-12-22):** Yıldız: **7.121** · Fork: **559** · Açık issue/PR: **107** · Son commit: **2026-10-26** · Son sürüm: **v0.6.2** (2026-10-21) · Son push: 2026-10-26 · Arşiv: hayır
+- Değerlendirme: **bakımda** — Son commit 2026-10-26 (57 gün önce) ve son sürüm v0.6.2 (2026-10-21); iki aydır yeni commit/sürüm yok, açık issue/PR 107.
 
 ## Best practices
 - **Senaryo:** Denemek → **Nasıl kullanılır:** Önce küçük bir klasör seç (ör. Downloads'ın bir alt klasörü), kurulumun verdiği süre tahminini not et; ilk geçiş bitmeden tüm diski eklemeyin.

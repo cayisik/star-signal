@@ -29,8 +29,8 @@ Argus, yerleşik Windows Görev Yöneticisi'ne alternatif; süreçleri, performa
 - Kendi ölçümüne dayalı hız üstünlüğü: bağımsız doğrulama web aramasında bulunamadı; dosya kilidi taraması korumalı süreçlerde/süre aşımında eksik sonuç verebilir, geçmişte v0.5.0 öncesi kayıtlar okunamıyor
 
 ## Repo sağlığı
-- Son commit: 2026-12-21 · Yıldız: **30.222** · Fork: **1.005** · Açık issue: **194** · Son sürüm: **v0.9.1** (2026-12-17) · Arşivlenmemiş, oluşturma: 2026-10-12
-- Değerlendirme: aktif — bugün commit, dört gün önce sürüm; ancak proje ~2 aylık ve 1.0 öncesi, bu yüzden hız olgunluk yerine "hızlı hareket eden genç proje" olarak okunmalı
+- **Canlı (2026-12-22):** Yıldız: **31.590** · Fork: **1.051** · Açık issue/PR: **211** · Son commit: **2026-12-22** · Son sürüm: **v0.9.2** (2026-12-21) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit bugün (22 Aralık 2026) ve son sürüm v0.9.2 dün (21 Aralık 2026) çıktı; 31.590 yıldızlı iki aylık proje hızla ilerliyor.
 
 ## Best practices
 - **Günlük Görev Yöneticisi yerine:** Önce taşınabilir sürümü kurup bir süre Ctrl+Alt+Esc ile kullan; devralmayı (Ctrl+Shift+Esc) ancak sonuçlardan memnunsan aç. Antivirüs uyarısı gelirse Ayarlar → İzinler'den Windows Görev Yöneticisi'ni geri yükle.

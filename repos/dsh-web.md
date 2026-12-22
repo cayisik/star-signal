@@ -32,10 +32,8 @@ DeepSeek Harness'ın web arayüzünü çatallamadan, resmi Cordis bundle/profile
 - **Issue sinyali yanıltıcı:** Açık issue 0 görünüyor, ama numaralar 2150+'ya dayanmış ve son 24 saatte açılan hatalar da kapalı; ya çok hızlı triyaj ya da toplu kapatma var — "0 açık issue = sorun yok" okuması yanlış. Sürüm notları da 83 sürüme rağmen kısa.
 
 ## Repo sağlığı
-- **Canlı (2026-12-21):** Yıldız: **10.870** · Fork: **657** · Açık issue/PR: **0** · Son push: 2026-12-21 · Son sürüm: **v0.4.33** (2026-12-21)
-- Son commit: **0019bd92** · **21 Aralık 2026** (son 24 saatte ~30 commit) · Yıldız: **10.870** · Açık issue: **0** · Son sürüm: **v0.4.33 (21 Aralık 2026)**, toplam 83 sürüm
-- Kuruluş: 12 Ağustos 2026 · ~1,5 GB · 100+ katkıcı · Apache-2.0 · DSH ≥ 0.3.0-rc.4 · **arşivlenmemiş** (`archived: false`)
-- Değerlendirme: **aktif** — günde birkaç commit ve sürüm, son sürüm bugün; arşiv işareti yok. Risk teknik değil operasyonel (kurulum, varsayılanlar, tek yürütücü ağırlığı, sürüm kayması)
+- **Canlı (2026-12-22):** Yıldız: **10.868** · Fork: **658** · Açık issue/PR: **0** · Son commit: **2026-12-22** · Son sürüm: **v0.4.33** (2026-12-21) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit ve son push 2026-12-22 (bugün), son sürüm 2026-12-21'de v0.4.33; günde birkaç commit ritmiyle 10.868 yıldız ve 0 açık issue/PR ile istikrarlı.
 
 ## Best practices
 - **Senaryo:** İlk kurulum → **Nasıl kullanılır:** Temiz bir `web` profile'da `pnpm-workspace.yaml` içine `allowBuilds: {cloudflared: true, cpu-features: true, ssh2: true}` map'ini ve `minimumReleaseAgeExclude: ['@linxin666/*']` satırını yaz, sonra `dsh plugin --profile web add @linxin666/dsh-web-all@latest`; `dsh --profile web --dump-config` ile katmanı doğrula ve `dsh web`'i tamamen yeniden başlat. Yüklü gelmiş ama "görünmüyor" dersen SSH (`web-ui-ssh`) ve skill merkezi (`web-ui-skill-explorer`) varsayılan kapalıdır, Eklentiler sayfasından aç.

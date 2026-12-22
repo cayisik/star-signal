@@ -27,8 +27,8 @@ PhotoCraft, Adobe Photoshop'un "temiz oda" (clean-room) yeniden yazımı: menül
 - **Bakım riski:** Sadece Eylül 2026'dan beri var, ~6.223 açık issue/PR; akıllı seçim kalitesi Photoshop'un çok gerisinde raporlanıyor, çıktı piksel piksel Photoshop ile aynı değil — "komut var" ile "davranış aynı" farklı şeyler, proje de bunu kendi ölçtüğünü kabul ediyor
 
 ## Repo sağlığı
-- Son commit: 2026-12-21 · Yıldız: **85.363** · Açık issue: **6.223** · Son sürüm: **v0.24.6** (2026-12-10)
-- Değerlendirme: **aktif** — 30 Eylül 2026'da açıldı; bugün push/commit var, arşivli değil. Yıldız sayısı olgunluk değil, ilgi göstergesi; proje kendini "early alpha" olarak etiketliyor.
+- **Canlı (2026-12-22):** Yıldız: **85.460** · Fork: **14.811** · Açık issue/PR: **6.505** · Son commit: **2026-12-22** · Son sürüm: **v0.24.6** (2026-12-10) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit ve push bugün (2026-12-22), son sürüm 12 gün önce (v0.24.6, 2026-12-10); 30 Eylül 2026'da açılan proje hâlâ "early alpha" ve 6.505 açık issue/PR taşıyor.
 
 ## Best practices
 - **Senaryo:** PSD teslimini denetleme → **Nasıl kullanılır:** Orijinali yedekle, PhotoCraft'ta aç, katman/maske/ayar yapısını kontrol et, .psd olarak kaydet ve sonucu Photoshop'ta (ya da Photopea'da) geri açıp karşılaştır.

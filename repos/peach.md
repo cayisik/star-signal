@@ -31,8 +31,8 @@ Peach, kişisel video arşivini (yerel diskler, SMB paylaşımları, bağlı bul
 - AI asistanı açılırsa kütüphaneyle ilgili sorgular harici sağlayıcıya gider; hassas arşivlerde bilinçli kullanılmalı
 
 ## Repo sağlığı
-- **Canlı (2026-12-21):** Yıldız: **16.126** · Fork: 1.864 · Açık issue/PR: 145 (101 issue + 44 PR) · Son commit: 6 Aralık 2026 (`docs(readme): 下载直链指向 v0.65.0`) · Son push: 21 Aralık 2026 · Son sürüm: **v0.65.0** (6 Aralık 2026, prerelease) · Oluşturma: 19 Ağustos 2026
-- Değerlendirme: **aktif** — 4 ayda 16 bin yıldız, neredeyse her hafta birden çok sürüm; ancak tüm sürümler ön sürüm ve hata yükü yüksek.
+- **Canlı (2026-12-22):** Yıldız: **16.151** · Fork: **1.867** · Açık issue/PR: **146** · Son commit: **2026-12-06** · Son sürüm: **v0.65.0** (2026-12-06) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son push 2026-12-21 (dün) ve son commit 2026-12-06, en güncel sürüm v0.65.0 aynı gün ön sürüm (prerelease) olarak çıktı; tüm sürümler ön sürüm olduğundan /releases/latest 404 dönüyor ve kararlı sürüm bulunmuyor.
 
 ## Best practices
 - **NAS kurulumu:** Repodaki `compose.yaml`'ı kopyala, `/data` için kalıcı volume tanımla, `/media`'yı salt-okunur bağla, `PEACH_BIND`'ı LAN IP'ye al ve ilk kurulumda erişim parolası koy; yedek için `ledger.db` ve veri hacmini düzenli kopyala.

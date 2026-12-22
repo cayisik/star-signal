@@ -31,11 +31,8 @@ Kodlama ajanınızın (Claude Code, Codex) içine kurulan bir motion design (har
 - **Görsel tavan:** Her şey kodla çizildiği için gerçekçi insan/yüz ve fotoğrafik görüntü yok; marka/ref görseli vermezseniz sonuç stilize kalır.
 
 ## Repo sağlığı
-- Son commit: 19 Aralık 2026 · Yıldız: **5.687** · Açık issue: **17** · Son sürüm: **v3.0.0 (16 Aralık 2026)**
-- Açılış 28 Eylül 2026; ~3 ayda 5.687 yıldız, 369 fork. Son içerik commit'i 16 Aralık ("Codex plugin + 60 saniyelik kesit"), 19 Aralık yalnızca sponsor dokümanı.
-- Katkı: Leonxlnx 1.205 commit; ThomasKirst 3, mogheess 1 — fiilen tek kişi.
-- Sürüm çizgisi: v1.1.0 (18 Eki) → v1.5.1 (4 Kas) → v2.0.0 (29 Kas) → v3.0.0 (16 Ara). 498 dosya; konu etiketleri: agent-skills, claude-code, launch-video, motion-design, remotion.
-- **Değerlendirme: aktif ve hızlı, ama tek kişilik.** Lansman haftasında viral ivme var; üretim bağımlılığı kurmadan önce yalnız bakımcı ve taze hata kuyruğu hesaba katılmalı.
+- **Canlı (2026-12-22):** Yıldız: **9.333** · Fork: **593** · Açık issue/PR: **42** · Son commit: **2026-12-19** · Son sürüm: **v3.0.0** (2026-12-16) · Son push: 2026-12-19 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit 2026-12-19 (3 gün önce), son sürüm v3.0.0 2026-12-16'da çıktı; 28 Eylül'deki açılıştan bu yana ~3 ayda 9.333 yıldıza ulaştı.
 
 ## Best practices
 - **Senaryo:** 20 saniyelik özellik filmi (çevirmen örneği) → **Nasıl kullanılır:** Brief'e değişen şeyi açıkça yazın ("resmî Almanca yerine arkadaş tonu"), boyutu ve süreyi belirtin, filmin yanında düzenlenebilir kaynağı ve kredi dosyasını isteyin.

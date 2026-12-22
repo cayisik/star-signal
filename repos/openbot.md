@@ -32,9 +32,8 @@ OpenBot, her AI ajanına ayrı bir bilgisayar veriyor: kendi Chromium tarayıcı
 - **Genç ekosistem:** Sorun giderme bilgisi çoğunlukla blog yazıları; model seçimi, kanaldan üretilen dosyaya erişim, agent pin/duplicate gibi temel istekler hâlâ açık issue. Windows'ta setup sorunları raporlanmış.
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **14.571** · Fork: **1.848** · Açık issue/PR: **302** · Son push: 2026-12-03 · Son sürüm: **v1.2.9** (2026-12-03)
-- Son commit: 20 Ekim 2026 · Yıldız: 6.835 · Çatal: 937 · Açık issue: 36 (PR'lar dahil; saf issue ~21) · Son sürüm: v0.2.0 (12 Ekim 2026)
-- Değerlendirme: **aktif** — alpha ama bakımlı; günlük commit, haftalık sürüm, 45 katkıcı, hızlı PR akışı.
+- **Canlı (2026-12-22):** Yıldız: **16.674** · Fork: **2.128** · Açık issue/PR: **451** · Son commit: **2026-12-22** · Son sürüm: **v1.3.2** (2026-12-21) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — Son commit bugün (2026-12-22), son sürüm v1.3.2 dün (2026-12-21); günlük commit ve neredeyse günlük sürüm temposu sürüyor.
 
 ## Best practices
 - **Senaryo:** İlk pilot, tek ve dar bir iş akışı (örn. "masraf formunu politikaya göre oku, onay/red öner, asla kendisi göndermesin") → **Nasıl kullanılır:** İlk çalıştırmadan önce başlangıç politikasını değiştir; `deny` varsayılanı + sadece gereken `page.host`/`file.path`/`mcp.tool` allowlist'i yaz, pilotu tek Bot ve tek kanalda tut.

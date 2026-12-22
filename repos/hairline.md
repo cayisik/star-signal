@@ -31,10 +31,8 @@ Bir hero görseli veya dokümantasyon süsü olarak kullanılan, ince çizgilerl
 - **Test/CI görünürlüğü sınırlı:** README CI rozeti var; ama sürüm temposu durduğu için uzun vadeli uyumluluk garantisi yok.
 
 ## Repo sağlığı
-- **Canlı (2026-12-03):** Yıldız: **4.337** · Fork: **267** · Açık issue/PR: **7** · Son push: 2026-11-13 · Son sürüm: **v0.5.1** (2026-10-14)
-- Son commit: **14 Ekim 2026** · Yıldız: **3.416** · Fork: 218 · Açık issue: **1** · Açık PR: 5 · Birleşmiş PR: 31
-- Son sürüm: **v0.5.1 (14 Ekim 2026)**, toplam 6 · 194 commit · 1 katkıcı · npm'de 0.5.1
-- Değerlendirme: **durgun** — ilk iki haftada olgunlaşmış, sonra durmuş; küçük ve kararlı bir görsel kitaplık olarak hâlâ kullanılabilir.
+- **Canlı (2026-12-22):** Yıldız: **5.227** · Fork: **347** · Açık issue/PR: **8** · Son commit: **2026-11-13** · Son sürüm: **v0.5.1** (2026-10-14) · Son push: 2026-11-13 · Arşiv: hayır
+- Değerlendirme: **bakımda** — Son commit ve son push 39 gün önce (2026-11-13), son sürüm 69 gün önce (v0.5.1, 2026-10-14); düzensiz aralıklı hafif bakım görünümünde.
 
 ## Best practices
 - **Senaryo:** Hero görseli → **Nasıl kullanılır:** Tek bir figürü içe aktar (`Terrain`, `Riffle`...), 5:4 kapsayıcıya koy; `intensity` ile abartıyı ayarla; metin kontrastını figürün arkasında test et.
