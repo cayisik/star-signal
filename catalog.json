@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22 08:47",
+  "generated": "2026-12-22 09:19",
   "source": "repos/*.md",
   "count": 249,
   "themes": {
@@ -4728,22 +4728,22 @@
     {
       "slug": "t3code",
       "name": "t3code",
-      "title": "t3code — Claude Code / Codex gibi kodlama ajanlarını tek arayüzden, herhangi bir cihazdan yöneten kontrol paneli",
+      "title": "t3code — Claude Code, Codex ve diğer kodlama ajanlarını her cihazdan yöneten açık kaynak kontrol düzlemi",
       "url": "https://github.com/pingdotgg/t3code",
       "language": "TypeScript (+ Rust yerel bileşenler)",
-      "license": "MIT (kod; marka/logo ayrı ve korunuyor)",
-      "summary": "t3code kendi ajanını üretmiyor; makinede zaten kurulu ve giriş yapılmış ajanları (Claude Code, Codex, Cursor, OpenCode, Grok Build, Antigravity, Kiro, Pi, fx, ACP uyumlu her şey) tek bir hızlı arayüzden sürüyor. Ajanlar senin makinende çalışıyor, t3code bir sunucu + istemcilerden (masaüstü, web, iOS, Android) oluşan \"kontrol düzlemi\" oluyor: masada başlattığın thread'i telefondan onaylıyorsun.…",
+      "license": "MIT (kod; T3 Code adı, logosu ve markası ayrı ve korunuyor)",
+      "summary": "t3code kendi ajanını üretmez; makinede zaten kurulu ve giriş yapılmış ajanları (Claude Code, Codex, OpenCode, Grok Build, Antigravity, Kiro, Pi, Muse Code, fx ve ACP uyumlu her şey) tek bir hızlı arayüzden sürer. Ajanlar senin makinende çalışır; t3code bir sunucu ile masaüstü, web, iOS ve Android istemcilerinden oluşan bir \"kontrol düzlemidir\": masada başlattığın thread'i telefondan onaylarsın.…",
       "use_cases": [
         "Aynı repoda birden çok ajan thread'ini paralel yürütmek, her birini ayrı worktree'de izole etmek",
         "Uzun süren işi (VPS, ev sunucusu, Mac mini) uzaktan — telefon ya da tarayıcıdan — onaylayıp yönlendirmek",
-        "Thread ortasında model/ajan değiştirmek: Claude'un başlattığı işi Codex'e devretmek",
-        "Ajan çıktısını diff olarak gözden geçirip PR'a çevirmek (terminalde git yazmadan)",
-        "Claude Code + Codex + Antigravity aboneliklerini tek yerden, kendi tokenlarınla kullanmak (token yeniden satın alınmıyor)"
+        "Thread ortasında model/ajan değiştirmek: Claude'un başlattığı işi Codex'e devretmek; /fork ile son yanıttan yeni thread açmak",
+        "Ajan çıktısını diff olarak gözden geçirip PR'a çevirmek; GitHub hesabını sahip/repo bazında seçmek",
+        "Claude Code + Codex + Antigravity + Grok Build aboneliklerini tek yerden, kendi girişlerinle kullanmak (token yeniden satın alınmıyor)"
       ],
-      "health": "Canlı (2026-12-03): Yıldız: 87.847 · Fork: 15.247 · Açık issue/PR: 4.201 · Son push: 2026-12-03 · Son sürüm: v0.1.13 (2026-11-26) · Son commit: 1 Aralık 2026 · Yıldız: 85.7k · Fork: 15k · Açık issue: 3.981 · Son sürüm: v0.1.13 (26 Kasım 2026; nightly'ler günlük)",
-      "stars": 87847,
+      "health": "Canlı (2026-12-22): Yıldız: 107.991 · Fork: 17.975 · Açık issue: 2.117 · Açık PR: 3.442 (toplam 5.560) · Son commit: 2026-12-22 · Son sürüm: v0.1.17 (2026-12-19; nightly günlük) · Son push: 2026-12-22 · Arşiv: hayır · Katkı: 475 kayıtlı katkımcı (anonim e-postalarla 1.839); v0.1.17 = 2.562 değişiklik / 240 katkımcı; son 7 günde 1.269 issue açıldı / 1.119 kapandı, 4.908 PR açıldı / 3.020 merge; npm t3 paketi ~46,6k indirme/hafta (14–20 Ara)",
+      "stars": 107991,
       "verdict_use": "Birden çok kodlama ajanını (özellikle Claude Code + Codex) tek yerden yönetiyorsan, uzaktan/telefondan onay akışı istiyorsan, git worktree + PR döngüsünü ajanlarla birleştirmek istiyorsan, MIT lisansı ve fork edilebilirlik senin için önemliyse.",
-      "verdict_skip": "Ajan kurulu değilse ya da tek sağlayıcıyla mutluysan, kararlı (1.x) bir araç ve sıfır sürpriz bekliyorsan, telemetri varsayılan açık olması kurumsal kuralına takılıyorsa, ya da fork edip kendi ürününü çıkarmayı planlıyorsan (marka kısıtı + 1.2 GB/monorepo yükü).",
+      "verdict_skip": "Ajan kurulu değilse ya da tek sağlayıcıyla mutluysan, kararlı (1.x) bir araç ve sıfır sürpriz bekliyorsan, telemetri varsayılan açık olması kurumsal kuralına takılıyorsa (env/policy ile kapatmadan), ya da fork edip kendi ürününü çıkarmayı planlıyorsan (marka kısıtı + 2,1 GB/monorepo yükü).",
       "theme": "ajan",
       "file": "repos/t3code.md"
     },

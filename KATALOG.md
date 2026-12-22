@@ -1,6 +1,6 @@
 # github-okuma kataloğu
 
-> Üretildi: 2026-12-22 08:47 · Kaynak: `repos/*.md` (249 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-22 09:19 · Kaynak: `repos/*.md` (249 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
@@ -219,7 +219,7 @@ _Beceriler, metod paketleri, orkestrasyon, terminal_
 - **skills** — Matt Pocock’un kişisel iş akışlarından derlenmiş, kodlama ajanları için beceri koleksiyonu. Gereksinimleri soru-cevapla netleştirme (grilling), proje… · [repo](https://github.com/mattpocock/skills) · MIT · ⭐ 338.163
 - **SoduWork** — SoduWork, kodlama ajanı harness'larını (Pi, OpenCode, DeepSeek Harness, Qwen Code, Kimi Code, Codex Harness, Codex) değiştirmek yerine onları bir… · [repo](https://github.com/mdiri-ai/SoduWork) · JavaScript · MITNC-1.0 (MIT + NO CLAUDE; SPDX'te NOASSERTION) · ⭐ 10.435
 - **Sphinx** — Sphinx, Git hook’u olarak push öncesi değişiklikle ilgili bir yapay zekâ gözden geçiricisinden soru üretir; kullanıcı kodun davranışı, arıza… · [repo](https://github.com/parthh01/sphinx) · JavaScript · MIT · ⭐ 512
-- **t3code** — t3code kendi ajanını üretmiyor; makinede zaten kurulu ve giriş yapılmış ajanları (Claude Code, Codex, Cursor, OpenCode, Grok Build, Antigravity… · [repo](https://github.com/pingdotgg/t3code) · TypeScript (+ Rust yerel bileşenler) · MIT (kod; marka/logo ayrı ve korunuyor) · ⭐ 87.847
+- **t3code** — t3code kendi ajanını üretmez; makinede zaten kurulu ve giriş yapılmış ajanları (Claude Code, Codex, OpenCode, Grok Build, Antigravity, Kiro, Pi, Muse… · [repo](https://github.com/pingdotgg/t3code) · TypeScript (+ Rust yerel bileşenler) · MIT (kod; T3 Code adı, logosu ve markası ayrı ve korunuyor) · ⭐ 107.991
 - **thinkrail** — JetBrains'in incubator projesi olarak yayınladığı, ajan-öncelikli bir IDE. Temelinde pi kodlama ajanı (@earendil-works/pi-coding-agent) var… · [repo](https://github.com/JetBrains/thinkrail) · TypeScript · Apache-2.0 · ⭐ 8.532
 - **treg** — treg, ajanların ihtiyaç duyduğu dış servisleri (SEO/backlink, kişi–şirket zenginleştirme, reklam, sosyal veri, scraping, görsel/video üretimi) tek… · [repo](https://github.com/superdesigndev/treg) · Python · Apache-2.0 + ek kısıt (SPDX: NOASSERTION) · ⭐ 11.182
 - **tstack** — Claude Code ve Codex için hazırlanmış, PR yaşam döngüsünü uçtan uca yöneten bir ajan becerileri seti. full-send bir değişikliği kanıtlayıp, review… · [repo](https://github.com/t3dotgg/tstack) · Python (yardımcı script) + Markdown beceriler · MIT · ⭐ 4.496
