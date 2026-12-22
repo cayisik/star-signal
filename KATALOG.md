@@ -1,6 +1,6 @@
 # Star Signal kataloğu
 
-> Üretildi: 2026-12-22 20:52 · Kaynak: `repos/*.md` (250 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-22 22:22 · Kaynak: `repos/*.md` (251 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
@@ -10,7 +10,7 @@
 | Tasarım ve arayüz | 25 |
 | Finans ve trading | 10 |
 | Güvenlik ve OSINT | 9 |
-| Web arama ve tarayıcı | 11 |
+| Web arama ve tarayıcı | 12 |
 | Hafıza ve bilgi tabanı | 15 |
 | Model ve veri | 15 |
 | Ajan becerileri ve harness | 56 |
@@ -114,7 +114,7 @@ _Denetim, iz avı, keşif_
 - **Zero Breach** — Zero Breach, AdFection/Candiru casus yazılım kampanyasıyla ilişkili yayımlanmış göstergeleri bilgisayardaki belirli izlerle karşılaştıran yerel bir… · [repo](https://github.com/interplains/zero-breach) · Python · Apache-2.0 (GitHub lisans alanı; repoda ek veri/kural lisansları da bulunuyor) · ⭐ 1.345
 - **Zero Breach Toolkit** — Paralı casus yazılımların (Pegasus, Predator, Graphite, Candiru/DevilsTongue ve benzerleri) yayımlanmış izlerini kendi cihazında arayan, salt-okunur… · [repo](https://github.com/interplains/Zero-Breach-Toolkit) · Python · Apache-2.0 (indikatör dosyaları CC0) · ⭐ 5.607
 
-## Web arama ve tarayıcı (11)
+## Web arama ve tarayıcı (12)
 _Arama, scraping, tarayıcı otomasyonu_
 
 - **Agent Reach** — Agent Reach, tek bir CLI ve agent skill üzerinden web araması/okuması ile YouTube, Bilibili, GitHub, V2EX, Reddit, X, Xiaohongshu ve diğer… · [repo](https://github.com/Panniantong/Agent-Reach) · Python · MIT · ⭐ 122.792
@@ -126,6 +126,7 @@ _Arama, scraping, tarayıcı otomasyonu_
 - **openreply** — OpenReply, Instagram gönderi ve reel yorumlarında belirlediğin anahtar kelimeyi yakalayınca yorumcuya Meta'nın resmi API'siyle özel mesaj gönderen… · [repo](https://github.com/diwennee/openreply) · TypeScript · MIT · ⭐ 3.881
 - **playwright-cli** — Playwright CLI, ajanın terminal komutlarıyla gerçek bir tarayıcı açıp sayfayı incelemesini, tıklama/yazma yapmasını, snapshot ve ekran görüntüsü… · [repo](https://github.com/microsoft/playwright-cli) · TypeScript · Apache-2.0 · ⭐ 16.143
 - **playwright-mcp** — Playwright MCP, bir MCP istemcisine tarayıcı kontrol araçları verir. Ajan sayfaları açabilir, erişilebilirlik ağacı (accessibility tree) tabanlı… · [repo](https://github.com/microsoft/playwright-mcp) · TypeScript · Apache-2.0 · ⭐ 41.325
+- **reverse-api-engineer** — Bir site ve hedef veriyorsun ("Apple'ın kariyer sayfasından tüm işleri çek"), tarayıcı — sen elle ya da yapay zekâ ajanı — siteyi geziyor, ağ trafiği… · [repo](https://github.com/kalil0321/reverse-api-engineer) · Python (büyük çoğunluk) + TypeScript (web/MCP köprüleri) · MIT · ⭐ 7.498
 - **Scrapling** — Hızlı HTTP istekleri, gizlenen (stealth) tarayıcılar, güçlü seçiciler ve eşzamanlı tarayıcı (spider) altyapısını tek pakete toplayan bir web kazıma… · [repo](https://github.com/D4Vinci/Scrapling) · Python · BSD-3-Clause · ⭐ 110.206
 - **Turnitout-Humanizer** — Turnitout, "AI kullanmadan" (100% kural tabanlı) metinleri yeniden yazarak AI dedektörlerinde (Turnitin, GPTZero, CopyLeaks, ZeroGPT) ve benzerlik… · [repo](https://github.com/AhmadHassan-BTed/Turnitout-Humanizer) · HTML · yok (özel/proprietary lisans) · ⭐ 13.223
 

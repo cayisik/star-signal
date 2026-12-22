@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-22 20:52",
+  "generated": "2026-12-22 22:22",
   "source": "repos/*.md",
-  "count": 250,
+  "count": 251,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -4350,6 +4350,28 @@
       "verdict_skip": "Birebir kopya veya \"hızlıca sat\" planı yapıyorsan (telif/marka/ToS riski); kurumsal uyum gerekiyorsa; plugin kurulumunun sorunsuz olmasını bekliyorsan; bakım ve destek arıyorsan (79 gündür güncelleme yok); üretim kalitesinde backend/güvenlik bekliyorsan; review sitelerini kazımak istiyorsan.",
       "theme": "ajan",
       "file": "repos/replica-skill.md"
+    },
+    {
+      "slug": "reverse-api-engineer",
+      "name": "reverse-api-engineer",
+      "title": "reverse-api-engineer — siteyi gezdirip gizli istekleri tipli API istemcisine çeviren araç",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "language": "Python (büyük çoğunluk) + TypeScript (web/MCP köprüleri)",
+      "license": "MIT",
+      "summary": "Bir site ve hedef veriyorsun (\"Apple'ın kariyer sayfasından tüm işleri çek\"), tarayıcı — sen elle ya da yapay zekâ ajanı — siteyi geziyor, ağ trafiği HAR dosyasına (tarayıcının yaptığı tüm isteklerin kaydı) kaydediliyor. Sonra modele bu trafik okutulup Python, TypeScript, Go, Java, C#, PHP, Ruby, C ya da PowerShell'de çalışan, tipli bir API istemcisi yazdırılıyor. DevTools'ta XHR ayıklayıp cURL…",
+      "use_cases": [
+        "Resmî API'si olmayan/eksik sitelerden veri toplama: iş ilanları (içeride Apple, Uber, Ashby örnekleri var), Airbnb araması, Steam grafikleri, IKEA ürünleri.",
+        "Prototip ve iç kazıyıcıları hızlandırma: gizli JSON uç noktalarını, sayfalama (pagination) ve sorgu parametrelerini saatler yerine dakikalar içinde çıkarma.",
+        "Kodlama ajanına (Claude Code, Codex, Cursor, OpenCode) skill olarak kurup \"bu kariyer sayfası için tipli istemci getir\" demek; --json çıktısıyla betiklere gömme.",
+        "Girişli sitelerde kendi Chrome oturumun ve çerezlerinle yakalama (tarayıcıdaki girişin akar sürümle taşınır).",
+        "Aynı yakalamayı tekrar gezmeden düzeltme: HAR kayıtlı koşuda istemciyi başka dilde yeniden üretme ya da iyileştirme (engineer modu)."
+      ],
+      "health": "Son commit: 2026-12-22 · Yıldız: 7.498 · Fork: 764 · Açık issue: 17 · Son sürüm: v0.18.0 (2026-12-21) · Değerlendirme: aktif — 23 Aralık 2025'te açılmış, yaklaşık bir yılda 7,5 bin yıldız; son sürüm dün, son commit bugün. Katkıların çoğu tek geliştiricide (655 commit) yoğunlaşıyor, yani bakım hızı yüksek ama ana kişi riski de var.",
+      "stars": 7498,
+      "verdict_use": "resmî API'si olmayan ya da yetmeyen bir siteden prototip/iç toplama yapacaksanız; Claude Code/Codex/OpenCode zaten günlük aracınızsa; HAR'lı yakalamayla aynı trafiği tekrar tekrar üretmek istiyorsanız; hassas sitede yalıtılmış yerel modla çalışacaksanız.",
+      "verdict_skip": "resmî API/SDK işi görüyorsa; sitenin şartları otomatik çıkarmayı yasaklıyorsa ya da kişisel veri toplayacaksanız; bot tespiti güçlü ve captcha/2FA'lı sitelerde yardımsız hat bekliyorsanız; Intel Mac/32-bit Windows'ta, başında kimse olmadan Chrome onayıyla ya da model bütçesi olmadan çalıştıracaksanız; üretilen kodu incelemeden üretime almayı düşünüyorsanız.",
+      "theme": "web",
+      "file": "repos/reverse-api-engineer.md"
     },
     {
       "slug": "rscode",
