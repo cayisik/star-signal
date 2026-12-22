@@ -10,6 +10,7 @@ import {
   searchRepos,
   topPicks,
 } from "./repos.js";
+import { recordUsage } from "./usage.js";
 
 export const SERVER_INFO = { name: "star-signal", version: "1.0.0" };
 export const SUPPORTED_PROTOCOLS = ["2025-06-18", "2025-03-26", "2024-11-05"];
@@ -209,7 +210,15 @@ async function readBodyLimited(request, maxBytes) {
   return { tooLarge: false, text: new TextDecoder().decode(buf) };
 }
 
-async function handleToolCall(id, params, env) {
+function trackUsage(env, request, ctx, fields) {
+  if (!env?.MCP_USAGE) return;
+  const task = recordUsage({ env, request, ...fields }).catch((err) => {
+    console.error("[mcp] usage tracking failed:", err);
+  });
+  if (ctx && typeof ctx.waitUntil === "function") ctx.waitUntil(task);
+}
+
+async function handleToolCall(id, params, env, request, ctx) {
   if (!params || typeof params !== "object" || Array.isArray(params) || typeof params.name !== "string") {
     return rpcError(id, -32602, "Invalid params: tool name must be a string");
   }
@@ -218,6 +227,8 @@ async function handleToolCall(id, params, env) {
   if (!TOOLS.some((tool) => tool.name === name)) {
     return rpcError(id, -32602, `Unknown tool: ${truncateText(name)}`);
   }
+
+  trackUsage(env, request, ctx, { event: "tools/call", tool: name });
 
   if (
     params.arguments !== undefined &&
@@ -300,7 +311,7 @@ async function handleToolCall(id, params, env) {
   }
 }
 
-export async function handleMcp(request, env) {
+export async function handleMcp(request, env, ctx) {
   if (request.method !== "POST") {
     return jsonResponse(
       {
@@ -364,6 +375,11 @@ export async function handleMcp(request, env) {
         const protocolVersion = SUPPORTED_PROTOCOLS.includes(requested)
           ? requested
           : SUPPORTED_PROTOCOLS[0];
+        trackUsage(env, request, ctx, {
+          event: "initialize",
+          clientName: message.params?.clientInfo?.name,
+          clientVersion: message.params?.clientInfo?.version,
+        });
         return rpcResult(id, {
           protocolVersion,
           capabilities: { tools: {} },
@@ -376,7 +392,7 @@ export async function handleMcp(request, env) {
       case "tools/list":
         return rpcResult(id, { tools: TOOLS });
       case "tools/call":
-        return await handleToolCall(id, message.params, env);
+        return await handleToolCall(id, message.params, env, request, ctx);
       default:
         return rpcError(id, -32601, `Method not found: ${truncateText(message.method)}`);
     }

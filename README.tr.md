@@ -137,6 +137,7 @@ Star Signal, hafif bir Cloudflare Worker ile desteklenen statik öncelikli bir a
    - `worker/index.js`, `/mcp` ve `/mcp/` yollarını MCP işleyicisine yönlendirir; geri kalan tüm istekleri statik `ASSETS` üzerinden sunar.
    - `worker/mcp.js`, durumsuz Streamable HTTP JSON-RPC / MCP protokolünü (`initialize`, `ping`, `tools/list`, `tools/call`) uygular.
    - `worker/repos.js`, indeks yükleme ve önbellekleme, TR/EN karakter normalleştirme, ağırlıklı arama puanlama ve inceleme okuma işlerini yürütür.
+   - `worker/usage.js`, `/mcp` isteklerinden anonim kullanım kaydını (`initialize` istemci bilgisi ve tool adı) D1'e yazar; IP günlük tuzlu HMAC ile özetlenir.
 
 ### Klasör Yapısı
 
@@ -147,19 +148,25 @@ Star Signal, hafif bir Cloudflare Worker ile desteklenen statik öncelikli bir a
 ├── catalog.json        # Üretilen Türkçe katalog üst verisi
 ├── catalog_en.json     # İngilizce katalog üst verisi
 ├── KATALOG.md          # Üretilen Markdown katalog dizini
+├── migrations/
+│   └── 0001_mcp_usage.sql # Anonim MCP kullanım tablosu (D1)
 ├── tools/
 │   ├── katalog-uret.py # repos/*.md dosyalarından catalog.json ve KATALOG.md üretir
 │   ├── site-uret.py    # dist/ çıktısını üretir (statik site + dist/mcp-data/ paketi)
+│   ├── mcp-kullanim.py # MCP kullanım özetini D1'den sorgular
 │   └── onizle.py       # dist/ için önbelleksiz yerel önizleme sunucusu
 ├── web/                # Site önyüzü (app.js, style.css, fonts.css, fonts/)
 ├── worker/
 │   ├── index.js        # Worker giriş noktası (/mcp yönlendirmesi + statik varlıklar)
 │   ├── mcp.js          # Durumsuz MCP JSON-RPC işleyicisi ve tool tanımları
-│   └── repos.js        # Arama, karakter normalleştirme, önbellek ve inceleme okuma
+│   ├── repos.js        # Arama, karakter normalleştirme, önbellek ve inceleme okuma
+│   └── usage.js        # Anonim MCP kullanım kaydı (D1, günlük HMAC)
 ├── tests/
 │   ├── mcp.test.mjs    # MCP protokolü ve Worker yönlendirmesi için node:test paketi
+│   ├── mcp-usage.test.mjs # MCP kullanım kaydı için node:test paketi
 │   ├── repos.test.mjs  # Arama, normalleştirme ve inceleme okuma için node:test paketi
-│   └── test_site_uret.py # Site ve MCP veri üretimi için Python unittest paketi
+│   ├── test_site_uret.py # Site ve MCP veri üretimi için Python unittest paketi
+│   └── test_mcp_kullanim.py # MCP kullanım raporu için Python unittest paketi
 ├── wrangler.jsonc      # Cloudflare Worker ve statik varlık yapılandırması
 ├── package.json        # Node test betiği
 └── LICENSE             # MIT Lisansı
@@ -188,21 +195,36 @@ python3 tools/onizle.py
 # 4. Node.js testlerini çalıştır (MCP protokolü, yönlendirme, arama, önbellek)
 npm test
 
-# 5. Python testlerini çalıştır (Markdown ayrıştırma, HTML kaçışı, site ve MCP paketi)
-python3 -m unittest tests/test_site_uret.py
+# 5. Python testlerini çalıştır (Markdown ayrıştırma, HTML kaçışı, site, MCP paketi, kullanım raporu)
+python3 -m unittest tests/test_site_uret.py tests/test_mcp_kullanim.py
 
-# 6. Cloudflare Workers'a yayınla
+# 6. MCP kullanım veritabanı migration'ı ve anonim hash tuzu (ilk kurulum)
+npx --yes wrangler d1 migrations apply star-signal-mcp-usage --remote
+python3 -c 'import secrets; print(secrets.token_hex(32))' | npx --yes wrangler secret put MCP_USAGE_SALT
+
+# 7. Cloudflare Workers'a yayınla
 npx --yes wrangler deploy
 ```
 
 ### Test Kapsamı
 
-- **`npm test` (`tests/mcp.test.mjs`, `tests/repos.test.mjs`):** HTTP metot/Content-Type kontrollerini, gövde boyutu sınırlarını, JSON-RPC hata kodlarını, protokol sürüm uzlaşmasını, Worker yönlendirmesini, girdi doğrulamasını, yol geçişi (path traversal) korumasını, TR/EN karakter duyarsız aramayı, puanlamayı, indeks önbelleğini ve TR geri dönüş (fallback) davranışını doğrular.
+- **`npm test` (`tests/mcp.test.mjs`, `tests/mcp-usage.test.mjs`, `tests/repos.test.mjs`):** HTTP metot/Content-Type kontrollerini, gövde boyutu sınırlarını, JSON-RPC hata kodlarını, protokol sürüm uzlaşmasını, Worker yönlendirmesini, girdi doğrulamasını, yol geçişi (path traversal) korumasını, TR/EN karakter duyarsız aramayı, puanlamayı, indeks önbelleğini, TR geri dönüş (fallback) davranışını ve anonim MCP kullanım kaydını doğrular.
 - **`tests/test_site_uret.py`:** Markdown bölüm çıkarımını, HTML/URL kaçışını, isteğe bağlı analitik betik eklemeyi, `404.html` üst verisini ve uçtan uca `dist/` + `dist/mcp-data/` üretimini doğrular.
+- **`tests/test_mcp_kullanim.py`:** Wrangler D1 JSON çıktısının ayrıştırılmasını ve MCP kullanım raporunun boş/verili biçimlerini doğrular.
 
 ### İsteğe Bağlı Web Analitiği
 
 Cloudflare Web Analytics isteğe bağlıdır. Ortam değişkeni olarak veya yerel `.env` dosyasında `CF_ANALYTICS_TOKEN` tanımlıysa `tools/site-uret.py` derleme sırasında beacon betiğini sayfalara ekler. `.env` dosyasını asla commit etme.
+
+### MCP Kullanım Sayacı
+
+`/mcp` endpoint'i anonim kullanım özetini Cloudflare D1'e (`MCP_USAGE` bağlaması, `star-signal-mcp-usage`) yazar. Kaydedilenler yalnızca tarih/saat, günlük tuzlu HMAC ile üretilmiş tekil ziyaretçi özeti, `initialize` isteğindeki `clientInfo.name`/`version` ve çağrılan tool adıdır. IP adresi, prompt, arama sorgusu ve tool argümanları saklanmaz. Kayıt başarısız olsa bile MCP yanıtı etkilenmez.
+
+- "Tekil kişi", aynı gün içindeki tekil IP tahminidir; aynı ağdaki kişiler 1 sayılır, IP değişirse ayrı sayılır ve günler arasında aynı kişi tekrar sayılır.
+- Özet: `python3 tools/mcp-kullanim.py --days 7` (ham veri için `--json`).
+- Veri toplama, dağıtım anından itibaren başlar; geçmişe dönük veri vermez.
+
+Kurulumda `migrations/0001_mcp_usage.sql` uzak D1'e uygulanır ve `MCP_USAGE_SALT` gizli değeri tanımlanır (yukarıdaki komutlara bakın). `wrangler.jsonc` içindeki `d1_databases[].database_id` hesaba özeldir; kendi hesabına kurarken `npx wrangler d1 create` ile yeni veritabanı oluşturup kimliği güncelle.
 
 ## Katkı ve Yeni İnceleme Ekleme
 

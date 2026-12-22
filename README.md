@@ -137,6 +137,7 @@ Star Signal is a static-first archive paired with a lightweight Cloudflare Worke
    - `worker/index.js` routes `/mcp` and `/mcp/` to the MCP handler and serves everything else from static `ASSETS`.
    - `worker/mcp.js` implements the stateless Streamable HTTP JSON-RPC / MCP protocol (`initialize`, `ping`, `tools/list`, `tools/call`).
    - `worker/repos.js` handles index loading and caching, Turkish/English diacritic folding, weighted search scoring, and review reads.
+   - `worker/usage.js` writes an anonymous usage row for `/mcp` requests (client info from `initialize` and the tool name) to D1; IPs are digested with a daily salted HMAC.
 
 ### Repository Layout
 
@@ -147,19 +148,25 @@ Star Signal is a static-first archive paired with a lightweight Cloudflare Worke
 ├── catalog.json        # Generated Turkish catalog metadata
 ├── catalog_en.json     # English catalog metadata
 ├── KATALOG.md          # Generated Markdown catalog index
+├── migrations/
+│   └── 0001_mcp_usage.sql # Anonymous MCP usage table (D1)
 ├── tools/
 │   ├── katalog-uret.py # Rebuilds catalog.json and KATALOG.md from repos/*.md
 │   ├── site-uret.py    # Builds dist/ (static site + dist/mcp-data/ bundle)
+│   ├── mcp-kullanim.py # Queries the MCP usage summary from D1
 │   └── onizle.py       # Local no-cache preview server for dist/
 ├── web/                # Site frontend (app.js, style.css, fonts.css, fonts/)
 ├── worker/
 │   ├── index.js        # Worker entrypoint (/mcp routing + static assets)
 │   ├── mcp.js          # Stateless MCP JSON-RPC handler and tool definitions
-│   └── repos.js        # Search, diacritic folding, caching, and review reads
+│   ├── repos.js        # Search, diacritic folding, caching, and review reads
+│   └── usage.js        # Anonymous MCP usage logging (D1, daily HMAC)
 ├── tests/
 │   ├── mcp.test.mjs    # node:test suite for MCP protocol and Worker routing
+│   ├── mcp-usage.test.mjs # node:test suite for MCP usage logging
 │   ├── repos.test.mjs  # node:test suite for search, folding, and review reads
-│   └── test_site_uret.py # Python unittest suite for site and MCP data build
+│   ├── test_site_uret.py # Python unittest suite for site and MCP data build
+│   └── test_mcp_kullanim.py # Python unittest suite for the MCP usage report
 ├── wrangler.jsonc      # Cloudflare Worker & static assets configuration
 ├── package.json        # Node test script
 └── LICENSE             # MIT License
@@ -188,21 +195,36 @@ python3 tools/onizle.py
 # 4. Run Node.js tests (MCP protocol, routing, search, caching)
 npm test
 
-# 5. Run Python tests (Markdown parsing, HTML escaping, site & MCP bundle build)
-python3 -m unittest tests/test_site_uret.py
+# 5. Run Python tests (Markdown parsing, HTML escaping, site, MCP bundle, usage report)
+python3 -m unittest tests/test_site_uret.py tests/test_mcp_kullanim.py
 
-# 6. Deploy to Cloudflare Workers
+# 6. Apply the MCP usage database migration and set the anonymous hash salt (initial setup)
+npx --yes wrangler d1 migrations apply star-signal-mcp-usage --remote
+python3 -c 'import secrets; print(secrets.token_hex(32))' | npx --yes wrangler secret put MCP_USAGE_SALT
+
+# 7. Deploy to Cloudflare Workers
 npx --yes wrangler deploy
 ```
 
 ### Test Coverage
 
-- **`npm test` (`tests/mcp.test.mjs`, `tests/repos.test.mjs`):** Verifies HTTP method/content-type checks, body-size limits, JSON-RPC error codes, protocol negotiation, Worker routing, input validation, path-traversal protection, diacritic-insensitive TR/EN search, scoring, index caching, and TR fallback behavior.
+- **`npm test` (`tests/mcp.test.mjs`, `tests/mcp-usage.test.mjs`, `tests/repos.test.mjs`):** Verifies HTTP method/content-type checks, body-size limits, JSON-RPC error codes, protocol negotiation, Worker routing, input validation, path-traversal protection, diacritic-insensitive TR/EN search, scoring, index caching, TR fallback behavior, and anonymous MCP usage logging.
 - **`tests/test_site_uret.py`:** Verifies Markdown section extraction, HTML/URL escaping, optional analytics beacon injection, `404.html` metadata, and end-to-end `dist/` + `dist/mcp-data/` emission.
+- **`tests/test_mcp_kullanim.py`:** Verifies parsing of Wrangler D1 JSON output and the empty/populated MCP usage report.
 
 ### Optional Web Analytics
 
 Cloudflare Web Analytics is optional. If `CF_ANALYTICS_TOKEN` is set in the environment or in a local `.env` file, `tools/site-uret.py` injects the beacon script at build time. Never commit `.env`.
+
+### MCP Usage Counter
+
+The `/mcp` endpoint records anonymous usage summaries in Cloudflare D1 (`MCP_USAGE` binding, `star-signal-mcp-usage`). Only the timestamp, a daily salted HMAC visitor digest, `clientInfo.name`/`version` from `initialize`, and the called tool name are stored. IP addresses, prompts, search queries, and tool arguments are never stored. A logging failure never affects the MCP response.
+
+- "Unique visitors" is an estimate of distinct IPs per UTC day; people behind one network count as one, a changing IP counts separately, and the same person is counted again on another day.
+- Summary: `python3 tools/mcp-kullanim.py --days 7` (add `--json` for raw data).
+- Data collection starts at deployment time and is not retroactive.
+
+Setup applies `migrations/0001_mcp_usage.sql` to the remote D1 database and sets the `MCP_USAGE_SALT` secret (see the commands above). `d1_databases[].database_id` in `wrangler.jsonc` is account-specific; for your own account create a database with `npx wrangler d1 create` and update it.
 
 ## Contributing
 

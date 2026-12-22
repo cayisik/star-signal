@@ -8,5 +8,12 @@
     "binding": "ASSETS",
     "not_found_handling": "404-page",
     "run_worker_first": ["/mcp", "/mcp/"]
-  }
+  },
+  "d1_databases": [
+    {
+      "binding": "MCP_USAGE",
+      "database_name": "star-signal-mcp-usage",
+      "database_id": "ccd8f52c-250d-46d1-a9e4-573029cc8d55"
+    }
+  ]
 }
