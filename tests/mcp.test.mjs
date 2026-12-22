@@ -1,8 +1,13 @@
-import test from "node:test";
+import test, { beforeEach } from "node:test";
 import assert from "node:assert/strict";
 
 import { handleMcp, SERVER_INFO, SUPPORTED_PROTOCOLS, TOOLS } from "../worker/mcp.js";
+import { resetIndexCache } from "../worker/repos.js";
 import worker from "../worker/index.js";
+
+beforeEach(() => {
+  resetIndexCache();
+});
 
 const index = {
   themes: [
@@ -81,6 +86,8 @@ test("GET /mcp returns 405 with Allow: POST", async () => {
 test("initialize negotiates protocol version and reports server info", async () => {
   const { res, body } = await rpc("initialize", { protocolVersion: "2025-06-18", capabilities: {}, clientInfo: { name: "t", version: "1" } });
   assert.equal(res.status, 200);
+  assert.equal(res.headers.get("x-content-type-options"), "nosniff");
+  assert.equal(res.headers.get("cache-control"), "no-store");
   assert.equal(body.jsonrpc, "2.0");
   assert.equal(body.id, 1);
   assert.equal(body.result.protocolVersion, "2025-06-18");
@@ -274,4 +281,193 @@ test("worker routes /mcp and /mcp/ to MCP and everything else to ASSETS", async 
   const body = await res.json();
   assert.equal(body.result.protocolVersion, "2025-03-26");
   assert.equal(body.result.serverInfo.name, "star-signal");
+});
+
+test("POST /mcp rejects non-JSON Content-Type with 415 and accepts parameterized JSON", async () => {
+  const plainReq = new Request("https://example.test/mcp", {
+    method: "POST",
+    headers: { "content-type": "text/plain" },
+    body: JSON.stringify({ jsonrpc: "2.0", id: 1, method: "ping" }),
+  });
+  const plainRes = await handleMcp(plainReq, env);
+  assert.equal(plainRes.status, 415);
+  assert.deepEqual(await plainRes.json(), {
+    jsonrpc: "2.0",
+    id: null,
+    error: { code: -32600, message: "Unsupported Media Type: expected application/json" },
+  });
+
+  const missingCtReq = new Request("https://example.test/mcp", {
+    method: "POST",
+    body: JSON.stringify({ jsonrpc: "2.0", id: 1, method: "ping" }),
+  });
+  const missingCtRes = await handleMcp(missingCtReq, env);
+  assert.equal(missingCtRes.status, 415);
+  assert.equal((await missingCtRes.json()).error.code, -32600);
+
+  const paramReq = new Request("https://example.test/mcp", {
+    method: "POST",
+    headers: { "content-type": "APPLICATION/JSON; charset=utf-8" },
+    body: JSON.stringify({ jsonrpc: "2.0", id: 1, method: "ping" }),
+  });
+  const paramRes = await handleMcp(paramReq, env);
+  assert.equal(paramRes.status, 200);
+});
+
+test("POST /mcp enforces 16384 UTF-8 byte body size limit with HTTP 413", async () => {
+  const oversizedAscii = JSON.stringify({
+    jsonrpc: "2.0",
+    id: 1,
+    method: "ping",
+    params: { pad: "a".repeat(16385) },
+  });
+  const asciiRes = await handleMcp(post(oversizedAscii), env);
+  assert.equal(asciiRes.status, 413);
+  assert.deepEqual(await asciiRes.json(), {
+    jsonrpc: "2.0",
+    id: null,
+    error: { code: -32600, message: "Request body too large (max 16 KB)" },
+  });
+
+  // 9000 multi-byte UTF-8 chars (< 16384 UTF-16 length, but > 16384 UTF-8 bytes)
+  const oversizedUtf8 = JSON.stringify({
+    jsonrpc: "2.0",
+    id: 1,
+    method: "ping",
+    params: { pad: "ğ".repeat(9000) },
+  });
+  assert.ok(oversizedUtf8.length < 16384);
+  assert.ok(Buffer.byteLength(oversizedUtf8, "utf8") > 16384);
+  const utf8Res = await handleMcp(post(oversizedUtf8), env);
+  assert.equal(utf8Res.status, 413);
+  assert.deepEqual(await utf8Res.json(), {
+    jsonrpc: "2.0",
+    id: null,
+    error: { code: -32600, message: "Request body too large (max 16 KB)" },
+  });
+});
+
+test("POST /mcp rejects invalid id types with HTTP 400 -32600", async () => {
+  for (const badId of [{ a: 1 }, [1, 2], true, false]) {
+    const res = await handleMcp(post({ jsonrpc: "2.0", id: badId, method: "ping" }), env);
+    assert.equal(res.status, 400);
+    const body = await res.json();
+    assert.equal(body.id, null);
+    assert.equal(body.error.code, -32600);
+  }
+
+  for (const goodId of [null, 0, "req-1"]) {
+    const res = await handleMcp(post({ jsonrpc: "2.0", id: goodId, method: "ping" }), env);
+    assert.equal(res.status, 200);
+    const body = await res.json();
+    assert.equal(body.id, goodId);
+  }
+});
+
+test("tools/call validates tool name and string arguments without TypeError", async () => {
+  // Non-string params.name (including hostile { toString: 1 })
+  for (const badName of [{ toString: 1 }, 123, null, ["search_repos"]]) {
+    const { res, body } = await rpc("tools/call", { name: badName, arguments: {} });
+    assert.equal(res.status, 200);
+    assert.equal(body.error.code, -32602);
+  }
+
+  // Hostile object / non-string args for search_repos
+  for (const field of ["query", "theme", "language"]) {
+    for (const badVal of [{ toString: 1 }, 42, ["x"], null, true]) {
+      const { body } = await rpc("tools/call", {
+        name: "search_repos",
+        arguments: { [field]: badVal },
+      });
+      assert.equal(body.error.code, -32602, `search_repos.${field} should reject ${JSON.stringify(badVal)}`);
+    }
+    const tooLong = await rpc("tools/call", {
+      name: "search_repos",
+      arguments: { [field]: "a".repeat(257) },
+    });
+    assert.equal(tooLong.body.error.code, -32602, `search_repos.${field} should reject length > 256`);
+  }
+
+  // Too many unique query terms (> 12)
+  const thirteenTerms = Array.from({ length: 13 }, (_, i) => `t${i}`).join(" ");
+  const manyTerms = await rpc("tools/call", {
+    name: "search_repos",
+    arguments: { query: thirteenTerms },
+  });
+  assert.equal(manyTerms.body.error.code, -32602);
+  assert.match(manyTerms.body.error.message, /too many terms/i);
+
+  // Repeated terms that fold to <= 12 unique terms are allowed
+  const repeatedTerms = Array.from({ length: 15 }, () => "video").join(" ");
+  const repeatedOk = await rpc("tools/call", {
+    name: "search_repos",
+    arguments: { query: repeatedTerms },
+  });
+  assert.equal(repeatedOk.body.error, undefined);
+
+  // top_picks.theme validation
+  for (const badTheme of [{ toString: 1 }, 99, "a".repeat(257)]) {
+    const { body } = await rpc("tools/call", {
+      name: "top_picks",
+      arguments: { theme: badTheme },
+    });
+    assert.equal(body.error.code, -32602);
+  }
+
+  // get_repo_review slug validation & truncation
+  const tooLongSlug = await rpc("tools/call", {
+    name: "get_repo_review",
+    arguments: { slug: "a".repeat(257) },
+  });
+  assert.equal(tooLongSlug.body.error.code, -32602);
+
+  const objectSlug = await rpc("tools/call", {
+    name: "get_repo_review",
+    arguments: { slug: { toString: 1 } },
+  });
+  assert.equal(objectSlug.body.result.isError, true);
+  assert.equal(objectSlug.body.result.content[0].text, "slug is required");
+
+  const longMissingSlug = "x".repeat(120);
+  const missingLong = await rpc("tools/call", {
+    name: "get_repo_review",
+    arguments: { slug: longMissingSlug },
+  });
+  assert.equal(missingLong.body.result.isError, true);
+  const msg = missingLong.body.result.content[0].text;
+  const match = msg.match(/^Repo not found: (.+)\. Use search_repos to find a valid slug\.$/);
+  assert.ok(match, `unexpected message format: ${msg}`);
+  assert.ok(match[1].length <= 80, `echoed slug length should be <= 80, got ${match[1].length}`);
+});
+
+test("internal errors are logged and not leaked to the client", async () => {
+  const logged = [];
+  const origError = console.error;
+  console.error = (...args) => logged.push(args);
+  try {
+    const failingEnv = {
+      ASSETS: {
+        async fetch() {
+          throw new Error("SECRET_INTERNAL_BACKEND_TOKEN_12345");
+        },
+      },
+    };
+    const res = await handleMcp(
+      post({
+        jsonrpc: "2.0",
+        id: 1,
+        method: "tools/call",
+        params: { name: "list_themes", arguments: {} },
+      }),
+      failingEnv,
+    );
+    assert.equal(res.status, 200);
+    const body = await res.json();
+    assert.equal(body.result.isError, true);
+    assert.equal(body.result.content[0].text, "Internal error while processing the request.");
+    assert.ok(!JSON.stringify(body).includes("SECRET_INTERNAL_BACKEND_TOKEN_12345"));
+    assert.equal(logged.length, 1);
+  } finally {
+    console.error = origError;
+  }
 });

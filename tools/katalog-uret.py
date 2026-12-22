@@ -227,7 +227,7 @@ def parse_file(path):
 
 def render_md(entries, generated):
     lines = [
-        "# github-okuma kataloğu",
+        "# Star Signal kataloğu",
         "",
         f"> Üretildi: {generated} · Kaynak: `repos/*.md` ({len(entries)} analiz) · Üretici: `tools/katalog-uret.py`",
         "> Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.",

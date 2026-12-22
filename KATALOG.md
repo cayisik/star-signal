@@ -1,6 +1,6 @@
-# github-okuma kataloğu
+# Star Signal kataloğu
 
-> Üretildi: 2026-12-22 09:20 · Kaynak: `repos/*.md` (249 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-22 12:02 · Kaynak: `repos/*.md` (249 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |

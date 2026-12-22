@@ -2,12 +2,25 @@
 
 const ASSET_ORIGIN = "https://assets.local";
 const FOLD_CACHE_MAX = 5000;
+const FOLD_CACHE_KEY_MAX = 256;
 const foldCache = new Map();
+let indexPromise = null;
+
+export function foldCacheSize() {
+  return foldCache.size;
+}
+
+export function resetIndexCache() {
+  indexPromise = null;
+}
 
 export function fold(s) {
   const key = String(s ?? "");
-  const cached = foldCache.get(key);
-  if (cached !== undefined) return cached;
+  const cacheable = key.length <= FOLD_CACHE_KEY_MAX;
+  if (cacheable) {
+    const cached = foldCache.get(key);
+    if (cached !== undefined) return cached;
+  }
   const out = key
     .replace(/İ/g, "i")
     .replace(/I/g, "i")
@@ -20,8 +33,10 @@ export function fold(s) {
     .replace(/ü/g, "u")
     .normalize("NFKD")
     .replace(/[\u0300-\u036f]/g, "");
-  if (foldCache.size >= FOLD_CACHE_MAX) foldCache.clear();
-  foldCache.set(key, out);
+  if (cacheable) {
+    if (foldCache.size >= FOLD_CACHE_MAX) foldCache.clear();
+    foldCache.set(key, out);
+  }
   return out;
 }
 
@@ -29,12 +44,23 @@ function assetFetch(env, path) {
   return env.ASSETS.fetch(new Request(ASSET_ORIGIN + path));
 }
 
-export async function loadIndex(env) {
-  const res = await assetFetch(env, "/mcp-data/index.json");
-  if (!res.ok) {
-    throw new Error(`Failed to load mcp-data/index.json (${res.status})`);
+export function loadIndex(env) {
+  if (!indexPromise) {
+    const pending = (async () => {
+      const res = await assetFetch(env, "/mcp-data/index.json");
+      if (!res.ok) {
+        throw new Error(`Failed to load mcp-data/index.json (${res.status})`);
+      }
+      return await res.json();
+    })();
+    indexPromise = pending;
+    pending.catch(() => {
+      if (indexPromise === pending) {
+        indexPromise = null;
+      }
+    });
   }
-  return res.json();
+  return indexPromise;
 }
 
 function normalizeLimit(value, fallback = 10) {
@@ -124,7 +150,7 @@ function scoreFields(fields, terms) {
 }
 
 export function searchRepos(index, { query = "", theme, language, lang = "tr", limit = 10 } = {}) {
-  const terms = fold(query).split(/\s+/).filter(Boolean);
+  const terms = [...new Set(fold(query).split(/\s+/).filter(Boolean))];
   const themeFilter = theme ? fold(theme) : "";
   const langFilter = language ? fold(language) : "";
   const themeTextByKey = terms.length ? buildThemeTextMap(index) : null;

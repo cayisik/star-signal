@@ -6,9 +6,11 @@ import {
   compactCard,
   findRepo,
   fold,
+  foldCacheSize,
   listThemes,
   loadIndex,
   readReview,
+  resetIndexCache,
   searchRepos,
   topPicks,
 } from "../worker/repos.js";
@@ -68,10 +70,55 @@ test("fold lowercases and strips Turkish diacritics", () => {
   assert.equal(fold("Kullanım İçin ŞÖN"), "kullanim icin son");
 });
 
+test("fold does not cache keys longer than 256 characters", () => {
+  const shortKey = `unique-short-key-${"a".repeat(200)}`;
+  const beforeShort = foldCacheSize();
+  assert.equal(fold(shortKey), shortKey);
+  assert.equal(foldCacheSize(), beforeShort + 1);
+  assert.equal(fold(shortKey), shortKey);
+  assert.equal(foldCacheSize(), beforeShort + 1);
+
+  const longKey = "İ".repeat(257);
+  const beforeLong = foldCacheSize();
+  assert.equal(fold(longKey), "i".repeat(257));
+  assert.equal(foldCacheSize(), beforeLong);
+});
+
 test("loadIndex parses the asset JSON and rejects on 404", async () => {
+  resetIndexCache();
   const loaded = await loadIndex(fakeEnv());
   assert.equal(loaded.repos.length, 3);
+  resetIndexCache();
   await assert.rejects(() => loadIndex(fakeEnv({})), /index\.json|404/);
+});
+
+test("loadIndex caches the index across calls and clears cache on failure", async () => {
+  resetIndexCache();
+  let fetches = 0;
+  const countingEnv = {
+    ASSETS: {
+      async fetch(request) {
+        fetches += 1;
+        const path = new URL(request.url).pathname;
+        if (Object.hasOwn(files, path)) return new Response(files[path], { status: 200 });
+        return new Response("not found", { status: 404 });
+      },
+    },
+  };
+
+  const [first, second] = await Promise.all([loadIndex(countingEnv), loadIndex(countingEnv)]);
+  const third = await loadIndex(countingEnv);
+  assert.equal(fetches, 1);
+  assert.equal(first.repos.length, 3);
+  assert.strictEqual(first, second);
+  assert.strictEqual(second, third);
+
+  // Failure clears cache so a subsequent call retries and succeeds.
+  resetIndexCache();
+  await assert.rejects(() => loadIndex(fakeEnv({})), /index\.json|404/);
+  const recovered = await loadIndex(countingEnv);
+  assert.equal(fetches, 2);
+  assert.equal(recovered.repos.length, 3);
 });
 
 test("searchRepos matches keywords across TR/EN with diacritic folding", () => {

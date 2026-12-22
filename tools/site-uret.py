@@ -8,7 +8,6 @@ Kaynak her zaman repos/*.md ve catalog.json'dur; dist/ turev ciktidir.
 """
 from __future__ import annotations
 
-import argparse
 import hashlib
 import html
 import json
@@ -197,7 +196,7 @@ I18N = {
         "pal_rand": "rastgele",
         "pal_note": f"{TOTAL_COUNT} analiz · Star Signal",
         "ticker": [
-            f"{TOTAL_COUNT} analiz", "14 tema", "4,4 Mn yıldız", "Kullan / Kullanma",
+            "Kullan / Kullanma",
             "Yıldızlamadan önce oku", "tek tek okundu", "reklam yok · torpil yok",
             "yıldız sayısı bir öneri değildir", "Türkçe arşiv",
         ],
@@ -270,7 +269,7 @@ I18N = {
         "pal_rand": "random",
         "pal_note": f"{TOTAL_COUNT} reviews · Star Signal",
         "ticker": [
-            f"{TOTAL_COUNT} reviews", "14 themes", "4.4M stars", "Ship / Skip",
+            "Ship / Skip",
             "Read before you star", "read one by one", "no ads · no sponsors",
             "stars are not a recommendation", "curated archive",
         ],
@@ -534,6 +533,13 @@ def fmt_num(n) -> str:
         return "—"
 
 
+def fmt_stars_compact(total_stars: int, lang: str = "tr") -> str:
+    num = f"{(total_stars or 0) / 1_000_000:.1f}"
+    if lang == "en":
+        return f"{num}M"
+    return f"{num.replace('.', ',')} Mn"
+
+
 def strip_name_prefix(name: str, title: str) -> str:
     if title and name and title.lower().startswith(name.lower()):
         rest = title[len(name):].lstrip()
@@ -551,14 +557,25 @@ def inline_md(text: str) -> str:
         if part.startswith("`") and part.endswith("`") and len(part) > 2:
             out.append("<code>" + html.escape(part[1:-1]) + "</code>")
             continue
-        s = html.escape(part, quote=False)
-        s = re.sub(
-            r"\[([^\]]+)\]\((https?://[^\s)]+)\)",
-            lambda m: f'<a href="{m.group(2)}" target="_blank" rel="noopener">{m.group(1)}</a>',
-            s,
-        )
+        sentinel = "\x00"
+        while sentinel in part:
+            sentinel += "\x00"
+        links: list[str] = []
+
+        def _stash_link(m: re.Match[str]) -> str:
+            label = html.escape(m.group(1), quote=False)
+            label = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", label)
+            label = re.sub(r"(?<!\*)\*(?!\s)([^*\n]+?)(?<!\s)\*(?!\*)", r"<em>\1</em>", label)
+            url = html.escape(m.group(2), quote=True)
+            links.append(f'<a href="{url}" target="_blank" rel="noopener noreferrer">{label}</a>')
+            return f"{sentinel}L{len(links) - 1}{sentinel}"
+
+        s = re.sub(r"\[([^\]]+)\]\((https?://[^\s)]+)\)", _stash_link, part)
+        s = html.escape(s, quote=False)
         s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
         s = re.sub(r"(?<!\*)\*(?!\s)([^*\n]+?)(?<!\s)\*(?!\*)", r"<em>\1</em>", s)
+        for i, link_html in enumerate(links):
+            s = s.replace(f"{sentinel}L{i}{sentinel}", link_html)
         out.append(s)
     return "".join(out)
 
@@ -698,11 +715,13 @@ def shell_head(
     alt_en: str | None = None,
     json_ld: dict | None = None,
     modified_iso: str | None = None,
+    noindex: bool = False,
 ) -> str:
     canonical = f"{SITE_URL}{path}"
     og_locale = "en_US" if lang == "en" else "tr_TR"
     og_type = "article" if page == "detail" else "website"
     og_img = f"{SITE_URL}/assets/og-card.svg"
+    robots_meta = '\n  <meta name="robots" content="noindex">' if noindex else ""
     hreflangs = []
     if alt_tr:
         hreflangs.append(f'  <link rel="alternate" hreflang="tr" href="{SITE_URL}{alt_tr}">')
@@ -725,7 +744,7 @@ def shell_head(
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{esc(title)}</title>
-  <meta name="description" content="{esc(description)}">
+  <meta name="description" content="{esc(description)}">{robots_meta}
   <meta name="theme-color" content="#f4efe6">
   <link rel="canonical" href="{esc(canonical)}">{hreflang_block}
   <meta property="og:type" content="{og_type}">
@@ -921,8 +940,16 @@ def build_index(catalog: dict, repos: list[dict], themes: dict, theme_order: lis
         json_ld=home_ld,
     )
     theme_label = lambda k: themes[k]["labelEn"] if lang == "en" else themes[k]["label"]
+    total_stars = sum((r.get("stars") or 0) for r in catalog["repos"])
+    stars_initial = fmt_stars_compact(total_stars, lang)
 
-    ticker_words = list(t["ticker"]) + [theme_label(k) for k in theme_order[:6]]
+    ticker_words = [
+        f"{len(repos)} {t['stat_analiz']}",
+        f"{len(themes)} {t['stat_tema']}",
+        f"{stars_initial} {t['stat_yildiz']}",
+        *t["ticker"],
+        *(theme_label(k) for k in theme_order[:6]),
+    ]
     ticker_items = "".join(
         f'<span class="ticker-item">{esc(w)}<span class="ticker-star" aria-hidden="true">✦</span></span>'
         for w in ticker_words * 2
@@ -1019,8 +1046,6 @@ def build_index(catalog: dict, repos: list[dict], themes: dict, theme_order: lis
         for r in ssr_sorted
     )
 
-    total_stars = sum((r.get("stars") or 0) for r in catalog["repos"])
-    stars_initial = "4.4M" if lang == "en" else "4,4 Mn"
     m = MCP_I18N[lang]
     mcp_path = "/en/mcp-setup/" if lang == "en" else "/mcp-kurulum/"
     mcp_callout = f"""<section class="mcp-cta" id="mcp" aria-labelledby="mcpCtaTitle">
@@ -1433,7 +1458,14 @@ def build_detail(repo: dict, idx: int, sections: list[dict], related: list[dict]
 
 
 def build_404() -> str:
-    head = shell_head("Sayfa bulunamadı — Star Signal", "Aradığın sayfa bulunamadı.", lang="tr", page="notfound")
+    head = shell_head(
+        "Sayfa bulunamadı — Star Signal",
+        "Aradığın sayfa bulunamadı.",
+        lang="tr",
+        page="notfound",
+        path="/404.html",
+        noindex=True,
+    )
     return f"""{head}
 <body class="page-404">
   <div class="grain" aria-hidden="true"></div>
@@ -1644,7 +1676,16 @@ def extract_review_fields(md: str) -> tuple[str, list[str]]:
     return summary, use_cases
 
 
-def build_mcp_data(ordered, themes, theme_order, counts, en_map, generated) -> None:
+def build_mcp_data(
+    ordered,
+    themes,
+    theme_order,
+    counts,
+    en_map,
+    generated,
+    en_md_cache: dict[str, str | None] | None = None,
+    en_fields_cache: dict[str, tuple[str, list[str]]] | None = None,
+) -> None:
     """Write dist/mcp-data/{index.json,reviews/*.md} for the /mcp worker."""
     out = DIST / "mcp-data"
     reviews = out / "reviews"
@@ -1654,10 +1695,16 @@ def build_mcp_data(ordered, themes, theme_order, counts, en_map, generated) -> N
         slug = r["slug"]
         tr_md = (ROOT / r["file"]).read_text(encoding="utf-8")
         (reviews / f"{slug}.tr.md").write_text(tr_md, encoding="utf-8")
-        en_path = ROOT / "repos_en" / f"{slug}.md"
-        en_md = en_path.read_text(encoding="utf-8") if en_path.exists() else None
+        if en_md_cache is not None and slug in en_md_cache:
+            en_md = en_md_cache[slug]
+        else:
+            en_path = ROOT / "repos_en" / f"{slug}.md"
+            en_md = en_path.read_text(encoding="utf-8") if en_path.exists() else None
         has_en = en_md is not None
-        summary_en, use_cases_en = extract_review_fields(en_md) if en_md else ("", [])
+        if en_fields_cache is not None and slug in en_fields_cache:
+            summary_en, use_cases_en = en_fields_cache[slug]
+        else:
+            summary_en, use_cases_en = extract_review_fields(en_md) if en_md else ("", [])
         if has_en:
             (reviews / f"{slug}.en.md").write_text(en_md, encoding="utf-8")
         en_meta = en_map.get(slug, {})
@@ -1760,6 +1807,15 @@ def build() -> None:
         meta["count"] = counts[k]
         theme_payload.append(meta)
 
+    en_md_cache: dict[str, str | None] = {}
+    en_fields_cache: dict[str, tuple[str, list[str]]] = {}
+    for r in ordered:
+        slug = r["slug"]
+        md_en_path = en_repos_dir / f"{slug}.md"
+        en_md = md_en_path.read_text(encoding="utf-8") if md_en_path.exists() else None
+        en_md_cache[slug] = en_md
+        en_fields_cache[slug] = extract_review_fields(en_md) if en_md else ("", [])
+
     client_repos_tr = []
     client_repos_en = []
     for r in ordered:
@@ -1793,7 +1849,7 @@ def build() -> None:
             **base,
             "title": f"{r['name']} — {r['subtitle_en']}",
             "subtitle": r["subtitle_en"],
-            "summary": "",
+            "summary": en_fields_cache[r["slug"]][0],
             "verdict_use": r["verdict_use_en"],
             "verdict_skip": r["verdict_skip_en"],
         })
@@ -1835,8 +1891,7 @@ def build() -> None:
         md_tr = (ROOT / r["file"]).read_text(encoding="utf-8")
         sections_tr = parse_sections(md_tr)
 
-        md_en_path = en_repos_dir / f"{r['slug']}.md"
-        md_en = md_en_path.read_text(encoding="utf-8") if md_en_path.exists() else md_tr
+        md_en = en_md_cache[r["slug"]] if en_md_cache.get(r["slug"]) is not None else md_tr
         sections_en = parse_sections(md_en)
 
         siblings = [x for x in ordered if x["theme"] == r["theme"] and x["slug"] != r["slug"]]
@@ -1898,12 +1953,12 @@ def build() -> None:
     # robots.txt (explicit AI search citability bots allowed per claude-seo seo-geo)
     (DIST / "robots.txt").write_text(
         "# Search & AI Search citability crawlers\n"
-        "User-agent: Googlebot\nAllow: /\n\n"
-        "User-agent: OAI-SearchBot\nAllow: /\n\n"
-        "User-agent: Claude-SearchBot\nAllow: /\n\n"
-        "User-agent: PerplexityBot\nAllow: /\n\n"
-        "User-agent: Applebot\nAllow: /\n\n"
-        "User-agent: *\nAllow: /\n\n"
+        "User-agent: Googlebot\nAllow: /\nDisallow: /mcp-data/\n\n"
+        "User-agent: OAI-SearchBot\nAllow: /\nDisallow: /mcp-data/\n\n"
+        "User-agent: Claude-SearchBot\nAllow: /\nDisallow: /mcp-data/\n\n"
+        "User-agent: PerplexityBot\nAllow: /\nDisallow: /mcp-data/\n\n"
+        "User-agent: Applebot\nAllow: /\nDisallow: /mcp-data/\n\n"
+        "User-agent: *\nAllow: /\nDisallow: /mcp-data/\n\n"
         f"Sitemap: {SITE_URL}/sitemap.xml\n",
         encoding="utf-8",
     )
@@ -1937,7 +1992,9 @@ def build() -> None:
         "  Referrer-Policy: strict-origin-when-cross-origin\n"
         "  Permissions-Policy: camera=(), microphone=(), geolocation=()\n\n"
         "/assets/fonts/*\n"
-        "  Cache-Control: public, max-age=31536000, immutable\n",
+        "  Cache-Control: public, max-age=31536000, immutable\n\n"
+        "/mcp-data/*\n"
+        "  X-Robots-Tag: noindex\n",
         encoding="utf-8",
     )
 
@@ -1966,15 +2023,18 @@ def build() -> None:
         + "\n</urlset>\n"
     )
     (DIST / "sitemap.xml").write_text(sitemap_xml, encoding="utf-8")
-    build_mcp_data(ordered, themes, theme_order, counts, en_map, catalog.get("generated", ""))
+    build_mcp_data(
+        ordered,
+        themes,
+        theme_order,
+        counts,
+        en_map,
+        catalog.get("generated", ""),
+        en_md_cache=en_md_cache,
+        en_fields_cache=en_fields_cache,
+    )
     print(f"dist/ hazir: TR + EN ({len(ordered)}x2 detay sayfasi), {len(theme_order)} tema, {len(en_map)} EN ceviri, sitemap ({len(url_entries)} URL)")
 
 
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--dry-run", action="store_true")
-    ap.add_argument("--base-url", help="Canonical / sitemap base URL (default: SITE_URL env)")
-    args = ap.parse_args()
-    if args.base_url:
-        SITE_URL = args.base_url.rstrip("/")
     build()

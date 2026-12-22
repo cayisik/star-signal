@@ -48,7 +48,7 @@ class Server(socketserver.ThreadingMixIn, http.server.HTTPServer):
 def main():
     handler = functools.partial(Handler, directory=str(ROOT))
     with Server(("", PORT), handler) as httpd:
-        print(f"github-okuma onizleme (onbelleksiz): http://localhost:{PORT}")
+        print(f"Star Signal onizleme (onbelleksiz): http://localhost:{PORT}")
         print(f"kok: {ROOT}")
         httpd.serve_forever()
 

@@ -1,6 +1,12 @@
 import importlib.util
+import io
+import json
+import os
 import pathlib
+import tempfile
 import unittest
+from contextlib import redirect_stdout
+from unittest import mock
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 _spec = importlib.util.spec_from_file_location("site_uret", ROOT / "tools" / "site-uret.py")
@@ -45,6 +51,201 @@ class McpPromptTest(unittest.TestCase):
         ):
             self.assertIn(phrase, site_uret.MCP_AGENT_PROMPT[lang])
             self.assertIn(phrase, site_uret.MCP_QUICK_PROMPT[lang])
+
+
+class InlineMdTest(unittest.TestCase):
+    def test_escapes_quotes_in_link_url_and_sets_noopener_noreferrer(self):
+        rendered = site_uret.inline_md('See [link](https://example.com/?q="x"&a=1) now.')
+        self.assertIn('href="https://example.com/?q=&quot;x&quot;&amp;a=1"', rendered)
+        self.assertNotIn("&amp;amp;", rendered)
+        self.assertIn('target="_blank" rel="noopener noreferrer"', rendered)
+
+    def test_escapes_html_and_preserves_inline_formatting(self):
+        rendered = site_uret.inline_md("**bold** and *italic* with `<tag>` and <script>")
+        self.assertIn("<strong>bold</strong>", rendered)
+        self.assertIn("<em>italic</em>", rendered)
+        self.assertIn("<code>&lt;tag&gt;</code>", rendered)
+        self.assertIn("&lt;script&gt;", rendered)
+
+
+class CfAnalyticsBlockTest(unittest.TestCase):
+    def test_returns_beacon_script_for_valid_token(self):
+        with mock.patch.dict(os.environ, {"CF_ANALYTICS_TOKEN": "abc123XYZ"}, clear=False):
+            block = site_uret._cf_analytics_block()
+        self.assertIn("beacon.min.js", block)
+        self.assertIn('{"token": "abc123XYZ"}', block)
+
+    def test_returns_empty_when_token_missing_or_invalid(self):
+        with mock.patch.dict(os.environ, {"CF_ANALYTICS_TOKEN": ""}, clear=False):
+            self.assertEqual(site_uret._cf_analytics_block(), "")
+
+        env_copy = dict(os.environ)
+        env_copy.pop("CF_ANALYTICS_TOKEN", None)
+        with mock.patch.dict(os.environ, env_copy, clear=True):
+            self.assertEqual(site_uret._cf_analytics_block(), "")
+
+        with mock.patch.dict(os.environ, {"CF_ANALYTICS_TOKEN": "bad'token<script>"}, clear=False):
+            self.assertEqual(site_uret._cf_analytics_block(), "")
+
+
+class LoadEnvFileTest(unittest.TestCase):
+    def test_loads_unquoted_values_without_overwriting_existing_env(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_root = pathlib.Path(tmp)
+            (tmp_root / ".env").write_text(
+                "# comment\n"
+                "NEW_VAR='hello'\n"
+                'EXISTING_VAR="from-file"\n'
+                "INVALID_LINE\n",
+                encoding="utf-8",
+            )
+            with (
+                mock.patch.object(site_uret, "ROOT", tmp_root),
+                mock.patch.dict(os.environ, {"EXISTING_VAR": "from-env"}, clear=True),
+            ):
+                site_uret._load_env_file()
+                self.assertEqual(os.environ.get("NEW_VAR"), "hello")
+                self.assertEqual(os.environ.get("EXISTING_VAR"), "from-env")
+
+    def test_missing_env_file_is_noop(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            with (
+                mock.patch.object(site_uret, "ROOT", pathlib.Path(tmp)),
+                mock.patch.dict(os.environ, {}, clear=True),
+            ):
+                site_uret._load_env_file()
+                self.assertEqual(dict(os.environ), {})
+
+
+class SeoAndStarsTest(unittest.TestCase):
+    def test_404_has_noindex_and_non_home_canonical(self):
+        html_404 = site_uret.build_404()
+        self.assertIn('<meta name="robots" content="noindex">', html_404)
+        self.assertIn(f'<link rel="canonical" href="{site_uret.SITE_URL}/404.html">', html_404)
+        self.assertNotIn(f'<link rel="canonical" href="{site_uret.SITE_URL}/">', html_404)
+
+    def test_fmt_stars_compact_tr_and_en(self):
+        self.assertEqual(site_uret.fmt_stars_compact(7_172_890, "tr"), "7,2 Mn")
+        self.assertEqual(site_uret.fmt_stars_compact(7_172_890, "en"), "7.2M")
+
+
+class LightweightBuildTest(unittest.TestCase):
+    def _make_fixture(self, tmp_root: pathlib.Path) -> None:
+        (tmp_root / "repos").mkdir()
+        (tmp_root / "repos_en").mkdir()
+        (tmp_root / "web" / "fonts").mkdir(parents=True)
+        for fname in ("style.css", "fonts.css", "app.js"):
+            (tmp_root / "web" / fname).write_text("/* stub */\n", encoding="utf-8")
+
+        (tmp_root / "repos" / "alpha.md").write_text(
+            "# Alpha — örnek araç\n\n"
+            "**Repo:** https://github.com/org/alpha · **Dil:** Python · **Lisans:** MIT\n\n"
+            "## Ne işe yarar?\nTürkçe özet paragrafı.\n\n"
+            "## Kullanım alanları\n- Test akışı\n\n"
+            "## Karar özeti\n- ✅ **Kullan:** Hızlı test için.\n- ❌ **Kullanma:** Büyük üretim için.\n",
+            encoding="utf-8",
+        )
+        (tmp_root / "repos_en" / "alpha.md").write_text(
+            "# Alpha — sample tool\n\n"
+            "**Repo:** https://github.com/org/alpha · **Language:** Python · **License:** MIT\n\n"
+            "## What does it do?\nEnglish summary paragraph for search.\n\n"
+            "## Use cases\n- Fast testing\n\n"
+            "## Verdict summary\n- ✅ **Ship:** For fast tests.\n- ❌ **Skip:** For huge prod.\n",
+            encoding="utf-8",
+        )
+        catalog = {
+            "generated": "2026-12-22 12:00",
+            "source": "repos/*.md",
+            "count": 1,
+            "themes": {"ajan": {"label": "Ajan becerileri", "description": "Ajanlar"}},
+            "repos": [
+                {
+                    "slug": "alpha",
+                    "name": "Alpha",
+                    "title": "Alpha — örnek araç",
+                    "url": "https://github.com/org/alpha",
+                    "language": "Python",
+                    "license": "MIT",
+                    "summary": "Türkçe özet paragrafı.",
+                    "use_cases": ["Test akışı"],
+                    "health": "Canlı",
+                    "stars": 7_200_000,
+                    "verdict_use": "Hızlı test için.",
+                    "verdict_skip": "Büyük üretim için.",
+                    "theme": "ajan",
+                    "file": "repos/alpha.md",
+                }
+            ],
+        }
+        (tmp_root / "catalog.json").write_text(json.dumps(catalog), encoding="utf-8")
+        (tmp_root / "catalog_en.json").write_text(
+            json.dumps({
+                "alpha": {
+                    "subtitle": "sample tool",
+                    "verdict_use": "For fast tests.",
+                    "verdict_skip": "For huge prod.",
+                }
+            }),
+            encoding="utf-8",
+        )
+
+    def test_build_emits_mcp_data_robots_headers_sitemap_llms_and_en_summaries(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_root = pathlib.Path(tmp)
+            self._make_fixture(tmp_root)
+            tmp_dist = tmp_root / "dist"
+            with mock.patch.multiple(
+                site_uret,
+                ROOT=tmp_root,
+                REPOS=tmp_root / "repos",
+                CATALOG=tmp_root / "catalog.json",
+                WEB=tmp_root / "web",
+                DIST=tmp_dist,
+                _VERS={},
+            ):
+                with redirect_stdout(io.StringIO()):
+                    site_uret.build()
+
+            # mcp-data bundle
+            mcp_index = json.loads((tmp_dist / "mcp-data" / "index.json").read_text(encoding="utf-8"))
+            self.assertEqual(mcp_index["count"], 1)
+            self.assertEqual(mcp_index["repos"][0]["slug"], "alpha")
+            self.assertEqual(mcp_index["repos"][0]["summary"]["en"], "English summary paragraph for search.")
+            self.assertEqual(mcp_index["repos"][0]["use_cases"]["en"], ["Fast testing"])
+            self.assertTrue((tmp_dist / "mcp-data" / "reviews" / "alpha.tr.md").exists())
+            self.assertTrue((tmp_dist / "mcp-data" / "reviews" / "alpha.en.md").exists())
+
+            # robots.txt & _headers block /mcp-data/ indexing
+            robots = (tmp_dist / "robots.txt").read_text(encoding="utf-8")
+            self.assertIn("Disallow: /mcp-data/", robots)
+            self.assertGreaterEqual(robots.count("Disallow: /mcp-data/"), 6)
+            headers = (tmp_dist / "_headers").read_text(encoding="utf-8")
+            self.assertIn("/mcp-data/*\n  X-Robots-Tag: noindex", headers)
+
+            # sitemap & llms.txt
+            sitemap = (tmp_dist / "sitemap.xml").read_text(encoding="utf-8")
+            self.assertIn(f"{site_uret.SITE_URL}/repos/alpha/", sitemap)
+            self.assertIn(f"{site_uret.SITE_URL}/en/repos/alpha/", sitemap)
+            self.assertIn(f"{site_uret.SITE_URL}/mcp-kurulum/", sitemap)
+            llms = (tmp_dist / "llms.txt").read_text(encoding="utf-8")
+            self.assertIn("# Star Signal", llms)
+            self.assertIn("[Alpha](", llms)
+
+            # 404.html has noindex
+            html_404 = (tmp_dist / "404.html").read_text(encoding="utf-8")
+            self.assertIn('<meta name="robots" content="noindex">', html_404)
+
+            # data-en.js includes extracted EN summary for client search
+            data_en_js = (tmp_dist / "assets" / "data-en.js").read_text(encoding="utf-8")
+            self.assertIn("English summary paragraph for search.", data_en_js)
+
+            # Dynamic star totals (no stale 4,4 Mn / 4.4M)
+            tr_home = (tmp_dist / "index.html").read_text(encoding="utf-8")
+            en_home = (tmp_dist / "en" / "index.html").read_text(encoding="utf-8")
+            self.assertIn("7,2 Mn", tr_home)
+            self.assertNotIn("4,4 Mn", tr_home)
+            self.assertIn("7.2M", en_home)
+            self.assertNotIn("4.4M", en_home)
 
 
 if __name__ == "__main__":
