@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-21 14:09",
+  "generated": "2026-12-22 08:47",
   "source": "repos/*.md",
-  "count": 248,
+  "count": 249,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -2573,6 +2573,28 @@
       "verdict_skip": "Navigasyon, acil müdahale, tıbbi/yatırım veya güvenlik-kritik kararlarda tek kaynak olarak; paketlenmiş veriyi ticari ürüne MIT lisanslı sanıp gömmek için (TeleGeography verisi ticari olmayan CC BY-NC-SA, ODbL şartları var); 1.0 öncesi bir projede stabil API/uzun vadeli besleme garantisi arıyorsan; GPU'suz/gömülü tarayıcıda kesintisiz 3B performans şartsa.",
       "theme": "guvenlik",
       "file": "repos/gods-eye-view.md"
+    },
+    {
+      "slug": "goose",
+      "name": "goose",
+      "title": "goose — tek ajanla kod, araştırma, yazma ve otomasyonu model bağımsız çalıştıran genel amaçlı AI ajanı",
+      "url": "https://github.com/aaif-goose/goose",
+      "language": "Rust (ana) + TypeScript (masaüstü)",
+      "license": "Apache-2.0",
+      "summary": "goose, kod önerisinin ötesine geçen açık kaynaklı bir AI ajanı: komut kurar, çalıştırır, dosyayı düzenler, testi koşar. Masaüstü uygulaması ve terminal CLI'ı ile gelir; araçları MCP (Model Context Protocol — ajanların dış servis/araçlara standart yoldan bağlanma standardı) üzerinden bağlar. 85'ten fazla model sağlayıcısından herhangi birini (Anthropic, OpenAI, Gemini, OpenRouter, Bedrock, yerel…",
+      "use_cases": [
+        "Her gün kod yazma/düzenleme/çalıştırma ve test döngüsünü tek ajana bırakma",
+        "Kod dışı genel işler: araştırma, yazı taslağı, otomasyon betikleri, veri analizi",
+        "Aynı iş akışını farklı modeller arasında taşıma (bulut → yerel Ollama → şirket içi Bedrock/Azure)",
+        "Tekrarlanan görevleri \"recipe\" (parametreli YAML tarif) olarak paketleyip ekipte paylaşma, zamanlama veya CI'da çalıştırma",
+        "MCP eklentileriyle GitHub, dosya sistemi, tarayıcı, veritabanı gibi araçları ajana açma"
+      ],
+      "health": "Son commit: 2026-12-18 · Yıldız: 58.018 · Fork: 6.827 · Açık issue: 660 · Son sürüm: v1.64.0 (2026-12-17) · Değerlendirme: aktif — son push bugün (2026-12-22), haftalık sürümler (v1.62.0 4 Ara → v1.63.0 10 Ara → v1.64.0 17 Ara), ~740 katkıçı. Durgunluk riski yok; tempo yüksek olduğu için değişiklikleri izlemek gerekli.",
+      "stars": 58018,
+      "verdict_use": "Model bağımsız, kod + araştırma + otomasyonu tek ajanda toplamak, MCP eklentileri ve paylaşılabilir tarifler kullanmak, masaüstü/CLI/ACP üçünü birden almak veya kendi dağıtımını çıkarmak istiyorsan.",
+      "verdict_skip": "Sıkı onay kapılarını ve sandbox'ı hazır pakette bekliyorsan, kurumsal destek/uyumluluk sertifikası zorunluysa veya tek modelde en cilalı deneyimi istiyorsan (o durumda Claude Code/Codex CLI).",
+      "theme": "diger",
+      "file": "repos/goose.md"
     },
     {
       "slug": "goutoujunshi",
