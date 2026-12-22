@@ -1187,7 +1187,7 @@ def hex_to_rgb(hex_color: str) -> str:
 def extract_review_fields(md: str) -> tuple[str, list[str]]:
     """Return (summary, use_cases) from an English review markdown file."""
     def section(heading: str) -> str:
-        m = re.search(rf"^## {re.escape(heading)}\s*\n(.*?)(?=\n## |\Z)", md, re.S | re.M)
+        m = re.search(rf"^## {re.escape(heading)}[ \t]*\r?\n(.*?)(?=^## |\Z)", md, re.S | re.M)
         return m.group(1).strip() if m else ""
 
     summary = ""

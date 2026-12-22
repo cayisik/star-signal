@@ -140,3 +140,80 @@ test("compactCard falls back to TR when an EN field is empty", () => {
   assert.equal(aegis.title, "Aegis — metod paketi");
   assert.equal(aegis.has_en, true);
 });
+
+function spyRepo(overrides) {
+  const reads = { title: 0, summary: 0, use_cases: 0, verdict_use: 0, verdict_skip: 0 };
+  const repo = {
+    slug: overrides.slug,
+    name: overrides.name,
+    url: "u",
+    language: overrides.language || "Python",
+    license: "MIT",
+    stars: overrides.stars,
+    theme: overrides.theme,
+    has_en: true,
+  };
+  for (const field of Object.keys(reads)) {
+    Object.defineProperty(repo, field, {
+      enumerable: true,
+      get() {
+        reads[field] += 1;
+        return overrides[field];
+      },
+    });
+  }
+  return { repo, reads };
+}
+
+function makeSpyFields(slug, name, stars, theme) {
+  return spyRepo({
+    slug,
+    name,
+    stars,
+    theme,
+    title: { tr: `${name} — video`, en: `${name} — video` },
+    summary: { tr: "kodla video", en: "code video" },
+    use_cases: { tr: ["launch film"], en: ["launch film"] },
+    verdict_use: { tr: "Kullan", en: "Use" },
+    verdict_skip: { tr: "Kullanma", en: "Skip" },
+  });
+}
+
+test("searchRepos skips field folding on an empty query", () => {
+  const a = makeSpyFields("alpha", "Alpha", 10, "ajan");
+  const b = makeSpyFields("beta", "Beta", 20, "ajan");
+  const spyIndex = { themes: index.themes, repos: [a.repo, b.repo] };
+  const out = searchRepos(spyIndex, { query: "", limit: 1 });
+  assert.equal(out.total, 2);
+  assert.equal(out.results[0].slug, "beta");
+  assert.equal(a.reads.use_cases, 0);
+  assert.equal(b.reads.use_cases, 0);
+  assert.equal(a.reads.title, 0);
+  assert.equal(b.reads.title, 1);
+});
+
+test("searchRepos folds a matched repo's fields once per query", () => {
+  const m = makeSpyFields("cinetic", "Cinetic", 9333, "video");
+  const spyIndex = { themes: index.themes, repos: [m.repo] };
+  const out = searchRepos(spyIndex, { query: "video" });
+  assert.equal(out.total, 1);
+  assert.equal(m.reads.use_cases, 1);
+});
+
+test("searchRepos reuses folded theme labels across repos", () => {
+  const reads = { label: 0 };
+  const theme = { key: "ajan", label_en: "Agent skills & harness", description: "x", count: 2 };
+  Object.defineProperty(theme, "label", {
+    enumerable: true,
+    get() {
+      reads.label += 1;
+      return "Ajan becerileri";
+    },
+  });
+  const a = makeSpyFields("alpha", "Alpha", 10, "ajan");
+  const b = makeSpyFields("beta", "Beta", 20, "ajan");
+  const spyIndex = { themes: [theme], repos: [a.repo, b.repo] };
+  const out = searchRepos(spyIndex, { query: "ajan", limit: 1 });
+  assert.equal(out.total, 2);
+  assert.equal(reads.label, 1);
+});

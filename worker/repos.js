@@ -1,9 +1,14 @@
 // Search and review access over the generated dist/mcp-data bundle.
 
 const ASSET_ORIGIN = "https://assets.local";
+const FOLD_CACHE_MAX = 5000;
+const foldCache = new Map();
 
 export function fold(s) {
-  return String(s ?? "")
+  const key = String(s ?? "");
+  const cached = foldCache.get(key);
+  if (cached !== undefined) return cached;
+  const out = key
     .replace(/İ/g, "i")
     .replace(/I/g, "i")
     .toLowerCase()
@@ -15,6 +20,9 @@ export function fold(s) {
     .replace(/ü/g, "u")
     .normalize("NFKD")
     .replace(/[\u0300-\u036f]/g, "");
+  if (foldCache.size >= FOLD_CACHE_MAX) foldCache.clear();
+  foldCache.set(key, out);
+  return out;
 }
 
 function assetFetch(env, path) {
@@ -78,16 +86,21 @@ export function findRepo(index, slug) {
   return repos.find((r) => fold(r.slug) === folded) || null;
 }
 
-function themeFields(repo, theme) {
-  return [repo.theme, theme?.label, theme?.label_en, theme?.key].map(fold).join(" ");
+function buildThemeTextMap(index) {
+  const map = new Map();
+  for (const theme of index.themes || []) {
+    map.set(fold(theme.key), fold(`${theme.key || ""} ${theme.label || ""} ${theme.label_en || ""}`));
+  }
+  return map;
 }
 
-function repoFields(repo, theme) {
-  const useCases = [...(repo.use_cases?.tr || []), ...(repo.use_cases?.en || [])];
+function repoFields(repo, themeText) {
+  const useCasesValue = repo.use_cases || {};
+  const useCases = [...(useCasesValue.tr || []), ...(useCasesValue.en || [])];
   return {
     name: fold(`${repo.slug} ${repo.name}`),
     title: fold(`${repo.title?.tr || ""} ${repo.title?.en || ""}`),
-    theme: themeFields(repo, theme),
+    theme: `${fold(repo.theme)} ${themeText || ""}`.trim(),
     body: fold(`${repo.summary?.tr || ""} ${repo.summary?.en || ""} ${useCases.join(" ")}`),
     verdict: fold(
       `${repo.verdict_use?.tr || ""} ${repo.verdict_use?.en || ""} ` +
@@ -96,9 +109,7 @@ function repoFields(repo, theme) {
   };
 }
 
-function scoreRepo(repo, terms, themeByKey) {
-  if (!terms.length) return 0;
-  const fields = repoFields(repo, themeByKey.get(fold(repo.theme)));
+function scoreFields(fields, terms) {
   let score = 0;
   for (const term of terms) {
     if (fields.name.includes(term)) score += 6;
@@ -110,24 +121,24 @@ function scoreRepo(repo, terms, themeByKey) {
   return score;
 }
 
-function buildThemeMap(index) {
-  return new Map((index.themes || []).map((t) => [fold(t.key), t]));
-}
-
 export function searchRepos(index, { query = "", theme, language, lang = "tr", limit = 10 } = {}) {
   const terms = fold(query).split(/\s+/).filter(Boolean);
-  const themeByKey = buildThemeMap(index);
   const themeFilter = theme ? fold(theme) : "";
   const langFilter = language ? fold(language) : "";
+  const themeTextByKey = terms.length ? buildThemeTextMap(index) : null;
   const matched = [];
 
   for (const repo of index.repos || []) {
     if (themeFilter && fold(repo.theme) !== themeFilter) continue;
     if (langFilter && fold(repo.language || "") !== langFilter) continue;
-    const fields = repoFields(repo, themeByKey.get(fold(repo.theme)));
-    const haystack = `${fields.name} ${fields.title} ${fields.theme} ${fields.body} ${fields.verdict}`;
-    if (!terms.every((term) => haystack.includes(term))) continue;
-    matched.push({ repo, score: scoreRepo(repo, terms, themeByKey) });
+    let score = 0;
+    if (terms.length) {
+      const fields = repoFields(repo, themeTextByKey.get(fold(repo.theme)));
+      const haystack = `${fields.name} ${fields.title} ${fields.theme} ${fields.body} ${fields.verdict}`;
+      if (!terms.every((term) => haystack.includes(term))) continue;
+      score = scoreFields(fields, terms);
+    }
+    matched.push({ repo, score });
   }
 
   matched.sort(
