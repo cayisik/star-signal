@@ -36,6 +36,8 @@ const index = {
 
 const files = {
   "/": "HOME",
+  "/en/": "ENHOME",
+  "/assets/data.js": "JS",
   "/mcp-data/index.json": JSON.stringify(index),
   "/mcp-data/reviews/aegis.tr.md": "# Aegis TR",
   "/mcp-data/reviews/aegis.en.md": "# Aegis EN",
@@ -103,6 +105,12 @@ test("tools/list returns the four tools in order", async () => {
   for (const tool of TOOLS) assert.equal(tool.inputSchema.type, "object");
 });
 
+test("search_repos description does not hardcode a stale archive count", () => {
+  const tool = TOOLS.find((t) => t.name === "search_repos");
+  assert.ok(!/\b249\b/.test(tool.description));
+  assert.match(tool.description, /hundreds of hand-written/i);
+});
+
 test("tools/call search_repos searches the index", async () => {
   const { body } = await rpc("tools/call", { name: "search_repos", arguments: { query: "video", lang: "en" } });
   assert.equal(body.result.content[0].type, "text");
@@ -132,6 +140,64 @@ test("tools/call get_repo_review handles slugs, languages, fallback and unknown 
   const empty = await rpc("tools/call", { name: "get_repo_review", arguments: {} });
   assert.equal(empty.body.result.isError, true);
   assert.equal(empty.body.result.content[0].text, "slug is required");
+
+  const traversal = await rpc("tools/call", { name: "get_repo_review", arguments: { slug: "../etc/passwd" } });
+  assert.equal(traversal.body.result.isError, true);
+  assert.equal(
+    traversal.body.result.content[0].text,
+    "Repo not found: ../etc/passwd. Use search_repos to find a valid slug.",
+  );
+});
+
+test("get_repo_review traversal slug never reads a review asset", async () => {
+  const fetched = [];
+  const spyEnv = {
+    ASSETS: {
+      async fetch(request) {
+        const path = new URL(request.url).pathname;
+        fetched.push(path);
+        if (Object.hasOwn(files, path)) return new Response(files[path], { status: 200 });
+        return new Response("not found", { status: 404 });
+      },
+    },
+  };
+  const res = await handleMcp(
+    post({
+      jsonrpc: "2.0",
+      id: 1,
+      method: "tools/call",
+      params: { name: "get_repo_review", arguments: { slug: "../etc/passwd" } },
+    }),
+    spyEnv,
+  );
+  const body = await res.json();
+  assert.equal(body.result.isError, true);
+  assert.deepEqual(fetched, ["/mcp-data/index.json"]);
+});
+
+test("get_repo_review validates slug before loading the index", async () => {
+  let fetches = 0;
+  const countingEnv = {
+    ASSETS: {
+      async fetch() {
+        fetches += 1;
+        return new Response("nope", { status: 500 });
+      },
+    },
+  };
+  const res = await handleMcp(
+    post({
+      jsonrpc: "2.0",
+      id: 1,
+      method: "tools/call",
+      params: { name: "get_repo_review", arguments: {} },
+    }),
+    countingEnv,
+  );
+  const body = await res.json();
+  assert.equal(body.result.isError, true);
+  assert.equal(body.result.content[0].text, "slug is required");
+  assert.equal(fetches, 0);
 });
 
 test("tools/call list_themes and top_picks return JSON payloads", async () => {
@@ -172,9 +238,23 @@ test("protocol errors use the right HTTP status and JSON-RPC codes", async () =>
 });
 
 test("worker routes /mcp and /mcp/ to MCP and everything else to ASSETS", async () => {
-  const home = await worker.fetch(new Request("https://example.test/"), env);
-  assert.equal(home.status, 200);
-  assert.equal(await home.text(), "HOME");
+  for (const [path, expected] of [["/", "HOME"], ["/en/", "ENHOME"], ["/assets/data.js", "JS"]]) {
+    const res = await worker.fetch(new Request(`https://example.test${path}`), env);
+    assert.equal(res.status, 200);
+    assert.equal(await res.text(), expected);
+  }
+
+  for (const path of ["/yok", "/yok-boyle-bir-sayfa"]) {
+    const missing = await worker.fetch(new Request(`https://example.test${path}`), env);
+    assert.equal(missing.status, 404);
+    assert.equal(await missing.text(), "not found");
+  }
+
+  const otherPost = await worker.fetch(
+    post({ jsonrpc: "2.0", id: 1, method: "ping" }, "/yok"),
+    env,
+  );
+  assert.equal(otherPost.status, 404);
 
   const res = await worker.fetch(
     post({ jsonrpc: "2.0", id: 1, method: "initialize", params: { protocolVersion: "2025-03-26" } }, "/mcp/"),

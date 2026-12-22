@@ -38,13 +38,15 @@ export async function loadIndex(env) {
 }
 
 function normalizeLimit(value, fallback = 10) {
-  if (value === undefined || value === null || value === "") return fallback;
-  const n = Number(value);
+  let n;
+  if (typeof value === "number") n = value;
+  else if (typeof value === "string" && value.trim() !== "") n = Number(value);
+  else return fallback;
   if (!Number.isFinite(n)) return fallback;
   return Math.min(50, Math.max(1, Math.trunc(n)));
 }
 
-function normalizeLang(lang) {
+export function normalizeLang(lang) {
   return lang === "en" ? "en" : "tr";
 }
 

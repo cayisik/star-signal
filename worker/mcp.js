@@ -4,6 +4,7 @@ import {
   findRepo,
   listThemes,
   loadIndex,
+  normalizeLang,
   readReview,
   searchRepos,
   topPicks,
@@ -31,7 +32,7 @@ export const TOOLS = [
   {
     name: "search_repos",
     description:
-      "Search the Star Signal archive of 249 hand-written GitHub repository reviews by keyword, theme, or programming language. Returns compact cards; call get_repo_review for the full review.",
+      "Search the Star Signal archive of hundreds of hand-written GitHub repository reviews by keyword, theme, or programming language. Returns compact cards; call get_repo_review for the full review.",
     inputSchema: {
       type: "object",
       properties: {
@@ -133,7 +134,11 @@ async function handleToolCall(id, params, env) {
     return rpcError(id, -32602, `Unknown tool: ${String(name)}`);
   }
 
-  const lang = args.lang === "en" ? "en" : "tr";
+  if (name === "get_repo_review" && (typeof args.slug !== "string" || !args.slug.trim())) {
+    return toolText(id, "slug is required", true);
+  }
+
+  const lang = normalizeLang(args.lang);
 
   try {
     const index = await loadIndex(env);
@@ -159,10 +164,7 @@ async function handleToolCall(id, params, env) {
       return toolJson(id, listThemes(index));
     }
 
-    // get_repo_review
-    if (typeof args.slug !== "string" || !args.slug.trim()) {
-      return toolText(id, "slug is required", true);
-    }
+    // get_repo_review (slug already validated above)
     const repo = findRepo(index, args.slug);
     if (!repo) {
       return toolText(

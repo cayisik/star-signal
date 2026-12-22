@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 
+import * as reposModule from "../worker/repos.js";
 import {
   compactCard,
   findRepo,
@@ -99,7 +100,42 @@ test("searchRepos clamps limits and reports total before limiting", () => {
   assert.equal(searchRepos(index, { theme: "ajan", limit: 0 }).results.length, 1);
   assert.equal(searchRepos(index, { limit: 999 }).results.length, 3);
   assert.equal(searchRepos(index, { limit: "abc" }).results.length, 3);
+  assert.equal(searchRepos(index, { limit: "   " }).results.length, 3);
+  assert.equal(searchRepos(index, { limit: true }).results.length, 3);
+  assert.equal(searchRepos(index, { limit: [5] }).results.length, 3);
+  assert.equal(searchRepos(index, { limit: -3 }).results.length, 1);
   assert.deepEqual(searchRepos(index, { query: "" }).results.map((r) => r.slug), ["goose", "cinetic", "aegis"]);
+});
+
+test("searchRepos clamps limit to 50 for large result sets", () => {
+  const repos = Array.from({ length: 60 }, (_, i) => ({
+    slug: `r${String(i).padStart(2, "0")}`,
+    name: `R${i}`,
+    url: "u",
+    language: "Python",
+    license: "MIT",
+    stars: i,
+    theme: "ajan",
+    title: { tr: "", en: "" },
+    summary: { tr: "", en: "" },
+    use_cases: { tr: [], en: [] },
+    verdict_use: { tr: "", en: "" },
+    verdict_skip: { tr: "", en: "" },
+    has_en: false,
+  }));
+  const out = searchRepos({ themes: index.themes, repos }, { query: "", limit: 999 });
+  assert.equal(out.total, 60);
+  assert.equal(out.results.length, 50);
+  assert.equal(out.results[0].slug, "r59");
+  assert.equal(out.results[49].slug, "r10");
+});
+
+test("normalizeLang defaults to tr and only accepts en", () => {
+  assert.equal(typeof reposModule.normalizeLang, "function");
+  assert.equal(reposModule.normalizeLang("en"), "en");
+  assert.equal(reposModule.normalizeLang("tr"), "tr");
+  assert.equal(reposModule.normalizeLang(undefined), "tr");
+  assert.equal(reposModule.normalizeLang("de"), "tr");
 });
 
 test("findRepo trims and matches case-insensitively", () => {
@@ -129,6 +165,17 @@ test("readReview reads TR and EN reviews and falls back to TR", async () => {
   assert.deepEqual(await readReview(env, aegis, "en"), { text: "# Aegis EN", lang: "en", fallback: false });
   assert.deepEqual(await readReview(env, goose, "en"), { text: "# goose TR", lang: "tr", fallback: true });
   await assert.rejects(() => readReview(env, { slug: "missing", has_en: false }, "tr"), /404|review/i);
+});
+
+test("readReview falls back to TR when has_en is true but the EN asset is missing", async () => {
+  const missingEn = { ...files };
+  delete missingEn["/mcp-data/reviews/aegis.en.md"];
+  const aegis = findRepo(index, "aegis");
+  assert.deepEqual(await readReview(fakeEnv(missingEn), aegis, "en"), {
+    text: "# Aegis TR",
+    lang: "tr",
+    fallback: true,
+  });
 });
 
 test("compactCard falls back to TR when an EN field is empty", () => {

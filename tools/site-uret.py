@@ -1203,7 +1203,7 @@ def extract_review_fields(md: str) -> tuple[str, list[str]]:
     return summary, use_cases
 
 
-def build_mcp_data(ordered, themes, theme_order, counts, en_map) -> None:
+def build_mcp_data(ordered, themes, theme_order, counts, en_map, generated) -> None:
     """Write dist/mcp-data/{index.json,reviews/*.md} for the /mcp worker."""
     out = DIST / "mcp-data"
     reviews = out / "reviews"
@@ -1256,7 +1256,7 @@ def build_mcp_data(ordered, themes, theme_order, counts, en_map) -> None:
         for k in theme_order
     ]
     index = {
-        "generated": json.loads(CATALOG.read_text(encoding="utf-8")).get("generated", ""),
+        "generated": generated,
         "count": len(entries),
         "themes": theme_list,
         "repos": entries,
@@ -1515,7 +1515,7 @@ def build() -> None:
         + "\n</urlset>\n"
     )
     (DIST / "sitemap.xml").write_text(sitemap_xml, encoding="utf-8")
-    build_mcp_data(ordered, themes, theme_order, counts, en_map)
+    build_mcp_data(ordered, themes, theme_order, counts, en_map, catalog.get("generated", ""))
     print(f"dist/ hazir: TR + EN ({len(ordered)}x2 detay sayfasi), {len(theme_order)} tema, {len(en_map)} EN ceviri, sitemap ({len(url_entries)} URL)")
 
 
