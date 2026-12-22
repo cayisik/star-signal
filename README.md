@@ -30,7 +30,3 @@ npx --yes wrangler deploy
 ```
 
 The optional Cloudflare Web Analytics beacon token is read from `CF_ANALYTICS_TOKEN` in the environment or from a local `.env` file; it is never committed.
-
-## Production notes
-
-- Configure a per-IP rate limit for `POST /mcp` via Cloudflare dashboard WAF / Rate Limiting rules (rather than relying on in-memory Worker isolate state).
