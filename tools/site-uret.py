@@ -20,15 +20,43 @@ from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+
+
+def _load_env_file() -> None:
+    path = ROOT / ".env"
+    if not path.exists():
+        return
+    for raw in path.read_text(encoding="utf-8").splitlines():
+        line = raw.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        key, value = line.split("=", 1)
+        key = key.strip()
+        if key and key not in os.environ:
+            os.environ[key] = value.strip().strip('"').strip("'")
+
+
+def _cf_analytics_block() -> str:
+    token = os.environ.get("CF_ANALYTICS_TOKEN", "").strip()
+    if not token or not re.fullmatch(r"[A-Za-z0-9]+", token):
+        return ""
+    beacon = json.dumps({"token": token})
+    return (
+        "  <!-- Cloudflare Web Analytics -->\n"
+        "  <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' "
+        f"data-cf-beacon='{beacon}'></script>\n"
+        "  <!-- End Cloudflare Web Analytics -->"
+    )
+
+
+_load_env_file()
 REPOS = ROOT / "repos"
 CATALOG = ROOT / "catalog.json"
 WEB = ROOT / "web"
 DIST = ROOT / "dist"
 SITE_URL = os.environ.get("SITE_URL", "https://star-signal.winternai.workers.dev").rstrip("/")
 TOTAL_COUNT = len(json.loads(CATALOG.read_text(encoding="utf-8"))["repos"]) if CATALOG.exists() else 156
-CF_ANALYTICS = """  <!-- Cloudflare Web Analytics -->
-  <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "REDACTED"}'></script>
-  <!-- End Cloudflare Web Analytics -->"""
+CF_ANALYTICS = _cf_analytics_block()
 
 _VERS: dict[str, str] = {}
 

@@ -3,3 +3,13 @@
 .env
 __pycache__/
 dist/
+
+# Local only — never publish
+.agents/
+.wrangler/
+film/
+AGENTS.md
+.superpowers/
+docs/superpowers/
+skills/
+.opencode/
