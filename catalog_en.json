@@ -1243,5 +1243,15 @@
     "subtitle": "general-purpose AI agent that does coding, research, writing and automation model-agnostically with one agent",
     "verdict_use": "If you want to bring model-agnostic coding + research + automation together in one agent, use MCP extensions and shareable recipes, get desktop/CLI/ACP all at once, or ship your own distribution.",
     "verdict_skip": "If you expect strict approval gates and a sandbox in the ready-made package, if enterprise support/compliance certification is mandatory, or if you want the most polished single-model experience (in that case Claude Code/Codex CLI)."
+  },
+  "openreply": {
+    "subtitle": "self-hosted ManyChat alternative that sends a DM when an Instagram comment contains your keyword",
+    "verdict_use": "If you know how to run PostgreSQL/Redis/a worker, want to escape ManyChat's per-person subscription, and want comment-to-DM, follow gate, click tracking and an inbox over the official Meta API—a self-hosted MIT solution is enough.",
+    "verdict_skip": "If you need zero maintenance, a ready hosted service and support; if you do not want a Meta app/App Review or paid Zernio; if you expect a versioned, stable product with guaranteed upkeep; or if setting up infrastructure for a few small campaigns is too much."
+  },
+  "reverse-api-engineer": {
+    "subtitle": "tool that browses a site and turns hidden requests into a typed API client",
+    "verdict_use": "If you are prototyping or collecting data from a site with no or insufficient official API, if Claude Code/Codex/OpenCode are already your daily tools, if you want to regenerate the same traffic repeatedly from an HAR capture, or if you will work on a sensitive site in isolated local mode.",
+    "verdict_skip": "If an official API/SDK already does the job; if the site terms ban automated extraction or you are handling personal data; if you expect an unattended pipeline on strong-bot-detection, captcha/2FA sites; on Intel Macs/32-bit Windows, without anyone present to approve the Chrome prompt, or without a model budget; or if you plan to put generated code into production unreviewed."
   }
 }
