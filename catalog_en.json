@@ -1238,5 +1238,10 @@
     "subtitle": "An open-source Android app that resolves share links from Chinese cloud drives and video platforms and downloads them in parallel",
     "verdict_use": "You frequently use share links from Chinese cloud drives and video platforms on Android; you want an open-source, ad-free, free batch-download and preview workflow; and you plan to start with small, non-critical downloads using accounts other than Baidu.",
     "verdict_skip": "Your main archive is on Baidu or account security is critical; PC support is mandatory; you expect downloads from non-Chinese platforms; you want maturity signals like Play Store updates and a low issue count; or you cannot comply with AGPL-3.0's copyleft terms."
+  },
+  "goose": {
+    "subtitle": "general-purpose AI agent that does coding, research, writing and automation model-agnostically with one agent",
+    "verdict_use": "If you want to bring model-agnostic coding + research + automation together in one agent, use MCP extensions and shareable recipes, get desktop/CLI/ACP all at once, or ship your own distribution.",
+    "verdict_skip": "If you expect strict approval gates and a sandbox in the ready-made package, if enterprise support/compliance certification is mandatory, or if you want the most polished single-model experience (in that case Claude Code/Codex CLI)."
   }
 }
