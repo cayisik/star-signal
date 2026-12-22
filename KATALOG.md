@@ -1,6 +1,6 @@
 # Star Signal kataloğu
 
-> Üretildi: 2026-12-22 12:02 · Kaynak: `repos/*.md` (249 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-22 20:52 · Kaynak: `repos/*.md` (250 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
@@ -10,7 +10,7 @@
 | Tasarım ve arayüz | 25 |
 | Finans ve trading | 10 |
 | Güvenlik ve OSINT | 9 |
-| Web arama ve tarayıcı | 10 |
+| Web arama ve tarayıcı | 11 |
 | Hafıza ve bilgi tabanı | 15 |
 | Model ve veri | 15 |
 | Ajan becerileri ve harness | 56 |
@@ -114,7 +114,7 @@ _Denetim, iz avı, keşif_
 - **Zero Breach** — Zero Breach, AdFection/Candiru casus yazılım kampanyasıyla ilişkili yayımlanmış göstergeleri bilgisayardaki belirli izlerle karşılaştıran yerel bir… · [repo](https://github.com/interplains/zero-breach) · Python · Apache-2.0 (GitHub lisans alanı; repoda ek veri/kural lisansları da bulunuyor) · ⭐ 1.345
 - **Zero Breach Toolkit** — Paralı casus yazılımların (Pegasus, Predator, Graphite, Candiru/DevilsTongue ve benzerleri) yayımlanmış izlerini kendi cihazında arayan, salt-okunur… · [repo](https://github.com/interplains/Zero-Breach-Toolkit) · Python · Apache-2.0 (indikatör dosyaları CC0) · ⭐ 5.607
 
-## Web arama ve tarayıcı (10)
+## Web arama ve tarayıcı (11)
 _Arama, scraping, tarayıcı otomasyonu_
 
 - **Agent Reach** — Agent Reach, tek bir CLI ve agent skill üzerinden web araması/okuması ile YouTube, Bilibili, GitHub, V2EX, Reddit, X, Xiaohongshu ve diğer… · [repo](https://github.com/Panniantong/Agent-Reach) · Python · MIT · ⭐ 122.792
@@ -123,6 +123,7 @@ _Arama, scraping, tarayıcı otomasyonu_
 - **jev-ultrafast** — Klasik tarayıcı ajanları ekran görüntüsünü okuyup eylem metni yazar; bu deneme ise her adımda sayfadaki görünür kontrolleri [1] button · Change… · [repo](https://github.com/browser-use/jev-ultrafast) · Python · MIT · ⭐ 25.119
 - **last30days-skill** — Bir AI agent'a (Claude Code, Codex, Cursor, Copilot, Gemini CLI, OpenClaw, Grok gibi 50+ ortam) kurulan bir skill. Verdiğin konuyu Reddit, X… · [repo](https://github.com/mvanhorn/last30days-skill) · Python (+ Node.js) · MIT · ⭐ 86.576
 - **new-term-radar** — Günlük olarak yeni AI model, ürün, araç ve repo adlarını X, Hugging Face, GitHub ve seçilen sitemap’lerde arar. Ücretsiz sinyallerin yanında AIsa… · [repo](https://github.com/zhuyansen/new-term-radar) · Python · MIT · ⭐ 2.302
+- **openreply** — OpenReply, Instagram gönderi ve reel yorumlarında belirlediğin anahtar kelimeyi yakalayınca yorumcuya Meta'nın resmi API'siyle özel mesaj gönderen… · [repo](https://github.com/diwennee/openreply) · TypeScript · MIT · ⭐ 3.881
 - **playwright-cli** — Playwright CLI, ajanın terminal komutlarıyla gerçek bir tarayıcı açıp sayfayı incelemesini, tıklama/yazma yapmasını, snapshot ve ekran görüntüsü… · [repo](https://github.com/microsoft/playwright-cli) · TypeScript · Apache-2.0 · ⭐ 16.143
 - **playwright-mcp** — Playwright MCP, bir MCP istemcisine tarayıcı kontrol araçları verir. Ajan sayfaları açabilir, erişilebilirlik ağacı (accessibility tree) tabanlı… · [repo](https://github.com/microsoft/playwright-mcp) · TypeScript · Apache-2.0 · ⭐ 41.325
 - **Scrapling** — Hızlı HTTP istekleri, gizlenen (stealth) tarayıcılar, güçlü seçiciler ve eşzamanlı tarayıcı (spider) altyapısını tek pakete toplayan bir web kazıma… · [repo](https://github.com/D4Vinci/Scrapling) · Python · BSD-3-Clause · ⭐ 110.206

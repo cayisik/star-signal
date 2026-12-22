@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-22 12:02",
+  "generated": "2026-12-22 20:52",
   "source": "repos/*.md",
-  "count": 249,
+  "count": 250,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -3822,6 +3822,28 @@
       "verdict_skip": "Teknik olmayan bir kullanıcı için \"kur ve unut\" günlük asistan arıyorsan, %100 offline/gizlilik zorunluysa, çok kullanıcılı bir dağıtım kuracaksan veya otonom ödeme/rezervasyon bekliyorsan.",
       "theme": "ajan",
       "file": "repos/openmuse.md"
+    },
+    {
+      "slug": "openreply",
+      "name": "openreply",
+      "title": "openreply — Instagram yorumlarından anahtar kelimeyle DM gönderen, kendi sunucunda çalışan ManyChat alternatifi",
+      "url": "https://github.com/diwennee/openreply",
+      "language": "TypeScript",
+      "license": "MIT",
+      "summary": "OpenReply, Instagram gönderi ve reel yorumlarında belirlediğin anahtar kelimeyi yakalayınca yorumcuya Meta'nın resmi API'siyle özel mesaj gönderen, kendi sunucunda barındırdığın açık kaynak bir ManyChat alternatifi. Tarayıcı otomasyonu, kazıma (scraping) veya Instagram şifresi kullanmıyor; Instagram Business/Creator hesabını kendi Meta uygulaman ya da Zernio üzerinden bağlayıp kampanya…",
+      "use_cases": [
+        "Reel/gönderi yorumuna \"LINK\" yazan kişiye otomatik DM ile bağlantı göndermek; ManyChat aboneliğinden kaçmak",
+        "Story yanıtları ve gelen DM'leri de aynı anahtar kelime kurallarıyla tetiklemek",
+        "Takip kapısı (follow gate) açıp takip etmeyen yorumcuya bağlantıyı hemen vermemek",
+        "Birden fazla Instagram hesabını ajans/ekip çalışma alanı ve rollerle yönetmek",
+        "Kampanya linklerinde tıklama ve CTR ölçmek; gelen kutusundan Meta'nın 24 saatlik DM penceresinde yanıtlamak"
+      ],
+      "health": "Canlı (2026-12-22): Yıldız: 3881 · Fork: 2112 · Açık issue/PR: 39 (16 issue + 23 PR) · Son commit: 2026-11-26 · Son sürüm: yok · Son push: 2026-11-26 · Arşiv: hayır · Değerlendirme: aktif — 17 Temmuz 2026'da açılan repo 5 ayda 3,9K yıldız topladı; son commit 26 gün önce ve Aralık'ta topluluk PR'ları gelmeye devam ediyor, ancak sürüm etiketi yok ve PR kuyruğu birikmiş durumda.",
+      "stars": 3881,
+      "verdict_use": "PostgreSQL/Redis/worker işletmeyi biliyorsan, ManyChat'in kişi başı aboneliğinden kaçmak istiyorsan ve resmi Meta API ile yorum→DM, takip kapısı, tıklama takibi ve gelen kutusu arıyorsan; MIT lisanslı, kendi sunucunda çalışan bir çözüm yeterliyse.",
+      "verdict_skip": "Sıfır bakım, hazır hosted hizmet ve destek şart ise; Meta uygulaması/App Review veya ücretli Zernio istemiyorsan; sürümlü, stabil ve düzenli bakımı garantili bir ürün bekliyorsan; birkaç küçük kampanya için altyapı kurmak fazla geliyorsa.",
+      "theme": "web",
+      "file": "repos/openreply.md"
     },
     {
       "slug": "openwiki",
