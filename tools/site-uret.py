@@ -113,6 +113,7 @@ I18N = {
         "nav_vitrin": "Vitrin",
         "nav_katalog": "Katalog",
         "nav_yontem": "Yöntem",
+        "nav_mcp": "MCP",
         "search_btn": "Ara",
         "hero_l1": "Kodun",
         "hero_l2_em": "yıldız",
@@ -185,6 +186,7 @@ I18N = {
         "nav_vitrin": "Featured",
         "nav_katalog": "Catalog",
         "nav_yontem": "Method",
+        "nav_mcp": "MCP",
         "search_btn": "Search",
         "hero_l1": "A star map",
         "hero_l2_em": "for open",
@@ -248,6 +250,211 @@ I18N = {
             ("Ship", ""), ("Skip", " is-outline"), ("Read", ""), ("Decide", " is-italic"),
             ("Ship", " is-gold"), ("Skip", " is-outline"), ("Read", " is-italic"), ("Decide", ""),
         ],
+    },
+}
+
+MCP_ENDPOINT = f"{SITE_URL}/mcp"
+
+MCP_AGENT_PROMPT = {
+    "tr": (
+        "Star Signal arşivine MCP üzerinden bağlanmak istiyorum.\n"
+        "Sunucu adı: star-signal\n"
+        f"URL: {MCP_ENDPOINT}\n"
+        "Taşıma: Streamable HTTP (kimlik doğrulaması yok, salt okunur)\n"
+        "Tool'lar: search_repos, get_repo_review, list_themes, top_picks\n\n"
+        "İstemcinin MCP ayarını bulup sunucuyu ekle: Claude Code için `claude mcp add --transport http star-signal "
+        f"{MCP_ENDPOINT}`, Codex için ~/.codex/config.toml içinde [mcp_servers.star-signal], OpenCode için "
+        "opencode.json içinde mcp bloğu, Antigravity için ~/.gemini/config/mcp_config.json, Cursor için "
+        "~/.cursor/mcp.json, T3 Code için MCP sunucuları ekranı. Ekledikten sonra tools/list ile doğrula; "
+        "hangi dosyayı veya ayarı değiştirdiğini ve \"video\" aramasını nasıl test edeceğimi söyle."
+    ),
+    "en": (
+        "Please connect me to the Star Signal archive over MCP.\n"
+        "Server name: star-signal\n"
+        f"URL: {MCP_ENDPOINT}\n"
+        "Transport: Streamable HTTP (no auth, read-only)\n"
+        "Tools: search_repos, get_repo_review, list_themes, top_picks\n\n"
+        "Find your MCP configuration and add the server: for Claude Code `claude mcp add --transport http star-signal "
+        f"{MCP_ENDPOINT}`, for Codex [mcp_servers.star-signal] in ~/.codex/config.toml, for OpenCode an mcp block in "
+        "opencode.json, for Antigravity ~/.gemini/config/mcp_config.json, for Cursor ~/.cursor/mcp.json, for T3 Code "
+        "the MCP servers screen. After adding it, verify with tools/list and tell me which file or setting you changed "
+        "and how to test a search for \"video\"."
+    ),
+}
+
+MCP_QUICK_PROMPT = {
+    "tr": (
+        f"star-signal MCP sunucusunu şu adresten ekle: {MCP_ENDPOINT} "
+        "(ad: star-signal; Streamable HTTP; kimlik doğrulaması yok, salt okunur). "
+        "Ekledikten sonra tools/list ile doğrula ve \"video\" aramasıyla test et."
+    ),
+    "en": (
+        f"Add the star-signal MCP server at {MCP_ENDPOINT} "
+        "(name: star-signal; Streamable HTTP; no auth, read-only). "
+        "After adding it, verify with tools/list and test it with a search for \"video\"."
+    ),
+}
+
+MCP_I18N = {
+    "tr": {
+        "page_title": "Star Signal MCP — arşivi ajanına bağla",
+        "page_desc": f"Star Signal'in {TOTAL_COUNT} el yazımı repo incelemesini Claude Code, Codex, Antigravity, OpenCode, T3 Code ve diğer MCP istemcilerine tek URL ile bağla. Kurulum yok, token yok, salt okunur.",
+        "kicker": "MCP · AJANA BAĞLA",
+        "hero_title": "Arşivi kendi ajanına <em>bağla.</em>",
+        "hero_lede": f"Claude Code, Codex, Antigravity, OpenCode, T3 Code… tek URL ekle, kurulum yapma. Star Signal'in {TOTAL_COUNT} incelemesi ajanının araçlarına düşsün: arama, tam inceleme, temalar ve öne çıkanlar.",
+        "endpoint_label": "Endpoint",
+        "copy": "Kopyala",
+        "copy_endpoint": "URL'yi kopyala",
+        "pills": ["Kurulum yok", "Token yok", "Salt okunur", "Ücretsiz"],
+        "cta_agent": "Ajan metnini kopyala",
+        "back_home": "Ana sayfaya dön",
+        "aside_label": "Ajanın araçları",
+        "agents_kicker": "En kolay yol",
+        "agents_title": "Anlamakla uğraşma: <em>metni kopyala, ajanına yapıştır.</em>",
+        "agents_lede": "Bu metin; Claude Code, Codex, Antigravity, OpenCode, T3 Code, Cursor ya da MCP destekleyen herhangi bir ajanın sunucuyu kendi ayarına eklemesi için yeterli.",
+        "copy_prompt": "Ajan metnini kopyala",
+        "clients_kicker": "İstemciler",
+        "clients_title": "İstemciye göre <em>tek adım.</em>",
+        "clients_lede": "Paket indirmek, hesap açmak veya token almak yok. Remote MCP (Streamable HTTP) destekleyen istemcinin ayarına adı ve URL'yi ekle.",
+        "clients": [
+            {
+                "name": "Claude Code",
+                "note": "Terminalde tek komut; ardından Claude Code içinde `/mcp` ile doğrula.",
+                "code": "claude mcp add --transport http star-signal \\\n  https://star-signal.winternai.workers.dev/mcp",
+            },
+            {
+                "name": "Codex",
+                "note": "`~/.codex/config.toml` dosyasına ekle:",
+                "code": '[mcp_servers.star-signal]\nurl = "https://star-signal.winternai.workers.dev/mcp"',
+            },
+            {
+                "name": "Antigravity",
+                "note": "`~/.gemini/config/mcp_config.json` içindeki `mcpServers` bloğuna ekle:",
+                "code": '{\n  "mcpServers": {\n    "star-signal": {\n      "serverUrl": "https://star-signal.winternai.workers.dev/mcp",\n      "disabled": false\n    }\n  }\n}',
+            },
+            {
+                "name": "OpenCode",
+                "note": "Global `~/.config/opencode/opencode.json` ya da proje kökündeki `opencode.json` içine ekle:",
+                "code": '{\n  "$schema": "https://opencode.ai/config.json",\n  "mcp": {\n    "star-signal": {\n      "type": "remote",\n      "url": "https://star-signal.winternai.workers.dev/mcp",\n      "enabled": true\n    }\n  }\n}',
+            },
+            {
+                "name": "T3 Code",
+                "note": "T3 Code'daki MCP sunucuları ekranından ekle; ya da ajanına yukarıdaki metni yapıştır:",
+                "code": "Ad:  star-signal\nURL: https://star-signal.winternai.workers.dev/mcp",
+            },
+            {
+                "name": "Cursor",
+                "note": "`~/.cursor/mcp.json` (veya proje içinde `.cursor/mcp.json`) dosyasına ekle:",
+                "code": '{\n  "mcpServers": {\n    "star-signal": {\n      "url": "https://star-signal.winternai.workers.dev/mcp"\n    }\n  }\n}',
+            },
+        ],
+        "clients_note": "Başka bir istemci mi kullanıyorsun? Streamable HTTP destekleyen her istemcide ad `star-signal`, URL yukarıdaki adres; header veya token gerekmez.",
+        "tests_kicker": "Test",
+        "tests_title": "Bağlandı mı? <em>Üç soruyla dene.</em>",
+        "tests_lede": "Ajanına bunlardan birini yapıştır; aşağıdaki sonuçları görüyorsan MCP çalışıyor.",
+        "expected_label": "Beklenen:",
+        "copy_test": "Kopyala",
+        "tests": [
+            {
+                "prompt": "star-signal MCP ile \"video\" konusundaki en yüksek yıldızlı 2 repoyu ara.",
+                "expected": "55 sonuç; ilk ikisi video-shotcraft (★ 28.314) ve rea-video (★ 20.949).",
+            },
+            {
+                "prompt": "star-signal'dan goose reposunun İngilizce incelemesini getir.",
+                "expected": "get_repo_review {slug:\"goose\", lang:\"en\"} → \"# goose — general-purpose AI agent…\" başlıklı Markdown.",
+            },
+            {
+                "prompt": "star-signal'daki temaları listele ve video temasının en yüksek yıldızlı ilkini göster.",
+                "expected": "14 tema, toplam 249 repo; top_picks {theme:\"video\"} → hyperframes (★ 111.674).",
+            },
+        ],
+        "skip": "Ajan metnine geç",
+        "home_kicker": "MCP · AJANA BAĞLA",
+        "home_title": "Arşivi kendi ajanına <em>bağla.</em>",
+        "home_sub": "Claude Code, Codex, Antigravity, OpenCode, T3 Code… tek URL, kurulum yok. Anlamakla uğraşma: metni kopyala, ajanına yapıştır.",
+        "home_more": "Kurulumu gör",
+        "home_prompt_label": "Ajanına yapıştır",
+        "home_copy_prompt": "Metni kopyala",
+    },
+    "en": {
+        "page_title": "Star Signal MCP — connect the archive to your agent",
+        "page_desc": f"Connect the {TOTAL_COUNT} hand-written Star Signal repository reviews to Claude Code, Codex, Antigravity, OpenCode, T3 Code and other MCP clients with one URL. No install, no token, read-only.",
+        "kicker": "MCP · CONNECT YOUR AGENT",
+        "hero_title": "Connect the archive to <em>your agent.</em>",
+        "hero_lede": f"Claude Code, Codex, Antigravity, OpenCode, T3 Code… add one URL, install nothing. Put all {TOTAL_COUNT} Star Signal reviews inside your agent's toolset: search, full review, themes and top picks.",
+        "endpoint_label": "Endpoint",
+        "copy": "Copy",
+        "copy_endpoint": "Copy URL",
+        "pills": ["No install", "No token", "Read-only", "Free"],
+        "cta_agent": "Copy the agent prompt",
+        "back_home": "Back to home",
+        "aside_label": "Tools your agent gets",
+        "agents_kicker": "Easiest path",
+        "agents_title": "Don't bother reading docs: <em>copy the prompt, paste it into your agent.</em>",
+        "agents_lede": "This prompt is enough for Claude Code, Codex, Antigravity, OpenCode, T3 Code, Cursor or any MCP-capable agent to add the server to its own configuration.",
+        "copy_prompt": "Copy the agent prompt",
+        "clients_kicker": "Clients",
+        "clients_title": "One step per <em>client.</em>",
+        "clients_lede": "No package to install, no account to create, no token to fetch. Add the name and URL to any client that supports remote MCP (Streamable HTTP).",
+        "clients": [
+            {
+                "name": "Claude Code",
+                "note": "One terminal command; then verify with `/mcp` inside Claude Code.",
+                "code": "claude mcp add --transport http star-signal \\\n  https://star-signal.winternai.workers.dev/mcp",
+            },
+            {
+                "name": "Codex",
+                "note": "Add to `~/.codex/config.toml`:",
+                "code": '[mcp_servers.star-signal]\nurl = "https://star-signal.winternai.workers.dev/mcp"',
+            },
+            {
+                "name": "Antigravity",
+                "note": "Add to the `mcpServers` block in `~/.gemini/config/mcp_config.json`:",
+                "code": '{\n  "mcpServers": {\n    "star-signal": {\n      "serverUrl": "https://star-signal.winternai.workers.dev/mcp",\n      "disabled": false\n    }\n  }\n}',
+            },
+            {
+                "name": "OpenCode",
+                "note": "Add to global `~/.config/opencode/opencode.json` or `opencode.json` at the project root:",
+                "code": '{\n  "$schema": "https://opencode.ai/config.json",\n  "mcp": {\n    "star-signal": {\n      "type": "remote",\n      "url": "https://star-signal.winternai.workers.dev/mcp",\n      "enabled": true\n    }\n  }\n}',
+            },
+            {
+                "name": "T3 Code",
+                "note": "Add it from the MCP servers screen in T3 Code, or paste the prompt above into your T3 Code agent:",
+                "code": "Name: star-signal\nURL:  https://star-signal.winternai.workers.dev/mcp",
+            },
+            {
+                "name": "Cursor",
+                "note": "Add to `~/.cursor/mcp.json` (or `.cursor/mcp.json` in the project):",
+                "code": '{\n  "mcpServers": {\n    "star-signal": {\n      "url": "https://star-signal.winternai.workers.dev/mcp"\n    }\n  }\n}',
+            },
+        ],
+        "clients_note": "Using another client? Any Streamable HTTP MCP client works with name `star-signal` and the URL above; no headers or token required.",
+        "tests_kicker": "Test",
+        "tests_title": "Connected? <em>Try three questions.</em>",
+        "tests_lede": "Paste one of these into your agent; if you see the expected result, MCP is working.",
+        "expected_label": "Expected:",
+        "copy_test": "Copy",
+        "tests": [
+            {
+                "prompt": "Use the star-signal MCP to find the top 2 highest-starred repos about \"video\".",
+                "expected": "55 results; first two are video-shotcraft (★ 28,314) and rea-video (★ 20,949).",
+            },
+            {
+                "prompt": "Get the English review of the goose repo from star-signal.",
+                "expected": "get_repo_review {slug:\"goose\", lang:\"en\"} → Markdown starting \"# goose — general-purpose AI agent…\".",
+            },
+            {
+                "prompt": "List the themes in star-signal and show the highest-starred repo in the video theme.",
+                "expected": "14 themes, 249 repos total; top_picks {theme:\"video\"} → hyperframes (★ 111,674).",
+            },
+        ],
+        "skip": "Jump to the agent prompt",
+        "home_kicker": "MCP · CONNECT YOUR AGENT",
+        "home_title": "Connect the archive to <em>your agent.</em>",
+        "home_sub": "Claude Code, Codex, Antigravity, OpenCode, T3 Code… one URL, no install. Don't bother reading docs: copy the prompt, paste it into your agent.",
+        "home_more": "See setup",
+        "home_prompt_label": "Paste into your agent",
+        "home_copy_prompt": "Copy prompt",
     },
 }
 
@@ -512,6 +719,7 @@ def shell_head(
 def make_header(lang: str = "tr") -> str:
     t = I18N[lang]
     home_href = "/en/" if lang == "en" else "/"
+    mcp_href = "/en/mcp-setup/" if lang == "en" else "/mcp-kurulum/"
     return f"""<header class="site-head" id="siteHead">
   <div class="head-inner">
     <a class="brand" href="{home_href}" aria-label="Star Signal">
@@ -525,6 +733,7 @@ def make_header(lang: str = "tr") -> str:
       <a href="{home_href}#vitrin" data-i18n="nav_vitrin">{esc(t['nav_vitrin'])}</a>
       <a href="{home_href}#katalog" data-i18n="nav_katalog">{esc(t['nav_katalog'])}</a>
       <a href="{home_href}#yontem" data-i18n="nav_yontem">{esc(t['nav_yontem'])}</a>
+      <a href="{mcp_href}" data-i18n="nav_mcp">{esc(t['nav_mcp'])}</a>
     </nav>
     <div class="head-actions">
       <div class="lang-switch" role="group" aria-label="Dil / Language">
@@ -590,6 +799,7 @@ def make_palette(lang: str = "tr") -> str:
 def make_footer(lang: str = "tr") -> str:
     t = I18N[lang]
     home_href = "/en/" if lang == "en" else "/"
+    mcp_href = "/en/mcp-setup/" if lang == "en" else "/mcp-kurulum/"
     seal = f"""<div class="seal" aria-hidden="true">
   <svg viewBox="0 0 180 180">
     <defs><path id="seal-ring" d="M90,90 m-67,0 a67,67 0 1,1 134,0 a67,67 0 1,1 -134,0"/></defs>
@@ -619,6 +829,7 @@ def make_footer(lang: str = "tr") -> str:
           <a href="{home_href}#vitrin" data-i18n="nav_vitrin">{esc(t['nav_vitrin'])}</a>
           <a href="{home_href}#katalog" data-i18n="nav_katalog">{esc(t['nav_katalog'])}</a>
           <a href="{home_href}#yontem" data-i18n="nav_yontem">{esc(t['nav_yontem'])}</a>
+          <a href="{mcp_href}" data-i18n="nav_mcp">{esc(t['nav_mcp'])}</a>
         </div>
         {seal}
       </div>
@@ -778,6 +989,37 @@ def build_index(catalog: dict, repos: list[dict], themes: dict, theme_order: lis
 
     total_stars = sum((r.get("stars") or 0) for r in catalog["repos"])
     stars_initial = "4.4M" if lang == "en" else "4,4 Mn"
+    m = MCP_I18N[lang]
+    mcp_path = "/en/mcp-setup/" if lang == "en" else "/mcp-kurulum/"
+    mcp_callout = f"""<section class="mcp-cta" id="mcp" aria-labelledby="mcpCtaTitle">
+      <div class="wrap">
+        <div class="mcp-cta-grid reveal">
+          <div class="mcp-cta-copy">
+            <div class="section-meta">
+              <span class="section-folio">{esc(m['home_kicker'])}</span>
+              <span class="section-rule" aria-hidden="true"></span>
+            </div>
+            <h2 class="mcp-cta-title" id="mcpCtaTitle">{m['home_title']}</h2>
+            <p class="mcp-cta-sub">{esc(m['home_sub'])}</p>
+            <div class="mcp-cta-actions">
+              <a class="btn-brass" href="{mcp_path}"><span class="btn-spark" aria-hidden="true">✦</span><span>{esc(m['home_more'])}</span></a>
+            </div>
+          </div>
+          <div class="mcp-cta-card">
+            <div class="mcp-endpoint-box mcp-cta-endpoint">
+              <span class="mcp-endpoint-label">{esc(m['endpoint_label'])}</span>
+              <code id="mcpEndpointHome">{MCP_ENDPOINT}</code>
+              <button class="mcp-copy-btn mcp-copy-small" type="button" data-copy-target="#mcpEndpointHome"><span data-copy-label>{esc(m['copy'])}</span></button>
+            </div>
+            <div class="mcp-cta-prompt-head">
+              <span class="mcp-prompt-label">{esc(m['home_prompt_label'])}</span>
+              <button class="mcp-copy-btn mcp-copy-small" type="button" data-copy-target="#mcpQuickPrompt"><span data-copy-label>{esc(m['home_copy_prompt'])}</span></button>
+            </div>
+            <pre class="mcp-prompt-body mcp-prompt-body-sm"><code id="mcpQuickPrompt">{esc(MCP_QUICK_PROMPT[lang])}</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>"""
     body = f"""{head}
 <body class="page-home">
   <a class="skip-link" href="#katalog">{esc(t['nav_katalog'])}</a>
@@ -839,6 +1081,8 @@ def build_index(catalog: dict, repos: list[dict], themes: dict, theme_order: lis
     </section>
 
     {ticker_html}
+
+    {mcp_callout}
 
     {showcase_html}
 
@@ -1179,6 +1423,171 @@ def build_404() -> str:
 </html>"""
 
 
+def build_mcp_setup(lang: str = "tr") -> str:
+    t = MCP_I18N[lang]
+    tr_path = "/mcp-kurulum/"
+    en_path = "/en/mcp-setup/"
+    path = en_path if lang == "en" else tr_path
+    home_href = "/en/" if lang == "en" else "/"
+    data_file = "data-en.js" if lang == "en" else "data.js"
+    tools = [
+        ("search_repos", "Anahtar kelime, tema, dil ve limit ile incelemelerde ara." if lang == "tr" else "Search reviews by keyword, theme, programming language and limit."),
+        ("get_repo_review", "Slug ve dil ile bir deponun tam incelemesini Markdown olarak getir." if lang == "tr" else "Return the full Markdown review for one repo by slug and language."),
+        ("list_themes", "14 temayı, etiketlerini ve repo sayılarını listele." if lang == "tr" else "List the 14 themes with labels and repo counts."),
+        ("top_picks", "Bir temadaki en yüksek yıldızlı repoları getir." if lang == "tr" else "Return the highest-starred repos, optionally filtered by theme."),
+    ]
+    json_ld = {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": t["page_title"],
+        "description": t["page_desc"],
+        "url": f"{SITE_URL}{path}",
+        "inLanguage": lang,
+        "isPartOf": {"@id": f"{SITE_URL}/#website"},
+    }
+    head = shell_head(
+        t["page_title"],
+        t["page_desc"],
+        lang=lang,
+        page="mcp",
+        path=path,
+        alt_tr=tr_path,
+        alt_en=en_path,
+        json_ld=json_ld,
+    )
+    aside_tools = "".join(
+        f'<li class="mcp-tool-row"><code class="mcp-tool-name">{esc(name)}</code><p>{esc(desc)}</p></li>'
+        for name, desc in tools
+    )
+    client_cards = []
+    for i, client in enumerate(t["clients"], 1):
+        cid = f"mcp-client-{i}"
+        client_cards.append(
+            f"""<article class="mcp-client-card reveal" style="--d:{(i - 1) * 0.03:.2f}s">
+            <div class="mcp-client-head">
+              <span class="mcp-client-no">{i:02d}</span>
+              <h3>{esc(client['name'])}</h3>
+              <button class="mcp-copy-btn mcp-copy-small" type="button" data-copy-target="#{cid}"><span data-copy-label>{esc(t['copy'])}</span></button>
+            </div>
+            <p class="mcp-client-note">{inline_md(client['note'])}</p>
+            <pre class="mcp-code"><code id="{cid}">{esc(client['code'])}</code></pre>
+          </article>"""
+        )
+    tests_cards = []
+    for i, test in enumerate(t["tests"], 1):
+        tid = f"mcp-test-{i}"
+        tests_cards.append(
+            f"""<article class="mcp-test-card reveal" style="--d:{(i - 1) * 0.04:.2f}s">
+            <div class="mcp-test-head">
+              <span class="mcp-test-no">Test {i:02d}</span>
+              <button class="mcp-copy-btn mcp-copy-small" type="button" data-copy-target="#{tid}"><span data-copy-label>{esc(t['copy_test'])}</span></button>
+            </div>
+            <pre class="mcp-test-prompt"><code id="{tid}">{esc(test['prompt'])}</code></pre>
+            <p class="mcp-test-expected"><strong>{esc(t['expected_label'])}</strong> {esc(test['expected'])}</p>
+          </article>"""
+        )
+    return f"""{head}
+<body class="page-mcp" data-alt-tr="{tr_path}" data-alt-en="{en_path}">
+  <a class="skip-link" href="#mcp-agent">{esc(t['skip'])}</a>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="read-progress" aria-hidden="true"><span id="readProgress"></span></div>
+  {make_header(lang)}
+  <main>
+    <header class="mcp-hero">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="{home_href}">Star Signal</a>
+          <span class="crumb-sep" aria-hidden="true">/</span>
+          <span class="crumb-theme"><i class="crumb-dot" aria-hidden="true"></i><span>MCP</span></span>
+        </nav>
+        <div class="mcp-hero-grid">
+          <div class="mcp-hero-copy">
+            <p class="section-folio">{esc(t['kicker'])}</p>
+            <h1 class="mcp-hero-title">{t['hero_title']}</h1>
+            <p class="mcp-hero-lede">{esc(t['hero_lede'])}</p>
+            <div class="mcp-endpoint-box">
+              <span class="mcp-endpoint-label">{esc(t['endpoint_label'])}</span>
+              <code id="mcpEndpointSetup">{MCP_ENDPOINT}</code>
+              <button class="mcp-copy-btn" type="button" data-copy-target="#mcpEndpointSetup"><span data-copy-label>{esc(t['copy_endpoint'])}</span></button>
+            </div>
+            <ul class="mcp-pills">{''.join(f'<li>{esc(p)}</li>' for p in t['pills'])}</ul>
+            <div class="mcp-hero-actions">
+              <a class="btn-brass" href="#mcp-agent"><span class="btn-spark" aria-hidden="true">✦</span><span>{esc(t['cta_agent'])}</span></a>
+              <a class="btn-outline" href="{home_href}">{esc(t['back_home'])}</a>
+            </div>
+          </div>
+          <aside class="mcp-hero-aside" aria-label="{esc(t['aside_label'])}">
+            <p class="mcp-aside-label">{esc(t['aside_label'])}</p>
+            <ul class="mcp-tool-list">{aside_tools}</ul>
+          </aside>
+        </div>
+      </div>
+    </header>
+
+    <section class="mcp-section" id="mcp-agent" aria-labelledby="mcpAgentTitle">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <div class="section-meta">
+            <span class="section-folio">{esc(t['agents_kicker'])}</span>
+            <span class="section-rule" aria-hidden="true"></span>
+          </div>
+          <div class="section-head-grid">
+            <h2 class="section-title" id="mcpAgentTitle">{t['agents_title']}</h2>
+            <p class="section-sub">{esc(t['agents_lede'])}</p>
+          </div>
+        </header>
+        <div class="mcp-prompt-card reveal">
+          <div class="mcp-prompt-head">
+            <span class="mcp-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="mcp-prompt-label">agent prompt</span>
+            <button class="mcp-copy-btn" type="button" data-copy-target="#mcpAgentPrompt"><span data-copy-label>{esc(t['copy_prompt'])}</span></button>
+          </div>
+          <pre class="mcp-prompt-body"><code id="mcpAgentPrompt">{esc(MCP_AGENT_PROMPT[lang])}</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="mcp-section mcp-section-alt" id="mcp-clients" aria-labelledby="mcpClientsTitle">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <div class="section-meta">
+            <span class="section-folio">{esc(t['clients_kicker'])}</span>
+            <span class="section-rule" aria-hidden="true"></span>
+          </div>
+          <div class="section-head-grid">
+            <h2 class="section-title" id="mcpClientsTitle">{t['clients_title']}</h2>
+            <p class="section-sub">{esc(t['clients_lede'])}</p>
+          </div>
+        </header>
+        <div class="mcp-client-grid">{''.join(client_cards)}</div>
+        <p class="mcp-clients-note reveal">{inline_md(t['clients_note'])}</p>
+      </div>
+    </section>
+
+    <section class="mcp-section" id="mcp-tests" aria-labelledby="mcpTestsTitle">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <div class="section-meta">
+            <span class="section-folio">{esc(t['tests_kicker'])}</span>
+            <span class="section-rule" aria-hidden="true"></span>
+          </div>
+          <div class="section-head-grid">
+            <h2 class="section-title" id="mcpTestsTitle">{t['tests_title']}</h2>
+            <p class="section-sub">{esc(t['tests_lede'])}</p>
+          </div>
+        </header>
+        <div class="mcp-test-grid">{''.join(tests_cards)}</div>
+      </div>
+    </section>
+  </main>
+  {make_footer(lang)}
+  {make_palette(lang)}
+  <script src="/assets/{data_file}?v={asset_ver('data')}"></script>
+  <script src="/assets/app.js?v={asset_ver('app')}"></script>
+</body>
+</html>"""
+
+
 def hex_to_rgb(hex_color: str) -> str:
     h = hex_color.lstrip("#")
     return ",".join(str(int(h[i:i + 2], 16)) for i in (0, 2, 4))
@@ -1427,6 +1836,13 @@ def build() -> None:
 
     (DIST / "404.html").write_text(build_404(), encoding="utf-8")
 
+    mcp_tr_dir = DIST / "mcp-kurulum"
+    mcp_tr_dir.mkdir(parents=True, exist_ok=True)
+    (mcp_tr_dir / "index.html").write_text(build_mcp_setup("tr"), encoding="utf-8")
+    mcp_en_dir = DIST / "en" / "mcp-setup"
+    mcp_en_dir.mkdir(parents=True, exist_ok=True)
+    (mcp_en_dir / "index.html").write_text(build_mcp_setup("en"), encoding="utf-8")
+
     # Open Graph card SVG
     og_svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
   <rect width="1200" height="630" fill="#f4efe6"/>
@@ -1471,7 +1887,9 @@ def build() -> None:
         "## Entry Points",
         f"- [Turkish Archive (Kullan / Kullanma)]({SITE_URL}/)",
         f"- [English Archive (Ship / Skip)]({SITE_URL}/en/)",
-        f"- [XML Sitemap ({len(ordered) * 2 + 2} URLs)]({SITE_URL}/sitemap.xml)",
+        f"- [MCP server]({SITE_URL}/mcp): remote Streamable HTTP MCP endpoint for agents (search_repos, get_repo_review, list_themes, top_picks; no auth, read-only)",
+        f"- [MCP setup guide (TR)]({SITE_URL}/mcp-kurulum/) · [EN]({SITE_URL}/en/mcp-setup/)",
+        f"- [XML Sitemap ({len(ordered) * 2 + 4} URLs)]({SITE_URL}/sitemap.xml)",
         "",
         "## Top 25 Reviewed Repositories (English)",
     ]
@@ -1504,6 +1922,7 @@ def build() -> None:
             )
 
     add_pair("/", "/en/", "1.0")
+    add_pair("/mcp-kurulum/", "/en/mcp-setup/", "0.9")
     for r in ordered:
         add_pair(f"/repos/{r['slug']}/", f"/en/repos/{r['slug']}/", "0.8")
 

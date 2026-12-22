@@ -137,10 +137,13 @@
           localStorage.setItem('go-lang', next);
         } catch (e) { /* ignore */ }
 
-        const slug = document.body?.dataset?.slug;
+        const bodyData = document.body?.dataset || {};
+        const slug = bodyData.slug;
         const hash = window.location.hash || '';
         if (PAGE === 'detail' && slug) {
           window.location.href = (next === 'en' ? `/en/repos/${slug}/` : `/repos/${slug}/`) + hash;
+        } else if (bodyData.altTr || bodyData.altEn) {
+          window.location.href = (next === 'en' ? bodyData.altEn || '/en/' : bodyData.altTr || '/') + hash;
         } else {
           window.location.href = (next === 'en' ? '/en/' : '/') + hash;
         }
@@ -1254,6 +1257,51 @@
   }
 
   /* ------------------------------------------------------------------ */
+  /* Copy buttons (MCP endpoint, agent prompts, snippets, test prompts)  */
+  /* ------------------------------------------------------------------ */
+  function initCopyButtons() {
+    const writeClipboard = async (text) => {
+      try {
+        if (navigator.clipboard?.writeText) {
+          await navigator.clipboard.writeText(text);
+          return true;
+        }
+      } catch (e) { /* fall through to execCommand */ }
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        const ok = document.execCommand('copy');
+        ta.remove();
+        return ok;
+      } catch (e) {
+        return false;
+      }
+    };
+
+    $$('[data-copy-target]').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const sel = btn.dataset.copyTarget;
+        const target = sel ? $(sel) : null;
+        if (!target) return;
+        const ok = await writeClipboard(target.textContent.trim());
+        const label = btn.querySelector('[data-copy-label]') || btn;
+        const orig = label.dataset.origLabel || label.textContent;
+        label.dataset.origLabel = orig;
+        label.textContent = ok ? S().copied : S().copyErr;
+        clearTimeout(btn._copyTimer);
+        btn._copyTimer = setTimeout(() => {
+          label.textContent = orig;
+        }, 1800);
+      });
+    });
+  }
+
+  /* ------------------------------------------------------------------ */
   /* Detail Page: TOC Spy & Copy Link                                    */
   /* ------------------------------------------------------------------ */
   function initDetail() {
@@ -1352,6 +1400,7 @@
   initFeatureArts();
   initCatalog();
   initPalette();
+  initCopyButtons();
   initDetail();
   initCursor();
 })();
