@@ -1,11 +1,11 @@
 # Star Signal kataloğu
 
-> Üretildi: 2026-12-22 22:22 · Kaynak: `repos/*.md` (251 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-22 23:09 · Kaynak: `repos/*.md` (252 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
 |---|---|
-| Ses ve konuşma | 5 |
+| Ses ve konuşma | 6 |
 | Video ve animasyon | 26 |
 | Tasarım ve arayüz | 25 |
 | Finans ve trading | 10 |
@@ -19,12 +19,13 @@
 | Doküman ve ofis | 4 |
 | DSH eklentileri | 37 |
 
-## Ses ve konuşma (5)
+## Ses ve konuşma (6)
 _TTS, STT, dikte, ses analizi ve üretimi_
 
 - **betterwispr** — BetterWispr, Mac'te herhangi bir uygulamada kısayola basılı tutup konuşmanızı ve bıraktığınızda yazıya çevrilmiş metnin imlecinizin olduğu yere… · [repo](https://github.com/opennookorg/betterwispr) · Swift · Apache-2.0 · ⭐ 574
 - **crisperwhisper-turkce-kelime-zamani** — Konuşmayı olduğu gibi yazan (verbatim) bir konuşma-metin hattı: dolgu sesleri, yanlış başlangıçlar ve tekrarlar korunuyor. CrisperWhisper 2.0 Turbo… · [repo](https://github.com/alexturkey/crisperwhisper-turkce-kelime-zamani) · Python · Apache-2.0 (kod) / model ağırlıkları ticari kullanıma kapalı · ⭐ 134
 - **earshot** — AI ajanları görüntüyü ve kodu üretebiliyor ama ürettikleri sesi "duyamıyor". earshot, bir ses dosyasını sözcüklerle tarif ediyor (describe), bir… · [repo](https://github.com/Leonxlnx/earshot) · Python · MIT (modeller: CLAP Apache-2.0, AST BSD-3-Clause) · ⭐ 7.624
+- **TTS** — Coqui TTS (🐸TTS), metni doğal konuşmaya çeviren derin öğrenme modellerini tek pakette toplayan bir Python kütüphanesi ve eğitim araç seti. Hazır… · [repo](https://github.com/coqui-ai/TTS) · Python · MPL-2.0 (kod; XTTS-v2 ağırlıkları CPML 1.0.0 — yalnızca ticari olmayan kullanım) · ⭐ 46.354
 - **VoiceStudio** — Sesi buluta göndermeden, kendi bilgisayarında konuşma üreten bir masaüstü uygulaması. Kısa bir kayıttan ses klonluyor ("3 saniye yeter" iddiası)… · [repo](https://github.com/debpalash/VoiceStudio) · Python (Electron/TypeScript masaüstü arayüzü) · AGPL-3.0 · ⭐ 133.540
 - **voxcpm2-turkce-ses-tasarimi** — VoxCPM2 (2B parametreli TTS modeli) üzerine kurulu, Türkçe odaklı bir ses tasarım aracı. İngilizce bir tarifle ("kalın sesli, sıcak tonlu bir… · [repo](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi) · Python (+ Swift) · Apache-2.0 · ⭐ 523
 

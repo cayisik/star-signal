@@ -1253,5 +1253,10 @@
     "subtitle": "tool that browses a site and turns hidden requests into a typed API client",
     "verdict_use": "If you are prototyping or collecting data from a site with no or insufficient official API, if Claude Code/Codex/OpenCode are already your daily tools, if you want to regenerate the same traffic repeatedly from an HAR capture, or if you will work on a sensitive site in isolated local mode.",
     "verdict_skip": "If an official API/SDK already does the job; if the site terms ban automated extraction or you are handling personal data; if you expect an unattended pipeline on strong-bot-detection, captcha/2FA sites; on Intel Macs/32-bit Windows, without anyone present to approve the Chrome prompt, or without a model budget; or if you plan to put generated code into production unreviewed."
+  },
+  "TTS": {
+    "subtitle": "deep-learning text-to-speech toolkit with XTTS voice cloning and a large zoo of pretrained models",
+    "verdict_use": "If you can set up a Python 3.9-3.11 environment and want to try a ready model/research right away, do personal or academic XTTS cloning, or keep an existing Coqui pipeline running exactly as is.",
+    "verdict_skip": "If you plan to make it the voice engine of a new commercial product, use XTTS-v2 output in paid work, expect long-term maintenance/security updates, or want a plug-and-play install on new Python/macOS—evaluate the maintained fork and permissively licensed alternatives first."
   }
 }
