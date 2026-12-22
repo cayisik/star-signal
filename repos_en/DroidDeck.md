@@ -28,9 +28,8 @@ DroidDeck runs as its own launcher on Android and uses a bundled Linux runtime +
 - APK is distributed only via GitHub Releases, not the Play Store; installation and updates are on the user
 
 ## Repo health
-- **Live (2026-12-21):** Stars: **25,412** · Forks: **1,303** · Open issues: **688** (plus 347 open PRs; API total 1,035) · Last commit: 2026-12-21 · Latest release: **0.8.0085** (2026-12-11)
-- Created 2026-09-24, reaching 25.4K stars in ~3 months; near-daily commits in recent weeks.
-- Assessment: **active** — heavy development and regular releases, though high issue/PR volume and experimental hardware support make it a fast-moving project rather than a "mature, stable tool."
+- **Live (2026-12-22):** Stars: **25,493** · Forks: **1,303** · Open issues/PRs: **847** · Last commit: **2026-12-22** · Latest release: **0.8.0085** (2026-12-11) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — Last commit 2026-12-22 (today), latest release 0.8.0085 (2026-12-11); heavy development continues, open issues/PRs have risen to 847.
 
 ## Best practices
 - **Pilot setup (on a spare device):** Install the APK from Releases → disable the required restriction in Developer Options → install the Linux runtime → sign into Steam and test with one or two older/lightweight games first. Don't make your main phone the primary launcher on day one.

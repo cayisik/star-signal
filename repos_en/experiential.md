@@ -30,8 +30,8 @@ Experiential is an open-source gateway and router that serves hosted, BYOK (brin
 - Sparse independent community reviews; most sources are launch and marketing materials, with no independent benchmarks
 
 ## Repo health
-- **Live (2026-12-21):** Stars: **25,104** · Forks: **394** · Open issues/PRs: **239** · Last commit: 2026-12-21 · Latest release: **exp-code-v0.1.17** (2026-12-16; newest tag `exp-code-desktop-v0.2.1`, 2026-12-21) · License: Apache-2.0 · Not archived
-- Assessment: **active** — multiple commits per day, weekly releases, live CI, and active issue traffic; still a young, fast-moving project.
+- **Live (2026-12-22):** Stars: **25,322** · Forks: **399** · Open issues/PRs: **241** · Last commit: **2026-12-21** · Latest release: **exp-code-v0.1.17** (2026-12-16) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — last commit yesterday (2026-12-21), last push 2026-12-22, latest release exp-code-v0.1.17 on 2026-12-16; daily commits and weekly release pace continue.
 
 ## Best practices
 - **Pilot setup:** `pip install experiential` → configure a single provider key and a small budget in the `exp` wizard → verify `curl /v1/chat/completions` with `export EXP_GATEWAY_KEY=...` → then point one agent at the gateway. Don't migrate all agents at once.

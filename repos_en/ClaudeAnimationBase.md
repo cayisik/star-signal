@@ -31,9 +31,8 @@ Built on p5.js and p5.brush, this starter kit bundles 31 preset emotion poses fo
 - "Clawd" is an Anthropic mascot; even though the code is MIT-licensed, visual/trademark usage should be verified separately for commercial work.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **3,428** · Forks: **334** · Open issues/PRs: **8** · Last push: 2026-09-24 · Latest release: none
-- Last commit: Sep 24, 2026 · Stars: ~1,456 · Forks: 137 · Open issues/PRs: 7 · Latest release: none
-- Assessment: **active but fragile** — 15 commits landed on launch day, after which code activity stopped; community interest is high (2 issues + 5 PRs), but there is no merge activity.
+- **Live (2026-12-22):** Stars: **3,747** · Forks: **386** · Open issues/PRs: **8** · Last commit: **2026-09-24** · Latest release: **none** · Last push: 2026-09-24 · Archived: no
+- Assessment: **maintained** — last commit 2026-09-24 (89 days ago), no releases; code has stopped since launch, 8 open issues/PRs accumulated.
 
 ## Best practices
 - **Scenario:** 15-second single-idea clip → **How to use:** have the agent write `STORYBOARD.md` first (logline, world, motif, shot list, and "reads" for each shot); approve the storyboard before letting it write code.

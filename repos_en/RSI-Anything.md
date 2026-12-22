@@ -30,9 +30,8 @@ A framework that lets code generate a candidate solution, a "world model" (JEPA-
 - Star count (735) reflects the popularity of the arXiv paper rather than code adoption; no proof of maturity for production use
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **1,226** · Forks: **129** · Open issues/PRs: **4** · Last push: 2026-10-13 · Latest release: **assets-v1** (2026-10-10)
-- Last commit: Oct 13, 2026 (2 days ago) · Stars: 735 · Open issues: 4 · Latest release: `assets-v1` (Oct 10, 2026, "Code repair reproduction assets v1")
-- Assessment: **active** — weekly commit pace, fast PR/issue responses; however, the project is only 1 week old, so it is too early to tell whether this is sustained momentum or an initial burst
+- **Live (2026-12-22):** Stars: **1,267** · Forks: **133** · Open issues/PRs: **5** · Last commit: **2026-10-13** · Latest release: **assets-v1** (2026-10-10) · Last push: 2026-10-13 · Archived: no
+- Assessment: **maintained** — Last commit and last push 2026-10-13 (70 days ago), latest release assets-v1 (2026-10-10); no new commits for 2 months with 1,267 stars and 5 open issues/PRs.
 
 ## Best practices
 - **Scenario:** Deeply understanding the paper → **How to use:** Read GitHub + arXiv 2610.13912 first, then check `docs/benchmarks.md` for metric definitions and `docs/reproduction.en.md` for A800 hardware caveats; keep in mind upfront that `recorded` mode is sensitive to GPU architecture.

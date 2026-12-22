@@ -28,9 +28,8 @@ Builds a messaging bridge to DSH: connect Feishu, WeChat, DingTalk, WeCom (bot a
 - **Large footprint.** The repo is ~240 MB; `lib/index.js` alone is a 10 MB bundled file (including Baileys, Lark SDK, and protobufjs). Group history is **on** by default and kept on disk for 14 days; images are saved into the workspace; bidirectional sync mirrors Web messages into DMs.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **3,964** · Forks: **429** · Open issues/PRs: **179** · Last push: 2026-12-02 · Latest release: **v5.11.0** (2026-12-02)
-- Last commit: **November 3, 2026** · Stars: **3,250** · Open issues: **80** · Latest release: **v5.10.0**
-- Assessment: **active** — 116 releases and dual-platform CI, though the pace is very fast and access defaults are questionable.
+- **Live (2026-12-22):** Stars: **4,172** · Forks: **458** · Open issues/PRs: **166** · Last commit: **2026-12-14** · Latest release: **v5.14.1** (2026-12-14) · Last push: 2026-12-14 · Archived: no
+- Assessment: **active** — last commit and v5.14.1 release came out on 14 December 2026 (8 days ago); high release pace continues, 166 open issues/PRs accumulated.
 
 ## Best practices
 - **Scenario:** Initial setup → **How to use:** `dsh plugin --profile web add -w @xmanrui/dsh-im` (`--profile desktop` on Desktop); restart `dsh web` and refresh the browser, then open `Settings → IM机器人`.

@@ -31,12 +31,8 @@ Your notes remain Markdown files inside your Obsidian vault; in every session, t
 - **Large maintenance surface:** 53 modules, including the 8.2k-line `beyin_v3_yakala.py` alone; the full test suite takes 13 minutes and the CI macOS/Ubuntu timeout is 15 minutes — tight headroom that could break on a slower runner. Debugging requires reading Turkish documentation.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **938** · Forks: **106** · Open issues/PRs: **88** · Last push: 2026-12-03 · Latest release: **v3.20.0** (2026-12-01)
-- Last commit: **November 7, 2026** · Stars: **368** · Forks: 68 · Open issues: **30** (+31 open PRs) · Latest release: **v3.12.0 (October 20, 2026)**
-- Created on June 29, 2026 → 1,506 commits in ~4.5 months (~11/day). Weekly commits: 88 → 158 → 115 → 295 → 268 → 258 → 161 → 123 (last 8 weeks).
-- 164 closed issues, 394 closed/merged PRs. Tests: `evaluate_v3.py` 10/10 + 6/6; full `unittest` suite 2,908 tests / 13 min / 0 failures (this machine, Python 3.13). Median time to first response on closed issues is ~52 hours (13-sample check); some responses come from the community rather than the maintainer.
-- `CONTRIBUTING.md` is detailed (risk-tier reviews, RED→GREEN test expectations, RFC thresholds). Conversely, `SECURITY.md` and `CODE_OF_CONDUCT.md` are missing.
-- **Assessment: active and disciplined, but solo-led and fast-changing.** Code and test maturity far exceed the star count; governance documents and release stabilization are still missing for enterprise adoption.
+- **Live (2026-12-22):** Stars: **1,505** · Forks: **150** · Open issues/PRs: **140** · Last commit: **2026-12-19** · Latest release: **v3.29.0** (2026-12-19) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — last commit 3 days ago (2026-12-19) and latest release v3.29.0 came out the same day; last push today, stars rose from 938 to 1,505 in 15 days.
 
 ## Best practices
 - **Scenario:** You have an existing Obsidian vault and use Claude Code → **How to use:** Preview the 76 files to be written with `install_v3.py --vault <vault> --plan` first; after installation, run `git status` to verify only `CLAUDE.md`, `AGENTS.md`, and paths under `.agents/` and `.claude/` changed.

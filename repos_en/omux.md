@@ -39,11 +39,8 @@ omux is a native macOS app written with SwiftUI + SwiftTerm that gathers multipl
 - Worktrees separate files, not ports; two sessions' servers can collide on the same port
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **194** · Forks: **42** · Open issues/PRs: **5** · Last push: 2026-11-29 · Latest release: **v0.12.7** (2026-11-29)
-
-- Last commit: **November 29, 2026** (today) · Stars: **191** · Forks: 41 · Open issues: 1 (#87) · Open PRs: 1 (#90) · Latest release: **v0.12.7** (November 29, 2026)
-- Volume: 334 commits, 25 releases, 47 test files, 18 contributors, 68 commits and 18 PRs merged in the last 8 days
-- Assessment: **Very active, pre-production maturity.** Weekly releases, issues mostly resolved via PRs rather than left open, growing share of external contributions. Speed also brings breakage risk: every release has behavioral changes. This assessment is based on the code, CHANGELOG, CI/test files, and the 0.12.7 package downloaded and signature-verified today; no long-term usage test was performed.
+- **Live (2026-12-22):** Stars: **199** · Forks: **43** · Open issues/PRs: **4** · Last commit: **2026-12-21** · Latest release: **v0.13.2** (2026-12-21) · Last push: 2026-12-21 · Archived: no
+- Assessment: **active** — Last commit and latest release yesterday (2026-12-21, v0.13.2), last push the same day; weekly or even near-daily release pace continues.
 
 ## Best practices
 

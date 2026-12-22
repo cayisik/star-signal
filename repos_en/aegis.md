@@ -30,9 +30,8 @@ Aegis is not a runtime firewall or code scanner; it is a "method pack" that disc
 - **Single-developer heavy:** 294 commits belong to the lead developer and 21 to the second contributor; low bus factor. On the Claude Code side, the SessionStart hook runs bash (the Windows launcher was hardened in v2.15.0).
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **1,461** · Forks: **84** · Open issues/PRs: **2** · Last push: 2026-12-02 · Latest release: **v2.16.1** (2026-12-02)
-- Last commit: **November 4, 2026** · Stars: **1,417** · Open issues: **1** · Latest release: **v2.15.0** (November 4, 2026, 100+ releases)
-- Assessment: **active** — release and last commit on the same day; 80 forks, 5 contributors, a single open issue, and CI workflows. However, fresh release-level host testing on DSH is still missing.
+- **Live (2026-12-22):** Stars: **1,470** · Forks: **85** · Open issues/PRs: **2** · Last commit: **2026-12-17** · Latest release: **v2.17.0** (2026-12-07) · Last push: 2026-12-21 · Archived: no
+- Assessment: **active** — last commit 2026-12-17 (5 days ago), v2.17.0 released on 2026-12-07; maintenance continues with 1,470 stars and only 2 open issues.
 
 ## Best practices
 - **Scenario:** Installing on DSH → **How to use:** Pin the version with `dsh plugin --profile web add "git+https://github.com/GanyuanRan/Aegis.git#v2.15.0"`; then run `python scripts/aegis-doctor.py --write-config --json` at the package root and do not consider setup complete until you see `"ok": true`, `"workspaceSupport": "available"`, and `"configStatus": "configured"`. Do not run doctor inside the target project directory.

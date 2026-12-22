@@ -28,9 +28,8 @@ Humanizer instructs a coding or writing agent to spot common AI writing patterns
 - Applying it to human-written text can flatten the author's voice; it's safer to provide a style sample first and compare results
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **76,450** · Forks: **6,020** · Open issues/PRs: **15** · Last push: 2026-11-19 · Latest release: **v4.0.0** (2026-11-10)
-- Last commit: **October 16, 2026** · Stars: **61,438** · Open issues: **12** · Latest release: **v3.1.0 (September 28, 2026)**
-- Assessment: **Active and widely used.** Commits have landed since the last release, and the pattern list is updated via community feedback. Star count is not a measure of quality or effectiveness.
+- **Live (2026-12-22):** Stars: **83,341** · Forks: **6,652** · Open issues/PRs: **9** · Last commit: **2026-12-19** · Latest release: **v5.0.2** (2026-12-19) · Last push: 2026-12-19 · Archived: no
+- Assessment: **active** — last commit and latest release v5.0.2 came out the same day, 19 December 2026 (3 days ago); growth continues with 83k stars.
 
 ## Best practices
 - **Turkish X post:** Provide a short sample of your own writing first; after editing, check that idioms, tone, and sentence rhythm are preserved.

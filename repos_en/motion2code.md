@@ -27,9 +27,8 @@ Motion2Code is a skill and toolset that teaches coding agents to rebuild short m
 - Very new repo; six demos do not constitute a long-term quality benchmark
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **372** · Forks: **35** · Open issues/PRs: **2** · Last push: 2026-10-20 · Latest release: none
-- Last commit: **October 20, 2026** · Stars: **281** · Open issues: **2** · Latest release: **No GitHub Release**
-- Assessment: **Early stage, limited visible update cadence.** The repo was created on October 20, 2026, and the last commit was made the same day; star count alone is not an indicator of maturity.
+- **Live (2026-12-22):** Stars: **384** · Forks: **35** · Open issues/PRs: **2** · Last commit: **2026-10-20** · Latest release: **none** · Last push: 2026-10-20 · Archived: no
+- Assessment: **maintained** — Last commit and last push stuck on 2026-10-20 (63 days ago); no update has been seen since the day the repo opened and no release ever came out.
 
 ## Best practices
 - **Short motion clip:** Inspect the frames in `study_video.py` output and the source prompt (if available) first; do not guess the animation from memory.

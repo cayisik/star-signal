@@ -32,8 +32,8 @@ AIHOT is the engine behind the aihot.news AI news site operated by Chinese creat
 - Real self-hosting overhead: starts at 2 cores / 4 GB, PostgreSQL backups, Docker/Compose, single admin account, not multi-tenant; not a zero-maintenance reader app
 
 ## Repo health
-- **Live (2026-12-21):** Stars: **12,394** · Forks: **2,830** · Open issues: **0** · Open PRs: **0** (557 total PRs opened) · Last commit: **2026-12-21** · Latest release: **none (no tags/releases)** · Last push: **2026-12-21** · Created: 2026-09-28 · Homepage: aihot.news
-- Assessment: **active** — over 100 commits between Dec 12 and Dec 21 (frequent intraday pushes); all 9 issues closed; however, no version tags are published and upstream sync is not guaranteed.
+- **Live (2026-12-22):** Stars: **12,422** · Forks: **2,835** · Open issues/PRs: **0** · Last commit: **2026-12-21** · Latest release: **none** · Last push: 2026-12-21 · Archived: no
+- Assessment: **active** — last commit and push 2026-12-21 (yesterday); no open issues/PRs, but no release tag/release is published.
 
 ## Best practices
 - **Zero-cost trial:** `git clone … && node scripts/init-env.ts --llm-key <key> && docker compose up -d --build` → `localhost:3000`. Content arrives in the first 1–2 minutes, first 100+ items processed in ~30 minutes. Pick DeepSeek/Qwen/Zhipu (OpenAI-compatible) as the model; turn off reasoning mode or allocate `LLM_REASONING_TOKENS`.

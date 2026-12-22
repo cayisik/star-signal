@@ -29,9 +29,8 @@ It collects prompts used to generate short videos (motion graphics, explainers, 
 - Tied to Opus 5.5; prompt behavior may shift on newer models once the model is retired.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **17,052** · Forks: **1,848** · Open issues/PRs: **13** · Last push: 2026-10-13 · Latest release: none
-- Last commit: October 13, 2026 · Stars: 8,143 · Open issues: 3 · Latest release: none (no releases published)
-- Assessment: **active** — growing quickly, but run by a single person with no versioning or community governance.
+- **Live (2026-12-22):** Stars: **18,073** · Forks: **1,961** · Open issues/PRs: **14** · Last commit: **2026-12-19** · Latest release: **none** · Last push: 2026-12-19 · Archived: no
+- Assessment: **active** — it had been quiet since 13 October 2026 and moved again after a two-month break with a commit dated 2026-12-19; stars rose from 17,052 to 18,073, still no release.
 
 ## Best practices
 - **Scenario:** 30-second motion graphic prototype → **How to use:** Copy the prompt, append "single HTML file, 1920×1080, 30 fps, deterministic; record with MediaRecorder", and run it in the browser.

@@ -30,8 +30,8 @@ Mister Download Manager (MDM) is a free download manager written from scratch in
 - Translations for the 87 languages are mostly machine-translated; GPL-3.0 imposes copyleft obligations on derivative works
 
 ## Repo health
-- **Live (2026-12-21):** Stars: **26,233** · Forks: **2,148** · Open issues: **109** · Last commit: 2026-12-20 · Latest release: **v0.6.1** (2026-12-20) · Archived: no
-- Assessment: active — 26k+ stars within ~7 weeks of launch, nearly daily commits and releases; rapid growth phase with a high issue load.
+- **Live (2026-12-22):** Stars: **26,403** · Forks: **2,174** · Open issues/PRs: **83** · Last commit: **2026-12-22** · Latest release: **v0.6.1** (2026-12-20) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — Last commit 2026-12-22 (today) and latest release v0.6.1 (2026-12-20); rapid growth continues with 26.4k stars and 83 open issues/PRs.
 
 ## Best practices
 - **Migrating from IDM:** First install via `winget install AhmedNefzaoui.MisterDownloadManager` (or `-setup.exe` from the releases page); add the browser extension from the store; configure download categories and queues to match your old layout. Leave the connection count at 8 for large files — independent tests showed 16 connections to be slower.

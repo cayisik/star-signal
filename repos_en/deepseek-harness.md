@@ -29,8 +29,8 @@ deepseek-harness (`dsh`) is an agent harness released by DeepSeek AI on August 1
 - Known preview bugs: reading both `CLAUDE.md` and `AGENTS.md` injects identical files into context twice; third-party compatibility list is thin (41 compatible / 219 need attention)
 
 ## Repo health
-- Last commit: **December 17, 2026** · Stars: **298,155** · Open issues: **0** (Issues disabled, Discussions used instead—backlog can't be gauged here) · Latest release: **none** (no GitHub Releases published; alpha tags exist, `releases/latest` is 404) · Created: August 13, 2026 · Not archived
-- Assessment: **active** — ~298K stars and daily commits in 4 months; however, "active" is not the same as "production-ready," and the preview label still holds.
+- **Live (2026-12-22):** Stars: **298,483** · Forks: **37,620** · Open issues/PRs: **0** · Last commit: **2026-12-17** · Latest release: **none** · Last push: 2026-12-17 · Archived: no
+- Assessment: **active** — Last commit 2026-12-17 (5 days ago); stars have reached 298,483, Issues are closed and there is still no GitHub release.
 
 ## Best practices
 - **Pilot setup (isolated machine/VM):** Run in a disposable VM or container with no production credentials, SSH keys, or browser profiles → measure token burn on a small task before experimenting further.

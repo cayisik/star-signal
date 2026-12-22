@@ -31,10 +31,8 @@ You pass Vega a text (state) and a question whose answer type is fixed in advanc
 - Weights come from a separate Hugging Face repository; the code is Apache-2.0, but checkpoint license terms must be checked separately
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **324** · Forks: **41** · Open issues/PRs: **10** · Last push: 2026-12-02 · Latest release: **v0.20.8** (2026-12-02)
-- Last commit: 2026-10-14 · Stars: 211 · Open issues: 0 (1 open PR) · Latest release: v0.9.0 (2026-10-14)
-- 26 forks · 6 contributors · 60 commits · repo ~2.7 MB (weights not in repo) · 15 releases on PyPI
-- Assessment: **active** — daily commits and releases; however, accompanied by "new repo + single-maintainer-heavy" risk
+- **Live (2026-12-22):** Stars: **329** · Forks: **43** · Open issues/PRs: **12** · Last commit: **2026-12-02** · Latest release: **v0.20.8** (2026-12-02) · Last push: 2026-12-18 · Archived: no
+- Assessment: **active** — Although the last commit on the default branch was 20 days ago (2026-12-02), the last push was 4 days ago (2026-12-18); latest release v0.20.8 (2026-12-02), stars 324 → 329.
 
 ## Best practices
 - **Scenario:** Support ticket triage → **How to use:** Define a `team`-type choice question, keep `criteria` descriptions short and distinct; route records returning `abstain` to a human, calibrate thresholds on your own data

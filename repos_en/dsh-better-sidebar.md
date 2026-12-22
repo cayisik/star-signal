@@ -29,9 +29,8 @@ Extends DSH's right sidebar with a file tree, an editable code editor, a git pan
 - **Intentional omissions:** no git push/pull/fetch, the tree watches only expanded directories, Markdown preview renders the saved file on disk, the bottom panel is hidden below 768px, and table/PDF/Office previews depend on the host version.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **5,412** · Forks: **545** · Open issues/PRs: **246** · Last push: 2026-11-29 · Latest release: **v0.33.0** (2026-11-24)
-- Last commit: **November 5, 2026** · Stars: **4,909** · Open issues: **155** · Latest release: **v0.30.1**
-- Assessment: **active** — opened on August 7, the repo shipped 42 releases in three months, though the issue/PR backlog is growing and version compatibility complaints are piling up.
+- **Live (2026-12-22):** Stars: **5,549** · Forks: **578** · Open issues/PRs: **155** · Last commit: **2026-12-20** · Latest release: **v0.35.1** (2026-12-13) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — Last commit 20 December, last push 22 December 2026 (today); latest release v0.35.1 (13 December) moved past v0.33.0 from 3 December, stars rose from 5,412 to 5,549 and open issues/PRs dropped from 246 to 155.
 
 ## Best practices
 - **Scenario:** You are on DSH 0.2.1-rc.5 (npm `latest`) → **How to use:** Do not pass `@latest`; pin with `dsh plugin --profile web add dsh-better-sidebar@0.28.2`. When upgrading to 0.2.2-rc.1, upgrade to `@0.30.1` and hard-refresh the browser with Cmd/Ctrl+Shift+R.

@@ -31,10 +31,8 @@ A Finder Sync extension + small helper app installed into macOS Finder. When you
 - Minor side effect: drives where the extension runs get a Finder Menu icon in the Finder sidebar (issue #14; can be disabled in settings)
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **583** · Forks: **42** · Open issues/PRs: **13** · Last push: 2026-10-16 · Latest release: **v1.5.6** (2026-10-16)
-- Last commit: Oct 14, 2026 (yesterday) · Stars: ~434 · Forks: ~27 · Open issues: 2 · Open PRs: 4
-- Latest release: v1.5.5 (Oct 14, 2026) · 71 commits · Created Oct 9, 2026 (≈6 days old)
-- Assessment: **very active but very young** (reached 1.5.x in the first week, translation PRs flowing in; single-developer risk)
+- **Live (2026-12-22):** Stars: **599** · Forks: **45** · Open issues/PRs: **19** · Last commit: **2026-10-16** · Latest release: **v1.5.6** (2026-10-16) · Last push: 2026-10-16 · Archived: no
+- Assessment: **maintained** — last commit, last push and latest release v1.5.6 on 2026-10-16 (67 days ago); in the 31–90 day range, no new development for two months.
 
 ## Best practices
 - **Scenario:** Developer setup → **How to use:** `brew install nikgrbn/tap/finder-menu && finder-menu enable`; set your preferred terminal (`finder-menu terminal Ghostty`); save frequently used file types via "Save as template" in the New File dialog (`.env`, `notes.md`)

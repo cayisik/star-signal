@@ -29,8 +29,8 @@ OpenAI's Codex Security command-line tool and TypeScript SDK: scans a codebase t
 - "Free" applies only to the software: actual scans consume ChatGPT plan quota or API credits
 
 ## Repo health
-- **Live (2026-12-21):** Stars: **14,829** · Forks: **1,216** · Open issues/PRs: **191** · Last commit: 2026-12-21 (today) · Latest release: **v0.15.0** (2026-12-21, `npm-v0.15.0` / `action-v0.15.0`) · Created: 2026-07-13 · Last push: 2026-12-21 · Not archived
-- Assessment: **active** — 5-month-old repo; daily commits, weekly releases, large team; moving fast in an early maturity stage.
+- **Live (2026-12-22):** Stars: **14,840** · Forks: **1,221** · Open issues/PRs: **97** · Last commit: **2026-12-22** · Latest release: **action-v0.15.1** (2026-12-21) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — Last commit 2026-12-22 (today), latest release action-v0.15.1 (2026-12-21, 1 day ago); daily commits and near-daily release pace continue.
 
 ## Best practices
 - **Pilot: metered first scan on a non-sensitive repo:** Start with `cs scan . --path src --max-cost 3`; measure output quality and actual cost. `--mode deep` and `--include-dependencies` mean extra turns—enable only after seeing baseline costs.

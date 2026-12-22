@@ -27,9 +27,8 @@ cmux is a native macOS terminal app powered by Ghostty's terminal rendering engi
 - Adds more UI and configuration compared to tmux/WezTerm/Ghostty for users who just want a plain terminal
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **29,072** · Forks: **2,722** · Open issues/PRs: **13,511** · Last push: 2026-12-03 · Latest release: **v0.65.2.2** (2026-10-27)
-- Last commit: **October 27, 2026** · Stars: **28,551** · Open issues: **3,741** · Latest release: **v0.65.2.2 (October 27, 2026)**
-- Assessment: **Very active, evolving rapidly.** Same-day commits and releases. The large issue queue and frequent changes mean you should check release notes and verify your workflow before updating.
+- **Live (2026-12-22):** Stars: **29,272** · Forks: **2,776** · Open issues/PRs: **16,154** · Last commit: **2026-12-21** · Latest release: **v0.65.2.2** (2026-10-27) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — Last commit 2026-12-21 (1 day ago) and last push 2026-12-22; however the latest release stayed at 2026-10-27 and 16,154 open issues/PRs accumulated.
 
 ## Best practices
 - **Parallel agents:** Open a separate workspace per task; keep work separated using tab names and git branch info.

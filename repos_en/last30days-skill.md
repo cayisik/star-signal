@@ -31,10 +31,8 @@ A skill installed into an AI agent (50+ environments such as Claude Code, Codex,
 - **Agent host required:** does not run standalone; partial Windows support; weak data on niche topics not discussed on social media.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **79,853** · Forks: **7,328** · Open issues/PRs: **35** · Last push: 2026-12-03 · Latest release: **v4.9.0** (2026-12-02)
-- Last commit: **November 1, 2026** (`6894d44`) · Stars: **66,276** · Forks: 5,787 · Open issues: **21** · Contributors: **100**
-- Latest release: **v3.31.0 (October 27, 2026)** · **56 total releases** · ~297 test files · README in 7 languages · 53 MB repo (mostly media)
-- Assessment: **very active** — strong community contributions, test/CI, and release discipline; security advisories are logged and responded to, though #663 and #1082 remain open
+- **Live (2026-12-22):** Stars: **86,576** · Forks: **7,705** · Open issues/PRs: **20** · Last commit: **2026-12-21** · Latest release: **v5.1.2** (2026-12-21) · Last push: 2026-12-21 · Archived: no
+- Assessment: **active** — Last commit 2026-12-21 and latest release v5.1.2 (2026-12-21) keep daily pace going; 86.5k stars and only 20 open issues/PRs.
 
 ## Best practices
 - **Scenario:** Pre-sales/pre-meeting company research → **How to use:** Run `/last30days "<company>" --hiring-signals` to extract focus shifts from hiring pages; treat the output as a "priority lead" rather than an established claim.

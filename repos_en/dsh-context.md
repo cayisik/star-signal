@@ -29,9 +29,8 @@ A plugin that shows what fills the model's context window in DeepSeek Harness (D
 - **Single-author heavy:** Nearly all of the 1,289 commits belong to one developer, creating a high bus-factor dependency.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **5,626** · Forks: **262** · Open issues/PRs: **0** · Last push: 2026-12-02 · Latest release: **v0.90.1** (2026-12-02)
-- Last commit: **November 5, 2026** · Stars: **4,198** · Open issues: **0** · Latest release: **v0.82.0** (November 5, 2026, 100+ releases)
-- Assessment: **active** — release and commit on the same day; 179 forks, 11 contributors, zero open issues/PRs, with well-kept release notes and compatibility docs.
+- **Live (2026-12-22):** Stars: **5,706** · Forks: **283** · Open issues/PRs: **4** · Last commit: **2026-12-22** · Latest release: **v0.99.0** (2026-12-22) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — Last commit, latest release (v0.99.0) and last push on 22 December 2026 (today); since v0.90.1 on 2 December the release line has advanced to 0.99 and only 4 open issues/PRs.
 
 ## Best practices
 - **Scenario:** Why did context fill up? → **How to use:** Open the Context tab → Context Trend, select `Step` + `Delta`, locate vertical drops from their compaction markers, then sort the Tools category by size in Context Browser and disable unused `mcp:` schemas.

@@ -32,8 +32,8 @@ LearnHarness (Electron + Next.js) is an open-source desktop app that uses an AI 
 - **Stale knowledge risk in the graph:** If an incorrect proposition enters the graph, it returns in every session; periodic auditing/manual deletion is required
 
 ## Repo health
-- **Live (2026-12-21):** Stars: **18,699** · Forks: **2,173** · Open issues/PRs: **1,027** (443 issues + 584 PRs) · Last commit: **December 20, 2026** · Latest release: **v0.9.3** (December 21, 2026) · Created: October 16, 2026 · Last push: December 20, 2026 · Not archived
-- Assessment: **active** — 18.7k stars in 2 months, 2,173 forks; commits almost daily, a release every 5 days; issue/PR queue is growing rapidly.
+- **Live (2026-12-22):** Stars: **18,798** · Forks: **2,187** · Open issues/PRs: **1,044** · Last commit: **2026-12-20** · Latest release: **v0.9.3** (2026-12-21) · Last push: 2026-12-20 · Archived: no
+- Assessment: **active** — Last commit 2026-12-20 (2 days ago), latest release v0.9.3 (2026-12-21) and 18.8k stars; however the queue of 1,044 open issues/PRs is large.
 
 ## Best practices
 - **Pilot (with official installer):** Install the official DMG/Windows installer/Linux AppImage rather than building from source → pick one model provider → observe the gauge → plan → teach steps in a single session with a small goal ("what is a derivative").

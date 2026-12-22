@@ -31,9 +31,8 @@ Reshapes a coding agent's output with 10 rules in a single `SKILL.md` file: the 
 - **The time estimate rule (6) feels awkward on an agent:** the agent isn't the one estimating human duration; exception 6 partially mitigates this, but fabricated estimates like "15 minutes" can still appear on the first turn.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **63,830** · Forks: **3,764** · Open issues/PRs: **91** (29 issues + 62 PRs) · Last push: 2026-12-01 · Latest release: **v0.4.1** (2026-10-19)
-- Created May 13, 2026 · 59 contributors · 12 commits in the last 30 days · single tag (**v0.4.1**), single release
-- Assessment: **active, with a growing PR backlog** — normal for a "single-file idea" that hit 63k stars in 7 months; release cadence is slow and review throughput is low
+- **Live (2026-12-22):** Stars: **67,378** · Forks: **3,977** · Open issues/PRs: **50** · Last commit: **2026-12-10** · Latest release: **v0.5.0** (2026-12-06) · Last push: 2026-12-10 · Archived: no
+- Assessment: **active** — Last commit and last push 12 days ago (2026-12-10), latest release v0.5.0 came out on 2026-12-06; open issues/PRs dropped from 91 to 50, reached 67k stars in 7 months.
 
 ## Best practices
 - **Scenario:** Trying the mode without setup hassle → **How to use:** In Pi, run `pi install https://github.com/ayghri/i-have-adhd`, start a new session, run `/i-have-adhd`; if `● ADHD ON` isn't in the footer, the mode isn't active. Run `/i-have-adhd off` to revert. ~2 minutes total.

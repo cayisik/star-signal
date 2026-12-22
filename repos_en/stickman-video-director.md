@@ -30,8 +30,8 @@ A "skill" package installed into AI agents that can read files and run commands 
 - The README includes sponsor/partner links and a "collect stars to unlock features" roadmap, which may color community perception with commercial marketing
 
 ## Repo health
-- **Live (2026-12-21):** Stars: **12,947** · Forks: **2,141** · Open issues: **2** · Last commit: 2026-12-21 · Latest release: **v2026.12.21** (2026-12-21) · Created: 2026-08-03 · Archived: no
-- Assessment: **active** — 12.9K stars in ~4.5 months since launch; daily commits, almost daily releases, low open issue count.
+- **Live (2026-12-22):** Stars: **13,076** · Forks: **2,159** · Open issues/PRs: **3** · Last commit: **2026-12-21** · Latest release: **v2026.12.21** (2026-12-21) · Last push: 2026-12-21 · Archived: no
+- Assessment: **active** — Last commit and release 1 day ago (2026-12-21), only 3 open issues/PRs; reached 13,076 stars in 4.7 months since its opening on 2026-08-03.
 
 ## Best practices
 - **First trial (Path B, short video):** Have your agent install it and run the `doctor`-style environment check; request a 60-second 9:16 B1 video and be sure to approve the 20s preview before starting the full render.

@@ -28,9 +28,8 @@ editonny is an open-source, locally installed skill that runs a video editing wo
 - Third-party models, fonts, and media are not automatically covered by the first-party MIT license; check separate licenses before redistribution
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **851** · Forks: **105** · Open issues/PRs: **12** · Last push: 2026-10-21 · Latest release: none
-- Last commit: October 21, 2026 · Stars: 341 · Open issues: 6 · Latest release: None
-- Assessment: **Active, early-stage** — the repo was created on October 19, 2026, with the latest commit on October 21. No GitHub Releases published yet; stability and long-term maintenance history are limited. Data fetched from the GitHub API on October 23, 2026.
+- **Live (2026-12-22):** Stars: **868** · Forks: **109** · Open issues/PRs: **14** · Last commit: **2026-10-21** · Latest release: **none** · Last push: 2026-10-21 · Archived: no
+- Assessment: **maintained** — last commit 2026-10-21 (62 days ago), last push the same day; silence approaching the 90-day stagnation limit and no GitHub Release.
 
 ## Best practices
 - **Scenario:** First-time setup → **How to use:** Follow the agent install prompt or terminal setup in the README; don't run on real media until `doctor` and synthetic sample checks pass.

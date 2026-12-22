@@ -30,10 +30,8 @@ A terminal-based AI coding agent (harness): provides the TUI, session management
 - Solo-developer project (bus factor 1) + optional paid plans ($10–1000/mo); the performance advantage isn't felt across 1–3 sessions, where LLM response latency dominates
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **22,266** · Forks: **2,624** · Open issues/PRs: **1,120** · Last push: 2026-12-03 · Latest release: **v1.4.0** (2026-12-02)
-- Last commit: Oct 15, 2026 (today) · Stars: ~20.8k · Forks: ~2.4k · Open issues: 558 · Open PRs: 137
-- Latest release: v0.98.x (Oct 2026; started at v0.12.0 in May 2026) · 10,286 commits · YC S26
-- Assessment: **hyper-active** (daily commits, rapid release cadence; yet young and v0.x — high breaking-change and maturity risk)
+- **Live (2026-12-22):** Stars: **23,521** · Forks: **2,764** · Open issues/PRs: **1,233** · Last commit: **2026-12-22** · Latest release: **v1.11.7** (2026-12-19) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — Last commit today (2026-12-22), latest release v1.11.7 came out 3 days ago (2026-12-19); daily commits and frequent release pace continue, open issues/PRs are high at 1,233.
 
 ## Best practices
 - **Scenario:** Multi-session/parallel development → **How to use:** Start a swarm in the same repo, but begin with low concurrency (2–3 agents) and split tasks by file ownership; leave single-file refactors to a single agent

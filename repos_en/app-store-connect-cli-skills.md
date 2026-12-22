@@ -29,9 +29,8 @@ This repository is a collection of Agent Skills for automating App Store Connect
 - The repo README explicitly states it is community-built and independent from Apple; there is no official Apple support
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **1,165** · Forks: **69** · Open issues/PRs: **2** · Last push: 2026-12-03 · Latest release: none
-- Last commit: **October 26, 2026** · Stars: **1,106** · Open issues: **0** · Latest release: **No GitHub Release**
-- Assessment: **Active** — updated the same day, with 67 forks and broad applicability. Star/issue counts are not a guarantee of quality or security.
+- **Live (2026-12-22):** Stars: **1,199** · Forks: **74** · Open issues/PRs: **1** · Last commit: **2026-12-18** · Latest release: **none** · Last push: 2026-12-18 · Archived: no
+- Assessment: **active** — last commit and last push 18 December 2026 (4 days ago), with 1,199 stars and 74 forks the last update has refreshed since late October; no release tag.
 
 ## Best practices
 - **Scenario:** Initial setup → **How to use:** Start with read-only commands like `asc auth status --validate` and listing operations; grant the least-privileged Apple role required.

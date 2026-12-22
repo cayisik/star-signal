@@ -31,8 +31,8 @@ Rakazo is an open-source, self-hosted alternative to hosted AI agents like Grok 
 - Alongside the free self-host option, rakazo.com offers cloud/server plans (third-party reviews mention ~$15/month); some features are easier in the cloud offering
 
 ## Repo health
-- Last commit: 2026-12-21 · Stars: **12,266** · Open issues: **310** (plus 314 open PRs, 624 total) · Latest release: **v0.39.0** (2026-12-21) · Forks: 2,204 · Created: 2026-08-13 · Archived: no
-- Assessment: **active** — multiple commits/releases per day and lively PR activity; however, it is young, single-maintainer heavy, and carries a high issue load.
+- **Live (2026-12-22):** Stars: **12,337** · Forks: **2,210** · Open issues/PRs: **635** · Last commit: **2026-12-22** · Latest release: **v0.40.0** (2026-12-22) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — last commit, push and release v0.40.0 all today (2026-12-22); a stream of multiple commits/releases per day continues.
 
 ## Best practices
 - **Scenario:** First trial, non-sensitive work → **How to use:** Spin it up with `install-images.sh` on a machine with Docker, create an account at `http://127.0.0.1:5173`, connect OpenRouter or your own model key; start with a single read-heavy bot/routine and observe it for 1–2 weeks.

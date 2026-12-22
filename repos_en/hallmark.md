@@ -29,10 +29,8 @@ A design skill written for Claude Code, Codex, Cursor, and OpenCode. When buildi
 - Primarily CSS/HTML/JS—the Python portion is small; you need to inspect the skill files to read the agent-side logic.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **65,702** · Forks: **3,660** · Open issues/PRs: **63** · Last push: 2026-11-11 · Latest release: none
-- Last commit: **October 29, 2026** (`4f6a46c`) · Stars: **45,114** · Forks: 2,396 · Open issues: **75** · Latest release: **none**
-- Created: April 27, 2026 · 845 files · ~233 MB · Default branch: `main`
-- Assessment: **active** — regular commits; lacks version tags and a release process
+- **Live (2026-12-22):** Stars: **71,957** · Forks: **4,177** · Open issues/PRs: **99** · Last commit: **2026-11-11** · Latest release: **none** · Last push: 2026-11-11 · Archived: no
+- Assessment: **maintained** — Last commit and last push 41 days ago (2026-11-11), no release; after the active pace in late October, no new commits for 6 weeks.
 
 ## Best practices
 - **Scenario:** Initial setup → **How to use:** Clone the repo and pull only the skill files and the themes you need into your project; don't dump all 233 MB into agent context.

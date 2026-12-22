@@ -28,8 +28,8 @@ An experimental agent published as a DeepSeek Harness (DSH) plugin bundle: it wa
 - Model provider is tied to the DSH profile; other backends are unverified, and community feedback (HN post at 9 points, no comments) lags far behind the star count
 
 ## Repo health
-- **Live (2026-12-21):** Last commit: October 31, 2026 · Stars: **25,652** · Forks: **3,272** · Open issues: 0 (Issues tab disabled) · Latest release: none (no tags/releases; `package.json` is `0.1.0` private) · Last push: November 3, 2026 · Created: October 31, 2026
-- Assessment: **stagnant** — published as a single-commit research prototype with no new commits or releases for ~7 weeks; high star/fork interest, but no visible active maintenance or issue tracking.
+- **Live (2026-12-22):** Stars: **25,659** · Forks: **3,275** · Open issues/PRs: **0** · Last commit: **2026-10-31** · Latest release: **none** · Last push: 2026-11-03 · Archived: no
+- Assessment: **maintained** — Last commit 2026-10-31 (52 days ago), last push 2026-11-03 (49 days ago) and no release; although the single-commit research prototype reached 25,659 stars, in the 31–90 day range it looks like light maintenance only.
 
 ## Best practices
 - **Separating attention budgets and permissions:** Read `000-philosophy.md` + `002-authorization.md` (~10 min), add an `observe`-style "log without applying" mode to your own triage bot first → then tighten the allowlist.

@@ -34,10 +34,8 @@ Finds which page of a 300-page report answers a question without using a vector 
 - In an independent test, Jev's accuracy lagged behind frontier models (72.5% vs ~84%) — risk of returning the wrong page on hard questions
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **171** · Forks: **9** · Open issues/PRs: **0** · Last push: 2026-10-03 · Latest release: none
-
-- Last commit: Oct 2, 2026 · Stars: 150 · Open issues: 0 · Latest release: none (no releases/tags at all)
-- Assessment: active (but structured as a "finished demo" — created Sept 30, 2026, matured in 3 days; content updates will likely be infrequent)
+- **Live (2026-12-22):** Stars: **172** · Forks: **10** · Open issues/PRs: **0** · Last commit: **2026-10-02** · Latest release: **none** · Last push: 2026-10-03 · Archived: no
+- Assessment: **maintained** — Last commit 81 days ago (2026-10-02) and last push 2026-10-03; past the 30-day threshold but within 90 days, no release and 0 open issues.
 
 ## Best practices
 

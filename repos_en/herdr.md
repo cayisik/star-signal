@@ -30,9 +30,8 @@ herdr is a terminal multiplexer that hosts terminal-based coding agents (Claude 
 - **High contribution barrier:** Large Rust codebase with a steep learning curve for anyone wanting to track down bugs and submit PRs
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **54,012** · Forks: **4,366** · Open issues/PRs: **541** · Last push: 2026-12-01 · Latest release: **v0.9.5** (2026-10-14)
-- Last commit: **November 19, 2026** · Stars: **53,645** · Open issues: **576** · Latest release: **v0.9.5 (October 14, 2026)**
-- Assessment: **active** — 53k stars in 8 months, ~2.49 million release downloads, 99 tags, 27 open PRs; lively issue/PR traffic
+- **Live (2026-12-22):** Stars: **56,146** · Forks: **4,520** · Open issues/PRs: **632** · Last commit: **2026-12-05** · Latest release: **v0.9.5** (2026-10-14) · Last push: 2026-12-05 · Archived: no
+- Assessment: **active** — last commit 5 December 2026 (17 days ago) and stars have reached 56k; latest release stayed at v0.9.5 on 14 October 2026, release pace has slowed.
 
 ## Best practices
 - **Scenario:** Running parallel agents without missing which one awaits approval → **How to use:** Poll statuses with `herdr agent list`; in scripts, wait until blocked with `herdr agent wait <agent> --until blocked --timeout 300000` and send a notification on timeout.

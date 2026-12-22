@@ -32,10 +32,8 @@ A desktop app that lets you use yt-dlp's command-line power without touching the
 - **Few maintainers:** 20 contributors, though recent commits are mostly automated dependency updates.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **9,808** · Forks: **702** · Open issues/PRs: **103** · Last push: 2026-10-31 · Latest release: **app-v3.2.1** (2026-07-05)
-- Last commit (`main`): **August 1, 2026** (`c402ee3`) · Stars: **9,623** · Forks: 684 · Open issues: **96** · Latest release: **app-v3.2.1 (July 5, 2026)**, 38 total
-- Created: April 2, 2020 · 419 files · ~240 MB · 20 contributors · Rust + TypeScript + Vue 3 + Tauri
-- Assessment: **maintained/stagnant** — a working release exists, but there has been no real development for 3 months and user issues are piling up
+- **Live (2026-12-22):** Stars: **9,919** · Forks: **708** · Open issues/PRs: **112** · Last commit: **2026-08-01** · Latest release: **app-v3.2.1** (2026-07-05) · Last push: 2026-10-31 · Archived: no
+- Assessment: **maintained** — Last commit 143 days ago (2026-08-01), last push 52 days ago (2026-10-31), latest release 5 July 2026 (app-v3.2.1); development has stopped, only sparse pushes.
 
 ## Best practices
 - **Scenario:** A site stops downloading → **How to use:** First update yt-dlp inside the app; if that fails, manually update yt-dlp via CLI (it uses the same binary); if the error persists, check the relevant issue.

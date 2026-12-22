@@ -33,9 +33,8 @@ Opens a small always-on-top "notch" at the top of the screen; each DSH session a
 - **Building the window requires a separate skill set:** Needs WPF/C# and the `dotnet` SDK; contributing to the JS side is easy, while contributing to the visual side is harder
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **19** · Forks: **0** · Open issues/PRs: **0** · Last push: 2026-11-10 · Latest release: **v0.2.1** (2026-11-10)
-- Last commit: **October 30, 2026** · Stars: **7** · Open issues: **0** · Latest release: **v0.1.9 (October 30, 2026)**
-- Assessment: **Active, though niche and young.** 39 commits and 9 releases in two and a half weeks show a steady development pace; on the other hand, there have been no commits for 9 days, the user base is near zero, and there is only a single maintainer. "Solid as a personal tool, not production infrastructure" is an accurate assessment.
+- **Live (2026-12-22):** Stars: **20** · Forks: **0** · Open issues/PRs: **0** · Last commit: **2026-11-10** · Latest release: **v0.2.1** (2026-11-10) · Last push: 2026-11-10 · Archived: no
+- Assessment: **maintained** — Last commit and latest release v0.2.1 stuck on 10 November 2026 (42 days ago); the 30-day threshold has passed since the active assessment on 3 December.
 
 ## Best practices
 - **Install:** `dsh plugin --profile web add dsh-agents-notch` (adjust the name if your profile differs). The window downloads on first run; if the notch doesn't appear, check the last line of `$DSH_HOME/state/agents-notch/host-report.jsonl` — it logs where it looked for the window, whether the download succeeded, and the fix command.

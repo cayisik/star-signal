@@ -29,9 +29,8 @@ agent-skills is a collection of 25 skills designed to guide coding agents step b
 - Stars and popularity are not proof of the quality or security of generated code
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **122,261** · Forks: **12,722** · Open issues/PRs: **102** · Last push: 2026-12-03 · Latest release: **0.6.19** (2026-12-03)
-- Last commit: **October 13, 2026** · Stars: **111,076** · Open issues: **177** · Latest release: **0.6.13 (October 13, 2026)**
-- Assessment: **Active and highly visible**, though the repo was created on February 15, 2026 and is evolving rapidly. It makes sense to pin to a fixed version within a team and evaluate it on your own codebase.
+- **Live (2026-12-22):** Stars: **126,127** · Forks: **13,117** · Open issues/PRs: **122** · Last commit: **2026-12-19** · Latest release: **0.6.20** (2026-12-19) · Last push: 2026-12-19 · Archived: no
+- Assessment: **active** — last commit and release 0.6.20 came out the same day on 2026-12-19 (3 days ago); development is fast with 126,127 stars.
 
 ## Best practices
 - **New product feature:** Clarify scope and acceptance criteria with `/spec`; review and approve the `/plan` output before running `/build`.

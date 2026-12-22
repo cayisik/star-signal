@@ -30,8 +30,8 @@ Collects small memory/scheduling patches and run recipes for stable-diffusion.cp
 - Model license is heavily restricted: use/distribution/publishing is prohibited outside the EU, UK, South Korea, and US territories, including generated videos (V.4)
 
 ## Repo health
-- Last commit: 2026-12-07 · Stars: 345 · Open issues: 0 · Latest release: v0.1.4 (2026-11-27)
-- Assessment: active (young repo: created 2026-11-19, updated almost daily)
+- **Live (2026-12-22):** Stars: **363** · Forks: **67** · Open issues/PRs: **0** · Last commit: **2026-12-21** · Latest release: **v0.1.4** (2026-11-27) · Last push: 2026-12-21 · Archived: no
+- Assessment: **active** — Last commit and last push 2026-12-21, latest release v0.1.4 (2026-11-27); stars 345 → 363, no open issues/PRs.
 
 ## Best practices
 - **Scenario:** First trial on 4 GB NVIDIA + Windows → download into a short path (e.g., `C:\vt`), run `kur.cmd`, verify first with the 56-frame sample prompt (`uret.cmd docs\ornek_istem_R0.txt`), then move up to 209 frames.

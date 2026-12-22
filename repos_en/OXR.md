@@ -30,10 +30,8 @@ Converts PDFs and document images into agent-ready structures: Markdown or JSON 
 - **Language/ecosystem:** documentation primarily in Chinese/English; WeChat/Discord-centered support; no enterprise SLA.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **4,388** · Forks: **306** · Open issues/PRs: **33** · Last push: 2026-11-06 · Latest release: none
-- Last commit: **October 24, 2026** · Stars: **3,353** · Forks: 236 · Open issues: **19** · Open PRs: 6 · Merged PRs: 3
-- Releases: **none** · 14 commits · 2 contributors · OXR-1.0 weights on HF · Docker/vLLM setup
-- Assessment: **early research/model release** — code and weights are available, but lacks production support and release discipline; good for quick evaluation, risky for production.
+- **Live (2026-12-22):** Stars: **4,729** · Forks: **332** · Open issues/PRs: **33** · Last commit: **2026-11-06** · Latest release: **none** · Last push: 2026-11-06 · Archived: no
+- Assessment: **maintained** — Last commit and last push 2026-11-06 (46 days ago), no published release; the research repo opened on 5 October 2026 reached 4,729 stars but has received no new commits for 1.5 months.
 
 ## Best practices
 - **Scenario:** Quick evaluation → **How to use:** Measure output quality on your own documents using the free API/demo; then run Docker all-in-one at low concurrency on a 24 GB GPU.

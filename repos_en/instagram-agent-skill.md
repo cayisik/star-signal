@@ -31,8 +31,8 @@
 - **English-centric:** The 26 hook formulas, 154-phrase slop list, and scorer assume spoken English; for a Turkish creator, scores become meaningless unless `slop.json` and `hooks.json` are manually adapted.
 
 ## Repo health
-- Last commit: **September 13, 2026** (`d03c56b`, 2 commits total) · Stars: **13,569** · Forks: **2,159** · Open issues/PRs: **95** (67 issues + 28 PRs) · Latest release: **none** (no GitHub releases/tags; plugin v1.0.0)
-- Assessment: **dormant / one-shot release** — mature and honest content, but 3 months without maintenance or bug responses; 26 files (13 SKILL.md, 6 Python tools, hooks/rubric/slop JSONs), no tests on main branch
+- **Live (2026-12-22):** Stars: **14,025** · Forks: **2,232** · Open issues/PRs: **97** · Last commit: **2026-09-13** · Latest release: **none** · Last push: 2026-09-13 · Archived: no
+- Assessment: **stagnant** — Last commit and last push stuck 100 days ago (2026-09-13), no release/tag; even though `archived: false`, there has been no update for more than 3 months and 97 open issues/PRs accumulated.
 
 ## Best practices
 - **Scenario:** Initial setup → **How to use:** Copy `templates/voice.md` to `~/.claude/instagram/voice.md` and fill it in first (or feed 3 of your own Reels and say "write my voice.md"); don't leave the proof/numbers section blank, or every draft will come back with `{{your number}}`.

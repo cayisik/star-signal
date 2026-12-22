@@ -33,10 +33,8 @@ A self-hosted quantitative trading workbench focused on the Chinese A股 market.
 - **Security surface:** self-hosted service + browser UI + API keys; access control and network isolation are up to the user.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **8,618** · Forks: **2,117** · Open issues/PRs: **94** · Last push: 2026-12-03 · Latest release: **v0.4.3** (2026-11-27)
-- Last commit: **Nov 1, 2026** (`7a7252a`) · Stars: **6,818** · Forks: 1,635 · Open issues: **41** · Latest release: **v0.3.26 (Nov 1, 2026)**
-- Created: June 18, 2026 · 740 `.py` · 25 releases · CI (backend+frontend+Docker)
-- Assessment: **active** — nearly daily releases, CI in place; solo maintainer, 0.x API
+- **Live (2026-12-22):** Stars: **9,274** · Forks: **2,281** · Open issues/PRs: **90** · Last commit: **2026-12-21** · Latest release: **v0.5.3** (2026-12-19) · Last push: 2026-12-21 · Archived: no
+- Assessment: **active** — Last commit 1 day ago (2026-12-21) and latest release v0.5.3 3 days ago (2026-12-19); in 19 days stars rose from 8,618 to 9,274, release pace continues.
 
 ## Best practices
 - **Scenario:** Initial setup → **How to use:** Pull the Docker image with a pinned tag (not latest) and mount data to a persistent volume; do not run strategies on first launch before the data download/update job finishes.

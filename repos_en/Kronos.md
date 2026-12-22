@@ -33,10 +33,8 @@ Unlike general-purpose time-series models, Kronos is a decoder-only foundation m
 - **Not financial advice:** The model produces probability distributions, not guarantees; it should not be used standalone as a buy/sell signal.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **48,428** · Forks: **8,021** · Open issues/PRs: **302** · Last push: 2026-04-13 · Latest release: none
-- Last commit: **April 13, 2026** (`67b630e`) · Stars: **45,522** · Forks: 7,515 · Open issues: **295** · Latest release: **none**
-- Created: July 1, 2025 · 92 files, ~16 MB (mostly `figures`) · AAAI 2026 acceptance (November 10, 2025)
-- Assessment: **dormant** — code and weights are open, but no updates for 6 months and 295 unanswered issues
+- **Live (2026-12-22):** Stars: **50,477** · Forks: **8,286** · Open issues/PRs: **319** · Last commit: **2026-04-13** · Latest release: **none** · Last push: 2026-04-13 · Archived: no
+- Assessment: **stagnant** — Last commit and last push are 253 days ago (2026-04-13), no release and 319 open issues/PRs accumulated; even though stars exceed 50k, there have been no code updates for 8 months.
 
 ## Best practices
 - **Scenario:** First trial → **How to use:** Install via `requirements.txt`, run `examples/prediction_example.py` first, then generate a forecast on your own BTC/ETH data in the WebUI. Keep `lookback` below 512.

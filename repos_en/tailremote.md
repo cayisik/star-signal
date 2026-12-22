@@ -33,8 +33,8 @@ You install a tiny ~0.5 MB native host on the machine you want to control (macOS
 - AGPL-3.0: if you modify the code and offer it as a service, you must disclose the source
 
 ## Repo health
-- Last commit: December 19, 2026 · Stars: **12,686** · Forks: **1,082** · Open issues: 66 · Latest release: **v2.3.2** (December 19, 2026; 13 releases total) · Created: December 2, 2026
-- Assessment: **active** — multiple commits and releases per day with fast issue responses; however, maturity isn't there yet given the single maintainer and 19-day age.
+- **Live (2026-12-22):** Stars: **13,115** · Forks: **1,123** · Open issues/PRs: **46** · Last commit: **2026-12-21** · Latest release: **v2.4.0** (2026-12-21) · Last push: 2026-12-21 · Archived: no
+- Assessment: **active** — Last commit and release v2.4.0 1 day ago (2026-12-21); in the 20-day-old repo, daily commit/release pace continues with 13,115 stars and 1,123 forks.
 
 ## Best practices
 - **Initial setup (home office):** Enable HTTPS Certificates in Tailscale Admin Console → install the signed DMG/EXE/package on the target machine → open `https://<machine>.ts.net:7443` in your browser. If using restrictive ACLs, allow `tcp:7443` + `udp:*` from viewer to target or ICE will hang.

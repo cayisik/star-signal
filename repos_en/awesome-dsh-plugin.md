@@ -30,8 +30,8 @@ A curated directory of community-built plugins for DeepSeek Harness (`dsh`). It 
 - No quality ranking: being listed does not mean a plugin is trustworthy or good; no official affiliation with DeepSeek
 
 ## Repo health
-- Last commit: December 21, 2026 · Stars: **26,956** · Forks: **12,126** · Open issues: **1,020** (23 issues + 997 PRs) · Latest release: none (no GitHub Releases published)
-- Assessment: active — created August 13, 2026, reached 26.9K stars in ~4 months; last commit today with daily data/README updates.
+- **Live (2026-12-22):** Stars: **26,974** · Forks: **12,206** · Open issues/PRs: **953** · Last commit: **2026-12-21** · Latest release: **none** · Last push: 2026-12-21 · Archived: no
+- Assessment: **active** — last commit and last push yesterday (2026-12-21); opened on 13 August 2026, the repo reached 26.9k stars in ~4 months and daily data/README updates continue.
 
 ## Best practices
 - **Fast search:** Instead of browsing the README, add the jsDelivr index to Discover inside `dsh` or install the marketplace UI via `dsh plugin --profile web add dshmarket`.

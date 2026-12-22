@@ -31,8 +31,8 @@ universal-modder is an Agent Skills package + `um` CLI tool built so you can tel
 - Legal boundary: porting/distributing game content is subject to the game's own license; must not be used on online/anti-cheat games
 
 ## Repo health
-- **Live (2026-12-21):** Stars: **10,272** · Open issues/PRs: **68** · Last commit: November 19, 2026 (last push December 21, 2026) · Latest release: **none** (no GitHub releases published) · Archived: no
-- Status: **active** — created September 30, 2026, 10.3K stars in ~3 months; last push today, ongoing issue/PR activity.
+- **Live (2026-12-22):** Stars: **10,277** · Forks: **1,178** · Open issues/PRs: **68** · Last commit: **2026-11-19** · Latest release: **none** · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — It counts as active because the last push was today (2026-12-22), but the last commit was 2026-11-19 (33 days ago) and there is no release; code activity appears to have slowed.
 
 ## Best practices
 - **First run (one game, single-player):** Back up the game → run `um scan` to detect engine/version/anti-cheat → check prior notes with `um kb search "<game>"` → build one small slice (e.g., a single weapon) with the `mod-any-game` skill and verify in-game.

@@ -28,9 +28,8 @@ Ollaya runs non-text-generating decision models (models that perform classificat
 - Very young project with a rapidly changing model catalog; pinning versions and model tags may be necessary
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **1,498** · Forks: **96** · Open issues/PRs: **10** · Last push: 2026-12-01 · Latest release: **v0.18.0** (2026-10-25)
-- Last commit: **October 26, 2026** · Stars: **1,405** · Open issues: **2** · Latest release: **v0.18.0 (October 25, 2026)**
-- Assessment: **Very active, early stage.** Created on September 23, 2026; the rapid pace of releases and model additions is positive, though maturity and long-term compatibility are not yet proven.
+- **Live (2026-12-22):** Stars: **1,532** · Forks: **98** · Open issues/PRs: **9** · Last commit: **2026-12-18** · Latest release: **v0.18.0** (2026-10-25) · Last push: 2026-12-18 · Archived: no
+- Assessment: **active** — Last commit and last push 4 days ago (2026-12-18); although latest release v0.18.0 dates from 2026-10-25, weekly development flow continues, growing fast early on with 1,532 stars and 98 forks.
 
 ## Best practices
 - **Ticket routing:** Set aside a test set from real labeled examples; measure the model's probability calibration and the cost of misrouting.

@@ -30,9 +30,8 @@ As you take screenshots on macOS, instead of dropping onto the desktop, images l
 - Open bug tracker: responsiveness issues like "The line always not responding" (#67) and multi-monitor behavior are still maturing; requests such as bulk delete, pinning, and hanging copied text are not yet fulfilled.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **3,498** · Forks: **306** · Open issues/PRs: **53** · Last push: 2026-12-02 · Latest release: **v2.1.1** (2026-11-24)
-- Last commit: Oct 14, 2026 · Stars: ~2.2k · Forks: 186 · Open issues: 13 · Open PRs: 20 · Latest release: v1.5.0 (Oct 11, 2026)
-- Assessment: **very active** — 6 releases in 8 days, ~50 commits, worldwide community contributions (among the #2 Swift repos of the day on Trendshift). However, as a week-old project, it is too early to call it "stable/mature"; after the ~1M-view launch on X, star growth rate is starting to normalize.
+- **Live (2026-12-22):** Stars: **3,649** · Forks: **319** · Open issues/PRs: **38** · Last commit: **2026-12-17** · Latest release: **v2.3.0** (2026-12-17) · Last push: 2026-12-17 · Archived: no
+- Assessment: **active** — Last commit and latest release v2.3.0 came out the same day 5 days ago (2026-12-17); stars reached 3,649, forks 319, and weekly release pace continues.
 
 ## Best practices
 - **UI review / bug report workflow** → Enable Inbox mode (disables desktop saving and thumbnail previews), set line size to "medium", and capacity to 25. Take a screenshot of the bug and drag it directly from the line into a Slack/Jira window; items on the line remain as copies, and you can clear them with the close button when done.

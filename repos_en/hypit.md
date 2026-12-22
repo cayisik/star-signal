@@ -30,8 +30,8 @@ Hypit gives coding agents like Claude Code and Codex a language and system for v
 - Rights and consent risk rests on the user: includes face/voice swap and cloning features; one review criticized the lack of consent/likeness language in the repo. Rights to the face, voice, footage, and music in a reference video belong to their owners — learning a format to recreate with your own assets is different from publishing someone else's likeness
 
 ## Repo health
-- Last commit: 2026-12-09 · Stars: **33,294** · Open issues: 146 · Latest release: v0.3.8 (2026-12-07)
-- Assessment: active — created 2026-07-29, `archived: false`, last push 2026-12-21; forks: 3,993. The star surge largely stems from the "viral video cloning" pitch and Trendshift visibility; community reviews find clone quality strong but slow and expensive.
+- **Live (2026-12-22):** Stars: **33,352** · Forks: **3,998** · Open issues/PRs: **144** · Last commit: **2026-12-09** · Latest release: **v0.3.8** (2026-12-07) · Last push: 2026-12-21 · Archived: no
+- Assessment: **active** — Last commit 13 days ago (2026-12-09), last push yesterday (2026-12-21) and latest release v0.3.8 came out on 2026-12-07; interest continues with 33k stars and 3,998 forks.
 
 ## Best practices
 - **Scenario:** Many variants of the same ad format for a single product → **How to use:** Clone the reference once, then swap only the changing hook/product/price section and re-run (don't regenerate the entire body every time)

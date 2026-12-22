@@ -35,9 +35,8 @@ A React/Ink-based interface that runs DeepSeek Harness (DSH) sessions in the ter
 - **Single-author heavy:** Top contributor is the founder with 960 commits; the fast release cadence and terminal compatibility matrix (tmux, ConPTY, sixel, extended keys) increase maintenance burden.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **8,631** · Forks: **403** · Open issues/PRs: **167** · Last push: 2026-12-03 · Latest release: **v0.20.2** (2026-11-19)
-- Last commit: **November 17, 2026** (`2d6c9a1`) · Stars: **7,846** · Open issues: **52** (158 including PRs) · Latest release: **v0.20.1** (November 14, 2026, 40 releases)
-- Assessment: **very active** — 74 contributors, daily commits, a release every 2–3 days; the risk isn't community activity but the release pipeline: keeping up with the DSH rc cadence and the issue/PR backlog.
+- **Live (2026-12-22):** Stars: **9,290** · Forks: **439** · Open issues/PRs: **116** · Last commit: **2026-12-18** · Latest release: **v0.21.3** (2026-12-15) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — Last commit 2026-12-18 (4 days ago), latest release v0.21.3 on 2026-12-15 and last push 2026-12-22; despite 116 open issues/PRs, release and commit pace is regular.
 
 ## Best practices
 - **Scenario:** Initial setup → **How to use:** `npm install -g @deepseek-ai/dsh @deepseek-harness-tui/dsh-tui`; then check the environment with `dsh-tui doctor` and launch `dsh-tui` (or `dst`). If it fails to start, run `dsh-tui safe`, and if needed set up a clean recovery profile with `dsh-tui safe --rescue`.

@@ -28,9 +28,8 @@ Daily searches X, Hugging Face, GitHub, and selected sitemaps for new AI model, 
 - The pipeline sends external content to models; review what data goes to which provider and check key permissions
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **2,259** · Forks: **665** · Open issues/PRs: **4** · Last push: 2026-11-26 · Latest release: **v0.8.0** (2026-11-26)
-- Last commit: **October 27, 2026** · Stars: **1,833** · Open issues: **2** · Latest release: **v0.5.2 (October 26, 2026)**
-- Assessment: **Active, early stage** — opened in October 2026 and developed rapidly. Strong interest, though the project is young and its metric claims and external service dependencies require caution.
+- **Live (2026-12-22):** Stars: **2,302** · Forks: **674** · Open issues/PRs: **5** · Last commit: **2026-12-14** · Latest release: **v0.8.0** (2026-11-26) · Last push: 2026-12-14 · Archived: no
+- Assessment: **active** — Last commit 2026-12-14 (8 days ago), latest release 2026-11-26 (v0.8.0); regular development pace continues, reaching 2,302 stars.
 
 ## Best practices
 - **First trial:** Run the free Hugging Face/GitHub/sitemap signals first; inspect costs and API settings before enabling paid sources.

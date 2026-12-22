@@ -30,8 +30,8 @@ dsh-purge Community is a local plugin (`dsh-purge-community`) installed into the
 - **Docs and scope:** Documentation is primarily in Chinese (an English README exists); the middle of the README promotes another product by the same author (Deepfall). Because the original project shut down on 2026-10-27, this fork could also go unmaintained in the future
 
 ## Repo health
-- Last commit: 2026-12-21 · Stars: **20,721** · Forks: 6,231 · Open issues: 49 · Latest release: **v1.8.19** (2026-12-21) · Created: 2026-10-16 · Archived: no
-- Assessment: active — both commits and a release landed today; release cadence is very high, though fragile host patches and issue load raise maintenance overhead.
+- **Live (2026-12-22):** Stars: **20,916** · Forks: **6,246** · Open issues/PRs: **48** · Last commit: **2026-12-22** · Latest release: **v1.8.20** (2026-12-21) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — Last commit 2026-12-22 (today), latest release v1.8.20 (2026-12-21); daily commits and near-daily release pace continue.
 
 ## Best practices
 - **Scenario:** You use DSH for daily work and find confirmation loops frustrating → **How to use:** Run the community script with `--dry-run` first and check your DSH version against `docs/compatibility.md`; after installing, verify every layer shows `ok` in `purge-community selfcheck --json`, then manually restart DSH (⌘Q / system tray).

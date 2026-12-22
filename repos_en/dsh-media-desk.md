@@ -31,9 +31,8 @@ Adds a "content desk" page to DeepSeek Harness's sidebar: jot down an idea in on
 - Built around Chinese platforms: preset writer profiles, card dimensions, and flows follow 小红书/Douyin conventions; non-Chinese content requires manually configuring a "your own style" setup
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **1,837** · Forks: **210** · Open issues/PRs: **16** · Last push: 2026-11-18 · Latest release: **v2.7.0** (2026-11-11)
-- Last commit: **November 8, 2026** · Stars: **492** · Open issues: **0** (+1 open PR) · Latest release: **v2.6.2 (November 8, 2026)**
-- Assessment: **Very active but very new.** 24 commits in 6 days, 4 external contributors, and 8 issues/PRs closed within the same week are positive signs; however, despite the 2.x version number, the product is 1 week old. Treat it as a fast-moving, author-supported project rather than a mature, stable one.
+- **Live (2026-12-22):** Stars: **1,981** · Forks: **233** · Open issues/PRs: **15** · Last commit: **2026-12-14** · Latest release: **v2.9.0** (2026-12-14) · Last push: 2026-12-14 · Archived: no
+- Assessment: **active** — last commit and v2.9.0 release came out on 14 December 2026 (8 days ago); rapid growth continues, rising from 1,837 stars on 3 December to 1,981.
 
 ## Best practices
 - **Daily production:** After installing the plugin, use "clear sample data" in the top right to remove demo cards; drop ideas on the wall in one line, pick the best one at the end of the day to run "one-click draft", and edit the script directly.

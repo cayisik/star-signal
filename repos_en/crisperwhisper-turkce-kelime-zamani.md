@@ -33,10 +33,8 @@ A verbatim speech-to-text pipeline that transcribes speech **as spoken**: filler
 - **Untested language coverage:** Turkish and English have been measured; other languages are "experimental" and require downloading an alignment model. The Japanese sample shows 9.4% CER.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **132** · Forks: **23** · Open issues/PRs: **0** · Last push: 2026-11-27 · Latest release: none
-- Last commit: **October 23, 2026** (`2ca4b16`) · Stars: **103** · Forks: 11 · Open issues: **0** · Latest release: **none**
-- Created: October 23, 2026 · 40 files · ~239 KB · Python · Apache-2.0 (code)
-- Assessment: **stagnant/new** — single-day release, no activity for 10 days; documentation maturity exceeds repo history
+- **Live (2026-12-22):** Stars: **134** · Forks: **23** · Open issues/PRs: **0** · Last commit: **2026-12-21** · Latest release: **none** · Last push: 2026-12-21 · Archived: no
+- Assessment: **active** — Last commit and push 2026-12-21 (1 day ago); 134 stars, no open issues, no release — a small but live repo.
 
 ## Best practices
 - **Scenario:** License check → **How to use:** If planning a commercial product, read `NOTICE` and `THIRD_PARTY.md` first and negotiate a license with Nyra Health; do not ship relying on the Apache-2.0 code license.

@@ -28,9 +28,8 @@ scroll-craft equips coding agents like Codex and Claude Code with a design proce
 - Repo was opened on August 22, 2026; last commit was September 30, 2026. Long-term maintenance support is not yet clear
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **5,688** · Forks: **796** · Open issues/PRs: **33** · Last push: 2026-09-30 · Latest release: none
-- Last commit: **September 30, 2026** · Stars: **4,114** · Open issues: **11** · Latest release: **No GitHub Release** (latest tag `nateherk-design--v0.2.0`; the README describes 0.3.0 features)
-- Assessment: **Early stage; last code update was roughly a month ago.** Stars and example sites show interest, but regular maintenance and long-term usage track record are limited.
+- **Live (2026-12-22):** Stars: **6,620** · Forks: **933** · Open issues/PRs: **35** · Last commit: **2026-09-30** · Latest release: **none** · Last push: 2026-09-30 · Archived: no
+- Assessment: **maintained** — Last commit and push 2026-09-30 (83 days ago); despite 6,620 stars and 933 forks, no new commit or release since then, 35 open issues/PRs remain.
 
 ## Best practices
 - **New brand site:** Provide product facts, target audience, and brand guidelines; apply the design principles without copying copy or assets from example sites.

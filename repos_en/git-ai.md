@@ -31,10 +31,8 @@ Classic Git was designed for humans who work for hours and make a single push; w
 - **Benchmarks not re-run:** two runs on the 0.3.0 tree; not re-run for 0.4.0.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **935** · Forks: **95** · Open issues/PRs: **4** · Last push: 2026-11-22 · Latest release: **v0.4.2** (2026-11-05)
-- Last commit: **November 5, 2026** · Stars: **1,036** · Forks: 106 · Open issues: **1** (license) · Open PRs: 1 · Merged PRs: 5
-- Latest release: **v0.4.0 (October 23, 2026)**, 5 total · 403 commits · 4 contributors · ~30 MB repo
-- Assessment: **active but early** — fast development and serious testing; the license issue and scale proof must be resolved before production.
+- **Live (2026-12-22):** Stars: **871** · Forks: **95** · Open issues/PRs: **4** · Last commit: **2026-11-05** · Latest release: **v0.4.2** (2026-11-05) · Last push: 2026-11-22 · Archived: no
+- Assessment: **active** — The last push was exactly 30 days ago (2026-11-22), so it stays active on the threshold; however the last commit on the default branch was 47 days ago (2026-11-05) and latest release v0.4.2 (2026-11-05), pace has clearly slowed.
 
 ## Best practices
 - **Scenario:** Trying it out → **How to use:** Run `examples/graft/quickstart.sh` for a single-machine server + cache + two agents + land flow; explore the `_build/bin/graft` commands.

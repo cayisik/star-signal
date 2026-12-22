@@ -30,9 +30,8 @@ An open-source LLM knowledge platform from the WeChat team. It lets you use uplo
 - **Security is on you:** Registration is open by default, README recommends running on an internal network in production; steep learning curve
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **38,738** · Forks: **5,490** · Open issues/PRs: **1,380** · Last push: 2026-12-02 · Latest release: **v0.9.1** (2026-11-24)
-- Last commit: **2026-10-15 (today)** · Stars: **34.1k** · Open issues: **376** (+288 open PRs) · Latest release: **v0.8.3 (Oct 14, 2026)**
-- Assessment: **active** — commits almost daily, a release roughly every 3 weeks
+- **Live (2026-12-22):** Stars: **39,813** · Forks: **5,720** · Open issues/PRs: **1,670** · Last commit: **2026-12-22** · Latest release: **v0.9.1** (2026-11-24) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — Last commit and push today (2026-12-22), latest release v0.9.1 (2026-11-24); stars 38,738 → 39,813, open issues/PRs 1,380 → 1,670.
 
 ## Best practices
 - **Scenario:** Internal knowledge base where data never leaves the company → **How to use:** Self-host with Docker Compose, pin `WEKNORA_VERSION` in `.env`, run on an internal network; connect Ollama or an enterprise API key for the model.

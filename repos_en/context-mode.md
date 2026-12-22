@@ -28,8 +28,8 @@ Instead of dumping files read by a coding agent, command outputs, and fetched pa
 - **Lexical search, not semantic:** FTS5 matches words, not meaning. Queries need to be written like `grep`; poor keyword choice yields noisy or incomplete results. Adding hooks+MCP+skills to every agent also adds another moving part to debug when an agent behaves oddly.
 
 ## Repo health
-- Last commit: 2026-12-21 · Stars: 43,484 · Forks: 2,867 · Open issues: 34 · Latest release: v2.2.23 (2026-12-21)
-- Assessment: **active** — launched in February 2026, with both a release and commits today, and CI testing all 11 agents against real binaries on Linux/macOS/Windows; however, a single main developer and very fast release cadence pose a risk.
+- **Live (2026-12-22):** Stars: **43,747** · Forks: **2,880** · Open issues/PRs: **42** · Last commit: **2026-12-22** · Latest release: **v2.2.23** (2026-12-21) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — Last commit 2026-12-22 (today), latest release v2.2.23 (2026-12-21, 1 day ago); fast release pace continues with 43,747 stars.
 
 ## Best practices
 - **Scenario:** Debugging large log/test outputs → **How to use:** Don't let the agent read the full output; have `ctx_execute` run a counting/filtering script (e.g., "count authentication failures, return top 3 hosts"), and verify the short reply with `ctx_search`. At the end of your first task, measure savings yourself with `/ctx-stats` (in OpenCode: "Call ctx_stats and show me the report"); keep in mind lines under 10 KB aren't counted in the headline metric.

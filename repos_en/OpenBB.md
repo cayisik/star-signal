@@ -34,10 +34,8 @@ OpenBB is an Open Data Platform (ODP) that aggregates public data into a single 
 - **Commercial Workspace:** the visual UI and enterprise features are paid; the open-source portion is limited to the data layer.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **76,009** · Forks: **7,947** · Open issues/PRs: **115** · Last push: 2026-11-29 · Latest release: **ODP** (2026-09-30)
-- Last commit: **November 1, 2026** (`53d4dcc`) · Stars: **75,009** · Forks: 7,832 · Open issues: **102** · Latest release: **openbb-v5.0.0 / Open-Data-Platform-v2.0.0 (September 30, 2026)**
-- Created: December 20, 2020 · 100+ contributors · ~2.4 GB repo · Default branch: `develop`
-- Assessment: **active** — steady release and contribution traffic; license and org change should be verified separately
+- **Live (2026-12-22):** Stars: **76,752** · Forks: **8,053** · Open issues/PRs: **137** · Last commit: **2026-11-29** · Latest release: **ODP** (2026-09-30) · Last push: 2026-11-29 · Archived: no
+- Assessment: **active** — Last commit and last push 23 days ago (2026-11-29), within the 30-day threshold; however the latest release tag ODP dates from 2026-09-30 and no new release has been published for ~3 months.
 
 ## Best practices
 - **Scenario:** Initial setup → **How to use:** Install the official PyPI package with `pip install openbb`; prefer the package path over cloning and installing directly from the GitHub URL. Read the license text (`LICENSE`) based on your intended use.

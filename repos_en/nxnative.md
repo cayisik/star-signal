@@ -31,8 +31,8 @@ nxnative is not an emulator: it processes Switch game files you own (`.nsp`, `.x
 - Repo is huge (~1.9 GB; toolchain binaries are in the repo) and despite being a new project, it has 249 open issues; rapid development may bring frequent breaking changes; no Android or Windows playback
 
 ## Repo health
-- **Live (December 21, 2026):** Last commit: December 21, 2026 · Stars: **17,947** · Forks: 3,309 · Open issues/PRs: 249 · Latest release: **gui-v1.0.202612211004** (December 21, 2026) · Created: October 13, 2026 · Push: December 21, 2026
-- Assessment: **active** — ~18K stars in 2 months, daily commits and multiple releases per day; high issue load is a sign of rapid growth.
+- **Live (2026-12-22):** Stars: **17,982** · Forks: **3,317** · Open issues/PRs: **235** · Last commit: **2026-12-22** · Latest release: **gui-v1.0.202612220600** (2026-12-22) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — Last commit and last push 2026-12-22 (today), latest release 2026-12-22 (gui-v1.0.202612220600); daily commits and same-day release pace continue with 17,982 stars.
 
 ## Best practices
 - **Pre-build compatibility check:** Verify the tested version of the game in `heyflorin.github.io/nx-game-list` and the `dm/games/README.md` table; the update filename in the folder must match that version (start with a tested title like BotW).

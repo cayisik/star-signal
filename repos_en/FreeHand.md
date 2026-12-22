@@ -28,8 +28,8 @@ Freehand reverses the usual "many tools + long rule prompt + auto-compaction" ap
 - "Deciding when to stop" is also left to the model; in independent tests, weaker models sometimes got stuck in loops or exited with error states
 
 ## Repo health
-- Last commit: 2026-12-21 · Stars: **13,958** · Open issues: 573 · Latest release: **v0.1.6** (Preview, 2026-12-19; PyPI 0.1.6) · Forks: 1,168
-- Assessment: active — created 2026-11-17, ~14K stars in its first month; near-daily commits and weekly preview releases.
+- **Live (2026-12-22):** Stars: **14,102** · Forks: **1,185** · Open issues/PRs: **596** · Last commit: **2026-12-21** · Latest release: **none** · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — last commit yesterday (2026-12-21), last push 2026-12-22; although no GitHub Release is published, the near-daily commit stream continues.
 
 ## Best practices
 - **First trial (safe environment):** Open the project in a container or separate user account → `freehand login` (ChatGPT plan or API key) → test headless with `freehand -p "fix the tests"` and inspect the output and cost meter. Do not run it directly on your host machine.

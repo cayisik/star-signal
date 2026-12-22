@@ -29,8 +29,8 @@ Instead of emulating your own Switch game dumps (NSP/XCI and your own `prod.keys
 - **Disk footprint and issue load:** GBs of `romfs.img` + pipeline archive per game (e.g., ~2 GB extra); 101 open issues and heavy traffic in a 2-month-old project, with the fork dependent on upstream
 
 ## Repo health
-- **Live (2026-12-21):** Stars: **10,718** · Forks: **1,261** · Open issues/PRs: **101** · Last commit: **2026-12-20** · Latest release: **v1.5.5** (2026-12-20) · Last push: 2026-12-21 · Created: 2026-10-20 · License MIT, not archived
-- Assessment: **active** — 10.7K stars in 2 months, weekly releases, PR-driven contributions; still a fast-moving young project with a high issue load.
+- **Live (2026-12-22):** Stars: **10,761** · Forks: **1,264** · Open issues/PRs: **104** · Last commit: **2026-12-20** · Latest release: **v1.5.5** (2026-12-20) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — Last commit 2026-12-20, last push 2026-12-22, latest release 2026-12-20 (v1.5.5); weekly release pace continues, reaching 10,761 stars in 2 months.
 
 ## Best practices
 - **Scenario:** First test, single game (e.g., Hades II or Animal Crossing) → **How to use:** Download the release, open via right-click → Open, pull the `~/NX2Apple` clone using "Download repository" during setup, install Xcode 27.2 under a separate name and select it in Settings → Tools, and build with the **This Mac** target first; once stable, build the same game targeting iPhone/iPad.

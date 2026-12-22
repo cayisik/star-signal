@@ -29,9 +29,8 @@ Coding agents (Claude Code, Cursor, Codex, Gemini CLI, OpenCode, Copilot CLI, et
 - 54 MCP tools + automatic capture = broad permission surface; auditing what gets captured is essential in sensitive repos
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **30,747** · Forks: **2,751** · Open issues/PRs: **412** · Last push: 2026-12-03 · Latest release: **v0.9.34** (2026-11-28)
-- Last commit: October 14, 2026 (yesterday) · Stars: ~29.5K · Open issues: 572 · Latest release: v0.9.30 (October 6, 2026)
-- Assessment: **active** — launched in February 2026, ~29.5K stars in 8 months; developed daily, high issue load.
+- **Live (2026-12-22):** Stars: **31,050** · Forks: **2,782** · Open issues/PRs: **303** · Last commit: **2026-12-21** · Latest release: **v0.9.39** (2026-12-20) · Last push: 2026-12-21 · Archived: no
+- Assessment: **active** — last commit 2026-12-21, v0.9.39 came out on 2026-12-20; daily development continues but the load of 303 open issues/PRs is high.
 
 ## Best practices
 - **Pilot setup (single non-sensitive repo):** Start the server → verify recall with the `demo` command → monitor captured items in the viewer (3113) for a week → delete inaccurate memories. Enable automatic injection (`AGENTMEMORY_INJECT_CONTEXT`) only once memory proves reliable.

@@ -30,8 +30,8 @@ Freefall is a desktop agent for macOS (with Windows/Linux in preview) that sees 
 - Setup/permission friction: Screen Recording, Accessibility, and Microphone permissions must be granted to `Freefall.app` itself (terminal permissions won't work), and Screen Recording requires Quit & Reopen; screen agents are inherently brittle—pixel targets can miss or click the wrong app, and confirmations can be disabled in settings
 
 ## Repo health
-- Last commit: 2026-12-18 · Stars: **37,363** · Open issues: 2247 · Latest release: v0.3.0 (2026-12-17) · Created: 2026-12-15, not archived
-- Assessment: active — 37K stars in 6 days, daily pushes, and v0.3.0 on December 17; yet 2,247 open issues piled up at the same speed, signaling viral attention rather than maturity
+- **Live (2026-12-22):** Stars: **38,928** · Forks: **6,547** · Open issues/PRs: **2,362** · Last commit: **2026-12-18** · Latest release: **v0.3.0** (2026-12-17) · Last push: 2026-12-21 · Archived: no
+- Assessment: **active** — last commit 4 days ago (2026-12-18), last push 2026-12-21 and latest release v0.3.0 (2026-12-17); fast pace continues while 2,362 open issues/PRs accumulate.
 
 ## Best practices
 - **Scenario:** First run, building confidence → **How to use:** Open keyless Demo or **See it work first** dry-run; then in Dry-run mode give a single-step, reversible task on your real screen ("find X in sample list"), watch the plan, and don't switch to Drive until you've verified what it would click

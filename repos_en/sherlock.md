@@ -32,10 +32,8 @@ Checks a given username against profile URLs across hundreds of sites to answer 
 - **Legal/ethical gap:** no prominent legal disclaimer in the README; site ToS, GDPR/KVKK, and profiling risks rest entirely on the user. Third-party Ubuntu 24.04 and Parrot packages are broken.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **120,586** · Forks: **13,705** · Open issues/PRs: **440** · Last push: 2026-12-03 · Latest release: **v0.16.2** (2026-09-08)
-- Last commit: **November 1, 2026** · Stars: **102,968** · Forks: 12,094 · Open issues: **114** · Open PRs: **263** · Latest release: **v0.16.2 (September 8, 2026)**
-- 315 contributors · 4 tags / 3 GitHub releases · MIT · Created December 24, 2018 · ~19 MB repo
-- Assessment: **maintained, but slow** — release and CI discipline are in place and critical fixes land, but the contribution backlog isn't shrinking; it's growing. Not "abandoned," rather "bottlenecked."
+- **Live (2026-12-22):** Stars: **123,832** · Forks: **13,984** · Open issues/PRs: **129** · Last commit: **2026-12-21** · Latest release: **v0.16.2** (2026-09-08) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — Last commit 2026-12-21 and last push 2026-12-22; latest release v0.16.2 (2026-09-08) and 129 open issues/PRs, keeping mature-project stability.
 
 ## Best practices
 - **Scenario:** Building your own account inventory → **How to use:** After `pipx install sherlock-project`, run `sherlock kullaniciadi --print-found --csv`; review the resulting CSV and verify suspicious hits one by one with `--browse`.

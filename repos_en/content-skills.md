@@ -31,10 +31,8 @@ A set of seven skills built for short-form video creators following the SKILL.md
 - **Small community:** 353 stars, 53 forks, 2 watchers; weak bug-reporting and feedback loop.
 
 ## Repo health
-- **Live (2026-12-06):** Stars: **353** · Forks: **53** · Open issues/PRs: **0** · Last push: **2026-06-22** · Latest release: **none** (0 releases)
-- Change over the last 3 days: 338 → 353 stars, 50 → 53 forks (vs. 2026-12-03); zero code activity.
-- Founded: June 17, 2026 · 306 KB · 84 files (81 under `skills/`) · 1 contributor (`niko047`) · MIT · 10 topics · listed on `skills.sh`
-- Assessment: **stagnant** — rich in content, but not a single commit in 5.5 months; high freshness risk for algorithm claims
+- **Live (2026-12-22):** Stars: **454** · Forks: **71** · Open issues/PRs: **0** · Last commit: **2026-06-22** · Latest release: **none** · Last push: 2026-06-22 · Archived: no
+- Assessment: **stagnant** — Last commit and last push 2026-06-22 (183 days ago), no release at all; no code activity for 6 months, only stars rose 353 → 454.
 
 ## Best practices
 - **Scenario:** Fast hook generation → **How to use:** install only the `viral-hooks` skill, give the agent the topic + target audience + platform, and ask for "10 hooks from at least three different archetypes." Compare the output against your own account's first-3-seconds data.

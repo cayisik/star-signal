@@ -29,9 +29,8 @@ One naming confusion needs clearing up: **`@file` mentions are not what this plu
 - Version compatibility is "best effort"; partially overlaps with the official deliverable list introduced in 0.1.5.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **17** · Forks: **8** · Open issues/PRs: **3** · Last push: 2026-11-10 · Latest release: **v1.2.4** (2026-11-10)
-- Last commit: **October 17, 2026** (compatibility statement) · Stars: **16** · Open issues: **3** · Latest release: **v1.2.3 (October 16, 2026)**, 16 releases total
-- Assessment: **active** — three releases and one merged community PR in six weeks; still has three open bugs, and maintenance is close to a single person.
+- **Live (2026-12-22):** Stars: **17** · Forks: **8** · Open issues/PRs: **3** · Last commit: **2026-11-10** · Latest release: **v1.2.4** (2026-11-10) · Last push: 2026-11-10 · Archived: no
+- Assessment: **maintained** — last commit and v1.2.4 release stayed on 10 November 2026 (42 days ago), no new commit/release since and 3 open issues/PRs remain.
 
 ## Best practices
 - **Scenario:** Installation → **How to use:** Run `dsh plugin --profile web add "github:a903067276-rgb/dsh-file-mentions#v1.2.3"` and restart `dsh web`; do not manually add `cordis.patch.yml`, as it causes a duplicate registration error.

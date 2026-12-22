@@ -32,9 +32,8 @@ OpenBot gives each AI agent a separate computer: its own Chromium browser, its o
 - **Young ecosystem:** Troubleshooting info mostly lives in blog posts; basic requests like model selection, accessing files generated from channels, and agent pinning/duplication are still open issues. Setup issues on Windows have been reported.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **14,571** · Forks: **1,848** · Open issues/PRs: **302** · Last push: 2026-12-03 · Latest release: **v1.2.9** (2026-12-03)
-- Last commit: October 20, 2026 · Stars: 6,835 · Forks: 937 · Open issues: 36 (including PRs; ~21 pure issues) · Latest release: v0.2.0 (October 12, 2026)
-- Assessment: **active** — alpha but well-maintained; daily commits, weekly releases, 45 contributors, fast PR flow.
+- **Live (2026-12-22):** Stars: **16,674** · Forks: **2,128** · Open issues/PRs: **451** · Last commit: **2026-12-22** · Latest release: **v1.3.2** (2026-12-21) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — Last commit today (2026-12-22), latest release v1.3.2 yesterday (2026-12-21); daily commits and near-daily release pace continue.
 
 ## Best practices
 - **Scenario:** First pilot with a single, narrow workflow (e.g., "read the expense form against policy, recommend approve/reject, never submit it yourself") → **How to use:** Replace the starter policy before first launch; write a default `deny` + an allowlist for only the required `page.host`/`file.path`/`mcp.tool`, and keep the pilot to a single Bot and single channel.

@@ -32,10 +32,8 @@ A monorepo that extends DeepSeek Harness's web UI via the official profile mecha
 - **No independent benchmarks:** Most "enterprise-grade" claims come from the README; no load or performance tests are published.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **10,720** · Forks: **654** · Open issues/PRs: **0** · Last push: 2026-12-03 · Latest release: **v0.4.22** (2026-11-24)
-- Last commit: **November 17, 2026** (`1d0ee42`) · Stars: **10,484** · Open issues: **0** · Latest release: **v0.4.19 (November 16, 2026)**, 69 releases
-- Founded: August 12, 2026 · ~1.5 GB · 100+ contributors · Apache-2.0 · DSH ≥ 0.2.2-rc.3
-- Assessment: **very active** — multiple commits and releases per day; the risk is operational rather than technical (setup, defaults, and single-runner weight).
+- **Live (2026-12-22):** Stars: **10,868** · Forks: **658** · Open issues/PRs: **0** · Last commit: **2026-12-22** · Latest release: **v0.4.33** (2026-12-21) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — Last commit and last push 2026-12-22 (today), latest release v0.4.33 on 2026-12-21; steady with several commits a day, 10,868 stars and 0 open issues/PRs.
 
 ## Best practices
 - **Scenario:** Initial setup → **How to use:** In a clean `web` profile, add the `allowBuilds` map (cloudflared, cpu-features, ssh2) to `pnpm-workspace.yaml`, then run `dsh plugin --profile web add @linxin666/dsh-web-all`; verify the layer with `dsh --profile web --dump-config` and fully restart `dsh web`.

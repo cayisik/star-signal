@@ -31,10 +31,8 @@ Fine-line isometric figures designed for use as hero visuals or documentation ac
 - **Limited test/CI visibility:** The README has a CI badge, but with the release cadence stalled there is no guarantee of long-term compatibility.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **4,337** · Forks: **267** · Open issues/PRs: **7** · Last push: 2026-11-13 · Latest release: **v0.5.1** (2026-10-14)
-- Last commit: **October 14, 2026** · Stars: **3,416** · Forks: 218 · Open issues: **1** · Open PRs: 5 · Merged PRs: 31
-- Latest release: **v0.5.1 (October 14, 2026)**, 6 total · 194 commits · 1 contributor · 0.5.1 on npm
-- Assessment: **stagnant** — matured in its first two weeks, then stopped; still usable as a small, stable visual library.
+- **Live (2026-12-22):** Stars: **5,227** · Forks: **347** · Open issues/PRs: **8** · Last commit: **2026-11-13** · Latest release: **v0.5.1** (2026-10-14) · Last push: 2026-11-13 · Archived: no
+- Assessment: **maintained** — Last commit and last push 39 days ago (2026-11-13), latest release 69 days ago (v0.5.1, 2026-10-14); looks like light maintenance at irregular intervals.
 
 ## Best practices
 - **Scenario:** Hero visual → **How to use:** Import a single figure (`Terrain`, `Riffle`...), place it in a 5:4 container; tune exaggeration with `intensity`; test text contrast behind the figure.

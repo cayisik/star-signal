@@ -30,9 +30,8 @@ In long DSH sessions, it splits completed work into named tasks and collapses th
 - **Rapid churn and no CI:** 31 releases shipped in quick succession; interaction with auto-compaction is tricky (e.g., a stuck "folding…" line fixed in 0.40.1). No CI workflow is visible in the repo.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **12** · Forks: **0** · Open issues/PRs: **0** · Last push: 2026-12-03 · Latest release: **v0.40.1** (2026-11-03)
-- Last commit: **3 November 2026** · Stars: **11** · Open issues: **0** · Latest release: **v0.40.1 (3 November 2026)**, 31 releases total
-- Assessment: **active** — latest release and commit on the same day, 31 releases in two months; however, single-maintainer with low visibility.
+- **Live (2026-12-22):** Stars: **12** · Forks: **0** · Open issues/PRs: **0** · Last commit: **2026-12-03** · Latest release: **v0.40.1** (2026-11-03) · Last push: 2026-12-03 · Archived: no
+- Assessment: **active** — Last commit 19 days ago (2026-12-03), so within the threshold; however latest release v0.40.1 came out 49 days ago (2026-11-03) and visibility is low with 12 stars / 0 forks / 0 issues.
 
 ## Best practices
 - **Scenario:** Installation → **How to use:** `dsh plugin --profile desktop add dsh-taskfold@0.40.1` (`--profile web` for Web); pin the version to bypass the 24-hour rule and broken 0.37.7/0.38.0 releases, then restart the host.

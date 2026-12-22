@@ -32,12 +32,8 @@ A skill kit installed into a coding agent such as Claude Code, Cursor, or Codex.
 - **No release management:** no releases or tags; installation always pulls from the tip of `main`, so there is no guarantee what "update cinecode" gives you.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **3,338** · Forks: **549** · Open issues/PRs: **30** · Last push: 2026-11-12 · Latest release: none
-- Last commit: **November 12, 2026** (16 days quiet) · Stars: **3,158** · Forks: 522 · Open items: **8 issues + 13 PRs** · Latest release: **none**
-- Launched November 3, 2026 → ~1,600 stars in the first 6 days, ~3,150 in the next 3 weeks. 168 files, ~13.6 MB (11 MB is the promo GIF), 0 release tags, 9 commits.
-- Contributions: all 9 commits are by sarpstar + claude + cursoragent. The community only submits PRs; no merge activity.
-- Tests: 3 test files running on Windows + Ubuntu on every push; macOS tests run manually before changes.
-- **Assessment: active launch, fragile maintenance.** Code is mature and docs are outstanding, but a solo maintainer plus a growing PR queue is the primary risk to weigh before taking on a production dependency.
+- **Live (2026-12-22):** Stars: **3,571** · Forks: **582** · Open issues/PRs: **22** · Last commit: **2026-12-08** · Latest release: **none** · Last push: 2026-12-08 · Archived: no
+- Assessment: **active** — last commit 14 days ago (2026-12-08), the first activity after 12 November; stars rose from 3,338 to 3,571, still no release tag.
 
 ## Best practices
 - **First run:** in an empty folder, ask for Quick mode + 30s + 9:16. Approve early at the "two scenes" gate—most steps are burned on revisions, so concise notes in round one yield the biggest savings.

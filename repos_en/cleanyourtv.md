@@ -31,10 +31,8 @@ Uses Android TV and Google TV's open ADB bridge to disable (not delete) OEM ads,
 - **Not all ads disappear:** in-app ads (YouTube, streaming services) remain; DNS only provides partial blocking.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **62,691** · Forks: **8,305** · Open issues/PRs: **185** · Last push: 2026-12-01 · Latest release: **v3.6.0** (2026-11-20)
-- Last commit: **November 4, 2026** · Stars: **52,167** · Open issues: **133** (266 = including PRs) · Latest release: **v3.3.0 (November 1, 2026)**, 11 total
-- Created October 17, 2026 · 5,192 commits · 2,004 merged PRs · 6,636 forks · 3,256 files · ~71 MB · 434 model folders
-- Assessment: **active** — daily development and real community contributions, though the repo is 19 days old and maintenance is nearly single-person; don't treat it as "mature."
+- **Live (2026-12-22):** Stars: **65,898** · Forks: **8,783** · Open issues/PRs: **190** · Last commit: **2026-12-21** · Latest release: **v3.8.0** (2026-12-21) · Last push: 2026-12-21 · Archived: no
+- Assessment: **active** — last commit 2026-12-21, latest release v3.8.0 published the same day; reached 65,898 stars since its opening on 17 October.
 
 ## Best practices
 - **Scenario:** Your TV is on the list → **How to use:** verify model/firmware with `tv.py --probe`, apply `examples/<model>/debloat.txt` via `disable.sh`; check header notes since the same model number can have different hardware variants.

@@ -29,8 +29,8 @@ An agent skill created by Peter Yang that teaches coding/chat agents like Claude
 - A style guide based on one person's ear extracted from the author's personal system; although free and MIT-licensed, the README funnels to a paid newsletter/course. Detect mode is not proof of AI authorship and cannot be used for moderation/security decisions
 
 ## Repo health
-- **Live (2026-12-21):** Stars: **14,355** · Forks: **1,018** · Open issues/PRs: **32** (14 issues + 18 PRs) · Last commit: 2026-09-02 · Latest release: **v1.0.6** (2026-08-01) · Created: 2026-07-07 · Not archived
-- Assessment: **stagnant** — a small Markdown skill that gained 14K stars in 5.5 months; no commits since September 2026 and issues/PRs are accumulating. Without code, frequent releases aren't strictly required, though community fixes are piling up.
+- **Live (2026-12-22):** Stars: **14,364** · Forks: **1,020** · Open issues/PRs: **32** · Last commit: **2026-09-02** · Latest release: **v1.0.6** (2026-08-01) · Last push: 2026-09-02 · Archived: no
+- Assessment: **stagnant** — No activity since the last commit and push on 2026-09-02 (111 days ago), latest release 2026-08-01 (v1.0.6); despite 14,364 stars, 32 open issues/PRs accumulated.
 
 ## Best practices
 - **Editing your own writing:** Write the draft manually first, then pass `/no-ai-slop (your draft)` to the agent; use "detect" mode when you only want to see findings and make the call yourself. Make edit mode routine before publishing agent-written prose (the pattern from the source blog's AGENTS.md).

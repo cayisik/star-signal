@@ -28,8 +28,8 @@ A set of 8 Claude "skills" (`SKILL.md` instruction files) published by Ryze AI c
 - Weak maintenance signals: no release tags, `plugin.json` says "0.2.0"; the README install command uses an older repo name (`ryze-open-seo-mcp-claude-skills`), which breaks without GitHub redirects
 
 ## Repo health
-- Last commit: 2026-12-03 · Stars: **13,082** · Forks: **431** · Open issues/PRs: **5** · Latest release: **none** (0 releases/tags; `plugin.json` 0.2.0) · Language: Shell · License: MIT
-- Assessment: **maintained** — created 2026-08-29, 18 commits and 2 contributors total; last commit December 3, 2026, no releases/CI, and issue traffic is largely external promotional/PR requests.
+- **Live (2026-12-22):** Stars: **13,088** · Forks: **432** · Open issues/PRs: **5** · Last commit: **2026-12-03** · Latest release: **none** · Last push: 2026-12-03 · Archived: no
+- Assessment: **active** — Last commit and last push 19 days ago (2026-12-03); no release/CI and a low-pace maintenance of 18 commits total, but within the 30-day threshold.
 
 ## Best practices
 - **Free trial scenario:** Install `claude plugin install open-seo-mcp-skills@ryze-open-seo` in Claude Code, but test `seo-audit` on your own Search Console CSV exports first; only enable the live connector for a single property during a trial period.

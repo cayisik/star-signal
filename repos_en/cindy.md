@@ -28,9 +28,8 @@ Cindy is an open-source project comprising Electron desktop and Expo/React Nativ
 - Because multiple models, accounts, and permissions are involved, you should verify external service and tool permissions before using it on sensitive data
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **10,952** · Forks: **1,440** · Open issues/PRs: **4,611** · Last push: 2026-12-03 · Latest release: **v0.1.155** (2026-12-02)
-- Last commit: October 23, 2026 · Stars: 3,320 · Open issues: 1,906 · Latest release: v0.1.115 (October 23, 2026)
-- Assessment: **Very active, early-stage** — frequent commits and releases; high issue count, rapid product churn, and a separate backend make long-term stability hard to evaluate. Data fetched from GitHub API on October 23, 2026.
+- **Live (2026-12-22):** Stars: **11,379** · Forks: **1,576** · Open issues/PRs: **3,324** · Last commit: **2026-12-22** · Latest release: **v0.1.198** (2026-12-21) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — last commit and last push today (2026-12-22), latest release v0.1.198 came out yesterday (2026-12-21); 3,324 open issues/PRs continue as high volume.
 
 ## Best practices
 - **Scenario:** Personal developer workflow → **How to use:** Try local agents first with "Skip Sign-In", then evaluate separately which features require a cloud account.

@@ -31,10 +31,8 @@ A web scraping framework that bundles fast HTTP requests, stealth browsers, powe
 - **Learning curve:** Learning the Spider + session + proxy + selector layers together is a noticeable jump from `requests` + simple selector habits.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **107,768** · Forks: **11,350** · Open issues/PRs: **21** · Last push: 2026-12-03 · Latest release: **v0.5.2** (2026-11-29)
-- Last commit: **November 17, 2026** (`docs: remove a sponsor`) · Stars: **103,834** · Open issues: **4** · Latest release: **v0.5.1 (November 4, 2026)**, 55 releases
-- Created: October 13, 2024 · ~16 MB · 53 contributors · BSD-3-Clause · PyPI + Docker (pyd4vinci/scrapling)
-- Assessment: **very active** — 2-year track record, regular releases, low open issue count; the risk lies in the scraping targets themselves rather than the library
+- **Live (2026-12-22):** Stars: **110,206** · Forks: **11,636** · Open issues/PRs: **12** · Last commit: **2026-12-21** · Latest release: **v0.5.4** (2026-12-13) · Last push: 2026-12-21 · Archived: no
+- Assessment: **active** — Last commit 2026-12-21, latest release v0.5.4 (2026-12-13), last push 2026-12-21; regular maintenance continues with a 2-year history and 110,206 stars, open issues/PRs dropped to 12.
 
 ## Best practices
 - **Scenario:** First job → **How to use:** Start with `pip install scrapling` and use `Fetcher` if only HTTP is needed (without downloading browsers). Once you see JS is required, add `pip install "scrapling[fetchers]"` + `scrapling install`.

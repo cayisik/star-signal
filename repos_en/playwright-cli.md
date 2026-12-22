@@ -28,9 +28,8 @@ Playwright CLI lets an agent launch a real browser via terminal commands, inspec
 - **Known open issue:** It has been reported that attach can hang without a timeout while waiting for `page.title()` on a half-initialized page
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **15.621** · Forks: **977** · Open issues/PRs: **1** · Last push: 2026-11-30 · Latest release: **v0.1.25** (2026-11-18)
-- Last commit: **19 October 2026** · Stars: **14.681** · Open issues: **1** · Latest release: **v0.1.22 (28 September 2026)**
-- Assessment: **Active, though the CLI is young and at version 0.1.x.** The latest commit landed after the release; test attach, session, and browser-version behavior in your own environment before using it in production/CI.
+- **Live (2026-12-22):** Stars: **16,143** · Forks: **1,022** · Open issues/PRs: **0** · Last commit: **2026-12-21** · Latest release: **v0.1.27** (2026-12-17) · Last push: 2026-12-21 · Archived: no
+- Assessment: **active** — last commit yesterday (2026-12-21), latest release 5 days ago (v0.1.27, 2026-12-17) and 0 open issues/PRs; regular release pace continues.
 
 ## Best practices
 - **Quick smoke test:** Open a named session, take a snapshot of the page, run the critical flow, and save screenshots of passing/failing states.

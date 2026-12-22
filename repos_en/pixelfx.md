@@ -31,8 +31,8 @@ pixelfx delivers game effects—fire, explosions, sword slashes, ice, lightning,
 - Stock effect durations/scales may not match your game's pacing and camera; trimming is almost mandatory for fast-paced combat (independent review)
 
 ## Repo health
-- **Live (2026-12-21):** Stars: **13,525** · Forks: **1,682** · Open issues/PRs: **26** · Last commit: 2026-11-12 · Last push: 2026-11-13 · Latest release: **none** (GitHub releases 404; package.json **0.3.1**) · Archived: no
-- Assessment: **maintained** — a blockbuster launch gathering 13.5K stars in 7 weeks, but no new commits for the past 5–6 weeks and the PR for a known export bug remains unmerged; risky if you expect active ongoing development.
+- **Live (2026-12-22):** Stars: **13,627** · Forks: **1,693** · Open issues/PRs: **26** · Last commit: **2026-11-12** · Latest release: **none** · Last push: 2026-11-13 · Archived: no
+- Assessment: **maintained** — last commit 40 days ago, last push 39 days ago (2026-11-12/13) and no published GitHub release; despite 13.6K stars, development appears stopped for 6 weeks.
 
 ## Best practices
 - **Fast VFX for a browser game:** `npm i github:patch-gg/pixelfx` → set up `createFrame`/`ImageData` → run `createFx(effect, {x, y, palette, flip})` with `fx.update(dt)` + `fx.draw(frame, "back"|"front")` + `composite(...)`; use `createAct` for character hits and apply `act.shake` to the camera.

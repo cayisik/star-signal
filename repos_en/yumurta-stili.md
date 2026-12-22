@@ -32,9 +32,8 @@ An agent skill and rendering engine built to reproduce—by **measuring**—the 
 - **Legal and size notes:** frames in `referans/` are third-party works (acknowledged in README, outside MIT scope)—a gray area for enterprise/commercial use. Nearly all of the 12 MB repo size is media (9.4 MB mp4 + 1.8 MB wav + 1.5 MB jpg), with no Git LFS. Word timestamps require installing torch/transformers (~GB).
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **87** · Forks: **28** · Open issues/PRs: **1** · Last push: 2026-11-21 · Latest release: none
-- Last commit: **November 21, 2026** · Stars: **15** · Open issues: **0** · Latest release: **none** (no tags, `engine/package.json` 0.1.0)
-- Assessment: **very new / experimental** — not an actively developed product, but a single-author reference implementation. Has 2 forks, but community feedback, issues, and discussions have not yet formed; no third-party reviews found.
+- **Live (2026-12-22):** Stars: **141** · Forks: **40** · Open issues/PRs: **1** · Last commit: **2026-11-21** · Latest release: **none** · Last push: 2026-11-21 · Archived: no
+- Assessment: **maintained** — Last commit and last push 31 days ago (2026-11-21), no release; looks like a project left as a one-off publication.
 
 ## Best practices
 - **Verify the sample on your own machine first:** `cd engine && npm install`; then inspect the character/expression sheet with `node faces.mjs is-odasi --zoom`, followed by the 6-frame verification collage via `node render.mjs is-odasi --stills=0.5,6,12,20,30,38 --scale=0.5`. Pass both checks before running a full render.

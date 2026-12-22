@@ -27,9 +27,8 @@ Reads the `usage` field (`input`, `cacheRead`, `cacheWrite`, `output`) from each
 - Despite being version 0.8.0, there are no releases or tags. Config errors are silent: open issue #6 notes that an invalid timezone format is ignored without warning.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **49** · Forks: **0** · Open issues/PRs: **1** · Last push: 2026-11-29 · Latest release: none
-- Last commit: **October 7, 2026** · Stars: **50** · Open issues: **1** · Latest release: **none** (no release published; `package.json` 0.8.0)
-- Assessment: **maintained** — last commit was a month ago; because it depends on a pricing table, stagnation directly turns into accuracy risk.
+- **Live (2026-12-22):** Stars: **51** · Forks: **0** · Open issues/PRs: **1** · Last commit: **2026-11-29** · Latest release: **none** · Last push: 2026-11-29 · Archived: no
+- Assessment: **active** — last commit and push 29 November 2026 (23 days ago); no GitHub release, 1 open issue/PR and an extension tied to a price list.
 
 ## Best practices
 - **Installation:** `dsh plugin --profile web add github:Phant0Meow/dsh-meow-cachebilling` → if pnpm warns about `allowBuilds`, add the key to the profile's `pnpm-workspace.yaml` and retry → `dsh web`.

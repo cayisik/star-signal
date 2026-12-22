@@ -30,8 +30,8 @@ PhoneBox has two parts: a small desktop agent running on your computer (Windows,
 - **Hardware risk:** community threads (Reddit) note battery swelling/overheating risks on old phones kept permanently plugged in; smooth performance isn't guaranteed on every old model
 
 ## Repo health
-- **Live (2026-12-21):** Stars: **18,796** · Forks: **1,848** · Open issues: **18** (1 actual issue, 17 PRs) · Last commit: 2026-12-21 · Latest release: **v0.11.8** (2026-12-19) · Not archived
-- Assessment: **active** — 18.8K stars in 6 weeks, commits nearly every day, multiple releases per week; single main developer, but quick responses on issues/PRs.
+- **Live (2026-12-22):** Stars: **19,011** · Forks: **1,819** · Open issues/PRs: **12** · Last commit: **2026-12-22** · Latest release: **v0.12.0** (2026-12-21) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — last commit and push today (2026-12-22), latest release v0.12.0 came out yesterday (2026-12-21); rapid development continues, reaching ~19K stars in 6 weeks.
 
 ## Best practices
 - **Pilot setup (USB):** Read `setup.sh`/`setup.ps1` before running → download from official releases → enable USB debugging → connect over USB first and verify the dashboard/settings at `http://127.0.0.1:8765`; enable Wi-Fi only after USB works.

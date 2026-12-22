@@ -32,8 +32,8 @@ Converts Word, PowerPoint, Excel (including legacy `.doc`/`.xls`/`.ppt`), OpenDo
 - **Limited official bindings:** Rust, Node, Python, and WASM exist; Go/Java/Ruby have no official packages and must invoke the CLI
 
 ## Repo health
-- **Live (2026-12-21):** Stars: **24,068** · Forks: **1,584** · Last commit: **2026-11-18** · Latest release: **v0.2.5 (2026-11-18)** · Open issues: **65** (+ 93 open PRs) · Created: 2026-08-03
-- Assessment: **maintained** — rapid development from August to November, with the last release and commit on November 18; no commits in December and 93 PRs awaiting response.
+- **Live (2026-12-22):** Stars: **24,072** · Forks: **1,584** · Open issues/PRs: **158** · Last commit: **2026-11-18** · Latest release: **v0.2.5** (2026-11-18) · Last push: 2026-11-18 · Archived: no
+- Assessment: **maintained** — last commit and latest release v0.2.5 on 18 November 2026 (34 days ago); no new commits for a month and 158 open issues/PRs accumulated.
 
 ## Best practices
 - **Preparing mixed office archives for RAG:** Use the `anydoc` CLI or `anydoc.to_markdown_bytes(data)` in Python; catch errors per file, routing `Encrypted`, `NeedsOcr`, and `Unsupported` to a separate queue while logging `Malformed`/`Io` and continuing. Run conversions in a thread pool (GIL is released).

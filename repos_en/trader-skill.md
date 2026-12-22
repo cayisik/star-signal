@@ -36,10 +36,8 @@ An investment research suite for Claude consisting of 11 distinct skills and pur
 - Tax and risk modules perform arithmetic only; they do not replace personal advice, and bad inputs produce bad outputs.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **2,285** · Forks: **482** · Open issues/PRs: **11** · Last push: 2026-10-14 · Latest release: none
-- Last commit: **October 14, 2026** (`5189e79`, single commit) · Stars: **1,088** · Forks: 209 · Open issues: **6** · Latest release: **none**
-- Created: October 14, 2026 · 94 files, ~613 KB · 24 `.py` files · 8 test modules
-- Assessment: **stagnant** — one-off drop; content is mature and tested, but there is no maintenance or issue response
+- **Live (2026-12-22):** Stars: **2,685** · Forks: **579** · Open issues/PRs: **14** · Last commit: **2026-10-14** · Latest release: **none** · Last push: 2026-10-14 · Archived: no
+- Assessment: **maintained** — One-off release: last commit and last push stuck on 2026-10-14 (69 days ago), no GitHub release at all; despite 2,685 stars and 579 forks, no updates for 69 days.
 
 ## Best practices
 - **Scenario:** Initial setup → **How to use:** Set `sec_user_agent` in `trader/config.json` to your name and email (SEC rejects unidentified requests); run tests with `python3 -m unittest discover -s tests`; then reproduce the Berkshire example from the README locally.

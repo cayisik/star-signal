@@ -30,8 +30,8 @@ Monid is a marketplace that lets AI agents access 2,000+ paid tools (web search,
 - As of Sep 2026, missing privacy policy/terms and lack of per-key spend limits are serious enterprise blockers (may have been partially fixed later).
 
 ## Repo health
-- Last commit: 2026-12-03 · Stars: ~6,236 · Open issues: 267 · Latest release: catalog-v0.0.5 (2026-11-03)
-- Assessment: active (regular commits as of Dec 2026, fast-growing team)
+- **Live (2026-12-22):** Stars: **6,070** · Forks: **831** · Open issues/PRs: **258** · Last commit: **2026-12-21** · Latest release: **catalog-v0.0.5** (2026-11-03) · Last push: 2026-12-21 · Archived: no
+- Assessment: **active** — Last commit 2026-12-21 and last push 2026-12-21 keep daily development going; 6,070 stars and 258 open issues/PRs show rapid growth (latest release 2026-11-03).
 
 ## Best practices
 - **Scenario:** Adding your own API to the catalog → **How to use:** Use `connectors/exa` as a template, write `provider.ts` + `endpoints/<name>/endpoint.ts`, record fixtures, and verify offline with `deno task check && deno task test`.

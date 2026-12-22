@@ -30,10 +30,8 @@ A single `CLAUDE.md` file. It contains rules derived from Andrej Karpathy's obse
 - **False sense of security:** a well-written prompt won't compensate for poor architecture or missing tests.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **238,163** · Forks: **23,639** · Open issues/PRs: **139** · Last push: 2026-04-20 · Latest release: none
-- Last commit: **April 20, 2026** (`2c60614`) · Stars: **228,112** · Forks: 22,750 · Open issues: **138** · Latest release: **none**
-- Created: Jan 27, 2026 · **9 files, 20 KB** · no license file
-- Assessment: **stagnant** — content is static and short; no updates for 6 months
+- **Live (2026-12-22):** Stars: **242,511** · Forks: **24,146** · Open issues/PRs: **142** · Last commit: **2026-04-20** · Latest release: **none** · Last push: 2026-04-20 · Archived: no
+- Assessment: **stagnant** — no updates at all since the last commit and push on 20 April 2026 (246 days ago) and no release has ever been published; despite 242,511 stars there is no maintenance signal.
 
 ## Best practices
 - **Scenario:** Using it → **How to use:** Don't copy the file verbatim; take the principles and rewrite them around your project's language/architecture and your team's real pain points. Note the source and date.

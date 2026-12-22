@@ -30,10 +30,8 @@ t3code doesn't build its own agent; it drives agents already installed and logge
 - **T3 Connect cloud relay is a commercial gate:** free tier covers 3 machines; 10 machines require T3 Chat Pro, 100 require Premier. Bypassable via self-hosting/Tailscale, so not "completely free".
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **87,847** · Forks: **15,247** · Open issues/PRs: **4,201** · Last push: 2026-12-03 · Latest release: **v0.1.13** (2026-11-26)
-- Last commit: 1 December 2026 · Stars: 85.7k · Forks: 15k · Open issues: 3,981 · Latest release: v0.1.13 (26 November 2026; nightlies daily)
-- Activity: ~1,466 contributors, 6,700+ PRs merged in the last 30 days; 864 issues opened / 711 closed in the last 7 days
-- Assessment: **active** (extraordinarily fast; meanwhile the issue queue keeps growing)
+- **Live (2026-12-22):** Stars: **107,991** · Forks: **17,975** · Open issues: **2,117** · Open PRs: **3,442** (total 5,560) · Last commit: **2026-12-22** · Latest release: **v0.1.17** (2026-12-19; nightlies daily) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — extraordinarily fast; in 19 days stars rose from 87.8k to 108k while the open issues/PRs queue reached 5,560. Contributions: 475 registered contributors (1,839 with anonymous emails); v0.1.17 = 2,562 changes / 240 contributors; in the last 7 days 1,269 issues opened / 1,119 closed, 4,908 PRs opened / 3,020 merged; npm `t3` package ~46.6k downloads/week (14–20 Dec).
 
 ## Best practices
 - **Scenario:** Running agents on a home Mac mini / VPS and approving from your phone during the day → start the server on that machine with `t3 up`, connect via Tailscale, and pair the mobile app. Prefer Tailscale to avoid T3 Connect's 3-machine cap.

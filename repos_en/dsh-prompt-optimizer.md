@@ -32,10 +32,8 @@ Adds an "optimize" button next to the input box in the DSH web UI. When clicked,
 - **Verification scope:** Passing output tests ran on Windows + real `0.2.2-rc.3`, but everything else relies on the author's own test suite.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **35** · Forks: **3** · Open issues/PRs: **1** · Last push: 2026-11-29 · Latest release: **v0.6.7** (2026-11-29)
-- Last commit: **November 16, 2026** (`3533a78`) · Stars: **33** · Open issues: **1** · Latest release: **v0.6.5 (November 16, 2026)**, 28 releases
-- Founded: August 18, 2026 · ~4.9 MB · 2 contributors · MIT · DSH `>=0.1.0-rc.7 <0.3.0-0` (tested on the `0.2.2-rc.3` line)
-- Assessment: **active but small** — delivers updates within days of each DSH rc, with no community or backup maintainer
+- **Live (2026-12-22):** Stars: **42** · Forks: **3** · Open issues/PRs: **1** · Last commit: **2026-12-19** · Latest release: **v0.7.2** (2026-12-19) · Last push: 2026-12-19 · Archived: no
+- Assessment: **active** — Last commit and v0.7.2 release on 2026-12-19 (3 days ago); stars rose from 35 to 42, small-scale maintenance continues with one open issue/PR.
 
 ## Best practices
 - **Scenario:** Initial setup → **How to use:** `dsh plugin --profile web add @y1x1n/dsh-prompt-optimizer`, then restart `dsh web`. If it doesn't show up, verify the version with `dsh plugin --profile web list`; click "test connection" first in Settings → Plugins → "提示词优化".

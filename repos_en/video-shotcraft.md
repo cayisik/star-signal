@@ -28,8 +28,8 @@ Just tell Claude Code or Codex "make a promo video for my product": the skill ca
 - Watch the version numbers: no tagged semver releases; the latest release tag is `showcase-media` for visuals, so reliable usage may require pinning a commit
 
 ## Repo health
-- Last commit: 2026-12-21 · Stars: **28,180** · Open issues: 8 · Latest release: showcase-media (2026-09-01, a media tag rather than a version tag) · Forks: 2,560
-- Assessment: active — launched July 19, 2026, reached 28,180 stars in five months, with the last commit today (2026-12-21); the shot library was refreshed in October 2026, Motion Workbench landed in September, and JianYing export in August.
+- **Live (2026-12-22):** Stars: **28,314** · Forks: **2,568** · Open issues/PRs: **8** · Last commit: **2026-12-21** · Latest release: **showcase-media** (2026-09-01) · Last push: 2026-12-21 · Archived: no
+- Assessment: **active** — Last commit and last push 2026-12-21 (one day ago); the latest GitHub release is not a version tag but the showcase-media media tag dated 2026-09-01; stars 28,180 → 28,314.
 
 ## Best practices
 - **Fast first video (template path):** Say "make a launch video with the Ink Press template" → screenshots, copy, and logo slot into a verified template, much faster than building a storyboard from scratch.

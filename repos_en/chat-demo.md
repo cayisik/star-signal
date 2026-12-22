@@ -31,10 +31,8 @@ DeepSeek's official web chat client published for its own API. There is no appli
 - **No claim to maturity:** it's literally named "demo" and versioned v0.1.x. No SLA, security audit, accessibility statement, or performance budget; the only protection against data loss is manual export.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **5,624** · Forks: **1,365** · Open issues/PRs: **1** · Last push: 2026-11-24 · Latest release: **v0.1.4** (2026-11-24)
-- Last commit: **November 13, 2026** (v0.1.1) · Stars: **89** · Open issues: **0** · Latest release: **v0.1.1**
-- Opened on November 12, 2026; gained 89 stars / 34 forks in one day. 2 commits, 1 contributor. Assessment: **new and lively, but single-author and unversioned** — valuable as a reference, not mature enough as a daily dependency.
-- Verification boundary: numbers reflect the November 13, 2026 snapshot; the live site and CI definition were checked, the full codebase was not executed, and there are no independent reviews or HN threads.
+- **Live (2026-12-22):** Stars: **5,860** · Forks: **1,451** · Open issues/PRs: **1** · Last commit: **2026-11-24** · Latest release: **v0.1.4** (2026-11-24) · Last push: 2026-11-24 · Archived: no
+- Assessment: **active** — last commit 28 days ago (2026-11-24) and latest release v0.1.4 came out the same day; no new push since then, approaching the 30-day threshold.
 
 ## Best practices
 - **Scenario:** Building your own chat client → read only `src/services/api/` first (`sse.ts`, `parseEvent.ts`, `types.ts`). The protocol itself lives in those three files; you can port it to your own client without touching the UI.

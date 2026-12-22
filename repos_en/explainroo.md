@@ -28,9 +28,8 @@ explainroo is an open-source workflow that lets Claude Code, Codex, and other co
 - Suited to vector-style illustration and UI demo aesthetics; not a photorealistic video generator or traditional video editor
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **1,569** · Forks: **168** · Open issues/PRs: **11** · Last push: 2026-11-30 · Latest release: **v0.6.2** (2026-11-21)
-- Last commit: **October 20, 2026** · Stars: **661** · Open issues: **0** · Latest release: **v0.4.1 (October 20, 2026)**
-- Assessment: **Active but early-stage.** Shipped rapid releases in October; last commit and release share the same date. The "updated" timestamp on GitHub's page does not necessarily reflect new code commits.
+- **Live (2026-12-22):** Stars: **1,714** · Forks: **195** · Open issues/PRs: **12** · Last commit: **2026-11-26** · Latest release: **v0.6.2** (2026-11-21) · Last push: 2026-11-30 · Archived: no
+- Assessment: **active** — last commit 26 days ago (2026-11-26), last push 2026-11-30 and latest release v0.6.2 (2026-11-21); approaching the 30-day threshold but still active.
 
 ## Best practices
 - **Tutorial video:** Draft a short script outline first; listen to and fix scene text and pronunciation before publishing.

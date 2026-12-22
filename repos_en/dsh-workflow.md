@@ -30,9 +30,8 @@ DSH's built-in `workflow` tool essentially says "run a few tasks in parallel thi
 - **Fragile with a steep learning curve:** suffers from a `session.events` crash on 0.1.2-rc.1 (#5) and a missing `inject` error on newer Cordis (#2); meanwhile, trusted-local workflows run with Node host privileges and no sandbox protection.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **159** · Forks: **13** · Open issues/PRs: **6** · Last push: 2026-11-22 · Latest release: **v0.1.3** (2026-08-13)
-- Last commit: **October 14, 2026** (August 13, 2026 on default branch) · Stars: **153** · Open issues: **7** (6 issues + 1 PR) · Latest release: **v0.1.3 (August 13, 2026)**; `v0.1.4` tag has no release
-- Assessment: **stale** — no new releases for roughly three months, none of the open issues have been closed, and 0.2.x adaptation is sitting on a branch.
+- **Live (2026-12-22):** Stars: **160** · Forks: **13** · Open issues/PRs: **6** · Last commit: **2026-11-22** · Latest release: **v0.1.3** (2026-08-13) · Last push: 2026-11-22 · Archived: no
+- Assessment: **maintained** — Last commit and last push 2026-11-22 (30 days ago), while the latest release stayed at v0.1.3 on 2026-08-13 (131 days ago); the 6 open issues have had no new release, looking like light/intermittent maintenance only.
 
 ## Best practices
 - **Scenario:** Pre-install compatibility check → **How to use:** Compare `dsh --version` output against the 0.0.1-rc.2 target in `compatibility.json` (the v0.1.3 release notes say 0.1.0-rc.5); if you're on 0.2.x, don't install it or test the branch in a separate profile.

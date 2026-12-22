@@ -31,9 +31,8 @@ Displays a Markdown file on the server (`~/Desktop/DSH-便條紙.md`) as a tab i
 - Default filename is in Chinese (`DSH-便條紙.md`), which may cause path/encoding issues on non-UTF-8 locales or different operating systems
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **0** · Forks: **0** · Open issues/PRs: **0** · Last push: 2026-08-23 · Latest release: none
-- Last commit: **August 23, 2026** · Stars: **0** · Open issues: **0** (no issues/PRs ever) · Latest release: **npm 0.1.3 (August 23, 2026)**, no GitHub tags · npm last 30 days: ~107 downloads
-- Assessment: **stagnant** — solo developer, single-day development burst; no updates for ~2.5 months, release history exists only on npm
+- **Live (2026-12-22):** Stars: **0** · Forks: **0** · Open issues/PRs: **0** · Last commit: **2026-08-23** · Latest release: **none** · Last push: 2026-08-23 · Archived: no
+- Assessment: **stagnant** — Last commit and last push stuck on 23 August 2026 (121 days ago), no new commits since; no GitHub release ever published and 0 stars.
 
 ## Best practices
 - **Initial setup:** Set the `STICKY_NOTE_FILE` variable to the exact same path in both the service environment and the agent's writer; on a headless server, pick an ASCII and UTF-8-safe path like `~/.dsh/sticky.md` instead of Desktop.

@@ -28,8 +28,8 @@ A tool designed to remove traces indicating AI generation from your own content:
 - Without configuring exclude globs (e.g., agent memory files), the hook operates across a wide surface; every output should be manually verified after cleaning
 
 ## Repo health
-- Last commit: 2026-12-17 · Stars: **30,967** · Forks: **3,433** · Open issues: 46 · Latest release: **v0.7.0** (2026-09-03)
-- Assessment: active — launched August 2026, receives continuous commits and has published releases; however, release cadence lags behind commit velocity.
+- **Live (2026-12-22):** Stars: **31,009** · Forks: **3,433** · Open issues/PRs: **47** · Last commit: **2026-12-17** · Latest release: **v0.7.0** (2026-09-03) · Last push: 2026-12-21 · Archived: no
+- Assessment: **active** — Last commit 2026-12-17 (5 days ago) and last push 2026-12-21; latest release v0.7.0 (2026-09-03) is still in September, release pace lags behind commits; stars 30,967 → 31,009.
 
 ## Best practices
 - **Scenario:** Cleaning agent outputs in a local Claude Code project → **How to use:** Start the service with `make serve`, install the skill (preferably via plugin marketplace), enable the hook in `check` mode first to review findings; only then switch to `clean` mode and exclude paths like memory files via exclude globs.

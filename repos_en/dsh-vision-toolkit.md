@@ -30,9 +30,8 @@ Adds 10 vision tools and the `vision-skills` skill to text-only models in DeepSe
 - **Cost and data retention:** each inspection is a separate multimodal request without accumulated context, meaning long OCR requires many requests. `reasoningEffort` increases tokens and latency; `store: false` only applies to Responses, and the provider's own retention policy still applies.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **960** · Forks: **49** · Open issues/PRs: **2** · Last push: 2026-11-29 · Latest release: **v0.1.54** (2026-11-29)
-- Last commit: **October 26, 2026** · Stars: **926** · Open issues: **10** · Latest release: **v0.1.48** (October 26, 2026, 42 releases)
-- Assessment: **active but under compatibility pressure** — 42 releases in 2.5 months with issues opened up to November 3; however, the last commit is 10 days old and most open issues concern DSH rc compatibility.
+- **Live (2026-12-22):** Stars: **961** · Forks: **48** · Open issues/PRs: **4** · Last commit: **2026-12-19** · Latest release: **v0.1.56** (2026-12-19) · Last push: 2026-12-19 · Archived: no
+- Assessment: **active** — Last commit and latest release v0.1.56 on 2026-12-19 (3 days ago), last push the same day; 4 open issues/PRs.
 
 ## Best practices
 - **Scenario:** Pre-install compatibility → **How to use:** Check your version with `dsh --version`; if it isn't in `dsh.compatibility.dsh` inside `package.json`, pin DSH to a supported rc (#185).

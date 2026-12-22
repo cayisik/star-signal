@@ -30,8 +30,8 @@ Our Free Model (OFM) is a local model gateway that runs as a DeepSeek Harness (D
 - Platform and maturity: the macOS build is unsigned and community-produced (triggers Gatekeeper on first launch); v3.2.1 shipped as an emergency fix for a DSH main-process deadlock in 3.1.5/3.2.0, indicating high release churn.
 
 ## Repo health
-- Last commit: 2026-12-21 · Stars: **100,445** · Open issues: 86 · Forks: 2,925 · Latest release: v3.2.1 (2026-12-21) · Not archived, created 2026-09-24
-- Assessment: active — launched September 2026 with 100,445 stars in ~3 months; near-daily commits and frequent releases (v3.2.x), though emergency hotfixes and security/privacy debates call for caution on maturity.
+- **Live (2026-12-22):** Stars: **100,665** · Forks: **2,940** · Open issues/PRs: **86** · Last commit: **2026-12-21** · Latest release: **v3.2.3** (2026-12-21) · Last push: 2026-12-21 · Archived: no
+- Assessment: **active** — Last commit and v3.2.3 release on 2026-12-21 (1 day ago); stars rose from 100,445 to 100,665, daily commit and release pace continues.
 
 ## Best practices
 - **Start in an isolated profile:** Set it up first in a separate DSH profile on a single non-sensitive repo, inspect dashboard requests and network boundaries (`docs/privacy-and-network.md`) for a week, then move to daily work.

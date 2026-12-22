@@ -27,9 +27,8 @@ Harp is an unofficial fork of the open-source Warp terminal. It replaces the tab
 - Source, signatures, and network behavior should be evaluated before trusting the downloaded app; having no Harp-owned servers does not mean upstream Warp services aren't used
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **726** · Forks: **45** · Open issues/PRs: **9** · Last push: 2026-11-10 · Latest release: **v0.1.8** (2026-10-29)
-- Last commit: October 21, 2026 · Stars: 589 · Open issues: 8 · Latest release: v0.1.3 (October 21, 2026)
-- Assessment: **Active, but early-stage** — newly created repo with signs of rapid churn; stability and long-term support are not yet proven. Data fetched from the GitHub API on October 23, 2026.
+- **Live (2026-12-22):** Stars: **732** · Forks: **45** · Open issues/PRs: **9** · Last commit: **2026-11-10** · Latest release: **v0.1.8** (2026-10-29) · Last push: 2026-11-10 · Archived: no
+- Assessment: **maintained** — last commit 10 November 2026 (42 days ago), latest release 29 October 2026; no new commit/release for 6 weeks, 9 open issues/PRs remain.
 
 ## Best practices
 - **Scenario:** Running Claude Code and Codex in parallel on macOS → **How to use:** Install in a separate test environment first; verify the "needs you" and completed states with real tasks.

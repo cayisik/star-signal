@@ -31,8 +31,8 @@ EffectCraft is a free motion graphics and compositing application modeled on Ado
 - **Origin and sustainability questions:** part of the 13-app ArtCraft suite built largely with AI agents (Claude Opus 5.5) in 10 days; Hacker News comments question whether maintenance will last a year (community opinion, not proof)
 
 ## Repo health
-- Last commit: 2026-12-20 · Stars: **10,023** · Open issues: 1,677 (1,090 issues + 587 PRs) · Latest release: **v0.27.0** (2026-12-20; daily nightlies continue)
-- Assessment: active — created October 1, 2026, 10,023 stars and 4,883 forks in ~2.5 months; last push 2026-12-21, weekly release cadence.
+- **Live (2026-12-22):** Stars: **10,058** · Forks: **4,892** · Open issues/PRs: **1,621** · Last commit: **2026-12-22** · Latest release: **v0.27.0** (2026-12-20) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — last commit today (2026-12-22), latest release v0.27.0 2 days ago (2026-12-20); daily development and frequent release pace continue.
 
 ## Best practices
 - **Scenario:** Personal motion graphics looking to leave AE → **How to use:** Download your platform's installer from getartcraft.com/apps/effectcraft or Releases (macOS Apple silicon/Intel, Windows MSI, Linux AppImage/Flatpak/deb). Store work as `.ecproj` JSON so you can diff and roll back if anything breaks.

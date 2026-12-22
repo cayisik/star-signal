@@ -30,8 +30,8 @@ Released by Anthropic as a research preview, Rattle is a Rust-like language exte
 - **Community backlash:** PR #27 titled "No Thanks," proposing to delete the entire repository, is open with 1,473 comments (Dec 17–21, 2026), alongside heated discussions on Hacker News. Rapid star growth here signals controversy rather than adoption
 
 ## Repo health
-- **Live (2026-12-21):** Stars: **27,700** · Forks: **2,168** · Open issues/PRs: **522** · Last commit: December 17, 2026 · Latest release: no published releases (releases 404) · Created: December 17, 2026
-- Assessment: **stagnant** — a four-day-old research preview, but the README explicitly states it will not be maintained or accept contributions; last push stalled on December 17, 2026, with no releases cut.
+- **Live (2026-12-22):** Stars: **30,256** · Forks: **2,459** · Open issues/PRs: **618** · Last commit: **2026-12-17** · Latest release: **none** · Last push: 2026-12-17 · Archived: no
+- Assessment: **active** — last commit 5 days ago (2026-12-17) and 30,256 stars; however there is no published release (releases 404) and the README says it will not be maintained.
 
 ## Best practices
 - **Try the proof assistant first:** Before installing the whole compiler, build the `antt/` directory with Cargo (~16 minutes, per the author) and check true/false claims to see what AnTT does; commit to the 32 GiB RAM Rattle bootstrap only if your research goal is clear.

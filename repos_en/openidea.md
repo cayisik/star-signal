@@ -29,9 +29,8 @@ OpenIDEA is a cross-platform (macOS, Windows, Linux) desktop IDE aiming to prese
 - Immature product risk: a daily release/nightly build cadence increases the chance of breaking changes and regressions; legal/ethical debate also continues over naming and UI similarity
 
 ## Repo health
-- Last commit: December 21, 2026 · Stars: **16,114** · Forks: 1,589 · Open issues/PRs: 525 · Latest release: v0.1.62 (December 21, 2026)
-- Assessment: active — Last push and latest release on the same day; daily nightly builds and frequent main releases, though issue load is high and the project is only 2 months old.
-- Not archived on GitHub API; language TypeScript, license Apache-2.0; verified December 21, 2026.
+- **Live (2026-12-22):** Stars: **16,262** · Forks: **1,604** · Open issues/PRs: **554** · Last commit: **2026-12-22** · Latest release: **v0.1.62** (2026-12-21) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — Last commit and last push on 2026-12-22 (today), latest release v0.1.62 published on 2026-12-21; opened on 21 October 2026, the repo reached 16,262 stars in 2 months and daily release pace continues.
 
 ## Best practices
 - **Scenario:** Tired of IntelliJ but don't want switching costs → **How to use:** Install the latest main release (v0.1.62) first and try it for a week on a small side repo rather than your main project; compare the keymap and Git/terminal flow against your own workflow.

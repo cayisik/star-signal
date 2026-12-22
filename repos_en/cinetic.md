@@ -31,11 +31,8 @@ A motion design skill installed inside your coding agent (Claude Code, Codex). Y
 - **Visual ceiling:** since everything is drawn in code, there are no photorealistic humans/faces or photographic imagery; without brand/reference assets, output stays stylized.
 
 ## Repo health
-- Last commit: December 19, 2026 · Stars: **5,687** · Open issues: **17** · Latest release: **v3.0.0 (December 16, 2026)**
-- Launched September 28, 2026; 5,687 stars and 369 forks in ~3 months. Last content commit was December 16 ("Codex plugin + 60-second cut"); December 19 was sponsor docs only.
-- Contributions: Leonxlnx 1,205 commits; ThomasKirst 3, mogheess 1 — effectively solo.
-- Release line: v1.1.0 (Oct 18) → v1.5.1 (Nov 4) → v2.0.0 (Nov 29) → v3.0.0 (Dec 16). 498 files; topics: agent-skills, claude-code, launch-video, motion-design, remotion.
-- **Assessment: active and fast-moving, but one-person.** Viral momentum during launch week; weigh the solo maintainer and fresh bug queue before committing to a production dependency.
+- **Live (2026-12-22):** Stars: **9,333** · Forks: **593** · Open issues/PRs: **42** · Last commit: **2026-12-19** · Latest release: **v3.0.0** (2026-12-16) · Last push: 2026-12-19 · Archived: no
+- Assessment: **active** — last commit 2026-12-19 (3 days ago), latest release v3.0.0 came out on 2026-12-16; reached 9,333 stars in ~3 months since its opening on 28 September.
 
 ## Best practices
 - **Scenario:** 20-second feature film (translator example) → **How to use:** state the exact change clearly in the brief ("friendly tone instead of formal German"), specify dimensions and duration, and ask for the editable source and credits file alongside the video.

@@ -30,9 +30,8 @@ Adds a ⚡ button next to the DSH Web/Desktop input box; clicking it lists insta
 - **Single main developer:** two of the 3 contributor records belong to the same account; an open PR (Russian translation) has been waiting since October 13; no TUI support, web/desktop only.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **46** · Forks: **7** · Open issues/PRs: **6** · Last push: 2026-10-27 · Latest release: **v0.5.29** (2026-10-27)
-- Last commit: **October 27, 2026** · Stars: **43** · Open issues: **1** (0 issues + 1 PR) · Latest release: **v0.5.29 (October 27, 2026)**, 13 releases total
-- Assessment: **active** — latest release 9 days ago and 12 issues closed; however, the open PR and solo maintenance pace are slow.
+- **Live (2026-12-22):** Stars: **46** · Forks: **7** · Open issues/PRs: **11** · Last commit: **2026-12-14** · Latest release: **v0.5.30** (2026-12-06) · Last push: 2026-12-14 · Archived: no
+- Assessment: **active** — Last commit 2026-12-14 (8 days ago), latest release v0.5.30 (2026-12-06); open issues/PRs rose from 6 to 11 but weekly maintenance continues.
 
 ## Best practices
 - **Scenario:** Installation → **How to use:** `dsh plugin --profile web add dsh-skill-picker@0.5.29`; restart `dsh web`, then press `Ctrl+F5` in the browser. Pin the version instead of using the bare name.

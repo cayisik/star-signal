@@ -34,11 +34,8 @@ An "agent skill" named `/awwwards`—an instruction package loaded into agents l
 - **Executes code on your machine:** because the skill runs builds and scripts, reading `awwwards/SKILL.md` before installing is recommended (the README itself notes this)
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **1,706** · Forks: **83** · Open issues/PRs: **0** · Last push: 2026-11-30 · Latest release: none
-
-- Last commit: Oct 13, 2026 (3 days ago) · Stars: 351 · Forks: 10 · Open issues: 0 · Latest release: none
-- 20 commits and 351 stars in 3 days = a viral launch. Single-maintainer (`juliobsz`) project.
-- **Assessment:** Very active but very young — too early to call it "maintained"; currently in "fast-moving new project" territory
+- **Live (2026-12-22):** Stars: **2,060** · Forks: **107** · Open issues/PRs: **1** · Last commit: **2026-12-09** · Latest release: **none** · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — Last push today (2026-12-22), last commit 2026-12-09 (13 days ago); live development continues with 2,060 stars, 107 forks and only 1 open issue.
 
 ## Best practices
 

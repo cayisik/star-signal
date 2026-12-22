@@ -31,8 +31,8 @@
 - Does not generate video by itself; reproduction requires additional tools (`capsule-cinema` / Hypit / Remotion) and their model costs
 
 ## Repo health
-- **Live (2026-12-21):** Stars: **20,772** · Forks: 2,923 · Open issues: 8 · Last commit: 2026-12-19 · Latest release: **v0.1.0** (2026-11-11) · Created: 2026-10-29
-- Assessment: **active** — 20K stars in 7 weeks, last commit 2 days ago, patches landing within days of issues; still at v0.1 level and moving fast.
+- **Live (2026-12-22):** Stars: **20,949** · Forks: **2,944** · Open issues/PRs: **7** · Last commit: **2026-12-22** · Latest release: **v0.1.0** (2026-11-11) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — Last commit today (2026-12-22), latest release v0.1.0 (2026-11-11) unchanged for over a month; interest continues with 20,949 stars and 2,944 forks, but the project is still at v0.1 level.
 
 ## Best practices
 - **Free pilot first:** Run `decompose` on a short (30–60s) video for which you have the original file, and inspect confidence scores in `report.html`. Consider attaching a vision model for scenes below 60%.

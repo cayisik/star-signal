@@ -31,9 +31,8 @@ Edge0 is an inference framework for sparse (MoE) large language models that keep
 - Known open bugs: Metal release exiting during prefill on M2 Ultra (#322), crashes on Windows with tool-calling requests (#244), Windows blocking unsigned executables (#207), pending AMD/Vulkan support (#197), and iOS sample app freezes (#363)
 
 ## Repo health
-- **Live 2026-12-21:** Last commit: 2026-12-01 · Stars: **11,248** · Open issues/PRs: 15 · Latest release: **v0.3.2** (2026-11-28)
-- Assessment: active — created September 8, 2026, ~11.2K stars in ~3.5 months; 5+ releases and nearly daily commits over the past 2 months, though the last commit was 20 days ago, open issue count is low, and issues mostly concern platform/performance reports
-- Other: 1,505 forks · 666 watchers · 1 open PR · default branch `main` · Windows/macOS app on GitHub Releases
+- **Live (2026-12-22):** Stars: **11,429** · Forks: **1,509** · Open issues/PRs: **16** · Last commit: **2026-12-01** · Latest release: **v0.3.2** (2026-11-28) · Last push: 2026-12-01 · Archived: no
+- Assessment: **active** — Last commit and last push 2026-12-01 (21 days ago), latest release v0.3.2 on 2026-11-28; opened on 8 September 2026, the repo has reached 11,429 stars and 1,509 forks in 3.5 months, within the 30-day threshold.
 
 ## Best practices
 - **First trial (single NVIDIA card):** Clone the repo, follow the Linux/Windows build steps for `edge0-strata` followed by `edge0-infer`; pass a model folder (e.g., `Edge0-145B-q3k`) directly to `edge0-infer serve --model ...`, verify `Listening: http://127.0.0.1:8000`, and run a smoke test with `curl` using model name `edge0_145b`.

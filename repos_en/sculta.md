@@ -28,8 +28,8 @@ Sculta is a single-binary modeling engine that lets AI agents produce watertight
 - Surface inconsistencies: the `inspect` command is missing from the npm/WASM package (native only); on the MCP side, mind the host process's file-read boundary — the host process resolves paths named by the agent
 
 ## Repo health
-- Last commit: 2026-12-21 · Stars: **34,672** · Open issues: 322 · Latest release: v0.4.7 (2026-12-14)
-- Assessment: active — created 2026-12-02, not archived; forks: 2,653; daily pushes and releases every few days, though the project is still weeks old and 322 open issues is high
+- **Live (2026-12-22):** Stars: **35,454** · Forks: **2,713** · Open issues/PRs: **280** · Last commit: **2026-12-22** · Latest release: **v0.4.7** (2026-12-14) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — Last commit and push today (2026-12-22), latest release v0.4.7 8 days ago (2026-12-14); in the 20-day-old repo there are 35,454 stars and 280 open issues/PRs.
 
 ## Best practices
 - **Generating parts with an agent:** Preload `SKILL.md`/`sculta spec` output into the agent first (it reverses the cold-discovery token cost) → run in strict mode via `npx -y sculta-3d eval --strict --out parca.glb --render onizleme.png`, and verify `WT=ok` and the expected `g=` (hole/genus) count.

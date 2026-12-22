@@ -32,10 +32,8 @@ A desktop application that generates speech on your own computer without sending
 - **"646 languages" is an engine claim:** Language count and quality vary by engine; Turkish quality depends on the engine you pick and is not uniform.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **121,986** · Forks: **13,638** · Open issues/PRs: **16** · Last push: 2026-12-03 · Latest release: **v0.5.8** (2026-11-12)
-- Last commit: **November 18, 2026** · Stars: **113,796** · Open issues/PRs: **49** (most real issues are bug reports from the last 4 days) · Latest release: **v0.5.8** (November 12, 2026; `v0.5.9-beta.6` on the way)
-- Founded: April 9, 2026 · 12,660 forks · 169 contributors · 596k downloads and 103k Docker pulls per site · Trendshift #1 repo of the month
-- Assessment: **active** — daily commits, weekly betas, fast issue triage; maturity and long-term stability are not yet proven
+- **Live (2026-12-22):** Stars: **133,540** · Forks: **14,999** · Open issues/PRs: **24** · Last commit: **2026-12-22** · Latest release: **v0.6.1** (2026-12-12) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — Last commit and push today (2026-12-22), latest release v0.6.1 10 days ago (2026-12-12), stars 121,986 → 133,540; moved: debpalash/voicestudio → debpalash/VoiceStudio (case only).
 
 ## Best practices
 - **Scenario:** First setup on Apple Silicon Mac → **How to use:** `brew tap debpalash/tap && brew install --cask debpalash/tap/voicestudio`; after opening, verify you see `mps` and "GPU active" under Settings → Performance → Device. On first launch, download only the default OmniVoice model and add other engines as needed.

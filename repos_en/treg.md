@@ -29,8 +29,8 @@ treg is a tool registry and call proxy that aggregates external services needed 
 - **Weak independent community proof:** The project is very new (~5 months); almost no firsthand user complaints or reviews exist yet, and existing write-ups are mostly promotional posts and vendor blogs
 
 ## Repo health
-- **Live (2026-12-21):** Stars: **11,182** · Forks: **1,318** · Open issues/PRs: **671** · Last commit: 2026-12-21 · Latest release: **v1.3.3** (2026-12-21) · Created: 2026-07-15 · Size: ~181 MB
-- Status: **active** — commits and a release today (December 21, 2026); very rapid development, high issue load, not archived.
+- **Live (2026-12-22):** Stars: **11,213** · Forks: **1,325** · Open issues/PRs: **674** · Last commit: **2026-12-22** · Latest release: **v1.3.3** (2026-12-21) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — Last commit today (2026-12-22) and latest release v1.3.3 (2026-12-21); very fast development continues, the load of 674 open issues/PRs stands out.
 
 ## Best practices
 - **Pilot hosted first, then self-host:** `curl -fsSL https://treg.to/install.sh | sh` → `treg login` → `treg catalog search "..."` → `treg call ...` → `treg balance`. Measure cost and quality on hosted for a week before moving to your own server (Fernet key, Postgres, backups, dashboard build).

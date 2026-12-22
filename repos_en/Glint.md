@@ -31,8 +31,8 @@ Glint is a compact indicator app that sits in the notch (the black camera cutout
 - **Name collision:** Other repos named "Glint" exist on GitHub (a Mac memory app, Dynamic Island, menu bar AI assistant), muddying search results.
 
 ## Repo health
-- Last commit: **December 16, 2026** · Stars: **2** · Open issues: **0** · Latest release: **v0.1.0** (December 16, 2026, DMG + SHA-256)
-- Assessment: **new/active start** — fresh initial release, tests are present, but single developer and single release; maturity is still low.
+- **Live (2026-12-22):** Stars: **4** · Forks: **1** · Open issues/PRs: **0** · Last commit: **2026-12-19** · Latest release: **v0.2.2** (2026-12-18) · Last push: 2026-12-19 · Archived: no
+- Assessment: **active** — opened on 2026-12-15, the repo reached v0.2.2 in 4 days (2026-12-18) and last committed 3 days ago (2026-12-19); a young single-developer project with low maturity.
 
 ## Best practices
 - **Scenario:** Checking Claude + Codex quotas at a glance → **How to use:** Right-click the notch and open "Glint Ayarları" → "Servisler" to enable your desired providers individually, reviewing each provider's permission step; click "Yeniden tara" if you installed a provider app later. Compact view shows the lowest remaining percentage; click the notch to view both windows, press Esc to close.

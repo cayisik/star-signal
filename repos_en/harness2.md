@@ -35,10 +35,8 @@ Treats the system surrounding an agent (system prompt, guardrails, memory, tool 
 - **Measurement drift:** Changing the judge model changes results; comparisons are invalid unless `--k`, `--mode`, seed, subset, and executor are held constant.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **26,593** · Forks: **2,651** · Open issues/PRs: **200** · Last push: 2026-11-02 · Latest release: none
-- Last commit: **November 2, 2026** · Stars: **22,716** · Forks: 2,262 · Open issues: **38** (151 including PRs) · Open PRs: **113**
-- Latest release: **none (v0.1.0)** · 21 commits · 11 contributors · Created October 6, 2026, first commit October 8 · ~7.1 MB
-- Assessment: **active but early research code** — regular commits, no releases or CI; PR/issue backlog exceeds maintenance capacity.
+- **Live (2026-12-22):** Stars: **31,862** · Forks: **3,158** · Open issues/PRs: **236** · Last commit: **2026-11-02** · Latest release: **none** · Last push: 2026-11-02 · Archived: no
+- Assessment: **maintained** — last commit and last push 2 November 2026 (50 days ago), no release and 236 open issues/PRs accumulated; the 30-day threshold has passed so it no longer counts as active.
 
 ## Best practices
 - **Scenario:** Verifying installation → **How to use:** Run `uv venv --python 3.12 .venv && uv pip install -e '.[render]'`, then `harness2-demo --k 1` (k=2 is currently broken due to #185); the demo needs no credentials.

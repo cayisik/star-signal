@@ -30,8 +30,8 @@ When you point Craft Anything at a target (a website, desktop/mobile app, game, 
 - **High barrier to entry:** Rust 1.97+ (when building from source), many system packages on Debian/Ubuntu; Deep mode requires installing external tools like Ghidra separately
 
 ## Repo health
-- Last commit: December 19, 2026 · Stars: **54,566** · Forks: **10,712** · Open issues: **714** · Latest release: **v0.7.0** (December 8, 2026)
-- Assessment: active — launched October 31, 2026 and reached 54,566 stars in ~7 weeks; daily commits and alpha releases continue, though issue volume is high and the project is still early alpha.
+- **Live (2026-12-22):** Stars: **54,787** · Forks: **10,742** · Open issues/PRs: **683** · Last commit: **2026-12-22** · Latest release: **v0.7.0** (2026-12-08) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — Last commit 2026-12-22 (today), latest release v0.7.0 (2026-12-08); 54,787 stars in 7 weeks since 31 October 2026, 683 open issues accumulated.
 
 ## Best practices
 - **Pilot with a small target:** Start in Clean room mode on a single-page site or simple game (e.g., Snake) → read the comparison checklist → approve fixes one by one. Don't jump straight into Deep mode on a large target on your first try.

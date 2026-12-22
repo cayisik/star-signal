@@ -30,8 +30,8 @@ Turns Claude Code, Cursor, Codex, or any MCP client into a "video editor": runs 
 - **Single-author ecosystem risk:** the repo and ~10+ sibling "skills" (remotion-ffmpeg, subtitle, thumbnail, qc…) belong to one developer (kajisho5); real-device Windows corpus is not fully verified (issue #143). No independent/critical community reviews found; existing write-ups are promos and blog reviews
 
 ## Repo health
-- Last commit: December 19, 2026 · Stars: **18,247** (forks: 1,385) · Open issues: 14 (18 via API, 4 are PRs) · Latest release: v4.40.43 (December 19, 2026)
-- Assessment: active — created September 3, 2026, 18.2K stars and 356 releases in ~3.5 months; near-daily development, but carries very high release/API churn and single-maintainer bus-factor risk.
+- **Live (2026-12-22):** Stars: **18,439** · Forks: **1,387** · Open issues/PRs: **24** · Last commit: **2026-12-19** · Latest release: **v4.40.43** (2026-12-19) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — last commit and latest release v4.40.43 on 2026-12-19, last push 2026-12-22; near-daily development continues.
 
 ## Best practices
 - **Verify installation:** `npx ffmpeg-skill setup` → `npx ffmpeg-skill doctor --json`. `ok: false` can be misleading due to a single missing filter; check each tool's `usable` value under `tools` (e.g., if `caption` is "no" on macOS, run `brew install ffmpeg-full`).

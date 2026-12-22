@@ -29,9 +29,8 @@ A skill (capability file) built for Claude Code and Claude.ai. Once installed, y
 - No CONTRIBUTING, changelog, or tests; with 0 open issues, maintenance responsiveness can't be observed either
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **389** · Forks: **25** · Open issues/PRs: **0** · Last push: 2026-10-04 · Latest release: **v1.0.0** (2026-10-04)
-- Last commit: Oct 4, 2026 · Stars: 182 · Open issues: 0 · Latest release: v1.0.0 (Oct 4, 2026)
-- Assessment: **stagnant (one-off release)** — gaining 182 stars in 11 days shows good momentum, but there has been no development since release day
+- **Live (2026-12-22):** Stars: **410** · Forks: **28** · Open issues/PRs: **0** · Last commit: **2026-10-04** · Latest release: **v1.0.0** (2026-10-04) · Last push: 2026-10-04 · Archived: no
+- Assessment: **maintained** — no commits for 79 days since the one-off v1.0.0 release (2026-10-04); no open issues/PRs.
 
 ## Best practices
 - **Scenario:** Hero visual / demo object → **How to use:** Specify the interaction clearly in the prompt: use the object + part + output pattern like "iso figure of a kitchen timer with minute buttons and a display that counts down".

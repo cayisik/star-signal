@@ -30,9 +30,8 @@ A memory layer that persists facts that need to be remembered across DeepSeek Ha
 - Single developer (163 commits) and supporting a wide range of versions from `0.1.2`–`0.2.2` simultaneously creates significant maintenance overhead. Because the snapshot is frozen, memories added mid-session are not reflected in the prompt during that session.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **147** · Forks: **4** · Open issues/PRs: **4** · Last push: 2026-12-01 · Latest release: **v0.5.34** (2026-11-23)
-- Last commit: **November 5, 2026** · Stars: **142** · Open issues: **0** · Latest release: **v0.5.30 (November 5, 2026)**, 36 total
-- Assessment: **active** — nearly daily releases, zero open issues, and 187 tests; however, the version is still 0.x and the support matrix is wide.
+- **Live (2026-12-22):** Stars: **147** · Forks: **4** · Open issues/PRs: **3** · Last commit: **2026-12-21** · Latest release: **v0.6.6** (2026-12-21) · Last push: 2026-12-21 · Archived: no
+- Assessment: **active** — last commit 21 December 2026 (yesterday) and v0.6.6 published the same day; near-daily release pace continues, 3 open issues/PRs.
 
 ## Best practices
 - **Scenario:** Initial setup → **How to use:** `dsh plugin --profile web add dsh-memento`; verify the entry with `dsh --profile web --dump-config | grep -A3 'id: memento'` and confirm `$DSH_HOME/dsh-memento/memory.db` has `0600` permissions.

@@ -30,10 +30,8 @@ AI agents can generate images and code, but they cannot "hear" the audio they pr
 - **No GUI:** Output is terminal/JSON; there is no visual listening interface for design teams (the gallery is a static page).
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **6,351** · Forks: **468** · Open issues/PRs: **3** · Last push: 2026-11-22 · Latest release: **v1.0.0** (2026-11-20)
-- Last commit: **October 22, 2026** · Stars: **3,921** · Forks: 248 · Open issues: **4** · Open PRs: **10** · Merged PRs: 3
-- Latest release: **v0.4.0 (October 22, 2026)**, 3 total · 40 commits · 1 contributor · 5,751 downloads
-- Assessment: **stalled / early** — shipped quickly after the initial release, then stopped; PR queue has backed up.
+- **Live (2026-12-22):** Stars: **7,624** · Forks: **624** · Open issues/PRs: **8** · Last commit: **2026-12-19** · Latest release: **v1.0.0** (2026-11-20) · Last push: 2026-12-19 · Archived: no
+- Assessment: **active** — Last commit and last push 2026-12-19 (3 days ago), latest release v1.0.0 on 2026-11-20; it rose from 6.3k to 7,624 stars and 624 forks, and picked up again with 8 open issues/PRs.
 
 ## Best practices
 - **Scenario:** Verifying an agent's sound selection → **How to use:** Run `earshot match file.ogg "deep thocky mechanical key sound" --alts "..."` to inspect the verdict and z-score; don't rely on a "strong" verdict alone—compare against alternatives.

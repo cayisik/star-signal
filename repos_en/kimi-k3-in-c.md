@@ -30,8 +30,8 @@ Runs Kimi K3's 1.56 TB (2.78T-parameter) official checkpoint on a single CPU wit
 - Ambiguous community expectations: HN/Reddit feedback centers on "impressive engineering, but electricity costs exceed API fees" and "the 8 GB claim is misleading—the real requirement is 2 TB of disk"; even the author's own notes say "I built this to understand it, not to use it"
 
 ## Repo health
-- Last commit: 2026-11-16 · Stars: **13,426** · Open issues: 8 · Latest release: **v2.0.0** (2026-11-15) · Forks: 2,084 · Created: 2026-08-01
-- Assessment: **active** — launched in August 2026, 13K stars in ~3.5 months; two major releases v1.0.0 → v2.0.0, last push ~5 weeks ago; most open issues are PRs/announcements/suggestions with no sign of destructive maintenance debt.
+- **Live (2026-12-22):** Stars: **13,435** · Forks: **2,086** · Open issues/PRs: **8** · Last commit: **2026-11-16** · Latest release: **v2.0.0** (2026-11-15) · Last push: 2026-11-16 · Archived: no
+- Assessment: **maintained** — Last commit 36 days ago (2026-11-16), latest release v2.0.0 came out on 2026-11-15; dropped from active to maintained class as the 30-day threshold passed, only 8 open issues.
 
 ## Best practices
 - **Verify weightless first:** Run `make -j && make test`; don't start downloading 1.56 TB until you see "ALL WEIGHTLESS TESTS PASSED". This proves in 1 minute that the engine matches the reference and your compiler generates AVX2/NEON properly.

@@ -31,9 +31,8 @@ A comprehensive application designed to plan gym workouts, log sets, and track p
 - Single-maintainer risk: releases and architectural decisions rest with one developer; as the project grew rapidly, long-term sustainability isn't proven yet.
 
 ## Repo health
-- Stars: **27,197** (2026-12-21 live API) · Forks: 3,736 · Last commit: 2026-12-13 · Open issues/PRs: 514 (256 issues + 258 PRs) · Latest release: **v1.4.7** (2026-12-13)
-- Assessment: active
-- Launched July 18, 2026 and reached 27k stars in 5 months; last push 2026-12-20, releases every 2–4 weeks (v1.4.3 → v1.4.7). High maintenance velocity, though single maintainer + 500+ open items pose an operational risk.
+- **Live (2026-12-22):** Stars: **27,256** · Forks: **3,751** · Open issues/PRs: **534** · Last commit: **2026-12-13** · Latest release: **v1.4.7** (2026-12-13) · Last push: 2026-12-20 · Archived: no
+- Assessment: **active** — Last push 2 days ago (2026-12-20), last commit and latest release 9 days ago (v1.4.7, 2026-12-13); release pace continues but 534 open issues/PRs create operational load.
 
 ## Best practices
 - **Server setup:** Clone the repo, create `.env` from `.env.example`, put your HTTPS domain in `RP_ID` and `ORIGIN`, run `docker compose up -d`, and set `INVITE_ONLY=1` and `FIRST_USER_ADMIN=1` before the first profile.

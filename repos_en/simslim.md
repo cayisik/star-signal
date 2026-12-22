@@ -30,8 +30,8 @@ A freshly booted iOS simulator spawns ~180 background services such as Siri, Spo
 - Young project (launched July 2026): CLI/API is evolving rapidly, Xcode/simulator updates can introduce breakage, and the documented recovery for an intermediate state after an interrupted run is `off` + retry.
 
 ## Repo health
-- Last commit: 2026-11-30 · Stars: ~4,541 · Open issues: 6 · Latest release: v0.15.0 (2026-11-17)
-- Assessment: active (regular commits and releases; iOS 27 memory issues are being tracked in issue #73)
+- **Live (2026-12-22):** Stars: **5,103** · Forks: **199** · Open issues/PRs: **1** · Last commit: **2026-12-18** · Latest release: **v0.18.0** (2026-12-18) · Last push: 2026-12-18 · Archived: no
+- Assessment: **active** — Last commit 2026-12-18 (4 days ago) and v0.18.0 released the same day; regular release pace continues with 1 open issue.
 
 ## Best practices
 - **Scenario:** Spinning up 10 simulators per CI job → **How to use:** Slim once and cache the simulator (maintainer recommendation; `mobai-ci sim prepare`), booting from cache instead of slimming from scratch on every run.

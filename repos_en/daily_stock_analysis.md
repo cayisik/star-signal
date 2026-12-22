@@ -33,10 +33,8 @@ A system that automatically scans a watchlist of A-shares (A股), Hong Kong, US,
 - Regulation: Output from a tool operating on China/A-share data may be subject to investment advisory regulations in your jurisdiction.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **75,791** · Forks: **59,372** · Open issues/PRs: **50** · Last push: 2026-12-02 · Latest release: **v3.35.0** (2026-11-16)
-- Last commit: **October 31, 2026** (`db0570e`) · Stars: **67,403** · Forks: 55,818 · Open issues: **49** · Latest release: **v3.33.0 (October 15, 2026)**
-- Created: January 10, 2026 · 655 `.py` · CI + Docker image · arXiv:2608.26990
-- Assessment: **active** — regular releases, CI, active issue traffic; maintained by one or a few people
+- **Live (2026-12-22):** Stars: **78,316** · Forks: **60,290** · Open issues/PRs: **63** · Last commit: **2026-12-21** · Latest release: **v3.37.0** (2026-12-20) · Last push: 2026-12-21 · Archived: no
+- Assessment: **active** — Last commit 2026-12-21 (1 day ago), latest release v3.37.0 came out on 2026-12-20; release pace continues with 78,316 stars and 60,290 forks.
 
 ## Best practices
 - **Scenario:** First trial → **How to use:** Run locally with Docker first, test with a single stock and a single channel (Telegram); switch to GitHub Actions only after you are happy with the output.

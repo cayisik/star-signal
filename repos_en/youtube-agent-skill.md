@@ -29,8 +29,8 @@
 - Heuristic scoring: a low hook score is a prompt to revise, while a high score does not guarantee views; avoiding fabricating content without data remains a discipline left to Claude
 
 ## Repo health
-- **Live (2026-12-21):** Stars: **10,867** · Forks: **2,857** · Open issues/PRs: **175** (mostly spam) · Last commit: 2026-09-16 · Latest release: none (releases 404) · Created: 2026-09-16 · Archived: no
-- Status: **stagnant** — despite 10.8K stars, no updates even a day after creation, single commit, zero releases, and zero merged PRs.
+- **Live (2026-12-22):** Stars: **10,946** · Forks: **2,885** · Open issues/PRs: **176** · Last commit: **2026-09-16** · Latest release: **none** · Last push: 2026-09-16 · Archived: no
+- Assessment: **stagnant** — No updates at all since the last commit on 2026-09-16 (97 days), no release; despite 10.9K stars the repo is motionless.
 
 ## Best practices
 - **Initial setup:** In Claude Code, run `/plugin marketplace add Jakeschincariol/youtube-agent-skill` + `/plugin install youtube-agent`; if copying globally to `~/.claude/skills/yt-*`, fill out `templates/voice.md` and save it as `~/.claude/youtube/voice.md`. This ten-minute step defines the quality of every output.

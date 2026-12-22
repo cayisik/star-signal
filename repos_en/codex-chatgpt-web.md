@@ -30,8 +30,8 @@ Uses an Electron launcher with an embedded browser to add your ChatGPT Web accou
 - Maintenance depends on a single developer (394 contributions; very few from others) and setup is heavy: Full harness requires Developer Mode, workspace admin permission, tunnel + API key + the "Codex Native2" connector (with a step-by-step video walkthrough)
 
 ## Repo health
-- Last commit: December 7, 2026 · Stars: **16,262** · Forks: **1,250** · Open issues: **14** (12 issues + 2 PRs) · Latest release: **v6.2.2** (December 7, 2026)
-- Assessment: **active** — launched July 26, 2026, hit 16.2K stars in ~4.5 months; weekly releases and 3-platform CI exist, though some open issues concern account safety/restrictions.
+- **Live (2026-12-22):** Stars: **16,270** · Forks: **1,249** · Open issues/PRs: **14** · Last commit: **2026-12-07** · Latest release: **v6.2.2** (2026-12-07) · Last push: 2026-12-07 · Archived: no
+- Assessment: **active** — Last commit and latest release on the same day: 2026-12-07 (15 days ago), 16,270 stars; no new commits in the last 15 days.
 
 ## Best practices
 - **Initial setup:** Download the build for your OS from Releases (or run `install-launcher.sh` / `install-launcher.ps1` with manifest verification) → sign into ChatGPT in the embedded browser → run the browser smoke test → load models → restart Codex once.

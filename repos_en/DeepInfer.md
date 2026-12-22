@@ -31,10 +31,8 @@ The open-source release of the inference engine powering DeepSeek's own large-sc
 - **Expensive to verify:** Claimed throughput is on a 64-GPU cluster; a small team cannot reproduce the same benchmark.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **27,598** · Forks: **3,396** · Open issues/PRs: **315** · Last push: 2026-12-02 · Latest release: none
-- Last commit: **November 3, 2026** · Stars: **25,412** · Open PRs: **215** (issue tracker closed) · Latest release: **none (v0.1.0)**
-- Created October 16, 2026 · first commit October 20 · 6 commits · 4 contributors · 3,104 forks · 342 files · ~3.2 MB · Apache-2.0
-- Assessment: **early stage / code drop** — strong community interest and PR traffic, but no releases and slow merge velocity.
+- **Live (2026-12-22):** Stars: **28,192** · Forks: **3,538** · Open issues/PRs: **336** · Last commit: **2026-12-16** · Latest release: **none** · Last push: 2026-12-16 · Archived: no
+- Assessment: **active** — Last commit 2026-12-16 (6 days ago); community traffic continues with 28,192 stars and 336 open issues/PRs, but there is still no release.
 
 ## Best practices
 - **Scenario:** Building and trying it out → **How to use:** Ubuntu 24.04 + CUDA 13.2 + GCC 13 + Python 3.12; `git submodule update --init --recursive`, `export DEEPINFER_ACCELERATOR=nvidia`, `./build.sh`; if the build breaks, fall back to the torch/flash-attn pins in `requirements-nvidia.txt`.

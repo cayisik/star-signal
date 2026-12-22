@@ -29,8 +29,8 @@ Customizes the appearance of the Codex / ChatGPT desktop app by adding wallpaper
 - **Copyright/legal:** Bundled character/portrait images are samples only; likeness, asset, and trademark rights must be cleared separately for commercial redistribution
 
 ## Repo health
-- **Live (2026-12-21):** Last commit: December 19, 2026 · Stars: **15,607** · Forks: **1,407** · Open issues: 70 · Latest release: **v1.5.26** (December 9, 2026, stable) · Latest beta: v1.6.0-beta.4 (December 19, 2026)
-- Assessment: **active** — opened July 15, 2026, reached 15.6K stars in 5 months; weekly betas and fast bug fixes continue, though 70 open issues and a constantly shifting Codex UI create maintenance load.
+- **Live (2026-12-22):** Stars: **15,609** · Forks: **1,407** · Open issues/PRs: **70** · Last commit: **2026-12-22** · Latest release: **v1.5.26** (2026-12-09) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — Last commit 2026-12-22 (today) and last push the same day; stable release v1.5.26 (2026-12-09) came out 13 days ago, maintenance load continues with 70 open issues.
 
 ## Best practices
 - **Pilot on a personal machine:** Close official Codex first → install your platform's package from Releases → launch with the default "Gothic Void Crusade" theme → verify that the sidebar, project picker, and input box work; learn the Restore command before you need it.

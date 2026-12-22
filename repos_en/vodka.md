@@ -29,8 +29,8 @@ VODKA is a standalone Windows x64 compatibility layer forked from `larp` (LarpCi
 - Downloads closed-source runtimes and loads `.dll` mods; mods access files and execute code, and "PC recommendations" require admin privileges and a reboot—creating a broad security surface
 
 ## Repo health
-- **Live (2026-12-21):** Stars: **16,583** · Forks: **1,964** · Open issues: **2,086** (+ 1,258 open PRs) · Last commit: **2026-12-19** · Latest release: **v0.8.1** (2026-12-19; prerelease v0.9.0-rc.4 the same day) · 47 releases, 515 commits, ~12 contributors
-- Assessment: **active** — launched December 6, 2026, ~16.6K stars in 15 days; nearly daily commits/releases, not archived, though issue/PR accumulation and breaking-change pace are high.
+- **Live (2026-12-22):** Stars: **17,421** · Forks: **2,052** · Open issues/PRs: **3,541** · Last commit: **2026-12-19** · Latest release: **v0.8.1** (2026-12-19) · Last push: 2026-12-21 · Archived: no
+- Assessment: **active** — Last commit 2026-12-19 (3 days ago), last push 2026-12-21, latest release v0.8.1 (2026-12-19); stars 16,583 → 17,421 and open issues/PRs rose from 2,086 to 3,541 (API total).
 
 ## Best practices
 - **Verify first, install second:** Use only official GitHub Releases (or the `git.gtahub.st/skuza/vodka` mirror); verify the SHA-256 of `vodka-win64.zip` or `VODKA-Setup.exe` against `SHA256SUMS.txt`. Extract outside the game folder and configure settings/save/cache paths via **Settings → Launcher → Folders**.

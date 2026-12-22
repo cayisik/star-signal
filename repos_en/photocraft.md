@@ -27,8 +27,8 @@ PhotoCraft is a "clean-room" rewrite of Adobe Photoshop: menus, shortcuts, panel
 - **Maintenance risk:** only around since September 2026, ~6,223 open issues/PRs; smart selection quality is reported far behind Photoshop and output isn't pixel-identical — "command exists" and "behavior matches" are different things, which the project acknowledges in its own measurements
 
 ## Repo health
-- Last commit: 2026-12-21 · Stars: **85,363** · Open issues: **6,223** · Latest release: **v0.24.6** (2026-12-10)
-- Assessment: **active** — launched September 30, 2026; pushes/commits today, not archived. Star count reflects interest rather than maturity; the project labels itself "early alpha."
+- **Live (2026-12-22):** Stars: **85,460** · Forks: **14,811** · Open issues/PRs: **6,505** · Last commit: **2026-12-22** · Latest release: **v0.24.6** (2026-12-10) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — last commit and push today (2026-12-22), latest release 12 days ago (v0.24.6, 2026-12-10); opened on 30 September 2026, the project is still "early alpha" and carries 6,505 open issues/PRs.
 
 ## Best practices
 - **Scenario:** Verifying a PSD deliverable → **How to use:** Back up the original, open in PhotoCraft, inspect layers/masks/adjustments, save as `.psd`, and reopen in Photoshop (or Photopea) to compare.

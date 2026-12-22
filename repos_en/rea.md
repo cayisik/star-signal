@@ -30,10 +30,8 @@ A local MCP server and CLI. It connects your coding agent (Claude Code, Codex, C
 - Risks: prompt injection from an analyzed binary is possible (a booby-trapped binary can instruct the AI); very young and suspiciously fast star growth; steep learning curve (RE + MCP + JSON contract)
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **487.799** · Forks: **118.040** · Open issues/PRs: **1.192** · Last push: 2026-12-03 · Latest release: **rea-agents-7.0.0** (2026-11-30)
-- Last commit: 15 Oct 2026 (today) · Stars: ~252,8k · Forks: ~63,5k · Open issues: 567 · Open PRs: 336
-- Latest release: rea-agents 6.4.0 (npm, 11 Oct 2026) · 3.264 commits · Founded in April 2026, 250k+ stars in 6 months
-- Assessment: **hyper-active** (had a period gaining 25k+ stars in a single day; high issue/PR count signals both speed and immaturity; high breaking-change risk)
+- **Live (2026-12-22):** Stars: **507,023** · Forks: **120,946** · Open issues/PRs: **1,177** · Last commit: **2026-12-22** · Latest release: **rea-agents-7.2.0** (2026-12-17) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — last commit and push today (2026-12-22), latest release rea-agents-7.2.0 5 days ago (2026-12-17); moving at a hyper-active pace with 507,023 stars and 120,946 forks.
 
 ## Best practices
 - **Scenario:** Understanding a feature in a competitor's Electron app → **How to use:** After `npx rea-agents setup`, ask the agent "show how X works in this app with evidence"; learn its blind spots on a well-known app first, then use it on unfamiliar ones

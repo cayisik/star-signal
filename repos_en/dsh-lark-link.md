@@ -30,9 +30,8 @@ A bridge for interacting with DSH sessions via a Feishu/Lark bot. Running `/lark
 - **Docs lagging behind:** The test count in the README is stuck at 264; additionally, ~1.6 MB and a large number of modules make debugging harder.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **45** · Forks: **10** · Open issues/PRs: **1** · Last push: 2026-12-03 · Latest release: **v0.6.3** (2026-12-03)
-- Last commit: **October 30, 2026** · Stars: **45** · Open issues: **0** · Latest release: **v0.6.2 (October 30, 2026)**, 12 releases total
-- Assessment: **active** — latest commit and release on the same day; 13 issues closed and recent bugs fixed via releases, though maintenance rests on one person.
+- **Live (2026-12-22):** Stars: **47** · Forks: **12** · Open issues/PRs: **0** · Last commit: **2026-12-03** · Latest release: **v0.6.3** (2026-12-03) · Last push: 2026-12-03 · Archived: no
+- Assessment: **active** — last commit and v0.6.3 release came out on 3 December 2026 (19 days ago); no open issues/PRs.
 
 ## Best practices
 - **Scenario:** Setup → **How to use:** `dsh plugin --profile web add dsh-lark-link@0.6.2 --ignore-scripts`, `dsh web`, `/lark setup`, `/lark start`. Pin the version; as the README warns, do not rely on the `@latest` mirror tag.

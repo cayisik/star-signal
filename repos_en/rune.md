@@ -30,8 +30,8 @@ Rune is a native UI framework written in Rust by the OpenCode team (Anomaly). It
 - **Docs and demos:** no live web demo; README and documentation can lag behind fast-moving code; setup friction on Windows such as missing `dxcompiler.dll`/`d3dcompiler_47.dll`
 
 ## Repo health
-- Last commit: December 21, 2026 · Stars: **13,480** · Open issues: 149 · Latest release: none (no GitHub releases/tags; "no releases yet", `0.0.0-dev.N` crates.io snapshots) · Forks: 602 · Created: October 22, 2026
-- Assessment: active — last push December 21, 2026 with daily commits; however, it remains pre-release with no release pipeline.
+- **Live (2026-12-22):** Stars: **13,662** · Forks: **614** · Open issues/PRs: **198** · Last commit: **2026-12-22** · Latest release: **none** · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — Last commit and last push today (2026-12-22); despite 13,662 stars and 614 forks there is still no release; daily commit pace continues on the dev branch.
 
 ## Best practices
 - **Agent-driven UI dev:** Give your agent `"Build me a X with Rune (github.com/anomalyco/rune). Start from examples/hello and check your work headlessly."`; start from `examples/hello`, `examples/README.md`, and `crates/rune/README.md`, and verify every change with `--snap` + `--tree`.

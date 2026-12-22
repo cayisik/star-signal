@@ -34,10 +34,8 @@ An "edited copy" archive gathering 59 skills published by authors like Addy Osma
 - **Not in Turkish:** The README is bilingual, while the skills are English-only; local tone or requirements need an extra language layer.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **63** · Forks: **1** · Open issues/PRs: **0** · Last push: 2026-10-14 · Latest release: none
-- Last commit: **October 14, 2026** (`87bb414`, single commit) · Stars: **25** · Forks: **0** · Open issues: **0** · Latest release: **none** (0 releases)
-- Created: October 14, 2026 · ~2.4 MB (10 MB cloned) · 1 contributor · 59 skills + 6 subagents, 372 markdown files
-- Assessment: **stagnant / one-off release** — solid content quality, no freshness guarantee
+- **Live (2026-12-22):** Stars: **63** · Forks: **1** · Open issues/PRs: **0** · Last commit: **2026-10-14** · Latest release: **none** · Last push: 2026-10-14 · Archived: no
+- Assessment: **maintained** — last commit 2026-10-14 (69 days ago), a single-commit release; no changes or releases since then.
 
 ## Best practices
 - **Scenario:** Claude Code skill list is overflowing → **How to use:** Pull only the 3–5 skills with long descriptions; run `diff <upstream>/SKILL.md skills/<name>/SKILL.md` to inspect changes and copy just the `description` line into your own file. Don't adopt the whole body blindly.

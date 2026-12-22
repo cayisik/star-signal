@@ -30,10 +30,8 @@ A native system monitor for Apple Silicon Macs: a single glass panel you can pla
 - UI is English + Chinese only; auto-update is enabled by default (can be turned off)
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **456** · Forks: **29** · Open issues/PRs: **0** · Last push: 2026-11-14 · Latest release: **v0.2.11** (2026-11-11)
-- Last commit: Oct 14, 2026 (yesterday) · Stars: ~276 · Forks: ~14 · Open issues: 0 · Open PRs: 0
-- Latest release: v0.2.6 (Oct 14, 2026; signed + notarized) · 42 commits · Created Oct 6, 2026 (≈9 days old, 8 releases in 9 days)
-- Assessment: **very active but very young** (fast iteration + clear docs; risk of single developer and closed development model)
+- **Live (2026-12-22):** Stars: **468** · Forks: **29** · Open issues/PRs: **2** · Last commit: **2026-11-14** · Latest release: **v0.2.11** (2026-11-11) · Last push: 2026-11-14 · Archived: no
+- Assessment: **maintained** — Last commit 38 days ago (2026-11-14), latest release 41 days ago (v0.2.11, 2026-11-11); no new commits since 2026-12-03, the fast start pace has stopped.
 
 ## Best practices
 - **Scenario:** Monitoring while running local models/agents → **How to use:** Pin the panel to a corner (top edge → pin); watch wattage + hover temperature on the GPU row for thermal throttling; hide with `ftop toggle` when done (near-zero cost when hidden)

@@ -30,10 +30,8 @@ An animation engine compatible with the API of Manim Community Edition (the comm
 - Controversy in team history: in June 2026, their closed-source browser editor drew criticism on HN/Reddit as "rewriting and closing open source"; the team explained they wrote the engine from scratch — even though this repo is MIT open source, community skepticism persists
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **2,992** · Forks: **214** · Open issues/PRs: **42** · Last push: 2026-11-30 · Latest release: **v0.1.1** (2026-10-07)
-- Last commit: Oct 15, 2026 (today) · Stars: ~1.3k · Forks: ~85 · Open issues: 0 · Open PRs: 8
-- Latest release: v0.1.x (Oct 2026; published on PyPI + npm) · 190 commits · Team has been developing for ~7 months, public launch Oct 10, 2026
-- Assessment: **active but very young** (0 open issues + heavy CI/test infrastructure show serious maintenance; however, v0.1.x and API maturity are not yet proven)
+- **Live (2026-12-22):** Stars: **3,133** · Forks: **228** · Open issues/PRs: **51** · Last commit: **2026-10-24** · Latest release: **v0.1.1** (2026-10-07) · Last push: 2026-12-21 · Archived: no
+- Assessment: **active** — Last push 2026-12-21 was only to a dependabot branch; the last commit on default branch main is 2026-10-24 (59 days ago) and latest release v0.1.1 (2026-10-07) — maintenance on main appears stopped.
 
 ## Best practices
 - **Scenario:** Fast explainer video generation with an agent → **How to use:** Point the agent to `https://manimgx.academa.ai/llms.txt` and say "Install ManimGX, create a 3D animation about X, and open it"; on every iteration, have it check storyboard and layout issues (clipped content, overlapping text) with `manimgx inspect`

@@ -31,10 +31,8 @@ A **function-by-function Rust port** of TypeScript 7 (`tsgo`, written in Go), ai
 - **Unverified benchmarks:** performance charts are the project's own benchmarks; measure on your own codebase before deciding.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **3,561** · Forks: **89** · Open issues/PRs: **87** · Last push: 2026-12-03 · Latest release: **v7.1.0-beta.tsrs9** (2026-12-03)
-- Last commit: **November 5, 2026** · Stars: **2,786** · Forks: 59 · Open issues: **16** · Open PRs: 22 · Merged PRs: **586**
-- Latest release: **v0.22.0 (November 5, 2026)**, 8 total · 2,070 commits · 13 contributors · ~42.7 MB repo
-- Assessment: **very active and serious** — weekly releases, real compatibility gates; however, exercise caution in production given 0.x status and beta TypeScript target.
+- **Live (2026-12-22):** Stars: **3,794** · Forks: **98** · Open issues/PRs: **126** · Last commit: **2026-12-21** · Latest release: **v7.1.0** (2026-12-18) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — Last commit 2026-12-21, last push 2026-12-22 and latest release v7.1.0 (2026-12-18) keep weekly release pace going.
 
 ## Best practices
 - **Scenario:** Speed in CI → **How to use:** Run `tsrs --noEmit` first (default, matches TypeScript behavior), then measure time/memory with `--fast`; if diagnostic diffs appear, restrict `--fast` to safe projects and run the two modes in separate jobs.

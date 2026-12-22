@@ -32,9 +32,8 @@ A template repo that turns Claude Code into a full-featured job application assi
 - No auto-apply (by design): submission is always done manually
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **74,398** · Forks: **23,694** · Open issues/PRs: **17** · Last push: 2026-12-02 · Latest release: **v2.2.0** (2026-11-30)
-- Last commit: Oct 18, 2026 (today) · Stars: ~52.3k · Open issues: 6 (open PRs: 29) · Latest release: v1.7.2 (Sep 29, 2026)
-- Assessment: **very active** — created in March 2026, 361 commits, regular versioned releases, active CI and contribution rules
+- **Live (2026-12-22):** Stars: **76,784** · Forks: **24,164** · Open issues/PRs: **14** · Last commit: **2026-12-21** · Latest release: **v2.4.0** (2026-12-21) · Last push: 2026-12-21 · Archived: no
+- Assessment: **active** — last commit and release v2.4.0 published on 2026-12-21 (yesterday); regular maintenance continues with 14 open issues/PRs.
 
 ## Best practices
 - **Beginners → Initial setup:** Do not fork; follow the recipe in SETUP.md §8 to create a private repo + upstream remote (forks cannot be made private later) → run `tools/install_portal_clis.py` → fill out your profile with `/setup`.

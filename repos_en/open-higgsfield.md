@@ -28,8 +28,8 @@ A Next.js 16-based web studio pitched as an open-source alternative to Higgsfiel
 - Upload flow depends on Vercel Blob; deploying outside Vercel requires extra adaptation
 
 ## Repo health
-- **Live (2026-12-21):** Stars: **11,880** · Forks: **1,851** · Open issues/PRs: **62** · Last commit: 2026-09-17 · Latest release: none (no tags/releases)
-- Assessment: **stagnant** — created August 26, 2026, 3 commits and a single contributor; no commits for ~3 months and 62 issues piled up.
+- **Live (2026-12-22):** Stars: **12,080** · Forks: **1,863** · Open issues/PRs: **62** · Last commit: **2026-09-17** · Latest release: **none** · Last push: 2026-09-17 · Archived: no
+- Assessment: **stagnant** — Last commit and last push stuck on 2026-09-17 (96 days ago), no GitHub release at all; despite 12,080 stars, development has been stopped for ~3 months and 62 issues accumulated.
 
 ## Best practices
 - **Scenario:** You want to test locally → **How to use:** Test your key on the hosted version first; after running `pnpm install && pnpm dev` on your server, verify the right provider/gateway origin for `HF_API_BASE_URL`; generation won't work unless an endpoint implements the `POST {base}/{model}` + `GET {base}/requests/{id}/status` schema noted in issue #4.

@@ -30,8 +30,8 @@ HydraDB is a graph database engine that persists graph data (nodes, labels, type
 - Weak community signal: despite 13K+ stars and 5,323 forks, it has only 9 watchers; star count should not be mistaken for maturity. This repo is the engine; the promoted cloud product for agent memory/GraphRAG is separate and paid ($25 / 30-day trial, unclaimed databases deleted after 30 days)
 
 ## Repo health
-- Last commit: December 18, 2026 · Stars: **13,164** · Forks: 5,323 · Open issues: 223 · Latest release: **v0.6.0** (December 15, 2026)
-- Assessment: active — created July 3, 2026, 5 releases in the last 6 months, last commit 3 days ago; backed by a team ($6.5M funding announcement), but still 0.x with a high issue count.
+- **Live (2026-12-22):** Stars: **13,162** · Forks: **5,321** · Open issues/PRs: **223** · Last commit: **2026-12-18** · Latest release: **v0.6.0** (2026-12-15) · Last push: 2026-12-18 · Archived: no
+- Assessment: **active** — last commit 18 December 2026 (4 days ago), latest release v0.6.0 came out on 15 December 2026; the load of 223 open issues/PRs is high but development is regular.
 
 ## Best practices
 - **First trial (Docker, single node):** Run `ghcr.io/hydra-db/hydradb:latest` bound to loopback as in the README, with `CLOUD_PROVIDER=local`, `GRAPH_ALLOW_PLAINTEXT=true`, and a 0600-permission token file → wait on `/readyz` → run a `MERGE`/`MATCH` smoke test with the Neo4j Python driver. Local dev only; enable TLS in production (remove `GRAPH_ALLOW_PLAINTEXT`) and supply tokens from a secret manager.

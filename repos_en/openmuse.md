@@ -36,10 +36,8 @@ OpenMuse is an open-source skeleton for a Meta Muse-style "personal agent" appli
 - **Very young and volatile:** created September 15, 2026, no releases/tags, 125 commits; APIs may change. Telemetry is enabled by default (PostHog) and web search queries go to Parallel. Also carries confusion risk with `diggerhq/openmuse` of the same name.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **6,647** · Forks: **988** · Open issues/PRs: **73** · Last push: 2026-12-02 · Latest release: none
-
-- Last commit: October 6, 2026 (main); push activity on other branches on October 21, 2026 · Stars: 5,415 · Open issues: 12 (+49 open PRs) · Latest release: none
-- Assessment: **active** (fast-growing project in alpha stage)
+- **Live (2026-12-22):** Stars: **6,725** · Forks: **993** · Open issues/PRs: **70** · Last commit: **2026-12-09** · Latest release: **none** · Last push: 2026-12-21 · Archived: no
+- Assessment: **active** — Last push 2026-12-21 (yesterday) and last commit 2026-12-09, no published GitHub release; opened on 15 September 2026, the repo reached 6,725 stars, alpha development continues with 70 open issues/PRs.
 
 ## Best practices
 

@@ -25,9 +25,8 @@ Injects a single `<style>` tag into `document.head` to override DSH's typography
 - 26 stars, 2 forks, 11 commits, 1 contributor, 0 issues, no releases. No visible channel for bug reports; README is only in Chinese and English.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **37** · Forks: **3** · Open issues/PRs: **0** · Last push: 2026-11-01 · Latest release: none
-- Last commit: **November 1, 2026** · Stars: **26** · Open issues: **0** · Latest release: **none** (no releases published; `package.json` is 0.3.0)
-- Assessment: **maintained** — a small, actively maintained plugin that adapted to DSH 0.2 typography tokens four days ago; the risk is licensing, not technical.
+- **Live (2026-12-22):** Stars: **43** · Forks: **4** · Open issues/PRs: **0** · Last commit: **2026-12-15** · Latest release: **none** · Last push: 2026-12-15 · Archived: no
+- Assessment: **active** — Last commit 15 December 2026 (7 days ago), stars rose from 37 on 3 December to 43; no GitHub release, a small but live extension with 0 open issues/PRs.
 
 ## Best practices
 - **Install:** `dsh plugin --profile web add dsh-anthropic-fonts` (the npm version includes no fonts) → install the fonts separately → restart with `dsh web`.

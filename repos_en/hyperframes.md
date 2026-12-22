@@ -30,9 +30,8 @@ You author a video as an HTML file, adding attributes such as `data-start`, `dat
 - Very rapid development (multiple releases per day) = frequent breaking change risk; full clones are heavy due to ~240MB of test videos in Git LFS
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **95,006** · Forks: **8,949** · Open issues/PRs: **318** · Last push: 2026-12-03 · Latest release: **v0.10.10** (2026-12-02)
-- Last commit: Oct 15, 2026 (today) · Stars: ~64.1k · Open issues: 92 (open PRs: 195) · Latest release: v0.8.161 (Oct 15, 2026)
-- Assessment: **active** — 64k stars and 5,590 commits in 7 months; very high development velocity and rapid release cadence
+- **Live (2026-12-22):** Stars: **111,674** · Forks: **10,484** · Open issues/PRs: **303** · Last commit: **2026-12-22** · Latest release: **v0.10.60** (2026-12-22) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — today (2026-12-22) both a new commit and v0.10.60 came out; daily development and release pace continue.
 
 ## Best practices
 - **Video generation with Claude Code:** Install the versioned plugin via the marketplace → start with `/hyperframes:hyperframes`; for other agents (including OpenCode), install the core set with `npx skills add heygen-com/hyperframes` and keep it updated via `npx hyperframes skills update`

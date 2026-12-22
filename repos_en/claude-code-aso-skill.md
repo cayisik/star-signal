@@ -28,9 +28,8 @@ This repo packages an ASO (App Store Optimization for search and listing convers
 - Sample outputs and timelines are model-generated and should not be used without validating against country, category, and real store data
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **477** · Forks: **54** · Open issues/PRs: **7** · Last push: 2026-05-25 · Latest release: **v1.1.0** (2026-05-19)
-- Last commit: May 19, 2026 · Stars: 458 · Open issues: 7 · Latest release: v1.1.0 (May 19, 2026)
-- Assessment: **Uncertain maintenance cadence** — the repo is not archived and the GitHub page appears recently updated, yet the last push was May 2026. Data sourced from the October 23, 2026 GitHub API snapshot.
+- **Live (2026-12-22):** Stars: **480** · Forks: **55** · Open issues/PRs: **8** · Last commit: **2026-05-19** · Latest release: **v1.1.0** (2026-05-19) · Last push: 2026-05-25 · Archived: no
+- Assessment: **stagnant** — last commit 2026-05-19 (217 days ago), last push 2026-05-25; no new commit or release for about 7 months.
 
 ## Best practices
 - **Scenario:** Metadata draft for a new app → **How to use:** take the draft, verify fields against current store character counters, and manually confirm all product claims.

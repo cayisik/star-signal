@@ -28,9 +28,8 @@ This is a "skill" package built for Claude Code, Codex, and `SKILL.md`-compatibl
 - Not for every site: expensive overkill for SaaS/corporate sites needing real-time interaction, data, forms, or frequent updates; requires a story with at least 5–7 strong physical scenes
 
 ## Repo health
-- Last commit: July 29, 2026 · Stars: **11,958** · Open issues: **11** · Latest release: none (releases 404)
-- Assessment: stagnant — created July 6, 2026, with no new commits for ~5 months; among the 11 open issues, real bugs like CSP/`prefers-reduced-motion` and frame-ratio mismatches sit unanswered.
-- Very small repo footprint (~49 KB skill, 13 commits): a single-maintainer project that spiked quickly and stopped.
+- **Live (2026-12-22):** Stars: **11,966** · Forks: **1,262** · Open issues/PRs: **11** · Last commit: **2026-07-29** · Latest release: **none** · Last push: 2026-07-29 · Archived: no
+- Assessment: **stagnant** — Last commit and push 2026-07-29 (146 days ago); despite 11,966 stars and 1,262 forks, no development or release for ~5 months, 11 open issues/PRs unanswered.
 
 ## Best practices
 - **Keep the first run small:** Start with 3 scenes + desktop only; verify the cost-estimate approval screen and validate the flow (fly-through, copy, CTA) before enabling the mobile 9:16 chain.

@@ -31,8 +31,8 @@ An MIT-licensed, self-hosted CRM built by Comp AI: alongside classic tables/view
 - Community comments raise "AI slop" criticism and independent questions about durability claims; no email sending and no advanced filters or saved lists
 
 ## Repo health
-- **Live (2026-12-21):** Last commit: October 22, 2026 (release; main October 28, 2026) · Stars: **12,504** · Forks: 1,864 · Open issues/PRs: 23 · Latest release: **v1.16.0** (October 22, 2026) · Last push (any branch): November 1, 2026 (dependabot)
-- Assessment: **maintained** — launched in July 2026 and reached 12.5K stars in 5 months; no commits on main branches since late October, though community PRs and new issues are still arriving in December, so it is not dead, just noticeably slower.
+- **Live (2026-12-22):** Stars: **12,509** · Forks: **1,866** · Open issues/PRs: **23** · Last commit: **2026-10-22** · Latest release: **v1.16.0** (2026-10-22) · Last push: 2026-11-01 · Archived: no
+- Assessment: **maintained** — Last commit 2026-10-22 (61 days ago), last push 2026-11-01 (dependabot); no new commits on the main branch since latest release v1.16.0, 23 open issues/PRs.
 
 ## Best practices
 - **First trial (non-production data):** Clone the `release` branch, put at least `BETTER_AUTH_SECRET`, `ALLOWED_SIGN_IN`, and Google/Microsoft OAuth credentials in `.env`, and spin up the sample pipeline with `docker compose up -d` + `bun run db:deploy` + `bun run db:seed`. Monitor the agent's writes in the Agent tab for a week before connecting real customer data.

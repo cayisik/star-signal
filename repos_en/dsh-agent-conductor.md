@@ -25,9 +25,8 @@ Lets a DSH agent dispatch a single self-contained task in headless mode to one o
 - There is an open PR (#2) for Windows PATH/PATHEXT and UTF-8 issues; the repo has not been tested on Windows.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **19** · Forks: **3** · Open issues/PRs: **2** · Last push: 2026-12-03 · Latest release: **v0.4.1** (2026-11-17)
-- Last commit: **October 30, 2026** · Stars: **14** · Open issues: **0** (1 open PR) · Latest release: **v0.3.1 (September 30, 2026)**, 3 releases total
-- Assessment: **active at a low tempo** — three releases in five weeks, last commit six days ago; 2 contributors, maintained by one person.
+- **Live (2026-12-22):** Stars: **22** · Forks: **5** · Open issues/PRs: **3** · Last commit: **2026-12-16** · Latest release: **v0.8.0** (2026-12-15) · Last push: 2026-12-16 · Archived: no
+- Assessment: **active** — Last commit 16 December (6 days ago), latest release v0.8.0 came out on 15 December; four minor steps forward since v0.4.1 on 17 November and regular pace continues.
 
 ## Best practices
 - **Scenario:** Initial setup → **How to use:** Run `python3 skills/conductor/scripts/dispatch.py doctor`; only use the ones marked "✅", and ask the user before running `npm i -g` for any missing CLI.

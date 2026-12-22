@@ -30,8 +30,8 @@ Filee is an open-source (C#/.NET + Avalonia) desktop utility that converts files
 - Donut gesture takes getting used to: Ctrl/Option-hold dragging may clash with shortcuts in some apps or trigger accidentally
 
 ## Repo health
-- Last commit: December 17, 2026 · Stars: **38,154** · Open issues: 160 · Latest release: **v2.7.0** (2026-12-17) · Last push: 2026-12-18 · Not archived
-- Assessment: **active** — launched in September 2026 and still shipping weekly releases in December; however, the unusual star velocity for its age means there's no long-term maintenance track record yet.
+- **Live (2026-12-22):** Stars: **38,329** · Forks: **2,169** · Open issues/PRs: **146** · Last commit: **2026-12-22** · Latest release: **v2.7.0** (2026-12-17) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — last commit today (2026-12-22), latest release v2.7.0 on 2026-12-17; weekly releases and daily commits continue.
 
 ## Best practices
 - **Scenario:** Converting corporate/confidential documents to PDF → **How to use:** Drag the file and pick PDF on the donut; local conversion keeps sensitive data off cloud services. In enterprise environments, follow the Group Policy steps in the README's IT admin section to disable AI features and install engines offline.

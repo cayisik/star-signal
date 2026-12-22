@@ -31,10 +31,8 @@ A skill pack that gets agents like Claude Code, Codex, and Cursor to execute mar
 - **"Broad pack vs. narrow skill" debate remains open:** A community review (r/skillfully) praises the breadth while criticizing that evals aren't independently run and noting the risk of being more "jack-of-all-trades, average at each" than single-purpose skills.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **64,089** · Forks: **9,428** · Open issues/PRs: **103** · Last push: 2026-12-03 · Latest release: **v2.14.30** (2026-12-01)
-- Last commit: **Nov 18, 2026** · Stars: **61,400** · Open issues/PRs: **105** · Latest release: **v2.14.13** (Nov 18, 2026)
-- Created Jan 15, 2026 · 8,948 forks · 64 contributors · 113 releases · 840 files, 6.7 MB · 152 tests
-- Assessment: **active** — near-daily commits, weekly releases, spec validation in CI; reaching this volume in 11 months shows strong maintenance discipline
+- **Live (2026-12-22):** Stars: **67,672** · Forks: **10,152** · Open issues/PRs: **67** · Last commit: **2026-12-22** · Latest release: **v2.14.65** (2026-12-22) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — Last commit and latest release v2.14.65 the same day (2026-12-22); daily release pace continues with 67.7k stars and 10.2k forks.
 
 ## Best practices
 - **Scenario:** Using with DSH on this machine → **How to use:** Don't install everything. Selectively add with `npx skills add coreyhaines31/marketingskills --skill cro copywriting seo-audit ai-seo`, or copy the relevant `skills/<name>/` folders from the repo into `~/.agents/skills/`. Adding 53 skills on top of the existing 24 will truncate the skill list and degrade triggering.

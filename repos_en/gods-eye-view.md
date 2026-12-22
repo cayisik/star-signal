@@ -28,8 +28,8 @@ It looks like a spy satellite simulator, but the data is real: on a Cesium/WebGL
 - **Commercial key complexity and sharing risk:** Photorealistic 3D requires a Cesium ion token (personal/non-commercial) or a paid Google Maps key; if you expand sampling, Provider Settings also expose keys externally — read the README security notes and set `.env` manually
 
 ## Repo health
-- Last commit: 2026-12-20 · Stars: **69,875** · Open issues: 423 · Latest release: **v0.4.0** (2026-12-04) · Not archived, created 2026-06-22
-- Assessment: **active** — 69,875 stars in its first ~6 months, nearly daily commits, a release every 16 days; however, it is pre-1.0 and fast-moving with 423 open issues
+- **Live (2026-12-22):** Stars: **69,938** · Forks: **13,942** · Open issues/PRs: **420** · Last commit: **2026-12-22** · Latest release: **v0.4.0** (2026-12-04) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — Last commit and last push today (2026-12-22), latest release 18 days ago (v0.4.0, 2026-12-04); at ~6 months since launch, very high-paced activity continues with 69,938 stars.
 
 ## Best practices
 - **One-click setup:** Install via Pinokio 8.2+ → launch. If the globe stutters in the embedded window, copy the server URL and open it in a normal (GPU-accelerated) browser (the workaround in issue #365)

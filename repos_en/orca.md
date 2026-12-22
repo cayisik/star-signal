@@ -30,8 +30,8 @@ Orca is a desktop application that lets you launch and manage CLI coding agents 
 - Documentation may struggle to keep pace with rapid changes
 
 ## Repo health
-- Last commit: 2026-12-07 · Stars: 162,223 · Open issues: 11,524 · Latest release: v1.4.295 (2026-12-07)
-- Assessment: active (very active; multiple releases per day)
+- **Live (2026-12-22):** Stars: **202,953** · Forks: **13,161** · Open issues/PRs: **15,352** · Last commit: **2026-12-22** · Latest release: **v1.4.318** (2026-12-22) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — Last commit and last push on 2026-12-22 (today), v1.4.318 released the same day; the 202,953-star repo ships multiple releases a day and 15,352 open issues/PRs accumulated.
 
 ## Best practices
 - **Scenario:** 3–4 independent tasks in one repo → assign each task to a separate worktree; if they touch the same file, consolidate under a single coordinator agent.

@@ -32,10 +32,8 @@ An 11-part "app cloning" pipeline written for Claude Code: `/replica-recon` maps
 - **Ecosystem/commercial funnel:** Acts as a showcase driving traffic to opusjake.ai and other skills; no guarantee it stays free.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **11,242** · Forks: **2,071** · Open issues/PRs: **48** · Last push: 2026-10-03 · Latest release: none
-- Last commit: **October 3, 2026** · Stars: **7,667** · Forks: 1,359 · Open issues: **10** (count of 19 includes PRs) · Open PRs: **10** (merged: 0)
-- Release: **none (v1.0, single commit)** · 39 files · ~66 KB · 11 skills · 6 Python tools · 57 tests
-- Assessment: **stagnant / one-off drop** — high star and fork interest, but the codebase is frozen and a reported install bug remains unfixed.
+- **Live (2026-12-22):** Stars: **12,731** · Forks: **2,320** · Open issues/PRs: **63** · Last commit: **2026-10-03** · Latest release: **none** · Last push: 2026-10-03 · Archived: no
+- Assessment: **maintained** — Stuck at a single commit on 2026-10-03 (80 days ago), no release at all and no merged PRs despite 63 open issues/PRs; classed as maintained with 10 days until the 90-day threshold, effectively stagnant.
 
 ## Best practices
 - **Scenario:** Installing → **How to use:** `/plugin install` is unreliable right now; run `git clone` then copy via `cp -r replica-* ~/.claude/skills/`. Outside Claude Code, paste a single `SKILL.md` into chat (works without the Python tools).

@@ -30,10 +30,8 @@ Laya does not generate text like a language model; it reads the text you pass in
 - **Mixed attention/maturity signals:** 122 watchers against 35k stars (0.35%) and near-zero Hacker News discussion; among 50 open issues are correctness bugs open for weeks. "100+ languages" is only measured across 51 languages; the cited paper is a preprint, not in a peer-reviewed journal.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **36,151** · Forks: **3,233** · Open issues/PRs: **119** · Last push: 2026-12-02 · Latest release: **v0.5.12** (2026-12-02)
-- Last commit: **November 9, 2026** (today) · Stars: **35,265** · Open issues: **50** (+51 open PRs) · Latest release: **v0.4.30** (November 8, 2026)
-- Created September 18, 2026: 2,910 commits in 52 days, 175 contributors, 3,160 forks, 1,011 merged PRs, 169 closed issues, ~272k PyPI downloads/month, 13 CI workflows.
-- Assessment: **very active** — though the pace and contribution distribution (top 3 contributors account for ~66% of commits) make it too early to call it "stable and self-sustaining"; pin versions in production.
+- **Live (2026-12-22):** Stars: **36,467** · Forks: **3,265** · Open issues/PRs: **125** · Last commit: **2026-12-19** · Latest release: **v0.6.0** (2026-12-09) · Last push: 2026-12-19 · Archived: no
+- Assessment: **active** — Last commit 2026-12-19 (3 days ago), latest release v0.6.0 (2026-12-09) and 36.5k stars; fast development continues with 125 open issues/PRs.
 
 ## Best practices
 - **Scenario:** Support triage → Keep both checkpoints in memory with `Router(preload=True)`; ask department + urgency + churn in a single `predict` call; make decisions via `route`/`abstain`/`prediction_set` rather than thresholding raw confidence. If there are more than 20 options, narrow to a shortlist first (BANKING77 improved 54.3% → 60.8% in issue #102).

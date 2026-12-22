@@ -33,10 +33,8 @@ A Turkish-focused voice design tool built on VoxCPM2 (a 2B-parameter TTS model).
 - **Cloning ethics rest on the user:** Guardrails exist, but misuse is technically possible; impersonation, fraud, and deception carry legal risks.
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **502** · Forks: **73** · Open issues/PRs: **4** · Last push: 2026-11-27 · Latest release: **v0.3.2** (2026-11-08)
-- Last commit: **November 1, 2026** (`6a9f0da`) · Stars: **374** · Forks: 43 · Open issues: **4** (all discussion/test threads) · Latest release: **2 releases**
-- Created: October 22, 2026 · 208 files · ~12 MB · Python 190 KB + Swift 99 KB
-- Assessment: **active and new** — daily commits, rapid documentation; lacks maturity and production proof
+- **Live (2026-12-22):** Stars: **523** · Forks: **76** · Open issues/PRs: **4** · Last commit: **2026-12-21** · Latest release: **v0.3.2** (2026-11-08) · Last push: 2026-12-21 · Archived: no
+- Assessment: **active** — Last commit and last push 2026-12-21, latest release v0.3.2 (2026-11-08); stars 502 → 523, open issues/PRs steady at 4.
 
 ## Best practices
 - **Scenario:** Running on a 4 GB GPU → **How to use:** Use the Q8_0 GGUF model and `VOXCPM2_KV_CAPACITY=auto`; close VRAM-heavy apps like browsers/OBS, otherwise you will hit OOM.

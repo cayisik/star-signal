@@ -30,9 +30,8 @@ reminal is a tool launched on a machine with a single command. Running it genera
 - Young project (created in June 2026); CLI and session behavior may change rapidly. Open issues show rough edges like session persistence expectations (#22) and `expose` routing problems (#9).
 
 ## Repo health
-- **Live (2026-12-03):** Stars: **310** · Forks: **12** · Open issues/PRs: **13** · Last push: 2026-12-03 · Latest release: **v3.22.34** (2026-12-03)
-- Last commit: 2026-10-14 (yesterday) · Stars: 322 · Open issues: 5 · Latest release: v3.16.12 (2026-10-14)
-- Assessment: **active** — moving very fast around a single developer; should be tracked with the caveat "active, but solo-maintained and young".
+- **Live (2026-12-22):** Stars: **313** · Forks: **15** · Open issues/PRs: **14** · Last commit: **2026-12-22** · Latest release: **v3.22.84** (2026-12-22) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — Last commit 2026-12-22, latest release v3.22.84 (2026-12-22) and last push the same day; a young project moving fast around a single developer with 313 stars.
 
 ## Best practices
 - **Scenario:** Turn a home Mac into a closed-lid server and track agents from your phone → Enable closed-lid mode in Settings, start a background session with `reminal new claude`, and scan the QR code with your phone; the session stays alive even when the lid is closed.

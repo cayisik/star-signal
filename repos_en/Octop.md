@@ -31,8 +31,8 @@ Octop is an open-source, self-hosted AI assistant platform released by Tencent C
 - **Resource footprint:** due to Python 3.12 + React UI + embedded Chromium/remote desktop components, it runs comfortably on a machine with a few GB of RAM rather than a tiny VPS
 
 ## Repo health
-- **Live (2026-12-21):** Stars: **13,727** · Forks: **1,944** · Open issues/PRs: **759** · Last commit: 2026-12-21 · Latest release: **v1.0.3b12** (2026-12-11) · Created: 2026-07-08 · Archived: no
-- Assessment: **active** — commit today, release 10 days ago; ~13.7K stars in 5 months, though the beta release track and high issue count warrant pre-maturity caution.
+- **Live (2026-12-22):** Stars: **13,771** · Forks: **1,951** · Open issues/PRs: **750** · Last commit: **2026-12-21** · Latest release: **v1.0.3b13** (2026-12-21) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — Last commit 2026-12-21, last push 2026-12-22, latest release 2026-12-21 (v1.0.3b13); despite the beta line, daily pace and 750 open issues/PRs show active maintenance continues.
 
 ## Best practices
 - **Pilot install:** Don't pipe the one-liner blindly; inspect `install.sh` or install from the repo with `uv sync`. Run your first test on a single non-sensitive machine with default settings after `octop init`.
