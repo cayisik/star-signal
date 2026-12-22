@@ -1390,7 +1390,7 @@ def build_detail(repo: dict, idx: int, sections: list[dict], related: list[dict]
             <h1 class="detail-title{' is-long' if len(name) > 16 else ''}">{esc(name)}</h1>
             <p class="detail-sub">{esc(subtitle)}</p>
             <div class="detail-meta">
-              <a class="meta-link" href="{esc(repo['url'])}" target="_blank" rel="noopener"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6a8.4 8.4 0 0 0-2.65 16.37c.42.08.58-.18.58-.4v-1.55c-2.34.5-2.83-1-2.83-1-.38-.97-.93-1.23-.93-1.23-.76-.52.06-.51.06-.51.84.06 1.28.87 1.28.87.75 1.28 1.96.91 2.44.7.08-.54.29-.91.53-1.12-1.87-.21-3.83-.93-3.83-4.15 0-.92.33-1.67.87-2.25-.09-.22-.38-1.08.08-2.24 0 0 .7-.22 2.3.87a8 8 0 0 1 4.19 0c1.6-1.08 2.3-.87 2.3-.87.46 1.15.17 2.01.08 2.24.54.58.87 1.33.87 2.25 0 3.23-1.97 3.94-3.84 4.14.3.26.57.77.57 1.56v2.3c0 .22.15.49.59.4A8.4 8.4 0 0 0 10 1.6Z" fill="currentColor"/></svg><span>{gh_label}</span></a>
+              <a class="meta-link" href="{esc(repo['url'])}" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6a8.4 8.4 0 0 0-2.65 16.37c.42.08.58-.18.58-.4v-1.55c-2.34.5-2.83-1-2.83-1-.38-.97-.93-1.23-.93-1.23-.76-.52.06-.51.06-.51.84.06 1.28.87 1.28.87.75 1.28 1.96.91 2.44.7.08-.54.29-.91.53-1.12-1.87-.21-3.83-.93-3.83-4.15 0-.92.33-1.67.87-2.25-.09-.22-.38-1.08.08-2.24 0 0 .7-.22 2.3.87a8 8 0 0 1 4.19 0c1.6-1.08 2.3-.87 2.3-.87.46 1.15.17 2.01.08 2.24.54.58.87 1.33.87 2.25 0 3.23-1.97 3.94-3.84 4.14.3.26.57.77.57 1.56v2.3c0 .22.15.49.59.4A8.4 8.4 0 0 0 10 1.6Z" fill="currentColor"/></svg><span>{gh_label}</span></a>
               <span class="meta-item">{esc(repo.get('language') or '—')}</span>
               <span class="meta-item">{esc(repo.get('license') or '—')}</span>
               <span class="meta-item stars-item"><span class="star-glyph" aria-hidden="true">★</span>{stars}</span>
@@ -1427,7 +1427,7 @@ def build_detail(repo: dict, idx: int, sections: list[dict], related: list[dict]
           <footer class="article-end reveal">
             <p class="article-end-note">{end_note}</p>
             <div class="article-end-actions">
-              <a class="btn-brass" href="{esc(repo['url'])}" target="_blank" rel="noopener">{gh_label}</a>
+              <a class="btn-brass" href="{esc(repo['url'])}" target="_blank" rel="noopener noreferrer">{gh_label}</a>
               <a class="btn-outline" href="{home_href}#katalog">{back_btn}</a>
             </div>
           </footer>
@@ -1526,6 +1526,7 @@ def build_mcp_setup(lang: str = "tr") -> str:
     client_cards = []
     for i, client in enumerate(t["clients"], 1):
         cid = f"mcp-client-{i}"
+        code_text = client["code"].replace("https://star-signal.winternai.workers.dev/mcp", MCP_ENDPOINT)
         client_cards.append(
             f"""<article class="mcp-client-card reveal" style="--d:{(i - 1) * 0.03:.2f}s">
             <div class="mcp-client-head">
@@ -1534,7 +1535,7 @@ def build_mcp_setup(lang: str = "tr") -> str:
               <button class="mcp-copy-btn mcp-copy-small" type="button" data-copy-target="#{cid}"><span data-copy-label>{esc(t['copy'])}</span></button>
             </div>
             <p class="mcp-client-note">{inline_md(client['note'])}</p>
-            <pre class="mcp-code"><code id="{cid}">{esc(client['code'])}</code></pre>
+            <pre class="mcp-code"><code id="{cid}">{esc(code_text)}</code></pre>
           </article>"""
         )
     tests_cards = []

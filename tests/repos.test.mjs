@@ -88,6 +88,7 @@ test("loadIndex parses the asset JSON and rejects on 404", async () => {
   resetIndexCache();
   const loaded = await loadIndex(fakeEnv());
   assert.equal(loaded.repos.length, 3);
+  assert.ok(loaded.repos.every((repo) => repo._folded && typeof repo._folded.body === "string"));
   resetIndexCache();
   await assert.rejects(() => loadIndex(fakeEnv({})), /index\.json|404/);
 });

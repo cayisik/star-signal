@@ -214,14 +214,18 @@ async function handleToolCall(id, params, env) {
     return rpcError(id, -32602, "Invalid params: tool name must be a string");
   }
   const name = params.name;
-  const args =
-    params.arguments && typeof params.arguments === "object" && !Array.isArray(params.arguments)
-      ? params.arguments
-      : {};
 
   if (!TOOLS.some((tool) => tool.name === name)) {
     return rpcError(id, -32602, `Unknown tool: ${truncateText(name)}`);
   }
+
+  if (
+    params.arguments !== undefined &&
+    (params.arguments === null || typeof params.arguments !== "object" || Array.isArray(params.arguments))
+  ) {
+    return rpcError(id, -32602, "Invalid params: arguments must be an object");
+  }
+  const args = params.arguments ?? {};
 
   if (name === "search_repos") {
     for (const field of ["query", "theme", "language"]) {
@@ -238,6 +242,9 @@ async function handleToolCall(id, params, env) {
     const errMsg = validateOptionalString(args, "theme");
     if (errMsg) return rpcError(id, -32602, errMsg);
   } else if (name === "get_repo_review") {
+    if (args.slug !== undefined && typeof args.slug !== "string") {
+      return rpcError(id, -32602, "Invalid params: slug must be a string");
+    }
     if (typeof args.slug === "string" && args.slug.length > MAX_ARG_LENGTH) {
       return rpcError(id, -32602, `Invalid params: slug exceeds max length (${MAX_ARG_LENGTH})`);
     }

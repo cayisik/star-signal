@@ -44,6 +44,18 @@ function assetFetch(env, path) {
   return env.ASSETS.fetch(new Request(ASSET_ORIGIN + path));
 }
 
+function prefoldIndex(index) {
+  const themeTextByKey = buildThemeTextMap(index);
+  for (const repo of index.repos || []) {
+    Object.defineProperty(repo, "_folded", {
+      value: repoFields(repo, themeTextByKey.get(fold(repo.theme))),
+      enumerable: false,
+      configurable: true,
+    });
+  }
+  return index;
+}
+
 export function loadIndex(env) {
   if (!indexPromise) {
     const pending = (async () => {
@@ -51,7 +63,7 @@ export function loadIndex(env) {
       if (!res.ok) {
         throw new Error(`Failed to load mcp-data/index.json (${res.status})`);
       }
-      return await res.json();
+      return prefoldIndex(await res.json());
     })();
     indexPromise = pending;
     pending.catch(() => {
@@ -153,7 +165,8 @@ export function searchRepos(index, { query = "", theme, language, lang = "tr", l
   const terms = [...new Set(fold(query).split(/\s+/).filter(Boolean))];
   const themeFilter = theme ? fold(theme) : "";
   const langFilter = language ? fold(language) : "";
-  const themeTextByKey = terms.length ? buildThemeTextMap(index) : null;
+  const needsThemeMap = terms.length > 0 && (index.repos || []).some((repo) => !repo._folded);
+  const themeTextByKey = needsThemeMap ? buildThemeTextMap(index) : null;
   const matched = [];
 
   for (const repo of index.repos || []) {
@@ -161,7 +174,7 @@ export function searchRepos(index, { query = "", theme, language, lang = "tr", l
     if (langFilter && fold(repo.language || "") !== langFilter) continue;
     let score = 0;
     if (terms.length) {
-      const fields = repoFields(repo, themeTextByKey.get(fold(repo.theme)));
+      const fields = repo._folded || repoFields(repo, themeTextByKey.get(fold(repo.theme)));
       const haystack = `${fields.name} ${fields.title} ${fields.theme} ${fields.body} ${fields.verdict}`;
       if (!terms.every((term) => haystack.includes(term))) continue;
       score = scoreFields(fields, terms);

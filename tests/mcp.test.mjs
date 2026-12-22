@@ -347,6 +347,35 @@ test("POST /mcp enforces 16384 UTF-8 byte body size limit with HTTP 413", async 
   });
 });
 
+test("POST /mcp accepts exactly 16384 bytes and rejects 16385 bytes", async () => {
+  const empty = JSON.stringify({ jsonrpc: "2.0", id: 1, method: "ping", params: { pad: "" } });
+  const baseLen = Buffer.byteLength(empty);
+  const exact = JSON.stringify({
+    jsonrpc: "2.0",
+    id: 1,
+    method: "ping",
+    params: { pad: "a".repeat(16384 - baseLen) },
+  });
+  assert.equal(Buffer.byteLength(exact), 16384);
+  assert.equal((await handleMcp(post(exact), env)).status, 200);
+
+  const over = JSON.stringify({
+    jsonrpc: "2.0",
+    id: 1,
+    method: "ping",
+    params: { pad: "a".repeat(16385 - baseLen) },
+  });
+  assert.equal(Buffer.byteLength(over), 16385);
+  assert.equal((await handleMcp(post(over), env)).status, 413);
+});
+
+test("error responses also carry nosniff and no-store headers", async () => {
+  const res = await handleMcp(post({ jsonrpc: "2.0", id: 1, method: "nope" }), env);
+  assert.equal(res.status, 200);
+  assert.equal(res.headers.get("x-content-type-options"), "nosniff");
+  assert.equal(res.headers.get("cache-control"), "no-store");
+});
+
 test("POST /mcp rejects invalid id types with HTTP 400 -32600", async () => {
   for (const badId of [{ a: 1 }, [1, 2], true, false]) {
     const res = await handleMcp(post({ jsonrpc: "2.0", id: badId, method: "ping" }), env);
@@ -425,8 +454,12 @@ test("tools/call validates tool name and string arguments without TypeError", as
     name: "get_repo_review",
     arguments: { slug: { toString: 1 } },
   });
-  assert.equal(objectSlug.body.result.isError, true);
-  assert.equal(objectSlug.body.result.content[0].text, "slug is required");
+  assert.equal(objectSlug.body.error.code, -32602);
+
+  for (const badArguments of ["not-an-object", ["array"], null]) {
+    const badArgs = await rpc("tools/call", { name: "get_repo_review", arguments: badArguments });
+    assert.equal(badArgs.body.error.code, -32602);
+  }
 
   const longMissingSlug = "x".repeat(120);
   const missingLong = await rpc("tools/call", {
