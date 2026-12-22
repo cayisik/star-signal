@@ -1184,6 +1184,89 @@ def hex_to_rgb(hex_color: str) -> str:
     return ",".join(str(int(h[i:i + 2], 16)) for i in (0, 2, 4))
 
 
+def extract_review_fields(md: str) -> tuple[str, list[str]]:
+    """Return (summary, use_cases) from an English review markdown file."""
+    def section(heading: str) -> str:
+        m = re.search(rf"^## {re.escape(heading)}\s*\n(.*?)(?=\n## |\Z)", md, re.S | re.M)
+        return m.group(1).strip() if m else ""
+
+    summary = ""
+    body = section("What does it do?")
+    if body:
+        para = re.split(r"\n\s*\n", body, maxsplit=1)[0]
+        summary = " ".join(line.strip() for line in para.splitlines() if line.strip())
+    use_cases = []
+    for line in section("Use cases").splitlines():
+        line = line.strip()
+        if line.startswith("- "):
+            use_cases.append(line[2:].strip())
+    return summary, use_cases
+
+
+def build_mcp_data(ordered, themes, theme_order, counts, en_map) -> None:
+    """Write dist/mcp-data/{index.json,reviews/*.md} for the /mcp worker."""
+    out = DIST / "mcp-data"
+    reviews = out / "reviews"
+    reviews.mkdir(parents=True, exist_ok=True)
+    entries = []
+    for r in ordered:
+        slug = r["slug"]
+        tr_md = (ROOT / r["file"]).read_text(encoding="utf-8")
+        (reviews / f"{slug}.tr.md").write_text(tr_md, encoding="utf-8")
+        en_path = ROOT / "repos_en" / f"{slug}.md"
+        en_md = en_path.read_text(encoding="utf-8") if en_path.exists() else None
+        has_en = en_md is not None
+        summary_en, use_cases_en = extract_review_fields(en_md) if en_md else ("", [])
+        if has_en:
+            (reviews / f"{slug}.en.md").write_text(en_md, encoding="utf-8")
+        en_meta = en_map.get(slug, {})
+        subtitle_en = (en_meta.get("subtitle") or "").strip()
+        entries.append({
+            "slug": slug,
+            "name": r["name"],
+            "url": r["url"],
+            "language": r.get("language") or "",
+            "license": r.get("license") or "",
+            "stars": r.get("stars") or 0,
+            "theme": r["theme"],
+            "title": {
+                "tr": r["title"],
+                "en": f"{r['name']} — {subtitle_en}" if subtitle_en else r["title"],
+            },
+            "summary": {"tr": r.get("summary") or "", "en": summary_en},
+            "use_cases": {"tr": r.get("use_cases") or [], "en": use_cases_en},
+            "verdict_use": {
+                "tr": r.get("verdict_use") or "",
+                "en": en_meta.get("verdict_use") or "",
+            },
+            "verdict_skip": {
+                "tr": r.get("verdict_skip") or "",
+                "en": en_meta.get("verdict_skip") or "",
+            },
+            "has_en": has_en,
+        })
+    theme_list = [
+        {
+            "key": k,
+            "label": themes[k]["label"],
+            "label_en": themes[k].get("labelEn", themes[k]["label"]),
+            "description": themes[k].get("description", ""),
+            "count": counts.get(k, 0),
+        }
+        for k in theme_order
+    ]
+    index = {
+        "generated": json.loads(CATALOG.read_text(encoding="utf-8")).get("generated", ""),
+        "count": len(entries),
+        "themes": theme_list,
+        "repos": entries,
+    }
+    (out / "index.json").write_text(
+        json.dumps(index, ensure_ascii=False, separators=(",", ":")),
+        encoding="utf-8",
+    )
+
+
 def build() -> None:
     catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
     en_catalog_path = ROOT / "catalog_en.json"
@@ -1432,6 +1515,7 @@ def build() -> None:
         + "\n</urlset>\n"
     )
     (DIST / "sitemap.xml").write_text(sitemap_xml, encoding="utf-8")
+    build_mcp_data(ordered, themes, theme_order, counts, en_map)
     print(f"dist/ hazir: TR + EN ({len(ordered)}x2 detay sayfasi), {len(theme_order)} tema, {len(en_map)} EN ceviri, sitemap ({len(url_entries)} URL)")
 
 
