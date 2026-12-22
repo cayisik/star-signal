@@ -26,6 +26,9 @@ WEB = ROOT / "web"
 DIST = ROOT / "dist"
 SITE_URL = os.environ.get("SITE_URL", "https://star-signal.winternai.workers.dev").rstrip("/")
 TOTAL_COUNT = len(json.loads(CATALOG.read_text(encoding="utf-8"))["repos"]) if CATALOG.exists() else 156
+CF_ANALYTICS = """  <!-- Cloudflare Web Analytics -->
+  <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "REDACTED"}'></script>
+  <!-- End Cloudflare Web Analytics -->"""
 
 _VERS: dict[str, str] = {}
 
@@ -502,6 +505,7 @@ def shell_head(
   <link rel="preload" href="/assets/fonts/fraunces-normal-300_900-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/fonts.css?v={asset_ver('style')}">
   <link rel="stylesheet" href="/assets/style.css?v={asset_ver('style')}">
+{CF_ANALYTICS}
 </head>"""
 
 
