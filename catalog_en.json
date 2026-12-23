@@ -1258,5 +1258,40 @@
     "subtitle": "deep-learning text-to-speech toolkit with XTTS voice cloning and a large zoo of pretrained models",
     "verdict_use": "If you can set up a Python 3.9-3.11 environment and want to try a ready model/research right away, do personal or academic XTTS cloning, or keep an existing Coqui pipeline running exactly as is.",
     "verdict_skip": "If you plan to make it the voice engine of a new commercial product, use XTTS-v2 output in paid work, expect long-term maintenance/security updates, or want a plug-and-play install on new Python/macOS—evaluate the maintained fork and permissively licensed alternatives first."
+  },
+  "superpowers": {
+    "subtitle": "a skill/plugin framework that teaches coding agents a disciplined software development methodology from brainstorming through TDD to subagent-driven implementation",
+    "verdict_use": "Multi-step feature work with agents, where TDD/plan/review discipline cuts error cost on hours-long work, when you use multiple harnesses and can absorb the token cost.",
+    "verdict_skip": "Tiny single-file fixes and low token budgets, when you want speed with \"strongest model + minimal process,\" in strict enterprise policies with no outbound telemetry requests (without configuration), or if you plan to contribute through new community skills."
+  },
+  "modern-web-guidance-src": {
+    "subtitle": "the source repo for Google Chrome's skills that give coding agents modern web platform guidance",
+    "verdict_use": "When you have a coding agent building web UIs and want it to produce modern platform APIs instead of legacy patterns; when you have a Node 22+ environment and can configure telemetry.",
+    "verdict_skip": "If you expect to install and use only this source repo (installing requires GoogleChrome/modern-web-guidance), if you're in an environment where default telemetry can't be turned off, or if you only need library/framework API docs."
+  },
+  "icm-architect": {
+    "subtitle": "An agent skill that turns any process, idea, or problem into an ICM workspace where folder structure is agent architecture",
+    "verdict_use": "When you want to move recurring agent work into a folder+markdown-based, vendor-independent, human-readable structure; when different agents/models will share the same workspace; when producing controlled knowledge bundles from research/transcripts; when you want a lightweight MIT starting point.",
+    "verdict_skip": "If you expect active development, quick bug fixes, or enterprise SLA (single maintainer, no commits for 2 months, 30 PRs pending); if you need code-based parallel orchestration; if the known symlink and silent-failure bugs in links.py/viz.py are critical for you (don't rely on it without forking); if your process is one-off and simple."
+  },
+  "univer": {
+    "subtitle": "Apache-2.0-licensed open-source Office SDK for browser and Node.js (Sheets, Docs, formula and render engines)",
+    "verdict_use": "You want to embed an Apache-2.0-licensed spreadsheet/document editor in a product with your own data storage; you need formula + render + plugin infrastructure; you have budget/need for commercial modules or plan to upgrade later, and you're ready for the monorepo/plugin learning curve.",
+    "verdict_skip": "XLSX/DOCX/PPTX import/export, charts, pivot tables, or real-time collaboration must be free and out of the box; you have no commercial license budget ($99+/month); it's overkill for a simple grid/table display; or your team lacks capacity to track fast release changes."
+  },
+  "Claude-BugHunter": {
+    "subtitle": "A ready-made Claude Code skill bundle with 88 security skills, 17 commands, and 681 disclosed-report patterns for authorized bug bounty and external red-team hunting",
+    "verdict_use": "You do authorized bug bounty or external red-team work; you use Claude Code (or Codex/OpenCode) and don't want to build an 88-skill methodology and reporting discipline from scratch; you can bear the token cost and scope responsibility; MIT/CC BY licensing works for you.",
+    "verdict_skip": "Your internal red-team work requires internal Active Directory, C2, persistence or AV/EDR evasion; you only want a scanning/automation tool; you don't want to deal with Anthropic model safeguards; you expect a strictly audited, SLA-backed, official security product; you can't keep up with maintaining 88 skills and a fast-moving knowledge base."
+  },
+  "astryx": {
+    "subtitle": "Meta's open source, fully customizable, agent-ready React design system",
+    "verdict_use": "If you can move to React 19 and are starting a new app where agents will write the UI, or you want an MIT-licensed, actively maintained design system with 150+ accessible components, easy CSS-variable theming and strong agent tooling.",
+    "verdict_skip": "If you cannot upgrade from React 18 or older; if you need a mature 1.x library with a wide, non-breaking version range; if you lack the maintenance capacity to follow daily releases; or if known issues like the Chrome 133 Android freeze could block production."
+  },
+  "magnitude": {
+    "subtitle": "open-source inference engine that tiers models across GPU, RAM, and SSD to run on everyday Macs and PCs",
+    "verdict_use": "On a single-user workstation with Apple Silicon (ideally 16 GB+) or an Ampere+ NVIDIA / Vulkan 1.3 GPU when you want coding agents (OpenCode, Pi, Claude Code, Codex, Cline) on local models; when you want to try MoEs that do not fit in VRAM via RAM/SSD streaming, one-click agent connection, and data staying on the machine under Apache-2.0. Provided you accept pinning versions and falling back to llama.cpp when needed.",
+    "verdict_skip": "If you need a multi-user production service, reliable multi-GPU, or any GGUF outside the supported families; or if you expect zero-surprise stability, speed on an Intel Mac/CPU, or an independently verified 2x speed guarantee."
   }
 }

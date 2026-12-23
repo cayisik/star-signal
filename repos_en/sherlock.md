@@ -24,16 +24,16 @@ Checks a given username against profile URLs across hundreds of sites to answer 
 
 ## Cons
 - **Username only:** no email, phone, or real-name search; this request has been sitting in an open issue since 2019.
-- **Accuracy depends on the site:** login walls, JavaScript rendering, Cloudflare, and bot protection cause inevitable false positives/negatives. As a result, **131 sites** have been moved to `removed-sites.md`, and a large share of the 114 open issues are "false positive/negative" reports.
-- **Slow maintenance cadence:** 1 commit in the last 30 days, 5 PRs merged in the last 90 days, while **263 open PRs** sit in the queue. Site fixes and new platforms can lag for months.
+- **Accuracy depends on the site:** login walls, JavaScript rendering, Cloudflare, and bot protection cause inevitable false positives/negatives. As a result, **131 sites** have been moved to `removed-sites.md`, and a large share of the open issues are "false positive/negative" reports.
+- **Long PR queue:** despite 200+ commits in the last 30 days, **75 open PRs** and **33 open issues** have piled up; site fixes and new platforms can get stuck in the queue.
 - **Scan overhead:** default request timeout is 60s, so the slowest site dictates total runtime. 20 concurrent requests can trigger rate limits or IP blocks on target sites, with no built-in delay or rotation.
 - **Heavy dependencies:** `pandas` + `openpyxl` are only needed for CSV/XLSX but are mandatory dependencies; importing pandas alone takes ~1s, slowing down CLI startup.
 - **Network-dependent by default:** the exclusion list is fetched from GitHub (10s timeout); `--local` / `--ignore-exclusions` is required for offline or strictly reproducible environments.
 - **Legal/ethical gap:** no prominent legal disclaimer in the README; site ToS, GDPR/KVKK, and profiling risks rest entirely on the user. Third-party Ubuntu 24.04 and Parrot packages are broken.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **123,832** · Forks: **13,984** · Open issues/PRs: **129** · Last commit: **2026-12-21** · Latest release: **v0.16.2** (2026-09-08) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — Last commit 2026-12-21 and last push 2026-12-22; latest release v0.16.2 (2026-09-08) and 129 open issues/PRs, keeping mature-project stability.
+- **Live (2026-12-23):** Stars: **123,959** · Forks: **13,991** · Open issues/PRs: **108** (33 issues + 75 PRs) · Last commit: **2026-12-22** · Latest release: **v0.16.2** (2026-09-08) · Last push: 2026-12-23 · Archived: no
+- Assessment: **active** — last commit 2026-12-22, last push 2026-12-23 and 200+ commits in the last 30 days; latest release v0.16.2 (2026-09-08) and 108 open issues/PRs, keeping a mature project lively.
 
 ## Best practices
 - **Scenario:** Building your own account inventory → **How to use:** After `pipx install sherlock-project`, run `sherlock kullaniciadi --print-found --csv`; review the resulting CSV and verify suspicious hits one by one with `--browse`.

@@ -18,19 +18,19 @@ Claude Code, Codex, Cursor ve OpenCode için yazılmış bir tasarım skill'i. S
 - **Tema kataloğu:** 50 materyal, tekrar eden "bootstrap görünümü"nü kırıyor; özelleştirme talebi için yol var.
 - **Çok ajanlı:** aynı skill Claude Code, Codex, Cursor ve OpenCode'da çalışıyor.
 - **MIT ve ücretsiz:** ticari projede kullanılabilir; usehallmark.com üzerinden deneme imkânı.
-- **Aktif:** 845 dosya, son commit 29 Ekim 2026, düzenli katkı.
+- **Hızlı benimsenmiş:** 72 bin yıldız ve 50 temalık katalog; MIT lisansı ticari kullanıma açık.
 
 ## Dezavantajlar
 - **Repo ağır:** ~233 MB (tema görselleri + site). Klonlamak ve ajan bağlamına almak maliyetli.
 - **Release yok:** sürüm etiketi bulunmuyor, kurulum git/klon üzerinden — sabit sürüm ve değişiklik takibi zor.
 - **Zevk özneldir:** "AI tell" listesi faydalı ama daraltıcı olabilir; bilinçli bir tasarım kararı (ör. tek renkli kelime) yanlışlıkla reddedilebilir.
 - **Marka bağımsız değil:** varsayılan temalar ve kurallar genel geçer; kurumsal marka sistemine uydurmak için ciddi özelleştirme gerekir.
-- **75 açık issue** ve tek ekip yönetimi; uzun vadeli bakım garantisi yok.
+- **43 açık issue + 57 açık PR** ve tek ekip yönetimi; uzun vadeli bakım garantisi yok.
 - Ağırlıklı olarak CSS/HTML/JS — Python kısmı küçük; ajan tarafındaki mantığı okumak için skill dosyalarına bakmak gerekir.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **71.957** · Fork: **4.177** · Açık issue/PR: **99** · Son commit: **2026-11-11** · Son sürüm: **yok** · Son push: 2026-11-11 · Arşiv: hayır
-- Değerlendirme: **bakımda** — Son commit ve son push 41 gün önce (2026-11-11), son sürüm yok; ekim sonundaki aktif temponun ardından 6 haftadır yeni commit gelmiyor.
+- **Canlı (2026-12-23):** Yıldız: **72.184** · Fork: **4.193** · Açık issue/PR: **100** (43 issue + 57 PR) · Son commit: **2026-11-11** · Son sürüm: **yok** · Son push: 2026-11-11 · Arşiv: hayır
+- Değerlendirme: **bakımda** — son commit ve son push 42 gün önce (2026-11-11), sürüm etiketi yok; ekim sonundaki aktif temponun ardından 6 haftadır yeni commit gelmiyor.
 
 ## Best practices
 - **Senaryo:** İlk kurulum → **Nasıl kullanılır:** Repoyu klonlayıp yalnızca skill dosyalarını ve ihtiyacın olan temaları projeye al; 233 MB'ın tamamını ajan bağlamına verme.

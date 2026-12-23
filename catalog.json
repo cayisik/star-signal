@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-23 09:49",
+  "generated": "2026-12-23 09:56",
   "source": "repos/*.md",
-  "count": 252,
+  "count": 259,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -476,6 +476,28 @@
       "file": "repos/artemis.md"
     },
     {
+      "slug": "astryx",
+      "name": "astryx",
+      "title": "astryx — Meta'nın açık kaynak, tamamen özelleştirilebilir, ajanlara hazır React tasarım sistemi",
+      "url": "https://github.com/meta/astryx",
+      "language": "TypeScript",
+      "license": "MIT",
+      "summary": "Astryx, Meta'nın sekiz yıldır şirket içinde kullandığı (13.000+ uygulamaya yayılan) tasarım sisteminin açık kaynak beta sürümü. React 19+ ve StyleX üzerine kurulu; 150+ erişilebilir bileşeni, 7 hazır temayı, dark mode'u, şablonları ve bir CLI'ı tek paket olarak sunuyor. Önceden derlenmiş CSS'i import edip tipli React bileşenlerini kullanıyorsun; StyleX'i benimsemek ya da build plugin kurmak…",
+      "use_cases": [
+        "React 19 tabanlı yeni SaaS, dashboard, admin panel ve iç araç arayüzleri kurmak",
+        "Claude Code, Codex, Cursor gibi kod ajanlarına tutarlı, dokümante edilmiş bileşen seti vermek",
+        "Marka rengini/tipografisini CSS değişkenleriyle değiştirip kurumsal görünüm oluşturmak",
+        "Mevcut Next.js / Vite / Tailwind projesine className üzerinden kademeli olarak bileşen eklemek",
+        "Tasarım sistemi olmayan ekiplerde erişilebilirlik (a11y) ve dark mode zeminini hazır almak"
+      ],
+      "health": "Canlı (2026-12-23): Yıldız: 37045 · Fork: 2812 · Açık issue/PR: 813 (345 issue + 468 PR) · Son commit: 2026-12-23 · Son sürüm: v0.7.33 (2026-12-22) · Son push: 2026-12-23 · Arşiv: hayır · Değerlendirme: aktif — 9 Ocak 2026'da oluşturulan repo bugün hâlâ günlük commit alıyor; son üç sürüm üç günde yayınlandı, 13K+ kapanmış PR ve tek başına 4.7K commit'li ana geliştirici var. Yoğun geliştirme aynı zamanda hızlı API değişimi demek.",
+      "stars": 37045,
+      "verdict_use": "React 19'a geçebiliyorsan, ajanların UI yazacağı yeni bir uygulama kuruyorsan ya da 150+ erişilebilir bileşeni olan, MIT lisanslı, CSS değişkenleriyle kolay temalanan ve aktif geliştirilen bir tasarım sistemi arıyorsan.",
+      "verdict_skip": "React 18 veya daha eski bir projeyi yükseltemiyorsan; API'si kırılmayan, sürüm aralığı geniş, olgun 1.x bir kütüphane şart ise; günlük sürüm akışını takip edecek bakım kapasiten yoksa veya Chrome 133 Android gibi bilinen hataların üretim bloğu oluşturabileceği bir ortamda isen.",
+      "theme": "tasarim",
+      "file": "repos/astryx.md"
+    },
+    {
       "slug": "aurelio-finance",
       "name": "aurelio-finance",
       "title": "aurelio-finance — Kendi bilgisayarında çalışan, net değer ve portföy odaklı kişisel finans uygulaması (isteğe bağlı AI danışmanlı)",
@@ -738,6 +760,28 @@
       "verdict_skip": "4+ kişilik şirkette v2 Remotion kitini lisanssız kullanacaksanız; gerçekçi yüz/fotoğrafik görüntü şartsa; token bütçesi kısıtlıysa (kör testte ~3 kat maliyet); tek bakımcı riskini üretim bağımlılığında kabul edemiyorsanız; her kayda kredi incelemesi yapacak vaktiniz yoksa.",
       "theme": "video",
       "file": "repos/cinetic.md"
+    },
+    {
+      "slug": "Claude-BugHunter",
+      "name": "Claude-BugHunter",
+      "title": "Claude-BugHunter — Claude Code'a hazır bilgi paketi: 88 güvenlik becerisi, 17 komut ve 681 açıklanmış rapor deseniyle yetkili bug bounty / dış red-team avcısı",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "language": "Python",
+      "license": "MIT (kod) + CC BY 4.0 (beceri/doküman içeriği)",
+      "summary": "Claude Code (ve açık SKILL.md biçimini okuyan OpenCode, Codex CLI, Hermes Agent, AntiGravity) için hazır \"ajan becerileri\" paketi. 88 beceri, 17 slash komut ve 681 HackerOne raporundan damıtılmış desenle modeli web uygulaması avı, kurumsal dış yüzey (M365/Entra, Okta, VPN, vCenter, SharePoint) ve raporlama disiplinine sokuyor; konu anlatılınca ilgili beceri kendiliğinden yükleniyor. Tarayıcı…",
+      "use_cases": [
+        "Web uygulama / API / GraphQL / OAuth / JWT / SSRF / IDOR gibi sınıflarda yapılandırılmış bug bounty avı",
+        "Yetkili dış red-team işlerinde kurumsal kimlik ve çevre birimi zincirleri (M365, Okta, SSL-VPN, vCenter, SharePoint)",
+        "Kendi uygulamanda OWASP odaklı güvenlik incelemesi + kanıt temizliğiyle rapor üretimi",
+        "HackerOne/Bugcrowd/Intigriti program kapsamını cbh scope import ile scope.md'ye çekip kapsam dışına çıkmadan çalışma",
+        "hunt / cbh ile görüşme klasörü, bulgu kaydı ve triyaj akışını standartlaştırma"
+      ],
+      "health": "Canlı (2026-12-23): Yıldız: 40.463 · Fork: 3.517 · Açık issue/PR: 26 (10 issue + 16 PR; toplam 88 issue, 367 PR) · Son commit: 2026-12-23 · Son sürüm: v2.1.1 (2026-12-15) · Son push: 2026-12-23 · Arşiv: hayır · Değerlendirme: aktif — son commit/push bugün; günde birden çok anlamlı değişiklik (20 Aralık'ta hunt-crypto), sürüm ve GHSA yanıtı hızlı; açık PR akışı canlı. Ancak 40 bin yıldıza göre küçük bir çekirdek ekiple yürüyor izlenimi veriyor, issue kuyruğunda gerçek hata bildirimleri birikiyor.",
+      "stars": 40463,
+      "verdict_use": "Yetkili bug bounty veya dış red-team işi yapıyorsan; Claude Code (veya Codex/OpenCode) kullanıyor, 88 becerilik hazır yöntem ve raporlama disiplinini sıfırdan kurmak istemiyorsan; token maliyetini ve kapsam sorumluluğunu üstlenebiliyorsan; MIT/CC BY lisansı senin için uygunsa.",
+      "verdict_skip": "İç Active Directory, C2, kalıcılık veya AV/EDR atlatma gerektiren iç red-team işi yapıyorsan; yalnızca tarama/otomasyon aracı arıyorsan; Anthropic model korumalarıyla uğraşmak istemiyorsan; sıkı denetlenmiş, SLA'lı ve resmi bir güvenlik ürünü bekliyorsan; 88 becerinin bakımını ve hızlı değişen bilgi tabanını takip edemeyeceksen.",
+      "theme": "guvenlik",
+      "file": "repos/Claude-BugHunter.md"
     },
     {
       "slug": "Claude-Cage",
@@ -2677,8 +2721,8 @@
         "Farklı ajanlarda (Claude Code, Cursor, Codex, OpenCode) aynı tasarım standardını uygulamak.",
         "Ekip içinde \"bunu ship etmeyiz\" eşiğini yazılı hale getirmek."
       ],
-      "health": "Canlı (2026-12-22): Yıldız: 71.957 · Fork: 4.177 · Açık issue/PR: 99 · Son commit: 2026-11-11 · Son sürüm: yok · Son push: 2026-11-11 · Arşiv: hayır · Değerlendirme: bakımda — Son commit ve son push 41 gün önce (2026-11-11), son sürüm yok; ekim sonundaki aktif temponun ardından 6 haftadır yeni commit gelmiyor.",
-      "stars": 71957,
+      "health": "Canlı (2026-12-23): Yıldız: 72.184 · Fork: 4.193 · Açık issue/PR: 100 (43 issue + 57 PR) · Son commit: 2026-11-11 · Son sürüm: yok · Son push: 2026-11-11 · Arşiv: hayır · Değerlendirme: bakımda — son commit ve son push 42 gün önce (2026-11-11), sürüm etiketi yok; ekim sonundaki aktif temponun ardından 6 haftadır yeni commit gelmiyor.",
+      "stars": 72184,
       "verdict_use": "Ajanla landing page/pazarlama sayfası üretiyorsan ve \"AI gibi görünmesin\" eşiğini otomatikleştirmek istiyorsan; kontrast/erişilebilirlik kapılarını zorunlu kılmak istiyorsan.",
       "verdict_skip": "Tamamen özgün sanat yönetimi bekliyorsan; 233 MB'lık repoyu taşımak istemiyorsan; sürümlü/sabit kurulum ve uzun vadeli bakım sözleşmesi arıyorsan.",
       "theme": "tasarim",
@@ -2942,6 +2986,28 @@
       "verdict_skip": "Uzun teknik analiz/plan/rapor asıl çıktınsa, Node'suz/masaüstü Claude Code'da always-on şartın varsa, sıfır kurulum ve sıfır bakım istiyorsan (AGENTS.md bloğu yeter), ya da \"beş maddeden fazlasını asla gösterme\" gibi katı bir beklentin varsa (#96).",
       "theme": "ajan",
       "file": "repos/i-have-adhd.md"
+    },
+    {
+      "slug": "icm-architect",
+      "name": "icm-architect",
+      "title": "icm-architect — Herhangi bir süreci, fikri veya problemi klasör yapısı ajan mimarisi olan bir ICM çalışma alanına dönüştüren ajan becerisi",
+      "url": "https://github.com/RinDig/icm-architect",
+      "language": "Python",
+      "license": "MIT",
+      "summary": "ICM (Interpretable Context Methodology) yaklaşımını uygulayan bir Agent Skills (SKILL.md) becerisi: kod tabanlı çoklu-ajan orkestrasyonu yerine numaralı klasörleri (sıralama), klasör hiyerarşisini (bağlam kapsamı) ve düz markdown dosyalarını (durum) kullanır. İki modu var — Build (anlatılan işin yapısını çıkarıp en küçük çalışma alanını iskeletler) ve Restructure (mevcut klasör/repoyu/kasayı…",
+      "use_cases": [
+        "Tekrarlayan ajan iş akışlarını (yazı, araştırma, rapor, video senaryosu) Pipeline veya Umbrella formuna dönüştürmek.",
+        "Dağınık bir Obsidian kasasını, not/transkript/belge arşivini Record library veya Knowledge bundle'a çevirmek.",
+        "Mevcut bir repoyu ajanların anlayacağı bir haritaya kavuşturmak (System map / Context map).",
+        "Transkript ve araştırmayı kaynak alıntıları kaynağa karşı doğrulanmış bilgi paketine dönüştürmek.",
+        "Kod tabanına \"bu değişiklik neye dokunur\" sorusunu sormalı bir ajan başlangıcı kurmak."
+      ],
+      "health": "Canlı (2026-12-23): Yıldız: 14.788 · Fork: 1.231 · Açık issue/PR: 43 (13 issue + 30 PR) · Son commit: 2026-10-24 · Son sürüm: yok (release/tag yok) · Son push: 2026-10-24 · Arşiv: hayır · Değerlendirme: durgun — 14,8 bin yıldıza ve Aralık 2026'da hâlâ gelen issue/PR'lere rağmen 24 Ekim 2026'dan beri commit yok, 30 PR yanıtsız bekliyor; tek bakımcı yükü sürdüremiyor.",
+      "stars": 14788,
+      "verdict_use": "Tekrarlayan ajan işlerini klasör+markdown tabanlı, satıcı bağımsız ve insan tarafından okunabilir bir yapıya taşımak istiyorsan; farklı ajanlar/modellerle aynı çalışma alanını paylaşacaksan; araştırma/transkriptlerden kontrollü bilgi paketi üretiyorsan; MIT hafif bir başlangıç arıyorsan.",
+      "verdict_skip": "Aktif geliştirme, hızlı hata düzeltmesi veya kurumsal SLA bekliyorsan (tek bakımcı, 2 aydır commit yok, 30 PR bekliyor); kod bazlı paralel orkestrasyon gerekiyorsa; links.py/viz.py bilinen symlink ve sessiz hata sorunları sizin için kritikse (fork'lamadan güvenme); süreç zaten tek seferlik ve basitse.",
+      "theme": "ajan",
+      "file": "repos/icm-architect.md"
     },
     {
       "slug": "impeccable",
@@ -3252,6 +3318,28 @@
       "file": "repos/m3e-canvas.md"
     },
     {
+      "slug": "magnitude",
+      "name": "Magnitude",
+      "title": "Magnitude — modelleri GPU, RAM ve SSD arasında katmanlayıp sıradan Mac ve PC'lerde çalıştıran açık kaynak çıkarım motoru",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "language": "Rust (motor; masaüstü uygulaması ve CLI TypeScript)",
+      "license": "Apache-2.0",
+      "summary": "Magnitude, açık ağırlıklı LLM'leri (özellikle ultra seyrek MoE'leri) GPU VRAM'i, sistem RAM'i ve NVMe SSD arasında katmanlara bölerek çalıştıran yerel bir çıkarım motoru. Paylaşılan katmanlar ve en sık kullanılan uzmanlar VRAM'de, sonraki katman RAM'de, gerisi SSD'de durur; motor her token'da yaklaşan uzmanları önceden okuyup GPU'ya yetiştirir. Seismic adlı kernel derleyici her modeli…",
+      "use_cases": [
+        "Kodlama ajanlarını (Pi, OpenCode, Hermes, OpenClaw, Codex, Claude Code, Oh My Pi, Cline) yerel açık modelle çalıştırmak; token maliyeti ve bulut bağımlılığı olmadan.",
+        "VRAM'i yetmeyen büyük MoE modellerini (DeepSeek V4.1 Flash, Qwen vb.) RAM/SSD akışıyla tek makinede denemek.",
+        "Gizli kod ve dokümanlar üzerinde ajan kullanımı: README'ye göre prompt, dosya ve modeller makineden çıkmıyor.",
+        "Masaüstü uygulaması, başsız CLI (magnitude serve), Docker imajı (magnitudedev/magnitude) veya ağ erişimli sunucu olarak kurulum.",
+        "LM Studio, Ollama, llama.cpp veya Hugging Face cache'inde hazır duran GGUF modelleri kopyalamadan çalıştırmak."
+      ],
+      "health": "Canlı (2026-12-23): Yıldız: 24.473 · Fork: 2.064 · Açık issue/PR: 164 (128 issue + 36 PR) · Son commit: 2026-12-23 · Son sürüm: @magnitudedev/cli@0.3.50 (2026-12-22) · Son push: 2026-12-23 · Arşiv: hayır · Değerlendirme: aktif — son commit bugün, son sürüm dün, iki günde beş patch; 24,4 bin yıldız ve 109 izleyici. Ancak gündem ağırlıkla hata düzeltme ve platform uyumu; 128 açık issue ve sık sürüm, hızlı hareket eden erken aşama ürün riskini gösteriyor.",
+      "stars": 24473,
+      "verdict_use": "Apple Silicon (tercihen 16 GB+) veya Ampere+ NVIDIA / Vulkan 1.3 GPU'lu tek kullanıcılı iş istasyonunda kodlama ajanlarını (OpenCode, Pi, Claude Code, Codex, Cline) yerel modellerle çalıştırmak istiyorsan; VRAM'e sığmayan MoE'leri RAM/SSD akışıyla denemek, tek tıkla ajan bağlamak ve Apache-2.0 ile verinin makinede kalmasını önemsiyorsan. Sürüm sabitlemeyi ve gerekirse llama.cpp'ye dönmeyi kabul ediyorsan.",
+      "verdict_skip": "Çok kullanıcılı üretim servisi, güvenilir çoklu GPU veya desteklenen aileler dışında herhangi bir GGUF gerekiyorsa; sıfır sürprizli kararlılık, Intel Mac/CPU'da hız veya bağımsız doğrulanmış 2x hız garantisi bekliyorsan.",
+      "theme": "veri",
+      "file": "repos/magnitude.md"
+    },
+    {
       "slug": "manimgx",
       "name": "manimgx (ManimGX)",
       "title": "manimgx (ManimGX) — Manim'in Python API'sini Rust+GPU motoruyla çalıştıran, agent'lara yönelik hızlı animasyon motoru",
@@ -3338,6 +3426,28 @@
       "verdict_skip": "Kararlılık ve kod imzalı kurulum senin için şartsa; macOS veya Linux'ta sorunsuz ekran okuyucu/Flatpak entegrasyonu gerekiyorsa; antivirüs uyarılarının olamayacağı kurumsal ortamdaysan; kanıtlanmış, yıllardır olgun bir araç dışına çıkmak istemiyorsan.",
       "theme": "medya",
       "file": "repos/misterdownloadmanager.md"
+    },
+    {
+      "slug": "modern-web-guidance-src",
+      "name": "modern-web-guidance-src",
+      "title": "modern-web-guidance-src — Google Chrome'un kodlama ajanlarına modern web platformu rehberliği veren skill'lerinin kaynak reposu",
+      "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+      "language": "TypeScript",
+      "license": "Apache-2.0 (kod) + CC-BY 4.0 (guides/ içeriği)",
+      "summary": "Modern Web Guidance, kodlama ajanlarına modern tarayıcı API'leri, CSS/HTML yenilikleri, performans ve erişilebilirlik konularında uzman onaylı rehberler sunan bir skill ve CLI seti. Bu repo ise dağıtılan skill'in kaynağı: 284 web özelliği için rehberler, Chrome uzantısı paketi, ajanların bunları bulmasını sağlayan arama/retrieve CLI'ı, eski kalıp tarayıcısı (legacy-scan) ve kalite ölçüm altyapısı…",
+      "use_cases": [
+        "Kodlama ajanını (Claude Code, Codex, Copilot CLI, Antigravity, Gemini vb.) eski jQuery/polyfill kalıpları yerine yerel CSS/JS API'lerine yönlendirmek",
+        "Yeni bir arayüz bileşenini (dialog, popover, anchor positioning, view transitions) ajanla yazdırırken doğru ve güncel kalıbı ajan bağlamına sokmak",
+        "Mevcut bir kod tabanını legacy-scan . ile tarayıp modernleştirilecek kalıpları bulmak",
+        "Erişilebilirlik, form doğrulama ve Core Web Vitals/INP optimizasyonu için pratik yönlendirme almak",
+        "Chrome uzantısı (Manifest V3) geliştirirken ayrı chrome-extensions skill paketini kullanmak"
+      ],
+      "health": "Canlı (2026-12-23): Yıldız: 13.077 · Fork: 712 · Açık issue/PR: 402 (325 issue + 77 PR) · Son commit: 2026-12-22 · Son sürüm: v1.0.5 (2026-12-14) · Son push: 2026-12-22 · Arşiv: hayır · Değerlendirme: aktif — ocak 2026'da açılan repo, son gün 2026-12-22'de commit/push almış; v1.0.5 etiketi 2026-12-14'te; çok sayıda katkı ve haftalık eval güncellemesi var.",
+      "stars": 13077,
+      "verdict_use": "Web arayüzü geliştiren bir kodlama ajanın varsa, ajanın eski kalıplar yerine modern platform API'leri üretmesini istiyorsan; Node 22+ ortamın varsa ve telemetri ayarını yapabiliyorsan.",
+      "verdict_skip": "Yalnız bu kaynak repoyu kurup kullanmayı bekliyorsan (kurulum için GoogleChrome/modern-web-guidance gerekir), varsayılan telemetriyi kapatamayan bir ortamdaysan ya da yalnız kütüphane/çerçeve API dokümanı arıyorsan.",
+      "theme": "web",
+      "file": "repos/modern-web-guidance-src.md"
     },
     {
       "slug": "monid",
@@ -4586,8 +4696,8 @@
         "Gazetecilik ve OSINT doğrulaması: bir kullanıcı adının hangi platformlarda karşılığı var?",
         "Eğitim, demo ve CTF: OSINT mantığını öğretmek için en bilinen başlangıç aracı."
       ],
-      "health": "Canlı (2026-12-22): Yıldız: 123.832 · Fork: 13.984 · Açık issue/PR: 129 · Son commit: 2026-12-21 · Son sürüm: v0.16.2 (2026-09-08) · Son push: 2026-12-22 · Arşiv: hayır · Değerlendirme: aktif — Son commit 2026-12-21 ve son push 2026-12-22; son sürüm v0.16.2 (2026-09-08) ve 129 açık issue/PR ile olgun proje istikrarını koruyor.",
-      "stars": 123832,
+      "health": "Canlı (2026-12-23): Yıldız: 123.959 · Fork: 13.991 · Açık issue/PR: 108 (33 issue + 75 PR) · Son commit: 2026-12-22 · Son sürüm: v0.16.2 (2026-09-08) · Son push: 2026-12-23 · Arşiv: hayır · Değerlendirme: aktif — son commit 2026-12-22, son push 2026-12-23 ve son 30 günde 200'den fazla commit; son sürüm v0.16.2 (2026-09-08) ve 108 açık issue/PR ile olgun proje canlılığını koruyor.",
+      "stars": 123959,
       "verdict_use": "Hızlı ilk tarama, kendi hesap envanterin, eğitim/demo, Python hattına gömme ve MIT lisansı şart olan projeler için. Sonuçları elle doğrulamayı kabul ediyorsan.",
       "verdict_skip": "Hukuki delil veya kesin sonuç gereken işlerde, e-posta/telefon aramasında, 5.000+ site derinliğinde taramada (Maigret), sürekli güncel site listesi kritikse veya kurumsal destek/SLA bekliyorsan.",
       "theme": "guvenlik",
@@ -4768,6 +4878,28 @@
       "verdict_skip": "Ajan kod yazamıyorsa veya Gemini gibi B kodunda zayıf bir modelle çalışacaksan; akıcı, sinematik karakter animasyonu bekliyorsan (B modu bunu vermez); disk/bağımlılık yükü ağır geliyorsa; kurumsal güvenlik tarayıcısı olan bir ortamda inceleme yapmadan kuracaksan.",
       "theme": "video",
       "file": "repos/stickman-video-director.md"
+    },
+    {
+      "slug": "superpowers",
+      "name": "superpowers",
+      "title": "superpowers — kodlama ajanlarına beyin fırtınasından TDD'ye ve alt ajanlarla uygulamaya kadar disiplinli bir yazılım geliştirme yöntemi öğreten skill/plugin çerçevesi",
+      "url": "https://github.com/obra/superpowers",
+      "language": "Shell (Markdown skill'ler + Shell/JS hook'lar)",
+      "license": "MIT",
+      "summary": "Superpowers, kodlama ajanına (Claude Code, Codex, Cursor, OpenCode, Gemini CLI ve 15'ten fazla harness) \"hemen kod yazma\" yerine önce niyeti sorup tasarım çıkarmayı, plan yazmayı, isolated worktree'de TDD ile uygulamayı ve alt ajanlarla incelemeyi dayatan bir dizi birleştirilebilir skill ve başlangıç talimatıdır. Skill'ler otomatik tetiklenir; ajan göreve başlamadan önce ilgili skill'i arar.…",
+      "use_cases": [
+        "Claude Code, Codex, Cursor, OpenCode, Pi, Antigravity gibi ajanlarla çok adımlı özellik geliştirme.",
+        "Ekip içinde \"ajan nasıl çalışsın\" sürecini standartlaştırma (plan, TDD, review zorunlu).",
+        "Uzun soluklu, saatler süren otonom görevlerde plana sadakati ve doğrulanabilir \"bitti\" iddiası sağlama.",
+        "Alt ajanları paralel görevlere dağıtma (dispatching-parallel-agents, subagent-driven-development).",
+        "Yeni skill yazma ve test etme (writing-skills, Quorum eval harness)."
+      ],
+      "health": "Canlı (2026-12-23): Yıldız: 342.512 · Fork: 30.341 · Açık issue/PR: 244 (174 issue + 70 PR) · Son commit: 2026-12-12 · Son sürüm: v7.1.0 (2026-12-12) · Son push: 2026-12-18 · Arşiv: hayır · Değerlendirme: aktif — son sürüm 11 gün önce, son push 5 gün önce, son commit Aralık 2026'da; 2025-10'dan bu yana hızlı ve düzenli sürüm ritmi sürüyor.",
+      "stars": 342512,
+      "verdict_use": "Ajanla çok adımlı özellik geliştiriyorsan, TDD/plan/review disiplini bu saatler süren işlerde hata maliyetini düşürüyorsa, birden fazla harness kullanıyorsan ve token maliyetini kabul edebiliyorsan.",
+      "verdict_skip": "Küçük tek dosya düzeltmeleri ve düşük token bütçesi olan işlerde, \"en güçlü model + minimal süreç\" ile hız istiyorsan, dışarıya telemetri isteği olmayan sıkı kurumsal politikalarda (ayar yapmadan) veya yeni skill katkısıyla topluluk girişimi yapmayı planlıyorsan.",
+      "theme": "ajan",
+      "file": "repos/superpowers.md"
     },
     {
       "slug": "t3code",
@@ -5120,6 +5252,28 @@
       "verdict_skip": "Kaynak kodu incelemek, self-host etmek veya Docker ile çalıştırmak istiyorsan (motor kapalı, lisans proprietary); yayınlanmamış/hassas belgeleri işleyeceksen; kurumsal Turnitin atlatmasında \"garantili sonuç\" bekliyorsan (kullanıcı raporları ve bağımsız kanıt yokluğu); akademik dürüstlük kurallarına tabi bir kurumdaysan.",
       "theme": "web",
       "file": "repos/Turnitout-Humanizer.md"
+    },
+    {
+      "slug": "univer",
+      "name": "Univer",
+      "title": "Univer — Apache-2.0 çekirdekli, tarayıcı ve Node.js'te çalışan açık kaynak Office SDK'sı (Sheets, Docs, formül ve render motoru)",
+      "url": "https://github.com/dream-num/univer",
+      "language": "TypeScript",
+      "license": "Apache-2.0 (çekirdek; bazı modüller ticari)",
+      "summary": "Univer, kendi ürününün içine çalışma sayfası (Sheets) ve doküman (Docs) düzenleyicisi gömmek isteyenler için TypeScript ile yazılmış bir Office SDK'sıdır. İçinde içerik modeli, komut/geri al sistemi, formül motoru, Canvas tabanlı render motoru, eklenti mimarisi ve Facade API'leri (uygulamaya dönük API) var; tarayıcıda editör olarak ya da Node.js'te arayüzsüz (headless) hesaplama için…",
+      "use_cases": [
+        "Web uygulamasına gömülebilir Excel benzeri çalışma sayfası editörü eklemek (hücre stili, birleştirme, formüller, filtre, sıralama, koşullu biçimlendirme, veri doğrulama)",
+        "Tarayıcıda zengin metin/doküman düzenleyici (Docs: paragraf, liste, bağlantı, yorum, çizim)",
+        "Node.js'te arayüzsüz (headless) hesap motoru: formül yeniden hesaplama, anlık görüntü (snapshot) düzenleme, otomatik tablo işleri",
+        "Kendi eklentisi/özelliği olan özel bir Office editörü geliştirmek (komut, değişiklik kaydı, geri al/yinele altyapısı hazır)",
+        "Uygulama kodunun veya bir ajanın Facade API üzerinden aynı çalışma kitabına hücre yazıp formül sonucu okuması (örnek: teklif/fiyat tablosu)"
+      ],
+      "health": "Canlı (2026-12-23): Yıldız: 32.738 · Fork: 2.833 · Açık issue/PR: 200 (95 issue + 105 PR) · Son commit: 2026-12-23 · Son sürüm: v1.6.3 (2026-12-05; en son etiket v1.7.0-alpha.2, 2026-12-17) · Son push: 2026-12-23 · Arşiv: hayır · Değerlendirme: aktif — son commit bugün (23 Aralık 2026), son push aynı gün, kararlı sürüm 5 Aralık'ta çıktı; 2.100'den fazla kapatılmış issue ve haftalık sürüm temposu var.",
+      "stars": 32738,
+      "verdict_use": "Tarayıcıda Apache-2.0 lisanslı, kendi verini kendi sakladığın bir çalışma sayfası/doküman editörünü ürüne gömmek istiyorsan; formül + render + eklenti altyapısına ihtiyacın varsa; ticari modüllere bütçen/isteğin varsa ya da ileride yükseltmeyi düşünüyorsan ve mono-repo/eklenti öğrenme eğrisine hazırsan.",
+      "verdict_skip": "XLSX/DOCX/PPTX içe-dışa aktarma, grafik, pivot tablo veya gerçek zamanlı iş birliği ücretsiz ve kapalı kutuda olmak zorundaysa; ticari lisans bütçesi (99 $+/ay) yoksa; basit bir grid/tablo görüntüleme işi için ağır gelecekse ya da ekiple birlikte hızlı sürüm değişimlerini takip edecek kapasite yoksa.",
+      "theme": "ofis",
+      "file": "repos/univer.md"
     },
     {
       "slug": "universal-modder",

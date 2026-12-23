@@ -1,22 +1,22 @@
 # Star Signal kataloğu
 
-> Üretildi: 2026-12-23 09:49 · Kaynak: `repos/*.md` (252 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-23 09:56 · Kaynak: `repos/*.md` (259 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
 |---|---|
 | Ses ve konuşma | 6 |
 | Video ve animasyon | 26 |
-| Tasarım ve arayüz | 25 |
+| Tasarım ve arayüz | 26 |
 | Finans ve trading | 10 |
-| Güvenlik ve OSINT | 9 |
-| Web arama ve tarayıcı | 12 |
+| Güvenlik ve OSINT | 10 |
+| Web arama ve tarayıcı | 13 |
 | Hafıza ve bilgi tabanı | 15 |
-| Model ve veri | 15 |
-| Ajan becerileri ve harness | 56 |
+| Model ve veri | 16 |
+| Ajan becerileri ve harness | 58 |
 | Medya ve dosya | 8 |
 | Sistem ve macOS | 29 |
-| Doküman ve ofis | 4 |
+| Doküman ve ofis | 5 |
 | DSH eklentileri | 37 |
 
 ## Ses ve konuşma (6)
@@ -59,19 +59,20 @@ _Kodla video, render, motion design_
 - **youtube-agent-skill** — Claude'a (Claude Code veya /plugin pazarı üzerinden) kurulan 11 hazır komut dosyası; bir YouTube videosunun senaryosunu 21 hook formülünden beş aday… · [repo](https://github.com/Jakeschincariol/youtube-agent-skill) · Python · MIT · ⭐ 10.946
 - **yumurta-stili** — Sosyal medyada 10–35 milyon izlenen "yumurta kafa" animasyonlu hikâye Shorts'larının stilini ölçerek yeniden üretmek için yazılmış bir ajan becerisi… · [repo](https://github.com/kodlaciz/yumurta-stili) · JavaScript · MIT · ⭐ 141
 
-## Tasarım ve arayüz (25)
+## Tasarım ve arayüz (26)
 _UI/UX becerileri, tema, görsel kalite_
 
 - **ai-design-skills** — Claude Code, Cursor, Codex, Windsurf gibi ajanların çıktısı olan web sayfaları genelde birbirine benzeyen "AI şablonu" görünümünde olur. Bu repo… · [repo](https://github.com/elayadesign/ai-design-skills) · Python (doğrulama scriptleri; içerik Markdown) · MIT · ⭐ 17.860
 - **ai-iso-skill (iso-figure)** — Claude Code ve Claude.ai için hazırlanmış bir skill (yetenek dosyası). Kurduktan sonra "Fig 4, bir masa synthesizer'ı" diye istiyorsun; Claude tek… · [repo](https://github.com/MrBongoC/ai-iso-skill) · Yok — içerik Markdown, örnekler HTML/SVG · MIT · ⭐ 410
 - **ai-pose-gallery-zh** — Üç ayrı Japon AI çizim referans sitesini (ギア / @giaaibusi'nin poz, kıyafet ve portre galerileri) tek depoda toplayıp tüm meta verisini Çinceye… · [repo](https://github.com/anhao/ai-pose-gallery-zh) · TypeScript · MIT · ⭐ 10.848
 - **anatomy** — Agent skill'i (Claude Code, Antigravity, OpenCode, Codex, MiniMax Code): tek satırlık bir fikir verirsin, agent o fikrin çalışma prensibi olan… · [repo](https://github.com/wheresryan22/anatomy) · JavaScript (+ TypeScript, CSS) · MIT · ⭐ 32.421
+- **astryx** — Astryx, Meta'nın sekiz yıldır şirket içinde kullandığı (13.000+ uygulamaya yayılan) tasarım sisteminin açık kaynak beta sürümü. React 19+ ve StyleX… · [repo](https://github.com/meta/astryx) · TypeScript · MIT · ⭐ 37.045
 - **chat-demo** — DeepSeek'in kendi API'si için yayımladığı resmî web sohbet istemcisi. Uygulama sunucusu yok: tarayıcı doğrudan ${apiOrigin}/anthropic/v1 adresine… · [repo](https://github.com/deepseek-ai/chat-demo) · TypeScript (React 18 + rspack) · MIT · ⭐ 5.860
 - **claude-drawing-skill** — Midjourney/DALL·E gibi görüntü üretim modellerine hiç bulaşmadan, Claude Code'a sahneyi Python koduyla "çizdiren" bir skill ve hazır bir boyama… · [repo](https://github.com/cloveric/claude-drawing-skill) · Python · MIT · ⭐ 723
 - **Codex-Dream-Skin** — Codex / ChatGPT masaüstü uygulamasının arayüzüne duvar kağıdı, renk ve sınırlı Safe CSS ekleyerek görünümü kişiselleştirir. Uygulamanın .app /… · [repo](https://github.com/Fei-Away/Codex-Dream-Skin) · JavaScript · MIT · ⭐ 15.609
 - **Compositor** — Compositor, Adobe Photoshop'a ücret ödemek istemeyen ama GIMP'in arayüzüne alışamayan macOS kullanıcıları için yazılmış native bir fotoğraf/görsel… · [repo](https://github.com/robbietilton/Compositor) · Swift · MIT · ⭐ 19.357
 - **hairline** — Bir hero görseli veya dokümantasyon süsü olarak kullanılan, ince çizgilerle çizilmiş izometrik figürler. Her figür fare/parmak hareketine göre… · [repo](https://github.com/lucasmarkes/hairline) · TypeScript · MIT · ⭐ 5.227
-- **hallmark** — Claude Code, Codex, Cursor ve OpenCode için yazılmış bir tasarım skill'i. Sayfayı kurarken 50 materyallik katalogdan üç tema seçiyor, sayfayı… · [repo](https://github.com/Nutlope/hallmark) · CSS/HTML/JS (+Python) · MIT · ⭐ 71.957
+- **hallmark** — Claude Code, Codex, Cursor ve OpenCode için yazılmış bir tasarım skill'i. Sayfayı kurarken 50 materyallik katalogdan üç tema seçiyor, sayfayı… · [repo](https://github.com/Nutlope/hallmark) · CSS/HTML/JS (+Python) · MIT · ⭐ 72.184
 - **impeccable** — Kodlama ajanlarına tasarım dili kazandıran bir komut seti. npx impeccable install ile projenin köküne kuruluyor, ajan yeniden yüklenince /impeccable… · [repo](https://github.com/pbakaus/impeccable) · Rust (+JS/TS) · Apache-2.0 · ⭐ 129.386
 - **lintapple** — Çalışan web uygulamanı headless tarayıcıda (Playwright) açıp her elemanı ölçen ve ui-policy.json'daki tasarım kurallarına göre ihlalleri listeleyen… · [repo](https://github.com/gholtzap/lintapple) · JavaScript (Node.js, ESM) · MIT · ⭐ 612
 - **Lucian UX/UI Prompt** — Lucian UX/UI Prompt, tarayıcıda denenebilen 400 arayüz öğesinden oluşan etkileşimli galeridir: 200 UI parçası ve 200 web sitesi bölümü/animasyonu.… · [repo](https://github.com/Seokwoooo/lucian-uxui-prompt) · HTML · MIT · ⭐ 580
@@ -102,20 +103,21 @@ _Analiz, backtest, işlem botları_
 - **TradingAgents** — TradingAgents, gerçek bir trading firmasının iş bölümünü taklit eden çok ajanlı bir LLM sistemi kurar: temel analist, teknik analist ve haber/duygu… · [repo](https://github.com/TauricResearch/TradingAgents) · Python · Apache-2.0 · ⭐ 127.010
 - **Vibe-Trading** — HKU Data Intelligence Lab'ın (HKUDS) geliştirdiği, finans sorularını çalıştırılabilir analize çeviren bir araştırma platformu. Doğal dil promptunu… · [repo](https://github.com/HKUDS/Vibe-Trading) · Python (+ React) · MIT · ⭐ 41.900
 
-## Güvenlik ve OSINT (9)
+## Güvenlik ve OSINT (10)
 _Denetim, iz avı, keşif_
 
+- **Claude-BugHunter** — Claude Code (ve açık SKILL.md biçimini okuyan OpenCode, Codex CLI, Hermes Agent, AntiGravity) için hazır "ajan becerileri" paketi. 88 beceri, 17… · [repo](https://github.com/elementalsouls/Claude-BugHunter) · Python · MIT (kod) + CC BY 4.0 (beceri/doküman içeriği) · ⭐ 40.463
 - **Claude-Cage** — Claude Code ve Claude Desktop'ı ana bilgisayardan ayrı, hafif bir Debian 13 sanal makinesinde (Lima + gvisor-tap-vsock) çalıştırır; terminal… · [repo](https://github.com/Lee-xeo/Claude-Cage) · Go · MIT · ⭐ 12.262
 - **codex-security** — OpenAI'nin Codex Security komut satırı aracı ve TypeScript SDK'sıdır: kod tabanını tarayıp tehdit modeli çıkarır, şüpheli bulguları doğrular, saldırı… · [repo](https://github.com/openai/codex-security) · TypeScript · Apache-2.0 · ⭐ 14.840
 - **gods-eye-view** — Casus uydu simülatörü görünümünde ama verisi gerçek: Cesium/WebGL tabanlı 3B kürede uçak transponderları, gemi beacon'ları (AIS), uydu yörünge… · [repo](https://github.com/bilawalsidhu/gods-eye-view) · JavaScript · MIT (kod; GitHub API NOASSERTION — veri/lisanslar ayrı, aşağıya bak) · ⭐ 69.938
 - **rea** — Yerel bir MCP sunucusu ve CLI. Kodlama agent'ını (Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Windsurf vb. 17+ istemci) tersine mühendislik… · [repo](https://github.com/morluto/rea) · TypeScript (Node.js) · MIT · ⭐ 507.023
 - **security-audit-skill** — Bu depo, araç kullanabilen ve paralel alt ajan çalıştırabilen kodlama ajanlarına tek bir kod tabanında güvenlik denetimi yaptıran bir skill içerir.… · [repo](https://github.com/cloudflare/security-audit-skill) · JavaScript (skill yönergeleri ağırlıkla Markdown) · MIT · ⭐ 89.470
-- **sherlock** — Verdiğiniz kullanıcı adını yüzlerce sitenin profil adresinde deneyerek "bu sitede hesap var mı?" sorusunu yanıtlar. Her site için bulundu /… · [repo](https://github.com/sherlock-project/sherlock) · Python · MIT · ⭐ 123.832
+- **sherlock** — Verdiğiniz kullanıcı adını yüzlerce sitenin profil adresinde deneyerek "bu sitede hesap var mı?" sorusunu yanıtlar. Her site için bulundu /… · [repo](https://github.com/sherlock-project/sherlock) · Python · MIT · ⭐ 123.959
 - **watermarks-remover** — Kendi içeriğinizde AI üretimi olduğunu ele veren izleri kaldırmak için tasarlanmış bir araç: agent skill'i (Claude Code, Codex, Cursor, Grok, Cowork… · [repo](https://github.com/guillaumemeyer/watermarks-remover) · Python · MIT · ⭐ 31.009
 - **Zero Breach** — Zero Breach, AdFection/Candiru casus yazılım kampanyasıyla ilişkili yayımlanmış göstergeleri bilgisayardaki belirli izlerle karşılaştıran yerel bir… · [repo](https://github.com/interplains/zero-breach) · Python · Apache-2.0 (GitHub lisans alanı; repoda ek veri/kural lisansları da bulunuyor) · ⭐ 1.345
 - **Zero Breach Toolkit** — Paralı casus yazılımların (Pegasus, Predator, Graphite, Candiru/DevilsTongue ve benzerleri) yayımlanmış izlerini kendi cihazında arayan, salt-okunur… · [repo](https://github.com/interplains/Zero-Breach-Toolkit) · Python · Apache-2.0 (indikatör dosyaları CC0) · ⭐ 5.607
 
-## Web arama ve tarayıcı (12)
+## Web arama ve tarayıcı (13)
 _Arama, scraping, tarayıcı otomasyonu_
 
 - **Agent Reach** — Agent Reach, tek bir CLI ve agent skill üzerinden web araması/okuması ile YouTube, Bilibili, GitHub, V2EX, Reddit, X, Xiaohongshu ve diğer… · [repo](https://github.com/Panniantong/Agent-Reach) · Python · MIT · ⭐ 122.792
@@ -123,6 +125,7 @@ _Arama, scraping, tarayıcı otomasyonu_
 - **everything** — Puter ekibinin "dünyanın yazılımını sıfırdan yeniden yazıp açık kaynağa açma" iddiasıyla başlattığı monorepo. Excel, Word, PowerPoint, Photoshop… · [repo](https://github.com/HeyPuter/everything) · JavaScript · MIT · ⭐ 11.291
 - **jev-ultrafast** — Klasik tarayıcı ajanları ekran görüntüsünü okuyup eylem metni yazar; bu deneme ise her adımda sayfadaki görünür kontrolleri [1] button · Change… · [repo](https://github.com/browser-use/jev-ultrafast) · Python · MIT · ⭐ 25.119
 - **last30days-skill** — Bir AI agent'a (Claude Code, Codex, Cursor, Copilot, Gemini CLI, OpenClaw, Grok gibi 50+ ortam) kurulan bir skill. Verdiğin konuyu Reddit, X… · [repo](https://github.com/mvanhorn/last30days-skill) · Python (+ Node.js) · MIT · ⭐ 86.576
+- **modern-web-guidance-src** — Modern Web Guidance, kodlama ajanlarına modern tarayıcı API'leri, CSS/HTML yenilikleri, performans ve erişilebilirlik konularında uzman onaylı… · [repo](https://github.com/GoogleChrome/modern-web-guidance-src) · TypeScript · Apache-2.0 (kod) + CC-BY 4.0 (guides/ içeriği) · ⭐ 13.077
 - **new-term-radar** — Günlük olarak yeni AI model, ürün, araç ve repo adlarını X, Hugging Face, GitHub ve seçilen sitemap’lerde arar. Ücretsiz sinyallerin yanında AIsa… · [repo](https://github.com/zhuyansen/new-term-radar) · Python · MIT · ⭐ 2.302
 - **openreply** — OpenReply, Instagram gönderi ve reel yorumlarında belirlediğin anahtar kelimeyi yakalayınca yorumcuya Meta'nın resmi API'siyle özel mesaj gönderen… · [repo](https://github.com/diwennee/openreply) · TypeScript · MIT · ⭐ 3.881
 - **playwright-cli** — Playwright CLI, ajanın terminal komutlarıyla gerçek bir tarayıcı açıp sayfayı incelemesini, tıklama/yazma yapmasını, snapshot ve ekran görüntüsü… · [repo](https://github.com/microsoft/playwright-cli) · TypeScript · Apache-2.0 · ⭐ 16.143
@@ -150,7 +153,7 @@ _Ajan hafızası, RAG, doküman arama, ikinci beyin_
 - **WeKnora** — WeChat ekibinden çıkan, açık kaynaklı bir LLM bilgi platformu. Yüklediğiniz dokümanları üç biçimde kullanmanızı sağlar: atıflı soru-cevap (RAG), çok… · [repo](https://github.com/Tencent/WeKnora) · Go (backend) + Vue 3 (arayüz) · MIT (LICENSE dosyası 3. parti bileşen bildirimleri içerdiği için GitHub API "Other" gösterir) · ⭐ 39.813
 - **xerj** — XERJ, tek bir Rust binary'si içinde BM25 tam-metin + vektör + hibrit arama, kod/doc/log/PDF/CSV/JSONL indeksleme, ajan hafızası (/_memory) ve… · [repo](https://github.com/xerj-org/xerj) · Rust · Apache-2.0 · ⭐ 28.024
 
-## Model ve veri (15)
+## Model ve veri (16)
 _ML modelleri, çıkarım, veri işleme_
 
 - **arc-task-gen** — ARC-AGI-1'in 400 soruluk açık değerlendirme seti web kazıma ile eğitim verilerine girmiş durumda; bir modelin bu setteki skoru ezber mi yoksa gerçek… · [repo](https://github.com/pathwaycom/arc-task-gen) · Python · MIT · ⭐ 10.758
@@ -162,6 +165,7 @@ _ML modelleri, çıkarım, veri işleme_
 - **kev** — Kev, bir metni (destek talebi, sözleşme, e-posta, GitHub issue) ve ona sorulan tipli soruları (evet/hayır noul, çoktan seçmeli choice, puanlama… · [repo](https://github.com/jaredpalmer/kev) · Python · Apache-2.0 · ⭐ 10.938
 - **kimi-k3-in-c** — Kimi K3'ün 1,56 TB'lık (2,78T parametre) resmî checkpoint'ini, Mixture-of-Experts seyrekliğinden yararlanarak tek CPU üzerinde en az 8,24 GB RAM ile… · [repo](https://github.com/FareedKhan-dev/kimi-k3-in-c) · C · Apache-2.0 · ⭐ 13.435
 - **laya** — Laya bir dil modeli gibi metin yazmıyor; verdiğin metni (talep, e-posta, ilan, JSON) ve tanımladığın tipli soruları okuyup etiket + olasılık… · [repo](https://github.com/NandhaKishorM/laya) · Python (TS/Go/Rust/Java/C#/C++ SDK'ları da var) · Apache-2.0 · ⭐ 36.467
+- **Magnitude** — Magnitude, açık ağırlıklı LLM'leri (özellikle ultra seyrek MoE'leri) GPU VRAM'i, sistem RAM'i ve NVMe SSD arasında katmanlara bölerek çalıştıran… · [repo](https://github.com/magnitudedev/magnitude) · Rust (motor; masaüstü uygulaması ve CLI TypeScript) · Apache-2.0 · ⭐ 24.473
 - **MemT-1.0** — MemT-1.0, geçmiş konuşmayı her sorguda yeniden bağlama eklemek yerine model içinde evrilen bir bellek durumunda tutmayı amaçlayan model mimarisi ve… · [repo](https://github.com/MemTensor/MemT-1.0) · Python · Yazılım için PolyForm Noncommercial 1.0.0 (ticari kullanım izni vermez); makale CC BY-NC-SA 4.0. Model ağırlıkları ve veri setleri bu lisanslarla otomatik kapsanmaz. · ⭐ 677
 - **Ollaya** — Ollaya, metin üretmeyen karar modellerini (sınıflandırma, skor ve seçenek seçimi yapan modelleri) bilgisayarında veya kendi sunucunda çalıştırır.… · [repo](https://github.com/ollaya-dev/ollaya) · Rust · Apache-2.0 (sunucu; indirilen modellerin lisansları ayrıca değişebilir) · ⭐ 1.532
 - **OXR** — PDF ve doküman görüntülerini ajanların kullanabileceği yapıya çeviriyor: Markdown veya JSON, 13 öğe türü (paragraf, tablo, formül, kod, kimyasal… · [repo](https://github.com/SoMarkAI/OXR) · Python · OXR Open Source License (Apache-2.0 tabanlı, ek koşullu — ticari eşik ve rakip API kısıtı) · ⭐ 4.729
@@ -169,7 +173,7 @@ _ML modelleri, çıkarım, veri işleme_
 - **vegaml** — Vega'ya bir metin (durum) ve cevabın tipi önceden sabitlenmiş bir soru verirsiniz; serbest metin üretmeden doğrudan kullanılabilir bir cevap… · [repo](https://github.com/NandhaKishorM/vegaml) · Python · Apache-2.0 · ⭐ 329
 - **z-image-turbo-pascal-4gb (Sınırsız Foto)** — Z-Image-Turbo'yu (6,6 GB Q8_0 GGUF) 4 GB VRAM'li GTX 1050 Ti'de, 768x1344 çözünürlükte, tam kalitede çalıştıran Windows kurulumu.… · [repo](https://github.com/alexturkey/z-image-turbo-pascal-4gb) · Python (kurulum/üretim betikleri; motor C++/CUDA yamaları) · Apache-2.0 (motor yamaları MIT) · ⭐ 212
 
-## Ajan becerileri ve harness (56)
+## Ajan becerileri ve harness (58)
 _Beceriler, metod paketleri, orkestrasyon, terminal_
 
 - **Aegis** — Aegis bir çalışma zamanı güvenlik duvarı ya da kod tarayıcısı değil; kodlama ajanının çalışma biçimini disipline eden bir "metod paketi". Ajanın kod… · [repo](https://github.com/GanyuanRan/Aegis) · Python · MIT · ⭐ 1.470
@@ -202,6 +206,7 @@ _Beceriler, metod paketleri, orkestrasyon, terminal_
 - **herdr** — herdr, terminalde çalışan kodlama ajanlarını (Claude Code, Codex, Cursor, OpenCode, Grok vb.) workspace → tab → pane hiyerarşisinde barındıran bir… · [repo](https://github.com/herdrdev/herdr) · Rust · Apache-2.0 · ⭐ 56.146
 - **humanizer** — Humanizer, bir kodlama/yazı ajanına metindeki sık rastlanan AI yazım kalıplarını bulup daha doğal ve doğrudan biçimde yeniden yazması için talimat… · [repo](https://github.com/blader/humanizer) · MIT · ⭐ 83.341
 - **i-have-adhd** — Tek bir SKILL.md dosyasındaki 10 kuralla kodlama ajanının çıktısını yeniden şekillendiriyor: ilk satır yapılacak iş olur, çok adımlı iş numaralanır… · [repo](https://github.com/ayghri/i-have-adhd) · Python (içerik ağırlıklı SKILL.md + Node/sh/PowerShell kancaları; Pi/OMP için TypeScript eklentisi) · MIT · ⭐ 67.378
+- **icm-architect** — ICM (Interpretable Context Methodology) yaklaşımını uygulayan bir Agent Skills (SKILL.md) becerisi: kod tabanlı çoklu-ajan orkestrasyonu yerine… · [repo](https://github.com/RinDig/icm-architect) · Python · MIT · ⭐ 14.788
 - **instagram-agent-skill** — Claude Code'a kurulan 13 skill (/ig-reel, /ig-viral, /ig-caption … /ig-audit) bir Instagram hesabının yazım işlerini yürütür: fikirden Reels… · [repo](https://github.com/Jakeschincariol/instagram-agent-skill) · Python · MIT · ⭐ 14.025
 - **jcode** — Terminalde çalışan bir AI kodlama agent'ı (harness): TUI arayüzü, oturum yönetimi, araçlar, hafıza ve çoklu-agent koordinasyonunu sağlar; modeli sen… · [repo](https://github.com/1jehuang/jcode) · Rust · MIT · ⭐ 23.521
 - **marketingskills** — Claude Code, Codex, Cursor gibi ajanlara pazarlama işini yaptıran bir beceri (skill) paketi. 53 ayrı beceri var: dönüşüm oranı iyileştirme (CRO)… · [repo](https://github.com/coreyhaines31/marketingskills) · Markdown (beceriler) + JavaScript (CLI'lar) · MIT · ⭐ 67.672
@@ -223,6 +228,7 @@ _Beceriler, metod paketleri, orkestrasyon, terminal_
 - **skills** — Matt Pocock’un kişisel iş akışlarından derlenmiş, kodlama ajanları için beceri koleksiyonu. Gereksinimleri soru-cevapla netleştirme (grilling), proje… · [repo](https://github.com/mattpocock/skills) · MIT · ⭐ 354.852
 - **SoduWork** — SoduWork, kodlama ajanı harness'larını (Pi, OpenCode, DeepSeek Harness, Qwen Code, Kimi Code, Codex Harness, Codex) değiştirmek yerine onları bir… · [repo](https://github.com/mdiri-ai/SoduWork) · JavaScript · MITNC-1.0 (MIT + NO CLAUDE; SPDX'te NOASSERTION) · ⭐ 10.435
 - **Sphinx** — Sphinx, Git hook’u olarak push öncesi değişiklikle ilgili bir yapay zekâ gözden geçiricisinden soru üretir; kullanıcı kodun davranışı, arıza… · [repo](https://github.com/parthh01/sphinx) · JavaScript · MIT · ⭐ 518
+- **superpowers** — Superpowers, kodlama ajanına (Claude Code, Codex, Cursor, OpenCode, Gemini CLI ve 15'ten fazla harness) "hemen kod yazma" yerine önce niyeti sorup… · [repo](https://github.com/obra/superpowers) · Shell (Markdown skill'ler + Shell/JS hook'lar) · MIT · ⭐ 342.512
 - **t3code** — t3code kendi ajanını üretmez; makinede zaten kurulu ve giriş yapılmış ajanları (Claude Code, Codex, OpenCode, Grok Build, Antigravity, Kiro, Pi, Muse… · [repo](https://github.com/pingdotgg/t3code) · TypeScript (+ Rust yerel bileşenler) · MIT (kod; T3 Code adı, logosu ve markası ayrı ve korunuyor) · ⭐ 107.991
 - **thinkrail** — JetBrains'in incubator projesi olarak yayınladığı, ajan-öncelikli bir IDE. Temelinde pi kodlama ajanı (@earendil-works/pi-coding-agent) var… · [repo](https://github.com/JetBrains/thinkrail) · TypeScript · Apache-2.0 · ⭐ 8.634
 - **treg** — treg, ajanların ihtiyaç duyduğu dış servisleri (SEO/backlink, kişi–şirket zenginleştirme, reklam, sosyal veri, scraping, görsel/video üretimi) tek… · [repo](https://github.com/superdesigndev/treg) · Python · Apache-2.0 + ek kısıt (SPDX: NOASSERTION) · ⭐ 11.213
@@ -274,12 +280,13 @@ _Masaüstü, terminal, sistem araçları_
 - **tinycast** — Tinycast, macOS'ta tek kısayolla açılan komut paletidir: uygulama başlatır, dosya arar, pencere yönetir, pano geçmişi (clipboard history), snippet… · [repo](https://github.com/abue-ammar/tinycast) · Swift · AGPL-3.0 (GitHub API lisansı NOASSERTION gösteriyor; LICENSE dosyası AGPL-3.0, README de öyle diyor) · ⭐ 10.658
 - **vodka** — VODKA, larp (LarpCity) projesinin çatalı olan bağımsız bir Windows x64 uyumluluk katmanıdır: kullanıcının kendi sağladığı Xbox Series oyun kopyasını… · [repo](https://github.com/skuza-oss/vodka) · HLSL (Rust + TypeScript ağırlıklı) · GPL-3.0 · ⭐ 17.421
 
-## Doküman ve ofis (4)
+## Doküman ve ofis (5)
 _Kelime işlemci, PDF, diyagram_
 
 - **anydoc** — Word, PowerPoint, Excel (eski .doc/.xls/.ppt dahil), OpenDocument, RTF, EPUB, CSV ve metin tabanlı PDF'leri yerelde, tek bir ortak belge modeli… · [repo](https://github.com/firecrawl/anydoc) · Rust · MIT · ⭐ 24.072
 - **PdfCraft** — PdfCraft, Adobe Acrobat'ın ücretsiz ve açık kaynak alternatifi olarak konumlanan, saf Rust ile yazılmış bir masaüstü PDF okuyucu/düzenleyicidir. PDF… · [repo](https://github.com/storytold/pdfcraft) · Rust · Apache-2.0 · ⭐ 24.187
 - **Pele** — Mermaid metnini SVG'ye çeviriyor; ama Mermaid.js'in kendisini kullanmıyor: kendi parser, layout ve görsel stili var. Küçük, senkron, çalışma anında… · [repo](https://github.com/obsidianmd/pele) · TypeScript · MIT · ⭐ 5.099
+- **Univer** — Univer, kendi ürününün içine çalışma sayfası (Sheets) ve doküman (Docs) düzenleyicisi gömmek isteyenler için TypeScript ile yazılmış bir Office… · [repo](https://github.com/dream-num/univer) · TypeScript · Apache-2.0 (çekirdek; bazı modüller ticari) · ⭐ 32.738
 - **WordCraft** — Ribbon arayüzü, stiller, tablolar, izleme değişiklikleri, kaynakça ve adres-mektup birleştirme gibi tanıdık bir akışla çalışan, .docx okuyup yazan… · [repo](https://github.com/storytold/wordcraft) · Rust · MIT OR Apache-2.0 · ⭐ 19.568
 
 ## DSH eklentileri (37)

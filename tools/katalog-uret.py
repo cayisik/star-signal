@@ -98,6 +98,20 @@ for _theme, _slugs in {
     else:
         raise SystemExit(f"bilinmeyen tema: {_theme}")
 
+# 2026-12-23: tek tek gelen 7 repo icin tema eslemesi
+for _theme, _slugs in {
+    "ajan": "superpowers icm-architect",
+    "tasarim": "astryx",
+    "guvenlik": "Claude-BugHunter",
+    "veri": "magnitude",
+    "web": "modern-web-guidance-src",
+    "ofis": "univer",
+}.items():
+    for _slug in _slugs.split():
+        if _slug in THEME_BY_SLUG and THEME_BY_SLUG[_slug] != _theme:
+            raise SystemExit(f"tema cakismasi: {_slug} ({THEME_BY_SLUG[_slug]} vs {_theme})")
+        THEME_BY_SLUG[_slug] = _theme
+
 # Tek dosyalik karsilastirma analizi: repo satiri ve standart bolumleri yok.
 SPECIAL = {
     "hyperframes-vs-motionmaxxing": {

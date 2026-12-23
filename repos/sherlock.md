@@ -24,16 +24,16 @@ Verdiğiniz kullanıcı adını yüzlerce sitenin profil adresinde deneyerek "bu
 
 ## Dezavantajlar
 - **Yalnızca kullanıcı adı:** e-posta, telefon veya isim araması yok; bu talep 2019'dan beri açık bir issue olarak duruyor.
-- **Doğruluk siteye bağlı:** giriş duvarı, JavaScript ile render, Cloudflare ve bot koruması yüzünden kaçınılmaz yanlış pozitif/negatif var. Bu yüzden **131 site** `removed-sites.md`'ye taşınmış; 114 açık issue'nun önemli kısmı "false positive/negative" bildirimi.
-- **Bakım hızı düşük:** son 30 günde 1 commit, son 90 günde 5 PR birleşmiş; buna karşılık **263 açık PR** bekliyor. Site düzeltmeleri ve yeni platformlar aylarca gecikebiliyor.
+- **Doğruluk siteye bağlı:** giriş duvarı, JavaScript ile render, Cloudflare ve bot koruması yüzünden kaçınılmaz yanlış pozitif/negatif var. Bu yüzden **131 site** `removed-sites.md`'ye taşınmış; açık issue'ların önemli kısmı "false positive/negative" bildirimi.
+- **PR kuyruğu uzun:** son 30 günde 200'den fazla commit'e rağmen **75 açık PR** ve **33 açık issue** birikmiş; site düzeltmeleri ve yeni platformlar kuyruğa takılabiliyor.
 - **Tarama maliyeti:** varsayılan istek zaman aşımı 60 sn; en yavaş site toplam süreyi belirliyor. 20 paralel istek hedef sitelerde rate-limit veya IP bloğuna yol açabiliyor, dahili gecikme/rotasyon yok.
 - **Ağır bağımlılıklar:** `pandas` + `openpyxl` yalnızca CSV/XLSX için gerekli ama zorunlu bağımlılık; pandas importu tek başına ~1 sn, CLI açılışını yavaşlatıyor.
 - **Varsayılan çalışma ağa bağlı:** istisna listesi GitHub'dan çekilir (10 sn timeout); çevrimdışı veya birebir tekrarlanabilir ortam için `--local` / `--ignore-exclusions` şart.
 - **Hukuki/etik boşluk:** README'de belirgin bir yasal uyarı yok; site kullanım şartları, KVKK/GDPR ve profil çıkarma riski tamamen kullanıcıda. Üçüncü taraf Ubuntu 24.04 ve Parrot paketleri bozuk.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **123.832** · Fork: **13.984** · Açık issue/PR: **129** · Son commit: **2026-12-21** · Son sürüm: **v0.16.2** (2026-09-08) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit 2026-12-21 ve son push 2026-12-22; son sürüm v0.16.2 (2026-09-08) ve 129 açık issue/PR ile olgun proje istikrarını koruyor.
+- **Canlı (2026-12-23):** Yıldız: **123.959** · Fork: **13.991** · Açık issue/PR: **108** (33 issue + 75 PR) · Son commit: **2026-12-22** · Son sürüm: **v0.16.2** (2026-09-08) · Son push: 2026-12-23 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit 2026-12-22, son push 2026-12-23 ve son 30 günde 200'den fazla commit; son sürüm v0.16.2 (2026-09-08) ve 108 açık issue/PR ile olgun proje canlılığını koruyor.
 ## Best practices
 - **Senaryo:** Kendi hesap envanterinizi çıkarmak → **Nasıl kullanılır:** `pipx install sherlock-project` sonrası `sherlock kullaniciadi --print-found --csv`; çıkan CSV'yi gözden geçirin, `--browse` ile şüpheli sonuçları tek tek doğrulayın.
 - **Senaryo:** Kurumsal keşif/pentest → **Nasıl kullanılır:** Kapsamı daraltın: `--site GitHub --site Reddit --site Instagram`, `--timeout 20`, gerekiyorsa `--proxy socks5://...`. Sonuçları `--csv` ile kanıt dosyası olarak saklayın; otomatik "bulundu" sonucunu rapora yazmadan önce elle doğrulayın.

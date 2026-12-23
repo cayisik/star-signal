@@ -18,19 +18,19 @@ A design skill written for Claude Code, Codex, Cursor, and OpenCode. When buildi
 - **Theme catalog:** 50 materials break up the repetitive "bootstrap look"; includes a path for requesting customizations.
 - **Multi-agent:** The same skill works in Claude Code, Codex, Cursor, and OpenCode.
 - **MIT and free:** Usable in commercial projects; can be tried via usehallmark.com.
-- **Active:** 845 files, last commit October 29, 2026, regular contributions.
+- **Widely adopted fast:** 72k stars and a 50-theme catalog; the MIT license is open to commercial use.
 
 ## Cons
 - **Heavy repo:** ~233 MB (theme images + site). Expensive to clone and load into agent context.
 - **No releases:** No version tags; installation is via git/clone, making pinned versions and changelog tracking difficult.
 - **Taste is subjective:** The "AI tell" checklist is useful but can be restrictive; an intentional design choice (e.g., a single colored word) might be falsely rejected.
 - **Not brand-agnostic:** Default themes and rules are general-purpose; adapting them to a corporate brand system requires substantial customization.
-- **75 open issues** and single-team stewardship; no long-term maintenance guarantee.
+- **43 open issues + 57 open PRs** and single-team stewardship; no long-term maintenance guarantee.
 - Primarily CSS/HTML/JS—the Python portion is small; you need to inspect the skill files to read the agent-side logic.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **71,957** · Forks: **4,177** · Open issues/PRs: **99** · Last commit: **2026-11-11** · Latest release: **none** · Last push: 2026-11-11 · Archived: no
-- Assessment: **maintained** — Last commit and last push 41 days ago (2026-11-11), no release; after the active pace in late October, no new commits for 6 weeks.
+- **Live (2026-12-23):** Stars: **72,184** · Forks: **4,193** · Open issues/PRs: **100** (43 issues + 57 PRs) · Last commit: **2026-11-11** · Latest release: **none** · Last push: 2026-11-11 · Archived: no
+- Assessment: **maintained** — last commit and last push 42 days ago (2026-11-11), no release tags; after the active pace in late October, no new commits for 6 weeks.
 
 ## Best practices
 - **Scenario:** Initial setup → **How to use:** Clone the repo and pull only the skill files and the themes you need into your project; don't dump all 233 MB into agent context.
