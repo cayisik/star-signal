@@ -1313,5 +1313,10 @@
     "subtitle": "a ~10–14 MB Rust desktop agent engine giving any model low-latency screen capture, mouse/keyboard control and a clickable HUD",
     "verdict_use": "If you want a low-latency desktop agent on Linux/macOS/Windows with your own model (local or cloud); if adding safe, confirmation-gated screen/input access to a coding agent, working under an open license and a light single binary matters to you. Provided you can keep up with a fast-moving early release.",
     "verdict_skip": "If you expect a stable 1.x API, multi-maintainer support or an enterprise SLA; if you need full HUD + confirmation cards on Wayland or signed Windows binaries (not yet); if browser automation alone is enough; or if you don't want to give screen + input control to an unsigned/young background service on a critical machine."
+  },
+  "explainer-video": {
+    "subtitle": "an agent-driven 1080p explainer video studio that recreates viral YouTube channels' visual styles in pure Three.js/Canvas code",
+    "verdict_use": "If you want fast, cheap, deterministic 1080p/Shorts explainer videos with a coding agent (especially map, data, science, product launch and \"YouTube channel style\" clips); if free TTS is enough for English content; if your team can constrain the sponsor steering in `SKILL.md` and you can set up a local Node/FFmpeg/Python environment.",
+    "verdict_skip": "If you don't want to run a skill with third-party advertising instructions in a corporate environment; if you need realistic video/actors/presenters; if you expect versioned releases, guarantees and single-owner maintenance; if you can't carry the 292 MB repo + Chromium/FFmpeg dependency; or if you don't want to take on brand/copyright risk from style mimicry."
   }
 }

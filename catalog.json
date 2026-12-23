@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-23 14:59",
+  "generated": "2026-12-23 15:52",
   "source": "repos/*.md",
-  "count": 263,
+  "count": 264,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -2419,6 +2419,28 @@
       "verdict_skip": "Üretim kritik yolda olgun, düşük issue yükü ve stabil API arıyorsan; yalnızca basit bir proxy yeterliyse (LiteLLM daha güvenli seçim); masaüstü uygulaması/capture için Windows veya Intel Mac desteği şartsa; şirket destekli platforma veri akışı istemiyorsan.",
       "theme": "ajan",
       "file": "repos/experiential.md"
+    },
+    {
+      "slug": "explainer-video",
+      "name": "explainer-video",
+      "title": "explainer-video — viral YouTube kanallarının görsel üslubunu saf Three.js/Canvas kodla yeniden üreten, ajan güdümlü 1080p açıklayıcı video stüdyosu",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "language": "HTML/JavaScript (Three.js + Canvas; yardımcılar Python)",
+      "license": "MIT",
+      "summary": "doorlessai/explainer-video, kodlama ajanlarına (Claude Code, Codex, Google Antigravity, Cursor) \"açıklayıcı video çek\" diye verilebilen bir beceri ve motor setidir: 132 hazır, deterministik Three.js/WebGL/Canvas şablonu (Vox, Kurzgesagt, Fern, 3Blue1Brown, LEMMiNO, TED-Ed, Branch Education gibi 100+ kanaldan esinlenmiş + 32 SaaS/CLI/Shorts şablonu) üzerinden 16:9 veya 9:16 sahneler kurar.…",
+      "use_cases": [
+        "YouTube 3D/açıklayıcı video, belgesel tarzı anlatım, harita/tarih/finans videoları ve Shorts üretmek — ajan şablonu seçip sahneyi kodluyor",
+        "Açık kaynak proje / SaaS / CLI ürün lansman filmleri (32 \"developer launch\" şablonu: MacBook reveal, commit skyline, CLI walkthrough vb.)",
+        "Mevcut bir yazı, makale veya kod tabanını 20–30 saniyelik anlatımlı klibe dönüştürmek",
+        "Kapak/thumbnail üretimi: 5 başlık önerisi + temiz illüstrasyon brief'i, düzenlenebilir SVG/JPG çıktı",
+        "Atölye/ders içeriği: 132 tarz kataloğunu ve styles/*/STYLE.md + demo HTML'lerini görsel referans olarak kullanmak"
+      ],
+      "health": "Canlı (2026-12-23): Yıldız: 5.621 · Fork: 897 · Açık issue/PR: 6 (6 issue, 0 PR) · Son commit: 2026-12-20 · Son sürüm: yok (release/tag yok; package.json 4.0.0, CHANGELOG 1.0.0 / 2026-12-04) · Son push: 2026-12-20 · Arşiv: hayır · Değerlendirme: aktif — 6 Aralık 2026'da açılan repo, 20 Aralık'ta 132 örnekli thumbnail galerisini eklemiş; 5,6 bin yıldız ve 897 fork ile hızlı büyüyor. Ancak son commit'ten 3 gün geçmiş, sürüm etiketi yok ve açık issue'lar yanıtsız kalabiliyor — \"aktif\" erken aşama temposu.",
+      "stars": 5621,
+      "verdict_use": "Kodlama ajanınla hızlı, ucuz, deterministik 1080p/Short açıklayıcı videolar (özellikle harita, veri, bilim, ürün lansmanı ve \"YouTube kanalı tarzı\" klipler) üretmek istiyorsan; İngilizce içerikte ücretsiz TTS yeterliyse; ekibin SKILL.md içindeki sponsor yönlendirmesini kısıtlayabiliyorsa ve yerel Node/FFmpeg/Python ortamını kurabiliyorsan.",
+      "verdict_skip": "Kurumsal ortamda üçüncü taraf reklam talimatı içeren bir skill çalıştırmak istemiyorsan; gerçekçi video/oyuncu/sunucu görüntüsü gerekiyorsa; sürümlü release, garanti ve tek elden bakım bekliyorsan; 292 MB repo + Chromium/FFmpeg bağımlılığını taşıyamıyorsan veya tarz taklidiyle marka/telif riskini üstlenmek istemiyorsan.",
+      "theme": "video",
+      "file": "repos/explainer-video.md"
     },
     {
       "slug": "explainroo",

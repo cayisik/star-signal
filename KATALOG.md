@@ -1,12 +1,12 @@
 # Star Signal kataloğu
 
-> Üretildi: 2026-12-23 14:59 · Kaynak: `repos/*.md` (263 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-23 15:52 · Kaynak: `repos/*.md` (264 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
 |---|---|
 | Ses ve konuşma | 6 |
-| Video ve animasyon | 27 |
+| Video ve animasyon | 28 |
 | Tasarım ve arayüz | 28 |
 | Finans ve trading | 10 |
 | Güvenlik ve OSINT | 10 |
@@ -29,7 +29,7 @@ _TTS, STT, dikte, ses analizi ve üretimi_
 - **VoiceStudio** — Sesi buluta göndermeden, kendi bilgisayarında konuşma üreten bir masaüstü uygulaması. Kısa bir kayıttan ses klonluyor ("3 saniye yeter" iddiası)… · [repo](https://github.com/debpalash/VoiceStudio) · Python (Electron/TypeScript masaüstü arayüzü) · AGPL-3.0 · ⭐ 133.540
 - **voxcpm2-turkce-ses-tasarimi** — VoxCPM2 (2B parametreli TTS modeli) üzerine kurulu, Türkçe odaklı bir ses tasarım aracı. İngilizce bir tarifle ("kalın sesli, sıcak tonlu bir… · [repo](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi) · Python (+ Swift) · Apache-2.0 · ⭐ 523
 
-## Video ve animasyon (27)
+## Video ve animasyon (28)
 _Kodla video, render, motion design_
 
 - **ashen-engine** — Ashen Engine, adım adım kod yazmadan "izleyici ne görsün?" sorusuyla 3D film üretmek için tasarlanmış bir çekirdek: ashen_core adıyla pip'e… · [repo](https://github.com/nkieswetter/ashen-engine) · Python · Apache-2.0 (özgün yazılım + rehber) + CC BY 4.0 (adlandırılmış görseller/dokular) · ⭐ 99
@@ -41,6 +41,7 @@ _Kodla video, render, motion design_
 - **dsh-media-desk** — DeepSeek Harness'ın kenar çubuğuna bir "içerik masası" sayfası ekliyor: tek satırla fikir kaydediyorsun, o fikirden tek tuşla başlık, konuşma metni… · [repo](https://github.com/woniuniuniu/dsh-media-desk) · JavaScript · MIT · ⭐ 1.981
 - **editonny** — editonny, Claude Code veya Codex’e doğal dille talimat vererek video düzenleme iş akışını çalıştıran, bilgisayarda kurulan açık kaynak bir skill’dir.… · [repo](https://github.com/soumatheusgomes/editonny) · Python · MIT (birinci taraf kod; üçüncü taraf medya ve bileşenlerin lisansları ayrı) · ⭐ 868
 - **EffectCraft** — EffectCraft, Adobe After Effects'in katman/keyframe mantığını taklit eden ücretsiz bir motion graphics ve compositing uygulamasıdır: kompozisyonlar… · [repo](https://github.com/storytold/effectcraft) · Rust · Apache-2.0 (README: MIT veya Apache-2.0 çift lisans) · ⭐ 10.058
+- **explainer-video** — doorlessai/explainer-video, kodlama ajanlarına (Claude Code, Codex, Google Antigravity, Cursor) "açıklayıcı video çek" diye verilebilen bir beceri ve… · [repo](https://github.com/doorlessai/explainer-video) · HTML/JavaScript (Three.js + Canvas; yardımcılar Python) · MIT · ⭐ 5.621
 - **explainroo** — explainroo, Claude Code, Codex ve diğer kodlama ajanlarına konu anlatımı veya ürün demosu için MP4 üretmeyi sağlayan açık kaynaklı bir iş akışıdır.… · [repo](https://github.com/vincentsch/explainroo) · JavaScript · MIT · ⭐ 1.714
 - **ffmpeg-skill** — Claude Code, Cursor, Codex veya herhangi bir MCP istemcisine "video editörü" kazandırır: 41 adet tipli Python aracı (kesme, birleştirme, sessizlik… · [repo](https://github.com/kajisho5/ffmpeg-skill) · Python · MIT · ⭐ 18.439
 - **hyperframes** — Bir videoyu HTML dosyası olarak yazarsın; elementlere data-start, data-duration, data-track-index gibi öznitelikler ekleyip animasyonları (GSAP… · [repo](https://github.com/heygen-com/hyperframes) · TypeScript · Apache-2.0 · ⭐ 111.674
