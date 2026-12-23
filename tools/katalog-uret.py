@@ -100,7 +100,7 @@ for _theme, _slugs in {
 
 # 2026-12-23: tek tek gelen 7 repo icin tema eslemesi
 for _theme, _slugs in {
-    "ajan": "superpowers icm-architect",
+    "ajan": "superpowers icm-architect DeskDive",
     "tasarim": "astryx jakubkrehel-skills ui-skills",
     "guvenlik": "Claude-BugHunter",
     "veri": "magnitude",

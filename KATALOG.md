@@ -1,6 +1,6 @@
 # Star Signal kataloğu
 
-> Üretildi: 2026-12-23 14:46 · Kaynak: `repos/*.md` (262 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-23 14:59 · Kaynak: `repos/*.md` (263 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
@@ -13,7 +13,7 @@
 | Web arama ve tarayıcı | 13 |
 | Hafıza ve bilgi tabanı | 15 |
 | Model ve veri | 16 |
-| Ajan becerileri ve harness | 58 |
+| Ajan becerileri ve harness | 59 |
 | Medya ve dosya | 8 |
 | Sistem ve macOS | 29 |
 | Doküman ve ofis | 5 |
@@ -176,7 +176,7 @@ _ML modelleri, çıkarım, veri işleme_
 - **vegaml** — Vega'ya bir metin (durum) ve cevabın tipi önceden sabitlenmiş bir soru verirsiniz; serbest metin üretmeden doğrudan kullanılabilir bir cevap… · [repo](https://github.com/NandhaKishorM/vegaml) · Python · Apache-2.0 · ⭐ 329
 - **z-image-turbo-pascal-4gb (Sınırsız Foto)** — Z-Image-Turbo'yu (6,6 GB Q8_0 GGUF) 4 GB VRAM'li GTX 1050 Ti'de, 768x1344 çözünürlükte, tam kalitede çalıştıran Windows kurulumu.… · [repo](https://github.com/alexturkey/z-image-turbo-pascal-4gb) · Python (kurulum/üretim betikleri; motor C++/CUDA yamaları) · Apache-2.0 (motor yamaları MIT) · ⭐ 212
 
-## Ajan becerileri ve harness (58)
+## Ajan becerileri ve harness (59)
 _Beceriler, metod paketleri, orkestrasyon, terminal_
 
 - **Aegis** — Aegis bir çalışma zamanı güvenlik duvarı ya da kod tarayıcısı değil; kodlama ajanının çalışma biçimini disipline eden bir "metod paketi". Ajanın kod… · [repo](https://github.com/GanyuanRan/Aegis) · Python · MIT · ⭐ 1.470
@@ -198,6 +198,7 @@ _Beceriler, metod paketleri, orkestrasyon, terminal_
 - **craft-anything** — Craft Anything bir hedefi (web sitesi, masaüstü/telefon uygulaması, oyun veya dosya) işaret edip "bunu yeniden yap" dediğinizde dört aşamalı işler… · [repo](https://github.com/storytold/craft-anything) · Rust · Apache-2.0 · ⭐ 54.787
 - **crm** — Comp AI'ın geliştirdiği, MIT lisanslı, kendi sunucunda çalıştırdığın bir CRM: kişiler, şirketler ve anlaşmalar (deal) için klasik tablo/görünümlerin… · [repo](https://github.com/trycompai/crm) · TypeScript · MIT · ⭐ 12.509
 - **deepseek-harness** — deepseek-harness (dsh), DeepSeek AI'ın 13 Ağustos 2026'da yayımladığı, Cordis eklenti çerçevesi üzerine kurulu bir ajan "iskeleti" (harness). İddiası… · [repo](https://github.com/deepseek-ai/deepseek-harness) · TypeScript · MIT · ⭐ 298.483
+- **DeskDive** — DeskDive, Linux (X11 + Wayland), macOS ve Windows'ta çalışan tek ikililik, yerel bir masaüstü kontrol aracıdır: ekranı düşük gecikmeyle yakalar… · [repo](https://github.com/lymvista/DeskDive) · Rust · MIT OR Apache-2.0 · ⭐ 5.637
 - **ECC** — Kendisini "agent harness performans optimizasyon sistemi" olarak tanımlıyor: beceriler (skills), "instincts", hafıza, güvenlik ve araştırma-öncelikli… · [repo](https://github.com/affaan-m/ECC) · JavaScript · MIT · ⭐ 326.426
 - **experiential** — Experiential, barındırılan (hosted), kendi API anahtarınla (BYOK) ve yerel modelleri tek bir OpenAI/Anthropic uyumlu API üzerinden sunan açık kaynak… · [repo](https://github.com/experientiallabs/experiential) · Python · Apache-2.0 · ⭐ 25.322
 - **FreeHand** — Freehand, kodlama ajanlarına (Codex, Claude Code, OpenCode vb.) alıştığımız "çok araç + uzun kural prompt'u + otomatik sıkıştırma" yaklaşımının… · [repo](https://github.com/microsoft/FreeHand) · Python · MIT · ⭐ 14.102

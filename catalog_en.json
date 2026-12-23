@@ -1308,5 +1308,10 @@
     "subtitle": "a Python/OpenGL cinematic procedural scene renderer for making 3D films with a local agent on a Windows PC",
     "verdict_use": "If you have a Windows x64 + Python 3.14 + OpenGL 3.3 setup and want to try making 5–8-second procedural 3D clips with a local coding agent, read/learn from a small OpenGL render core, or see an example of \"an agent setting up and making a film with permission.\"",
     "verdict_skip": "If you need production-grade, maintenance-backed, cross-platform rendering infrastructure; it must run on macOS/Linux; you plan complex scenes with audio, textures, volumes or physics; or you don't want to trust a two-day-old, single-author rc release with critical work."
+  },
+  "DeskDive": {
+    "subtitle": "a ~10–14 MB Rust desktop agent engine giving any model low-latency screen capture, mouse/keyboard control and a clickable HUD",
+    "verdict_use": "If you want a low-latency desktop agent on Linux/macOS/Windows with your own model (local or cloud); if adding safe, confirmation-gated screen/input access to a coding agent, working under an open license and a light single binary matters to you. Provided you can keep up with a fast-moving early release.",
+    "verdict_skip": "If you expect a stable 1.x API, multi-maintainer support or an enterprise SLA; if you need full HUD + confirmation cards on Wayland or signed Windows binaries (not yet); if browser automation alone is enough; or if you don't want to give screen + input control to an unsigned/young background service on a critical machine."
   }
 }

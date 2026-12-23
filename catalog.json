@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-23 14:46",
+  "generated": "2026-12-23 14:59",
   "source": "repos/*.md",
-  "count": 262,
+  "count": 263,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -1354,6 +1354,28 @@
       "verdict_skip": "Bugün kod yazacak kararlı, cilalı bir ajan arıyorsan; son teslimi olan işte kullanacaksan; eklenti güvenliği ve kum kutusu kapsamı (özellikle ağ/dışa sızma) senin için kritikse — önce 3-6 ay bekle, ekosistemin oturduğunu gör.",
       "theme": "ajan",
       "file": "repos/deepseek-harness.md"
+    },
+    {
+      "slug": "DeskDive",
+      "name": "DeskDive",
+      "title": "DeskDive — herhangi bir modele düşük gecikmeli ekran görüntüsü, fare/klavye kontrolü ve tıklanabilir HUD sunan ~10–14 MB'lık Rust masaüstü ajan motoru",
+      "url": "https://github.com/lymvista/DeskDive",
+      "language": "Rust",
+      "license": "MIT OR Apache-2.0",
+      "summary": "DeskDive, Linux (X11 + Wayland), macOS ve Windows'ta çalışan tek ikililik, yerel bir masaüstü kontrol aracıdır: ekranı düşük gecikmeyle yakalar, fare/klavye girdisi enjekte eder ve kendi katmanını (HUD) ekran görüntüsünden hariç tutar. Model seçmez; DeepSeek, Gemini Live, Ollama veya OpenAI/Anthropic uyumlu herhangi bir uç noktayla çalışır. Üç arayüz sunar: bağımsız TUI/CLI (deskdive ui, 19…",
+      "use_cases": [
+        "Kodlama ajanlarına (Claude Code, Codex, OpenCode, Cursor, Antigravity, GitHub Copilot) görsel masaüstü kontrolü eklemek: ekranı oku, tıkla, yaz, sürükle",
+        "Sesli veya metin tabanlı \"bilgisayarda şunu yap\" oturumları yürütmek; yerel Ollama + Whisper + direct/os moduyla tamamen çevrimdışı çalışmak",
+        "GUI arayüzü olmayan veya erişilebilirliği zayıf uygulamalarda otomasyon akışı kurmak (tarayıcı, çizim uygulaması, form doldurma)",
+        "Anlık ekran modelleri (Gemini Live / Qwen Omni) veya kendi API anahtarınla canlı ekran+girdi ajanı deneyi yapmak",
+        "CI/doğrulama araçları: deskdive doctor --json ile ekran yakalama, girdi ve yetki hazırlığını makine tarafından okunabilir biçimde kontrol etmek"
+      ],
+      "health": "Canlı (2026-12-23): Yıldız: 5.637 · Fork: 639 · Açık issue/PR: 58 (32 issue + 26 PR) · Son commit: 2026-12-23 · Son sürüm: v0.4.2 (2026-12-21; ana dal 0.5.0'a hazırlanıyor) · Son push: 2026-12-23 · Arşiv: hayır · Değerlendirme: aktif — 8 günlük repo, bugün birden çok commit almış; 16–21 Aralık arasında beş sürüm çıkmış ve katkı akışı canlı. Ancak tek bakımcı ve hızlı mimari değişim, kararlılık açısından erken aşama riskini sürdürüyor.",
+      "stars": 5637,
+      "verdict_use": "Linux/macOS/Windows'ta kendi modelinle (yerel veya bulut) düşük gecikmeli masaüstü ajanı kurmak istiyorsan; kodlama ajanına güvenli, onay kapılı ekran/girdi erişimi eklemek, açık lisansla ve hafif tek ikiliyle çalışmak senin için önemliyse. Hızlı değişen erken sürüme ayak uydurabiliyorsan.",
+      "verdict_skip": "Kararlı 1.x API'si, çok bakımcılı destek veya kurumsal SLA bekliyorsan; Wayland'da tam HUD + onay kartı şart ise veya Windows imzalı ikili zorunluysa (henüz değil); sadece tarayıcı otomasyonuyla idare edebiliyorsan ya da kritik makinede imzasız/genç bir arka plan servisine ekran + girdi kontrolü vermek istemiyorsan.",
+      "theme": "ajan",
+      "file": "repos/DeskDive.md"
     },
     {
       "slug": "DigUp",
