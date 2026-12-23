@@ -1,12 +1,12 @@
 # Star Signal kataloğu
 
-> Üretildi: 2026-12-23 15:52 · Kaynak: `repos/*.md` (264 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-23 21:43 · Kaynak: `repos/*.md` (265 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
 |---|---|
 | Ses ve konuşma | 6 |
-| Video ve animasyon | 28 |
+| Video ve animasyon | 29 |
 | Tasarım ve arayüz | 28 |
 | Finans ve trading | 10 |
 | Güvenlik ve OSINT | 10 |
@@ -29,7 +29,7 @@ _TTS, STT, dikte, ses analizi ve üretimi_
 - **VoiceStudio** — Sesi buluta göndermeden, kendi bilgisayarında konuşma üreten bir masaüstü uygulaması. Kısa bir kayıttan ses klonluyor ("3 saniye yeter" iddiası)… · [repo](https://github.com/debpalash/VoiceStudio) · Python (Electron/TypeScript masaüstü arayüzü) · AGPL-3.0 · ⭐ 133.540
 - **voxcpm2-turkce-ses-tasarimi** — VoxCPM2 (2B parametreli TTS modeli) üzerine kurulu, Türkçe odaklı bir ses tasarım aracı. İngilizce bir tarifle ("kalın sesli, sıcak tonlu bir… · [repo](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi) · Python (+ Swift) · Apache-2.0 · ⭐ 523
 
-## Video ve animasyon (28)
+## Video ve animasyon (29)
 _Kodla video, render, motion design_
 
 - **ashen-engine** — Ashen Engine, adım adım kod yazmadan "izleyici ne görsün?" sorusuyla 3D film üretmek için tasarlanmış bir çekirdek: ashen_core adıyla pip'e… · [repo](https://github.com/nkieswetter/ashen-engine) · Python · Apache-2.0 (özgün yazılım + rehber) + CC BY 4.0 (adlandırılmış görseller/dokular) · ⭐ 99
@@ -56,6 +56,7 @@ _Kodla video, render, motion design_
 - **pixelfx** — pixelfx, oyunlarda kullanılan ateş, patlama, kılıç darbesi, buz, yıldırım, hava durumu, UI ve geçiş efektlerini PNG/sprite sheet yerine küçük… · [repo](https://github.com/patch-gg/pixelfx) · JavaScript · MIT · ⭐ 13.627
 - **rea-video** — rea-video bir video üretici değil, bir "video otopsisi" aracı. Videoyu sahnelere böler, her sahne için "çekilmiş mi, AI ile mi üretilmiş, 3D mi… · [repo](https://github.com/JuneYaooo/rea-video) · Python · Apache-2.0 · ⭐ 20.949
 - **stickman-video-director** — Claude Code, Codex gibi dosya okuyup komut çalıştırabilen AI ajanlarına kurulan bir "beceri" (skill) paketi: konu, makale, link veya senaryo… · [repo](https://github.com/doorlessai/stickman-video-director) · Python · MIT · ⭐ 13.076
+- **toolkit-video-ia** — FrancoEscob/toolkit-video-ia, Claude Code'a (AGENTS.md okuyan Codex gibi diğer ajanlara da) yapıştırılacak tek bir kurulum istemiyle bilgisayarı… · [repo](https://github.com/FrancoEscob/toolkit-video-ia) · JavaScript (Node 22; Markdown beceri rehberleri) · MIT · ⭐ 3
 - **video-shotcraft** — Claude Code veya Codex'e "ürünüm için bir tanıtım filmi yap" demek yeterli: beceri gerçek sayfalarınızı yakalar, 124 hazır çekim kartından (toplam… · [repo](https://github.com/Vincentwei1021/video-shotcraft) · TypeScript · Apache-2.0 · ⭐ 28.314
 - **VideoTurko** — stable-diffusion.cpp için küçük bellek/zamanlama yamaları ve çalıştırma tarifleri topluyor; böylece MiniMax H3 video modeli (HyperFlow Flash 13.7B… · [repo](https://github.com/alexturkey/VideoTurko) · Python (GitHub'a göre; betiklerin çoğu PowerShell) · MIT (kod) · model: MiniMax H3 Community License · ⭐ 363
 - **youtube-agent-skill** — Claude'a (Claude Code veya /plugin pazarı üzerinden) kurulan 11 hazır komut dosyası; bir YouTube videosunun senaryosunu 21 hook formülünden beş aday… · [repo](https://github.com/Jakeschincariol/youtube-agent-skill) · Python · MIT · ⭐ 10.946

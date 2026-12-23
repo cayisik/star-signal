@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-23 15:52",
+  "generated": "2026-12-23 21:43",
   "source": "repos/*.md",
-  "count": 264,
+  "count": 265,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -5186,6 +5186,28 @@
       "verdict_skip": "Mobil erişim ve gerçek zamanlı ekip işbirliği şartsa; Git kavramı sana uzaksa ve öğrenmek istemiyorsan; devasa plugin ekosistemi/olgun kararlılık bekliyorsan; AGPL lisansı iş modelinle çakışıyorsa.",
       "theme": "hafiza",
       "file": "repos/tolaria.md"
+    },
+    {
+      "slug": "toolkit-video-ia",
+      "name": "toolkit-video-ia",
+      "title": "toolkit-video-ia — Claude Code'u yerel video editörüne çeviren, 106 hazır tarzı kopyalayıp uygulayan İspanyolca ajan kiti",
+      "url": "https://github.com/FrancoEscob/toolkit-video-ia",
+      "language": "JavaScript (Node 22; Markdown beceri rehberleri)",
+      "license": "MIT",
+      "summary": "FrancoEscob/toolkit-video-ia, Claude Code'a (AGENTS.md okuyan Codex gibi diğer ajanlara da) yapıştırılacak tek bir kurulum istemiyle bilgisayarı yerel bir video stüdyosuna çeviren bir beceri ve araç kitidir: bir Instagram/TikTok/YouTube linkini yt-dlp ile indirip görsel üslubunu ölçüyor, o üslubu FRAME.md ficha'sı olarak kaydediyor; kendi kaydınızdan sessizlik/muletilla kesip Parakeet ile altyazı…",
+      "use_cases": [
+        "Reels/TikTok/Shorts: konuşmalı kayıttan sessizlik ve dolgu kelimeleri kesmek, altyazı ve ritimli grafik eklemek",
+        "Bir reel/TikTok/YouTube videosunun stilini ölçüp kendi tekrar kullanılabilir tarz kütüphanesini (estilos/propios/) kurmak",
+        "Podcast veya uzun dersten en iyi 5 klibi bulup kesmek (clips rehberi)",
+        "Sıfırdan 20 saniyelik animasyon/açıklayıcı grafik (pizarra, tipografi, diyagram) üretmek",
+        "Premiere, Resolve veya başka bir editöre taşınabilir altyazı + katman teslimi yapmak"
+      ],
+      "health": "Canlı (2026-12-23): Yıldız: 3 · Fork: 0 · Açık issue/PR: 0 · Son commit: 2026-12-22 · Son sürüm: yok (release/tag yok, package.json sürümsüz (private)) · Son push: 2026-12-22 · Arşiv: hayır · Değerlendirme: aktif (yeni) — 1 günlük repo; 4 commit'in hepsi 22 Aralık'ta, CI 3 platformda çalışıyor, ancak topluluk ve bakım geçmişi henüz yok. \"Aktif\" burada erken aşama denemesi demek.",
+      "stars": 3,
+      "verdict_use": "İspanyolca içerik üretiyorsanız veya İspanyolca rehberle çalışmak sizin için sorun değilse; Claude Code/Codex ile reels, podcast klibi ve sosyal medya videosunu yerelde kesip altyazılayıp animasyon eklemek istiyorsanız; 3 GB kurulumu ve olgunlaşmamış, tek kişilik bir projeyi riske edebiliyorsanız.",
+      "verdict_skip": "Üretimde garantili, sürümlü, çok katkıcılı bakım arıyorsanız; İngilizce/Türkçe arayüz ve dokümantasyon şartsa; 3 GB bağımlılık ve ilk kurulum indirmesini taşıyamıyorsanız; platformdan video indirme/tarz taklidi hukukunu üstlenmek istemiyorsanız veya otomatik kalite güvencesi bekliyorsanız.",
+      "theme": "video",
+      "file": "repos/toolkit-video-ia.md"
     },
     {
       "slug": "trader-skill",
