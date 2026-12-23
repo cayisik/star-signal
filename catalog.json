@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-23 22:00",
+  "generated": "2026-12-23 22:24",
   "source": "repos/*.md",
-  "count": 265,
+  "count": 266,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -5582,6 +5582,28 @@
       "verdict_skip": "Oyunun konsol kopyasını yasal olarak sağlayamıyorsan veya lisans şartları konusunda tereddütlüysen; AMD Radeon/Linux'ta kararlı bir deneyim arıyorsan (deneysel); tek bakımcı ve 2 binden fazla açık issue varken uzun ömürlü/istikrarlı oyun kurulumu istiyorsan; haftalık kırıcı güncelleme ve shader yeniden derleme kabul etmiyorsan.",
       "theme": "sistem",
       "file": "repos/vodka.md"
+    },
+    {
+      "slug": "voicebox",
+      "name": "voicebox",
+      "title": "voicebox — kendi makinenizde ses klonlama, TTS, dikte, STT ve ajan seslendirmesini birleştiren yerel AI ses stüdyosu",
+      "url": "https://github.com/jamiepine/voicebox",
+      "language": "Python (%55), TypeScript (%36), Rust (%7); Tauri + FastAPI + React",
+      "license": "MIT (kaynak kod; dağıtılan ikililer GPL-3.0, bazı model ağırlıkları farklı)",
+      "summary": "jamiepine/voicebox, ElevenLabs (ses üretimi) ve WisprFlow (dikte) yerine geçmeyi hedefleyen, tamamen yerelde çalışan bir ses I/O stüdyosudur: birkaç saniyelik kayıttan ses klonluyor, 9 TTS motoruyla (Qwen3-TTS, Qwen CustomVoice/VoiceDesign, LuxTTS, Chatterbox, Chatterbox Turbo, TADA, Kokoro, OmniVoice) 23+ dilde konuşma üretiyor, global kısayolla her uygulamaya dikte yazıyor (Whisper/Parakeet…",
+      "use_cases": [
+        "ElevenLabs/WisprFlow alternatifi: klonlanmış veya hazır seslerle video, reels, podcast ve reklam seslendirmesi üretmek",
+        "Reels/YouTube/podcast kurgusu: çok sesli bölümler, \"Stories\" zaman çizelgesi, efekt zincirleri (pitch, reverb, kompresör) ve otomatik parçalama ile uzun metin",
+        "Sesli kitap üretimi: bölümlü M4B veya MP3 dışa aktarma",
+        "Dikte: herhangi bir metin alanına global kısayolla konuşup yazmak, yerel LLM ile \"ım/eee\" temizliği yapmak (macOS'ta erişilebilirlik onaylı otomatik yapıştırma)",
+        "Ajan sesi: Claude Code/Cursor/Cline gibi MCP uyumlu ajanlara voicebox_speak ile görev bildirimi, soru veya sohbet sesi vermek; her ajana ayrı ses bağlamak"
+      ],
+      "health": "Canlı (2026-12-23): Yıldız: 63.516 · Fork: 8.083 · Açık issue/PR: 529 (418 issue, 111 PR) · Son commit: 2026-12-16 · Son sürüm: v0.7.3 (2026-12-11) · Son push: 2026-12-16 · Arşiv: hayır · Değerlendirme: aktif — 25 Ocak 2026'da açıldı; 0.6.1 (27 Kasım), 0.7.0 (1 Aralık), 0.7.1–0.7.3 (2–11 Aralık) ile hızlı sürüm temposu; son commit'ten 7 gün geçmiş. 63 bin yıldıza rağmen katkının çoğu tek geliştiricide ve açık kayıt sayısı yüksek: bakımı zorlayan bir hızda büyüyor.",
+      "stars": 63516,
+      "verdict_use": "Sesi makineden çıkarmadan klonlama, TTS, dikte, STT ve sesli kitabı tek uygulamada istiyorsanız; Apple Silicon veya NVIDIA/AMD GPU'lu bir masaüstünüz varsa; Claude Code/Cursor gibi ajanlara ses vermek (MCP) veya OpenAI uyumlu yerel TTS endpoint'i kurmak istiyorsanız; büyük ve hızlı büyüyen ama tek geliştiriciye dayalı bir projeyi ticari olmayan ya da lisansı incelenmiş işlerde kullanabiliyorsanız.",
+      "verdict_skip": "Kapalı kaynak bir ürüne gömmeyi veya ticari yeniden dağıtımı planlıyorsanız (GPL-3.0 ikililer + model lisansları); düşük donanımlı/Intel Mac veya GPU'suz bir makinede hızlı üretim bekliyorsanız; kurumsal SLA, düşük issue yükü ve çok kişili bakım şartsa; rızasız ses klonlama riskini üstlenmek istemiyorsanız veya kripto token fonlamalı bir projeyi kurumsal ortamda onaylatamıyorsanız.",
+      "theme": "ses",
+      "file": "repos/voicebox.md"
     },
     {
       "slug": "voicestudio",

@@ -1323,5 +1323,10 @@
     "subtitle": "a Spanish-language agent kit that turns Claude Code into a local video editor and copies/applies 106 ready-made styles",
     "verdict_use": "If you produce Spanish-language content or working with Spanish guides is fine for you; if you want to cut, caption and animate reels, podcast clips and social media videos locally with Claude Code/Codex; if you can afford the 3 GB setup and an immature, single-person project.",
     "verdict_skip": "If you need guaranteed, versioned, multi-contributor maintenance in production; if English/Turkish UI and documentation are required; if you can't carry the 3 GB dependency and first-install download; if you don't want to own the legal risk of platform downloads/style mimicry; or if you expect automated quality assurance."
+  },
+  "voicebox": {
+    "subtitle": "a local AI voice studio combining voice cloning, TTS, dictation, STT and agent voice output on your own machine",
+    "verdict_use": "If you want cloning, TTS, dictation, STT and audiobooks in one app without audio leaving your machine; if you have a desktop with Apple Silicon or an NVIDIA/AMD GPU; if you want to give agents like Claude Code/Cursor a voice (MCP) or run an OpenAI-compatible local TTS endpoint; if you can use a large, fast-growing but single-developer project for non-commercial work or with a reviewed licence.",
+    "verdict_skip": "If you plan to embed it in proprietary software or redistribute commercially (GPL-3.0 binaries + model licences); if you expect fast generation on low-end/Intel Mac or GPU-less machines; if you require enterprise SLA, low issue load and multi-person maintenance; if you don't want the risk of cloning without consent, or can't get a crypto-token-funded project approved in a corporate environment."
   }
 }
