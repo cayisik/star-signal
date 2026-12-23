@@ -1,13 +1,13 @@
 # Star Signal kataloğu
 
-> Üretildi: 2026-12-23 09:56 · Kaynak: `repos/*.md` (259 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-23 10:01 · Kaynak: `repos/*.md` (261 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
 |---|---|
 | Ses ve konuşma | 6 |
 | Video ve animasyon | 26 |
-| Tasarım ve arayüz | 26 |
+| Tasarım ve arayüz | 28 |
 | Finans ve trading | 10 |
 | Güvenlik ve OSINT | 10 |
 | Web arama ve tarayıcı | 13 |
@@ -59,7 +59,7 @@ _Kodla video, render, motion design_
 - **youtube-agent-skill** — Claude'a (Claude Code veya /plugin pazarı üzerinden) kurulan 11 hazır komut dosyası; bir YouTube videosunun senaryosunu 21 hook formülünden beş aday… · [repo](https://github.com/Jakeschincariol/youtube-agent-skill) · Python · MIT · ⭐ 10.946
 - **yumurta-stili** — Sosyal medyada 10–35 milyon izlenen "yumurta kafa" animasyonlu hikâye Shorts'larının stilini ölçerek yeniden üretmek için yazılmış bir ajan becerisi… · [repo](https://github.com/kodlaciz/yumurta-stili) · JavaScript · MIT · ⭐ 141
 
-## Tasarım ve arayüz (26)
+## Tasarım ve arayüz (28)
 _UI/UX becerileri, tema, görsel kalite_
 
 - **ai-design-skills** — Claude Code, Cursor, Codex, Windsurf gibi ajanların çıktısı olan web sayfaları genelde birbirine benzeyen "AI şablonu" görünümünde olur. Bu repo… · [repo](https://github.com/elayadesign/ai-design-skills) · Python (doğrulama scriptleri; içerik Markdown) · MIT · ⭐ 17.860
@@ -85,7 +85,9 @@ _UI/UX becerileri, tema, görsel kalite_
 - **sculta** — Sculta, AI ajanlarının Blender'ın ağır Python arayüzü (bpy) yerine kısa bir bildirim diliyle (Sculta-Pipe: box(4, 2, 0.4) | cut(cyl(0.5, 1))) su… · [repo](https://github.com/wrong-nebula/sculta) · Rust · GPL-3.0 · ⭐ 35.454
 - **skills (/awwwards)** — /awwwards adında bir "agent skill" — yani Claude Code, Codex, Cursor, OpenCode gibi ajanlara yüklenen bir talimat paketi. Ajana "portfolyo sitesi… · [repo](https://github.com/juliobsz/skills) · TypeScript (ağırlıklı olarak markdown talimat + Node script) · MIT · ⭐ 2.060
 - **skills (emilkowalski)** — Emil Kowalski'nin (Vercel ve Linear'da çalışmış; Sonner ve Vaul'un yazarı) design engineering zevkini ajanlara aktaran bir beceri koleksiyonu.… · [repo](https://github.com/emilkowalski/skills) · Markdown (SKILL.md yönergeleri + referans dosyaları) · MIT · ⭐ 67.258
+- **skills (jakubkrehel)** — Jakub Krehel'in (jakub.kr ve Interfaces dergisi) yazdığı, ürün arayüzlerini kurala dayalı biçimde inceleyen, düzelten ve kuran bir ajan becerisi… · [repo](https://github.com/jakubkrehel/skills) · Markdown (SKILL.md + referans dosyaları) · MIT · ⭐ 14.524
 - **solidcraft** — SolidCraft, Fusion 360 tarzı parametrik 3D modelleme akışını (kısıtlı eskiz → ölçü → extrude/revolve/fillet → düzenlenebilir zaman çizelgesi) kendi… · [repo](https://github.com/tangency-labs/solidcraft) · Rust · Apache-2.0 (README: MIT OR Apache-2.0 çift lisans) · ⭐ 22.507
+- **ui-skills** — ui-skills, kodlama ajanlarına (Claude Code, Cursor, Codex...) arayüz kuralları öğreten "beceri" (SKILL.md) dosyalarının küratörlü dizinidir: ~906… · [repo](https://github.com/ibelick/ui-skills) · TypeScript · MIT · ⭐ 12.604
 - **unslop** — unslop bir uygulama kütüphanesi değil, kodlama ajanına yüklenen talimatlar + yardımcı script'lerden oluşan bir skill'dir. Ekrandaki "slop"… · [repo](https://github.com/heydamir/unslop) · JavaScript · CC-BY-4.0 · ⭐ 32.720
 - **VectorCraft** — VectorCraft, Adobe Illustrator'ın düzenini, araçlarını, panellerini ve kısayollarını örnek alan bir vektör grafik editörü. ArtCraft ekibi tarafından… · [repo](https://github.com/storytold/vectorcraft) · Rust · Apache-2.0 (README: MIT veya Apache-2.0) · ⭐ 12.693
 

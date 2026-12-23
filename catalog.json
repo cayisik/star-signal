@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-23 09:56",
+  "generated": "2026-12-23 10:01",
   "source": "repos/*.md",
-  "count": 259,
+  "count": 261,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -4792,6 +4792,28 @@
       "file": "repos/emilkowalski-skills.md"
     },
     {
+      "slug": "jakubkrehel-skills",
+      "name": "skills (jakubkrehel)",
+      "title": "skills (jakubkrehel) — arayüz kalitesini denetleyen, düzelten ve üreten 17 ajan becerisi",
+      "url": "https://github.com/jakubkrehel/skills",
+      "language": "Markdown (SKILL.md + referans dosyaları)",
+      "license": "MIT",
+      "summary": "Jakub Krehel'in (jakub.kr ve Interfaces dergisi) yazdığı, ürün arayüzlerini kurala dayalı biçimde inceleyen, düzelten ve kuran bir ajan becerisi koleksiyonu. 7 better-* alan becerisi (erişilebilirlik, düzen, yazım, tipografi, renk, UI cila, motion) bilgi taşır; better-interface bunları tek sıralı raporda birleştirir; interface-review, viewport-audit, break, variant, state-machine…",
+      "use_cases": [
+        "Bir ekranı, akışı veya tüm arayüzü erişilebilirlik, düzen, yazım, tipografi, renk, UI ve motion açısından tek raporda denetletmek (better-interface)",
+        "Branch, PR veya commit edilmemiş değişikliklerin arayüze getirdiği yeni/gerileyen sorunları bulmak (interface-review)",
+        "Figma dosyası veya tasarım görselinden projenin kendi token ve bileşenleriyle arayüz kurmak (build-design)",
+        "Telefondan masaüstüne her genişlikte bozulmaları bulup düzeltmek ve öncesi/sonrası ekran görüntüsü kaydetmek (viewport-audit)",
+        "Bir bileşeni tüm senaryo/durumlarda zorlamak, varyantlar üretmek (break, state-machine, variant)"
+      ],
+      "health": "Canlı (2026-12-23): Yıldız: 14.524 · Fork: 582 · Açık issue/PR: 6 (1 issue + 5 PR, search API) · Son commit: 2026-12-19 · Son sürüm: yok (plugin v1.26.2) · Son push: 2026-12-19 · Arşiv: hayır · Değerlendirme: aktif — Son commit 4 gün önce; son 30 günde 23 commit, haftalık dependabot ve PR lint CI'ı çalışıyor. Açık PR'lerin 5'i birikmiş durumda; sürüm etiketi yok.",
+      "stars": 14524,
+      "verdict_use": "Web/React ürününde erişilebilirlik, düzen, tipografi, renk, UI ve motion denetimini tek sıralı rapora bağlamak, PR'larda arayüz regresyonu yakalamak ve tasarımdan üretime kurala dayalı bir kalite çubuğu kurmak istiyorsan. MIT olduğu için skills/ klasörünü vendor'layıp kendi projenin token'larıyla besleyebiliyorsan; altyapısında lint/CI disiplini arayan ekiplerin beklediğini fazlasıyla karşılıyor.",
+      "verdict_skip": "Native mobil, Flutter veya web dışı arayüzlerde; tarayıcı aracı (agent-browser/Playwright) kuramadığın ortamlarda görsel/motion doğrulaması bekliyorsan; sürümlü release, SLA ve çok bakımcılı bir bağımlılık şart koşuyorsan; arayüzünü değil yalnız yazılım sürecini iyileştirmek istiyorsan.",
+      "theme": "tasarim",
+      "file": "repos/jakubkrehel-skills.md"
+    },
+    {
       "slug": "SoduWork",
       "name": "SoduWork",
       "title": "SoduWork — birden çok ajan harness'ını tek kendi kendine barındırılan (self-hosted) ekip çalışma alanında toplayan, \"talep → ajan → bağımsız AI incelemesi → insan onayı\" akışlı platform",
@@ -5252,6 +5274,28 @@
       "verdict_skip": "Kaynak kodu incelemek, self-host etmek veya Docker ile çalıştırmak istiyorsan (motor kapalı, lisans proprietary); yayınlanmamış/hassas belgeleri işleyeceksen; kurumsal Turnitin atlatmasında \"garantili sonuç\" bekliyorsan (kullanıcı raporları ve bağımsız kanıt yokluğu); akademik dürüstlük kurallarına tabi bir kurumdaysan.",
       "theme": "web",
       "file": "repos/Turnitout-Humanizer.md"
+    },
+    {
+      "slug": "ui-skills",
+      "name": "ui-skills",
+      "title": "ui-skills — tasarım mühendisleri için ajan becerileri (skill) dizini, CLI ve MCP sunucusu",
+      "url": "https://github.com/ibelick/ui-skills",
+      "language": "TypeScript",
+      "license": "MIT",
+      "summary": "ui-skills, kodlama ajanlarına (Claude Code, Cursor, Codex...) arayüz kuralları öğreten \"beceri\" (SKILL.md) dosyalarının küratörlü dizinidir: ~906 skill, 127 kayıt sahibinden (Anthropic, Emil Kowalski, shadcn vb.) tek yerde toplanır. Depo aynı zamanda bu dizini sunan Astro/Cloudflare sitesini (ui-skills.com), terminalden arama/okuma yapan npx ui-skills CLI'sını ve list_skills / get_skill araçlı…",
+      "use_cases": [
+        "Mevcut React/Tailwind arayüzünü \"deslop\" temizliğinden geçirmek (baseline-ui) veya erişilebilirlik/motion/metadata odaklı düzeltme turları yapmak",
+        "Bir ajanı konuya, yığına ve niyete göre doğru beceriye yönlendirmek (ui-skills-root yönlendirme becerisi)",
+        "Terminalden beceri keşfi: npx ui-skills start, categories, list --category motion, get <slug>",
+        "MCP üzerinden ajanı dizine bağlamak (list_skills, get_skill)",
+        "Ekipler için tasarım sistemi/ UI kurallarını DESIGN.md ve \"Playbook\" dersleriyle belgelemek"
+      ],
+      "health": "Canlı (2026-12-23): Yıldız: 12.604 · Fork: 602 · Açık issue/PR: 37 (search API: 7 issue + 30 PR) · Son commit: 2026-12-22 · Son sürüm: v0.2.3 (2026-06-22) · Son push: 2026-12-22 · Arşiv: hayır · Değerlendirme: aktif — 2026-01'de açıldı, neredeyse her gün commit var, 9 katkıcı ve düzenli bakım betikleri; ancak sürüm etiketi 6 ay geride ve PR birikimi (30) bakım yükünü gösteriyor",
+      "stars": 12604,
+      "verdict_use": "Ajanlarınızla arayüz kalitesini düzenli denetlemek istiyorsanız (React/Tailwind ekibi), beceri dizinini keşfetmek veya ajanınıza MCP ile bağlamak istiyorsanız; self-host edilebilir, MIT lisanslı, ajan-okunur bir dizin/CLI istiyorsanız",
+      "verdict_skip": "Yalnız becerileri kurup çalışmak istiyorsanız (doğrudan ibelick/skills + npx skills add daha kısa), farklı bir tasarım sistemi/yığın kullanıyorsanız ve görüşlü kuralları uygulamak istemiyorsanız, çalışma zamanında dış metin çekmeyi güvenlik politikası gereği yasakladıysanız ya da sürüm pinli, test edilmiş tek bir paket arıyorsanız",
+      "theme": "tasarim",
+      "file": "repos/ui-skills.md"
     },
     {
       "slug": "univer",

@@ -1293,5 +1293,15 @@
     "subtitle": "open-source inference engine that tiers models across GPU, RAM, and SSD to run on everyday Macs and PCs",
     "verdict_use": "On a single-user workstation with Apple Silicon (ideally 16 GB+) or an Ampere+ NVIDIA / Vulkan 1.3 GPU when you want coding agents (OpenCode, Pi, Claude Code, Codex, Cline) on local models; when you want to try MoEs that do not fit in VRAM via RAM/SSD streaming, one-click agent connection, and data staying on the machine under Apache-2.0. Provided you accept pinning versions and falling back to llama.cpp when needed.",
     "verdict_skip": "If you need a multi-user production service, reliable multi-GPU, or any GGUF outside the supported families; or if you expect zero-surprise stability, speed on an Intel Mac/CPU, or an independently verified 2x speed guarantee."
+  },
+  "ui-skills": {
+    "subtitle": "A curated registry of agent skills for design engineers, with a CLI and MCP server",
+    "verdict_use": "If you want to audit interface quality with your agents on a regular basis (React/Tailwind team), explore a skill directory, or connect your agent to it over MCP; if you want a self-hostable, MIT-licensed, agent-readable directory/CLI.",
+    "verdict_skip": "If you only want to install and use skills (going straight to `ibelick/skills` + `npx skills add` is shorter), if you use a different design system/stack and don't want to apply opinionated rules, if your security policy forbids fetching external text at runtime, or if you want a version-pinned, tested single package."
+  },
+  "jakubkrehel-skills": {
+    "subtitle": "17 agent skills that audit, fix, and build interface quality",
+    "verdict_use": "If you want to tie accessibility, layout, typography, color, UI, and motion review in a web/React product to one ranked report, catch interface regressions in PRs, and set up a rule-based quality bar from design to production. Since it's MIT, if you can vendor the skills/ folder and feed it your own project's tokens, it more than delivers what teams expecting lint/CI discipline in their foundation are looking for.",
+    "verdict_skip": "On native mobile, Flutter, or non-web interfaces; if you expect visual/motion verification in environments where you cannot set up a browser tool (agent-browser/Playwright); if you require versioned releases, an SLA, and multiple maintainers; or if you want to improve your software process rather than your interface."
   }
 }
