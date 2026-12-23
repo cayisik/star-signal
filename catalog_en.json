@@ -1303,5 +1303,10 @@
     "subtitle": "17 agent skills that audit, fix, and build interface quality",
     "verdict_use": "If you want to tie accessibility, layout, typography, color, UI, and motion review in a web/React product to one ranked report, catch interface regressions in PRs, and set up a rule-based quality bar from design to production. Since it's MIT, if you can vendor the skills/ folder and feed it your own project's tokens, it more than delivers what teams expecting lint/CI discipline in their foundation are looking for.",
     "verdict_skip": "On native mobile, Flutter, or non-web interfaces; if you expect visual/motion verification in environments where you cannot set up a browser tool (agent-browser/Playwright); if you require versioned releases, an SLA, and multiple maintainers; or if you want to improve your software process rather than your interface."
+  },
+  "ashen-engine": {
+    "subtitle": "a Python/OpenGL cinematic procedural scene renderer for making 3D films with a local agent on a Windows PC",
+    "verdict_use": "If you have a Windows x64 + Python 3.14 + OpenGL 3.3 setup and want to try making 5–8-second procedural 3D clips with a local coding agent, read/learn from a small OpenGL render core, or see an example of \"an agent setting up and making a film with permission.\"",
+    "verdict_skip": "If you need production-grade, maintenance-backed, cross-platform rendering infrastructure; it must run on macOS/Linux; you plan complex scenes with audio, textures, volumes or physics; or you don't want to trust a two-day-old, single-author rc release with critical work."
   }
 }

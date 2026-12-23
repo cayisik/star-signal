@@ -106,6 +106,7 @@ for _theme, _slugs in {
     "veri": "magnitude",
     "web": "modern-web-guidance-src",
     "ofis": "univer",
+    "video": "ashen-engine",
 }.items():
     for _slug in _slugs.split():
         if _slug in THEME_BY_SLUG and THEME_BY_SLUG[_slug] != _theme:

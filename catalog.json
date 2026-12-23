@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-23 10:01",
+  "generated": "2026-12-23 14:46",
   "source": "repos/*.md",
-  "count": 261,
+  "count": 262,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -474,6 +474,28 @@
       "verdict_skip": "Tamamen yerel, ücretsiz ve anahtarsız çalışması şartsa; kararlı sürüm, PyPI paketi ve düzenli bakım taahhüdü arıyorsan; kırılgan olmayan, yıllardır olgun bir CI test altyapısı (Appium/Maestro) yeterliyse; cihaza erişilebilirlik servisi kurulamayacak kadar kısıtlı bir ortamdaysan.",
       "theme": "ajan",
       "file": "repos/artemis.md"
+    },
+    {
+      "slug": "ashen-engine",
+      "name": "ashen-engine",
+      "title": "ashen-engine — Windows PC'de yerel ajanla 3D film üretmeye yönelik, Python/OpenGL tabanlı sinematik prosedürel sahne render'ı",
+      "url": "https://github.com/nkieswetter/ashen-engine",
+      "language": "Python",
+      "license": "Apache-2.0 (özgün yazılım + rehber) + CC BY 4.0 (adlandırılmış görseller/dokular)",
+      "summary": "Ashen Engine, adım adım kod yazmadan \"izleyici ne görsün?\" sorusuyla 3D film üretmek için tasarlanmış bir çekirdek: ashen_core adıyla pip'e kurulabilen, OpenGL 3.3 ile arayüzsüz (offscreen) render yapan bir Python paketi. Sahne API'si (kutu, silindir, lathe, halka, üçgen mesh, malzeme, güneş/gölge, gökyüzü, yansımalı zemin, kamera) ve render / sequence komutlarıyla PNG kareleri ve WebM film…",
+      "use_cases": [
+        "Kodlama ajanına \"bu sahnede şunu göster\" diyerek kısa sinematik 3D klipler yönetmek (konuşma diliyle yönetmenlik; film sessiz)",
+        "Örnek dünya üzerinde ışık, kamera, renk, saat, yansıma gibi kontrolleri değiştirip varyasyon (take) üretmek",
+        "API ile kendi prosedürel sahnelerini dogrudan Python'da kurmak (Scene, Camera, Renderer, Material)",
+        "Küçük bir 3D render motorunun (gölge haritası, malzeme yaklaşımı, sıralı çizim geçişleri) sade bir uygulamasını incelemek veya genişletmek",
+        "Yerel bir ajanın \"izin isteyerek, doğrulayarak, dosyaları saklayarak\" nasıl bir kurulum ve üretim akışı yürütebileceğine örnek dokümantasyon olarak bakmak"
+      ],
+      "health": "Canlı (2026-12-23): Yıldız: 99 · Fork: 28 · Açık issue/PR: 1 (yeni) · Son commit: 2026-12-22 · Son sürüm: v0.1.0rc6 (2026-12-21, prerelease) · Son push: 2026-12-22 · Arşiv: hayır · Değerlendirme: aktif — iki günlük repo, dün son commit'i aldı ve tek yazarlı ilerliyor; \"aktif\" yalnızca taze hareketi gösterir, olgunluk veya sürdürülebilirlik kanıtı değil.",
+      "stars": 99,
+      "verdict_use": "Windows x64 + Python 3.14 + OpenGL 3.3 ortamın varsa, yerel bir kodlama ajanıyla 5–8 saniyelik prosedürel 3D klipler üretmeyi denemek, küçük bir OpenGL render çekirdeğini okumak/öğrenmek ya da \"ajanın izin alarak kurulum ve film üretme\" akışına örnek bakmak istiyorsan.",
+      "verdict_skip": "Üretim kalitesinde, bakım garantili, çok platformlu bir render altyapısı arıyorsan; macOS/Linux'ta çalışması gerekiyorsa; sesli, doku/hacim/fizik destekli karmaşık sahneler planlıyorsan; iki günlük tek kişilik, rc sürümü kritik işe emanet etmek istemiyorsan.",
+      "theme": "video",
+      "file": "repos/ashen-engine.md"
     },
     {
       "slug": "astryx",
