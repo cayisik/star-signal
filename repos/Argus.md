@@ -22,15 +22,15 @@ Argus, yerleşik Windows Görev Yöneticisi'ne alternatif; süreçleri, performa
 
 ## Dezavantajlar
 - Yalnızca Windows: Windows 10 22H2 (19045) ve üzeri / Windows 11, x64 ve ARM64, DirectX 11 gerekir; macOS/Linux alternatifi yok
-- Çok genç ve 1.0 öncesi: 12 Ekim 2026'da açılmış, hâlâ v0.9.x; iki ayda ~30 bin yıldız viral büyüme, olgunluk kanıtı sayılmamalı; 194 açık issue var
+- Çok genç ve 1.0 öncesi: 12 Ekim 2026'da açılmış, hâlâ v0.9.x; iki ayda ~33 bin yıldız viral büyüme, olgunluk kanıtı sayılmamalı; 202 açık issue + 29 açık PR var
 - Lisans kısıtı: AGPL-3.0 (or-later) kopyala-yay tarzı lisans; kodu değiştirip dağıtmak/ağa açmak isteyenler için MIT/Apache projelerinden daha kısıtlayıcı
 - Ayrıcalık ve sürücü yüzeyi: Görev Yöneticisi devralma, yönetici kopyası ve CPU sıcaklığı için Program Files altına ayrıcalıklı hizmet/ikili ve PawnIO çekirdek sürücüsü kurulur; sensör kapsama donanım/firmware'e bağlı, üretici depolama sürücülü disklerde sıcaklık/SMART sağlığı gösterilmez
 - Yanlış güvenlik uyarıları: Görev Yöneticisi devralma IFEO `Debugger` değeri yazdığı için Kaspersky/Malwarebytes gibi antivirüsler bunu tekrar tekrar bildirebilir (resmi bilinen sorun)
 - Kendi ölçümüne dayalı hız üstünlüğü: bağımsız doğrulama web aramasında bulunamadı; dosya kilidi taraması korumalı süreçlerde/süre aşımında eksik sonuç verebilir, geçmişte v0.5.0 öncesi kayıtlar okunamıyor
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **31.590** · Fork: **1.051** · Açık issue/PR: **211** · Son commit: **2026-12-22** · Son sürüm: **v0.9.2** (2026-12-21) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — son commit bugün (22 Aralık 2026) ve son sürüm v0.9.2 dün (21 Aralık 2026) çıktı; 31.590 yıldızlı iki aylık proje hızla ilerliyor.
+- **Canlı (2026-12-23):** Yıldız: **33.384** · Fork: **1.101** · Açık issue/PR: **231** (202 issue + 29 PR) · Son commit: **2026-12-22** · Son sürüm: **v0.9.2** (2026-12-21) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme: **aktif** — son commit 22 Aralık 2026, son sürüm v0.9.2 21 Aralık 2026'da çıktı; 33 binden fazla yıldızlı iki aylık proje hızla ilerliyor.
 
 ## Best practices
 - **Günlük Görev Yöneticisi yerine:** Önce taşınabilir sürümü kurup bir süre Ctrl+Alt+Esc ile kullan; devralmayı (Ctrl+Shift+Esc) ancak sonuçlardan memnunsan aç. Antivirüs uyarısı gelirse Ayarlar → İzinler'den Windows Görev Yöneticisi'ni geri yükle.

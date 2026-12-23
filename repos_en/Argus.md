@@ -22,15 +22,15 @@ Argus is a Rust-based Windows alternative to the built-in Task Manager that show
 
 ## Cons
 - Windows only: requires Windows 10 22H2 (19045)+ / Windows 11, x64 or ARM64, and DirectX 11; no macOS or Linux alternative
-- Very young and pre-1.0: created on October 12, 2026 and still at v0.9.x; ~30K stars in two months reflects viral growth, not maturity; 194 open issues
+- Very young and pre-1.0: created on October 12, 2026 and still at v0.9.x; ~33K stars in two months reflects viral growth, not maturity; 202 open issues + 29 open PRs
 - License restriction: AGPL-3.0 (or-later) copyleft license; more restrictive than MIT/Apache projects if you plan to modify and distribute or expose it over a network
 - Privilege and driver surface: Task Manager replacement, elevated copy, and CPU temperature readings install a privileged service/binary under Program Files and the PawnIO kernel driver; sensor coverage depends on hardware/firmware, and drives using vendor storage drivers won't show temperature or SMART health
 - False-positive security alerts: because Task Manager replacement writes an IFEO `Debugger` value, antiviruses like Kaspersky and Malwarebytes may repeatedly flag it (documented known issue)
 - Speed advantage relies on self-benchmarks: no independent verification found via web search; file-lock scanning can return incomplete results on protected processes or timeouts, and records prior to v0.5.0 cannot be read in History
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **31,590** · Forks: **1,051** · Open issues/PRs: **211** · Last commit: **2026-12-22** · Latest release: **v0.9.2** (2026-12-21) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — last commit today (22 December 2026) and latest release v0.9.2 came out yesterday (21 December 2026); the two-month-old project with 31,590 stars is moving fast.
+- **Live (2026-12-23):** Stars: **33,384** · Forks: **1,101** · Open issues/PRs: **231** (202 issues + 29 PRs) · Last commit: **2026-12-22** · Latest release: **v0.9.2** (2026-12-21) · Last push: 2026-12-22 · Archived: no
+- Assessment: **active** — last commit on 22 December 2026 and latest release v0.9.2 came out on 21 December 2026; the two-month-old project with 33k+ stars is moving fast.
 
 ## Best practices
 - **Replacing daily Task Manager:** Start with the portable build and invoke it with Ctrl+Alt+Esc for a while; only enable replacement (Ctrl+Shift+Esc) once you're happy with it. If your antivirus alerts, restore Windows Task Manager via Settings → Permissions.

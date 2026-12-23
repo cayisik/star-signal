@@ -1,6 +1,6 @@
 # Star Signal kataloğu
 
-> Üretildi: 2026-12-22 23:09 · Kaynak: `repos/*.md` (252 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-23 09:49 · Kaynak: `repos/*.md` (252 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
@@ -245,7 +245,7 @@ _İndirme, dönüştürme, transfer_
 _Masaüstü, terminal, sistem araçları_
 
 - **android-ad-cleaner** — Xiaomi (HyperOS), OPPO/OnePlus/realme (ColorOS), vivo/iQOO (OriginOS), Honor (MagicOS), Huawei (HarmonyOS), Meizu ve Samsung gibi Çin pazarına… · [repo](https://github.com/rddmwmddr/android-ad-cleaner) · Python · MIT · ⭐ 9.905
-- **Argus** — Argus, yerleşik Windows Görev Yöneticisi'ne alternatif; süreçleri, performansı, geçmişi, ağ bağlantılarını, hizmetleri ve başlangıç öğelerini tek… · [repo](https://github.com/Ray-lea/Argus) · Rust · AGPL-3.0 · ⭐ 31.590
+- **Argus** — Argus, yerleşik Windows Görev Yöneticisi'ne alternatif; süreçleri, performansı, geçmişi, ağ bağlantılarını, hizmetleri ve başlangıç öğelerini tek… · [repo](https://github.com/Ray-lea/Argus) · Rust · AGPL-3.0 · ⭐ 33.384
 - **Arke** — Arke, Windows 10/11 için Windows Gezgini'nin (File Explorer) yerine geçmeyi hedefleyen açık kaynak bir dosya yöneticisi. Zed editörünün GPUI arayüz… · [repo](https://github.com/Koimsurai/Arke) · Rust · AGPL-3.0 · ⭐ 23.236
 - **aws-emulator** — AWS Emulator, 200'den fazla AWS servisinin API'sine yerel olarak cevap veren bir sunucu/programdır; AWS CLI ya da SDK'yı AWS_ENDPOINT_URL ile buna… · [repo](https://github.com/aws/aws-emulator) · Rust · CC0-1.0 · ⭐ 11.100
 - **CCBaga** — İki uygulamadan oluşan bir macOS/Linux/Windows masaüstü araç seti. CCBaga-A yerel Claude kimliklerini arşivleyip değiştiriyor, sistem dilini/saat… · [repo](https://github.com/liseami/CCBaga) · Rust + Tauri (React arayüz) · MIT · ⭐ 3.880
