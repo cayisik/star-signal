@@ -18,7 +18,7 @@ Claude Code (ve açık `SKILL.md` biçimini okuyan OpenCode, Codex CLI, Hermes A
 - Kurulum basit: `/plugin marketplace add elementalsouls/Claude-BugHunter` veya `pipx install claude-bughunter`; `cbh` Python ≥3.9, sıfır zorunlu bağımlılık
 - Güvenlik ve disiplin ciddiye alınmış: kapsam kapısı fail-closed, 7 soruluk doğrulama kapısı, kanıt redaksiyonu, `leak-guard`/`skill-lint`/`runtime-tests`/`eval-harness` CI iş akışları; v2.1.1 dört GHSA düzeltmesini taşıyor
 - Çoklu ajan uyumu: Claude Code dışında OpenCode, Codex CLI, Hermes Agent, AntiGravity hedeflerine tek komutla kurulum
-- Topluluk ivmesi güçlü: 7,5 ayda 40,5B yıldız, 3,5B fork; 367 PR ve 88 issue açılmış, yazar aktif
+- Topluluk ivmesi güçlü: 7,5 ayda 40,5 bin yıldız, 3,5 bin fork; 367 PR ve 88 issue açılmış, yazar aktif
 - Lisans net ve kullanıcı dostu: kod MIT, içerik CC BY 4.0; üst kaynak becerileri yeniden dağıtmıyor, kaynaktan kuruyor
 
 ## Dezavantajlar
@@ -45,7 +45,7 @@ Claude Code (ve açık `SKILL.md` biçimini okuyan OpenCode, Codex CLI, Hermes A
 - **PentestGPT** — akıl yürüten, oturum hafızalı uzun sınav/pentest otomasyonu isteyip 88 becerilik hazır kütüphaneye ihtiyaç duymuyorsan
 - **HackingBuddyGPT** — kendi ortamında daha araştırma odaklı, otomatik yetki yükseltme deneyleri yapmak istiyorsan (Claude Code'a bağlı kalmadan)
 - **nuclei / Burp Suite Pro (tarayıcılar)** — deterministik imza tabanlı tarama ve tekrarlanabilir CI taraması yeterliyse; model çıktısına bağımlı olmak istemiyorsan
-- **Sade Claude Code + kendi `SKILL.md`'lerin** — 1-2 uzmanlık alanında kendi yöntemini kurmak, 40B yıldızlı paketin ağırlığını ve token yükünü taşımamak istiyorsan
+- **Sade Claude Code + kendi `SKILL.md`'lerin** — 1-2 uzmanlık alanında kendi yöntemini kurmak, 40 bin yıldızlı paketin ağırlığını ve token yükünü taşımamak istiyorsan
 - **Resmî Anthropic siber güvenlik araçları / CVP kılavuzları** — kurumsal uyum ve denetlenebilirlik öncelikliyse; topluluk paketi yerine resmi kaynak tercih ediyorsan
 
 ## Karar özeti

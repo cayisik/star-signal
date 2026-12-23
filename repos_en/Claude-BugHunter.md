@@ -45,7 +45,7 @@ A ready-made "agent skills" bundle for Claude Code (and OpenCode, Codex CLI, Her
 - **PentestGPT** — if you want reasoning, session-memory long exam/pentest automation and don't need a ready 88-skill library
 - **HackingBuddyGPT** — if you want more research-oriented automated privilege-escalation experiments in your own environment (without being tied to Claude Code)
 - **nuclei / Burp Suite Pro (scanners)** — if deterministic signature-based scanning and repeatable CI scanning are enough and you don't want to depend on model output
-- **Plain Claude Code + your own `SKILL.md` files** — if you want to build your own method in 1-2 specialty areas without carrying the weight and token load of the 40B-star bundle
+- **Plain Claude Code + your own `SKILL.md` files** — if you want to build your own method in 1-2 specialty areas without carrying the weight and token load of the 40k-star bundle
 - **Official Anthropic cybersecurity tools / CVP guidance** — if corporate compliance and auditability come first and you prefer official sources over a community bundle
 
 ## Verdict summary
