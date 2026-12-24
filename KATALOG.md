@@ -1,6 +1,6 @@
 # Star Signal kataloğu
 
-> Üretildi: 2026-12-24 06:36 · Kaynak: `repos/*.md` (267 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-24 09:00 · Kaynak: `repos/*.md` (268 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
@@ -10,7 +10,7 @@
 | Tasarım ve arayüz | 28 |
 | Finans ve trading | 10 |
 | Güvenlik ve OSINT | 10 |
-| Web arama ve tarayıcı | 13 |
+| Web arama ve tarayıcı | 14 |
 | Hafıza ve bilgi tabanı | 15 |
 | Model ve veri | 16 |
 | Ajan becerileri ve harness | 59 |
@@ -124,12 +124,13 @@ _Denetim, iz avı, keşif_
 - **Zero Breach** — Zero Breach, AdFection/Candiru casus yazılım kampanyasıyla ilişkili yayımlanmış göstergeleri bilgisayardaki belirli izlerle karşılaştıran yerel bir… · [repo](https://github.com/interplains/zero-breach) · Python · Apache-2.0 (GitHub lisans alanı; repoda ek veri/kural lisansları da bulunuyor) · ⭐ 1.345
 - **Zero Breach Toolkit** — Paralı casus yazılımların (Pegasus, Predator, Graphite, Candiru/DevilsTongue ve benzerleri) yayımlanmış izlerini kendi cihazında arayan, salt-okunur… · [repo](https://github.com/interplains/Zero-Breach-Toolkit) · Python · Apache-2.0 (indikatör dosyaları CC0) · ⭐ 5.607
 
-## Web arama ve tarayıcı (13)
+## Web arama ve tarayıcı (14)
 _Arama, scraping, tarayıcı otomasyonu_
 
 - **Agent Reach** — Agent Reach, tek bir CLI ve agent skill üzerinden web araması/okuması ile YouTube, Bilibili, GitHub, V2EX, Reddit, X, Xiaohongshu ve diğer… · [repo](https://github.com/Panniantong/Agent-Reach) · Python · MIT · ⭐ 122.792
 - **AIHOT** — AIHOT, Çinli içerik üreticisi "数字生命卡兹克"ın işlettiği aihot.news AI haber sitesinin motoru. Altı tür kaynaktan (RSS, web listesi, JSON API, X hesabı… · [repo](https://github.com/KKKKhazix/AIHOT) · TypeScript · MIT · ⭐ 12.422
 - **everything** — Puter ekibinin "dünyanın yazılımını sıfırdan yeniden yazıp açık kaynağa açma" iddiasıyla başlattığı monorepo. Excel, Word, PowerPoint, Photoshop… · [repo](https://github.com/HeyPuter/everything) · JavaScript · MIT · ⭐ 11.291
+- **firecrawl-blood** — Resmi (Rust) Firecrawl Local'daki dört komutu — scrape, crawl, map, serve — Blood programlama diliyle baştan yazan kişisel bir deney. Çıktı, fcb adlı… · [repo](https://github.com/kllymx/firecrawl-blood) · Blood (.blood) + Python (benchmark scriptleri) · AGPL-3.0 · ⭐ 28
 - **jev-ultrafast** — Klasik tarayıcı ajanları ekran görüntüsünü okuyup eylem metni yazar; bu deneme ise her adımda sayfadaki görünür kontrolleri [1] button · Change… · [repo](https://github.com/browser-use/jev-ultrafast) · Python · MIT · ⭐ 25.119
 - **last30days-skill** — Bir AI agent'a (Claude Code, Codex, Cursor, Copilot, Gemini CLI, OpenClaw, Grok gibi 50+ ortam) kurulan bir skill. Verdiğin konuyu Reddit, X… · [repo](https://github.com/mvanhorn/last30days-skill) · Python (+ Node.js) · MIT · ⭐ 86.576
 - **modern-web-guidance-src** — Modern Web Guidance, kodlama ajanlarına modern tarayıcı API'leri, CSS/HTML yenilikleri, performans ve erişilebilirlik konularında uzman onaylı… · [repo](https://github.com/GoogleChrome/modern-web-guidance-src) · TypeScript · Apache-2.0 (kod) + CC-BY 4.0 (guides/ içeriği) · ⭐ 13.077

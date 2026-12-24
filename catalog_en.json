@@ -364,6 +364,11 @@
     "verdict_use": "You have a daily developer workflow on Mac and frequently open terminals/editors or create files in Finder; you prefer a readable, network-free, small tool; you use Homebrew",
     "verdict_skip": "Cloud folders like iCloud/Dropbox are your primary workspace (doesn't work); a notarized App Store app is required; you want to add your own custom scripts to the menu; you can't accept the single-developer/6-day-old project risk"
   },
+  "firecrawl-blood": {
+    "subtitle": "A 3 MB experimental local scraper: Firecrawl Local's scrape/crawl/map/serve commands rebuilt in Blood",
+    "verdict_use": "You're curious about the Blood language, want to benchmark speed on static pages, or want to try a lightweight alternative to official Local (with FIRECRAWL_CLOUD=off).",
+    "verdict_skip": "You need production scraping, JavaScript rendering or PDFs, Windows/Intel Mac support, an audited TLS stack, or license terms compatible with embedding it in a closed product."
+  },
   "freqtrade": {
     "subtitle": "Mature open-source bot for backtesting, optimization, and live trading on crypto exchanges",
     "verdict_use": "You want to develop a crypto strategy, validate it with backtesting/dry-run, and then go live with small capital; you know Python and GPL-3.0 is not an issue for you.",

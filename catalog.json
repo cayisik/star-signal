@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-24 06:36",
+  "generated": "2026-12-24 09:00",
   "source": "repos/*.md",
-  "count": 267,
+  "count": 268,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -2551,6 +2551,28 @@
       "verdict_skip": "iCloud/Dropbox gibi cloud klasörleri ana çalışma alanınsa (çalışmaz); notarize edilmiş App Store uygulaması şartsa; kendi özel script'lerini menüye eklemek istiyorsan; tek geliştirici/6 günlük proje riskini alamıyorsan",
       "theme": "sistem",
       "file": "repos/finder-menu.md"
+    },
+    {
+      "slug": "firecrawl-blood",
+      "name": "firecrawl-blood",
+      "title": "firecrawl-blood — Firecrawl Local'in scrape/crawl/map/serve komutlarının Blood dilinde yeniden yazımı olan 3 MB'lık deneysel yerel kazıyıcı",
+      "url": "https://github.com/kllymx/firecrawl-blood",
+      "language": "Blood (.blood) + Python (benchmark scriptleri)",
+      "license": "AGPL-3.0",
+      "summary": "Resmi (Rust) Firecrawl Local'daki dört komutu — scrape, crawl, map, serve — Blood programlama diliyle baştan yazan kişisel bir deney. Çıktı, fcb adlı yaklaşık 3 MB tek bir binary: sayfayı çekip HTML'i Markdown'a çeviriyor, siteyi sınırlı derinlikte tarıyor, link haritası çıkarıyor ve 127.0.0.1 üzerinde Firecrawl API'siyle uyumlu /v2/scrape sunucusu açıyor. Temizlik kuralları ve dosya düzeni resmi…",
+      "use_cases": [
+        "Doküman arşivi: Statik bir doküman sitesini crawl --out ile sayfa sayfa Markdown dosyalarına dökmek.",
+        "Yerel scrape API: Ajanlara/SDK'ya serve --port 3002 üzerinden kredi harcamadan okuma kapısı açmak (Python SDK: api_key=\"fc-local\").",
+        "Site envanteri: map ile sayfa listesini çıkarıp tarama kapsamını planlamak.",
+        "Tek sayfa hızlı okuma: scrape <url> --markdown ile tek sayfayı anında Markdown almak.",
+        "Benchmark tekrarı: bench/ altındaki script ve ham sonuçlarla yazarın hız iddialarını kendi makinesinde sınamak."
+      ],
+      "health": "Canlı (2026-12-24): Yıldız: 28 · Fork: 0 · Açık issue/PR: 3 · Son commit: 2026-12-23 · Son sürüm: v0.3.0 (2026-12-23) · Son push: 2026-12-23 · Arşiv: hayır · Değerlendirme: yeni ve deneysel — tek commit ve tek release aynı gün; bakım sürekliliği henüz yok.",
+      "stars": 28,
+      "verdict_use": "Blood dilini merak ediyorsan, statik sayfalarda hız/benchmark deneyi yapmak istiyorsan ya da resmi Local'e hafif bir alternatif denemek istiyorsan (FIRECRAWL_CLOUD=off ile).",
+      "verdict_skip": "Üretim kazıması yapacaksan; JS render veya PDF gerekiyorsa; Windows/Intel Mac kullanıyorsan; denetlenmemiş TLS riski alamıyorsan; AGPL koşullarının uymadığı bir ürüne gömeceksen.",
+      "theme": "web",
+      "file": "repos/firecrawl-blood.md"
     },
     {
       "slug": "freefall",

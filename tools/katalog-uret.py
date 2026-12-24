@@ -49,7 +49,7 @@ for _theme, _slugs in {
               "freqtrade tick-stock-panel OpenBB aurelio-finance",
     "guvenlik": "sherlock Zero-Breach-Toolkit zero-breach rea security-audit-skill",
     "web": "Agent-Reach playwright-cli playwright-mcp last30days-skill new-term-radar scrapling openreply "
-           "reverse-api-engineer",
+           "reverse-api-engineer firecrawl-blood",
     "hafiza": "agentmemory claude-mem avenoxbeyin dsh-memory dsh-memento dsh-auto-memory WeKnora DigUp "
               "tolaria jev-doc-search",
     "veri": "DeepInfer MemT-1.0 OXR laya ollaya vegaml harness2 tsrs z-image-turbo-pascal-4gb",
