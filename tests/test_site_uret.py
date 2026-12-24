@@ -136,6 +136,8 @@ class LightweightBuildTest(unittest.TestCase):
         (tmp_root / "web" / "fonts").mkdir(parents=True)
         for fname in ("style.css", "fonts.css", "app.js"):
             (tmp_root / "web" / fname).write_text("/* stub */\n", encoding="utf-8")
+        for fname in ("og-card-tr.png", "og-card-en.png"):
+            (tmp_root / "web" / fname).write_bytes(b"\x89PNG\r\n\x1a\n")
 
         (tmp_root / "repos" / "alpha.md").write_text(
             "# Alpha — örnek araç\n\n"
@@ -246,6 +248,19 @@ class LightweightBuildTest(unittest.TestCase):
             self.assertNotIn("4,4 Mn", tr_home)
             self.assertIn("7.2M", en_home)
             self.assertNotIn("4.4M", en_home)
+
+            # Language-specific PNG Open Graph / Twitter Card images (no SVG)
+            self.assertTrue((tmp_dist / "assets" / "og-card-tr.png").exists())
+            self.assertTrue((tmp_dist / "assets" / "og-card-en.png").exists())
+            self.assertIn(f'<meta property="og:image" content="{site_uret.SITE_URL}/assets/og-card-tr.png">', tr_home)
+            self.assertIn(f'<meta name="twitter:image" content="{site_uret.SITE_URL}/assets/og-card-tr.png">', tr_home)
+            self.assertIn('<meta property="og:image:type" content="image/png">', tr_home)
+            self.assertIn('<meta property="og:image:width" content="1200">', tr_home)
+            self.assertIn('<meta property="og:image:height" content="630">', tr_home)
+            self.assertIn(f'<meta property="og:image" content="{site_uret.SITE_URL}/assets/og-card-en.png">', en_home)
+            self.assertIn(f'<meta name="twitter:image" content="{site_uret.SITE_URL}/assets/og-card-en.png">', en_home)
+            self.assertNotIn("og-card.svg", tr_home)
+            self.assertNotIn("og-card.svg", en_home)
 
 
 if __name__ == "__main__":

@@ -720,7 +720,12 @@ def shell_head(
     canonical = f"{SITE_URL}{path}"
     og_locale = "en_US" if lang == "en" else "tr_TR"
     og_type = "article" if page == "detail" else "website"
-    og_img = f"{SITE_URL}/assets/og-card.svg"
+    og_img = f"{SITE_URL}/assets/og-card-{'en' if lang == 'en' else 'tr'}.png"
+    og_img_alt = (
+        "Star Signal — Read before you star. Open-source repository reviews with Ship / Skip verdicts."
+        if lang == "en"
+        else "Star Signal — Yıldızlamadan önce oku. Açık kaynak depolar için Kullan / Kullanma karar arşivi."
+    )
     robots_meta = '\n  <meta name="robots" content="noindex">' if noindex else ""
     hreflangs = []
     if alt_tr:
@@ -753,11 +758,16 @@ def shell_head(
   <meta property="og:title" content="{esc(title)}">
   <meta property="og:description" content="{esc(description)}">
   <meta property="og:url" content="{esc(canonical)}">
-  <meta property="og:image" content="{esc(og_img)}">{mod_meta}
+  <meta property="og:image" content="{esc(og_img)}">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{esc(og_img_alt)}">{mod_meta}
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{esc(title)}">
   <meta name="twitter:description" content="{esc(description)}">
-  <meta name="twitter:image" content="{esc(og_img)}">{ld_block}
+  <meta name="twitter:image" content="{esc(og_img)}">
+  <meta name="twitter:image:alt" content="{esc(og_img_alt)}">{ld_block}
   <script>!function(){{try{{var t=localStorage.getItem('go-theme');if(t!=='dark'&&t!=='light')t='light';document.documentElement.dataset.theme=t;}}catch(e){{document.documentElement.dataset.theme='light';}}}}();</script>
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="/assets/fonts/fraunces-normal-300_900-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
@@ -1877,6 +1887,9 @@ def build() -> None:
     shutil.copytree(WEB / "fonts", assets / "fonts")
     for fname in ("style.css", "fonts.css", "app.js"):
         shutil.copy2(WEB / fname, assets / fname)
+    for fname in ("og-card-tr.png", "og-card-en.png"):
+        if (WEB / fname).exists():
+            shutil.copy2(WEB / fname, assets / fname)
     (assets / "data.js").write_text(data_js, encoding="utf-8")
     (assets / "data-en.js").write_text(data_en_js, encoding="utf-8")
     favicon = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#171512"/><circle cx="16" cy="16" r="4.4" fill="#e8b668"/><ellipse cx="16" cy="16" rx="12.5" ry="5.4" fill="none" stroke="#e8b668" stroke-width="1.15" transform="rotate(-24 16 16)"/><circle cx="27" cy="9.6" r="1.6" fill="#f4efe6"/></svg>"""
@@ -1931,25 +1944,8 @@ def build() -> None:
     mcp_en_dir.mkdir(parents=True, exist_ok=True)
     (mcp_en_dir / "index.html").write_text(build_mcp_setup("en"), encoding="utf-8")
 
-    # Open Graph card SVG
-    og_svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
-  <rect width="1200" height="630" fill="#f4efe6"/>
-  <rect x="44" y="44" width="1112" height="542" rx="20" fill="#fbf8f2" stroke="#171512" stroke-opacity=".14" stroke-width="2"/>
-  <g transform="translate(106 108)" fill="#a66217" stroke="#a66217">
-    <circle cx="24" cy="24" r="6.5" stroke="none"/>
-    <ellipse cx="24" cy="24" rx="20" ry="8.5" fill="none" stroke-width="2" transform="rotate(-24 24 24)"/>
-    <circle cx="41" cy="14" r="2.6" stroke="none"/>
-  </g>
-  <text x="172" y="142" font-family="Georgia, serif" font-size="36" font-weight="600" fill="#171512">Star<tspan fill="#a66217">·</tspan>Signal</text>
-  <text x="106" y="295" font-family="Georgia, serif" font-size="84" fill="#171512">Read before you star.</text>
-  <text x="106" y="370" font-family="system-ui, -apple-system, sans-serif" font-size="30" fill="#665f54">{len(ordered)} open-source repositories reviewed one by one · TR &amp; EN</text>
-  <rect x="106" y="438" width="142" height="48" rx="8" fill="#1d6b45"/>
-  <text x="177" y="470" text-anchor="middle" font-family="ui-monospace, monospace" font-size="22" font-weight="600" fill="#fbf8f2">✓ SHIP</text>
-  <rect x="266" y="438" width="142" height="48" rx="8" fill="#b0323f"/>
-  <text x="337" y="470" text-anchor="middle" font-family="ui-monospace, monospace" font-size="22" font-weight="600" fill="#fbf8f2">× SKIP</text>
-  <text x="1094" y="534" text-anchor="end" font-family="ui-monospace, monospace" font-size="20" fill="#8a8275">KULLAN / KULLANMA · {len(theme_order)} TEMA</text>
-</svg>"""
-    (assets / "og-card.svg").write_text(og_svg, encoding="utf-8")
+    # Open Graph PNG cards are pre-rendered into web/og-card-{tr,en}.png by tools/og-kart-uret.py
+    # and copied into dist/assets/ above (X/Twitter cards do not render SVG).
 
     # robots.txt (explicit AI search citability bots allowed per claude-seo seo-geo)
     (DIST / "robots.txt").write_text(
