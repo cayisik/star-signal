@@ -1328,5 +1328,10 @@
     "subtitle": "a local AI voice studio combining voice cloning, TTS, dictation, STT and agent voice output on your own machine",
     "verdict_use": "If you want cloning, TTS, dictation, STT and audiobooks in one app without audio leaving your machine; if you have a desktop with Apple Silicon or an NVIDIA/AMD GPU; if you want to give agents like Claude Code/Cursor a voice (MCP) or run an OpenAI-compatible local TTS endpoint; if you can use a large, fast-growing but single-developer project for non-commercial work or with a reviewed licence.",
     "verdict_skip": "If you plan to embed it in proprietary software or redistribute commercially (GPL-3.0 binaries + model licences); if you expect fast generation on low-end/Intel Mac or GPU-less machines; if you require enterprise SLA, low issue load and multi-person maintenance; if you don't want the risk of cloning without consent, or can't get a crypto-token-funded project approved in a corporate environment."
+  },
+  "claude-youtube": {
+    "subtitle": "a 14-command skill pack that turns Claude Code into a YouTube growth consultant",
+    "verdict_use": "You are a creator who works in Claude Code and wants audits, ideas, scripts, SEO/metadata packages, and Shorts planning in one pack — and you are willing to trial it without APIs first, verify its money figures, and update it when the 1.0.0 PRs land.",
+    "verdict_skip": "You expect a stable v1 release, tests, and multi-maintainer support; you would build rate cards directly on the main branch's unsourced CPM/RPM and brand-rate figures; or you need video shooting/editing/rendering or automatic publishing."
   }
 }

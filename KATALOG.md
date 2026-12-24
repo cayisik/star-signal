@@ -1,12 +1,12 @@
 # Star Signal kataloğu
 
-> Üretildi: 2026-12-24 06:33 · Kaynak: `repos/*.md` (266 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-24 06:36 · Kaynak: `repos/*.md` (267 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
 |---|---|
 | Ses ve konuşma | 7 |
-| Video ve animasyon | 29 |
+| Video ve animasyon | 30 |
 | Tasarım ve arayüz | 28 |
 | Finans ve trading | 10 |
 | Güvenlik ve OSINT | 10 |
@@ -30,13 +30,14 @@ _TTS, STT, dikte, ses analizi ve üretimi_
 - **VoiceStudio** — Sesi buluta göndermeden, kendi bilgisayarında konuşma üreten bir masaüstü uygulaması. Kısa bir kayıttan ses klonluyor ("3 saniye yeter" iddiası)… · [repo](https://github.com/debpalash/VoiceStudio) · Python (Electron/TypeScript masaüstü arayüzü) · AGPL-3.0 · ⭐ 133.540
 - **voxcpm2-turkce-ses-tasarimi** — VoxCPM2 (2B parametreli TTS modeli) üzerine kurulu, Türkçe odaklı bir ses tasarım aracı. İngilizce bir tarifle ("kalın sesli, sıcak tonlu bir… · [repo](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi) · Python (+ Swift) · Apache-2.0 · ⭐ 523
 
-## Video ve animasyon (29)
+## Video ve animasyon (30)
 _Kodla video, render, motion design_
 
 - **ashen-engine** — Ashen Engine, adım adım kod yazmadan "izleyici ne görsün?" sorusuyla 3D film üretmek için tasarlanmış bir çekirdek: ashen_core adıyla pip'e… · [repo](https://github.com/nkieswetter/ashen-engine) · Python · Apache-2.0 (özgün yazılım + rehber) + CC BY 4.0 (adlandırılmış görseller/dokular) · ⭐ 99
 - **awesome-opus5-5-videos** — İnsanların Claude Opus 5.5'e kod yazdırarak ürettiği kısa videoların (motion graphic, explainer, 3D sahne, oyun) promptlarını tek yerde topluyor. Her… · [repo](https://github.com/yihui-dev/awesome-opus5-5-videos) · yok (Markdown + JSON) · MIT · ⭐ 18.073
 - **cinecode** — Claude Code, Cursor ya da Codex gibi bir kodlama ajanına kurulan bir beceri (skill) kiti. "Kısa film yap" dediğinizde ajan sizinle konuşup planı… · [repo](https://github.com/sarpstar/cinecode) · Python (%82) + HTML/JavaScript · MIT · ⭐ 3.571
 - **cinetic** — Kodlama ajanınızın (Claude Code, Codex) içine kurulan bir motion design (hareketli grafik/tasarım) becerisi. Kısa bir brief yazıyorsunuz: ürün… · [repo](https://github.com/Leonxlnx/cinetic) · TypeScript + JavaScript + Python · MIT (kod; ses kayıtları kendi şartlarında) · ⭐ 9.333
+- **claude-youtube** — Claude Code'a kurulan, tek SKILL.md orkestratörü 14 alt beceriyi /youtube audit, /youtube seo, /youtube script gibi komutlara yönlendiren bir YouTube… · [repo](https://github.com/AgriciDaniel/claude-youtube) · Python · MIT · ⭐ 1.139
 - **ClaudeAnimationBase** — p5.js ve p5.brush üzerine kurulu; "Clawd" karakterinin 31 hazır duygu pozu, 5 temel görünüm açısı, animasyon kuralları ve headless render altyapısını… · [repo](https://github.com/JohnHeibel/ClaudeAnimationBase) · JavaScript (p5.js + p5.brush, Node.js) · MIT · ⭐ 3.747
 - **Concat** — Concat; macOS, Windows, Linux ve Android'de çalışan, filigran/üyelik/abonelik/yükleme gerektirmeyen yerel bir video editörüdür. Otomatik altyazı, ses… · [repo](https://github.com/jub0t/Concat) · Rust · AGPL-3.0 · ⭐ 29.029
 - **dsh-media-desk** — DeepSeek Harness'ın kenar çubuğuna bir "içerik masası" sayfası ekliyor: tek satırla fikir kaydediyorsun, o fikirden tek tuşla başlık, konuşma metni… · [repo](https://github.com/woniuniuniu/dsh-media-desk) · JavaScript · MIT · ⭐ 1.981

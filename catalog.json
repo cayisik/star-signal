@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-24 06:33",
+  "generated": "2026-12-24 06:36",
   "source": "repos/*.md",
-  "count": 266,
+  "count": 267,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -958,6 +958,28 @@
       "verdict_skip": "Üretimde sürümlü ve güncel bir beceri kaynağı arıyorsan; 59'unu birden kuracaksan; MIT telif metninin eksiksiz taşınması gereken ticari bir dağıtım yapıyorsan; impeccable gibi betikli becerileri okumadan çalıştıracaksan.",
       "theme": "ajan",
       "file": "repos/claude-skills-edited.md"
+    },
+    {
+      "slug": "claude-youtube",
+      "name": "claude-youtube",
+      "title": "claude-youtube — Claude Code'u 14 komutluk bir YouTube büyüme danışmanına çeviren skill paketi",
+      "url": "https://github.com/AgriciDaniel/claude-youtube",
+      "language": "Python",
+      "license": "MIT",
+      "summary": "Claude Code'a kurulan, tek SKILL.md orkestratörü 14 alt beceriyi /youtube audit, /youtube seo, /youtube script gibi komutlara yönlendiren bir YouTube içerik paketi. Önce kanal nişini, boyutunu ve hedefini sorar, 9 kanal şablonundan (eğitim, tutorial, vlog, inceleme, Shorts-öncelikli vb.) uygun olanı ve 9 referans rehberden gereken benchmark'ları yükler; kanal denetimi ve rakip analizinde işi 4'er…",
+      "use_cases": [
+        "Kanal denetimi: /youtube audit SEO, performans, içerik, para kazanma boyutlarında puanlı sağlık raporu; /youtube analyze izlenme düşüşü ve retention grafiğini yorumlar",
+        "Video hazırlığı: /youtube ideate (10 sıralı fikir) → /youtube hook (5 açılış varyantı) → /youtube script (60-90 saniyede bir pattern interrupt'lı senaryo) → /youtube metadata (kopyala-yapıştır yükleme paketi)",
+        "Paketleme: /youtube seo 3 başlık varyantı + açıklama + etiket + bölüm + VideoObject şeması; /youtube thumbnail 3 A/B kapak varyantı için brif (renk hex, kompozisyon, başlık-kapak uyumu)",
+        "Büyüme planı: /youtube strategy konumlandırma ve Hub/Hero/Help sütunları, /youtube calendar aylık takvim, /youtube shorts Shorts üretim paketi",
+        "Para kazanma ve çoğaltma: /youtube monetize 7 gelir akışı ve marka teklifi kartı, /youtube repurpose videoyu Shorts/blog/LinkedIn/X/e-posta paketine çevirir"
+      ],
+      "health": "Son commit: 2026-12-14 · Yıldız: 1.139 · Fork: 216 · Açık issue/PR: 5 · Son sürüm: yok (plugin 0.1.0) · Değerlendirme: bakımda — tek geliştiricili beta; ana dal Aralık'ta 14 Aralık commit'iyle kıpırdadı ve 23 Aralık'ta büyük 1.0.0 PR yığını açıldı, ama hiçbiri ana dala birleşmedi, sürüm ve test yok.",
+      "stars": 1139,
+      "verdict_use": "Claude Code kullanan bir içerik üreticisiysen ve tek pakette denetim, fikir, senaryo, SEO/meta paketi ve Shorts planı istiyorsan; önce API'siz denemeye, para rakamlarını doğrulamaya ve 1.0.0 PR'larıyla güncellemeye razıysan.",
+      "verdict_skip": "Kararlı v1 sürümü, test güvencesi ve çok geliştiricili bakım bekliyorsan; kaynaksız CPM/RPM ve marka ücreti rakamlarıyla doğrudan teklif hazırlayacaksan; video çekim/kurgu/render ya da otomatik yayınlama arıyorsan.",
+      "theme": "video",
+      "file": "repos/claude-youtube.md"
     },
     {
       "slug": "ClaudeAnimationBase",

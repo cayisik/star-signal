@@ -106,7 +106,7 @@ for _theme, _slugs in {
     "veri": "magnitude",
     "web": "modern-web-guidance-src",
     "ofis": "univer",
-    "video": "ashen-engine explainer-video toolkit-video-ia",
+    "video": "ashen-engine explainer-video toolkit-video-ia claude-youtube",
     "ses": "voicebox",
 }.items():
     for _slug in _slugs.split():
