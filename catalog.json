@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23 22:24",
+  "generated": "2026-12-24 06:33",
   "source": "repos/*.md",
   "count": 266,
   "themes": {
@@ -1172,8 +1172,8 @@
         "Platform seçimi: Aynı klibi TikTok'a mı Reels'e mi koyacağına karar vermek.",
         "Fikir tükenmesi: viral-short-form-ideas ile sütun/tema sistemi ve tekrar kullanım motoru kurmak."
       ],
-      "health": "Canlı (2026-12-22): Yıldız: 454 · Fork: 71 · Açık issue/PR: 0 · Son commit: 2026-06-22 · Son sürüm: yok · Son push: 2026-06-22 · Arşiv: hayır · Değerlendirme: durgun — Son commit ve son push 2026-06-22 (183 gün önce), hiç release yok; 6 aydır kodda hareket yok, yalnız yıldız 353 → 454 artmış.",
-      "stars": 454,
+      "health": "Canlı (2026-12-24): Yıldız: 487 · Fork: 73 · Açık issue/PR: 0 · Son commit: 2026-06-22 · Son sürüm: yok · Son push: 2026-06-22 · Arşiv: hayır · Değerlendirme: durgun — Son commit ve son push 2026-06-22 (185 gün önce), hiç release yok; 6 aydır kodda hareket yok, yalnız yıldız 353 → 487 artmış.",
+      "stars": 487,
       "verdict_use": "Kısa video üretiyorsan ve elinde hazır bir \"kanca/senaryo üret\" akışı yoksa; İngilizce içerik ya da ABD platform mantığını öğrenmek istiyorsan; bedava, dosya tabanlı ve fork edilebilir bir başlangıç arıyorsan.",
       "verdict_skip": "Türkçe/yerel hesap için doğrudan kullanacaksan (çeviri + kültür katmanı şart); algoritma bilgisini güncel gerçek sayacaksan; metnine gömülü ürün pazarlaması istemiyorsan; ölçüm ve bakım garantisi arıyorsan.",
       "theme": "ajan",

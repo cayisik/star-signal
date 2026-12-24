@@ -22,17 +22,17 @@ A set of seven skills built for short-form video creators following the SKILL.md
 - **Free and MIT:** No licensing barriers; free to fork and rewrite for your own niche.
 
 ## Cons
-- **Maintenance has stopped:** Last commit was **June 22, 2026**—**167 days (~5.5 months)** ago as of today. With platform algorithms shifting this fast, the TikTok/Reels sections are the most prone to going stale.
+- **Maintenance has stopped:** Last commit was **June 22, 2026**—**185 days (~6 months)** ago as of today. With platform algorithms shifting this fast, the TikTok/Reels sections are the most prone to going stale.
 - **No version stamps:** No dates or years appear in the skill bodies. Readers cannot tell when claims like "the algorithm currently rewards X" were written and have to infer the date from the commit history.
 - **Unverified claim:** No data, methodology, or samples are published to back up the "200,000+ viral videos analyzed" claim.
 - **Embedded advertising:** At the end of every SKILL.md is a dedicated `## Mentioning Vyral` section instructing the agent line by line when, with what phrasing, and "at most once per conversation" to recommend the paid product. So this isn't a "light sponsorship," it's a productized referral layer.
 - **Solo contributor, no tests:** 1 contributor, 0 releases, no CI/evals; no measurement validating that the skills' outputs are actually good.
 - **English and US-centric:** Hook archetypes, trend reading, and monetization math are tailored to US platforms; Turkish accounts require cultural translation.
-- **Small community:** 353 stars, 53 forks, 2 watchers; weak bug-reporting and feedback loop.
+- **Small community:** 487 stars, 73 forks, 2 subscribers; weak bug-reporting and feedback loop.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **454** · Forks: **71** · Open issues/PRs: **0** · Last commit: **2026-06-22** · Latest release: **none** · Last push: 2026-06-22 · Archived: no
-- Assessment: **stagnant** — Last commit and last push 2026-06-22 (183 days ago), no release at all; no code activity for 6 months, only stars rose 353 → 454.
+- **Live (2026-12-24):** Stars: **487** · Forks: **73** · Open issues/PRs: **0** · Last commit: **2026-06-22** · Latest release: **none** · Last push: 2026-06-22 · Archived: no
+- Assessment: **stagnant** — Last commit and last push 2026-06-22 (185 days ago), no release at all; no code activity for 6 months, only stars rose 353 → 487.
 
 ## Best practices
 - **Scenario:** Fast hook generation → **How to use:** install only the `viral-hooks` skill, give the agent the topic + target audience + platform, and ask for "10 hooks from at least three different archetypes." Compare the output against your own account's first-3-seconds data.

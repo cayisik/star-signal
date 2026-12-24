@@ -1,6 +1,6 @@
 # Star Signal kataloğu
 
-> Üretildi: 2026-12-23 22:24 · Kaynak: `repos/*.md` (266 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-24 06:33 · Kaynak: `repos/*.md` (266 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
@@ -196,7 +196,7 @@ _Beceriler, metod paketleri, orkestrasyon, terminal_
 - **claude-skills-edited** — Addy Osmani, Anthropic, Corey Haines, Emil Kowalski, Matt Pocock, shadcn, GSAP, Vercel, ibelick ve Jakub Krehel gibi yazarların yayımladığı 59… · [repo](https://github.com/hsynozdamar-byte/claude-skills-edited) · Markdown (SKILL.md + TS/TSX betikleri) · Karma — beceri başına MIT (55) ve Apache-2.0 (2) · ⭐ 63
 - **cmux** — cmux, Ghostty’nin terminal render motorunu kullanan yerel macOS terminal uygulamasıdır. Dikey sekmeler, bölünmüş paneller, ajan bildirimleri ve… · [repo](https://github.com/manaflow-ai/cmux) · Swift · Masaüstü uygulaması GPL-3.0-or-later; web/ ve belirtilen sunucu servisleri BSL 1.1 · ⭐ 29.272
 - **codex-chatgpt-web** — Gömülü tarayıcısı olan bir Electron başlatıcı (launcher) ile ChatGPT Web hesabındaki modelleri Codex'in model/Effort listesine ekler; mesajlar… · [repo](https://github.com/miuuyy/codex-chatgpt-web) · TypeScript · MIT · ⭐ 16.270
-- **content-skills** — Kısa video üreticileri için yazılmış, SKILL.md standardına uyan yedi beceriden oluşan bir set. Şemsiye beceri (viral-short-form) kanca seçenekleri… · [repo](https://github.com/vyralcontent/content-skills) · Markdown (SKILL.md) · MIT · ⭐ 454
+- **content-skills** — Kısa video üreticileri için yazılmış, SKILL.md standardına uyan yedi beceriden oluşan bir set. Şemsiye beceri (viral-short-form) kanca seçenekleri… · [repo](https://github.com/vyralcontent/content-skills) · Markdown (SKILL.md) · MIT · ⭐ 487
 - **context-mode** — Context Mode, kodlama ajanının okuduğu dosyaları, çalıştırdığı komutları ve çektiği sayfaları doğrudan sohbet bağlamına (modelin gördüğü metne)… · [repo](https://github.com/mksglu/context-mode) · JavaScript/TypeScript · Elastic License 2.0 (ELv2, kaynak açık ama OSI "açık kaynak" değil) · ⭐ 43.747
 - **craft-anything** — Craft Anything bir hedefi (web sitesi, masaüstü/telefon uygulaması, oyun veya dosya) işaret edip "bunu yeniden yap" dediğinizde dört aşamalı işler… · [repo](https://github.com/storytold/craft-anything) · Rust · Apache-2.0 · ⭐ 54.787
 - **crm** — Comp AI'ın geliştirdiği, MIT lisanslı, kendi sunucunda çalıştırdığın bir CRM: kişiler, şirketler ve anlaşmalar (deal) için klasik tablo/görünümlerin… · [repo](https://github.com/trycompai/crm) · TypeScript · MIT · ⭐ 12.509
