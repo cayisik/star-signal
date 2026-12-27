@@ -125,7 +125,15 @@ for _theme, _slugs in {
 
 # 2026-12-27: wingmode tek repo tema eslemesi
 for _theme, _slugs in {
-    "sistem": "wingmode",
+    "sistem": "wingmode smooth pectin iosmux naimer-keyboard phonebox-dekko cat-cursor",
+    "ses": "Psyflow speechless voice-disco-codex firing-order dardo",
+    "ajan": "alma cli-kit OpenFactory botstack madison piratecontextprotocol",
+    "tasarim": "Reyk good-rag blood-native paywall-expert talktofit-3d-exercises",
+    "ofis": "darkline hyperbox textglide",
+    "video": "bloodshot viral-hook-launch",
+    "web": "native-kit slop-sans-extension",
+    "veri": "inferrax Last-Drop project-genesis loop0",
+    "guvenlik": "Chronos-OSINT",
 }.items():
     for _slug in _slugs.split():
         if _slug in THEME_BY_SLUG and THEME_BY_SLUG[_slug] != _theme:

@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-27 19:05",
+  "generated": "2026-12-27 19:14",
   "source": "repos/*.md",
-  "count": 270,
+  "count": 304,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -256,6 +256,28 @@
       "file": "repos/AIHOT.md"
     },
     {
+      "slug": "alma",
+      "name": "alma",
+      "title": "alma — herdr'da koşan kod ajanlarını sohbet gibi gösteren ve kendisi de çok sağlayıcılı ajan olan masaüstü + telefon istemcisi (harness — ajan iskeleti)",
+      "url": "https://github.com/yetone/alma",
+      "language": "Go",
+      "license": "MIT",
+      "summary": "Alma, herdr (ajanların pane'lerde koştuğu çalışma zamanı) üzerinde çalışan Claude Code, Codex ve pi gibi kod ajanlarını temiz bir sohbet arayüzüyle gösteren, kimin size ihtiyacı olduğunu öne çıkaran masaüstü (macOS/Windows/Linux) ve telefon (iPhone/Android) istemcisidir. Ayrıca kendi başına tam bir ajan iskeletidir (harness): OpenAI, Anthropic, Gemini, DeepSeek, OpenRouter ve uyumlu her API ile…",
+      "use_cases": [
+        "herdr ajanlarını tek listeden izleme: Claude Code, Codex, pi (ve omp/Antigravity/OpenCode/Grok Build) oturumları katlanmış adımlar ve biçimli kodla sohbet olarak; \"sana ihtiyacı var / çalışıyor / bitti\" gruplamasıyla",
+        "Telefondan cevaplama: bir ajan soru sorunca push bildirim gelir; masadan ya da iPhone/Android'den cevap yazma, çoktan seçmeli soruyu düğmeyle yanıtlama, komutu onaylama",
+        "Uzak ekran: telefon eşleştirmesiyle bilgisayar ekranını görme ve sürme (Remote Screen — uzaktan ekran)",
+        "Alma'nın kendi ajanı: herdr olmasa da çok sağlayıcılı sohbet, konu ortasında model değiştirme, web arama/getirme, dosya-kabuk araçları, alt ajanlar ve artefakt (belge/grafik) üretimi",
+        "Okunur bellek: sohbetler arası hatırlanan şeyler listede görünür, düzenlenir ya da unutulur; düz metin yerine düzenlenebilir bellek"
+      ],
+      "health": "Veri tarihi 2026-12-27: Yıldız: 6688 · Fork: 1046 · Açık issue: 505 · Son commit: [2026-12-27](https://github.com/yetone/alma/commit/266a82bdf62baf668e0863abf44f1f04ee1030ef) · Son sürüm: yok · Son push: 2026-12-27 · Arşiv: hayır · [GitHub](https://github.com/yetone/alma) · Değerlendirme (2026-12-27): aktif ama çok genç — 3 günde 68 katkıcı ve 6.688 yıldızla sıra dışı tempo; ama GitHub sürümü yok ve 505 açık issue olgunluğun gerisinde.",
+      "stars": 6688,
+      "verdict_use": "herdr'da birden çok Claude Code/Codex/pi ajanını aynı anda çalıştırıyor, kimin onayınızı beklediğini tepeden görmek ve telefondan cevaplamak istiyorsan; ayrıca kendi anahtarlarınla çok sağlayıcılı, belleği düzenlenebilir bir ajanın olsun istiyorsan.",
+      "verdict_skip": "Üç günlük, sürümsüz ve 505 açık issue'lu bir repo'yu kritik akışına sokacaksan; iPhone'da TestFlight dışı kalıcı kurulum şartsa; ya da herdr'suz, kendi ajanına hiç ihtiyaç duymuyorsan (o zaman düz terminal yeter).",
+      "theme": "ajan",
+      "file": "repos/alma.md"
+    },
+    {
       "slug": "anatomy",
       "name": "anatomy",
       "title": "anatomy — Bir fikri \"çalışan bir makine\" olarak çizen agent skill'i (izometrik, interaktif, baskıya hazır)",
@@ -504,7 +526,7 @@
       "url": "https://github.com/meta/astryx",
       "language": "TypeScript",
       "license": "MIT",
-      "summary": "Astryx, Meta'nın sekiz yıldır şirket içinde kullandığı (13.000+ uygulamaya yayılan) tasarım sisteminin açık kaynak beta sürümü. React 19+ ve StyleX üzerine kurulu; 150+ erişilebilir bileşeni, 7 hazır temayı, dark mode'u, şablonları ve bir CLI'ı tek paket olarak sunuyor. Önceden derlenmiş CSS'i import edip tipli React bileşenlerini kullanıyorsun; StyleX'i benimsemek ya da build plugin kurmak…",
+      "summary": "Astryx, Meta'nın sekiz yıldır şirket içinde kullandığı (13.000+ uygulamaya yayılan) tasarım sisteminin açık kaynak beta sürümü. React 19+ ve StyleX üzerine kurulu; 150+ erişilebilir bileşeni, 7 hazır temayı, dark mode'u, şablonları ve bir CLI'ı tek paket olarak sunuyor. Önceden derlenmiş CSS'i import edip tipli React bileşenlerini kullanıyorsunuz; StyleX'i benimsemek ya da build plugin kurmak…",
       "use_cases": [
         "React 19 tabanlı yeni SaaS, dashboard, admin panel ve iç araç arayüzleri kurmak",
         "Claude Code, Codex, Cursor gibi kod ajanlarına tutarlı, dokümante edilmiş bileşen seti vermek",
@@ -512,10 +534,10 @@
         "Mevcut Next.js / Vite / Tailwind projesine className üzerinden kademeli olarak bileşen eklemek",
         "Tasarım sistemi olmayan ekiplerde erişilebilirlik (a11y) ve dark mode zeminini hazır almak"
       ],
-      "health": "Canlı (2026-12-23): Yıldız: 37045 · Fork: 2812 · Açık issue/PR: 813 (345 issue + 468 PR) · Son commit: 2026-12-23 · Son sürüm: v0.7.33 (2026-12-22) · Son push: 2026-12-23 · Arşiv: hayır · Değerlendirme: aktif — 9 Ocak 2026'da oluşturulan repo bugün hâlâ günlük commit alıyor; son üç sürüm üç günde yayınlandı, 13K+ kapanmış PR ve tek başına 4.7K commit'li ana geliştirici var. Yoğun geliştirme aynı zamanda hızlı API değişimi demek.",
-      "stars": 37045,
-      "verdict_use": "React 19'a geçebiliyorsan, ajanların UI yazacağı yeni bir uygulama kuruyorsan ya da 150+ erişilebilir bileşeni olan, MIT lisanslı, CSS değişkenleriyle kolay temalanan ve aktif geliştirilen bir tasarım sistemi arıyorsan.",
-      "verdict_skip": "React 18 veya daha eski bir projeyi yükseltemiyorsan; API'si kırılmayan, sürüm aralığı geniş, olgun 1.x bir kütüphane şart ise; günlük sürüm akışını takip edecek bakım kapasiten yoksa veya Chrome 133 Android gibi bilinen hataların üretim bloğu oluşturabileceği bir ortamda isen.",
+      "health": "Veri tarihi 2026-12-27: Yıldız: 38029 · Fork: 2886 · Açık issue: 712 · Son commit: [2026-12-27](https://github.com/meta/astryx/commit/556c3451cd7c2abbbceb03766b959d7767701dbf) · Son sürüm: [v0.7.36](https://github.com/meta/astryx/releases/tag/v0.7.36) (2026-12-25) · Son push: 2026-12-27 · Arşiv: hayır · [GitHub](https://github.com/meta/astryx) · Değerlendirme (2026-12-27): aktif — 9 Ocak 2026'da oluşturulan repo bugün (27 Aralık) hâlâ commit alıyor, son sürüm v0.7.36 iki gün önce çıktı; yoğun geliştirme aynı zamanda hızlı API değişimi demek.",
+      "stars": 38029,
+      "verdict_use": "React 19'a geçebiliyorsanız, ajanların UI yazacağı yeni bir uygulama kuruyorsanız ya da 150+ erişilebilir bileşeni olan, MIT lisanslı, CSS değişkenleriyle kolay temalanan ve aktif geliştirilen bir tasarım sistemi arıyorsanız.",
+      "verdict_skip": "React 18 veya daha eski bir projeyi yükseltemiyorsanız; API'si kırılmayan, sürüm aralığı geniş, olgun 1.x bir kütüphane şart ise; günlük sürüm akışını takip edecek bakım kapasiteniz yoksa.",
       "theme": "tasarim",
       "file": "repos/astryx.md"
     },
@@ -652,6 +674,94 @@
       "file": "repos/betterwispr.md"
     },
     {
+      "slug": "blood-native",
+      "name": "blood-native",
+      "title": "blood-native — Blood dilinde yazılmış iOS/Android uygulamalarını React Native'in Fabric renderer'ına gerçek native görünümlerle çizen, Expo ile koşan erken alfa çerçevesi",
+      "url": "https://github.com/erkamyaman/blood-native",
+      "language": "TypeScript",
+      "license": "MIT",
+      "summary": "Blood Native, yeni derlenen dil Blood ile yazdığınız telefon uygulamalarını React Native'in Fabric renderer'ına (render — ekrana çizme) doğrudan çizer: ekran gerçek iOS/Android görünümlerinden oluşur ve React render yolunda hiç yoktur. Ekranlar, mantık, hareket ve testlerin hepsi Blood'dadır; uygulamayı Expo ile oluşturur, sıcak yenilemeyle (hot reload) koşturursunuz — geliştirmede kod…",
+      "use_cases": [
+        "Blood ile telefon uygulaması: npx blood-native new my-app, npx expo start — Expo Go ile QR tarama ya da simülatörde koşma; iOS derlemede Mac şart",
+        "Native ekranlar: metin, resim, kaydırma görünümleri, uzun listeler, alanlar, anahtarlar, çek-yenile ve spinner'lar; adımlar yalnızca değişeni gönderir",
+        "Native gezinme: sistem geri hareketiyle yığınlar, başlıklar, modallar ve sayfalar; telefonun kendi sekme çubuğuyla sekmeler",
+        "Hareket ve fizik: Blood'da kare kare yaylar (springs), \"hareketi azalt\"a uyan sürüklemeler; derecelendirme örnekleri Tour uygulamasında",
+        "Expo modüllerine çağrı: v.call(\"power\", \"ExpoBattery\", ...) gibi isimle çağrı; harita/video/web sayfasını v.native ile başka kitaplığın native görünümü olarak çizme"
+      ],
+      "health": "Veri tarihi 2026-12-27: Yıldız: 397 · Fork: 45 · Açık issue: 19 · Son commit: [2026-12-27](https://github.com/erkamyaman/blood-native/commit/f4c54dd0e4dcb33de18c9f94d2c23915e788f392) · Son sürüm: [v0.2.2](https://github.com/erkamyaman/blood-native/releases/tag/v0.2.2) (2026-12-27) · Son push: 2026-12-27 · Arşiv: hayır · [GitHub](https://github.com/erkamyaman/blood-native) · Değerlendirme (2026-12-27): aktif — 24 Aralık'ta açıldı, 27 Aralık'ta v0.2.2 ve güncel commit; 30 katkıcı tempoyu destekliyor ama alfa/ön-alfa bağımlılıkları sürüyor.",
+      "stars": 397,
+      "verdict_use": "Blood dilini öğrenip Expo ile gerçek native görünümlü, React'siz ve hafif release build'li telefon uygulaması denemek istiyorsan; simülatörde başlayıp alfa riskini göze alacaksan.",
+      "verdict_skip": "Üretimde güvenli olması gereken, gerçek telefonda doğrulanmış, OTA güncellemeli olgun bir çerçeve şartsa; iOS derleyemeyecek (Mac yok) bir ortamdaysan; Blood/Expo SDK sürüm kilidini kaldıramayacaksan.",
+      "theme": "tasarim",
+      "file": "repos/blood-native.md"
+    },
+    {
+      "slug": "bloodshot",
+      "name": "bloodshot",
+      "title": "bloodshot — tıklamak yerine kodla film yazdığınız, Blood dilinde tek ~5 MB'lık yerel ikili dosyaya derlenen kod-öncelikli film stüdyosu",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "language": "C",
+      "license": "MIT",
+      "summary": "Bloodshot, beş ayrı uygulamaya tıklamak yerine filmi kodla yazdıran bir stüdyodur: 3B modelleme ve dokular, yol izleme (path tracing), sıvı/ateş/kırılma gibi simülasyonlar, 2B hareket grafikleri ve kompozisyon, çok parçalı kurgu ve ses miksajı tek kod tabanındadır. Her film tek ~5 MB'lık yerel ikili dosyaya derlenir, çalışma zamanı kitaplığı yoktur; her kare bağımsız ve deterministik render…",
+      "use_cases": [
+        "Kısa film/animasyon üretimi: 3B sahne, doku, kamera ve ışık dâhil filmi .blood dosyası olarak yazıp tek ikiliyle render etme",
+        "Kodla ürün görselleri: 160 satırlık Celadon örneğindeki gibi seramik kupa tarzı yol izlemeli çalışmalar, parametreleri --set ile canlı değiştirme",
+        "2B/kinetik tipografi ve kompozisyon: katmanlar, maskeler, nokta/planar izleme, GPU shader'ları, EXR plakalar",
+        "Ses ve miksaj: aynı vuruş ızgarasında foley/müzik sentezi, örnek kiti tetikleme, diyalog altında müzik ducking, BS.1770-4 loudness mastering",
+        "Efekt/simülasyon: sıvı, sıçrama, sığ su, ateş/duman, kırılma, ağaç/yeşillik, parçacıklar, elektrik arkları, karakter rig'i ve dudak senkronu (viseme)"
+      ],
+      "health": "Veri tarihi 2026-12-27: Yıldız: 4009 · Fork: 192 · Açık issue: 37 · Son commit: [2026-12-27](https://github.com/anomalyco/bloodshot/commit/dfe2abf852339e7c2056ac90ac8e8c3a20b64364) · Son sürüm: [v0.1.1](https://github.com/anomalyco/bloodshot/releases/tag/v0.1.1) (2026-12-25) · Son push: 2026-12-27 · Arşiv: hayır · [GitHub](https://github.com/anomalyco/bloodshot) · Değerlendirme (2026-12-27): aktif ama çok erken — 25 Aralık'ta açıldı, v0.1.1 aynı gün yayımlandı ve bugün hâlâ commit alıyor; 4009 yıldız ilgiyi gösteriyor ama 0.1.x geriye uyumsuzluğu açıkça uyarılıyor.",
+      "stars": 4009,
+      "verdict_use": "Filmi kod olarak yazmak, her karenin deterministik ve başka makinelerde tekrar üretilebilir olmasını, parametreleri ajan dostu araçlarla oynamayı ve tek ikiliyle dağıtmayı istiyorsanız — özellikle macOS arm64/Linux x86_64'te.",
+      "verdict_skip": "1.0 öncesi geriye uyumsuz, Blood 0.0.23'e sabitli bir dili üretim hattınıza kilitlemek istemiyorsanız; Windows'ta hazır CLI bekliyorsanız ya da tıklamalı GUI ile olgun ekosisteme ihtiyacınız varsa.",
+      "theme": "video",
+      "file": "repos/bloodshot.md"
+    },
+    {
+      "slug": "botstack",
+      "name": "botstack",
+      "title": "botstack — tek komutla kendi Vercel hesabına web, Slack, Telegram ve iMessage'da çalışan kalıcı yapay zekâ botları kuran iskelet",
+      "url": "https://github.com/ComposioHQ/botstack",
+      "language": "TypeScript",
+      "license": "MIT",
+      "summary": "Botstack, kendi yapay zekâ botunuzu çalıştıran açık kaynak bir uygulamadır: giriş yapan her kişi kendi botunu oluşturur; bot web, Slack, Telegram ve iMessage üzerinden sohbet eder, Composio aracılığıyla binlerce uygulamayı kullanır ve konuşmalar arasında hatırlar (memory — bağlamı akılda tutma). npx create-botstack komutu birkaç soru sorup özel GitHub deposu ve Postgres/Redis'li Vercel projesi…",
+      "use_cases": [
+        "Kişisel/ekip asistanı: giriş yapan herkese kendi botunu açtığı, konuşma hafızalı çok kanallı asistan",
+        "Slack/Telegram iş botu: ekip kanallarından görev başlatma, Composio ile takvim/postayla ödevleri yerine getiren bot",
+        "iMessage erişimi: telefon numarasını ekleyen kişilerin kendi botuyla mesajlaşması",
+        "Araçlı ajan kurulumu: Composio'nun binlerce entegrasyonunu (uygulama bağlantıları) botun araç kutusu yapma",
+        "Hızlı prototip: Vercel'e tek komutla dağıtılan, Postgres/Redis hazır bir T3 iskeleti üzerine bot geliştirme"
+      ],
+      "health": "Veri tarihi 2026-12-27: Yıldız: 323 · Fork: 56 · Açık issue: 5 · Son commit: [2026-12-23](https://github.com/ComposioHQ/botstack/commit/266f90910c7ebfc5b3aed2bf8eb16ba3d71c7a4b) · Son sürüm: yok · Son push: 2026-12-23 · Arşiv: hayır · [GitHub](https://github.com/ComposioHQ/botstack) · Değerlendirme (2026-12-27): bakımda — 22 Aralık'ta açıldı ve 23 Aralık'ta son commit/push yapıldı; sürümsüz ve tek katkıcılı, Composio'nun ilgisine bağlı hızlı başlangıç reposu.",
+      "stars": 323,
+      "verdict_use": "Kendi Vercel hesabında, Composio araçlarıyla web/Slack/Telegram/iMessage'da koşan ve konuşmalar arası hatırlayan çok kanallı bir botu tek komutla ayağa kaldırmak istiyorsan ve Node 26.15+ kullanabiliyorsan.",
+      "verdict_skip": "Sürüm almış olgun bir ürün bekliyorsan; Vercel/Composio/Photon hesap ve ücretlerini istemiyorsan; herkese bot açan kalıcı ajanın güvenlik riskini alamıyorsan; ya da LTS Node dondurulmuş kurumsal ortamda çalışıyorsan.",
+      "theme": "ajan",
+      "file": "repos/botstack.md"
+    },
+    {
+      "slug": "cat-cursor",
+      "name": "cat-cursor",
+      "title": "cat-cursor — Mac ve Windows'ta normal imleci eğlenceli bir kediye (veya tilki/tavşana) çeviren, izin istemeyen ve internete çıkmayan masaüstü oyuncağı",
+      "url": "https://github.com/brocketdesign/cat-cursor",
+      "language": "Swift",
+      "license": "yok (belirtilmemiş)",
+      "summary": "Cat Cursor, Mac (macOS 14+, Apple Silicon/Intel) ve Windows 10/11'de sistem imlecini fareyi kovalayan animasyonlu bir kediyle değiştirir; tilki, tavşan, 12 hazır karakter ve Mac'e özel 6 süper kahraman da vardır. Tık, kaydırma, mırlama ve baş dönmesi gibi tepkilere yumuşak ses efektleri ekler, boş bırakınca ip yumruğu, kurmalı fare, tüy ya da peluş balıkla oynatır. Kendi karakterinizi…",
+      "use_cases": [
+        "Gündelik masaüstüne eğlence: fareyi kovalayan kedi, tık/kaydırma tepkileri ve kapatılabilir sesler",
+        "Kişisel imleç karakteri: 12 karakter, 6 süper kahraman (şimdilik Mac), pelerin/kostüm/güç ekleme",
+        "Bekleme anında oyun: fare birkaç saniye boşta kalınca seçilen oyuncakla oynama",
+        "Kendi stilini yapma: desen, göz, kulak, kuyruk, aksesuar, emoji ya da kendi görseli; \"Surprise me\" ile rastgele",
+        "Kendi dilini ekleme: İngilizce, Çince, Fransızca, Japonca, İspanyolca hazır; \"Create a language…\" ile yeni dil/miyavlama çevirisi"
+      ],
+      "health": "Veri tarihi 2026-12-27: Yıldız: 1050 · Fork: 196 · Açık issue: 63 · Son commit: [2026-12-26](https://github.com/brocketdesign/cat-cursor/commit/320436985a25f86e9e4518ab54f4dce4d7f83117) · Son sürüm: [v1.4](https://github.com/brocketdesign/cat-cursor/releases/tag/v1.4) (2026-12-26) · Son push: 2026-12-26 · Arşiv: hayır · [GitHub](https://github.com/brocketdesign/cat-cursor) · Değerlendirme (2026-12-27): aktif ama çok genç — 25 Aralık'ta açıldı, 26 Aralık'ta v1.4 yayımlandı ve aynı gün son commit geldi; ancak tek katkıcı ve lisanssız olması bakım riskini büyütüyor.",
+      "stars": 1050,
+      "verdict_use": "Mac veya Windows'ta masaüstüne eğlence katmak, kendi sevimli karakterinizi/imlecinizi yapmak ya da ekran kayıtlarınızı canlandırmak istiyorsanız; izin istemeyen, çevrimdışı çalışan hafif bir oyuncak olarak.",
+      "verdict_skip": "Lisanssız ve imzası olmayan, tek geliştiricili iki günlük bir sürümü kurumsal/kritik makineye kuracaksanız; Windows'ta süper kahraman özellikleri bekliyorsanız ya da dikkat dağıtmayacak sade bir imleç gerekiyorsa.",
+      "theme": "sistem",
+      "file": "repos/cat-cursor.md"
+    },
+    {
       "slug": "CCBaga",
       "name": "CCBaga",
       "title": "CCBaga — Claude kimliklerini, tarayıcı parmak izini ve bölge ayarlarını yöneten masaüstü araç seti (ToS riski yüksek)",
@@ -716,6 +826,28 @@
       "verdict_skip": "Müşteriye/üretime açık bir ürün olarak (anahtar istemcide, test yok, tek kişilik bakım); sağlayıcıdan bağımsız bir istemci arıyorsan; çok kullanıcılı/yetkilendirmeli kurumsal kullanım için; SLA, güvenlik denetimi veya erişilebilirlik beyanı bekliyorsan.",
       "theme": "tasarim",
       "file": "repos/chat-demo.md"
+    },
+    {
+      "slug": "Chronos-OSINT",
+      "name": "Chronos-OSINT",
+      "title": "Chronos-OSINT — Elektrik uğultusu ve ışık titreşimini tarihsel şebeke ölçümleriyle eşleştirerek kaydın ne zaman başladığını tahmin eden yerel araç (ENF adli bilişimi)",
+      "url": "https://github.com/Toolbloxindex/Chronos-OSINT",
+      "language": "Python",
+      "license": "MIT",
+      "summary": "Chronos, ses ve video kayıtlarının ne zaman başladığını, kayıttaki elektrik uğultusu (mains hum — şebeke frekansının 50/60 Hz çevresindeki küçük dalgalanması) ve ışık titreşimini tarihsel şebeke ölçümleriyle eşleştirerek tahmin eder. Analiz tamamen kendi bilgisayarınızda yerel hizmet (127.0.0.1:8787) üzerinde çalışır, bulut API'sine gerek yoktur. Başlangıç arşivinde dört aylık ölçüm gelir…",
+      "use_cases": [
+        "Kayıt tarihleme (ENF — Electric Network Frequency, elektrik şebekesi frekansı): orijinal sesli, kesintisiz 2-3 dakikalık kayıtta uğultuyu bulup tarihsel kayıtla eşleştirme",
+        "Sessiz videodan tarihleme: sesi kaldırılmış güvenlik kamerası görüntüsünde duvarda titreyen ışıktan zaman tahmini (örnek klip: 8 Mayıs 2019 18:05:05 UTC)",
+        "Konuşma kaydı doğrulama: pub sohbetinin ilk 3 dakikasını eşleştirip kaydın katkıcının verdiği tarihe uyup uymadığını görme (örnek: 12 Mart 2018 12:48:53 UTC)",
+        "Adli/OSINT ön incelemesi (OSINT — açık kaynak istihbarat): tarihsiz bir klibin hangi ay/bölge şebekesine uyduğunu, raporu HTML/CSV/JSON dışa aktararak gösterme",
+        "Nerede çekildiğini soran tamamlayıcı iş: Chronos \"ne zaman\"ı söyler, kardeş araç RouteKey \"nerede\"yi yol geometrisinden çıkarır"
+      ],
+      "health": "Veri tarihi 2026-12-27: Yıldız: 318 · Fork: 35 · Açık issue: 0 · Son commit: [2026-12-24](https://github.com/Toolbloxindex/Chronos-OSINT/commit/8b885dfe533d0b7783040bcc86950f0ec65b1b87) · Son sürüm: [v2.0.0](https://github.com/Toolbloxindex/Chronos-OSINT/releases/tag/v2.0.0) (2026-12-20) · Son push: 2026-12-24 · Arşiv: hayır · [GitHub](https://github.com/Toolbloxindex/Chronos-OSINT) · Değerlendirme (2026-12-27): bakımda — 20 Aralık'ta açıldı ve v2.0.0 aynı gün yayımlandı; son push 24 Aralık (üç gün önce), 0 açık issue ile sakin ama tek kişilik tempo hâlâ kırılgan.",
+      "stars": 318,
+      "verdict_use": "Kesintisiz 2-3 dakikalık, orijinal sesli ya da sabit ışıklı bir kaydın ne zaman başladığını, kaydı bilgisayarından çıkarmadan ve başarı oranlarını bilerek tahmin etmek istiyorsan.",
+      "verdict_skip": "Klibin 15-30 saniyelik, kalabalık gürültülü ya da sıradan telefon çekimi ise; bölge/ayın referans ölçümü arşivinde yoksa; eşleşmeyi kaydın gerçekliğinin kanıtı sayacaksan; ya da macOS dışında sorunsuz kurulum bekliyorsan.",
+      "theme": "guvenlik",
+      "file": "repos/Chronos-OSINT.md"
     },
     {
       "slug": "cindy",
@@ -1026,6 +1158,28 @@
       "file": "repos/cleanyourtv.md"
     },
     {
+      "slug": "cli-kit",
+      "name": "cli-kit",
+      "title": "cli-kit — Terminalde ajan durumları, ilerleme çubukları ve eğlenceli yükleyiciler için Python/Node/Rust/shell görsel bugünü (spinner — dönen küçük yükleniyor işareti) paketi",
+      "url": "https://github.com/benjilx/cli-kit",
+      "language": "Python",
+      "license": "MIT",
+      "summary": "cli-kit, terminal arayüzünüz için hazır görsel öğeler sunar: 44 yükleniyor durumu, 12 tqdm çubuğu (Python ilerleme çubuğu kitaplığı), 34 ajan spinner'ı (düşünüyor, araç çağırıyor, izin soruyor gibi durumlar), metin efektleri, grafikler ve minik oyuncaklar. Aynı çubuklar Python, Node, Rust ve shell (komut satırı) betiklerinde çalışır; spinners.json sayesinde kare kare animasyonları (animation…",
+      "use_cases": [
+        "Ajan CLI'ları (komut satırı arayüzü): düşünme, arama, araç çağırma, izin sorma ve bitirme durumları için hazır spinner setleri",
+        "İndirme/kopyalama betikleri: track(items, 'hearts') ile döngüye çubuk sarma ya da yalnızca metni üreten bar() ile kendi çiziminizi yapma",
+        "Shell betikleri: cli-kit run installing -- brew install ffmpeg ile komutu spinner içinde çalıştırma, çıktıyı ve başarı durumunu koruma",
+        "Plop ve kurulum akışları: kod üreteci (generator) adımlarında yavaş adıma yükleyici, CI'da (sürekli entegrasyon) otomatik kapanma",
+        "Eğlence/deney: cli-kit cat, monitor (ping'i kalp monitörüne çevirme), push (git push'u roket fırlatmasına çevirme), charts, border (pencere kenarından ilerleme)"
+      ],
+      "health": "Veri tarihi 2026-12-27: Yıldız: 204 · Fork: 9 · Açık issue: 0 · Son commit: [2026-12-27](https://github.com/benjilx/cli-kit/commit/4ff880639487ce61b8faf4e4def8e99a65bdea6e) · Son sürüm: yok · Son push: 2026-12-27 · Arşiv: hayır · [GitHub](https://github.com/benjilx/cli-kit) · Değerlendirme (2026-12-27): aktif — 22 Aralık'ta açıldı, 27 Aralık'ta aynı gün push ve commit var; ancak 1 katkıcı ve sürümsüzlük nedeniyle tempo tek kişiye bağlı, olgunluk henüz kanıtlanmadı.",
+      "stars": 204,
+      "verdict_use": "Ajan CLI'sı ya da betiklerinize düşünme/izin/bitirme durumlarını gösteren hazır, üç dilde tutarlı spinner ve çubuklar eklemek istiyorsanız; log ve CI'da kendiliğinden kapanması sizin için yeterliyse.",
+      "verdict_skip": "PyPI/npm'de kayıtlı, sürümlü ve uzun süredir bakılan bir pakete kurulumu kilitlemek zorundaysanız; tek kişilik, 5 günlük bir repoyu kritik üretim CLI'ının tek görsel katmanı yapacaksanız; ya da Rust paritesi şartsa (birçok parça Rust'ta yok).",
+      "theme": "ajan",
+      "file": "repos/cli-kit.md"
+    },
+    {
       "slug": "cmux",
       "name": "cmux",
       "title": "cmux — AI kodlama ajanları için Ghostty tabanlı macOS terminali",
@@ -1332,6 +1486,50 @@
       "verdict_skip": "Çince dokümantasyon ve Çin veri kaynaklarıyla uğraşmak istemiyorsan; LLM çıktısını doğrulamadan yatırım kararı vereceksen; otomatik emir/yürütme bekliyorsan (bu repo yalnızca analiz ve push yapar).",
       "theme": "finans",
       "file": "repos/daily_stock_analysis.md"
+    },
+    {
+      "slug": "dardo",
+      "name": "dardo",
+      "title": "dardo — Kendi Claude Code planınız üzerinden çalışan, sesle Mac'i kontrol eden açık kaynak ajan (OpenAI Skydive'a alternatif)",
+      "url": "https://github.com/manurueda/dardo",
+      "language": "Rust",
+      "license": "MIT",
+      "summary": "Dardo, Mac'te konuşarak söylediğiniz işi ekranı okuyup fare ve klavyeyle yapan açık kaynak bir masaüstü ajanıdır (computer use — ekranı görüp tıklayan yapay zekâ). Kendi Claude Code'unuz ve hâlihazırda ödediğiniz Claude planı (Pro ve üstü) üzerinden düşünür; hazır plânınız yoksa ChatGPT planı ya da kendi modeliniz (Ollama/LM Studio gibi) ile de çalışır. Sesiniz Mac'te kalır: konuşma çevirisi…",
+      "use_cases": [
+        "Hızlı sesli komutlar: \"Notları aç\", \"Aşağı kaydır\", \"Kaydet'e bas\" gibi modelsiz de anında yapılan işler (14 dilde)",
+        "Yazdırma ve yanıtlama: \"Geç kalacağımı yaz ve gönder\", \"Ana'ya perşembe 2'nin uygun olduğunu söyle\" — postayı bulup yanıt taslağı",
+        "Takvim ve bilgi sorma: \"Marta'yla öğle yemeği ne zaman?\" diye sorup takvime bakarak yanıt alma",
+        "Uzun zincirli işler: \"Tren bul, takvime ekle ve Marta'ya söyle\" — adımları listede işaretleyerek sırayla yapma",
+        "Tekrarlı izleme: \"Her 10 dakikada Ana yazdı mı bak\" ya da saat başı hatırlatma, siz durdurana dek sürmesi"
+      ],
+      "health": "Veri tarihi 2026-12-27: Yıldız: 202 · Fork: 13 · Açık issue: 13 · Son commit: [2026-12-27](https://github.com/manurueda/dardo/commit/a2702740aab67bf22d066c8e18c324ee108622c3) · Son sürüm: [v0.5.6](https://github.com/manurueda/dardo/releases/tag/v0.5.6) (2026-12-27) · Son push: 2026-12-27 · Arşiv: hayır · [GitHub](https://github.com/manurueda/dardo) · Değerlendirme (2026-12-27): aktif — 22 Aralık'ta açıldı, bugün v0.5.6 yayımlandı ve son commit bugün; tempo yüksek ama proje beş günlük ve 13 açık issue birikmiş durumda.",
+      "stars": 202,
+      "verdict_use": "Apple silicon Mac'in, hâlihazırda bir Claude (veya ChatGPT) planın varsa ve sesle gün boyu ekran işi yaptırıp kredi sayacı görmek istemiyorsan; ödemenin ancak senin onayınla geçmesini şart koşuyorsan.",
+      "verdict_skip": "Yazarak komut vermeye alışkınsan (Mac'te yazma yok); oyun/video akışında kesintisiz izleme bekliyorsan; ücretli planın yoksa ve tam özellik istiyorsan; ya da 5 günlük tek çekirdekli bir projeyi kritik makinede koşturacaksan.",
+      "theme": "ses",
+      "file": "repos/dardo.md"
+    },
+    {
+      "slug": "darkline",
+      "name": "darkline",
+      "title": "darkline — Rust ile yazılmış, ücretsiz ve yerel öncelikli PDF okuyucu/düzenleyici; CLI ve MCP sunucusuyla otomasyona da açık",
+      "url": "https://github.com/anomalyco/darkline",
+      "language": "Rust",
+      "license": "Apache-2.0 veya MIT",
+      "summary": "Darkline, Rust üzerinde ve Rune çerçevesiyle yazılmış ücretsiz, açık kaynak, yerel öncelikli (local-first — veri cihazda kalır) bir PDF okuyucu ve düzenleyicisidir; aynı zamanda komut satırı aracı (CLI) ve MCP sunucusu sunar. Hesap, abonelik, yükleme ve yerleşik yapay zekâ yoktur; dosyalarınız cihazınızda kalır, tarayıcıda açılan sıfır-kurulum sürümü bile yerel WebAssembly ile çalışır. GPU ve CPU…",
+      "use_cases": [
+        "Hızlı günlük okuma: sekmeler/grup, Bölünmüş Görünüm (Split View), Okuma Modu, Koyu Sayfalar, yer imleri, PDF katmanları (OCG) ve SyncTeX ileri/geri arama ile",
+        "Gerçek yerinde düzenleme: özgün metni doğrudan içerik akışında düzeltme, resim taşıma/değiştirme/kopyalama, otomatik uyan metin kutuları ve şekil/serbest çizim işaretlemeleri",
+        "Kalıcı karartma: üstüne koyu kutu çizmek yerine altındaki metni, vektör yollarını ve piksel verisini gerçekten kaldırma",
+        "Tarama sonrası metin: çevrimdışı OCR ile taranmış sayfalardan metin tanıma; Markdown, düz metin, Word (.docx), Excel (.xlsx) ve JSON (reader.flow/1) dışa aktarımı",
+        "Form ve imza işleri: AcroForm doldurma/yazma/düzleştirme; PKCS#12, PEM, işletim sistemi anahtar depoları ya da PKCS#11 akıllı kartlarla PAdES B-B/B-T/B-LT/B-LTA imzalama ve doğrulama"
+      ],
+      "health": "Veri tarihi 2026-12-27: Yıldız: 1937 · Fork: 96 · Açık issue: 49 · Son commit: [2026-12-27](https://github.com/anomalyco/darkline/commit/956b737d710060c175cdf0ebf1b30fcc45481f11) · Son sürüm: [v1.7.5](https://github.com/anomalyco/darkline/releases/tag/v1.7.5) (2026-12-27) · Son push: 2026-12-27 · Arşiv: hayır · [GitHub](https://github.com/anomalyco/darkline) · Değerlendirme (2026-12-27): aktif — 25 günde v1.7.5 ve 14 katkıcıya ulaştı, bugün hem commit hem sürüm taze; ama yaş ve açık issue sayısı hâlâ erken dönem işaretleri.",
+      "stars": 1937,
+      "verdict_use": "Hesapsız, yüklemesiz ve AI'sız; belgeleriniz cihazda kalırken gerçek yerinde düzenleme, kalıcı karartma, PAdES imza ve CLI/MCP otomasyonu istiyorsan — özellikle hassas belgeler veya ajan destekli belge işleri için.",
+      "verdict_skip": "Olgun, yıllarca test edilmiş bir PDF zinciri şartsa; bulut OCR kalitesine güveniyorsan; ya da Rune çerçevesinin olgunlaşmasını beklemeden kritik belge akışını 25 günlük bir projeye bağlayacaksan.",
+      "theme": "ofis",
+      "file": "repos/darkline.md"
     },
     {
       "slug": "day-trader-skill",
@@ -2597,6 +2795,28 @@
       "file": "repos/firecrawl-blood.md"
     },
     {
+      "slug": "firing-order",
+      "name": "firing-order",
+      "title": "firing-order — terminalden sürülen, her motor sesini örnek (sample) kullanmadan C++ ile canlı simüle eden tek dosyalık motor ses laboratuvarı",
+      "url": "https://github.com/Meenic/firing-order",
+      "language": "C++",
+      "license": "MIT",
+      "summary": "Firing Order, terminalde (en az 80×24) gerçek motoru sürüyormuş gibi gazlayabildiğiniz bir oyuncak/simülatordur; her ses önceden kaydedilmiş örnekler yerine C++'ta saniyede 96.000 kez canlı simüle edilir — silindir hacmi, basınç, sıcaklık, supap zamanlaması, yanma, egzoz basınç dalgaları ve şanzıman/debriyaj yükü modellenir. V8 burultusu ateşleme düzeninden, boxer gümbürtüsü eşit olmayan egzoz…",
+      "use_cases": [
+        "Terminalde motor gazlama: pedallar, vites, debriyaj, launch control, otomatik vites/otomatik sürüş, mikrofon konumu değiştirme",
+        "Motor kataloğu turu: V8/V10/V12, turbo altı, ralli beş silindir, TDI, superbike, rotary, dizel kamyon, radyal uçak ve savaş uçağı V12",
+        "Ses dosyası üretimi: ./firing-order --render 6 v10.wav 30, kabin mikrofonuyla aynı motor, tüm motorları toplu render (--render-all)",
+        "Oyununuzda motor sesi motoru: FIRING_ORDER_NO_APP ile tek dosyayı include edip ses kartı thread'inde (hold/render, kilitsiz ve tahsissiz) örnek doldurma",
+        "Kendi motorunu ekleme: makeEngines() içinden bir kaydı kopyalayıp ateşleme düzeni, hacim, boru boyları ve devir sınırını değiştirme"
+      ],
+      "health": "Veri tarihi 2026-12-27: Yıldız: 482 · Fork: 88 · Açık issue: 3 · Son commit: [2026-12-27](https://github.com/Meenic/firing-order/commit/2c9e30d9bfacd1dd0361341036bdf7c3bc95d440) · Son sürüm: [v1.4.0](https://github.com/Meenic/firing-order/releases/tag/v1.4.0) (2026-12-26) · Son push: 2026-12-27 · Arşiv: hayır · [GitHub](https://github.com/Meenic/firing-order) · Değerlendirme (2026-12-27): aktif — 23 Aralık'ta açıldı, dün v1.4.0 ve bugün yeni commit var; 14 katkıcı ve 88 fork ile beş repo içindeki en kalabalık topluluk bu.",
+      "stars": 482,
+      "verdict_use": "Terminalde gazlayıp gerçek sürüş hissi alacak, WAV üretecek ya da tek dosyalık C++ motor sesini oyununa gömeceksen; yeni motorları parametreyle deneyeceksen.",
+      "verdict_skip": "İmzalı, kurumsal destekli bir ürün bekliyorsan; ses zevkini nesnel testlerle kanıtlanmış sayıyorsan; ya da küçük terminal/gamepad sürtünmesini göze alamıyorsan.",
+      "theme": "ses",
+      "file": "repos/firing-order.md"
+    },
+    {
       "slug": "freefall",
       "name": "freefall",
       "title": "freefall — Sesle konuşup ekranı izleyen, tuş/fareyle tıklayan açık kaynak masaüstü ajanı (OpenAI Skydive'a alternatif)",
@@ -2749,6 +2969,28 @@
       "verdict_skip": "Navigasyon, acil müdahale, tıbbi/yatırım veya güvenlik-kritik kararlarda tek kaynak olarak; paketlenmiş veriyi ticari ürüne MIT lisanslı sanıp gömmek için (TeleGeography verisi ticari olmayan CC BY-NC-SA, ODbL şartları var); 1.0 öncesi bir projede stabil API/uzun vadeli besleme garantisi arıyorsan; GPU'suz/gömülü tarayıcıda kesintisiz 3B performans şartsa.",
       "theme": "guvenlik",
       "file": "repos/gods-eye-view.md"
+    },
+    {
+      "slug": "good-rag",
+      "name": "good-rag",
+      "title": "good-rag — Web ve baskıda kelimeleri silmeden satır sonlarını dengeleyen, kötü sarkmaları kırmızı işaretleyen dizgi (typesetting — metni satıra dizme) aracı",
+      "url": "https://github.com/jeanxcrj/good-rag",
+      "language": "JavaScript",
+      "license": "MIT (LICENSE dosyası MIT; TeX'e ait üçüncü taraf heceleme verileri ayrıca belirtilir)",
+      "summary": "Good Rag, yazınızı değiştirmeden paragrafın satır kırılımlarını, harf aralığını (tracking) ve kelime aralığını sizin koyduğunuz sınırlar içinde ayarlayan bir dizgi aracıdır (rag — satır sonlarının düzensiz kenarı; widow — son satırda tek başına kalan kısa satır). Kötü rag'leri ve dulları kırmızı kalemle işaretler; panelden düzeltince doğal düzensiz kenar korunur, her kelime kalır. Geliştirme…",
+      "use_cases": [
+        "Web sitelerinde paragraf dengesizliği: Vite/React/Vue/Svelte/Next.js projelerinde import 'good-rag/dev' ile geliştirme panelini açma",
+        "Statik HTML klasörlerinde dosya değiştirmeden deneme: npx good-rag@latest ve port belirterek WordPress/Rails/Astro gibi sistemlerde siteyi çalıştırırken deneme",
+        "Düzeltmeyi kalıcılaştırma: panelden Copy changes ile ayarı ajana (Claude Code/Cursor) yapıştırma ya da data-good-rag ve goodrag.js ile sayfaya gömme",
+        "Derleme zamanında gömme (bake): Playwright ile 320–1280 genişliklerde ölçüp container query (genişliğe göre stil) ile HTML'e yazma, sayfada hiç Good Rag kodu kalmaması",
+        "Çok dilli metinler: 50'den fazla dilde, boşluksuz diller (Çince/Japonca/Tayca vb.) ve sağdan sola diller dahil satır sonu kuralları"
+      ],
+      "health": "Veri tarihi 2026-12-27: Yıldız: 108 · Fork: 2 · Açık issue: 0 · Son commit: [2026-12-27](https://github.com/jeanxcrj/good-rag/commit/b73c54dbb7889820f53b8398b3160b8901747385) · Son sürüm: yok · Son push: 2026-12-27 · Arşiv: hayır · [GitHub](https://github.com/jeanxcrj/good-rag) · Değerlendirme (2026-12-27): aktif — 22 Aralık'ta açıldı ve 27 Aralık'ta aynı gün commit/push var; ancak sürümsüzlük, 3 katkıcı ve ana dil incelemesi olmaması olgunluk iddiasını sınırlar.",
+      "stars": 108,
+      "verdict_use": "Paragraflarınızda kısa son satır ve kötü sarkma görüyor, kelime silmeden doğal kenarı koruyarak denge istiyorsanız; geliştirmede panel, üretimde bake ile sıfır çalışma-anı kodu sizin için uygunsa.",
+      "verdict_skip": "Ana dili incelemesinden geçmiş dil kurallarına, sürümlü ve olgun bir pakete güvenmek zorundaysanız; paragraflarınız dinamik metin değiştiriyor ve bake yolu kapanıyorsa; ya da drop cap'li başlık paragraflarınız için çözüm bekliyorsanız.",
+      "theme": "tasarim",
+      "file": "repos/good-rag.md"
     },
     {
       "slug": "goose",
@@ -3037,6 +3279,28 @@
       "file": "repos/hydradb.md"
     },
     {
+      "slug": "hyperbox",
+      "name": "hyperbox",
+      "title": "hyperbox — Rust ve Qt Quick ile yazılmış, tarayıcı kullanmadan GPU'da posta çizen yerel öncelikli hızlı e-posta istemcisi",
+      "url": "https://github.com/daedlock/hyperbox",
+      "language": "Rust",
+      "license": "GPL-3.0",
+      "summary": "Hyperbox, Linux, macOS ve Windows için Rust ile yazılmış ücretsiz ve açık kaynak bir e-posta istemcisidir; her hesabı tek sakin pencerede toplar, yanında takvim ve rezervasyon bağlantıları sunar. Posta tarayıcı motoruyla (Chromium/WebKit/Gecko) değil, litehtml ile çizilip GPU'da gösterilir; tıklamadan açık postaya 17 ms gibi bir süre iddia eder ve çevrimdışı çalışır — posta bilgisayarınızda…",
+      "use_cases": [
+        "Çok hesap tek gelen kutusu: Gmail, Outlook, Fastmail, iCloud, Proton ve herhangi bir IMAP/JMAP sunucusu, her birine ayrı renk ve Birleşik Gelen Kutusu",
+        "Yerel tam metin arama: yazdığınız her tuşta tüm postalarınız üzerinde bilgisayarınızda arama; çevrimdışı okuma, yazma ve arama",
+        "Takvim ve rezervasyon: Google, Microsoft 365 ve CalDAV takvimleri tek hafta görünümünde; insanların boş zamanınızı ayırabileceği tek bağlantı",
+        "Klavye odaklı akış: Ctrl+K komut paleti, ? ile tüm kısayollar; J/K gezinme, E arşiv, C yazma gibi her eylemin bir tuşu",
+        "Ajan erişimi denetimle: Claude Code, Codex ve Cursor için yerleşik MCP sunucusu; hesap başına ve geri alma (Undo) ile sınırlı erişim"
+      ],
+      "health": "Veri tarihi 2026-12-27: Yıldız: 2462 · Fork: 121 · Açık issue: 147 · Son commit: [2026-12-27](https://github.com/daedlock/hyperbox/commit/bc1cdcfae06dee475197ee38f46a7f4b2ab4809a) · Son sürüm: [v0.1.84](https://github.com/daedlock/hyperbox/releases/tag/v0.1.84) (2026-12-27) · Son push: 2026-12-27 · Arşiv: hayır · [GitHub](https://github.com/daedlock/hyperbox) · Değerlendirme (2026-12-27): aktif ama çok genç — bir ayda v0.1.84 ve 19 katkıcı; tek geliştirici temposu ve 147 açık issue olgunluk için izlenmesi gereken iki sinyal.",
+      "stars": 2462,
+      "verdict_use": "Tarayıcısız hız, yerel öncelikli posta ve tek tuş akışı istiyorsan; Linux/macOS/Windows'ta birden çok hesabı tek pencerede, takvim ve rezervasyon bağlantısıyla yöneteceksen; ve klavye kısayollarına yatırım yapacaksan.",
+      "verdict_skip": "İmzasız/noterliksiz dağıtım uyarılarını göze alamıyorsan; Gmail'de Google ile girişi CASA denetimi bitmeden zorunlu tutuyorsan; ARM64'te gerçek cihaz testi bekliyorsan; ya da tek geliştiricili v0.1.x'i kritik posta akışına sokacaksan.",
+      "theme": "ofis",
+      "file": "repos/hyperbox.md"
+    },
+    {
       "slug": "hyperframes",
       "name": "hyperframes",
       "title": "hyperframes — HTML/CSS ile yazılan sayfaları deterministik MP4 videoya çeviren açık kaynak, ajan-öncelikli video render framework'ü",
@@ -3164,6 +3428,28 @@
       "file": "repos/impeccable.md"
     },
     {
+      "slug": "inferrax",
+      "name": "inferrax",
+      "title": "inferrax — Apple Silicon için saf Rust + Metal 4.1 LLM çıkarım ve sunum motoru; Python/MLX/llama.cpp olmadan 95B MoE modellerini ~23 GiB RAM'de çalıştırır (eski adı inferrex)",
+      "url": "https://github.com/erfanzar/inferrax",
+      "language": "Rust",
+      "license": "MIT",
+      "summary": "Inferrax, Apple Silicon macOS'ta çalışan bağımsız bir Rust + Metal çıkarım motorudur (inference — hazır modeli çalıştırma): MLX SafeTensors dosyalarını, önceden paketlenmiş .rax kontrol noktalarını ve Hugging Face depolarını doğrudan okur; Python, MLX çalışma zamanı ya da llama.cpp bağımlılığı yoktur. OpenAI ve Anthropic uç noktalarıyla uyumlu bir sunucu sunar ve 95B-A7B MoE (uzmanlar karışımı)…",
+      "use_cases": [
+        "Büyük MoE'yi küçük Mac'te koşma: 95B-A7B'yi --quant mxfp4 --expert-cap 19g ile 32-36 GiB Mac'te ~23 GiB tepe bellek ve sıfır swap ile sunma",
+        "Ajan CLI'larını yerel modelle besleme: inferrax launch claude|codex|opencode|hermes|xerxes --model ... — sunucu arkada açılır, ajan bağlanır",
+        "Hızlı yerel sohbet/sunucu: serve ile OpenAI (/v1/chat/completions) ve Anthropic (/v1/messages) uyumlu uç noktalar, görme (vision) girdisi, önbellekli çoklu oturum",
+        "Model paketleme: pack ile herhangi bir dizini ya da HF reposunu önceden nicemlenmiş (quantized) tek dosyalık .rax'e çevirme, inspect --verify ile SHA-256 doğrulama, push ile HF Hub'a gönderme",
+        "Spekülatif hız: DFlash2/MTP taslak başlıklarıyla doğrulanmış tahmin (speculation) — Qwen4-35B-A3B'de 321 tok/s'ye kadar (INT8 KV) iddiası"
+      ],
+      "health": "Veri tarihi 2026-12-27: Yıldız: 916 · Fork: 69 · Açık issue: 20 · Son commit: [2026-12-26](https://github.com/erfanzar/inferrax/commit/122c14fdf2414d1f97b5277ca21e477320c1ff1d) · Son sürüm: [v0.1.1](https://github.com/erfanzar/inferrax/releases/tag/v0.1.1) (2026-12-26) · Son push: 2026-12-26 · Arşiv: hayır · [GitHub](https://github.com/erfanzar/inferrax) · Değerlendirme (2026-12-27): aktif — 22 Aralık'ta açıldı, 26 Aralık'ta v0.1.1 çıktı; tek katkıcı ve v0.1 olgunluğuyla tempo tek kişiye bağlı.",
+      "stars": 916,
+      "verdict_use": "Apple Silicon Mac'te, özellikle 32-36 GiB RAM'de 95B MoE'yi swap'sız koşmak ya da yerel modelle kod ajanlarını (claude/codex/opencode) beslemek istiyorsan; kıyasları kendi makinenizde doğrulayacaksan.",
+      "verdict_skip": "Linux/Windows/CUDA ya da Intel Mac'te çalışman şartsa; M1-M4'ü üretimde aynen güveneceksen; imzalı hazır paket/otomatik güncelleme bekliyorsan; eğitim ya da desteklenmeyen bir mimari lazımsa.",
+      "theme": "veri",
+      "file": "repos/inferrax.md"
+    },
+    {
       "slug": "instagram-agent-skill",
       "name": "instagram-agent-skill",
       "title": "instagram-agent-skill — Instagram hesabını yazan 13 Claude skill'i: 26 formüllük Reels hook skoru, süreli beat sheet, caption linter, swipe araştırması ve humanizer",
@@ -3184,6 +3470,28 @@
       "verdict_skip": "Otomatik yayın/yorum/DM botu, \"viral hook garantisi\", skorla kazanan seçme, aktif bakım/release veya Türkçe hazır formül beklentin varsa. 13.9k yıldız hype'ı; ana dal 3 aydan uzun süredir durgun ve PR'lardaki düzeltmeler (yol, disclosure, sayı ayrıştırma) henüz birleşmemiş.",
       "theme": "ajan",
       "file": "repos/instagram-agent-skill.md"
+    },
+    {
+      "slug": "iosmux",
+      "name": "iosmux",
+      "title": "iosmux — Linux'tan Apple uygulaması derleyip simülatörde koşturan, kodlama ajanlarına MCP ile tek kapı açan MIT Rust alet çantası",
+      "url": "https://github.com/minpeter/iosmux",
+      "language": "Rust",
+      "license": "MIT",
+      "summary": "iosmux, Linux makinesinden (varsa uzaktaki Mac ile) Apple uygulamalarını derlemek, koşturmak, incelemek ve yayımlamak için tek bir MIT Rust binary'sidir ve MCP (Model Context Protocol — ajanların araç çağırmasını sağlayan standart) sunucusudur. VM'siz Linux simülatörü (x86sim), şeffaf uzak xcodebuild, USB/Tailscale fiziksel iPhone, ARM64 vphone ve görsel QA (kalite denetimi) şeritlerini tek…",
+      "use_cases": [
+        "Tek komutla geliştirme döngüsü: iosmux dev ./MyApp --wait-secs 60 — Linux'tan derle, kirala, dağıt, canlı AX (erişilebilirlik ağacı) ve ekran görüntüsü al",
+        "Ajanlara MCP kapısı: Claude Code/Cursor/Codex'e stdio ya da HTTP MCP sunucusu (15-agent / 49-tam profil), web Mission Control paneli",
+        "Paralel ajan filosu: FIFO bekleme kuyruklu TTL kiralar, 2 aşamalı host kilidi, RAM/disk payı kapılarıyla makineyi kilitlemeden çok ajan",
+        "Otomatik görsel QA: iosmux-qa ile popup/header denetimi, HIG/WCAG karşıtlık denetimi, Figma görsel farkı, soğuk açılış profilleme",
+        "Kırık akış küçültme: iosmux shrink Zeller ddmin ile çok adımlı TOML/JSON UI akışını 1-minimal tekrar üretilebilir örneğe indirir"
+      ],
+      "health": "Veri tarihi 2026-12-27: Yıldız: 127 · Fork: 11 · Açık issue: 0 · Son commit: [2026-12-27](https://github.com/minpeter/iosmux/commit/f123c35132929ebb924b67d5fca281f57611d52e) · Son sürüm: [v0.17.1](https://github.com/minpeter/iosmux/releases/tag/v0.17.1) (2026-12-27) · Son push: 2026-12-27 · Arşiv: hayır · [GitHub](https://github.com/minpeter/iosmux) · Değerlendirme (2026-12-27): aktif — 20 Aralık'ta açıldı, bugün v0.17.1 çıktı; tek katkıcı olmasına rağmen sürüm temposu ve CI görünürlüğü yüksek, açık issue yok.",
+      "stars": 127,
+      "verdict_use": "Linux'tan kodlama ajanlarıyla iOS geliştirmek, tek komutluk döngü ve MCP kapısı istiyorsan; kira/kilit korumalarıyla paralel ajan koşturacaksan ve dış araç bağımlılıklarını üstleniyorsan.",
+      "verdict_skip": "Tek kişilik v0.17.x tempo riskini taşıyamayacaksan; yalnız macOS'ta Xcode kullanıyorsan; GPL/PolyForm parçalarının filo lisansını incelemeden kurumsal dağıtıma çıkacaksan; ya da küçük bir araç seti yeterliyse.",
+      "theme": "sistem",
+      "file": "repos/iosmux.md"
     },
     {
       "slug": "jcode",
@@ -3318,6 +3626,28 @@
       "file": "repos/Kronos.md"
     },
     {
+      "slug": "Last-Drop",
+      "name": "Last-Drop",
+      "title": "Last-Drop — tuvalet sonrası son damlanın neden kaldığını 1.000 sanal erkek üzerinde akışkan benzetimiyle gösteren, yama + oyun + gerileme testleri içeren eğlencelik fizik şakası",
+      "url": "https://github.com/1kleos1/Last-Drop",
+      "language": "Python",
+      "license": "MIT",
+      "summary": "Tuvalet sonrası damlamanın (\"last drop\") neden silkeleyince geçmediğini, U biçimindeki borudaki (üretra kıvrımı) birikinti üzerinden akışkan benzetimi (fluid simulation) ve 1.000 sanal erkekle gösteren bir mizah+fizik projesidir. C++ çözücü sekiz salla­manın 867 erkeği ıslak bıraktığını, havlu/benzeri iki süpürmenin (solver'daki \"sweep\") 347'ye indirdiğini hesaplar; 40° öne eğilme (\"Gentleman\")…",
+      "use_cases": [
+        "Eğlence/viral paylaşım: tarayıcıda oyna, hangi tipten olduğunu öğren (\"I am The Shaker\"), günlük tek deneme meydan okumasını paylaş",
+        "Derslik fizik örneği: U-boruda yerçekimi tuzağı, basınç ve başlangıç konumunun sonucu nasıl belirlediği",
+        "Komik ama ciddi tıbbi yönlendirme: süpürmenin gerçek adı üretral sağma (urethral milking), NHS/NICE kaynaklarıyla verilir",
+        "Açık veriyle oynama: her sanal sefer data/ içinde, 20.754 benzetimlik study çıktısını kendi koşturma",
+        "Terminalde hızlı deneme: ./lastdrop --shake 100, --sweep 2 --shake 3, --type gentleman, --man 42 --sweep 1"
+      ],
+      "health": "Veri tarihi 2026-12-27: Yıldız: 392 · Fork: 1 · Açık issue: 0 · Son commit: [2026-12-25](https://github.com/1kleos1/Last-Drop/commit/1e1f2e876973192399bc322c7b796d5b749b3387) · Son sürüm: yok · Son push: 2026-12-25 · Arşiv: hayır · [GitHub](https://github.com/1kleos1/Last-Drop) · Değerlendirme (2026-12-27): aktif ama çok genç ve tek kişilik — 22 Aralık'ta açıldı, 25 Aralık'ta son commit; viral ivme yüksek, kalıcılık tek geliştiriciye bağlı ve hiç sürüm yayımlanmadı.",
+      "stars": 392,
+      "verdict_use": "Komik görünen ama sayılarını denetlemeye açan bir fizik şakasını izleyip oynamak, NHS/NICE kaynaklı gerçek tekniği görmek ve benzetimi kendi parametrelerinle yeniden koşturmak istiyorsan.",
+      "verdict_skip": "Bunu tıbbi kanıt ya da tedavi önerisi sayıyorsan; sürümlü, çok katkıcılı olgun bir projeye ihtiyaç duyuyorsan; ya da virallik sonrası tek kişilik bakım riskini göze alamıyorsan.",
+      "theme": "veri",
+      "file": "repos/Last-Drop.md"
+    },
+    {
       "slug": "last30days-skill",
       "name": "last30days-skill",
       "title": "last30days-skill — Sosyal medya sinyalleriyle \"son 30 gün\" araştırması yapan AI agent skill'i",
@@ -3406,6 +3736,28 @@
       "file": "repos/lintapple.md"
     },
     {
+      "slug": "loop0",
+      "name": "loop0",
+      "title": "loop0 — ekranı olmayan, nabız/ECG/hareket/deri sıcaklığı ham verisini size veren açık kaynak bilek bandı (LOOPØ) donanımı, gömülü yazılımı ve telefonu uygulaması",
+      "url": "https://github.com/Het-Bhavsar/loop0",
+      "language": "Dart",
+      "license": "CERN-OHL-S-2.0",
+      "summary": "LOOPØ (loop0), WHOOP tarzı kapalı bilek bantlarının aksine ham veriyi sizde bırakan açık kaynak bir bileklik projesidir: nabız ışığı (yeşil/kırmızı/kızılötesi LED + 4 fotodiyot), iki elektrotlu ECG, saniyede 100 okuyan hareket sensörü ve deri sıcaklığı; ekran, hesap, bulut ve üyelik yoktur. Kart tasarımları (EasyEDA projesi, Gerber/BOM), kasa STEP/STL'leri, Zephyr gömülü yazılımı, Bluetooth…",
+      "use_cases": [
+        "Ham sağlık verisiyle araştırma: nabız, HRV ve uyku çıkarımını kendi formüllerinle hesaplamak, veriyi cihazda ~23 gün saklayıp Bluetooth ile indirmek",
+        "Kendi bandını üretme: 4 kartı (ana, sensör, şarj bobini, şarj paketi) JLCPCB/PCBWay'e Gerber/BOM ile gönderme, STEP/STL kasa baskısı",
+        "Yazılım geliştirme: Apollo4 üzerine Zephyr firmware, PC'de çalışan çip modelleriyle testler, Bluetooth üzerinden imzalı güncelleme",
+        "Uygulama/SDK entegrasyonu: Python/JS/Dart SDK ile bağlanma, bugün/uyku/canli nabız/ECG ekranları olan Flutter uygulaması",
+        "Karşılaştırmak ve öğrenmek: WHOOP 5.0 yan yana ölçümleri, FCC fotoğraflarına dayalı söküm notları, 15 sayfa şematik"
+      ],
+      "health": "Veri tarihi 2026-12-27: Yıldız: 568 · Fork: 98 · Açık issue: 7 · Son commit: [2026-12-26](https://github.com/Het-Bhavsar/loop0/commit/6735e75e99d6ffefc7ab9b74529675c93b73ce2e) · Son sürüm: yok · Son push: 2026-12-26 · Arşiv: hayır · [GitHub](https://github.com/Het-Bhavsar/loop0) · Değerlendirme (2026-12-27): aktif ama üretim öncesi — 24 Aralık'ta açıldı, 26 Aralık'ta hâlâ commit alıyor; şema/üretim dosyaları kapsamlı olsa da ilk bant yapılmadı ve ölçüm değerleri hesap/simülasyona dayanıyor.",
+      "stars": 568,
+      "verdict_use": "Ham nabız/ECG/hareket verinizi puanlara değil kendi analizinize ayırmak, baskı/üretim dosyaları dahil açık bir bilek bandını kendiniz üretmek ya da üzerine yazılım/SDK geliştirmek istiyorsanız.",
+      "verdict_skip": "Tıbbi karar, kanıtlı pil/su dayanıklılığı ya da \"tak ve çalış\" bir ürün bekliyorsanız; ilk bandın henüz üretilmediğini, değerlerin çoğunlukla hesap/simülasyon olduğunu ve tek geliştirici riskini göz ardı edemezseniz.",
+      "theme": "veri",
+      "file": "repos/loop0.md"
+    },
+    {
       "slug": "lucian-uxui-prompt",
       "name": "Lucian UX/UI Prompt",
       "title": "Lucian UX/UI Prompt — denenebilir 400 UI öğesini kod veya AI prompt’u olarak sunan galeri",
@@ -3448,6 +3800,28 @@
       "verdict_skip": "Material 3 dışı bir tasarım sistemi veya iOS hedefliyorsan; Türkçe prompt çıktısı şartsa (desteklenen diller arasında yok); gerçek zamanlı ekip işbirliği, sürüm geçmişi veya vektör/SVG dışa aktarım gerekiyorsa; telefon/tabletten tam düzenleme yapmayı bekliyorsan.",
       "theme": "tasarim",
       "file": "repos/m3e-canvas.md"
+    },
+    {
+      "slug": "madison",
+      "name": "madison",
+      "title": "madison — Google ve Meta reklamlarınızı izleyen, değişiklik öneren ama onaysız reklam değiştirmeyen açık kaynak reklam ajanı",
+      "url": "https://github.com/zernio-dev/madison",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "summary": "Madison, Google Ads ve Meta Ads hesaplarınızı saatlik/günlük/haftalık taramalarla izleyen, sorunları ve önerilen eylemleri gösteren açık kaynak bir yapay zekâ ajanıdır (agent — sizin adınıza karar ve eylem üreten yazılım). Sohbette kampanyalarınızı sorabilir, şirket klasörünüzün (marka/ses/hedef bilgisi) bilgisinden reklam metni yazdırabilir, bir isteği zamanlanmış rutin (routine — tekrar eden…",
+      "use_cases": [
+        "Reklam izleme: saatlik taramalarla yorgun reklamları, artan sıklığı ve bütçe sorunlarını önem sırasına göre raporlama",
+        "Kampanya sohbeti: \"bu kampanyada ne oluyor?\" sorusuna tablolar ve çalışmasının iziyle yanıt alma",
+        "Reklam metni üretimi: şirket beyni (company brain — marka bilgisi klasörü) dosyasından sesinize uygun metin taslakları",
+        "Zamanlanmış rutinler: haftalık rapor ve kontrol gibi istekleri bir kez yazıp kendi elleriyle koşturma",
+        "Kendi kendine kurulum: npx @zernio/madison ile Docker'da tek komutla ayağa kaldırma ya da buluttaki sürümde anahtarınızla hesap bağlama"
+      ],
+      "health": "Veri tarihi 2026-12-27: Yıldız: 198 · Fork: 26 · Açık issue: 4 · Son commit: [2026-12-24](https://github.com/zernio-dev/madison/commit/12a4c389f0564110c7577801f8dfa3b903dbbb5e) · Son sürüm: [v0.1.6](https://github.com/zernio-dev/madison/releases/tag/v0.1.6) (2026-12-24) · Son push: 2026-12-24 · Arşiv: hayır · [GitHub](https://github.com/zernio-dev/madison) · Değerlendirme (2026-12-27): aktif ama v0.1.x — 23 Aralık'ta açıldı, 24 Aralık'ta v0.1.6; tek kuruluş katkıcısı ve Zernio'ya bağımlılık bakım riskini belirler.",
+      "stars": 198,
+      "verdict_use": "Google/Meta reklamlarınızı izleyip değişiklik öneren, onaysız reklam değiştirmeyen ve şirket beyninizden metin yazan açık kaynak ajanı kendi Docker'ınızda ya da bulutta koşturmak; Zernio ve model anahtarlarınızı ödemeyi kabul ediyorsan.",
+      "verdict_skip": "v0.1.x ve tek kuruluş bakımını kritik reklam hesabına bağlayacaksan; Zernio bağımlılığını ve anahtar yönetimini istemiyorsan; ajan kabuğunun Docker'sız halini okumadan açacaksan; ya da Madison markasıyla kendi ürününü satacaksan.",
+      "theme": "ajan",
+      "file": "repos/madison.md"
     },
     {
       "slug": "magnitude",
@@ -3668,6 +4042,50 @@
       "verdict_skip": "Uzun vadeli kararlı API, çoklu geliştirici desteği, PR kabul eden açık proje, WebGL'de sorunsuz çalışma veya gerçek zamanlı 60 fps şartsa.",
       "theme": "tasarim",
       "file": "repos/mutracer.md"
+    },
+    {
+      "slug": "naimer-keyboard",
+      "name": "naimer-keyboard",
+      "title": "naimer-keyboard — On tuşla yazdıran, hangi kelimenin kastedildiğini Mac'teki yerel dil modelinin çözdüğü klavye",
+      "url": "https://github.com/jackn11/naimer-keyboard",
+      "language": "Swift",
+      "license": "NOASSERTION",
+      "summary": "Naimer Keyboard, parmaklarınızı ana satırdan (home row — klavyenin orta sırası) kaldırmadan, her tuşun sütununun tamamını temsil ettiği on tuşla yazdırır: a ile q/a/z, s ile w/s/x gibi; hangi kelimeyi demek istediğinizi Mac'te çalışan bir dil modeli (language model — metinden sonraki kelimeyi tahmin eden yapay zekâ) satır bağlamından çözer. Model, Meta Llama 3.2 1B'nin 8 bit'e çevrilmiş hâlidir…",
+      "use_cases": [
+        "Elleri kaldırmadan hızlı İngilizce yazma: ghd ajkdk gflsh yazınca \"the quick brown fox\" çıkması",
+        "Aynı satırda düzeltme: önceki kelimeler yazdıkça değişebilir (50 kelime geriye kadar), duraklayınca satırın tamamı modelin okumasıyla görünür",
+        "Yanlış kelimeyi değiştirme: iki Shift'e birlikte basıp bırakmak son kelimenin/son satırın bir sonraki okumasını getirir",
+        "Tek elle yazma: birkaç tuştan sonra karşı yarının tuşları da aynı tuşa eşlenir (j↔f, u↔r gibi), diğer yarıya basınca geri döner",
+        "Kişi adlarını doğru yazma: izin verirseniz kişiler listenizdeki adları okuyup yazarken doğru yazabilir"
+      ],
+      "health": "Veri tarihi 2026-12-27: Yıldız: 109 · Fork: 8 · Açık issue: 2 · Son commit: [2026-12-23](https://github.com/jackn11/naimer-keyboard/commit/0a03dd61dddfb0fc904eed86ddadae7557d63f34) · Son sürüm: [v1.0.28](https://github.com/jackn11/naimer-keyboard/releases/tag/v1.0.28) (2026-12-23) · Son push: 2026-12-23 · Arşiv: hayır · [GitHub](https://github.com/jackn11/naimer-keyboard) · Değerlendirme (2026-12-27): bakımda — 17 Aralık'ta açıldı, 23 Aralık'ta v1.0.28 çıktı ve son commit o gün; dört gündür sessizlik tek geliştiricili projede olağan ama yedek yok.",
+      "stars": 109,
+      "verdict_use": "Apple silicon Mac'te İngilizce yazıyor, parmaklarını ana satırda tutup on tuşla yazmanın ve hiçbir şeyin Mac'ten çıkmamasının karşılığını öğrenme süresiyle ödemeye razıysan.",
+      "verdict_skip": "Ticari amaçla kullanacaksan (PolyForm Noncommercial + Llama koşulları); Türkçe ya da ABD dışı düzende yazıyorsan; imzalı kurulum bekliyorsan; ya da tek geliştiricili v1.0.x'i iş makinenin tek klavyesi yapacaksan.",
+      "theme": "sistem",
+      "file": "repos/naimer-keyboard.md"
+    },
+    {
+      "slug": "native-kit",
+      "name": "native-kit",
+      "title": "native-kit — macOS'ta sayfaları açıp tıklayan, görünümü denetleyen ve HTML animasyonunu MP4'e çeviren deterministik Rust render motoru (şimdi Dormer adıyla)",
+      "url": "https://github.com/danielwh2/dormer",
+      "language": "Rust",
+      "license": "MIT",
+      "summary": "Dormer (görev listesindeki eski adıyla native-kit; depo yeniden adlandırıldı ve eski bağlantı yeni ada yönleniyor), Mac uygulamaları, betikler ve yapay zekâ ajanlarının web sayfalarını açıp düğmeleri tıklaması, görünümü incelemesi ve ekran görüntüsü alması için Rust ile yazılmış deterministik (aynı girdiyle aynı çıktıyı veren) bir render motorudur. İki yolu vardır: canlı siteler ve giriş akışları…",
+      "use_cases": [
+        "Hazırlanmış sayfaları denetleme: dormer check her genişliği 320-1440 px arasında gezer, kontrolleri taze belgede dener ve hangisinin neden bozulduğunu raporlar",
+        "Sürüm karşılaştırma: dormer compare ./before ./after ile iki hazırlanmış sürüm arasındaki görünüm farklarını yakalama",
+        "Etkileşim hata ayıklama: dormer debug ile zaman çizgisini geri sarma, kopya üzerinde çatallayıp deneme (time-travel — geçmişe dönüp daldan deneme)",
+        "Yerel animasyonları videoya çevirme: dormer render index.html demo.mp4 --audio voice.wav",
+        "Ajan işleri: MCP (Model Context Protocol — ajanların araca bağlanma yolu) üzerinden preview_check çağırma ve JSON çıktı okuma"
+      ],
+      "health": "Veri tarihi 2026-12-27: Yıldız: 464 · Fork: 23 · Açık issue: 0 · Son commit: [2026-12-27](https://github.com/danielwh2/dormer/commit/80eaf578e307ba855b63df783806b451e48680c3) · Son sürüm: yok · Son push: 2026-12-27 · Arşiv: hayır · [GitHub](https://github.com/danielwh2/dormer) · Değerlendirme (2026-12-27): aktif — 23 Aralık'ta açıldı, son commit ve push bugün; ama erken alfa ve henüz hiç sürüm (release) yayımlanmamış olması olgunluk sınırını gösteriyor.",
+      "stars": 464,
+      "verdict_use": "Apple silicon Mac'te hazırlanmış siteni her genişlikte otomatik denetlemek, kırılmaları kanıtıyla geri oynatmak ve ajanlara MCP üzerinden aynı motoru kullandırmak istiyorsan; erken alfa riskini kabul ediyorsan.",
+      "verdict_skip": "Hazır sürüm (release) paketi ve sabit API bekliyorsan; Windows ya da tam Linux desteği şartsa; güvenilir olmayan canlı sayfaları Scene motorunda açacaksan; ya da derleme bağımlılıklarıyla uğraşmak istemiyorsan.",
+      "theme": "web",
+      "file": "repos/native-kit.md"
     },
     {
       "slug": "nectarlink",
@@ -3978,6 +4396,28 @@
       "file": "repos/OpenDots.md"
     },
     {
+      "slug": "OpenFactory",
+      "name": "OpenFactory",
+      "title": "OpenFactory — zaten ödediğiniz AI planlarında (Claude Code, Codex, Grok vb.) ajanlara fabrika disiplini kuran, tek terminalden yönetilen açık kaynak AI fabrikası standardı",
+      "url": "https://github.com/AgentlyLabs/OpenFactory",
+      "language": "JavaScript",
+      "license": "MIT",
+      "summary": "OpenFactory, Claude Code, Codex, Grok Build, Antigravity/Gemini CLI ve OpenCode gibi kod ajanlarını tek terminal ekranında birleştirir: bir ajan yazar, testler ve ikinci bir ajan gözden geçirir, kararı siz verirsiniz. Ayrıcalıklı adımlar (para, erişim, silme, üretime çıkış ve merge) sizsiz geçmez; \"fabrika\" tanımları — roller, iş akışları, kontroller, sınırlar, standart ve ölçümler — repoda sizin…",
+      "use_cases": [
+        "Çok ajanlı yazılım işi: bir model yapsın, başka bir model incelesin, bulgular düzeltmeye geri dönsün (run \"<görev>\" --workflow feature)",
+        "Planları tek ekrandan izleme: birden çok Claude/Codex hesabının 5 saatlik ve haftalık kullanımını, sıfırlanma zamanını ve yaklaşan limit uyarısını görme",
+        "Sessiz ajanı yakalama (w): kim ne yapıyor, kim soru soruyor, kim 6 dakikadır ses çıkarmıyor; tek tuşla başka hesaba devretme",
+        "Projeye fabrika kurma: setup komutu factory/ altında roller/iş akışları ve varsa CI işi ekler, ajanınızı projeye uydurtma",
+        "Dokuz satırlık \"her zaman doğru olmalı\" standardına göre denetim: openfactory ., check (CI'da), fix ile bozulan kurulumu onarma"
+      ],
+      "health": "Veri tarihi 2026-12-27: Yıldız: 288 · Fork: 25 · Açık issue: 1 · Son commit: [2026-12-27](https://github.com/AgentlyLabs/OpenFactory/commit/8e84d6cdd46e840e35397b4b15d7b79c035b2f37) · Son sürüm: yok · Son push: 2026-12-27 · Arşiv: hayır · [GitHub](https://github.com/AgentlyLabs/OpenFactory) · Değerlendirme (2026-12-27): aktif ama çok genç — 24 Aralık'ta açıldı ve bugün (27 Aralık) hâlâ commit alıyor; GitHub sürümü yerine npm sürümü kullanılıyor, tek katkıcı riski sürüyor.",
+      "stars": 288,
+      "verdict_use": "Zaten ödediğiniz Claude/Codex/Grok planlarını tek terminalde toplayıp \"biri yapsın, diğeri incelesin, riskli kararı ben vereyim\" disiplinini düz dosya kurallarıyla projenize kurmak istiyorsanız.",
+      "verdict_skip": "Üç günlük, henüz release etiketi olmayan bir aracı kritik üretim hattına tek başına bağlayacaksanız; CI/merge akışının kanıtlı olduğunu varsayıyorsanız ya da terminalsiz ekip kullanımına mecbursanız.",
+      "theme": "ajan",
+      "file": "repos/OpenFactory.md"
+    },
+    {
       "slug": "openfilm",
       "name": "openfilm",
       "title": "openfilm — kodlama ajanını video ajanına çeviren, filmi HTML sayfaları ve düzenlenebilir film.html olarak yazan açık kaynak araç",
@@ -4198,6 +4638,28 @@
       "file": "repos/OXR.md"
     },
     {
+      "slug": "paywall-expert",
+      "name": "paywall-expert",
+      "title": "paywall-expert — abonelik uygulamalarında paywall (ödemeli ekran) ve fiyat kararını \"yayınla / bekle / geri al\" diye verip parasal gerekçesini gösteren Claude Code becerisi",
+      "url": "https://github.com/adaptyteam/paywall-expert",
+      "language": "Python",
+      "license": "MIT",
+      "summary": "Paywall Expert, Claude Code (ve Codex/Cursor gibi ajanlar) içinde çalışan bir beceridir (skill): abonelik uygulamanızın paywall ekranı ile fiyat testlerini, dönüşüme değil kullanıcı başına net gelire bakarak değerlendirir ve \"yayınla, bekle ya da geri al\" kararı verir. Kararların arkasındaki matematik modele bırakılmaz; paketli Python hesaplayıcı (pw.py) başabaş noktası, gereken örneklem…",
+      "use_cases": [
+        "Fiyat testi kararı: /paywall-expert test — eski/yeni fiyat, kullanıcı ve alıcı sayısını verirsiniz, net gelir hesabıyla yayınla/bekle/geri al + gereken kullanıcı sayısını alırsınız",
+        "Fiyat artışı toleransı: /paywall-expert price — fiyat yükselince kaç alıcıyı kaybederseniz yine kârlı kalırsınız",
+        "Paywall denetimi: /paywall-expert audit — ekran görüntüsüne puan, sorun listesi ve yerine geçecek metin önerileri",
+        "Yeni paywall kurma: /paywall-expert build — teklif, metin ve düzen önerisi üretir",
+        "Pazar kıyası ve zayıf halka: /paywall-expert compare mevcut dönüşümünüzü/fiyatınızı piyasayla, /paywall-expert next hunideki en zayıf adımı gösterir"
+      ],
+      "health": "Veri tarihi 2026-12-27: Yıldız: 1234 · Fork: 77 · Açık issue: 3 · Son commit: [2026-12-24](https://github.com/adaptyteam/paywall-expert/commit/403a53cadb6864f423a3c2ad2cb1c5abd11c5bf7) · Son sürüm: yok · Son push: 2026-12-24 · Arşiv: hayır · [GitHub](https://github.com/adaptyteam/paywall-expert) · Değerlendirme (2026-12-27): aktif — 24 Aralık'ta açıldı ve aynı gün yoğun commit aldı; sürüm yok, tek katkıcı ve 3 açık issue ile henüz olgunluk kanıtı yok.",
+      "stars": 1234,
+      "verdict_use": "Abonelik uygulamanın fiyat/paywall testine dönüşüme değil net gelire bakarak, hesaplayıcıyla ve HOLD disipliniyle karar vermek istiyorsan; App Store odaklı çalışıyorsan.",
+      "verdict_skip": "Google Play ağırlıklı çalışıyorsan (kıyas verisi App Store); sürüm almış olgun bir araç, çok katkıcılı bakım ya da güncel App Review kuralı garantisi bekliyorsan; girdi sayılarından emin değilsen ve hesabı modele sezgisel düzeltmesini bırakacaksan.",
+      "theme": "tasarim",
+      "file": "repos/paywall-expert.md"
+    },
+    {
       "slug": "pdfcraft",
       "name": "PdfCraft",
       "title": "PdfCraft — saf Rust ile sıfırdan yazılmış açık kaynak PDF okuyucu ve düzenleyici",
@@ -4240,6 +4702,28 @@
       "verdict_skip": "Kararlı sürüm, düşük hata yükü ve uzun vadeli API/veri şeması garantisi şartsa; çok kullanıcılı, dışarıya açık bir medya sunucusu gerekiyorsa; 18+ içerik odaklı olmayan genel bir film/dizi kütüphanesi istiyorsan (Stash veya Jellyfin daha uygun).",
       "theme": "medya",
       "file": "repos/peach.md"
+    },
+    {
+      "slug": "pectin",
+      "name": "pectin",
+      "title": "pectin — macOS'u Raspberry Pi 5, Compute Module 5 ve Pi 500+'ta sanallaştırmasız, Metal hızlandırmalı çalıştıran deneysel proje",
+      "url": "https://github.com/Cosmo/pectin",
+      "language": "C",
+      "license": "MIT",
+      "summary": "Pectin, macOS'u bir sanal makine (VM — sanallaştırma) olmadan doğrudan Raspberry Pi 5, Compute Module 5 (CM5) ve Raspberry Pi 500+ üzerinde çalıştırır; macOS kendi sürücüsünden önyüklenir, geri dönmek sürücüyü çekip çıkarmak kadar kolaydır. Sonuçlar macOS 27.2.1 (26B131) üzerinde belgelenir: donanım hızlandırmalı Metal grafikler (120 fps'ye kadar), çift ekran, Wi-Fi/Bluetooth, USB, GPIO ve NVMe…",
+      "use_cases": [
+        "Ucuz, cep boyutunda Mac masaüstü: günlük yazı, tarayıcı ve hafif işler için Pi 5 (8 GB) ya da Pi 500+ (16 GB) üzerinde gerçek macOS deneyimi",
+        "Çift ekranlı kurulum: 4K 60 Hz + 1440p 144 Hz ya da ultrawide 120 Hz, System Settings'ten çözünürlük/ölçekleme ve sıcak takma (hot-plug) ile",
+        "Geliştirme ve test tezgâhı: ARM macOS uygulamalarını derleme/koşturma, Swift/Xcode zincirini Apple donanımı olmadan deneme",
+        "Donanım sevenler için kelebekler: 40 pimli GPIO, UART/I²C/SPI, HEVC donanım çözme, Pi kamera modülü ve fan eğrisi/Stats izlemesi üzerinde oynama",
+        "Geri dönüşlü deneme: her sistem kendi sürücüsünde çalışır; Pectin'den vazgeçmek sürücüyü çıkarıp normal Pi kurulumuna dönmektir, ana diske dokunulmaz"
+      ],
+      "health": "Veri tarihi 2026-12-27: Yıldız: 2378 · Fork: 150 · Açık issue: 14 · Son commit: [2026-12-27](https://github.com/Cosmo/pectin/commit/03ea77ba20b14832c48d4f58e1d1756a1b1821a8) · Son sürüm: yok · Son push: 2026-12-27 · Arşiv: hayır · [GitHub](https://github.com/Cosmo/pectin) · Değerlendirme (2026-12-27): aktif ama deneysel — 11 günde 2.378 yıldız ve 8 katkıcıyla yoğun tempo; fakat sürüm yok, çekirdek ekip küçük ve sonuçlar tek bir macOS sürümüne bağlı.",
+      "stars": 2378,
+      "verdict_use": "Pi 5/CM5/500+ üzerinde gerçek macOS'u, ayrı bir yedek sürücüyle ve geri dönüş kolaylığıyla denemek istiyorsan; çift ekran, Metal ve GPIO gibi donanım oyuncaklarıyla oynamayı seviyorsan; ya da iki kardeş projeden sade olanını seçiyorsan.",
+      "verdict_skip": "Günlük iş makinen, tek macOS sürümüne bağlı deneysel bir kurulumu taşıyacaksa; Apple Pay/FairPlay/Neural Engine'e ihtiyacın varsa; yanlış sürücüye yazma riskini göze alamıyorsan; ya da imzalı, sürümlü, tek komutluk kurulum bekliyorsan.",
+      "theme": "sistem",
+      "file": "repos/pectin.md"
     },
     {
       "slug": "pele",
@@ -4286,6 +4770,28 @@
       "file": "repos/phonebox.md"
     },
     {
+      "slug": "phonebox-dekko",
+      "name": "phonebox-dekko",
+      "title": "phonebox-dekko — eski telefonunuzu Mac, Windows veya Linux bilgisayarınız için dokunmatik panele çeviren Dekko eklentisi",
+      "url": "https://github.com/Aryan-Techie/phonebox-dekko",
+      "language": "Python",
+      "license": "MIT",
+      "summary": "Dekko, çekmedeki eski iPhone, iPad ya da Android telefonu, bilgisayarınızın yanında duran dokunmatik bir panele çevirir; PhoneBox bağlantı uygulamasının eklentisi (add-on) olarak çalışır. Ekranda uygulama kısayolları, bekleyen yapay zekâ ajan oturumları, şarkı sözleri, görevler, ses kaydırıcısı, mikrofon/kamera ışığı, bekleme saati ve kendi komutlarınızı çalıştıran düğmeler gösterir. Hesap ve…",
+      "use_cases": [
+        "Masa paneli: uygulamaları tek dokunuşla açma, basılı tutup kapatma, bilgisayarı kilitleyince saate dönüşme",
+        "Ajan izleme: yapay zekâ oturumları listesinde cevabı bekleyeni öne çıkarma, dokununca penceresini getirme, limit halkalarını görme",
+        "Medya kontrolü: şarkı sözlerini izleme ve satıra dokunup şarkıda atlama, ses çıkışını parmağınızla ayarlama",
+        "Günlük işler: Todoist görevleri, sonraki toplantılar, Rahatsız Etme (DND) açma/kapama",
+        "Kişisel komut düğmeleri: \"Yayımla\" gibi kendi komutunuzu düğmeye bağlama; çalışırken nokta, bitince yeşil tik"
+      ],
+      "health": "Veri tarihi 2026-12-27: Yıldız: 206 · Fork: 9 · Açık issue: 2 · Son commit: [2026-12-27](https://github.com/Aryan-Techie/phonebox-dekko/commit/78f4e921490787b37c911c4a54f8ac78499731f4) · Son sürüm: [v1.17.0](https://github.com/Aryan-Techie/phonebox-dekko/releases/tag/v1.17.0) (2026-12-27) · Son push: 2026-12-27 · Arşiv: hayır · [GitHub](https://github.com/Aryan-Techie/phonebox-dekko) · Değerlendirme (2026-12-27): aktif ama çok genç — 23 Aralık'ta açıldı, bugün v1.17.0 yayımlandı ve commit geldi; tek katkıcı ve PhoneBox sürüm kilidi tempo riskidir.",
+      "stars": 206,
+      "verdict_use": "Çekmedeki eski telefon/tableti Mac, Windows ya da Linux'un yanında ücretsiz, hesapsız bir dokunmatik panele çevirmek; ajan oturumu, görev, medya ve kendi komut düğmelerini tek ekranda görmek ve PhoneBox 0.13'ü kurmak istiyorsan.",
+      "verdict_skip": "Windows'ta gerçek masa testini bekliyorsan; iPad'i hemen şart koşuyorsan; PhoneBox sürüm kilidine katlanamıyorsan; ya da fiziksel, garantili bir Stream Deck deneyimi ve olgun uzun ömür arıyorsan.",
+      "theme": "sistem",
+      "file": "repos/phonebox-dekko.md"
+    },
+    {
       "slug": "photocraft",
       "name": "photocraft",
       "title": "photocraft — Photoshop'un düzenini ve PSD dosyalarını koruyan, sıfırdan saf Rust ile yazılmış açık kaynak fotoğraf düzenleyici",
@@ -4306,6 +4812,28 @@
       "verdict_skip": "Müşteri teslimleri, karmaşık PSD değişimi, Camera Raw/eklenti/üretken yapay zekâ gerektiren profesyonel akışlar veya \"kur ve unut\" olgunluğu arıyorsan — proje kendi ifadesiyle henüz erken alfada (≈%45 hazır).",
       "theme": "tasarim",
       "file": "repos/photocraft.md"
+    },
+    {
+      "slug": "piratecontextprotocol",
+      "name": "piratecontextprotocol",
+      "title": "piratecontextprotocol — Sıradan HTTPS linkiyle herhangi bir web yetenekli LLM'i (büyük dil modeli) sizin kontrol ettiğiniz veriye bağlayan açık protokol",
+      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+      "language": "Python",
+      "license": "MIT",
+      "summary": "Pirate Context Protocol (PCP), yapay zekâ ajanının (agent) bir tarayıcı ya da web aracıyla açabildiği sıradan HTTPS linkleri üzerinden uygulamalarınızı kullanmasını sağlayan açık bir protokoldür (protocol — iletişim kuralları). Eklenti (plugin), SDK (geliştirme kiti) ya da satıcı onayı gerekmez: ilk sayfa sitenizin o link için izin verdiği veriyi ve eylemleri gösterir, ajan NEXT ve HELP ile…",
+      "use_cases": [
+        "Web sohbetine veri/eylem açma: ChatGPT, Claude gibi web aracı olan bir LLM'e, sizin hesabınızda çalışan link üzerinden okuma ve sınırlı yazma verme",
+        "Kendi verinizi ajana bağlama: Anything bağdaştırıcısıyla salt-okunur JSON uç noktasından alan seçme; her okumada kaynak yeniden çekilir",
+        "MCP (Model Context Protocol — ajanların araçlara bağlanma standardı) sunucusundan anlık görüntü paylaşma: alan/sütun seçip linke özgü kopya verme",
+        "Cihazdan dosya paylaşma: sekme açıkken salt-okunur, on dakikada dolan link ile seçili metni/dosyayı ajana açma",
+        "Çok düğümlü ve hizmet işleri: Liberation Protocol (LP) modülleriyle keşif, salt-okunur federasyon ve yerel hizmet görevleri"
+      ],
+      "health": "Veri tarihi 2026-12-27: Yıldız: 1149 · Fork: 74 · Açık issue: 4 · Son commit: [2026-12-24](https://github.com/thom-heinrich/piratecontextprotocol/commit/602caa215fc3339ce30fd98349bfcbad197b378f) · Son sürüm: [v0.5.10](https://github.com/thom-heinrich/piratecontextprotocol/releases/tag/v0.5.10) (2026-12-24) · Son push: 2026-12-24 · Arşiv: hayır · [GitHub](https://github.com/thom-heinrich/piratecontextprotocol) · Değerlendirme (2026-12-27): aktif — 20 Aralık'ta açıldı, 24 Aralık'ta v0.5.10 yayımlandı ve 1.149 yıldıza ulaştı; ancak protokol 0.5 aşamasında ve bazı LP modülleri tamamlanmadı.",
+      "stars": 1149,
+      "verdict_use": "Herhangi bir web-yetenekli LLM'e, eklenti kurmadan, tek bir iptal edilebilir link üzerinden kendi verinize okuma ve sınırlı yazma açmak istiyorsan; linki yetki sayacak olgunlukta, dar izinli ve kısa ömürlü kullanacaksan.",
+      "verdict_skip": "Link paylaşmanın yetki paylaşmak olduğu işlerde (ödeme, kalıcı silme) GET-yazma ve ön-getirme riskini kabul edemiyorsan; olgun, tamamlanmış bir protokol (çift yönlü MCP canlı köprüsü, tamamlanmış LP modülleri) bekliyorsan; ya da ajanın link açma yeteneği yoksa.",
+      "theme": "ajan",
+      "file": "repos/piratecontextprotocol.md"
     },
     {
       "slug": "pixelfx",
@@ -4394,6 +4922,50 @@
       "verdict_skip": "Uzun ömürlü, büyüyeceği bilinen bir mimari kuruyorsan (merdiven soyutlamayı da keser); DSH'de resmî destek bekliyorsan; review'u tek başına ajan personasına devretmeyi düşünüyorsan.",
       "theme": "ajan",
       "file": "repos/ponytail.md"
+    },
+    {
+      "slug": "project-genesis",
+      "name": "project-genesis",
+      "title": "project-genesis — GPT-ADA yaratıcısı etrafında kurulu, üç evrende DNA'lı organizmaların evrimini 3B gözlemevinde izleten yapay yaşam araştırma platformu",
+      "url": "https://github.com/startvoyager/project-genesis",
+      "language": "JavaScript",
+      "license": "yok",
+      "summary": "Project Genesis, tek bir yaratıcı zekâ (GPT-ADA) fikri üzerine kurulu yapay yaşam (artificial life) platformudur: yaratıcı katman evrenin fizik yasalarını ve başlangıç koşullarını önerir, ADA Universe Engine bu yasaları tekrar üretilebilir simülasyonlara çevirir. Eden, Abyss ve Exogenesis olmak üzere üç evrende, kalıtsal DNA taşıyan organizmalar enerji tüketir, avlanır, sürüleşir, ürer, mutasyona…",
+      "use_cases": [
+        "Yapay yaşam/evrim sorularını denemek: avcılık nerede ortaya çıkar, avlanan hayvan sürüleşir mi kaçar mı, yasa mı tesadüf mü tarihi daha çok değiştirir",
+        "3B evrenleri tarayıcıda gezmek: Observatory'de zaman hızlandırma/geri sarma, hayvan seçip genomunu okuma, canlı evrim izleme sayfası",
+        "Sinematik ve baskıya hazır çıktılar: evren filmleri, organizma GLB/STL modelleri, Blender sahne dosyaları (.blend)",
+        "Yaratıcı döngüsüyle evren tasarlatmak: 23 yasa ve yaşam endeksi geri bildirimiyle tur tur evren önerisi, tek cümlelik yanlışlanabilir tahmin takibi",
+        "Sinirsel beyinlerin evrimini izlemek: 80 ağırlıklı sinir ağları (Minds) ve sinyal deneyi (Voices) ile korku/sinyal davranışının kökeni"
+      ],
+      "health": "Veri tarihi 2026-12-27: Yıldız: 289 · Fork: 26 · Açık issue: 0 · Son commit: [2026-12-27](https://github.com/startvoyager/project-genesis/commit/3340e3dd509ee512b812aabed7f90a8f01149f7c) · Son sürüm: yok · Son push: 2026-12-27 · Arşiv: hayır · [GitHub](https://github.com/startvoyager/project-genesis) · Değerlendirme (2026-12-27): aktif ama çok genç ve tek kişilik — 24 Aralık'ta açıldı, bugün de commit var; lisanssızlık ve tek katkıcı, üç günlük temposuna rağmen kalıcılığı belirsiz kılıyor.",
+      "stars": 289,
+      "verdict_use": "Tarayıcıda canlı evrim izlemek, beş sorunun kanıtına ve dondurulmuş kural deneylerine bakmak ve yaratıcı-döngüsü fikrini incelemek istiyorsan.",
+      "verdict_skip": "Lisanssız repodan kod gömmek ya da yeniden dağıtmak istiyorsan; bağımsız hakemli bilimsel kanıt arıyorsan; ya da tek kişilik üç günlük bakım riskini kurumsal işinde taşıyacaksan.",
+      "theme": "veri",
+      "file": "repos/project-genesis.md"
+    },
+    {
+      "slug": "Psyflow",
+      "name": "Psyflow",
+      "title": "Psyflow — Mac'te cihaz üstünde (~130 ms) çalışan, sesiniz Mac'inizden ayrılmayan bulut kalitesinde sıfır güven (zero trust) dikte uygulaması",
+      "url": "https://github.com/sai-vmax/Psyflow",
+      "language": "Swift",
+      "license": "GPL-3.0",
+      "summary": "Psyflow, Mac'te tuşu basılı tutup konuşarak yazdıran açık kaynak dikte (dictation — konuşmayı metne çevirme) uygulamasıdır; konuşma tanıma ve temizleme Mac'in Neural Engine'inde (Apple'ın yapay zekâ çipi) çalışır, ses ve metin cihazdan çıkmaz. Hesap, sunucu ve API anahtarı yoktur; ücretsiz sürüm/ücretli sürüm ayrımı da yoktur. Uygulamanıza göre mod değiştirir (e-posta, sohbet, not, kod)…",
+      "use_cases": [
+        "Hassas dikte: sağlık, finans, hukuk ve savunma işlerinde hasta/müşteri/müvekkil bilgisini buluta göndermeden yazdırma",
+        "Günlük yazışma: e-posta, Slack ve mesajlarda uygulama moduyla otomatik temizleme ve sözlü düzeltme",
+        "Kişisel sözlük ve kısayollar: isim/jargon düzeltmeleri ve kısa sözü uzun şablona genişletme (snippet)",
+        "Çevrimdışı çalışma: tek seferlik model indirmeden sonra internet kapalıyken, uçakta ya da kapalı ağda dikte",
+        "Doğrudan geçiş: Superwhisper, Wispr Flow, VoiceInk veya Handy'den sözlük/düzeltme/kısayolları kurulumda içe aktarma"
+      ],
+      "health": "Veri tarihi 2026-12-27: Yıldız: 105 · Fork: 10 · Açık issue: 1 · Son commit: [2026-12-20](https://github.com/sai-vmax/Psyflow/commit/dd4e936bee08ccca3ba8bb69bbbf08e82ba16eed) · Son sürüm: [v1.0.8](https://github.com/sai-vmax/Psyflow/releases/tag/v1.0.8) (2026-12-20) · Son push: 2026-12-25 · Arşiv: hayır · [GitHub](https://github.com/sai-vmax/Psyflow) · Değerlendirme (2026-12-27): aktif ama çok genç — 18 Aralık'ta açıldı, v1.0.8 yayımlandı; 25 Aralık push'u var ancak son commit 20 Aralık, tempo 2 kişiye bağlı.",
+      "stars": 105,
+      "verdict_use": "Mac'te (M1+, macOS 14+) ücretsiz, cihaz üstü ve bulutsuz dikte istiyorsan; hassas metinleri asla buluta göndermeyeceksen ve kısa süreli Open Anyway adımını kabul ediyorsan.",
+      "verdict_skip": "Windows/Linux/Intel Mac/iPhone'da da dikte gerekiyorsa; 14 dilden fazlası şartsa; sertifikalı (HIPAA/SOC 2) bir satıcıya ihtiyaç duyuyorsan; ya da GPL-3.0'ın kapalı ürüne gömme sınırına takılıyorsan.",
+      "theme": "ses",
+      "file": "repos/Psyflow.md"
     },
     {
       "slug": "qm",
@@ -4614,6 +5186,28 @@
       "verdict_skip": "resmî API/SDK işi görüyorsa; sitenin şartları otomatik çıkarmayı yasaklıyorsa ya da kişisel veri toplayacaksanız; bot tespiti güçlü ve captcha/2FA'lı sitelerde yardımsız hat bekliyorsanız; Intel Mac/32-bit Windows'ta, başında kimse olmadan Chrome onayıyla ya da model bütçesi olmadan çalıştıracaksanız; üretilen kodu incelemeden üretime almayı düşünüyorsanız.",
       "theme": "web",
       "file": "repos/reverse-api-engineer.md"
+    },
+    {
+      "slug": "Reyk",
+      "name": "Reyk",
+      "title": "Reyk — küçük boyda okunaklı büyük x-yüksekliğine (küçük harfin boyu) sahip, dokuz kalınlıkta değişken yazıtipi ailesi",
+      "url": "https://github.com/nwah/Reyk",
+      "language": "HTML",
+      "license": "OFL-1.1",
+      "summary": "Reyk, Noah Burney'in büyük x-yüksekliği sayesinde küçük boyutlarda okunaklı, büyük boyda da karakterli bir yazıtipi (typeface — harf biçimi) ailesidir; İnceden Karaya (Thin–Black) dokuz kalınlıkta gelir. Bu repo, Google Fonts'a gönderilecek iskeletin (scaffold) kaynaklarıdır: tek düzenlenebilir Glyphs kaynağı (Reyk.glyphs), derlenmiş TTF/OTF/değişken/WOFF/WOFF2 dosyaları, denetim betikleri ve…",
+      "use_cases": [
+        "Küçük metin tipografisi: büyük x-yüksekliğiyle küçük puntoda okunaklı gövde metni",
+        "Değişken yazıtipi kullanımı: hafiflik (weight) ve eğim (slant) eksenleriyle tek dosyada akıcı kalınlık değişimi",
+        "Web tipografisi: WOFF2 sürümleriyle web sitesinde gömülü kullanım ve mini sitede canlı deneme (specimen — yazıtipi örneklemi)",
+        "Tasarım prototipi: marka/UI yazıtipi ararken karakterli ama nötr bir sans adayını deneme",
+        "Yazıtipi geliştirme öğrenimi: Glyphs kaynağından derleme, Fontspector denetimi ve sürüm paketleme akışını inceleme"
+      ],
+      "health": "Veri tarihi 2026-12-27: Yıldız: 107 · Fork: 1 · Açık issue: 0 · Son commit: [2026-12-20](https://github.com/nwah/Reyk/commit/a515c412cb86fc5ba0f924ed69aeec65b7b2f5bd) · Son sürüm: [v1.000](https://github.com/nwah/Reyk/releases/tag/v1.000) (2026-12-20) · Son push: 2026-12-20 · Arşiv: hayır · [GitHub](https://github.com/nwah/Reyk) · Değerlendirme (2026-12-27): durgun — 20 Aralık'ta açılıp aynı gün v1.000 yayımlandı; bir haftadır commit yok, 1 katkıcı ve 27 WARN ile iskelet aşamasında.",
+      "stars": 107,
+      "verdict_use": "Büyük x-yüksekliğinin küçük boyda okunabilirliğini sevdiysen; OFL-1.1 ile özgürce gömmek ve değişken kalınlık/eğimden yararlanmak istiyorsan v1.000'i indirip dene.",
+      "verdict_skip": "Google Fonts kabulü garantili, uzun destekli bir aileye hemen güveneceksen; 27 WARN'ın temizlenmesini ve kapsama/gözden geçirme turunun bitmesini beklemeyeceksen; ya da tek kişilik bir haftalık iskelete kritik projede bağlanacaksan.",
+      "theme": "tasarim",
+      "file": "repos/Reyk.md"
     },
     {
       "slug": "rscode",
@@ -4946,6 +5540,50 @@
       "file": "repos/jakubkrehel-skills.md"
     },
     {
+      "slug": "slop-sans-extension",
+      "name": "slop-sans-extension",
+      "title": "slop-sans-extension — Her web sayfasını yapay zekâ klişelerinin altını kırmızı çizen Slop Sans yazıtipiyle gösteren Chrome ve Firefox eklentisi",
+      "url": "https://github.com/NousResearch/slop-sans-extension",
+      "language": "JavaScript",
+      "license": "NOASSERTION",
+      "summary": "Slop Sans Everywhere, tarayıcıdaki her web sayfasını Slop Sans yazıtipiyle (font — karakter biçimi) gösterir; yapay zekâ metinlerinde sık görülen kalıp ifadelerin (\"In today's fast-paced world\", \"game changer\", \"I hope this helps\") altı kırmızı dalgalı çizgiyle işaretlenir. Normal sayfalarda, yazarken metin kutularında ve Google Docs/Sheets'te çalışır; araç çubuğundaki düğmeden her yerde ya da…",
+      "use_cases": [
+        "Yazı gözden geçirme: makale, gönderi ya da e-postayı tarayıcıda açıp klişe cümleleri gözle yakalama",
+        "Kendi taslaklarını denetleme: metin kutusunda yazarken kalıp ifadelerin altı siz yazarken belirmesi",
+        "Google Docs/Sheets'te çalışırken: belge tuval (canvas — ekrana çizilen alan) üzerinde yeniden çizilerek işaretleme görme",
+        "Site bazında kapatma: bir sayfa bozuk görünürse o site için kapatıp diğerlerinde açık bırakma",
+        "Wikipedia'daki \"Signs of AI writing\" sayfasında test etme: eklentinin doğru çalıştığını listenin kendisiyle doğrulama"
+      ],
+      "health": "Veri tarihi 2026-12-27: Yıldız: 116 · Fork: 11 · Açık issue: 1 · Son commit: [2026-12-24](https://github.com/NousResearch/slop-sans-extension/commit/c857763e1228c43c74fa38e18805bcdee7f2865c) · Son sürüm: [v1.0.2](https://github.com/NousResearch/slop-sans-extension/releases/tag/v1.0.2) (2026-12-24) · Son push: 2026-12-24 · Arşiv: hayır · [GitHub](https://github.com/NousResearch/slop-sans-extension) · Değerlendirme (2026-12-27): bakımda — 23 Aralık'ta açıldı ve 24 Aralık'ta v1.0.2 çıktı; son üç günde commit yok ama açık issue da yalnızca 1, proje sessiz ama terk edilmiş görünmüyor.",
+      "stars": 116,
+      "verdict_use": "Kendi yazılarının ve başkalarının metinlerinin klişe kalıplarını gözle yakalamak istiyorsan, tarayıcıda geliştirici kipinde elle yüklemeyi göze alıyorsan ve alt çizgiyi kanıt değil uyarı sayacaksan.",
+      "verdict_skip": "Mağazadan tek tıkla kurulum bekliyorsan; Firefox'u her kapatışta eklentiyi yeniden yüklemek işine gelmiyorsa; masaüstü uygulamada çalışmasını istiyorsan; ya da alt çizgiyi \"yapay zekâ yazdı\" hükmü olarak kullanacaksan.",
+      "theme": "web",
+      "file": "repos/slop-sans-extension.md"
+    },
+    {
+      "slug": "smooth",
+      "name": "smooth",
+      "title": "smooth — Windows 11'in görev çubuğu, Başlat menüsü ve Alt+Tab'ını tek cam çubukta toplayan Rust masaüstü kabuğu (shell — masaüstü kabuğu)",
+      "url": "https://github.com/fursonek/smooth",
+      "language": "Rust",
+      "license": "GPL-3.0",
+      "summary": "Smooth, Windows 11'de görev çubuğunun (taskbar), Başlat menüsünün, Alt+Tab pencere değiştiricinin ve hızlı ayarların yerini alan tek bir yerel Rust programıdır. Ortada yüzen cam adacıklardan oluşan bir çubuk ve ihtiyaca göre büyüyen bir hap (pill) sunar: müzik, zamanlayıcı, sonraki takvim olayı, bildirim ve ses gibi o an önemli olan şeyler hapta görünür, tıklayınca ev paneline dönüşür. Tarayıcı…",
+      "use_cases": [
+        "Görev çubuğu yerine cam çubuk: sürüklenebilir uygulama ve adacıklar (tarih/hava durumu, bellek, işlemci, disk, ağ, ekran süresi), üstte ya da altta, her ekranda ortada",
+        "Başlat ve arama: Win tuşuyla uygulama, Steam oyunu, ayar, dosya, hesap ve web araması; sağ tıklayla sabitleme, yönetici çalıştırma, dosya konumunu gösterme",
+        "Pano (clipboard — kopyalananlar): Win+V ile metin, bağlantı, renk ve görünebilir resimler; yazarak arama ve Enter ile doğrudan yazılan yere yapıştırma",
+        "Ekran görüntüsü hapı: alınan görüntü hapta bekler, sohbete/klasöre sürüklenir, üzerine çizilir; dokunulmazsa kaybolur ama listede kalır",
+        "AI plan limitleri ve ajan bildirimleri: hesapların kalan limit halkaları çubukta; T3 Code'daki ajanlar bitince/sorunca hap haber verir"
+      ],
+      "health": "Veri tarihi 2026-12-27: Yıldız: 8057 · Fork: 829 · Açık issue: 873 · Son commit: [2026-12-26](https://github.com/fursonek/smooth/commit/f8599a83c7216d11eca02cb884f4af203839281f) · Son sürüm: [v0.6.0](https://github.com/fursonek/smooth/releases/tag/v0.6.0) (2026-12-26) · Son push: 2026-12-26 · Arşiv: hayır · [GitHub](https://github.com/fursonek/smooth) · Değerlendirme (2026-12-27): aktif ama çok genç — 3 günde açıldı, v0.6.0 ve 73 katkıcıya ulaştı; tempo yüksek ama ürün hâlâ erken sürümde, 873 açık issue birikiyor.",
+      "stars": 8057,
+      "verdict_use": "Windows 11'de görev çubuğu, Başlat, pano ve hızlı ayarları tek hafif çubukta toplamak istiyorsan; önce --try ile denemeyi, tuşları teker teker Windows'a iade edebilmeyi ve AI limit halkalarını seviyorsan.",
+      "verdict_skip": "Kritik makinede v0.6.x'i günlük sürücü yapacaksan; Windows 11 x64 dışında (ARM64, dokunmatik, tam ekran oyun) çalışman şartsa; imzalı ürün bekliyorsan; ya da GPL-3.0 kodunu kapalı ürüne gömmeyi planlıyorsan.",
+      "theme": "sistem",
+      "file": "repos/smooth.md"
+    },
+    {
       "slug": "SoduWork",
       "name": "SoduWork",
       "title": "SoduWork — birden çok ajan harness'ını tek kendi kendine barındırılan (self-hosted) ekip çalışma alanında toplayan, \"talep → ajan → bağımsız AI incelemesi → insan onayı\" akışlı platform",
@@ -4988,6 +5626,26 @@
       "verdict_skip": "CAM, FEM, olgun teknik resim veya karmaşık serbest yüzey gibi üretim hattı çıktıları gerekiyorsa; kararlı API/dosya formatı ve düşük issue yükü şartsa; ekosistem/topluluk desteği olmadan takıldığında çaresiz kalmak istemiyorsan.",
       "theme": "tasarim",
       "file": "repos/solidcraft.md"
+    },
+    {
+      "slug": "speechless",
+      "name": "Speechless",
+      "title": "Speechless — Mac kamerasıyla dudak hareketlerini İngilizce metne çeviren çevrimdışı dikte uygulaması",
+      "url": "https://github.com/andytyler/speechless",
+      "language": "Swift",
+      "license": "MIT",
+      "summary": "Speechless mikrofonu kullanmadan Mac kamerasından dudak hareketlerini okur. Sağ Option tuşunu basılı tutup İngilizce bir cümle söyleyin. Önizleme ekranın üstünde belirir ve tuşu bırakınca metin imlecin bulunduğu yere yapıştırılır.",
+      "use_cases": [
+        "Ortak ofiste sesinizi yükseltmeden kısa bir yanıt hazırlamak.",
+        "Gürültülü bir ortamda mikrofon kullanmadan not almak.",
+        "Playground içinde farklı cümlelerin nasıl çözüldüğünü metin alanına yazmadan sınamak."
+      ],
+      "health": "Son commit: [2026-12-22](https://github.com/andytyler/speechless/commit/4daee8985574f964437d9e2fedc8a8fbed4e52a6) · Yıldız: 134 · Fork: 9 · Açık issue/PR: 6 · Son sürüm: [v0.13.2-research-preview](https://github.com/andytyler/speechless/releases/tag/v0.13.2-research-preview) (2026-12-22) · Değerlendirme (2026-12-27): aktif, araştırma önizlemesi. Kendi ışık koşullarınızda doğruluğu ölçün.",
+      "stars": 134,
+      "verdict_use": "Apple Silicon Mac'te sessizce kısa İngilizce taslaklar yazmak ve sonuçları kontrol etmek istiyorsan.",
+      "verdict_skip": "Türkçe dikte, Intel Mac desteği veya kontrol gerektirmeyen bir transkript gerekiyorsa ya da kamera izni veremiyorsan.",
+      "theme": "ses",
+      "file": "repos/speechless.md"
     },
     {
       "slug": "sphinx",
@@ -5100,6 +5758,28 @@
       "file": "repos/tailremote.md"
     },
     {
+      "slug": "talktofit-3d-exercises",
+      "name": "talktofit-3d-exercises",
+      "title": "talktofit-3d-exercises — Erkek ve kadın bedeninde video olmadan canlı çizilen 680 egzersiz ve web/iPhone/Android oynatıcıları",
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises",
+      "language": "Python",
+      "license": "MIT (oynatıcılar, egzersizler ve beden modelleri; gym3d ekipmanlarının lisans metni birlikte taşınmalı, TalktoFit adı/logosu lisans dışı)",
+      "summary": "TalktoFit 3D Exercises, erkek ve kadın beden modelleri üzerinde 680 egzersizi videolar yerine küçük hareket dosyalarıyla (~160 KB) canlı çizen bir kütüphane ve üç oynatıcıdır (web'de three.js, iPhone'da RealityKit, Android'de OpenGL ES). Bedeni döndürebilir, yavaşlatabilir, tek kası vurgulabilir ve doğru form ile sık yapılan hatalar arasında geçiş yapabilirsiniz. Hareketler koddan yazılır (motion…",
+      "use_cases": [
+        "Antrenman uygulamasında egzersiz gösterme: web'de ExercisePlayer, iOS'ta Swift paketi, Android'de AAR (Android arşiv dosyası, hazır kütüphane) ile aynı katalog",
+        "Form öğretme: compare({id:'flare', region:'elbows'}) ile hatayı doğru formla aynı açıdan karşılaştırma",
+        "Kas vurgulama: select(1) ile yalnızca çalışan kası boyama, load(exercise, 'female', [paylar]) ile cinsiyet ve kas paylarıyla yükleme",
+        "Kendi uygulamanda kısmi kargo: klip başına kendi dosyası, rig'i (iskelet eklemleri), derisi ve ekipmanı; tamamını göndermek zorunda değilsin",
+        "Web sitesine gömme: web/src/player klasörünü kopyalayıp three kurarak ve data klasörünü sunucuya koyarak"
+      ],
+      "health": "Veri tarihi 2026-12-27: Yıldız: 1175 · Fork: 184 · Açık issue: 3 · Son commit: [2026-12-27](https://github.com/cihataykas/talktofit-3d-exercises/commit/bb23e63eb1ffb52d192842584e12abadb783ffe4) · Son sürüm: [v2.0.2](https://github.com/cihataykas/talktofit-3d-exercises/releases/tag/v2.0.2) (2026-12-27) · Son push: 2026-12-27 · Arşiv: hayır · [GitHub](https://github.com/cihataykas/talktofit-3d-exercises) · Değerlendirme (2026-12-27): aktif — 23 Aralık'ta açıldı, bugün v2.0.2 yayımlandı ve 1.175 yıldız/184 fork'a ulaştı; ancak tarih sıfırlanması ve emülatör-ölçümü olgunluk sınırını gösterir.",
+      "stars": 1175,
+      "verdict_use": "Antrenman uygulamanızda video çekmek yerine 680 hazır egzersizi üç platformda canlı, döndürülebilir ve hatayla karşılaştırmalı göstermek istiyorsanız; v2.0.x'in gençliğini ve 300 MB veri boyutunu kabul ediyorsanız.",
+      "verdict_skip": "iOS 18 öncesi ya da Android 12/OpenGL ES 3 altı cihazları desteklemek zorundaysanız; ölçülebilir kas verisi ya da tıbbi doğruluk bekliyorsanız; TalktoFit markasını kendi ürününüzde kullanacaksanız; ya da emülatör dışı perfomans kanıtı olmadan kritik ürüne gömecekseniz.",
+      "theme": "tasarim",
+      "file": "repos/talktofit-3d-exercises.md"
+    },
+    {
       "slug": "taskfold",
       "name": "taskfold",
       "title": "taskfold — DSH oturumlarında biten görevleri özetleyip bağlam penceresini katlayan eklenti",
@@ -5164,6 +5844,28 @@
       "verdict_skip": "Görüntüleri etiketleyip arşivlemek, OCR/çizim/uzun yakalama gibi ileri düzenleme yapmak istiyorsan; macOS 14 öncesi bir sürümdeysen; kurumsal ortamda uzun süredir bakımda olan olgun bir yazılım zorunluysa veya markanı değiştirmeden fork yayınlamayı düşünüyorsan.",
       "theme": "sistem",
       "file": "repos/tendedero.md"
+    },
+    {
+      "slug": "textglide",
+      "name": "textglide",
+      "title": "textglide — PDF.js'in metin seçimini devralıp tek temiz kontur çizen ve metni paragraflar halinde kopyalatan, 31 KB bağımlılıksız eklenti",
+      "url": "https://github.com/exezbcz/textglide",
+      "language": "TypeScript",
+      "license": "MIT",
+      "summary": "textglide, ücretsiz ve açık kaynak bir eklentidir (add-on): PDF.js'in görünmez metin katmanı seçimini devralır ve her karakterin konumundan çalışarak tek temiz bir seçim konturu (outline) çizer; kopyalanan metin satır sonları ve tirelerle değil, paragraflar halinde çıkar. PDF.js seçimini denklemlerde yamalı kutulara, boşluklarda duran sürüklemeye ve tarayıcıdan dışa aktarılmış PDF'lerde sayfanın…",
+      "use_cases": [
+        "PDF.js görüntüleyicide temiz seçim: attachTextglide(pdfViewer) tek çağrıyla; zoom, sayfa geri dönüşümü, tümünü seç ve belge değişimi otomatik yönetilir",
+        "Özel görüntüleyici bileşenleri: createPdfSelection ile sayfaları registerPage etme (react-pdf gibi üst katmanlar dahil), getSelection ile temiz metin ve karakter aralıklarını alma",
+        "Çok sütunlu ve çok sayfalı seçim: sürükleme sütunda kalır, filigran/kenar damgaları dışarıda bırakılır; sayfalar arası seçim otomatik kaydırma ile sürer",
+        "Matematik ağırlıklı belgeler: kesirler, matrisler, kökler ve büyük parantezler tek şekil altında; formüller karakter olarak kopyalanır (LaTeX değil)",
+        "Klavye ve dokunma: çift tıklama sözcük, üç tıklama satır, dört tıklama paragraf; Shift+tık, Shift+ok, Cmd/Ctrl+A; dokunmada uzun basma sistemi tutamaçlarıyla"
+      ],
+      "health": "Veri tarihi 2026-12-27: Yıldız: 177 · Fork: 7 · Açık issue: 4 · Son commit: [2026-12-23](https://github.com/exezbcz/textglide/commit/ed2d954e94006eaddadad94aa367e785382a24b8) · Son sürüm: [v0.1.1](https://github.com/exezbcz/textglide/releases/tag/v0.1.1) (2026-12-23) · Son push: 2026-12-23 · Arşiv: hayır · [GitHub](https://github.com/exezbcz/textglide) · Değerlendirme (2026-12-27): aktif — 22 Aralık'ta açıldı, 23 Aralık'ta v0.1.1; tek katkıcı ve dört gündür yeni commit yok, olgunluk henüz kanıtlanmadı.",
+      "stars": 177,
+      "verdict_use": "PDF.js tabanlı görüntüleyicinizde metin seçimi denklem/sütun/boşluk yüzünden kırılıyorsa ve temiz paragraf kopyası 31 KB'lık bağımlılıksız eklentiyle geliyorsa; PDF.js 6.2.108+ kullanıyorsan.",
+      "verdict_skip": "Firefox'u ya da gerçek mobil dokunma tutamaçlarını üretimde şart koşuyorsan; taranmış (OCR'siz) PDF'lerde seçim bekliyorsan; 0.1.x tek katkıcılı paketi kritik üründe tek başına bırakacaksan.",
+      "theme": "ofis",
+      "file": "repos/textglide.md"
     },
     {
       "slug": "thinkrail",
@@ -5628,6 +6330,28 @@
       "file": "repos/VideoTurko.md"
     },
     {
+      "slug": "viral-hook-launch",
+      "name": "viral-hook-launch",
+      "title": "viral-hook-launch — Tek web sitesi linkinden 7 saniyelik lansman videosu üreten ajan becerisi (agent skill — ajana eklenen hazır iş tarifi)",
+      "url": "https://github.com/atharvamhaske/viral-hook-launch",
+      "language": "TypeScript",
+      "license": "MIT (kod için; examples içindeki Meadows/gofunc ad, logo ve desenler kapsam dışı)",
+      "summary": "viral-hook-launch, bir web sitesi linkini alıp yaklaşık 7 saniyelik, 1920×1080 ve 60 fps bir lansman videosuna (launch video — ürün tanıtım filmi) çeviren bir ajan becerisidir (skill). Logo hep merkezde kalır; etrafında çok hızlı başlayıp yavaşlayan 30 sahne kesilir ve ürün adı sonda iner. Beceri sitenin adını, logosunu, marka rengini, yazı tiplerini, başlığını ve ekran görüntülerini okur…",
+      "use_cases": [
+        "Ürün lansman kancası: \"https://your-site.com için viral hook launch videosu yap\" istemi ile out/hook.mp4 alma",
+        "Ajansız elle üretim: skills/viral-hook-launch/film klasörünü kopyalayıp npm run brand -- <site>, src/brand.json düzeltme, npm run render ve npm run sheet ile kontrol sayfası çıkarma",
+        "Marka bilgisini elle düzeltme: bulunan her şeyi içeren src/brand.json'da kelimeleri, paleti (palette) ve yazı tiplerini düzenleme",
+        "Sosyal medya gönderisi: X üzerinde paylaşmak için sessiz, hızlı kesimli 7 saniyelik tek formatlık film; galeriye (viralhooklaunch.lol) ekleme",
+        "Kendi ürünün için şablon: iki elle yapılmış örnek (Meadows, gofunc) aynı filmin beceri hâli olduğundan biçimi inceleme"
+      ],
+      "health": "Veri tarihi 2026-12-27: Yıldız: 321 · Fork: 21 · Açık issue: 1 · Son commit: [2026-12-27](https://github.com/atharvamhaske/viral-hook-launch/commit/ddb8051e5cc962a0d0f6da6c5d3304111debbfeb) · Son sürüm: yok · Son push: 2026-12-27 · Arşiv: hayır · [GitHub](https://github.com/atharvamhaske/viral-hook-launch) · Değerlendirme (2026-12-27): aktif — 23 Aralık'ta açıldı ve 27 Aralık'ta aynı gün commit/push var, 321 yıldız topladı; ancak sürümsüzlük ve tek şablon olgunluk iddiasını sınırlar.",
+      "stars": 321,
+      "verdict_use": "Kendi ürününüzün sitesi için, ajana istem verip 7 saniyelik hızlı kesimli lansman filmi almak istiyorsanız; brand.json düzeltmesini ve sessiz filime kendi sesinizi eklemeyi kabul ediyorsanız.",
+      "verdict_skip": "Farklı anlatı ve sahne düzenleri bekliyorsanız (tek şablon var); müzik haklarını çözmeden başkalarının sesine kesilmiş film paylaşacaksanız; büyük şirket Remotion lisansını ödemek istemiyorsanız; ya da başkası adına marka filmi üretecekseniz.",
+      "theme": "video",
+      "file": "repos/viral-hook-launch.md"
+    },
+    {
       "slug": "vodka",
       "name": "vodka",
       "title": "vodka — GTA VI'nın Xbox Series sürümünü Windows PC'de D3D12 üzerinden çalıştıran resmî olmayan uyumluluk katmanı",
@@ -5648,6 +6372,28 @@
       "verdict_skip": "Oyunun konsol kopyasını yasal olarak sağlayamıyorsan veya lisans şartları konusunda tereddütlüysen; AMD Radeon/Linux'ta kararlı bir deneyim arıyorsan (deneysel); tek bakımcı ve 2 binden fazla açık issue varken uzun ömürlü/istikrarlı oyun kurulumu istiyorsan; haftalık kırıcı güncelleme ve shader yeniden derleme kabul etmiyorsan.",
       "theme": "sistem",
       "file": "repos/vodka.md"
+    },
+    {
+      "slug": "voice-disco-codex",
+      "name": "voice-disco-codex",
+      "title": "voice-disco-codex — konuşarak, mırıldanarak ve söyleyerek disco parçası kurduran, Codex destekli yerel bir müzik stüdyosu",
+      "url": "https://github.com/jamdesignlab/voice-disco-codex",
+      "language": "JavaScript",
+      "license": "MIT",
+      "summary": "Voice Disco · Codex edition, boş bir partisyondan başlayıp konuşarak yön vererek, mırıldanarak melodi ve söyleyerek vokal kaydederek disco parçası kurduğunuz yerel bir müzik stüdyosudur; Google ekibinin Voice Disco demosundan esinlenen bağımsız, açık kaynak bir projedir. Tarayıcı mikrofonu AudioWorklet ile alır, yerel işçi perdeyi izleyip tek sesli mırıldanmayı notlara çevirir; konuşulan yönler…",
+      "use_cases": [
+        "Canlı sesle parça kurma: \"Disco akorlarıyla başla\" deyip akorları getirme, org/bas/piyano tonlarını sesle değiştirme, arpej ve tef ekleme",
+        "Mırıldanmadan lead üretme: H ile tek bir yerel kayıt; perde paneli canlı not, süre ve frekansı gösterir, kayıt sonrası nicemlenir",
+        "Vokal kaydı: V ile tek kayıt, perde kaydırma/parlaklık (Higher) ve sürükleme (coda) ile işleme; mikserden WAV dışa aktarma",
+        "Yazarak yön verme: / tuşu ya da klavye düğmesiyle doğal dil; mikrofon kapalıyken bile Codex'e yazılabilir yönergeler gönderme",
+        "Partisyonu elle düzenleme: C ile yerel skor komutları (progression Dm7 Dm7 Fmaj7 G, grid bass ... gibi) — shell ya da JS çalıştıramaz, yalnızca doğrulanmış düzenlemeler"
+      ],
+      "health": "Veri tarihi 2026-12-27: Yıldız: 251 · Fork: 237 · Açık issue: 0 · Son commit: [2026-12-22](https://github.com/jamdesignlab/voice-disco-codex/commit/9e168403669bbb5034f8d8e3866c2f3e7f3362e2) · Son sürüm: [v1.0.0](https://github.com/jamdesignlab/voice-disco-codex/releases/tag/v1.0.0) (2026-12-22) · Son push: 2026-12-22 · Arşiv: hayır · [GitHub](https://github.com/jamdesignlab/voice-disco-codex) · Değerlendirme (2026-12-27): aktif — 22 Aralık'ta açılıp aynı gün v1.0.0 yayımlandı; tek katkıcı ve beş gündür yeni commit yok, olgunluk ölçüsü erken.",
+      "stars": 251,
+      "verdict_use": "Masaüstünde Chrome + giriş yapmış Codex CLI ile konuşarak, mırıldanarak ve söyleyerek canlı bir disco parçası kurup kaydetmek istiyorsan; yerel kayıtlarla gizliliği koruyacaksan.",
+      "verdict_skip": "Codex hesabın/planın yoksa ya da Fast/Ultrafast erişimin yoksa; mobilde ya da Chrome dışında çalışman şartsa; sürekli dinlerken özel seslerin hesabına gitmesini göze alamıyorsan.",
+      "theme": "ses",
+      "file": "repos/voice-disco-codex.md"
     },
     {
       "slug": "voicebox",
