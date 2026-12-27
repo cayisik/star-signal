@@ -1518,5 +1518,180 @@
     "subtitle": "offline English dictation that reads your lips through a Mac camera",
     "verdict_use": "If you want to draft short English messages quietly on an Apple silicon Mac and can review the output.",
     "verdict_skip": "If you need Turkish dictation, Intel Mac support or a transcript without review, or cannot grant camera access."
+  },
+  "blood": {
+    "subtitle": "a programming language targeting native code and WebAssembly",
+    "verdict_use": "If you want to explore a new language’s testing tools in a small prototype.",
+    "verdict_skip": "If production requires a stable API or audited TLS."
+  },
+  "kuku-remote": {
+    "subtitle": "remote desktop access with persistent terminal sessions",
+    "verdict_use": "If you need desktop and terminal access across devices.",
+    "verdict_skip": "If you need to control a remote iPhone directly."
+  },
+  "spannercg": {
+    "subtitle": "a shared code graph for coding agents backed by Spanner",
+    "verdict_use": "If agents across teams query the same codebases and someone can maintain the shared index.",
+    "verdict_skip": "If you work in one local repository or need compiler verification for a language that lacks it."
+  },
+  "wingsuit": {
+    "subtitle": "a voice assistant that operates Mac apps",
+    "verdict_use": "If you want to start and review multi-step Mac tasks by voice.",
+    "verdict_skip": "If you use an Intel Mac or cannot grant app control permissions."
+  },
+  "ChipCell": {
+    "subtitle": "a laboratory LTE demonstration on one microcontroller",
+    "verdict_use": "If you want to study single-chip LTE through a documented experiment.",
+    "verdict_skip": "If you need a field-ready base station or internet access."
+  },
+  "webxtract": {
+    "subtitle": "a JavaScript library for extracting article text and metadata from raw HTML",
+    "verdict_use": "If you want to convert stored article HTML to text locally.",
+    "verdict_skip": "If you need one tool to open a URL and render a dynamic page."
+  },
+  "P-Accept": {
+    "subtitle": "a manuscript review tool that compares drafts with accepted papers",
+    "verdict_use": "If you want comparative feedback to improve a draft before submission.",
+    "verdict_skip": "If you need a definitive decision or independent expert review."
+  },
+  "open-ui": {
+    "subtitle": "A collection of mobile interaction recordings and design guides",
+    "verdict_use": "If you want to compare real interactions before implementing one.",
+    "verdict_skip": "If you need a drop-in component package."
+  },
+  "inboxctl": {
+    "subtitle": "A keyboard-driven macOS email client with local search",
+    "verdict_use": "If you manage high notification volume on a Mac with keyboard commands and rules.",
+    "verdict_skip": "If local mail storage is prohibited."
+  },
+  "bento": {
+    "subtitle": "An IDE that runs parallel coding agents in separate Git worktrees",
+    "verdict_use": "If you review several agents’ changes on Linux or an Apple silicon Mac.",
+    "verdict_skip": "If you need Windows or Intel Mac support."
+  },
+  "jillclimb": {
+    "subtitle": "Experimental JavaScript and WebAssembly interpreters for Rust applications",
+    "verdict_use": "If you are prototyping resource-limited scripting in Rust.",
+    "verdict_skip": "If production requires a verified process isolation guarantee."
+  },
+  "UiUi": {
+    "subtitle": "A C++20 framework that brings UIKit’s programming model to four platforms",
+    "verdict_use": "If your C++ team wants to share UIKit-style interactions with Android and the web.",
+    "verdict_skip": "If you need a versioned SDK or a ready-made Windows target."
+  },
+  "Ui_Nexus_Agent": {
+    "subtitle": "An MCP tool that routes messages by chat title on one Windows PC",
+    "verdict_use": "If you relay task context between agent apps on one Windows machine.",
+    "verdict_skip": "If you need cross-machine delivery or cannot modify app settings."
+  },
+  "notype": {
+    "subtitle": "Mac dictation that cleans up speech and inserts it into the active field",
+    "verdict_use": "If you want cross-app Mac dictation with a provider of your choice.",
+    "verdict_skip": "If you need offline operation out of the box or a verbatim record."
+  },
+  "hypermouse": {
+    "subtitle": "per-app mouse button mapping for Linux, Windows and macOS",
+    "verdict_use": "If you want mouse bindings to follow the active application.",
+    "verdict_skip": "If you need DPI and RGB controls on Windows or macOS."
+  },
+  "hover": {
+    "subtitle": "a floating bar for controlling desktop apps by voice or text",
+    "verdict_use": "If you want supervised desktop control on a Mac with your choice of model.",
+    "verdict_skip": "If you need identical features across all three systems or a signed Windows build."
+  },
+  "proxy-server": {
+    "subtitle": "a Python monitor for reachability across public proxy lists",
+    "verdict_use": "If you study list quality and reachability measurements in an authorized lab.",
+    "verdict_skip": "If you need a trusted gateway for sensitive traffic or guaranteed anonymity."
+  },
+  "prisma-render": {
+    "subtitle": "an experimental CPU renderer for 3D product scenes defined in code",
+    "verdict_use": "If you want CPU-rendered catalog variants from one product definition.",
+    "verdict_skip": "If you need real-time GPU rendering or built-in text-to-model generation."
+  },
+  "skyfall": {
+    "subtitle": "a desktop agent that reads a Mac screen locally and proposes the next action",
+    "verdict_use": "If you can supervise an agent that interprets the screen locally on a compatible Mac.",
+    "verdict_skip": "If you use an older Mac or need repeatable unattended automation."
+  },
+  "caldera": {
+    "subtitle": "24 Blender materials derived from one bathhouse image",
+    "verdict_use": "If you want coordinated surfaces for Blender or want to study GLSL texture generation.",
+    "verdict_skip": "If you need measured surface data for a specific real product."
+  },
+  "tables": {
+    "subtitle": "a native Mac spreadsheet with formulas and coding agent support",
+    "verdict_use": "If you want local spreadsheets on a Mac with agent-assisted editing.",
+    "verdict_skip": "If you use an Intel Mac or need full Excel workbook fidelity."
+  },
+  "freedive": {
+    "subtitle": "an Android assistant that follows voice or text instructions inside apps",
+    "verdict_use": "If you want to choose your model and supervise Android app actions.",
+    "verdict_skip": "If operations must complete reliably without supervision."
+  },
+  "patchbay": {
+    "subtitle": "a local dashboard for live Claude Code, Codex and OpenCode sessions",
+    "verdict_use": "If you want one view of local agents and pending approvals.",
+    "verdict_skip": "If you need to issue commands to remote agents from the dashboard."
+  },
+  "tempu": {
+    "subtitle": "a Mac music studio for arranging recordings and MIDI with AI",
+    "verdict_use": "If you want to develop short musical ideas with an agent and edit the notes on Mac.",
+    "verdict_skip": "If you need long uninterrupted stereo input recording."
+  },
+  "gym3d": {
+    "subtitle": "68 gym equipment models generated in code for Three.js scenes",
+    "verdict_use": "If you build animated gym scenes to scale in Three.js.",
+    "verdict_skip": "If the full gym must run smoothly on low-powered devices."
+  },
+  "echo": {
+    "subtitle": "a Windows desktop agent that operates apps through voice or text commands",
+    "verdict_use": "If you can supervise short tasks across Windows apps and check the result.",
+    "verdict_skip": "If you need error-free unattended execution or cannot share screenshots and lack the hardware for local mode."
+  },
+  "antitype": {
+    "subtitle": "a Mac agent you can video call using an avatar with your face and voice",
+    "verdict_use": "If you want to prototype an agent you can follow over a video call on an Apple silicon Mac.",
+    "verdict_skip": "If your photo and screen contents must stay on the device."
+  },
+  "NemoSand": {
+    "subtitle": "an experimental toolkit for connecting DeepSeek conditional memory to NemoChonk",
+    "verdict_use": "If you have the hardware to run controlled experiments on model memory transfer.",
+    "verdict_skip": "If you need a ready-made chat app or a proven accuracy gain."
+  },
+  "papero-engine": {
+    "subtitle": "a TypeScript library for restoring scanned pages in the browser",
+    "verdict_use": "If you want local page restoration in a web app.",
+    "verdict_skip": "If you need a complete tool for PDF input, text recognition and PDF export."
+  },
+  "satoshi-portal": {
+    "subtitle": "a retro terminal for chatting with a local model playing Satoshi in 2009",
+    "verdict_use": "If you want to explore Bitcoin history through fictional dialogue.",
+    "verdict_skip": "If you need verifiable historical quotes or investment advice."
+  },
+  "TerpPilot": {
+    "subtitle": "a voice assistant for controlling Windows apps",
+    "verdict_use": "If you want dictation and app control together on Windows.",
+    "verdict_skip": "If you need mature Linux support or automation with identical results on every run."
+  },
+  "Rustyrar": {
+    "subtitle": "an archive manager with previews for Windows and Linux",
+    "verdict_use": "If you want visual archive inspection and scripted processing.",
+    "verdict_skip": "If you need RAR creation or a prebuilt Linux installer."
+  },
+  "Harmonic-Reasoning": {
+    "subtitle": "openpi research code for updating robot actions as observations arrive",
+    "verdict_use": "If you are studying how replanning during motion affects robot behavior.",
+    "verdict_skip": "If you need a turnkey robot controller or official GEN-0 weights."
+  },
+  "slopsans": {
+    "subtitle": "a font that underlines English clichés as you type",
+    "verdict_use": "If you want to spot clichés while drafting in English.",
+    "verdict_skip": "If you need to prove authorship or check Turkish grammar."
+  },
+  "grove": {
+    "subtitle": "an AI workspace that learns from corrections and versions tool instructions",
+    "verdict_use": "If you want to track how corrections change tool instructions for recurring tasks.",
+    "verdict_skip": "If you need fully offline Claude access or guaranteed factual accuracy."
   }
 }
