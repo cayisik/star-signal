@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-24 09:00",
+  "generated": "2026-12-27 10:19",
   "source": "repos/*.md",
-  "count": 268,
+  "count": 269,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -1134,6 +1134,28 @@
       "verdict_skip": "Sabit ve öngörülebilir tarama bütçesi şartsa; sadece API anahtarıyla tam repo taramasının engelsiz çalışmasını bekliyorsan (Trusted Access onayı gerekebilir); Ruby/PHP/Kotlin ağırlıklıysa; deploy/runtime yapılandırması ve nesne seviyesi yetkilendirme risklerini kapsaması gerekiyorsa; ekibin Node sürümü 22.22.2 altındaysa; güncel sürümde maliyet/güvenilirlik sorunlarının çözüldüğünü test edecek bütçen yoksa.",
       "theme": "guvenlik",
       "file": "repos/codex-security.md"
+    },
+    {
+      "slug": "colab-dashboard",
+      "name": "colab-dashboard",
+      "title": "colab-dashboard — Colab GPU'larını yerel OpenAI/Anthropic ağ geçidine ve MCP sunucusuna çeviren masaüstü uygulaması",
+      "url": "https://github.com/mbilalbenli/colab-dashboard",
+      "language": "Rust",
+      "license": "MIT",
+      "summary": "Google Colab GPU'larını (T4, L4, A100, H100, G4) tek yerel portta (:8765) OpenAI ve Anthropic uyumlu bir API ağ geçidine dönüştürür; aynı zamanda 10 araçlı yerleşik bir MCP (Model Context Protocol — ajanların araç çağırması için standart) sunucusu çalıştırır. Gelen istek uyuyan GPU sanal makinesini otomatik uyandırır, boşta kalanı kapatır ve günlük/oturum Compute Unit (CU — Colab'ın işlem birimi)…",
+      "use_cases": [
+        "Claude Code, Codex CLI veya OpenAI SDK'larını Colab'daki açık ağırlıklı modele bağlamak: /anthropic ve /openai/v1 uç noktalarına yönlendirmek.",
+        "Türkçe TTS (metinden konuşmaya) üretimi: XTTS-v2, Chatterbox, F5-TTS Turkish, MMS ve Piper ONNX sesleriyle referanstan ses klonlama dahil.",
+        "Görüntü üretimini yerel araç zincirinden çalıştırmak: Flux modelleri, LoRA ve referans görsellerle.",
+        "Blender sahnesini Colab GPU'sunda Cycles ile render etmek: colab-blender CLI'sı ve ajan skill'i üzerinden preview/render/export.",
+        "Colab maliyetini izlemek ve kontrol etmek: tüm makineleri görme, canlı GPU/VRAM/sıcaklık telemetrisi, 24 saat/7 gün/30 gün CU harcama geçmişi."
+      ],
+      "health": "Son commit: 2026-12-18 · Yıldız: 15 · Açık issue: 3 · Son sürüm: v0.7.1 (2026-12-18) · Değerlendirme: aktif ama çok genç ve tek geliştirici ağırlıklı",
+      "stars": null,
+      "verdict_use": "Colab CU'nuz varken Claude Code/Codex/Open WebUI'a yerel GPU modeli sunmak, Türkçe TTS/görüntü/Blender renderi tek panelden maliyet izlemeyle denemek istediğinizde.",
+      "verdict_skip": "macOS'ta hazır kurulum beklerken, üretim/kritik serviste, Colab CU ücreti ödemek istemediğinizde veya tek LLM çıkarımı için hafif bir vLLM çözümü yeterliyse.",
+      "theme": "veri",
+      "file": "repos/colab-dashboard.md"
     },
     {
       "slug": "Compositor",

@@ -1,6 +1,6 @@
 # Star Signal kataloğu
 
-> Üretildi: 2026-12-24 09:00 · Kaynak: `repos/*.md` (268 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-27 10:19 · Kaynak: `repos/*.md` (269 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
@@ -12,7 +12,7 @@
 | Güvenlik ve OSINT | 10 |
 | Web arama ve tarayıcı | 14 |
 | Hafıza ve bilgi tabanı | 15 |
-| Model ve veri | 16 |
+| Model ve veri | 17 |
 | Ajan becerileri ve harness | 59 |
 | Medya ve dosya | 8 |
 | Sistem ve macOS | 29 |
@@ -161,11 +161,12 @@ _Ajan hafızası, RAG, doküman arama, ikinci beyin_
 - **WeKnora** — WeChat ekibinden çıkan, açık kaynaklı bir LLM bilgi platformu. Yüklediğiniz dokümanları üç biçimde kullanmanızı sağlar: atıflı soru-cevap (RAG), çok… · [repo](https://github.com/Tencent/WeKnora) · Go (backend) + Vue 3 (arayüz) · MIT (LICENSE dosyası 3. parti bileşen bildirimleri içerdiği için GitHub API "Other" gösterir) · ⭐ 39.813
 - **xerj** — XERJ, tek bir Rust binary'si içinde BM25 tam-metin + vektör + hibrit arama, kod/doc/log/PDF/CSV/JSONL indeksleme, ajan hafızası (/_memory) ve… · [repo](https://github.com/xerj-org/xerj) · Rust · Apache-2.0 · ⭐ 28.024
 
-## Model ve veri (16)
+## Model ve veri (17)
 _ML modelleri, çıkarım, veri işleme_
 
 - **arc-task-gen** — ARC-AGI-1'in 400 soruluk açık değerlendirme seti web kazıma ile eğitim verilerine girmiş durumda; bir modelin bu setteki skoru ezber mi yoksa gerçek… · [repo](https://github.com/pathwaycom/arc-task-gen) · Python · MIT · ⭐ 10.758
 - **cn-math-taxonomy** — Çin'deki ilk ve orta öğretim (1–12. sınıf) için 13 dersin (matematik, Çince, İngilizce, fizik, kimya, biyoloji, tarih, coğrafya, siyaset… · [repo](https://github.com/xiaoyang111222/cn-math-taxonomy) · Python · CC BY-NC 4.0 (API'de NOASSERTION; LICENSE ve package.json CC BY-NC 4.0 diyor) · ⭐ 11.421
+- **colab-dashboard** — Google Colab GPU'larını (T4, L4, A100, H100, G4) tek yerel portta (:8765) OpenAI ve Anthropic uyumlu bir API ağ geçidine dönüştürür; aynı zamanda 10… · [repo](https://github.com/mbilalbenli/colab-dashboard) · Rust · MIT
 - **DeepInfer** — DeepSeek'in kendi büyük ölçekli servisini çalıştıran çıkarım motorunun açık kaynak sürümü. Yalnızca DeepSeek-V4.1-Flash'ı destekliyor ve NVIDIA SM100… · [repo](https://github.com/deepseek-ai/DeepInfer) · Python (+ C++/CUDA) · Apache-2.0 · ⭐ 28.192
 - **Edge0** — Edge0, seyrek (MoE) büyük dil modellerinin tüm ağırlıklarını belleğe sığdırmak yerine uzman katmanlarını SSD'de tutup yalnızca gerekenleri akıtan bir… · [repo](https://github.com/Edge0-AI/Edge0) · C++ · Apache-2.0 (kod; modeller ayrı lisanslı) · ⭐ 11.429
 - **harness2** — Bir ajanın etrafındaki sistemi (system prompt, guardrails, memory, tool guidance, subagents, skills, scripts, plugins) "harness" olarak ele alıp… · [repo](https://github.com/google-research/harness2) · Python · Apache-2.0 · ⭐ 31.862

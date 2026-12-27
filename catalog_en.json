@@ -1338,5 +1338,10 @@
     "subtitle": "a 14-command skill pack that turns Claude Code into a YouTube growth consultant",
     "verdict_use": "You are a creator who works in Claude Code and wants audits, ideas, scripts, SEO/metadata packages, and Shorts planning in one pack — and you are willing to trial it without APIs first, verify its money figures, and update it when the 1.0.0 PRs land.",
     "verdict_skip": "You expect a stable v1 release, tests, and multi-maintainer support; you would build rate cards directly on the main branch's unsourced CPM/RPM and brand-rate figures; or you need video shooting/editing/rendering or automatic publishing."
+  },
+  "colab-dashboard": {
+    "subtitle": "a native desktop app turning Colab GPUs into a local OpenAI/Anthropic gateway and MCP server",
+    "verdict_use": "When you have Colab CUs and want to serve a local GPU model to Claude Code/Codex/Open WebUI, or try Turkish TTS, image generation, and Blender rendering from one panel with cost monitoring.",
+    "verdict_skip": "If you expect a ready macOS installer, need a production/critical service, do not want to pay Colab CU costs, or a lightweight vLLM solution is enough for single-model inference."
   }
 }
