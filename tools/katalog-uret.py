@@ -123,6 +123,15 @@ for _theme, _slugs in {
             raise SystemExit(f"tema cakismasi: {_slug} ({THEME_BY_SLUG[_slug]} vs {_theme})")
         THEME_BY_SLUG[_slug] = _theme
 
+# 2026-12-27: wingmode tek repo tema eslemesi
+for _theme, _slugs in {
+    "sistem": "wingmode",
+}.items():
+    for _slug in _slugs.split():
+        if _slug in THEME_BY_SLUG and THEME_BY_SLUG[_slug] != _theme:
+            raise SystemExit(f"tema cakismasi: {_slug} ({THEME_BY_SLUG[_slug]} vs {_theme})")
+        THEME_BY_SLUG[_slug] = _theme
+
 # Tek dosyalik karsilastirma analizi: repo satiri ve standart bolumleri yok.
 SPECIAL = {
     "hyperframes-vs-motionmaxxing": {

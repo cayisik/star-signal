@@ -1,6 +1,6 @@
 # Star Signal kataloğu
 
-> Üretildi: 2026-12-27 10:19 · Kaynak: `repos/*.md` (269 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-27 19:05 · Kaynak: `repos/*.md` (270 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
@@ -15,7 +15,7 @@
 | Model ve veri | 17 |
 | Ajan becerileri ve harness | 59 |
 | Medya ve dosya | 8 |
-| Sistem ve macOS | 29 |
+| Sistem ve macOS | 30 |
 | Doküman ve ofis | 5 |
 | DSH eklentileri | 37 |
 
@@ -257,7 +257,7 @@ _İndirme, dönüştürme, transfer_
 - **youtube-dl-gui (Open Video Downloader)** — yt-dlp'nin komut satırı gücünü, komut satırına dokunmadan kullanmanı sağlayan bir masaüstü uygulaması. Windows, macOS (Intel ve Apple Silicon) ve… · [repo](https://github.com/jely2002/youtube-dl-gui) · Rust (+ TypeScript/Vue) · AGPL-3.0 · ⭐ 9.919
 - **YunX** — YunX (云析), Android için bir paylaşım linki çözümleyici ve indirme yöneticisidir. Panoya kopyaladığın linki tanır, Çin bulut disklerinin (Quark, UC… · [repo](https://github.com/CYQawa/YunX) · Kotlin · AGPL-3.0 · ⭐ 11.325
 
-## Sistem ve macOS (29)
+## Sistem ve macOS (30)
 _Masaüstü, terminal, sistem araçları_
 
 - **android-ad-cleaner** — Xiaomi (HyperOS), OPPO/OnePlus/realme (ColorOS), vivo/iQOO (OriginOS), Honor (MagicOS), Huawei (HarmonyOS), Meizu ve Samsung gibi Çin pazarına… · [repo](https://github.com/rddmwmddr/android-ad-cleaner) · Python · MIT · ⭐ 9.905
@@ -289,6 +289,7 @@ _Masaüstü, terminal, sistem araçları_
 - **tendedero** — macOS'ta ekran görüntüsü çektikçe, görüntü masaüstüne düşmek yerine ekranın hemen üstünde gizli duran bir "ip" üzerinde sıralanır. Fareyi menü… · [repo](https://github.com/alejandrobujan/tendedero) · Swift (AppKit + SwiftUI) · MIT (kod için; "Tendedero" adı ve ikonu lisans dışı) · ⭐ 3.649
 - **tinycast** — Tinycast, macOS'ta tek kısayolla açılan komut paletidir: uygulama başlatır, dosya arar, pencere yönetir, pano geçmişi (clipboard history), snippet… · [repo](https://github.com/abue-ammar/tinycast) · Swift · AGPL-3.0 (GitHub API lisansı NOASSERTION gösteriyor; LICENSE dosyası AGPL-3.0, README de öyle diyor) · ⭐ 10.658
 - **vodka** — VODKA, larp (LarpCity) projesinin çatalı olan bağımsız bir Windows x64 uyumluluk katmanıdır: kullanıcının kendi sağladığı Xbox Series oyun kopyasını… · [repo](https://github.com/skuza-oss/vodka) · HLSL (Rust + TypeScript ağırlıklı) · GPL-3.0 · ⭐ 17.421
+- **wingmode** — Wingmode, Windows 10/11'de sesle (Ctrl+Space) ya da yazarak verdiğiniz görevi ekranı okuyarak fare/klavyeyle yapan açık kaynak bir masaüstü ajanıdır… · [repo](https://github.com/fursonek/wingmode) · Rust · MIT veya Apache-2.0 · ⭐ 59
 
 ## Doküman ve ofis (5)
 _Kelime işlemci, PDF, diyagram_

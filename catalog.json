@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-27 10:19",
+  "generated": "2026-12-27 19:05",
   "source": "repos/*.md",
-  "count": 269,
+  "count": 270,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -5758,6 +5758,28 @@
       "verdict_skip": "Kişisel/small ekip basit soru-cevap istiyorsa; sunucu kaynağı kısıtlıysa; İngilizce dokümantasyon şartsa; Google Drive/SharePoint bağlayıcısı zorunluysa; 1-2 günde MVP çıkarmak gerekiyorsa",
       "theme": "hafiza",
       "file": "repos/WeKnora.md"
+    },
+    {
+      "slug": "wingmode",
+      "name": "wingmode",
+      "title": "wingmode — Windows masaüstünü ses ve görüntüyle uçuran, kalıcı işlerde sizin basışınızı bekleyen açık kaynak masaüstü ajanı (OpenAI Skydive'a alternatif)",
+      "url": "https://github.com/fursonek/wingmode",
+      "language": "Rust",
+      "license": "MIT veya Apache-2.0",
+      "summary": "Wingmode, Windows 10/11'de sesle (Ctrl+Space) ya da yazarak verdiğiniz görevi ekranı okuyarak fare/klavyeyle yapan açık kaynak bir masaüstü ajanıdır (computer use — ekranı görüp tıklayan yapay zekâ). OpenAI Skydive'ın açık alternatifi olarak konumlanır: kendi API anahtarınızla (Claude, OpenAI, Gemini, OpenRouter) ya da Ollama/LM Studio gibi yerel bir modelle çalışır, hesap ve telemetri yoktur.…",
+      "use_cases": [
+        "Sesle gündelik işler: \"Notepad'i aç, pancake alışveriş listesi yaz\", koyu modu açma, kaydırma/tıklama gibi modelsiz hızlı komutlar",
+        "Uygulamalar arası işler: masaüstündeki ekran görüntülerini tarihe göre yeniden adlandırma, dosyayı e-postaya sürükleyip doldurma (gönderme size kalır)",
+        "Taslak işleri: \"Bu sayfayı oku, cevap tasla ama gönderme\" — üretilen metni adacıkta (Island) okuyup kopyalama",
+        "Yerel modelle gizli işler: Ollama/LM Studio + Local only ayarı; istek ve ekran görüntüsü bilgisayardan çıkmaz, parola yöneticileri ve listenizdeki uygulamalar karartılır",
+        "Diğer ajanlara ekran eli/gözü: wingmode mcp setup claude-code (veya codex/cursor/vscode) ile MCP sunucusu; ters yönde MCP istemcisi olarak kendi aracınıza dış araçlar ekleme"
+      ],
+      "health": "Veri tarihi 2026-12-27: Yıldız: 59 · Fork: 8 · Açık issue: 6 · Son commit: [2026-12-25](https://github.com/fursonek/wingmode/commit/51cad11578a1e890b2c25b1bb39ef0e854e10331) · Son sürüm: [v0.2.0](https://github.com/fursonek/wingmode/releases/tag/v0.2.0) (2026-12-25) · Son push: 2026-12-25 · Arşiv: hayır · [GitHub](https://github.com/fursonek/wingmode) · Değerlendirme (2026-12-27): aktif ama çok genç — 19 Aralık'ta açıldı, 25 Aralık'ta v0.2.0 yayımlandı; tek katkıcı ve 59 yıldızla tempo tek kişiye bağlı.",
+      "stars": 59,
+      "verdict_use": "Windows'ta kendi bulut anahtarın ya da yerel modelinle sesle ekran işi yaptırmak istiyorsan ve gönder/öde/sil onayının modelin değil gerçek basışının olmasını şart koşuyorsan; Preview'da başlayıp Live'a kontrollü geçeceksen.",
+      "verdict_skip": "macOS/Linux'ta çalışman şartsa; imzalı, olgun ve OSWorld skorlu bir ürün bekliyorsan; tek geliştiricili v0.2.x'i kritik makinede koşturacaksan; işin oyunlar/uzak masaüstü/admin uygulamalarındaysa; ya da ses modeli indirme hatası (#3/#4) düzelmeden sese güveneceksen.",
+      "theme": "sistem",
+      "file": "repos/wingmode.md"
     },
     {
       "slug": "wordcraft",

@@ -1343,5 +1343,10 @@
     "subtitle": "a native desktop app turning Colab GPUs into a local OpenAI/Anthropic gateway and MCP server",
     "verdict_use": "When you have Colab CUs and want to serve a local GPU model to Claude Code/Codex/Open WebUI, or try Turkish TTS, image generation, and Blender rendering from one panel with cost monitoring.",
     "verdict_skip": "If you expect a ready macOS installer, need a production/critical service, do not want to pay Colab CU costs, or a lightweight vLLM solution is enough for single-model inference."
+  },
+  "wingmode": {
+    "subtitle": "open-source Windows desktop agent that flies your desktop by voice and vision, asking your own press before anything permanent (an open alternative to OpenAI Skydive)",
+    "verdict_use": "If you are on Windows and want voice-driven screen tasks with your own cloud key or a local model, where send/pay/delete can only be approved by your own physical press — starting in Preview before going Live.",
+    "verdict_skip": "If you need macOS/Linux, a signed mature product with a public benchmark score, or must run this single-maintainer v0.2.x on a critical machine; or if your tasks live in games, remote desktops or admin apps."
   }
 }
