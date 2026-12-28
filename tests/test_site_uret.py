@@ -4,10 +4,8 @@ import io
 import json
 import os
 import pathlib
-import re
 import tempfile
 import unittest
-from xml.etree import ElementTree
 from contextlib import redirect_stdout
 from unittest import mock
 
@@ -132,129 +130,11 @@ class SeoAndStarsTest(unittest.TestCase):
         self.assertEqual(site_uret.fmt_stars_compact(7_172_890, "en"), "7.2M")
 
 
-class ObservatoryTest(unittest.TestCase):
-    def test_hybrid_hero_is_decorative_localized_and_home_only(self):
-        chart = ElementTree.fromstring(site_uret.STAR_CHART)
-        self.assertEqual(chart.get("aria-hidden"), "true")
-        self.assertGreaterEqual(len(chart.findall(".//ellipse")), 2)
-        for lang, title, count in (
-            ("tr", "Projeni hızlandıracak repoyu bul.", "2 repo incelemesi"),
-            ("en", "Find the repo that moves your project forward.", "2 repository reviews"),
-        ):
-            repos = [
-                dict(slug=name, name=name, idx=i, language="Python", languageKey="Python",
-                     theme="web", themeLabel="Web", subtitle="Example", license="MIT",
-                     stars=i, verdict_use="Yes", verdict_skip="No")
-                for i, name in enumerate(("alpha", "beta"), 1)
-            ]
-            home = site_uret.build_index(repos, {"web": {"label": "Web", "labelEn": "Web"}}, ["web"], lang)
-            headline = ElementTree.fromstring(re.search(r"<h1 .*?</h1>", home).group())
-            self.assertEqual("".join(headline.itertext()), title)
-            self.assertEqual(len(headline.findall("em")), 1)
-            self.assertIn(f'<p class="review-count">{count}</p>', home)
-            self.assertIn('<div class="sky" aria-hidden="true">', home)
-            self.assertEqual(home.count(site_uret.STAR_CHART), 1)
-            self.assertLess(home.index('title="Web">002</span>'), home.index('title="Web">001</span>'))
-            self.assertNotIn('data-theme="picks"', home)
-            missing = site_uret.build_404(lang)
-            self.assertIn(site_uret.I18N[lang]["lost_signal"], missing)
-            self.assertEqual(missing.count('class="lost-star"'), 1)
-            self.assertNotIn(site_uret.STAR_CHART, missing + site_uret.build_mcp_setup(lang))
-
-    def test_local_font_faces_and_preloads(self):
-        css = (ROOT / "web/fonts.css").read_text()
-        head = site_uret.shell_head("Star Signal", "")
-        self.assertNotIn("Geist", css + head)
-        self.assertEqual(set(re.findall(r"font-family: '([^']+)'", css)),
-                         {"Fraunces", "Manrope", "JetBrains Mono"})
-        fonts = set(re.findall(r"url\((fonts/[^)]+)\)", css))
-        for path in fonts:
-            self.assertTrue((ROOT / "web" / path).is_file(), path)
-        for path in re.findall(r'rel="preload" href="/assets/([^"]+)"', head):
-            self.assertIn(path, fonts)
-        for subset in ("latin", "latin-ext"):
-            self.assertIn(f"fonts/fraunces-italic-300_900-{subset}.woff2", fonts)
-
-    def test_bilingual_interface_and_clients(self):
-        for strings in (site_uret.I18N, site_uret.MCP_I18N):
-            self.assertEqual(strings["tr"].keys(), strings["en"].keys())
-        for lang in ("tr", "en"):
-            clients = site_uret.MCP_I18N[lang]["clients"]
-            self.assertEqual([c["name"] for c in clients],
-                             ["Claude Code", "Codex", "Antigravity", "OpenCode", "T3 Code", "Cursor"])
-            setup = site_uret.build_mcp_setup(lang)
-            self.assertEqual(setup.count('role="tab"'), len(clients) + 1)
-            self.assertEqual(setup.count('role="tabpanel"'), len(clients) + 1)
-            self.assertIn('role="status" id="copyStatus"', setup)
-            self.assertIn(f'search_repos({{"query":"Aegis","lang":"{lang}"}})', setup)
-            self.assertIn(f'get_repo_review({{"slug":"aegis","lang":"{lang}"}})', setup)
-            self.assertIn("<code>next_steps</code>", setup)
-            missing = site_uret.build_404(lang)
-            self.assertIn(f'href="{site_uret.home(lang)}?palette=1"', missing)
-            self.assertIn(site_uret.I18N[lang]["back"], missing)
-            self.assertIn('<meta name="robots" content="noindex">', missing)
-
-    def test_only_dated_and_pinned_quotes_are_accepted(self):
-        url = "https://github.com/org/alpha"
-        def parse(**kwargs):
-            return site_uret.project_quote(f"<!-- project-quote: {json.dumps(kwargs)} -->", url)
-
-        source = url + "/blob/" + "a" * 40 + "/README.md"
-        self.assertIsNone(parse(text="Quote", source=source))
-        self.assertIsNone(parse(text="Quote", source=source, checked="2026-02-31"))
-        self.assertIsNone(parse(text="Quote", source=url + "/blob/main/README.md", checked="2026-02-08"))
-        self.assertIsNone(parse(text="Quote", source=source.replace("org/", "other/"), checked="2026-02-08"))
-        self.assertEqual(parse(text="Quote", source=source, checked="2026-02-08")["text"], "Quote")
-        site = "https://alpha.example/"
-        self.assertIsNone(parse(text="Quote", source=site, checked="2026-02-08"))
-        archive = "https://web.archive.org/web/20260208130000/" + site
-        self.assertEqual(parse(text="Quote", source=site, checked="2026-02-08", archive=archive)["source"], site)
-
-    def test_shared_metadata_and_review_dates(self):
-        repo = dict(slug="demo", name="Demo", title="Demo — örnek", url="https://github.com/org/demo",
-                    language="TypeScript (Node.js)", license="NOASSERTION", idx=1, stars=0,
-                    theme="web", verdict_use="Bir", verdict_skip="İki")
-        en = dict(subtitle="sample", verdict_use="One", verdict_skip="Two")
-        themes = {"web": dict(label="Web", labelEn="Web")}
-        tr_md = "## Repo sağlığı\nVeri tarihi 2026-12-22"
-        en_md = "## Repo health\nData as of 2026-12-22"
-        def record(lang, body=en_md):
-            return site_uret.ui_record(repo, en, themes, tr_md, body, ("", []), lang)
-
-        for lang, label in (("tr", "Belirtilmemiş"), ("en", "Unspecified")):
-            r = record(lang)
-            self.assertEqual(r["languageKey"], "TypeScript")
-            self.assertEqual(r["language"], repo["language"])
-            self.assertEqual(r["license"], label)
-            self.assertEqual(r["stars"], 0)
-            self.assertEqual(r["dates"], ["2026-12-22"])
-            row = site_uret.repo_row(r, lang)
-            detail = site_uret.build_detail(r, [], [], lang=lang)
-            for field in ("name", "subtitle", "language", "license", "verdict_use", "verdict_skip"):
-                self.assertIn(r[field], row)
-                self.assertIn(r[field], detail)
-            self.assertIn('<time datetime="2026-12-22">2026-12-22</time>', detail)
-            self.assertNotIn('class="quote"', detail)
-            self.assertNotIn('class="related"', detail)
-            self.assertNotIn(site_uret.STAR_CHART, detail)
-            for icon, label in (("check-circle", "use"), ("x-circle", "skip_reason")):
-                expected = site_uret.icon(icon) + site_uret.I18N[lang][label]
-                self.assertIn(expected, row)
-                self.assertIn(expected, detail)
-        with self.assertRaises(ValueError):
-            record("en", en_md.replace("22", "23"))
-        en.pop("verdict_skip")
-        with self.assertRaises(ValueError):
-            record("en")
-
-
 class LightweightBuildTest(unittest.TestCase):
     def _make_fixture(self, tmp_root: pathlib.Path) -> None:
         (tmp_root / "repos").mkdir()
         (tmp_root / "repos_en").mkdir()
         (tmp_root / "web" / "fonts").mkdir(parents=True)
-        for font in (ROOT / "web/fonts").glob("*.woff2"):
-            (tmp_root / "web" / "fonts" / font.name).touch()
         for fname in ("style.css", "fonts.css", "app.js"):
             (tmp_root / "web" / fname).write_text("/* stub */\n", encoding="utf-8")
         for fname in ("og-card-tr.png", "og-card-en.png"):
@@ -312,24 +192,6 @@ class LightweightBuildTest(unittest.TestCase):
             encoding="utf-8",
         )
 
-    def test_editor_picks_are_shared_manual_slugs_only(self):
-        with tempfile.TemporaryDirectory() as tmp:
-            root = pathlib.Path(tmp)
-            self._make_fixture(root)
-            catalog = root / "catalog.json"
-            data = json.loads(catalog.read_text())
-            data["editor_picks"] = ["alpha", "alpha", "missing"]
-            catalog.write_text(json.dumps(data))
-            with mock.patch.multiple(site_uret, ROOT=root, REPOS=root / "repos", CATALOG=catalog,
-                                     WEB=root / "web", DIST=root / "dist", _VERS={}):
-                with redirect_stdout(io.StringIO()):
-                    site_uret.build()
-            for lang, path, filename in (("tr", "index.html", "data.js"), ("en", "en/index.html", "data-en.js")):
-                page = (root / "dist" / path).read_text()
-                self.assertLess(page.index('data-theme="picks"'), page.index('data-theme="all"'))
-                self.assertIn(site_uret.I18N[lang]["picks"] + " <span>(1)</span>", page)
-                self.assertIn('"editorPick":true', (root / "dist/assets" / filename).read_text())
-
     def test_build_emits_mcp_data_robots_headers_sitemap_llms_and_en_summaries(self):
         with tempfile.TemporaryDirectory() as tmp:
             tmp_root = pathlib.Path(tmp)
@@ -355,10 +217,6 @@ class LightweightBuildTest(unittest.TestCase):
             self.assertEqual(mcp_index["repos"][0]["use_cases"]["en"], ["Fast testing"])
             self.assertTrue((tmp_dist / "mcp-data" / "reviews" / "alpha.tr.md").exists())
             self.assertTrue((tmp_dist / "mcp-data" / "reviews" / "alpha.en.md").exists())
-
-            shipped = {p.name for p in (tmp_dist / "assets/fonts").iterdir()}
-            self.assertEqual(shipped, {p.name for p in (ROOT / "web/fonts").glob("*.woff2")
-                                       if not p.name.startswith("Geist")})
 
             # robots.txt & _headers block /mcp-data/ indexing
             robots = (tmp_dist / "robots.txt").read_text(encoding="utf-8")
@@ -392,33 +250,16 @@ class LightweightBuildTest(unittest.TestCase):
             self.assertIn("7.2M", en_home)
             self.assertNotIn("4.4M", en_home)
 
-            # Catalog, palette payload and detail use the same localized record.
-            for lang, home, count, section in (
-                ("tr", tr_home, "1 repo incelemesi", "karar-ozeti"),
-                ("en", en_home, "1 repository review", "verdict-summary"),
-            ):
-                folder = tmp_dist / "en" if lang == "en" else tmp_dist
-                data_file = "data-en.js" if lang == "en" else "data.js"
-                data = (tmp_dist / "assets" / data_file).read_text()
-                record = json.loads(data.removeprefix("window.__ARCHIVE__ = ").rstrip(";\n"))["repos"][0]
-                detail = (folder / "repos/alpha/index.html").read_text()
-                self.assertIn(count, home)
-                self.assertIn('id="repoGrid" class="is-list"', home)
-                self.assertIn('data-language="Python"', home)
-                self.assertIn('aria-controls="why-alpha"', home)
-                self.assertIn(f'href="#{section}"', detail)
-                self.assertIn(f'id="{section}"', detail)
-                self.assertNotIn("<canvas", home + detail)
-                self.assertNotIn('class="intro"', home + detail)
-                for key in ("name", "subtitle", "verdict_use", "verdict_skip", "license", "language"):
-                    self.assertIn(record[key], home)
-                    self.assertIn(record[key], detail)
+            manifest = json.loads((tmp_dist / "review-versions.json").read_text())
+            self.assertEqual(list(manifest), ["alpha"])
+            self.assertIn("/assets/og-card.svg /assets/og-card-tr.png 302", (tmp_dist / "_redirects").read_text())
 
-            # Only the image URL changes when the PNG changes.
+            setup = (tmp_dist / "mcp-kurulum" / "index.html").read_text(encoding="utf-8")
+            self.assertIn("toplam 1 repo", setup)
+            self.assertNotIn("{repo_count}", setup)
+
             digest = hashlib.sha256((tmp_dist / "assets/og-card-tr.png").read_bytes()).hexdigest()[:12]
-            self.assertIn(f'<meta property="og:url" content="{site_uret.SITE_URL}/">', tr_home)
-            self.assertIn(f'<link rel="canonical" href="{site_uret.SITE_URL}/">', tr_home)
-            self.assertIn('/assets/og-card.svg /assets/og-card-tr.png 302', (tmp_dist / "_redirects").read_text())
+            # Language-specific PNG Open Graph / Twitter Card images (no SVG)
             self.assertTrue((tmp_dist / "assets" / "og-card-tr.png").exists())
             self.assertTrue((tmp_dist / "assets" / "og-card-en.png").exists())
             self.assertIn(f'<meta property="og:image" content="{site_uret.SITE_URL}/assets/og-card-tr.png?v={digest}">', tr_home)

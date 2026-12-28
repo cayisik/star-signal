@@ -14,6 +14,8 @@ import json
 import os
 import re
 import shutil
+import subprocess
+import sys
 import unicodedata
 from datetime import date
 from pathlib import Path
@@ -396,7 +398,7 @@ MCP_I18N = {
             },
             {
                 "prompt": "star-signal'daki temaları listele ve video temasının en yüksek yıldızlı ilkini göster.",
-                "expected": "14 tema, toplam 474 repo; top_picks {theme:\"video\"} → hyperframes (★ 111.674).",
+                "expected": "14 tema, toplam {repo_count} repo; top_picks {theme:\"video\"} → hyperframes (★ 111.674).",
             },
         ],
         "skip": "Ajan metnine geç",
@@ -476,7 +478,7 @@ MCP_I18N = {
             },
             {
                 "prompt": "List the themes in star-signal and show the highest-starred repo in the video theme.",
-                "expected": "14 themes, 474 repos total; top_picks {theme:\"video\"} → hyperframes (★ 111,674).",
+                "expected": "14 themes, {repo_count} repos total; top_picks {theme:\"video\"} → hyperframes (★ 111,674).",
             },
         ],
         "skip": "Jump to the agent prompt",
@@ -1497,7 +1499,7 @@ def build_404() -> str:
 </html>"""
 
 
-def build_mcp_setup(lang: str = "tr") -> str:
+def build_mcp_setup(lang: str = "tr", repo_count: int = 0) -> str:
     t = MCP_I18N[lang]
     tr_path = "/mcp-kurulum/"
     en_path = "/en/mcp-setup/"
@@ -1558,7 +1560,7 @@ def build_mcp_setup(lang: str = "tr") -> str:
               <button class="mcp-copy-btn mcp-copy-small" type="button" data-copy-target="#{tid}"><span data-copy-label>{esc(t['copy_test'])}</span></button>
             </div>
             <pre class="mcp-test-prompt"><code id="{tid}">{esc(test['prompt'])}</code></pre>
-            <p class="mcp-test-expected"><strong>{esc(t['expected_label'])}</strong> {esc(test['expected'])}</p>
+            <p class="mcp-test-expected"><strong>{esc(t['expected_label'])}</strong> {esc(test['expected'].replace('{repo_count}', str(repo_count)))}</p>
           </article>"""
         )
     return f"""{head}
@@ -1939,10 +1941,10 @@ def build() -> None:
 
     mcp_tr_dir = DIST / "mcp-kurulum"
     mcp_tr_dir.mkdir(parents=True, exist_ok=True)
-    (mcp_tr_dir / "index.html").write_text(build_mcp_setup("tr"), encoding="utf-8")
+    (mcp_tr_dir / "index.html").write_text(build_mcp_setup("tr", len(ordered)), encoding="utf-8")
     mcp_en_dir = DIST / "en" / "mcp-setup"
     mcp_en_dir.mkdir(parents=True, exist_ok=True)
-    (mcp_en_dir / "index.html").write_text(build_mcp_setup("en"), encoding="utf-8")
+    (mcp_en_dir / "index.html").write_text(build_mcp_setup("en", len(ordered)), encoding="utf-8")
 
     # Open Graph PNG cards are pre-rendered into web/og-card-{tr,en}.png by tools/og-kart-uret.py
     # and copied into dist/assets/ above (X/Twitter cards do not render SVG).
@@ -1980,6 +1982,9 @@ def build() -> None:
     for r in top_llms:
         llms_lines.append(f"- [{r['name']}]({SITE_URL}/en/repos/{r['slug']}/): {r['subtitle_en']}")
     (DIST / "llms.txt").write_text("\n".join(llms_lines) + "\n", encoding="utf-8")
+
+    # Older cached card metadata still points at this retired image.
+    (DIST / "_redirects").write_text("/assets/og-card.svg /assets/og-card-tr.png 302\n", encoding="utf-8")
 
     # Security & caching headers for Cloudflare Workers Static Assets
     (DIST / "_headers").write_text(
@@ -2030,8 +2035,22 @@ def build() -> None:
         en_md_cache=en_md_cache,
         en_fields_cache=en_fields_cache,
     )
+    # Hash only review inputs. Build timestamps and unrelated page edits must not trigger a sync.
+    manifest = {}
+    for repo in catalog["repos"]:
+        slug = repo["slug"]
+        digest = hashlib.sha256()
+        for source in (ROOT / "repos" / f"{slug}.md", en_repos_dir / f"{slug}.md"):
+            digest.update(hashlib.sha256(source.read_bytes() if source.exists() else b"").digest())
+        digest.update(json.dumps(en_map.get(slug), sort_keys=True).encode())
+        digest.update(repo["theme"].encode())
+        manifest[slug] = digest.hexdigest()
+    (DIST / "review-versions.json").write_text(json.dumps(manifest, sort_keys=True) + "\n")
     print(f"dist/ hazir: TR + EN ({len(ordered)}x2 detay sayfasi), {len(theme_order)} tema, {len(en_map)} EN ceviri, sitemap ({len(url_entries)} URL)")
 
 
 if __name__ == "__main__":
+    # Refresh both social images before hashing them or replacing the last build.
+    if os.environ.get("SKIP_OG_RENDER") != "1":
+        subprocess.run([sys.executable, str(ROOT / "tools" / "og-kart-uret.py")], check=True)
     build()
