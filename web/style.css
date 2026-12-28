@@ -1119,12 +1119,6 @@ html[data-theme="dark"] .rc-vbadge { color: #0a0d12; }
   border-bottom: 1px solid var(--line);
   overflow: hidden;
 }
-.detail-watermark {
-  position: absolute; right: var(--pad); bottom: -26px; z-index: 1;
-  font-family: var(--f-display); font-weight: 300;
-  font-size: clamp(7rem, 16vw, 13rem); line-height: .85;
-  color: var(--ink); opacity: .045; pointer-events: none;
-}
 
 .crumbs {
   position: relative; z-index: 4;
@@ -2100,7 +2094,8 @@ html[data-theme="dark"] .obs-modes button[aria-pressed="true"], html[data-theme=
 .toc-verdict.is-on span { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; padding: 0 0 2px; margin-bottom: 8px; animation: tip-in .3s var(--ease-out); }
 .toc-verdict b { display: block; } .toc-verdict .is-use b { color: var(--ship); } .toc-verdict .is-skip b { color: var(--skip); }
 
-.detail-sky { inset: 34% auto 0 0; width: 60%; height: 66%; opacity: .5; -webkit-mask: linear-gradient(transparent, #000 45%); mask: linear-gradient(transparent, #000 45%); }
+.detail-head { align-self: stretch; display: flex; flex-direction: column; }
+.detail-sky { position: relative; inset: auto; flex: 1 1 150px; width: 100%; height: 150px; min-height: 0; margin-top: 18px; opacity: .6; -webkit-mask: radial-gradient(closest-side, #000 55%, transparent); mask: radial-gradient(closest-side, #000 55%, transparent); }
 
 /* Alt bölüm gravürü */
 .site-foot { padding-top: 0; }
@@ -2157,3 +2152,26 @@ html.is-sunset::view-transition-old(root), html.is-sunset::view-transition-new(r
   .instruments { width: 200%; max-width: none; margin-left: -50%; }
   .site-foot { overflow: hidden; }
 }
+
+/* ==========================================================================
+   Yazı çakışması ve taşma düzeltmeleri
+   ========================================================================== */
+.brand-stack { gap: 6px; }
+.article, .detail-head, .verdict-card, .catalog-main, .catalog-side { min-width: 0; }
+.prose-block, .verdict-row p, .article-end-note, .detail-sub, .toc-verdict, .scene-hit p, .mini-name, .mini-sub { overflow-wrap: anywhere; }
+.prose-block code { overflow-wrap: anywhere; }
+.table-wrap :is(th, td) { overflow-wrap: normal; }
+.meta-item { height: auto; min-height: 36px; padding-block: 6px; max-width: 100%; min-width: 0; line-height: 1.35; overflow-wrap: anywhere; }
+@media (max-width: 920px) {
+  .catalog-layout, .detail-body { grid-template-columns: minmax(0, 1fr); }
+  .theme-list { grid-template-columns: repeat(auto-fill, minmax(min(150px, 46%), 1fr)); }
+}
+@media (max-width: 680px) { .catalog-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 380px) { .theme-list { grid-template-columns: minmax(0, 1fr); } .field-count { display: none; } }
+@media (max-width: 400px) {
+  .head-inner { gap: 8px; padding-inline: 14px; }
+  .head-actions { gap: 6px; }
+  .brand { gap: 7px; } .brand-mark { width: 24px; height: 24px; } .brand-word { font-size: 1.05rem; }
+  .lang-switch button { padding: 0 6px; }
+}
+@media (max-width: 1120px) { .detail-sky { display: none; } }

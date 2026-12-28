@@ -447,6 +447,7 @@
     })).filter((g) => g.list.length).sort((a, b) => b.list.length - a.list.length);
     groups.forEach((g, i) => {
       g.r = Math.sqrt(g.list.length) + 1.5;
+      g.label = { dx: 0, dy: 0, fits: false, ready: false };
       const a = i * 2.39996;
       g.x = Math.cos(a) * Math.sqrt(i) * 7;
       g.y = Math.sin(a) * Math.sqrt(i) * 7;
@@ -456,7 +457,7 @@
       for (let i = 0; i < groups.length; i++) for (let j = i + 1; j < groups.length; j++) {
         const a = groups[i], b = groups[j];
         const dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy) || 0.01;
-        const over = a.r + b.r + 1.6 - d;
+        const over = a.r + b.r + 2.4 - d;
         if (over > 0) {
           const k = over / d / 2;
           a.x -= dx * k; a.y -= dy * k; b.x += dx * k; b.y += dy * k;
@@ -646,6 +647,37 @@
       }
     }
 
+    // Her ad kendi kümesine bitişik kalır; komşuya en az değen yeri seçer, sığmazsa yazılmaz
+    const labelFont = (on) => `italic ${on ? 560 : 460} ${wide ? 15 : 11.5}px Fraunces, serif`;
+    function placeLabels() {
+      const size = wide ? 15 : 11.5;
+      const placed = [];
+      // Geniş ekranda adlar, soldaki metin ve düğmelerin bittiği yerden başlar
+      const edge = stage.getBoundingClientRect().left;
+      const from = wide ? Math.max(...$$('.hero-actions > *, .hero-lede').map((el) => el.getBoundingClientRect().right)) - edge + 6 : 6;
+      const dots = stars.map((s) => ({ g: s.g, x: geo.cx + s.ux * geo.rx, y: geo.cy + s.uy * geo.ry, r: s.r * (s.r > 3.55 ? 2 : 1) * (wide ? 1 : 0.72) + 1 }));
+      ctx.font = labelFont(true);
+      for (const g of groups) {
+        const half = ctx.measureText(themeLabelOf(g.meta)).width / 2 + 4;
+        const x0 = geo.cx + g.cx * geo.rx, y0 = geo.cy + g.cy * geo.ry, ry = g.ry * geo.ry, rx = g.rx * geo.rx;
+        const close = dots.filter((d) => Math.abs(d.x - x0) < half + rx + 90 && Math.abs(d.y - y0) < ry + 36);
+        let best = null;
+        for (const [side, cost] of [[1, 0], [-1, 14]]) for (const step of [0, 4, 8]) for (const push of [0, 0.25, -0.25, 0.5, -0.5]) {
+          const x = clamp(x0 + push * rx, from + half, w - half - 6);
+          const y = side > 0 ? y0 + ry + size * 0.6 + step : y0 - ry - 5 - step;
+          const box = { l: x - half, r: x + half, t: y - size * 0.95, b: y + size * 0.4 };
+          let score = cost + step * 0.12 + Math.abs(x - x0) / 14;
+          for (const p of placed) if (box.l < p.r && box.r > p.l && box.t < p.b && box.b > p.t) score += 1000;
+          for (const d of close) if (d.x + d.r > box.l && d.x - d.r < box.r && d.y + d.r > box.t && d.y - d.r < box.b) score += d.g === g ? 1.5 : 4;
+          if (box.t < (wide ? 96 : 4) || box.b > (wide ? geo.floor + 22 : h - 4)) score += 500;
+          if (!best || score < best.score) best = { score, x, y, box };
+        }
+        const fits = best.score < 500;
+        if (fits) placed.push(best.box);
+        g.label = { dx: best.x - x0, dy: best.y - y0, fits, ready: true };
+      }
+    }
+
     function resize() {
       const rect = stage.getBoundingClientRect();
       w = Math.max(260, rect.width); h = Math.max(260, rect.height);
@@ -659,9 +691,13 @@
       const ry = wide ? Math.min((floor - top) / 2, 380) : h * 0.42;
       geo = { cx: wide ? w - rx - Math.max(48, w * 0.045) : w / 2, cy: wide ? (top + floor) / 2 : h * 0.49, rx, ry };
       geo.left = geo.cx - rx;
+      geo.floor = floor;
       geo.R = Math.min(rx, ry) - 16;
       geo.ring = Math.max(rx, ry) * (wide ? 1.2 : 1.04);
-      computeLayouts(); prerender(); draw(performance.now(), true);
+      computeLayouts();
+      // Yazı tipi gelmeden ölçmek boşuna olur; adlar zaten açılıştan bir saniye sonra belirir
+      if (!document.fonts || document.fonts.status === 'loaded') placeLabels();
+      prerender(); draw(performance.now(), true);
     }
 
     const placeAt = (s, now) => {
@@ -771,7 +807,6 @@
       const born = still ? 1 : clamp((now - birth) / 1600);
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       ctx.clearRect(0, 0, w, h);
-      if (dust) { ctx.globalAlpha = born; ctx.drawImage(dust, par.x * 3, par.y * 3, w, h); ctx.globalAlpha = 1; }
       if (ring) {
         const size = ring.width / dpr;
         ctx.save();
@@ -782,7 +817,22 @@
         ctx.globalAlpha = (mode === 'mag' ? 0.3 : 0.9) * easeOut(born);
         ctx.drawImage(ring, -size / 2, -size / 2, size, size);
         ctx.restore();
+        // Halka, yazıların ve düğmelerin arkasına girmeden söner
+        if (wide) {
+          ctx.save();
+          ctx.globalCompositeOperation = 'destination-out';
+          const left = ctx.createLinearGradient(geo.left - 60, 0, geo.left + 20, 0);
+          const low = ctx.createLinearGradient(0, geo.floor - 12, 0, geo.floor + 26);
+          left.addColorStop(0, '#000'); left.addColorStop(1, 'rgba(0,0,0,0)');
+          low.addColorStop(0, 'rgba(0,0,0,0)'); low.addColorStop(1, '#000');
+          // Yalnız halkanın değdiği alan silinir
+          const start = Math.max(0, geo.cx - geo.ring * z - 12);
+          ctx.fillStyle = left; ctx.fillRect(start, 0, geo.left + 20 - start, h);
+          ctx.fillStyle = low; ctx.fillRect(start, geo.floor - 12, w - start, h - geo.floor + 12);
+          ctx.restore();
+        }
       }
+      if (dust) { ctx.globalAlpha = born; ctx.drawImage(dust, par.x * 3, par.y * 3, w, h); ctx.globalAlpha = 1; }
       if (camTween) {
         const t = clamp((now - camTween.start) / 900), e = easeIO(t);
         for (const k of ['x', 'y', 'k']) cam[k] = camTween.from[k] + (camTween.to[k] - camTween.from[k]) * e;
@@ -843,17 +893,19 @@
         ctx.textAlign = 'center'; ctx.lineJoin = 'round';
         const paper = light ? '244,239,230' : '10,13,18';
         for (const g of groups) {
-          const x = geo.cx + (g.cx * geo.rx - cam.x) * cam.k + par.x * 4;
-          const y = geo.cy + ((g.cy + g.ry) * geo.ry - cam.y) * cam.k + par.y * 4 + (wide ? 9 : 7);
-          if (y < 70 || y > h - 10) continue;
+          const x = geo.cx + (g.cx * geo.rx + g.label.dx - cam.x) * cam.k + par.x * 4;
+          const y = geo.cy + (g.cy * geo.ry + g.label.dy - cam.y) * cam.k + par.y * 4;
           const on = g === active;
+          if (!g.label.ready) continue;
+          if (focus && g !== focus && cam.k > 1.15) continue; // yakınken yalnız bakılan tema
+          if (y < (wide ? 84 : 6) || y > h - 4 || (!g.label.fits && !(on && strong))) continue;
           const al = veil(x - 40) * t * (strong && !on ? 0.22 : 1);
-          ctx.font = `italic ${on ? 560 : 460} ${wide ? 15 : 11}px Fraunces, serif`;
+          ctx.font = labelFont(on);
           ctx.strokeStyle = `rgba(${paper},${al * 0.9})`; ctx.lineWidth = 4;
           const label = themeLabelOf(g.meta);
           ctx.strokeText(label, x, y);
-          ctx.fillStyle = on ? themeColor(g.meta).color : `rgba(${ink},${0.78 * al})`;
-          ctx.globalAlpha = on ? al : 1; ctx.fillText(label, x, y); ctx.globalAlpha = 1;
+          ctx.fillStyle = themeColor(g.meta).color; // ad ile küme aynı renkte
+          ctx.globalAlpha = al; ctx.fillText(label, x, y); ctx.globalAlpha = 1;
         }
         if (focus && cam.k > 1.35) {
           ctx.font = '500 11px "JetBrains Mono", monospace'; ctx.textAlign = 'left';
@@ -863,6 +915,7 @@
             const tw = ctx.measureText(s.repo.name).width;
             let [x, y] = s.p; x += 13; y += 4;
             if (x + tw > w - 30) x -= tw + 26;
+            if (x < 6) continue;
             if (used.some((u) => Math.abs(u.y - y) < 14 && x < u.x + u.w + 8 && x + tw > u.x - 8)) continue;
             used.push({ x, y, w: tw });
             ctx.strokeStyle = `rgba(${paper},.92)`; ctx.lineWidth = 4;
@@ -998,7 +1051,7 @@
     if ('IntersectionObserver' in window) new IntersectionObserver((en) => { visible = en[0].isIntersecting; }).observe(stage);
     window.addEventListener('resize', debounce(resize, 120), { passive: true });
     resize();
-    document.fonts?.ready.then(() => { prerender(); draw(performance.now(), true); });
+    document.fonts?.ready.then(() => { placeLabels(); prerender(); draw(performance.now(), true); });
     if (!REDUCED) requestAnimationFrame(frame);
   }
 
@@ -1582,7 +1635,9 @@
         ctx.globalAlpha = c.lit;
         ctx.fillStyle = '#f2ead8';
         ctx.font = 'italic 460 14px Fraunces, serif';
-        ctx.fillText(themeLabelOf(c.g.meta) + (searching && c.hits ? ` · ${c.hits}` : ''), c.x, c.y + c.r * 1.08 + 20);
+        const text = themeLabelOf(c.g.meta) + (searching && c.hits ? ` · ${c.hits}` : '');
+        const half = ctx.measureText(text).width / 2 + 8;
+        ctx.fillText(text, clamp(c.x, half, w - half), c.y + c.r * 1.08 + 20);
         ctx.globalAlpha = 1;
       }
       if (target) {
@@ -1603,7 +1658,7 @@
     window.addEventListener('resize', debounce(() => { if (open) { layout(); ring = null; kick(); } }, 100), { passive: true });
     return {
       open() {
-        open = window.innerWidth >= 1000; // dar ekranda panelin yanında yer yok
+        open = window.innerWidth >= 1100; // dar ekranda panelin yanında yer yok
         canvas.hidden = !open;
         if (!open) return;
         ring = null;

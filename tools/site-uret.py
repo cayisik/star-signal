@@ -1658,8 +1658,6 @@ def build_detail(repo: dict, idx: int, sections: list[dict], related: list[dict]
   <main>
     <header class="detail-hero">
       <canvas class="aurora detail-aurora" id="detailAurora" aria-hidden="true"></canvas>
-      <canvas class="feature-art detail-sky" data-slug="{esc(repo['slug'])}" aria-hidden="true"></canvas>
-      <span class="detail-watermark" aria-hidden="true">{index_str}</span>
       <div class="wrap">
         <nav class="crumbs" aria-label="Breadcrumb">
           <a href="{home_href}#katalog">{back_label}</a>
@@ -1679,6 +1677,7 @@ def build_detail(repo: dict, idx: int, sections: list[dict], related: list[dict]
               <span class="meta-item stars-item"><span class="star-glyph" aria-hidden="true">★</span>{stars}</span>
               <button class="meta-copy" type="button" data-copy-link><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M7.2 10.8a3.2 3.2 0 0 0 4.5 0l2.4-2.4a3.2 3.2 0 0 0-4.5-4.5l-1 1M10.8 7.2a3.2 3.2 0 0 0-4.5 0L3.9 9.6a3.2 3.2 0 0 0 4.5 4.5l1-1" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg><span>{copy_label}</span></button>
             </div>
+            <canvas class="feature-art detail-sky" data-slug="{esc(repo['slug'])}" aria-hidden="true"></canvas>
           </div>
           <aside class="verdict-card" id="karar" aria-label="{compass_label}">
             <div class="verdict-head">
