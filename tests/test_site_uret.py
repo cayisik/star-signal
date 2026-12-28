@@ -273,5 +273,36 @@ class LightweightBuildTest(unittest.TestCase):
             self.assertNotIn("og-card.svg", en_home)
 
 
+class HealthDeckTests(unittest.TestCase):
+    LINE = "- **Veri tarihi 2026-12-23:** Yıldız: **342.512** · Fork: **30.341** · Açık issue/PR: **244** (174 issue + 70 PR) · Son commit: **2026-12-12** · Son sürüm: **v7.1.0** (2026-12-12) · Son push: 2026-12-12 · Arşiv: hayır"
+
+    def test_numbers_stay_whole_and_notes_split(self):
+        health, rest = site_uret.split_health("## Repo sağlığı\n" + self.LINE + "\n- Değerlendirme: aktif.", "tr")
+        deck = site_uret.make_health_deck(health, "tr")
+        self.assertIn(">342.512</span>", deck)
+        self.assertIn(">244</span><small>174 issue + 70 PR</small>", deck)
+        self.assertIn("11 gün önce", deck)
+        self.assertEqual(rest, "## Repo sağlığı\n- Değerlendirme: aktif.")
+
+    def test_linked_dates_keep_their_source(self):
+        line = "- **Veri tarihi 2026-12-28:** Yıldız: **1606** · Fork: **94** · Açık issue/PR: **0** · Son commit: [2026-12-18](https://github.com/a/b/commit/1) · Son sürüm: [v0.2](https://github.com/a/b/releases/tag/v0.2) (2026-12-17) · Arşiv: hayır"
+        deck = site_uret.make_health_deck(site_uret.split_health(line, "tr")[0], "tr")
+        self.assertIn(">1.606</span>", deck)
+        self.assertIn('<a href="https://github.com/a/b/commit/1" target="_blank" rel="noopener noreferrer"><span>2026-12-18</span></a>', deck)
+        self.assertIn("2026-12-17 · 11 gün önce", deck)
+
+    def test_every_archive_review_gets_a_deck(self):
+        root = pathlib.Path(site_uret.__file__).resolve().parent.parent
+        for folder, lang, label in (("repos", "tr", "Veri tarihi"), ("repos_en", "en", "Data as of")):
+            for path in sorted((root / folder).glob("*.md")):
+                text = path.read_text(encoding="utf-8")
+                if f"\n- **{label} 2" in text:
+                    self.assertIsNotNone(site_uret.split_health(text, lang)[0], path.name)
+
+    def test_unreadable_line_is_left_alone(self):
+        text = "## Repo sağlığı\n- **Veri tarihi 2026-12-23:** ölçülemedi"
+        self.assertEqual(site_uret.split_health(text, "tr"), (None, text))
+
+
 if __name__ == "__main__":
     unittest.main()

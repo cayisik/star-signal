@@ -11,6 +11,7 @@ from __future__ import annotations
 import hashlib
 import html
 import json
+import math
 import os
 import re
 import shutil
@@ -153,7 +154,11 @@ I18N = {
         "stat_analiz": "analiz",
         "stat_tema": "tema",
         "stat_yildiz": "yıldız",
-        "obs_hint": "Üzerine gel, adını gör · Tıkla, analizi aç",
+        "obs_hint": "Üzerine gel, kararı gör · Tıkla, analizi aç",
+        "plate_no": "Levha I", "plate_cap": f"{TOTAL_COUNT} depo, parlaklık GitHub yıldızına göre",
+        "mode_label": "Harita düzeni", "mode_sky": "Takımyıldızı", "mode_mag": "Parlaklık", "mode_age": "Tazelik",
+        "motion_stop": "Hareketi durdur", "sky_side": "Gökteki yeri",
+        "ticker_label": "Öne çıkan incelemeler",
         "vitrin_kicker": "Vitrin",
         "vitrin_title": "Önce şu üçüne bak, <em>gerisi kendiliğinden gelir.</em>",
         "vitrin_sub": "En çok yıldız almış 20 depo arasından rastgele seçilen üç analiz. Hepsi tek tek okundu; kararları açık.",
@@ -191,7 +196,6 @@ I18N = {
         "foot_src": '<span class="foot-joke">yıldız sayısı bir öneri değildir</span>',
         "to_top": "Yukarı dön",
         "seal_text": f"STAR SIGNAL ✦ {TOTAL_COUNT} ANALİZ ✦ 14 TEMA ✦ KULLAN / KULLANMA ✦ TEK TEK OKUNDU ✦ ",
-        "intro_status": "Yükleniyor",
         "pal_ph": "Depo, tema ya da problem ara…",
         "pal_nav": "gez",
         "pal_open": "aç",
@@ -226,7 +230,11 @@ I18N = {
         "stat_analiz": "reviews",
         "stat_tema": "themes",
         "stat_yildiz": "stars",
-        "obs_hint": "Hover a star to inspect · Click to open",
+        "obs_hint": "Hover a star for the verdict · Click to open",
+        "plate_no": "Plate I", "plate_cap": f"{TOTAL_COUNT} repos, brightness by GitHub stars",
+        "mode_label": "Map layout", "mode_sky": "Constellations", "mode_mag": "Brightness", "mode_age": "Freshness",
+        "motion_stop": "Pause motion", "sky_side": "Place in the sky",
+        "ticker_label": "Featured reviews",
         "vitrin_kicker": "Featured",
         "vitrin_title": "Start with these three, <em>the rest follows naturally.</em>",
         "vitrin_sub": "Three randomly picked reviews from the top 20 most-starred repositories. Every repo read by hand; clear Ship / Skip calls.",
@@ -264,7 +272,6 @@ I18N = {
         "foot_src": '<span class="foot-joke">stars are not a recommendation</span>',
         "to_top": "Back to top",
         "seal_text": f"STAR SIGNAL ✦ {TOTAL_COUNT} REVIEWS ✦ 14 THEMES ✦ SHIP / SKIP ✦ READ BEFORE YOU STAR ✦ ",
-        "intro_status": "Loading",
         "pal_ph": "Search repo, theme, or problem…",
         "pal_nav": "move",
         "pal_open": "open",
@@ -407,7 +414,20 @@ MCP_I18N = {
         "home_sub": "Claude Code, Codex, Antigravity, OpenCode, T3 Code… tek URL, kurulum yok. Anlamakla uğraşma: metni kopyala, ajanına yapıştır.",
         "home_more": "Kurulumu gör",
         "home_prompt_label": "Ajanına yapıştır",
-        "home_copy_prompt": "Metni kopyala",
+        "home_copy_prompt": "Kurulum metnini kopyala",
+        "home_prompt_show": "Metni göster",
+        "scene_label": "Örnek oturum", "scene_you": "Sen", "scene_agent": "Ajan",
+        "scene_pause": "Duraklat", "scene_tabs": "MCP ile yapabileceklerin",
+        "scene_found": "{n} sonuç. İlk üçü:", "scene_sections": "Tam incelemede",
+        "scenes": {
+            "top": ("Öne çıkanlar", "Video üretimi için hangi repolara bakmalıyım?", "Video temasında en çok yıldız alan üç repo:"),
+            "search": ("Ara", "Animasyon yapmak istiyorum, ne önerirsin?", ""),
+            "review": ("İncele", "goose işime yarar mı?", "İncelemeyi okudum:"),
+            "themes": ("Temalar", "Arşivde hangi konular var?", "{n} repo, şu temalarda:"),
+            "filter": ("Süz", "Python ile yazılmış ses araçları var mı?", ""),
+            "compare": ("Karşılaştır", "hyperframes mi, hypit mi?", "İkisinin de incelemesine baktım:"),
+        },
+        "scene_query": "animasyon",
     },
     "en": {
         "page_title": "Star Signal MCP — connect the archive to your agent",
@@ -487,7 +507,20 @@ MCP_I18N = {
         "home_sub": "Claude Code, Codex, Antigravity, OpenCode, T3 Code… one URL, no install. Don't bother reading docs: copy the prompt, paste it into your agent.",
         "home_more": "See setup",
         "home_prompt_label": "Paste into your agent",
-        "home_copy_prompt": "Copy prompt",
+        "home_copy_prompt": "Copy setup prompt",
+        "home_prompt_show": "Show the prompt",
+        "scene_label": "Sample session", "scene_you": "You", "scene_agent": "Agent",
+        "scene_pause": "Pause", "scene_tabs": "What you can do with MCP",
+        "scene_found": "{n} results. The first three:", "scene_sections": "In the full review",
+        "scenes": {
+            "top": ("Top picks", "Which repos should I look at for making videos?", "The three most-starred repos in the video theme:"),
+            "search": ("Search", "I want to make animations. What do you suggest?", ""),
+            "review": ("Review", "Is goose right for me?", "I read the review:"),
+            "themes": ("Themes", "What topics are in the archive?", "{n} repos across these themes:"),
+            "filter": ("Filter", "Any audio tools written in Python?", ""),
+            "compare": ("Compare", "hyperframes or hypit?", "I checked both reviews:"),
+        },
+        "scene_query": "animation",
     },
 }
 
@@ -528,11 +561,12 @@ def slugify_tr(text: str) -> str:
     return text or "bolum"
 
 
-def fmt_num(n) -> str:
+def fmt_num(n, lang: str = "tr") -> str:
     try:
-        return f"{int(n):,}".replace(",", ".")
+        out = f"{int(n):,}"
     except (TypeError, ValueError):
         return "—"
+    return out if lang == "en" else out.replace(",", ".")
 
 
 def fmt_stars_compact(total_stars: int, lang: str = "tr") -> str:
@@ -707,6 +741,158 @@ def parse_sections(md_text: str) -> list[dict]:
 BRAND_SVG = """<svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="4.4" fill="currentColor"/><ellipse cx="16" cy="16" rx="13" ry="5.5" fill="none" stroke="currentColor" stroke-width="1.15" transform="rotate(-24 16 16)"/><circle cx="27.2" cy="9.4" r="1.6" fill="currentColor"/><path d="M16 1.8v2.6M16 27.6v2.6M4.2 11.2l2.2 1.1M25.6 19.7l2.2 1.1" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>"""
 
 
+HEALTH_LABELS = {
+    "tr": {"stars": "Yıldız", "forks": "Fork", "issues": "Açık issue", "commit": "Son commit", "release": "Son sürüm", "archived": "Arşiv",
+           "title": "Gözlem paneli", "asof": "Veri tarihi", "day": "gün önce", "same": "aynı gün", "none": "sürüm yok",
+           "orbit": "Merkez veri tarihi. Noktalar merkeze ne kadar yakınsa o kadar yeni.", "d": "gün"},
+    "en": {"stars": "Stars", "forks": "Forks", "issues": "Open issues", "commit": "Last commit", "release": "Latest release", "archived": "Archived",
+           "title": "Observation deck", "asof": "Data as of", "day": "days before", "same": "same day", "none": "no release",
+           "orbit": "The centre is the data date. The closer a point, the more recent it is.", "d": "days"},
+}
+
+
+def split_health(md: str, lang: str) -> tuple[dict | None, str]:
+    """Sağlık satırını ayrıştır. Okunamazsa metin olduğu gibi kalır."""
+    prefix = "Data as of" if lang == "en" else "Veri tarihi"
+    names = (
+        {"Stars": "stars", "Forks": "forks", "Open issues/PRs": "issues", "Open issues": "issues", "Last commit": "commit", "Latest release": "release", "Archived": "archived"}
+        if lang == "en" else
+        {"Yıldız": "stars", "Fork": "forks", "Açık issue/PR": "issues", "Açık issue": "issues", "Son commit": "commit", "Son sürüm": "release", "Arşiv": "archived"}
+    )
+    lines = md.splitlines()
+    for i, line in enumerate(lines):
+        m = re.match(rf"^- \*\*{prefix} (\d{{4}}-\d\d-\d\d):\*\*\s*(.*)$", line)
+        if not m:
+            continue
+        out: dict = {"asof": m.group(1), "issue_pr": "issue/PR" in line or "issues/PRs" in line}
+        rest = []
+        for part in m.group(2).split(" · "):
+            key, sep, val = part.partition(":")
+            field = names.get(key.strip().strip("*"))
+            if sep and field and field not in out:
+                link = re.search(r"\[([^\]]+)\]\((https://[^\s)]+)\)", val)
+                if link:  # kaynak bağlantısı panelde korunur
+                    out[field + "_url"] = link.group(2)
+                    val = val.replace(link.group(0), link.group(1))
+                out[field] = val.replace("**", "").replace("`", "").strip().rstrip(".")
+            elif not re.match(r"^(Son push|Last push|\[GitHub\])", part.strip().strip("*")):
+                rest.append(part)
+        if not (out.get("stars") and re.match(r"\d{4}-\d\d-\d\d", out.get("commit", ""))):
+            return None, md
+        # Tanınmayan parçalar kaybolmasın.
+        lines[i:i + 1] = ["- " + " · ".join(rest)] if rest else []
+        return out, "\n".join(lines)
+    return None, md
+
+
+def days_between(asof: str, text: str) -> int | None:
+    m = re.search(r"\d{4}-\d\d-\d\d", text or "")
+    if not m:
+        return None
+    return max(0, (date.fromisoformat(asof) - date.fromisoformat(m.group(0))).days)
+
+
+def make_health_deck(h: dict | None, lang: str) -> str:
+    if not h:
+        return ""
+    t = HEALTH_LABELS[lang]
+
+    def radius(days: int) -> float:
+        return 16 + 104 * min(1.0, math.log1p(days) / math.log1p(500))
+
+    def ago(days: int | None) -> str:
+        return "" if days is None else (t["same"] if days == 0 else f"{days} {t['day']}")
+
+    commit_days = days_between(h["asof"], h["commit"])
+    release = h.get("release") or ""
+    release_days = days_between(h["asof"], release)
+    rings = "".join(
+        f'<circle class="ho-ring" cx="140" cy="140" r="{radius(d):.1f}"/>'
+        f'<text class="ho-num" x="140" y="{140 + radius(d) + 11:.1f}">{d}</text>'
+        for d in (30, 90, 365)
+    )
+    ticks = "".join(
+        f'<path d="M140 {8 if a % 30 == 0 else 11}V15" transform="rotate({a} 140 140)"/>' for a in range(0, 360, 6)
+    )
+
+    def point(days: int | None, angle: float, cls: str, label: str) -> str:
+        if days is None:
+            return ""
+        r = radius(days)
+        x, y = 140 + math.cos(math.radians(angle)) * r, 140 + math.sin(math.radians(angle)) * r
+        right = math.cos(math.radians(angle)) > 0
+        return (
+            f'<g class="ho-point {cls}"><path class="ho-ray" d="M140 140L{x:.1f} {y:.1f}"/><circle cx="{x:.1f}" cy="{y:.1f}" r="5"/>'
+            f'<text x="{x + (10 if right else -10):.1f}" y="{y + 4:.1f}" text-anchor="{"start" if right else "end"}">{esc(label)}</text></g>'
+        )
+
+    orbit = (
+        f'<svg class="health-orbit" viewBox="0 0 280 280" aria-hidden="true"><g class="ho-ticks">{ticks}</g>'
+        f'<circle class="ho-edge" cx="140" cy="140" r="132"/>{rings}'
+        f'<path class="ho-core" d="M140 130l2.6 7.4 7.4 2.6-7.4 2.6-2.6 7.4-2.6-7.4-7.4-2.6 7.4-2.6z"/>'
+        f'{point(commit_days, -38, "is-commit", t["commit"])}{point(release_days, 152, "is-release", t["release"])}</svg>'
+    )
+
+    def gauge(label: str, value: str, note: str = "", long: bool = False, url: str = "") -> str:
+        # "244 (174 issue + 70 PR)" gibi değerlerde sayı büyük, açıklama küçük yazılır.
+        split = re.match(r"^(~?[\d.,]*\d\+?)(?:\s+|(?=\())(\D.*)$", value) if not long else None
+        if split:
+            value, note = split.group(1), " · ".join(x for x in (split.group(2).strip(" ()"), note) if x)
+        digits = re.sub(r"[.,]", "", value)
+        count = ""
+        if not long and digits.isdigit():
+            value = f"{int(digits):,}" if lang == "en" else f"{int(digits):,}".replace(",", ".")
+            count = f' data-count="{digits}"' if int(digits) > 0 else ""
+        text = f"<span{count}>{esc(value)}</span>"
+        if url:
+            text = f'<a href="{esc(url)}" target="_blank" rel="noopener noreferrer">{text}</a>'
+        return (
+            f'<div class="gauge"><dt>{esc(label)}</dt><dd class="{"is-long" if long else ""}">{text}'
+            + (f"<small>{esc(note)}</small>" if note else "") + "</dd></div>"
+        )
+
+    rel_name = re.sub(r"\s*\(\d{4}-\d\d-\d\d.*", "", release).strip()
+    rel_date = re.search(r"\d{4}-\d\d-\d\d", release)
+    rel_note = " · ".join(x for x in (rel_date.group(0) if rel_date else "", ago(release_days)) if x)
+    gauges = gauge(t["stars"], h["stars"])
+    if h.get("forks"):
+        gauges += gauge(t["forks"], h["forks"])
+    if h.get("issues"):
+        gauges += gauge(t["issues"] + ("/PR" if h.get("issue_pr") else ""), h["issues"])
+    gauges += gauge(t["commit"], h["commit"][:10], ago(commit_days), True, h.get("commit_url", ""))
+    gauges += gauge(t["release"], rel_name or t["none"], rel_note, True, h.get("release_url", ""))
+    if h.get("archived"):
+        gauges += gauge(t["archived"], h["archived"], "", True)
+    return f"""<section class="health-deck" aria-label="{t['title']}"><div class="wrap health-grid reveal">
+      <figure class="health-figure">{orbit}<figcaption>{t['orbit']}</figcaption></figure>
+      <div class="health-data"><div class="section-meta"><span class="section-folio">{t['title']}</span><span class="section-rule" aria-hidden="true"></span><span class="health-asof">{t['asof']} {h['asof']}</span></div>
+      <dl class="gauges">{gauges}</dl></div>
+    </div></section>"""
+
+
+def repo_age(health: str) -> int | None:
+    """Veri tarihinde son commit'in üzerinden geçen gün."""
+    m = re.search(r"Veri tarihi (\d{4}-\d\d-\d\d).*?Son commit: (\d{4}-\d\d-\d\d)", health)
+    return days_between(m.group(1), m.group(2)) if m else None
+
+
+def beam(stars: int | None, top: int) -> float:
+    """Logaritmik ışık çubuğu oranı."""
+    return round(math.log10(max(10, stars or 10)) / math.log10(max(100, top)), 3)
+
+
+COMPASS_SVG = """<svg class="compass" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="37"/><circle cx="40" cy="40" r="31" stroke-dasharray="1 4.41"/><path d="M40 12l5 23 23 5-23 5-5 23-5-23-23-5 23-5z"/><path d="M40 40L26 26M40 40l14-14M40 40l14 14M40 40L26 54"/><g class="compass-needle"><path d="M40 9l3.4 31H36.600z"/><path class="tail" d="M40 71l3.4-31H36.600z"/></g><circle class="hub" cx="40" cy="40" r="3"/></svg>"""
+
+INSTRUMENTS_SVG = """<svg class="instruments" viewBox="0 0 1200 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M0 148h1200M0 144h1200" stroke-opacity=".5"/>
+<g><path d="M96 144l34-66 34 66M130 78v66M108 122h44"/><path d="M62 84l116-46 8 20-116 46zM178 38l22-9 8 20-22 9M62 84l-14 6 5 13 17-3M96 71l8 20M146 51l8 20"/><circle cx="130" cy="72" r="7"/></g>
+<g><circle cx="350" cy="84" r="54"/><circle cx="350" cy="84" r="47" stroke-dasharray="1.500 5.350"/><circle cx="350" cy="84" r="39"/><circle cx="350" cy="68" r="22"/><path d="M296 84h108M350 30v108M314 46l72 76M386 46l-72 76"/><path d="M342 30v-10a8 8 0 0 1 16 0v10"/><circle cx="350" cy="84" r="4"/></g>
+<g><path d="M600 134v-14M570 144h60M582 134h36l6 10h-48z"/><circle cx="600" cy="68" r="52"/><ellipse cx="600" cy="68" rx="52" ry="16"/><ellipse cx="600" cy="68" rx="18" ry="52"/><ellipse cx="600" cy="68" rx="52" ry="14" transform="rotate(-32 600 68)"/><path d="M560 104l80-72"/><circle cx="600" cy="68" r="8"/><circle cx="640" cy="32" r="3"/></g>
+<g><path d="M850 30l-62 100M850 30l62 100M788 130q62 26 124 0M796 117q54 22 108 0M850 30v98M822 76h56"/><path d="M800 122l3 9M813 127l2 9M826 130l1 9M839 132v9M861 132v9M874 130l-1 9M887 127l-2 9M900 122l-3 9"/><circle cx="850" cy="28" r="6"/><path d="M836 66l28-12M832 58l8 18"/></g>
+<g><circle cx="1010" cy="96" r="14"/><path d="M1010 82a14 14 0 0 0 0 28 20 20 0 0 1 0-28"/><circle cx="1050" cy="80" r="14"/><path d="M1050 66v28"/><circle cx="1094" cy="72" r="16"/><path d="M1086 66h.1M1098 78h.1M1099 64h.1M1089 80h.1" stroke-width="3"/><circle cx="1138" cy="80" r="14"/><path d="M1138 66v28M1143 68v24M1148 71v18"/></g>
+</g></svg>"""
+
+
 def shell_head(
     title: str,
     description: str,
@@ -772,7 +958,8 @@ def shell_head(
   <meta name="twitter:image:alt" content="{esc(og_img_alt)}">{ld_block}
   <script>!function(){{try{{var t=localStorage.getItem('go-theme');if(t!=='dark'&&t!=='light')t='light';document.documentElement.dataset.theme=t;}}catch(e){{document.documentElement.dataset.theme='light';}}}}();</script>
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="/assets/fonts/fraunces-normal-300_900-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="speculationrules">{{"prefetch":[{{"where":{{"or":[{{"href_matches":"/repos/*"}},{{"href_matches":"/en/*"}},{{"href_matches":"/mcp-kurulum/*"}},{{"href_matches":"/"}}]}},"eagerness":"moderate"}}]}}</script>
+  <link rel="preload" href="/assets/fonts/manrope-normal-400_800-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/fonts.css?v={asset_ver('style')}">
   <link rel="stylesheet" href="/assets/style.css?v={asset_ver('style')}">
 {CF_ANALYTICS}
@@ -818,30 +1005,11 @@ def make_header(lang: str = "tr") -> str:
 </header>"""
 
 
-def make_intro(lang: str = "tr") -> str:
-    t = I18N[lang]
-    return f"""<div class="intro" id="intro" aria-hidden="true">
-  <div class="intro-frame">
-    <div class="intro-mark">
-      <svg viewBox="0 0 40 40" aria-hidden="true">
-        <circle cx="20" cy="20" r="17" fill="none" stroke="currentColor" stroke-opacity=".24" stroke-dasharray="2 4"/>
-        <ellipse cx="20" cy="20" rx="15" ry="6.2" fill="none" stroke="currentColor" stroke-width="1.15" transform="rotate(-24 20 20)"/>
-        <circle cx="20" cy="20" r="4.4" fill="currentColor"/>
-        <circle cx="33.4" cy="13.8" r="2" fill="currentColor"/>
-      </svg>
-    </div>
-    <div class="intro-word">Star<span>·</span>Signal</div>
-    <div class="intro-tag">{esc(t['tagline'])}</div>
-    <div class="intro-bar"><span id="introBar"></span></div>
-    <div class="intro-meta"><span>{esc(t['intro_status'])}</span><span id="introCount">000</span></div>
-  </div>
-</div>"""
-
-
 def make_palette(lang: str = "tr") -> str:
     t = I18N[lang]
     return f"""<div class="palette" id="palette" hidden>
   <div class="palette-backdrop" data-close-palette></div>
+  <canvas class="palette-sky" id="paletteSky" aria-hidden="true"></canvas>
   <div class="palette-panel" role="dialog" aria-modal="true" aria-label="{esc(t['search_btn'])}">
     <div class="palette-input-wrap">
       <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="5.6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m13.4 13.4 3.6 3.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
@@ -880,6 +1048,7 @@ def make_footer(lang: str = "tr") -> str:
   </svg>
 </div>"""
     return f"""<footer class="site-foot">
+  {INSTRUMENTS_SVG}
   <div class="wrap">
     <div class="foot-masthead">
       <div class="foot-brand">
@@ -907,7 +1076,102 @@ def make_footer(lang: str = "tr") -> str:
 {CURSOR_HTML}"""
 
 
-def build_index(catalog: dict, repos: list[dict], themes: dict, theme_order: list[str], lang: str = "tr") -> str:
+def mcp_fold(text: str) -> str:
+    """worker/repos.js içindeki fold ile aynı sadeleştirme."""
+    text = str(text or "").replace("İ", "i").replace("I", "i").lower().replace("ı", "i")
+    return re.sub(r"[\u0300-\u036f]", "", unicodedata.normalize("NFKD", text))
+
+
+def mcp_search(index: dict, query: str = "", theme: str = "", language: str = "") -> list[dict]:
+    """worker/repos.js searchRepos karşılığı: ana sayfadaki örnekler sunucunun gerçek cevabıyla aynı olsun."""
+    labels = {x["key"]: mcp_fold(f"{x['key']} {x['label']} {x['label_en']}") for x in index["themes"]}
+    terms = list(dict.fromkeys(mcp_fold(query).split()))
+    found = []
+    for r in index["repos"]:
+        if (theme and r["theme"] != theme) or (language and mcp_fold(r["language"]) != mcp_fold(language)):
+            continue
+
+        def both(key: str) -> str:
+            return f"{r[key]['tr']} {r[key]['en']}"
+
+        fields = (
+            (6, mcp_fold(f"{r['slug']} {r['name']}")),
+            (4, mcp_fold(both("title"))),
+            (3, f"{mcp_fold(r['theme'])} {labels.get(r['theme'], '')}"),
+            (2, mcp_fold(both("summary") + " " + " ".join(r["use_cases"]["tr"] + r["use_cases"]["en"]))),
+            (1, mcp_fold(both("verdict_use") + " " + both("verdict_skip"))),
+        )
+        if all(any(term in text for _, text in fields) for term in terms):
+            found.append((-sum(w for term in terms for w, text in fields if term in text), -r["stars"], r["slug"], r))
+    return [x[3] for x in sorted(found, key=lambda x: x[:3])]
+
+
+def make_mcp_scene(index: dict | None, themes: dict, lang: str) -> str:
+    """Ajan sahneleri: her cevap, gösterilen çağrının katalogdaki gerçek sonucudur."""
+    if not index:
+        return ""
+    t, m = I18N[lang], MCP_I18N[lang]
+    prefix = "/en/repos/" if lang == "en" else "/repos/"
+    by_slug = {r["slug"]: r for r in index["repos"]}
+    lang_arg = ', lang:"en"' if lang == "en" else ""
+
+    def pick(r: dict, key: str) -> str:
+        return r[key][lang] or r[key]["tr"]
+
+    def hit(r: dict, i: int, cls: str = "") -> str:
+        return (
+            f'<li class="scene-hit {cls}" style="--i:{i}"><a href="{prefix}{r["slug"]}/"><strong>{esc(r["name"])}</strong><span class="scene-stars">★ {fmt_num(r["stars"], lang)}</span></a>'
+            f'<p><b class="is-use">{esc(t["verdict_yes"])}</b>{esc(pick(r, "verdict_use"))}</p>'
+            f'<p><b class="is-skip">{esc(t["verdict_no"])}</b>{esc(pick(r, "verdict_skip"))}</p></li>'
+        )
+
+    def hits(rows: list[dict], cls: str = "") -> str:
+        return '<ol class="scene-hits">' + "".join(hit(r, i, cls) for i, r in enumerate(rows)) + "</ol>"
+
+    found = lambda rows: m["scene_found"].replace("{n}", str(len(rows)))
+    panes: list[tuple[str, list[str], str, str]] = []
+    top = mcp_search(index, theme="video")
+    if top:
+        panes.append(("top", [f'top_picks {{theme:"video", limit:3{lang_arg}}}'], "", hits(top[:3])))
+    rows = mcp_search(index, m["scene_query"])
+    if rows:
+        panes.append(("search", [f'search_repos {{query:"{m["scene_query"]}", limit:3{lang_arg}}}'], found(rows), hits(rows[:3])))
+    if "goose" in by_slug:
+        source = ROOT / ("repos_en" if lang == "en" else "repos") / "goose.md"
+        titles = [x["title"] for x in parse_sections(source.read_text(encoding="utf-8"))] if source.exists() else []
+        extra = "".join(f'<li class="scene-chip" style="--i:{i + 1}">{esc(x)}</li>' for i, x in enumerate(titles))
+        panes.append(("review", [f'get_repo_review {{slug:"goose"{lang_arg}}}'], "",
+                      hits([by_slug["goose"]], "is-long") + f'<p class="scene-note">{esc(m["scene_sections"])}</p><ul class="scene-chips">{extra}</ul>'))
+    live = [x for x in index["themes"] if x["count"]]
+    chips = "".join(
+        f'<li class="scene-chip" style="--i:{i / 3:.2f};--ad:{themes[x["key"]]["colorDark"]};--al:{themes[x["key"]]["colorLight"]}"><i></i>{esc(x["label_en"] if lang == "en" else x["label"])}<b>{x["count"]}</b></li>'
+        for i, x in enumerate(live)
+    )
+    panes.append(("themes", ["list_themes {}"], m["scenes"]["themes"][2].replace("{n}", str(index["count"])), f'<ul class="scene-chips is-themes">{chips}</ul>'))
+    rows = mcp_search(index, theme="ses", language="Python")
+    if rows:
+        panes.append(("filter", [f'search_repos {{theme:"ses", language:"Python", limit:3{lang_arg}}}'], found(rows), hits(rows[:3])))
+    if "hyperframes" in by_slug and "hypit" in by_slug:
+        panes.append(("compare", [f'get_repo_review {{slug:"{x}"{lang_arg}}}' for x in ("hyperframes", "hypit")], "",
+                      hits([by_slug["hyperframes"], by_slug["hypit"]], "is-long")))
+    body = tabs = ""
+    for i, (key, calls, answer, result) in enumerate(panes):
+        label, question, default_answer = m["scenes"][key]
+        body += (
+            f'<div class="scene-pane{" is-on" if i == 0 else ""}" id="scene-{key}">'
+            f'<p class="scene-line scene-q"><b>{esc(m["scene_you"])}</b><span>{esc(question)}</span></p>'
+            f'<p class="scene-line scene-call">{"".join(f"<code>{esc(c)}</code>" for c in calls)}</p>'
+            f'<p class="scene-line scene-a"><b>{esc(m["scene_agent"])}</b><span>{esc(answer or default_answer)}</span></p>{result}</div>'
+        )
+        tabs += f'<button type="button" data-scene="{i}" aria-pressed="{"true" if i == 0 else "false"}">{esc(label)}<i></i></button>'
+    return f"""<div class="scene" id="mcpScene">
+              <div class="scene-bar"><span class="mcp-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>{esc(m['scene_label'])}</span><button type="button" class="scene-replay" id="scenePause" hidden>{esc(m['scene_pause'])}</button></div>
+              <div class="scene-panes">{body}</div>
+              <div class="scene-tabs" role="group" aria-label="{esc(m['scene_tabs'])}">{tabs}</div>
+            </div>"""
+
+
+def build_index(catalog: dict, repos: list[dict], themes: dict, theme_order: list[str], lang: str = "tr", mcp_index: dict | None = None) -> str:
     t = I18N[lang]
     path = "/en/" if lang == "en" else "/"
     home_ld = {
@@ -955,28 +1219,30 @@ def build_index(catalog: dict, repos: list[dict], themes: dict, theme_order: lis
     total_stars = sum((r.get("stars") or 0) for r in catalog["repos"])
     stars_initial = fmt_stars_compact(total_stars, lang)
 
-    ticker_words = [
-        f"{len(repos)} {t['stat_analiz']}",
-        f"{len(themes)} {t['stat_tema']}",
-        f"{stars_initial} {t['stat_yildiz']}",
-        *t["ticker"],
-        *(theme_label(k) for k in theme_order[:6]),
-    ]
-    ticker_items = "".join(
-        f'<span class="ticker-item">{esc(w)}<span class="ticker-star" aria-hidden="true">✦</span></span>'
-        for w in ticker_words * 2
-    )
-    ticker_html = f'<div class="ticker" aria-hidden="true"><div class="ticker-track">{ticker_items}</div></div>'
+    top_repos = sorted(repos, key=lambda r: -(r.get("stars") or 0))
+    home_prefix = "/en/repos/" if lang == "en" else "/repos/"
 
+    def ticker_run(clone: bool) -> str:
+        attrs = ' aria-hidden="true"' if clone else ""
+        tab = ' tabindex="-1"' if clone else ""
+        return f'<div class="ticker-run"{attrs}>' + "".join(
+            f'<a class="ticker-item" href="{home_prefix}{r["slug"]}/"{tab} style="--ad:{themes[r["theme"]]["colorDark"]};--al:{themes[r["theme"]]["colorLight"]}">'
+            f'<i></i><strong>{esc(r["name"])}</strong><span>★ {fmt_num(r.get("stars"), lang)}</span><em>{esc(theme_label(r["theme"]))}</em></a>'
+            for r in top_repos[:14]
+        ) + "</div>"
+
+    ticker_html = f'<div class="ticker" role="region" aria-label="{esc(t["ticker_label"])}"><div class="ticker-track">{ticker_run(False)}{ticker_run(True)}</div></div>'
+
+    band_cls = ("", " is-italic is-gold", " is-outline", " is-italic")
     band_inner = "".join(
-        f'<span class="band-item{cls}">{esc(word)}</span><span class="band-star" aria-hidden="true">✦</span>'
-        for word, cls in t["band"] * 2
-    )
+        f'<span class="band-item{band_cls[i % 4]}">{esc(r["name"])}</span><span class="band-star">✦</span>'
+        for i, r in enumerate(top_repos[14:26])
+    ) * 2
     band_html = f'<div class="band" aria-hidden="true"><div class="band-track">{band_inner}</div></div>'
 
     constellation_pills = "".join(
         f'<button type="button" class="sky-pill" data-sky-theme="{k}" style="--ad:{themes[k]["colorDark"]};--al:{themes[k]["colorLight"]}"><i></i><span>{esc(theme_label(k))}</span></button>'
-        for k in theme_order[:7]
+        for k in theme_order if any(r["theme"] == k for r in repos)
     )
 
     top20 = sorted(repos, key=lambda r: -(r.get("stars") or 0))[:20]
@@ -994,7 +1260,7 @@ def build_index(catalog: dict, repos: list[dict], themes: dict, theme_order: lis
         return f"""<a class="{cls}" href="{href}" style="{style}">
           <div class="feature-visual">
             <canvas class="feature-art" data-art="{art}" data-theme="{r['theme']}" aria-hidden="true"></canvas>
-            <span class="feature-stars"><span aria-hidden="true">★</span> {fmt_num(r.get('stars'))}</span>
+            <span class="feature-stars"><span aria-hidden="true">★</span> {fmt_num(r.get('stars'), lang)}</span>
           </div>
           <div class="feature-copy">
             <p class="feature-kicker">
@@ -1048,18 +1314,20 @@ def build_index(catalog: dict, repos: list[dict], themes: dict, theme_order: lis
         f'<a class="repo-card" href="{repo_prefix}{r["slug"]}/" style="--ad:{themes[r["theme"]]["colorDark"]};--al:{themes[r["theme"]]["colorLight"]};--rd:{themes[r["theme"]]["rgbDark"]};--rl:{themes[r["theme"]]["rgbLight"]}">'
         f'<div class="rc-top"><div class="rc-left"><span class="rc-no">#{str(r["idx"]).zfill(3)}</span>'
         f'<span class="rc-theme"><i></i>{esc(theme_label(r["theme"]))}</span></div>'
-        f'<span class="rc-stars"><span aria-hidden="true">★</span>{fmt_num(r.get("stars"))}</span></div>'
+        f'<span class="rc-stars"><span aria-hidden="true">★</span>{fmt_num(r.get("stars"), lang)}</span></div>'
         f'<h3 class="rc-name">{esc(r["name"])}</h3>'
         f'<p class="rc-sub">{esc(r["subtitle_en"] if lang == "en" else r["subtitle"])}</p>'
         f'<div class="rc-verdict"><span class="rc-vbadge">{esc(t["verdict_yes"])}</span>'
         f'<p class="rc-vtext">{esc(r["verdict_use_en"] if lang == "en" else r["verdict_use"])}</p></div>'
         f'<div class="rc-foot"><div class="rc-tags"><span>{esc(r.get("language") or "—")}</span><span>·</span><span>{esc(r.get("license") or no_lic)}</span></div>'
+        f'<span class="rc-beam" aria-hidden="true" style="--v:{beam(r.get("stars"), top_repos[0].get("stars") or 0)}"></span>'
         f'<span class="rc-arrow" aria-hidden="true">↗</span></div></a>'
         for r in ssr_sorted
     )
 
     m = MCP_I18N[lang]
     mcp_path = "/en/mcp-setup/" if lang == "en" else "/mcp-kurulum/"
+    scene_html = make_mcp_scene(mcp_index, themes, lang)
     mcp_callout = f"""<section class="mcp-cta" id="mcp" aria-labelledby="mcpCtaTitle">
       <div class="wrap">
         <div class="mcp-cta-grid reveal">
@@ -1072,19 +1340,17 @@ def build_index(catalog: dict, repos: list[dict], themes: dict, theme_order: lis
             <p class="mcp-cta-sub">{esc(m['home_sub'])}</p>
             <div class="mcp-cta-actions">
               <a class="btn-brass" href="{mcp_path}"><span class="btn-spark" aria-hidden="true">✦</span><span>{esc(m['home_more'])}</span></a>
+              <button class="btn-outline mcp-copy-wide" type="button" data-copy-target="#mcpQuickPrompt"><span data-copy-label role="status">{esc(m['home_copy_prompt'])}</span></button>
             </div>
+            <details class="mcp-prompt-more"><summary>{esc(m['home_prompt_show'])}</summary><pre class="mcp-prompt-body mcp-prompt-body-sm"><code id="mcpQuickPrompt">{esc(MCP_QUICK_PROMPT[lang])}</code></pre></details>
           </div>
           <div class="mcp-cta-card">
+            {scene_html}
             <div class="mcp-endpoint-box mcp-cta-endpoint">
               <span class="mcp-endpoint-label">{esc(m['endpoint_label'])}</span>
               <code id="mcpEndpointHome">{MCP_ENDPOINT}</code>
-              <button class="mcp-copy-btn mcp-copy-small" type="button" data-copy-target="#mcpEndpointHome"><span data-copy-label>{esc(m['copy'])}</span></button>
+              <button class="mcp-copy-btn mcp-copy-small" type="button" data-copy-target="#mcpEndpointHome"><span data-copy-label role="status">{esc(m['copy'])}</span></button>
             </div>
-            <div class="mcp-cta-prompt-head">
-              <span class="mcp-prompt-label">{esc(m['home_prompt_label'])}</span>
-              <button class="mcp-copy-btn mcp-copy-small" type="button" data-copy-target="#mcpQuickPrompt"><span data-copy-label>{esc(m['home_copy_prompt'])}</span></button>
-            </div>
-            <pre class="mcp-prompt-body mcp-prompt-body-sm"><code id="mcpQuickPrompt">{esc(MCP_QUICK_PROMPT[lang])}</code></pre>
           </div>
         </div>
       </div>
@@ -1093,12 +1359,16 @@ def build_index(catalog: dict, repos: list[dict], themes: dict, theme_order: lis
 <body class="page-home">
   <a class="skip-link" href="#katalog">{esc(t['nav_katalog'])}</a>
   <div class="grain" aria-hidden="true"></div>
-  {make_intro(lang)}
   <div class="read-progress" aria-hidden="true"><span id="readProgress"></span></div>
   {make_header(lang)}
   <main>
     <section class="hero" id="ust" aria-label="Intro">
       <canvas id="aurora" class="aurora" aria-hidden="true"></canvas>
+      <div class="obs-stage" id="obsStage">
+        <canvas id="starMap" class="star-map" role="img" aria-label="{esc(t['plate_cap'])}"></canvas>
+        <div class="star-tooltip" id="starTip" hidden></div>
+      </div>
+      <div class="plate" aria-hidden="true"><i class="pl-t"></i><i class="pl-r"></i><i class="pl-b"></i><i class="pl-l"></i><b class="pc tl">✦</b><b class="pc tr">✦</b><b class="pc bl">✦</b><b class="pc br">✦</b></div>
       <div class="wrap hero-grid">
         <div class="hero-copy">
           <h1 class="hero-title">
@@ -1134,17 +1404,15 @@ def build_index(catalog: dict, repos: list[dict], themes: dict, theme_order: lis
           </div>
         </div>
 
-        <div class="hero-observatory" id="heroObservatory">
-          <div class="obs-stage" id="obsStage">
-            <canvas id="starMap" class="star-map" aria-label="Star map"></canvas>
-            <div class="star-tooltip" id="starTip" hidden></div>
+        <div class="hero-controls">
+          <div class="sky-pills" id="skyPills">{constellation_pills}</div>
+          <div class="obs-foot"><span class="plate-cap"><b>{esc(t['plate_no'])}</b> {esc(t['plate_cap'])}</span>
+          <div class="obs-modes" role="group" aria-label="{esc(t['mode_label'])}">
+            <button type="button" data-sky-mode="sky" aria-pressed="true">{esc(t['mode_sky'])}</button>
+            <button type="button" data-sky-mode="mag" aria-pressed="false">{esc(t['mode_mag'])}</button>
+            <button type="button" data-sky-mode="age" aria-pressed="false">{esc(t['mode_age'])}</button>
           </div>
-          <div class="obs-foot">
-            <span class="obs-hint">{esc(t['obs_hint'])}</span>
-            <div class="sky-pills" id="skyPills">
-              {constellation_pills}
-            </div>
-          </div>
+          <span class="obs-hint">{esc(t['obs_hint'])}</span><button type="button" class="motion-toggle" id="motionToggle" aria-pressed="false">{esc(t['motion_stop'])}</button></div>
         </div>
       </div>
     </section>
@@ -1175,9 +1443,7 @@ def build_index(catalog: dict, repos: list[dict], themes: dict, theme_order: lis
               <span class="side-count">{len(themes)}</span>
             </div>
             <div class="theme-list" id="themeChips" role="group" aria-label="{esc(t['side_label'])}"></div>
-            <div class="side-note">
-              <p>{t['side_note']}</p>
-            </div>
+            <figure class="side-sky"><canvas id="sideSky" aria-hidden="true"></canvas><figcaption><span>{esc(t['sky_side'])}</span><span id="sideSkyCount">{len(repos)} / {len(repos)}</span></figcaption></figure>
           </aside>
 
           <div class="catalog-main">
@@ -1236,7 +1502,7 @@ def build_index(catalog: dict, repos: list[dict], themes: dict, theme_order: lis
             <h2 id="yontemTitle">{t['yontem_title']}</h2>
             <p>{esc(t['yontem_sub'])}</p>
           </div>
-          <ol class="method-list">
+          <ol class="method-list"><svg class="method-path" viewBox="0 0 90 300" preserveAspectRatio="none" aria-hidden="true"><path d="M26 0L26 50L66 150L26 250L26 300" vector-effect="non-scaling-stroke"/></svg>
             <li class="reveal" style="--d:.04s"><span class="m-no">01</span><div><h3>{esc(t['m1_t'])}</h3><p>{esc(t['m1_p'])}</p></div></li>
             <li class="reveal" style="--d:.1s"><span class="m-no">02</span><div><h3>{esc(t['m2_t'])}</h3><p>{esc(t['m2_p'])}</p></div></li>
             <li class="reveal" style="--d:.16s"><span class="m-no">03</span><div><h3>{esc(t['m3_t'])}</h3><p>{esc(t['m3_p'])}</p></div></li>
@@ -1254,7 +1520,7 @@ def build_index(catalog: dict, repos: list[dict], themes: dict, theme_order: lis
     return body
 
 
-def build_detail(repo: dict, idx: int, sections: list[dict], related: list[dict], themes: dict, lang: str = "tr") -> str:
+def build_detail(repo: dict, idx: int, sections: list[dict], related: list[dict], themes: dict, lang: str = "tr", health: dict | None = None) -> str:
     t = I18N[lang]
     tmeta = themes[repo["theme"]]
     name = repo["name"]
@@ -1263,7 +1529,7 @@ def build_detail(repo: dict, idx: int, sections: list[dict], related: list[dict]
     verdict_skip = repo["verdict_skip_en"] if lang == "en" else repo["verdict_skip"]
     index_str = str(idx).zfill(3)
     theme_label = tmeta["labelEn"] if lang == "en" else tmeta["label"]
-    stars = fmt_num(repo.get("stars"))
+    stars = fmt_num(repo.get("stars"), lang)
     home_href = "/en/" if lang == "en" else "/"
     repo_prefix = "/en/repos/" if lang == "en" else "/repos/"
     data_file = "data-en.js" if lang == "en" else "data.js"
@@ -1273,11 +1539,18 @@ def build_detail(repo: dict, idx: int, sections: list[dict], related: list[dict]
         for sec in sections
     )
     sec_html = []
-    for sec in sections:
-        sec_html.append(
+    i = 0
+    pair_ids = ({"avantajlar", "dezavantajlar"}, {"pros", "cons"})
+    while i < len(sections):
+        chunk = sections[i:i + 2]
+        paired = len(chunk) == 2 and {c["id"] for c in chunk} in pair_ids
+        blocks = "".join(
             f'<section class="prose-block reveal" id="{sec["id"]}" data-kind="{sec["kind"]}">'
             f'<h2>{esc(sec["title"])}</h2>{sec["html"]}</section>'
+            for sec in (chunk if paired else chunk[:1])
         )
+        sec_html.append(f'<div class="scales">{blocks}</div>' if paired else blocks)
+        i += 2 if paired else 1
     related_html = "".join(
         f'<a class="mini-card" href="{repo_prefix}{r["slug"]}/" style="--ad:{r["colorDark"]};--al:{r["colorLight"]};--rd:{r["rgbDark"]};--rl:{r["rgbLight"]}">'
         f'<span class="mini-top"><span class="mini-no">#{r["idx"]}</span><span class="mini-theme"><i></i><span>{esc(r["theme_label_en"] if lang == "en" else r["theme_label"])}</span></span></span>'
@@ -1385,9 +1658,7 @@ def build_detail(repo: dict, idx: int, sections: list[dict], related: list[dict]
   <main>
     <header class="detail-hero">
       <canvas class="aurora detail-aurora" id="detailAurora" aria-hidden="true"></canvas>
-      <div class="detail-orbit" aria-hidden="true">
-        <span class="orbit-ring r1"></span><span class="orbit-ring r2"></span><span class="orbit-ring r3"></span><span class="orbit-star"></span>
-      </div>
+      <canvas class="feature-art detail-sky" data-slug="{esc(repo['slug'])}" aria-hidden="true"></canvas>
       <span class="detail-watermark" aria-hidden="true">{index_str}</span>
       <div class="wrap">
         <nav class="crumbs" aria-label="Breadcrumb">
@@ -1409,10 +1680,10 @@ def build_detail(repo: dict, idx: int, sections: list[dict], related: list[dict]
               <button class="meta-copy" type="button" data-copy-link><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M7.2 10.8a3.2 3.2 0 0 0 4.5 0l2.4-2.4a3.2 3.2 0 0 0-4.5-4.5l-1 1M10.8 7.2a3.2 3.2 0 0 0-4.5 0L3.9 9.6a3.2 3.2 0 0 0 4.5 4.5l1-1" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg><span>{copy_label}</span></button>
             </div>
           </div>
-          <aside class="verdict-card" aria-label="{compass_label}">
+          <aside class="verdict-card" id="karar" aria-label="{compass_label}">
             <div class="verdict-head">
-              <span class="verdict-label"><span class="verdict-compass" aria-hidden="true">✦</span><span>{compass_label}</span></span>
-              <span class="verdict-code">{compass_code}</span>
+              {COMPASS_SVG}
+              <span class="verdict-label"><strong>{compass_label}</strong><span class="verdict-code">{compass_code}</span></span>
             </div>
             <div class="verdict-row verdict-use">
               <span class="verdict-badge"><span class="vb-mark" aria-hidden="true">✓</span><span>{esc(t['verdict_yes'])}</span></span>
@@ -1427,11 +1698,14 @@ def build_detail(repo: dict, idx: int, sections: list[dict], related: list[dict]
       </div>
     </header>
 
+    {make_health_deck(health, lang)}
+
     <div class="detail-body-wrap">
       <div class="wrap detail-body">
         <aside class="toc" aria-label="{toc_label}">
           <p class="toc-title">{toc_label}</p>
           <nav class="toc-links">{toc}</nav>
+          <a class="toc-verdict" id="tocVerdict" href="#karar"><span class="is-use"><b>✓ {esc(t['verdict_yes'])}</b>{esc(verdict_use)}</span><span class="is-skip"><b>× {esc(t['verdict_no'])}</b>{esc(verdict_skip)}</span></a>
           <div class="toc-source"><span>{src_label}</span><code>{esc(repo['file'])}</code></div>
         </aside>
         <article class="article" id="analiz">
@@ -1595,7 +1869,7 @@ def build_mcp_setup(lang: str = "tr", repo_count: int = 0) -> str:
           </div>
           <aside class="mcp-hero-aside" aria-label="{esc(t['aside_label'])}">
             <p class="mcp-aside-label">{esc(t['aside_label'])}</p>
-            <ul class="mcp-tool-list">{aside_tools}</ul>
+            <div class="mcp-signal"><div class="mcp-hub" aria-hidden="true">{BRAND_SVG}</div><svg class="mcp-wires" id="mcpWires" aria-hidden="true"></svg><ul class="mcp-tool-list">{aside_tools}</ul></div>
           </aside>
         </div>
       </div>
@@ -1636,7 +1910,7 @@ def build_mcp_setup(lang: str = "tr", repo_count: int = 0) -> str:
             <p class="section-sub">{esc(t['clients_lede'])}</p>
           </div>
         </header>
-        <div class="mcp-client-grid">{''.join(client_cards)}</div>
+        <div class="mcp-client-grid" id="mcpClients" data-label="{esc(t['clients_kicker'])}">{''.join(client_cards)}</div>
         <p class="mcp-clients-note reveal">{inline_md(t['clients_note'])}</p>
       </div>
     </section>
@@ -1698,7 +1972,7 @@ def build_mcp_data(
     generated,
     en_md_cache: dict[str, str | None] | None = None,
     en_fields_cache: dict[str, tuple[str, list[str]]] | None = None,
-) -> None:
+) -> dict:
     """Write dist/mcp-data/{index.json,reviews/*.md} for the /mcp worker."""
     out = DIST / "mcp-data"
     reviews = out / "reviews"
@@ -1766,6 +2040,7 @@ def build_mcp_data(
         json.dumps(index, ensure_ascii=False, separators=(",", ":")),
         encoding="utf-8",
     )
+    return index
 
 
 def build() -> None:
@@ -1841,18 +2116,11 @@ def build() -> None:
             "license": r.get("license") or "",
             "stars": r.get("stars") or 0,
             "theme": r["theme"],
-            "themeLabel": meta["label"],
-            "themeLabelEn": meta["labelEn"],
-            "colorDark": meta["colorDark"],
-            "rgbDark": meta["rgbDark"],
-            "colorLight": meta["colorLight"],
-            "rgbLight": meta["rgbLight"],
             "idx": str(r["idx"]).zfill(3),
-            "file": r["file"],
+            "age": repo_age(r.get("health") or ""),
         }
         client_repos_tr.append({
             **base,
-            "title": r["title"],
             "subtitle": r["subtitle"],
             "summary": r.get("summary") or "",
             "verdict_use": r.get("verdict_use") or "",
@@ -1860,7 +2128,6 @@ def build() -> None:
         })
         client_repos_en.append({
             **base,
-            "title": f"{r['name']} — {r['subtitle_en']}",
             "subtitle": r["subtitle_en"],
             "summary": en_fields_cache[r["slug"]][0],
             "verdict_use": r["verdict_use_en"],
@@ -1868,18 +2135,20 @@ def build() -> None:
         })
 
     total_stars = sum(c["stars"] for c in client_repos_tr)
-    data_js = "window.__ARCHIVE__ = " + json.dumps({
-        "themes": theme_payload,
-        "themeOrder": theme_order,
-        "repos": client_repos_tr,
-        "totalStars": total_stars,
-    }, ensure_ascii=False, separators=(",", ":")) + ";\n"
-    data_en_js = "window.__ARCHIVE__ = " + json.dumps({
-        "themes": theme_payload,
-        "themeOrder": theme_order,
-        "repos": client_repos_en,
-        "totalStars": total_stars,
-    }, ensure_ascii=False, separators=(",", ":")) + ";\n"
+    def archive_js(repos_payload: list[dict]) -> str:
+        payload = json.dumps({
+            "themes": theme_payload,
+            "themeOrder": theme_order,
+            "repos": repos_payload,
+            "totalStars": total_stars,
+        }, ensure_ascii=False, separators=(",", ":"))
+        # JSON.parse büyük veride nesne sabitinden hızlı çözülür.
+        text = payload.replace("\\", "\\\\").replace("'", "\\'").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
+        return f"window.__ARCHIVE__ = JSON.parse('{text}');\n"
+
+    data_js, data_en_js = archive_js(client_repos_tr), archive_js(client_repos_en)
+    # Sürüm, dosyanın kendisinden: uzun önbellekte bayat veri kalmasın.
+    _VERS["data"] = hashlib.sha1((data_js + data_en_js).encode("utf-8")).hexdigest()[:8]
 
     if DIST.exists():
         shutil.rmtree(DIST)
@@ -1897,18 +2166,31 @@ def build() -> None:
     favicon = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#171512"/><circle cx="16" cy="16" r="4.4" fill="#e8b668"/><ellipse cx="16" cy="16" rx="12.5" ry="5.4" fill="none" stroke="#e8b668" stroke-width="1.15" transform="rotate(-24 16 16)"/><circle cx="27" cy="9.6" r="1.6" fill="#f4efe6"/></svg>"""
     (assets / "favicon.svg").write_text(favicon, encoding="utf-8")
 
+    mcp_index = build_mcp_data(
+        ordered,
+        themes,
+        theme_order,
+        counts,
+        en_map,
+        catalog.get("generated", ""),
+        en_md_cache=en_md_cache,
+        en_fields_cache=en_fields_cache,
+    )
+
     # Turkish home (default) + English home (/en/)
-    (DIST / "index.html").write_text(build_index(catalog, ordered, themes, theme_order, lang="tr"), encoding="utf-8")
+    (DIST / "index.html").write_text(build_index(catalog, ordered, themes, theme_order, lang="tr", mcp_index=mcp_index), encoding="utf-8")
     en_dir = DIST / "en"
     en_dir.mkdir(parents=True, exist_ok=True)
-    (en_dir / "index.html").write_text(build_index(catalog, ordered, themes, theme_order, lang="en"), encoding="utf-8")
+    (en_dir / "index.html").write_text(build_index(catalog, ordered, themes, theme_order, lang="en", mcp_index=mcp_index), encoding="utf-8")
 
     for r in ordered:
         md_tr = (ROOT / r["file"]).read_text(encoding="utf-8")
-        sections_tr = parse_sections(md_tr)
+        health_tr, body_tr = split_health(md_tr, "tr")
+        sections_tr = parse_sections(body_tr)
 
         md_en = en_md_cache[r["slug"]] if en_md_cache.get(r["slug"]) is not None else md_tr
-        sections_en = parse_sections(md_en)
+        health_en, body_en = split_health(md_en, "en")
+        sections_en = parse_sections(body_en)
 
         siblings = [x for x in ordered if x["theme"] == r["theme"] and x["slug"] != r["slug"]]
         siblings.sort(key=lambda x: -(x.get("stars") or 0))
@@ -1931,11 +2213,11 @@ def build() -> None:
 
         dest_tr = DIST / "repos" / r["slug"] / "index.html"
         dest_tr.parent.mkdir(parents=True, exist_ok=True)
-        dest_tr.write_text(build_detail(r, r["idx"], sections_tr, related, themes, lang="tr"), encoding="utf-8")
+        dest_tr.write_text(build_detail(r, r["idx"], sections_tr, related, themes, lang="tr", health=health_tr), encoding="utf-8")
 
         dest_en = DIST / "en" / "repos" / r["slug"] / "index.html"
         dest_en.parent.mkdir(parents=True, exist_ok=True)
-        dest_en.write_text(build_detail(r, r["idx"], sections_en, related, themes, lang="en"), encoding="utf-8")
+        dest_en.write_text(build_detail(r, r["idx"], sections_en, related, themes, lang="en", health=health_en), encoding="utf-8")
 
     (DIST / "404.html").write_text(build_404(), encoding="utf-8")
 
@@ -1995,7 +2277,9 @@ def build() -> None:
         "  Permissions-Policy: camera=(), microphone=(), geolocation=()\n\n"
         "/assets/fonts/*\n"
         "  Cache-Control: public, max-age=31536000, immutable\n\n"
-        "/mcp-data/*\n"
+        # Bu dosyalar HTML'de içerik özetiyle (?v=) çağrılır.
+        + "".join(f"/assets/{name}\n  Cache-Control: public, max-age=31536000, immutable\n\n" for name in ("app.js", "style.css", "fonts.css", "data.js", "data-en.js"))
+        +         "/mcp-data/*\n"
         "  X-Robots-Tag: noindex\n",
         encoding="utf-8",
     )
@@ -2025,16 +2309,6 @@ def build() -> None:
         + "\n</urlset>\n"
     )
     (DIST / "sitemap.xml").write_text(sitemap_xml, encoding="utf-8")
-    build_mcp_data(
-        ordered,
-        themes,
-        theme_order,
-        counts,
-        en_map,
-        catalog.get("generated", ""),
-        en_md_cache=en_md_cache,
-        en_fields_cache=en_fields_cache,
-    )
     # Hash only review inputs. Build timestamps and unrelated page edits must not trigger a sync.
     manifest = {}
     for repo in catalog["repos"]:
