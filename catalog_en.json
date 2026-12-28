@@ -835,9 +835,9 @@
     "verdict_skip": "You can't tolerate beta risks, you require a mature and extensive template library, signed builds or Windows ARM support are mandatory, or you're moving into professional color-grading workflows."
   },
   "context-mode": {
-    "subtitle": "Cross-agent context-saving plugin that processes tool output locally without flooding the context window",
-    "verdict_use": "In macOS/Linux workflows where long, output-heavy sessions (tests, logs, browser, large JSON/API) bloat context and hit compaction; install it in one project and verify actual savings with /ctx-stats before rolling it out.",
-    "verdict_skip": "For short, code-only sessions; on Windows if you have zero tolerance for hangs/cancellation bugs; if ELv2 conflicts with your licensing policy; if you mistake the sandbox for a real security boundary; or on projects pinned below Node 24.15.0 without upgrading."
+    "subtitle": "Local search over tool output for coding agents",
+    "verdict_use": "If your agent repeatedly revisits large results.",
+    "verdict_skip": "If retaining raw output locally is prohibited."
   },
   "craft-anything": {
     "subtitle": "Open-source Rust desktop app and CLI/MCP engine that inspects a website, app, or game and drives an AI coding agent to build a clean-room replica",
@@ -880,9 +880,9 @@
     "verdict_skip": "If you require a stable, notarized macOS build (currently in preview); if you expect a full drag-gesture experience on Linux Wayland; if you don't want to rely on a brand-new, fast-changing project for critical workflows; or if a mature, single-purpose tool for one format is enough."
   },
   "freefall": {
-    "subtitle": "Open-source desktop agent that listens to your voice, sees your screen, and clicks/types for you (an alternative to OpenAI Skydive)",
-    "verdict_use": "If you want voice-driven screen automation on Mac while picking your own cloud or local model—without Skydive's Pro pricing or single-vendor lock-in—and you're willing to start risk-free with Dry-run/Guide before running in Background mode.",
-    "verdict_skip": "If you can't send sensitive data to cloud models and don't trust local model quality; if you're on an Intel Mac; if you require a signed, mature product with low issue counts and Windows/Linux stability; or if you don't want permission/approval overhead for simple one-off tasks."
+    "subtitle": "A voice agent that acts on your desktop using screen context",
+    "verdict_use": "If you can supervise voice-driven tasks that depend on screen context.",
+    "verdict_skip": "If every run requires the same exact sequence without errors."
   },
   "gods-eye-view": {
     "subtitle": "open-source spatial intelligence simulator that unifies real public signals (flights, ships, satellites, cameras, earthquakes, weather) in a single cockpit on a photorealistic 3D globe in the browser",
@@ -965,9 +965,9 @@
     "verdict_skip": "You're a solo developer or don't want to run Docker + Postgres + Node 24 infrastructure; the \"early, experimental\" disclaimer and 1,381 open issues/PRs feel too risky; you require hardened multi-tenant security guarantees; you want to contribute via standard code PRs."
   },
   "rattle": {
-    "subtitle": "dependently typed, end-to-end verified systems programming language with Rust-like syntax",
-    "verdict_use": "You're researching formal verification, dependent types, or verified compilers; you can spare 32 GiB RAM and several hours; you want to study and learn from Rattle examples, AnTT, or the x86 model; you want an early look at proof-assisted coding in the LLM era.",
-    "verdict_skip": "Production, safety-critical, or untrusted code verification (explicitly forbidden by the README); you need a maintained project with releases and open contributions; you need non-x86-64 Linux targets or prebuilt binaries/a package manager; low-resource machines or fast turnaround work."
+    "subtitle": "An experimental systems language that carries proofs to machine code",
+    "verdict_use": "You study compiler proofs on trusted examples.",
+    "verdict_skip": "You need production support or verification of untrusted code."
   },
   "rea-video": {
     "subtitle": "agent skill that analyzes a video frame by frame to reverse-engineer how each scene was made (filmed / AI / code) and how to reproduce it",
@@ -1292,7 +1292,7 @@
   "astryx": {
     "subtitle": "Meta's open source, fully customizable, agent-ready React design system",
     "verdict_use": "If you can move to React 19 and are starting a new app where agents will write the UI, or you want an MIT-licensed, actively maintained design system with 150+ accessible components, easy CSS-variable theming and strong agent tooling.",
-    "verdict_skip": "If you cannot upgrade from React 18 or older; if you need a mature 1.x library with a wide, non-breaking version range; if you lack the maintenance capacity to follow daily releases; or if known issues like the Chrome 133 Android freeze could block production."
+    "verdict_skip": "If you cannot upgrade from React 18 or older; if you need a mature 1.x library with a wide, non-breaking version range; or if you lack the maintenance capacity to follow daily releases."
   },
   "magnitude": {
     "subtitle": "open-source inference engine that tiers models across GPU, RAM, and SSD to run on everyday Macs and PCs",
@@ -1315,14 +1315,14 @@
     "verdict_skip": "If you need production-grade, maintenance-backed, cross-platform rendering infrastructure; it must run on macOS/Linux; you plan complex scenes with audio, textures, volumes or physics; or you don't want to trust a two-day-old, single-author rc release with critical work."
   },
   "DeskDive": {
-    "subtitle": "a ~10–14 MB Rust desktop agent engine giving any model low-latency screen capture, mouse/keyboard control and a clickable HUD",
-    "verdict_use": "If you want a low-latency desktop agent on Linux/macOS/Windows with your own model (local or cloud); if adding safe, confirmation-gated screen/input access to a coding agent, working under an open license and a light single binary matters to you. Provided you can keep up with a fast-moving early release.",
-    "verdict_skip": "If you expect a stable 1.x API, multi-maintainer support or an enterprise SLA; if you need full HUD + confirmation cards on Wayland or signed Windows binaries (not yet); if browser automation alone is enough; or if you don't want to give screen + input control to an unsigned/young background service on a critical machine."
+    "subtitle": "A Rust tool giving agents access to the screen, mouse and keyboard",
+    "verdict_use": "You want to supervise a desktop agent.",
+    "verdict_skip": "You require verified native input on Wayland."
   },
   "explainer-video": {
-    "subtitle": "an agent-driven 1080p explainer video studio that recreates viral YouTube channels' visual styles in pure Three.js/Canvas code",
-    "verdict_use": "If you want fast, cheap, deterministic 1080p/Shorts explainer videos with a coding agent (especially map, data, science, product launch and \"YouTube channel style\" clips); if free TTS is enough for English content; if your team can constrain the sponsor steering in `SKILL.md` and you can set up a local Node/FFmpeg/Python environment.",
-    "verdict_skip": "If you don't want to run a skill with third-party advertising instructions in a corporate environment; if you need realistic video/actors/presenters; if you expect versioned releases, guarantees and single-owner maintenance; if you can't carry the 292 MB repo + Chromium/FFmpeg dependency; or if you don't want to take on brand/copyright risk from style mimicry."
+    "subtitle": "A coding agent skill for narrated explainer videos",
+    "verdict_use": "If you make short videos with frequently updated charts.",
+    "verdict_skip": "If you want to edit entirely on a visual timeline."
   },
   "toolkit-video-ia": {
     "subtitle": "a Spanish-language agent kit that turns Claude Code into a local video editor and copies/applies 106 ready-made styles",
@@ -1343,5 +1343,1030 @@
     "subtitle": "a native desktop app turning Colab GPUs into a local OpenAI/Anthropic gateway and MCP server",
     "verdict_use": "When you have Colab CUs and want to serve a local GPU model to Claude Code/Codex/Open WebUI, or try Turkish TTS, image generation, and Blender rendering from one panel with cost monitoring.",
     "verdict_skip": "If you expect a ready macOS installer, need a production/critical service, do not want to pay Colab CU costs, or a lightweight vLLM solution is enough for single-model inference."
+  },
+  "wingmode": {
+    "subtitle": "open-source Windows desktop agent that flies your desktop by voice and vision, asking your own press before anything permanent (an open alternative to OpenAI Skydive)",
+    "verdict_use": "If you are on Windows and want voice-driven screen tasks with your own cloud key or a local model, where send/pay/delete can only be approved by your own physical press — starting in Preview before going Live.",
+    "verdict_skip": "If you need macOS/Linux, a signed mature product with a public benchmark score, or must run this single-maintainer v0.2.x on a critical machine; or if your tasks live in games, remote desktops or admin apps."
+  },
+  "Chronos-OSINT": {
+    "subtitle": "Local tool that dates a recording by matching electrical hum and light flicker to historical power-grid records (ENF forensics)",
+    "verdict_use": "If you want to estimate when an uninterrupted 2-3 minute recording with original sound or steady light began, keeping the recording on your computer and knowing the success rates in advance.",
+    "verdict_skip": "If your clip is 15-30 seconds, crowd-noisy or ordinary phone footage; if your region and month have no reference archive; if you would treat a match as proof of authenticity; or if you expect a painless install off macOS."
+  },
+  "Last-Drop": {
+    "subtitle": "a playful physics joke that shows, via a fluid simulation on 1,000 virtual men, why the last drop stays put — with a patch, a game and regression tests for boxers",
+    "verdict_use": "If you want to watch and play a funny-looking physics joke that opens its numbers to audit, see the real NHS/NICE-backed technique, and rerun the simulation with your own parameters.",
+    "verdict_skip": "If you would treat this as medical evidence or treatment advice; if you need a mature, multi-contributor project with releases; or if you cannot accept single-person maintenance risk after a viral spike."
+  },
+  "OpenFactory": {
+    "subtitle": "the open standard for AI factories on the AI plans you already pay for (Claude Code, Codex, Grok and more in one terminal, where one AI builds, another reviews, and you decide)",
+    "verdict_use": "If you want to gather the Claude/Codex/Grok plans you already pay for in one terminal and install \"one builds, another reviews, I call the risky shots\" discipline in your project as plain files.",
+    "verdict_skip": "If you would wire a three-day-old tool with no release tag alone into a critical production line; if you assume the CI/merge flow is proven; or if your team must stay terminal-free."
+  },
+  "Psyflow": {
+    "subtitle": "zero-trust dictation for Mac that runs on-device at cloud-grade accuracy in ~130 ms, free and open source",
+    "verdict_use": "If you are on a Mac (M1+, macOS 14+) and want free, on-device, cloud-free dictation where sensitive text never leaves your machine — and you accept the one-time \"Open Anyway\" step.",
+    "verdict_skip": "If you need dictation on Windows/Linux/Intel Mac/iPhone, more than 14 languages, a certified (HIPAA/SOC 2) vendor, or a component you can embed into a closed-source product under GPL-3.0."
+  },
+  "Reyk": {
+    "subtitle": "a large x-height variable typeface family (nine weights) for small sizes and display use, under the SIL Open Font License",
+    "verdict_use": "If you like the large x-height's small-size legibility and want variable weight/slant freedom under OFL-1.1 — download v1.000 and try it.",
+    "verdict_skip": "If you need a Google-Fonts-accepted family with long-term support right away; cannot wait for the 27 WARNs and the coverage/review pass to finish; or would tie a critical project to a one-week-old, single-designer scaffold."
+  },
+  "alma": {
+    "subtitle": "GUI client that shows herdr coding agents as chats and is itself a multi-provider agent harness for desktop and phone",
+    "verdict_use": "If you run several Claude Code/Codex/pi agents in herdr at once and want whoever needs your approval on top and answerable from your phone — or a multi-provider agent of your own with editable memory on your own keys.",
+    "verdict_skip": "If you would put a three-day-old, release-less repo with 505 open issues into a critical flow; if iPhone use must be a permanent non-TestFlight install; or if you need neither herdr nor an agent of your own (then a plain terminal suffices)."
+  },
+  "blood-native": {
+    "subtitle": "an early-alpha framework that draws iOS and Android apps written in the Blood language with real native views through React Native's Fabric renderer, run with Expo",
+    "verdict_use": "If you want to learn Blood and try a React-free phone app with real native views and a slim release build via Expo — starting in a simulator and accepting alpha risk.",
+    "verdict_skip": "If you need a production-safe, real-device-proven framework with OTA updates; cannot build iOS (no Mac); or cannot live with the Blood/Expo SDK version pin."
+  },
+  "bloodshot": {
+    "subtitle": "a code-first film studio written in Blood that compiles each film to a single ~5 MB native binary instead of clicking through five apps",
+    "verdict_use": "If you want to write film as code, have every frame deterministic and reproducible on other machines, tweak parameters with agent-friendly tools and ship one binary — especially on macOS arm64/Linux x86_64.",
+    "verdict_skip": "If you do not want to lock your pipeline to a pre-1.0, explicitly incompatible language pinned to Blood 0.0.23; if you expect a ready Windows CLI; or if you need a click-driven GUI with a mature ecosystem."
+  },
+  "botstack": {
+    "subtitle": "deploy your own always-on AI bots to Vercel with one command, chatting on web, Slack, Telegram and iMessage",
+    "verdict_use": "If you want a multi-channel bot (web/Slack/Telegram/iMessage) with Composio tools and cross-conversation memory, deployed to your own Vercel account with one command — and you can run Node 26.15+.",
+    "verdict_skip": "If you need a released, mature product; do not want Vercel/Composio/Photon accounts and bills; cannot accept the security risk of an always-on agent anyone can give a bot to; or must run on a frozen enterprise LTS Node."
+  },
+  "cat-cursor": {
+    "subtitle": "a desktop toy for Mac and Windows that replaces the normal pointer with an animated cat (or fox or bunny), asking for no permissions and never going online",
+    "verdict_use": "If you want to liven up a Mac or Windows desktop, make your own cute character/pointer, or brighten your screen recordings — as a lightweight, offline toy that asks for no permissions.",
+    "verdict_skip": "If you would install this license-free, unsigned, single-maintainer two-day-old build on a company or critical machine; if you expect superhero features on Windows; or if you need a plain pointer that never distracts."
+  },
+  "cli-kit": {
+    "subtitle": "a Python/Node/Rust/shell visual kit for terminal agent states, progress bars and playful loaders (spinner — the small spinning loading indicator)",
+    "verdict_use": "If you want to add ready, three-language-consistent spinners and bars showing thinking/permission/finish states to an agent CLI or your scripts, and animation switching itself off in logs and CI is enough for you.",
+    "verdict_skip": "If you must pin installs to a versioned package registered on PyPI/npm; if you would make this single-maintainer, five-day-old repo the only visual layer of a critical production CLI; or if Rust parity is a must (many pieces are missing there)."
+  },
+  "dardo": {
+    "subtitle": "Voice-controlled Mac agent that works through your own Claude Code plan (an open alternative to OpenAI Skydive)",
+    "verdict_use": "If you have an Apple silicon Mac and a Claude (or ChatGPT) plan you already pay for, want a full day of voice-driven screen work with no credit meter, and require payment to pass only on your own yes.",
+    "verdict_skip": "If you prefer typing commands (there is no typing in the Mac app); if you need continuous watching of games or video; if you have no paid plan and want the full feature set; or if you would run this five-day, single-core project on a critical machine."
+  },
+  "darkline": {
+    "subtitle": "free, local-first PDF reader and editor in Rust with permanent redaction, PAdES signing and a CLI/MCP automation surface",
+    "verdict_use": "If you want account-less, upload-less, AI-less PDF work that keeps documents on your device — with real in-place editing, permanent redaction, PAdES signing and CLI/MCP automation, especially for sensitive documents or agent-assisted document work.",
+    "verdict_skip": "If a mature, years-tested PDF chain is mandatory; if you rely on cloud-OCR quality; or if you would wire a critical document flow to a 25-day-old project before the Rune framework itself matures."
+  },
+  "firing-order": {
+    "subtitle": "a single-file engine-sound lab you drive from the terminal, simulating every sound live in C++ with no samples",
+    "verdict_use": "If you want to rev from the terminal with a real driving feel, render WAVs, or embed the single-file C++ engine sound in your game — and experiment with new engines by parameter.",
+    "verdict_skip": "If you expect a signed, corporately supported product; if you need sound taste proven by objective tests; or if you cannot accept the small terminal/gamepad friction."
+  },
+  "good-rag": {
+    "subtitle": "a typesetting tool for print and web that balances line breaks without deleting words, marking poor rags in red",
+    "verdict_use": "If your paragraphs show short last lines and poor rags and you want balance that keeps the natural edge without deleting words — panel in development, bake with zero runtime code in production.",
+    "verdict_skip": "If you must trust language rules reviewed by native speakers in a versioned, mature package; if your paragraphs change text dynamically so the bake path closes; or if you expect a solution for drop-cap heading paragraphs."
+  },
+  "hyperbox": {
+    "subtitle": "local-first hyper-fast email client in Rust and Qt Quick that draws mail on the GPU with no browser inside",
+    "verdict_use": "If you want browserless speed, local-first mail and a one-key flow across Linux/macOS/Windows with several accounts in one window, a calendar and booking links — and you will invest in learning the shortcuts.",
+    "verdict_skip": "If you cannot accept unsigned/not-unnotarized distribution warnings; if Gmail needs Google sign-in before the CASA audit finishes; if you expect real-device ARM64 testing; or if you would put this single-developer v0.1.x into a critical mail flow."
+  },
+  "inferrax": {
+    "subtitle": "an independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon that runs 95B MoE models in ~23 GiB RAM with no Python, MLX runtime, or llama.cpp (formerly inferrex)",
+    "verdict_use": "If you are on Apple Silicon — especially a 32-36 GiB Mac — and want a 95B MoE running without swap, or local-model harnesses for claude/codex/opencode, and you will verify the benchmarks on your own machine.",
+    "verdict_skip": "If you need Linux, Windows, CUDA or Intel Macs; would trust M1-M4 in production as-is; expect a signed package with automatic updates; or need training or an unsupported architecture."
+  },
+  "iosmux": {
+    "subtitle": "an MIT Rust toolkit that builds Apple apps from Linux and opens a single MCP door to coding agents",
+    "verdict_use": "If you develop iOS from Linux with coding agents and want the one-command loop plus an MCP door; if you will run parallel agents under lease/lock protection and accept the external-tool dependencies.",
+    "verdict_skip": "If you cannot carry the single-maintainer v0.17.x tempo risk; if you work in Xcode on macOS alone; if you would ship to production without reviewing the GPL/PolyForm fleet licences; or if a small toolset is enough."
+  },
+  "loop0": {
+    "subtitle": "an open wrist band with no screen that gives you its raw pulse/ECG/motion/skin-temperature data, with boards, firmware and phone app (LOOPØ)",
+    "verdict_use": "If you want your raw pulse/ECG/motion data for your own analysis instead of scores, to build an open wrist band yourselves — production files included — or to develop software/SDK on top of it.",
+    "verdict_skip": "If you expect a medical device, proven battery/water performance or a plug-and-play product; or if you cannot accept that the first band is unbuilt, most figures are calculation/simulation, and maintenance rests on one developer."
+  },
+  "madison": {
+    "subtitle": "an open-source AI agent for your Google and Meta ads that watches, proposes changes and waits for your approval",
+    "verdict_use": "If you want an open-source agent that watches your Google/Meta ads, proposes changes without ever changing ads unapproved, and writes copy from your company brain — self-hosted in Docker or in the cloud — accepting Zernio and model bills.",
+    "verdict_skip": "If you would tie a critical ad account to v0.1.x single-organisation maintenance; do not want the Zernio dependency and key handling; would run the agent's shell without Docker unread; or plan to sell your own product under the Madison brand."
+  },
+  "naimer-keyboard": {
+    "subtitle": "Ten-key Mac keyboard that lets a local language model decode whole columns of letters from the home row",
+    "verdict_use": "If you type English on an Apple silicon Mac, are willing to pay the learning time for ten-key home-row typing, and value that nothing leaves your Mac.",
+    "verdict_skip": "If you need commercial use (PolyForm Noncommercial plus Llama terms); if you type Turkish or a non-U.S. layout; if you expect a signed installer; or if you would make this single-developer v1.0.x your work machine's only keyboard."
+  },
+  "native-kit": {
+    "subtitle": "Deterministic Rust rendering engine for macOS that opens, clicks, inspects and screenshots web pages and turns HTML animations into MP4 (now named Dormer)",
+    "verdict_use": "If you are on an Apple silicon Mac and want to audit a built site at every width automatically, replay breakages with their proof, and let agents drive the same engine over MCP — accepting early-alpha risk.",
+    "verdict_skip": "If you expect a packaged release and a stable API; if Windows or full Linux support is mandatory; if you would open untrusted live pages in Scene; or if you do not want to wrestle build dependencies."
+  },
+  "paywall-expert": {
+    "subtitle": "a Claude Code skill that makes paywall and pricing decisions for subscription apps — ship, hold, or roll back — and shows the money behind them",
+    "verdict_use": "If you run a subscription app and want ship/hold/rollback pricing calls judged on net revenue by a calculator with a HOLD discipline, App Store first.",
+    "verdict_skip": "If you are Google Play-led (benchmarks are App Store), need a released, multi-maintainer tool with guaranteed current App Review rules, or cannot supply trustworthy input counts for the math."
+  },
+  "pectin": {
+    "subtitle": "experimental project that runs macOS directly on Raspberry Pi 5, Compute Module 5 and Pi 500+ with hardware-accelerated Metal, no virtual machine",
+    "verdict_use": "If you want to try real macOS on a Pi 5/CM5/500+ on a separate spare drive with an easy way back, enjoy dual displays, Metal and GPIO hardware playthings, or prefer the simpler of the two sibling projects.",
+    "verdict_skip": "If this experimental, single-macOS-version setup would carry your daily work; if you need Apple Pay, FairPlay or the Neural Engine; if you cannot risk writing to the wrong drive; or if you expect a signed, released, one-command product."
+  },
+  "phonebox-dekko": {
+    "subtitle": "Dekko, an add-on that turns an old iPhone, iPad or Android phone into a touch panel for your Mac, Windows or Linux PC",
+    "verdict_use": "If you want to turn a phone or tablet from the drawer into a free, accountless touch panel for your Mac, Windows or Linux PC — with agent sessions, tasks, media and your own command buttons on one screen — installing PhoneBox 0.13.",
+    "verdict_skip": "If you need a real-desk Windows test first, an iPad report today, freedom from the PhoneBox version lock, or the guaranteed longevity of a physical Stream Deck."
+  },
+  "piratecontextprotocol": {
+    "subtitle": "an open protocol connecting any web-enabled LLM (large language model) to anything you control through an ordinary HTTPS link",
+    "verdict_use": "If you want to open read and bounded write access to your data to any web-enabled LLM over a single revocable link, with no plugin install — and you will use links narrowly and short-lived, treating them as authority.",
+    "verdict_skip": "If you cannot accept the GET-write and prefetch risk where sharing a link means sharing authority (payments, permanent deletion); if you expect a finished protocol (live two-way MCP bridge, completed LP modules); or if your agent cannot open links at all."
+  },
+  "project-genesis": {
+    "subtitle": "an artificial-life research platform built around a GPT-ADA creator, letting DNA-carrying organisms evolve in three universes watched in a 3D observatory",
+    "verdict_use": "If you want to watch live evolution in the browser, inspect the evidence behind the five questions and the frozen-rule experiments, and study the creator-loop idea.",
+    "verdict_skip": "If you want to embed or redistribute code from an unlicensed repo; if you need independently peer-reviewed scientific evidence; or if you would carry this three-day, single-maintainer risk into production work."
+  },
+  "slop-sans-extension": {
+    "subtitle": "Chrome and Firefox extension that underlines AI clichés in red on every web page",
+    "verdict_use": "If you want to catch cliché phrasing in your own and others' writing by eye, accept loading it by hand in Developer mode, and will treat the squiggle as a warning rather than proof.",
+    "verdict_skip": "If you expect a one-click store install; if reloading the extension after every Firefox quit annoys you; if you need it in desktop apps; or if you would use the squiggle as an \"AI wrote this\" verdict."
+  },
+  "smooth": {
+    "subtitle": "Rust desktop shell for Windows 11 that folds the taskbar, Start menu and window switcher into one glass bar",
+    "verdict_use": "If on Windows 11 you want the taskbar, Start, clipboard and Quick Settings folded into one light bar — provided you start with `--try`, can hand keys back to Windows one by one, and like the AI-limit rings.",
+    "verdict_skip": "If you would make v0.6.x your daily driver on a critical machine; if you need anything beyond Windows 11 x64 (ARM64, touch, exclusive-full-screen games); if you expect a signed product; or if you plan to embed GPL-3.0 code in a closed product."
+  },
+  "talktofit-3d-exercises": {
+    "subtitle": "680 exercises drawn live in 3D on male and female bodies with no video, plus web, iPhone and Android players",
+    "verdict_use": "If you want to show 680 ready exercises live, rotatable and comparable against mistakes across three platforms instead of shooting video — accepting v2.0.x youth and the ~300 MB data size.",
+    "verdict_skip": "If you must support devices below iOS 18 or Android 12/OpenGL ES 3; if you expect measurable muscle data or medical accuracy; if you would use the TalktoFit brand in your own product; or if you must ship to a critical product without performance evidence beyond the emulator."
+  },
+  "textglide": {
+    "subtitle": "a 31 KB, dependency-free add-on that takes over text selection in PDF.js, drawing one clean outline and copying text as paragraphs",
+    "verdict_use": "If text selection in your PDF.js viewer breaks on equations, columns or blank space and you want clean paragraph copy from a 31 KB dependency-free add-on — on PDF.js 6.2.108+.",
+    "verdict_skip": "If you require Firefox or real-device touch handles in production; expect selection in scanned (non-OCR) PDFs; or would leave a single-contributor 0.1.x package alone in a critical product."
+  },
+  "viral-hook-launch": {
+    "subtitle": "an agent skill that turns one website link into a 7-second launch video",
+    "verdict_use": "If you want, for your own product's site, to prompt an agent and receive a 7-second fast-cut launch film — accepting the `brand.json` correction step and adding your own sound to a silent film.",
+    "verdict_skip": "If you expect different narratives and scene layouts (there is one template); if you would share a film cut to someone else's sound without clearing rights; if you will not pay the large-company Remotion licence; or if you would produce a brand film for someone else."
+  },
+  "voice-disco-codex": {
+    "subtitle": "a local music studio where you build a disco track by speaking directions, humming and singing, powered by Codex",
+    "verdict_use": "If you are on a desktop with Chrome and a signed-in Codex CLI and want to build a disco track live by speaking, humming and singing — keeping private takes local.",
+    "verdict_skip": "If you have no Codex account/plan or no Fast/Ultrafast access; must run on mobile or outside Chrome; or cannot accept nearby sounds going to your account while continuous listening is on."
+  },
+  "speechless": {
+    "subtitle": "offline English dictation that reads your lips through a Mac camera",
+    "verdict_use": "If you want to draft short English messages quietly on an Apple silicon Mac and can review the output.",
+    "verdict_skip": "If you need Turkish dictation, Intel Mac support or a transcript without review, or cannot grant camera access."
+  },
+  "blood": {
+    "subtitle": "a programming language targeting native code and WebAssembly",
+    "verdict_use": "If you want to explore a new language’s testing tools in a small prototype.",
+    "verdict_skip": "If production requires a stable API or audited TLS."
+  },
+  "kuku-remote": {
+    "subtitle": "remote desktop access with persistent terminal sessions",
+    "verdict_use": "If you need desktop and terminal access across devices.",
+    "verdict_skip": "If you need to control a remote iPhone directly."
+  },
+  "spannercg": {
+    "subtitle": "a shared code graph for coding agents backed by Spanner",
+    "verdict_use": "If agents across teams query the same codebases and someone can maintain the shared index.",
+    "verdict_skip": "If you work in one local repository or need compiler verification for a language that lacks it."
+  },
+  "wingsuit": {
+    "subtitle": "a voice assistant that operates Mac apps",
+    "verdict_use": "If you want to start and review multi-step Mac tasks by voice.",
+    "verdict_skip": "If you use an Intel Mac or cannot grant app control permissions."
+  },
+  "ChipCell": {
+    "subtitle": "a laboratory LTE demonstration on one microcontroller",
+    "verdict_use": "If you want to study single-chip LTE through a documented experiment.",
+    "verdict_skip": "If you need a field-ready base station or internet access."
+  },
+  "webxtract": {
+    "subtitle": "a JavaScript library for extracting article text and metadata from raw HTML",
+    "verdict_use": "If you want to convert stored article HTML to text locally.",
+    "verdict_skip": "If you need one tool to open a URL and render a dynamic page."
+  },
+  "P-Accept": {
+    "subtitle": "a manuscript review tool that compares drafts with accepted papers",
+    "verdict_use": "If you want comparative feedback to improve a draft before submission.",
+    "verdict_skip": "If you need a definitive decision or independent expert review."
+  },
+  "open-ui": {
+    "subtitle": "A collection of mobile interaction recordings and design guides",
+    "verdict_use": "If you want to compare real interactions before implementing one.",
+    "verdict_skip": "If you need a drop-in component package."
+  },
+  "inboxctl": {
+    "subtitle": "A keyboard-driven macOS email client with local search",
+    "verdict_use": "If you manage high notification volume on a Mac with keyboard commands and rules.",
+    "verdict_skip": "If local mail storage is prohibited."
+  },
+  "bento": {
+    "subtitle": "An IDE that runs parallel coding agents in separate Git worktrees",
+    "verdict_use": "If you review several agents’ changes on Linux or an Apple silicon Mac.",
+    "verdict_skip": "If you need Windows or Intel Mac support."
+  },
+  "jillclimb": {
+    "subtitle": "Experimental JavaScript and WebAssembly interpreters for Rust applications",
+    "verdict_use": "If you are prototyping resource-limited scripting in Rust.",
+    "verdict_skip": "If production requires a verified process isolation guarantee."
+  },
+  "UiUi": {
+    "subtitle": "A C++20 framework that brings UIKit’s programming model to four platforms",
+    "verdict_use": "If your C++ team wants to share UIKit-style interactions with Android and the web.",
+    "verdict_skip": "If you need a versioned SDK or a ready-made Windows target."
+  },
+  "Ui_Nexus_Agent": {
+    "subtitle": "An MCP tool that routes messages by chat title on one Windows PC",
+    "verdict_use": "If you relay task context between agent apps on one Windows machine.",
+    "verdict_skip": "If you need cross-machine delivery or cannot modify app settings."
+  },
+  "notype": {
+    "subtitle": "Mac dictation that cleans up speech and inserts it into the active field",
+    "verdict_use": "If you want cross-app Mac dictation with a provider of your choice.",
+    "verdict_skip": "If you need offline operation out of the box or a verbatim record."
+  },
+  "hypermouse": {
+    "subtitle": "per-app mouse button mapping for Linux, Windows and macOS",
+    "verdict_use": "If you want mouse bindings to follow the active application.",
+    "verdict_skip": "If you need DPI and RGB controls on Windows or macOS."
+  },
+  "hover": {
+    "subtitle": "a floating bar for controlling desktop apps by voice or text",
+    "verdict_use": "If you want supervised desktop control on a Mac with your choice of model.",
+    "verdict_skip": "If you need identical features across all three systems or a signed Windows build."
+  },
+  "proxy-server": {
+    "subtitle": "a Python monitor for reachability across public proxy lists",
+    "verdict_use": "If you study list quality and reachability measurements in an authorized lab.",
+    "verdict_skip": "If you need a trusted gateway for sensitive traffic or guaranteed anonymity."
+  },
+  "prisma-render": {
+    "subtitle": "an experimental CPU renderer for 3D product scenes defined in code",
+    "verdict_use": "If you want CPU-rendered catalog variants from one product definition.",
+    "verdict_skip": "If you need real-time GPU rendering or built-in text-to-model generation."
+  },
+  "skyfall": {
+    "subtitle": "a desktop agent that reads a Mac screen locally and proposes the next action",
+    "verdict_use": "If you can supervise an agent that interprets the screen locally on a compatible Mac.",
+    "verdict_skip": "If you use an older Mac or need repeatable unattended automation."
+  },
+  "caldera": {
+    "subtitle": "24 Blender materials derived from one bathhouse image",
+    "verdict_use": "If you want coordinated surfaces for Blender or want to study GLSL texture generation.",
+    "verdict_skip": "If you need measured surface data for a specific real product."
+  },
+  "tables": {
+    "subtitle": "a native Mac spreadsheet with formulas and coding agent support",
+    "verdict_use": "If you want local spreadsheets on a Mac with agent-assisted editing.",
+    "verdict_skip": "If you use an Intel Mac or need full Excel workbook fidelity."
+  },
+  "freedive": {
+    "subtitle": "an Android assistant that follows voice or text instructions inside apps",
+    "verdict_use": "If you want to choose your model and supervise Android app actions.",
+    "verdict_skip": "If operations must complete reliably without supervision."
+  },
+  "patchbay": {
+    "subtitle": "a local dashboard for live Claude Code, Codex and OpenCode sessions",
+    "verdict_use": "If you want one view of local agents and pending approvals.",
+    "verdict_skip": "If you need to issue commands to remote agents from the dashboard."
+  },
+  "tempu": {
+    "subtitle": "a Mac music studio for arranging recordings and MIDI with AI",
+    "verdict_use": "If you want to develop short musical ideas with an agent and edit the notes on Mac.",
+    "verdict_skip": "If you need long uninterrupted stereo input recording."
+  },
+  "gym3d": {
+    "subtitle": "68 gym equipment models generated in code for Three.js scenes",
+    "verdict_use": "If you build animated gym scenes to scale in Three.js.",
+    "verdict_skip": "If the full gym must run smoothly on low-powered devices."
+  },
+  "echo": {
+    "subtitle": "a Windows desktop agent that operates apps through voice or text commands",
+    "verdict_use": "If you can supervise short tasks across Windows apps and check the result.",
+    "verdict_skip": "If you need error-free unattended execution or cannot share screenshots and lack the hardware for local mode."
+  },
+  "antitype": {
+    "subtitle": "a Mac agent you can video call using an avatar with your face and voice",
+    "verdict_use": "If you want to prototype an agent you can follow over a video call on an Apple silicon Mac.",
+    "verdict_skip": "If your photo and screen contents must stay on the device."
+  },
+  "NemoSand": {
+    "subtitle": "an experimental toolkit for connecting DeepSeek conditional memory to NemoChonk",
+    "verdict_use": "If you have the hardware to run controlled experiments on model memory transfer.",
+    "verdict_skip": "If you need a ready-made chat app or a proven accuracy gain."
+  },
+  "papero-engine": {
+    "subtitle": "a TypeScript library for restoring scanned pages in the browser",
+    "verdict_use": "If you want local page restoration in a web app.",
+    "verdict_skip": "If you need a complete tool for PDF input, text recognition and PDF export."
+  },
+  "satoshi-portal": {
+    "subtitle": "a retro terminal for chatting with a local model playing Satoshi in 2009",
+    "verdict_use": "If you want to explore Bitcoin history through fictional dialogue.",
+    "verdict_skip": "If you need verifiable historical quotes or investment advice."
+  },
+  "TerpPilot": {
+    "subtitle": "a voice assistant for controlling Windows apps",
+    "verdict_use": "If you want dictation and app control together on Windows.",
+    "verdict_skip": "If you need mature Linux support or automation with identical results on every run."
+  },
+  "Rustyrar": {
+    "subtitle": "an archive manager with previews for Windows and Linux",
+    "verdict_use": "If you want visual archive inspection and scripted processing.",
+    "verdict_skip": "If you need RAR creation or a prebuilt Linux installer."
+  },
+  "Harmonic-Reasoning": {
+    "subtitle": "openpi research code for updating robot actions as observations arrive",
+    "verdict_use": "If you are studying how replanning during motion affects robot behavior.",
+    "verdict_skip": "If you need a turnkey robot controller or official GEN-0 weights."
+  },
+  "slopsans": {
+    "subtitle": "a font that underlines English clichés as you type",
+    "verdict_use": "If you want to spot clichés while drafting in English.",
+    "verdict_skip": "If you need to prove authorship or check Turkish grammar."
+  },
+  "grove": {
+    "subtitle": "an AI workspace that learns from corrections and versions tool instructions",
+    "verdict_use": "If you want to track how corrections change tool instructions for recurring tasks.",
+    "verdict_skip": "If you need fully offline Claude access or guaranteed factual accuracy."
+  },
+  "humanoit": {
+    "subtitle": "3D character creation, hair grooming and garment design in a browser",
+    "verdict_use": "If you iterate on bodies and clothing together.",
+    "verdict_skip": "If you need cloth simulation entirely in a browser."
+  },
+  "infinitary-apps": {
+    "subtitle": "A desktop app for coordinating multiple AI agents",
+    "verdict_use": "If you want to review multiple agents’ work in one place.",
+    "verdict_skip": "If you need stable Windows support."
+  },
+  "omega": {
+    "subtitle": "A TypeScript framework for long-running agent teams",
+    "verdict_use": "If you build event-driven agents with a shared budget.",
+    "verdict_skip": "If a single model call completes the job."
+  },
+  "opensky": {
+    "subtitle": "A voice and text assistant for controlling desktop apps",
+    "verdict_use": "If you want voice guidance across applications.",
+    "verdict_skip": "If you need full desktop control on Sway."
+  },
+  "nanolize": {
+    "subtitle": "Agent tools for simplifying codebases and producing Blender scenes",
+    "verdict_use": "You can compare rendered output as you simplify code.",
+    "verdict_skip": "You want to run the full film example on CPU alone."
+  },
+  "popost": {
+    "subtitle": "An agent skill that turns social links into editable video and image projects",
+    "verdict_use": "You build reusable campaigns from your own assets.",
+    "verdict_skip": "You plan to offer multi-tenant SaaS without written permission."
+  },
+  "openaeo": {
+    "subtitle": "An agent skill for auditing product recommendations and citations in AI answers",
+    "verdict_use": "You want evidence-backed fixes for product pages.",
+    "verdict_skip": "You need continuous automated monitoring across engines."
+  },
+  "caramel-2": {
+    "subtitle": "An offline English speech model for Apple Silicon",
+    "verdict_use": "You produce short English dialogue on a Mac.",
+    "verdict_skip": "You need Turkish narration or unchecked number reading."
+  },
+  "blender-anything": {
+    "subtitle": "An agent skill for building Blender scenes to scale from phone footage",
+    "verdict_use": "If you want an editable draft from footage and a reference length.",
+    "verdict_skip": "If fabrication requires verified precision measurements."
+  },
+  "PaperDraw": {
+    "subtitle": "An agent workflow for figures and tables in LaTeX papers",
+    "verdict_use": "If you want to plan a paper’s visuals together and choose among drafts.",
+    "verdict_skip": "If you need one plot without model calls."
+  },
+  "nocamera": {
+    "subtitle": "A MacBook light sensor tool that estimates object colors",
+    "verdict_use": "If you need a quick color estimate from a matte object.",
+    "verdict_skip": "If print approval requires precise, repeatable readings."
+  },
+  "openwaka": {
+    "subtitle": "A team chat assistant that works with shared files and apps",
+    "verdict_use": "If one team needs a chat assistant that works with shared documents.",
+    "verdict_skip": "If production must run entirely on your own Docker host."
+  },
+  "101-percent-of-astra-6.3": {
+    "subtitle": "16 Codex skills and a separate Astra profile",
+    "verdict_use": "If you want a shared checklist for Codex tasks.",
+    "verdict_skip": "If you only need one project rule."
+  },
+  "stardive": {
+    "subtitle": "an experimental voice agent for iPhone apps",
+    "verdict_use": "If you can supervise voice control on a test phone.",
+    "verdict_skip": "If screen content must stay off external models."
+  },
+  "physika": {
+    "subtitle": "fracture and physics simulation for Blender and Python",
+    "verdict_use": "If you need many scripted fracture variations.",
+    "verdict_skip": "If you only need a few boxes to topple."
+  },
+  "tastelab": {
+    "subtitle": "browser-based UI sketch comparisons with a coding agent",
+    "verdict_use": "If you want to choose a visual direction before the agent codes.",
+    "verdict_skip": "If you need automated visual regression tests on the running app."
+  },
+  "SakanaCode": {
+    "subtitle": "a terminal coding agent with an embeddable Rust core",
+    "verdict_use": "If you want the same agent in a terminal and a custom Rust interface.",
+    "verdict_skip": "If you need a ready-made offline setup without an external model service."
+  },
+  "fibmalloc": {
+    "subtitle": "C++23 allocator with per-worker memory budgets",
+    "verdict_use": "When you can estimate demand per worker.",
+    "verdict_skip": "If you need an older compiler or primarily target Windows."
+  },
+  "visi": {
+    "subtitle": "React avatar that shows agent state through facial expressions",
+    "verdict_use": "When a React assistant needs expressive live feedback.",
+    "verdict_skip": "If the avatar must appear in the initial HTML response."
+  },
+  "rustyard": {
+    "subtitle": "App store for finding Rust alternatives to familiar programs",
+    "verdict_use": "When evaluating Rust replacements for familiar tools.",
+    "verdict_skip": "If you need to manage all system packages in one place."
+  },
+  "openpiano": {
+    "subtitle": "Browser player that performs MIDI files on a 3D piano",
+    "verdict_use": "When turning a MIDI composition into a visual lesson.",
+    "verdict_skip": "If you need to recover actual finger movements from audio."
+  },
+  "warehouse-twin": {
+    "subtitle": "Simulation framework for 3D replay of warehouse records",
+    "verdict_use": "When visualizing shifts and testing layout assumptions.",
+    "verdict_skip": "If you expect precise location tracking from pick logs alone."
+  },
+  "InSpatio-R2S2R": {
+    "subtitle": "Testing simulation transfer on a dual-arm robot",
+    "verdict_use": "If you want to examine how simulated policies perform on physical products.",
+    "verdict_skip": "If you need a production system validated for unattended operation."
+  },
+  "headerphant": {
+    "subtitle": "C data structure exercises with predefined interfaces and memory tests",
+    "verdict_use": "If you want to learn C memory ownership by implementing data structures.",
+    "verdict_skip": "If you need a library ready for production."
+  },
+  "cinematic-city-blender": {
+    "subtitle": "Building a ten-second Manhattan shot with Blender and Python",
+    "verdict_use": "If you want to study a city shot alongside its source code.",
+    "verdict_skip": "If you need street-level character close-ups."
+  },
+  "mesh-2-hair": {
+    "subtitle": "Editable hair and beard strands from single-mesh GLB portraits",
+    "verdict_use": "If you need editable hair from a masked GLB bust.",
+    "verdict_skip": "If you need automatic conversion of unprepared portraits."
+  },
+  "disbar": {
+    "subtitle": "A menu bar utility for macOS protection indicators",
+    "verdict_use": "If you want a smaller visible alert on your personal Mac.",
+    "verdict_skip": "If organizational policy requires all native alerts to remain intact."
+  },
+  "airglide": {
+    "subtitle": "A desktop assistant that controls apps by voice or text",
+    "verdict_use": "If you want voice shortcuts alongside on-screen guidance.",
+    "verdict_skip": "If every step must run in a fixed order."
+  },
+  "weird-silicon": {
+    "subtitle": "Neural network experiments in video decoders, fonts and PDFs",
+    "verdict_use": "If you study the limits of specialized processors.",
+    "verdict_skip": "If you need portable production inference through one API."
+  },
+  "code-proof": {
+    "subtitle": "Tools for reasoning about program behavior with Lean 4",
+    "verdict_use": "If you want to examine a precise property and its assumptions.",
+    "verdict_skip": "If you expect an automatic correctness guarantee for an entire application."
+  },
+  "NoModem": {
+    "subtitle": "Experimental 4G and 5G research on ESP32-S3",
+    "verdict_use": "If you are studying passive cellular reception on ESP32-S3.",
+    "verdict_skip": "If you need a certified product or high throughput."
+  },
+  "figOS": {
+    "subtitle": "An operating system for round touchscreen ESP32-S3 boards",
+    "verdict_use": "If you build C apps for the supported round boards.",
+    "verdict_skip": "If you need separately installable app packages."
+  },
+  "ProcThreeTree": {
+    "subtitle": "TreeGen Studio for editable trees and forest scenes in the browser",
+    "verdict_use": "If you need quick variations of one species.",
+    "verdict_skip": "If you lack WebGL2 or need a scientific growth simulation."
+  },
+  "baku": {
+    "subtitle": "Headless Blender scene editing for agents",
+    "verdict_use": "If an agent will make many incremental edits to one scene.",
+    "verdict_skip": "If your workflow depends on running Python add-ons directly."
+  },
+  "lumos-ar": {
+    "subtitle": "A Quest 3 demo for moving light between lamps with hand gestures",
+    "verdict_use": "If you design spatial interactions on Quest 3.",
+    "verdict_skip": "If you expect immediate control of your home lighting."
+  },
+  "VoxAuth": {
+    "subtitle": "Login and transaction approvals on a paired device",
+    "verdict_use": "If you are piloting transaction review on a second device.",
+    "verdict_skip": "If you need sign-in using only standard browser capabilities."
+  },
+  "cloud-lab": {
+    "subtitle": "real-time volumetric clouds in WebGL 2",
+    "verdict_use": "If you want independent control of cloud lighting and motion in a browser.",
+    "verdict_skip": "If you need weather prediction or support for devices without WebGL 2."
+  },
+  "owlr-ai": {
+    "subtitle": "an editor extension that maps coding agent activity",
+    "verdict_use": "If you want to see what the agent read alongside the structural changes it made.",
+    "verdict_skip": "If you cannot install an editor extension or configure agent hooks."
+  },
+  "offidia": {
+    "subtitle": "a notebook that stores notes and their editor in one HTML file",
+    "verdict_use": "If you want to open your notebook on different computers without installation.",
+    "verdict_skip": "If multiple people need to edit the same document simultaneously."
+  },
+  "droidpod": {
+    "subtitle": "an app that turns a spare Android phone into a remote MCP server",
+    "verdict_use": "If you have a dedicated Android device for MCP experiments.",
+    "verdict_skip": "If you require read-only access or only have a personal phone."
+  },
+  "foil": {
+    "subtitle": "a Rust tool that turns triangle meshes into packed UV atlases",
+    "verdict_use": "If you need automated cutting and packing in Rust or the browser.",
+    "verdict_skip": "If you expect packing alone to remove overlaps within islands."
+  },
+  "RustXNG": {
+    "subtitle": "Self-hosted Rust server for metasearch and web page extraction",
+    "verdict_use": "If you want search and page reading on one server you control.",
+    "verdict_skip": "If you need hundreds of results from one MCP query."
+  },
+  "pmd-rs": {
+    "subtitle": "Rust tools for compiling Markdown into PMD files with verifiable page layouts",
+    "verdict_use": "If you need to verify a page layout stored with its document.",
+    "verdict_skip": "If you require exact Markdown source preservation."
+  },
+  "freemux": {
+    "subtitle": "A Rust terminal interface for coordinating coding agents",
+    "verdict_use": "If you hand work between coding tools.",
+    "verdict_skip": "If one provider’s chat already meets your needs."
+  },
+  "proof-of-humanity": {
+    "subtitle": "An experimental Web4 platform for exploring archives and writing activity",
+    "verdict_use": "If you are experimenting with archives and writing signals.",
+    "verdict_skip": "If you need a definitive identity or authorship decision."
+  },
+  "fast-justify": {
+    "subtitle": "A TypeScript library for paragraph-wide justification on the web",
+    "verdict_use": "If you want to control spacing and line breaks in web publishing.",
+    "verdict_skip": "If you need native browser text flow without JavaScript."
+  },
+  "plinth": {
+    "subtitle": "estimates whether a local language model fits your PC before download",
+    "verdict_use": "You want to narrow your choices before a large download.",
+    "verdict_skip": "You need macOS support or guaranteed throughput."
+  },
+  "Tsuki": {
+    "subtitle": "trains overnight model updates from SmallTide conversations",
+    "verdict_use": "You want to test continual learning with SmallTide and CUDA.",
+    "verdict_skip": "You need uninterrupted serving on a single GPU."
+  },
+  "git-mq": {
+    "subtitle": "tests and merges parallel Git work through a shared queue",
+    "verdict_use": "You want one local test queue across parallel worktrees.",
+    "verdict_skip": "You want your hosting provider to operate the entire queue."
+  },
+  "watershed": {
+    "subtitle": "a 40-second landscape film built with Python and GLSL",
+    "verdict_use": "You want to trace a finished film back to its code.",
+    "verdict_skip": "You need a scene pack with clear commercial reuse terms."
+  },
+  "getfoss": {
+    "subtitle": "a platform-based directory of open-source apps",
+    "verdict_use": "You browse open-source software across multiple platforms.",
+    "verdict_skip": "You need a package manager to automate installation and updates."
+  },
+  "pitch-replay": {
+    "subtitle": "interactive football replays from tracking data",
+    "verdict_use": "You want to explain team movement from existing coordinates.",
+    "verdict_skip": "You need verified match statistics."
+  },
+  "mov2rig": {
+    "subtitle": "transferring motion from footage to character rigs",
+    "verdict_use": "You want a quick character preview of a short performance.",
+    "verdict_skip": "You require unattended tracking through occlusions."
+  },
+  "MacOS-on-Raspberry-Pi": {
+    "subtitle": "a macOS user-space experiment on Raspberry Pi 5",
+    "verdict_use": "You study system calls and graphics compatibility on ARM.",
+    "verdict_skip": "You need a stable, fully accelerated macOS desktop."
+  },
+  "Sweep": {
+    "subtitle": "Mac storage monitoring with review before removal",
+    "verdict_use": "You want to review large files in your home folder before removal.",
+    "verdict_skip": "You need to clean every user account in one scan."
+  },
+  "sagrada-familia": {
+    "subtitle": "a two-minute Blender film about the construction of Sagrada Família",
+    "verdict_use": "You want to compare architectural scenes with finished shots.",
+    "verdict_skip": "You need to recreate the entire film from the repository alone."
+  },
+  "problems-of-life": {
+    "subtitle": "A research assistant that separates checked calculations from sourced claims",
+    "verdict_use": "If you want a record of which research steps were checked.",
+    "verdict_skip": "If you expect automatic experimental validation."
+  },
+  "direct-screen-sharing": {
+    "subtitle": "Screen sharing between two Macs over Thunderbolt",
+    "verdict_use": "If you operate two adjacent compatible Macs from one display.",
+    "verdict_skip": "If you need internet access to a remote desktop or Intel Mac support."
+  },
+  "cpp-motion-guide": {
+    "subtitle": "C++ scenes for rehearsing camera moves before AI video generation",
+    "verdict_use": "If you want repeatable motion references defined in code.",
+    "verdict_skip": "If you need a finished film with audio in one tool."
+  },
+  "design-hillclimb": {
+    "subtitle": "An agent skill for evaluating UI edits with independent model scores",
+    "verdict_use": "If you want several models to critique and refine one screen.",
+    "verdict_skip": "If screenshots must stay private or you need real user measurements."
+  },
+  "atel": {
+    "subtitle": "Project-local SQLite logs for coding agents",
+    "verdict_use": "If you need to reconstruct local agent sessions.",
+    "verdict_skip": "If you require automatic redaction or a complete system audit."
+  },
+  "a0lite": {
+    "subtitle": "A terminal agent built on the Python standard library",
+    "verdict_use": "If you want customizable shell tasks with few dependencies.",
+    "verdict_skip": "If you require native Windows support or mandatory command isolation."
+  },
+  "GCPU": {
+    "subtitle": "A runtime for models and agent workspaces on one GPU",
+    "verdict_use": "If you are benchmarking many short agent operations on CUDA.",
+    "verdict_skip": "If you need full Linux compatibility or multiple GPU vendors."
+  },
+  "ui-harness": {
+    "subtitle": "MCP control of Chrome and native Mac apps",
+    "verdict_use": "If you need to cross between Chrome and desktop apps on a controlled Mac.",
+    "verdict_skip": "If broad desktop permissions are unacceptable."
+  },
+  "rustjx": {
+    "subtitle": "Server-rendered React with a Rust backend",
+    "verdict_use": "If you want to ship Rust data loading and React pages in one binary.",
+    "verdict_skip": "If your team supports only JavaScript tooling."
+  },
+  "cohere-asr.c": {
+    "subtitle": "Local speech transcription with Cohere Transcribe 2 and Nano",
+    "verdict_use": "If you want local C inference with unconverted Cohere models.",
+    "verdict_skip": "If you need direct compressed audio input or a prebuilt application."
+  },
+  "tear": {
+    "subtitle": "Deterministic tests for concurrent operations",
+    "verdict_use": "You need to reproduce intermittent failures in the same order.",
+    "verdict_skip": "You only need latency measurements under load."
+  },
+  "liquid-glass": {
+    "subtitle": "Refractive glass controls for React",
+    "verdict_use": "You want glass effects for selected React interactions.",
+    "verdict_skip": "You need Vue support or CSS-only rendering."
+  },
+  "anneal": {
+    "subtitle": "Verifying Rust behavior with Lean 4",
+    "verdict_use": "You have Lean experience and a critical Rust function to study.",
+    "verdict_skip": "You need automatic production sign-off."
+  },
+  "quant-trading-math": {
+    "subtitle": "A Python guide to quantitative trading mathematics",
+    "verdict_use": "You want to learn risk metrics through code.",
+    "verdict_skip": "You need a ready-made execution bot."
+  },
+  "PixelPerch": {
+    "subtitle": "A pop-out Windows panel and optional taskbar replacement",
+    "verdict_use": "You want music and file tools in one Windows panel.",
+    "verdict_skip": "You only need app search."
+  },
+  "universal-brain": {
+    "subtitle": "Feature extraction from five kinds of brain recordings with one model",
+    "verdict_use": "If you study feature transfer across recording types.",
+    "verdict_skip": "If you need commercially licensed pretrained weights."
+  },
+  "freedns": {
+    "subtitle": "Moderated subdomain registration under your own domain",
+    "verdict_use": "If you review community requests before assigning names.",
+    "verdict_skip": "If record changes must publish immediately."
+  },
+  "cpp-3d-styles": {
+    "subtitle": "Explore 630 short animations alongside their C++ source",
+    "verdict_use": "If you want to adapt a visual reference in C++.",
+    "verdict_skip": "If you need a drag-and-drop timeline."
+  },
+  "ACE-Music-V1-Flash": {
+    "subtitle": "Local music generation from descriptions and lyrics",
+    "verdict_use": "If you want vocal demos on your own hardware.",
+    "verdict_skip": "If you lack both disk space for local setup and an API key for online use."
+  },
+  "lumo-code": {
+    "subtitle": "Terminal coding agent with data masking and change review",
+    "verdict_use": "If you want line-by-line review of agent edits in the terminal.",
+    "verdict_skip": "If you expect fully offline processing while using Lumo cloud."
+  },
+  "atlas": {
+    "subtitle": "an interactive map of code and changes for Claude Code",
+    "verdict_use": "You review Claude edits in architectural context.",
+    "verdict_skip": "You need runtime traces."
+  },
+  "sketch-svg-match": {
+    "subtitle": "SVG icon search by sketch",
+    "verdict_use": "You want sketch input in an icon picker.",
+    "verdict_skip": "You need semantic matches."
+  },
+  "ohmyGO": {
+    "subtitle": "checks for agent edits in Go projects",
+    "verdict_use": "Agents and people need shared checks.",
+    "verdict_skip": "Basic Go checks suffice."
+  },
+  "playbanana3": {
+    "subtitle": "browser-based 3D scenes from photos and depth maps",
+    "verdict_use": "You want slight camera moves around one photo.",
+    "verdict_skip": "You need a complete model with verified dimensions."
+  },
+  "tachyon": {
+    "subtitle": "a Rust address search engine with a Photon-compatible API",
+    "verdict_use": "You want self-hosted address lookup.",
+    "verdict_skip": "You expect live updates from prebuilt snapshots."
+  },
+  "holodisc": {
+    "subtitle": "Burn iridescent artwork onto optical discs",
+    "verdict_use": "If you have a compatible writer and want physical art that changes with light.",
+    "verdict_skip": "If printed colors must look the same from every angle."
+  },
+  "ontology-anything": {
+    "subtitle": "Build traceable knowledge graphs from documents",
+    "verdict_use": "If you need a shared schema across documents and traceable links.",
+    "verdict_skip": "If you expect exhaustive relationship extraction without review."
+  },
+  "inference-optimization": {
+    "subtitle": "A searchable library of language model inference optimizations",
+    "verdict_use": "If you want evidence to shortlist techniques for your hardware.",
+    "verdict_skip": "If you need a package that automatically accelerates a model."
+  },
+  "true-story-video": {
+    "subtitle": "An agent skill for editing short documentaries from primary sources",
+    "verdict_use": "If you want editable shorts that keep documentary evidence visible.",
+    "verdict_skip": "If you want a standalone video editor."
+  },
+  "motionscript": {
+    "subtitle": "A command-line renderer for JavaScript and TypeScript video scenes",
+    "verdict_use": "If you want code-driven video with native preview and no browser installation.",
+    "verdict_skip": "If scenes depend on browser APIs or you need explicit redistribution rights."
+  },
+  "tensorfold-iphone": {
+    "subtitle": "offline voice and text chat on iPhone",
+    "verdict_use": "If you can store a model on your phone for offline chats.",
+    "verdict_skip": "If you have little free space or require uniform speed across devices."
+  },
+  "terrabanana": {
+    "subtitle": "3D terrain from painted layouts",
+    "verdict_use": "If you want a rough game environment from a color sketch.",
+    "verdict_skip": "If you need real elevations or fully local generation."
+  },
+  "open-scenes": {
+    "subtitle": "interactive WebGPU scenes from a single image",
+    "verdict_use": "If you want to animate a landscape inside the browser.",
+    "verdict_skip": "If you need a dimensionally accurate model from every angle."
+  },
+  "open-recursion": {
+    "subtitle": "auditing improvement claims in experiments",
+    "verdict_use": "If you want to show how scoring choices change a claim.",
+    "verdict_skip": "If you need a turnkey training platform."
+  },
+  "GeoMeshy": {
+    "subtitle": "building 3D game assets in code",
+    "verdict_use": "If you need repeatable families of game props from code.",
+    "verdict_skip": "If you prefer sculpting directly with brushes."
+  },
+  "icon-design": {
+    "subtitle": "An agent skill for drawing SVG icons to match an existing interface",
+    "verdict_use": "If you are extending a custom icon family.",
+    "verdict_skip": "If you just need a stock symbol."
+  },
+  "leanvidhan": {
+    "subtitle": "A Lean model of amendments to India’s Constitution",
+    "verdict_use": "If you need reproducible text history.",
+    "verdict_skip": "If you need an authoritative legal interpretation."
+  },
+  "winkfold": {
+    "subtitle": "Animated SVG avatars derived from stable user IDs",
+    "verdict_use": "If profiles without photos need a consistent look.",
+    "verdict_skip": "If every account must have a unique image."
+  },
+  "segsmith": {
+    "subtitle": "Local photo segmentation from text prompts",
+    "verdict_use": "If you want a local first pass.",
+    "verdict_skip": "If you lack model access or need verified labels immediately."
+  },
+  "aperture": {
+    "subtitle": "Security monitoring for AI agent activity across endpoints",
+    "verdict_use": "If you audit agent activity across devices.",
+    "verdict_skip": "If you cannot operate centralized logging."
+  },
+  "NeDO-Web-Sim": {
+    "subtitle": "Cloth and soft body simulation with WebGPU",
+    "verdict_use": "You need interactive cloth in a WebGPU scene.",
+    "verdict_skip": "The same simulation must run without WebGPU."
+  },
+  "canvi": {
+    "subtitle": "Shared documents for agents and people on Tailscale",
+    "verdict_use": "Your team uses Tailscale and edits reports with an agent.",
+    "verdict_skip": "Clients outside the network need public links."
+  },
+  "claude-exit": {
+    "subtitle": "Scripts to archive Claude Code sessions and remove the installation",
+    "verdict_use": "You want to retain local history when uninstalling Claude.",
+    "verdict_skip": "You only need to export one conversation."
+  },
+  "underlay": {
+    "subtitle": "Full-screen Linux virtual machines on Apple silicon Macs",
+    "verdict_use": "You want a Linux desktop with quick access to Mac apps.",
+    "verdict_skip": "Linux must boot directly on the hardware."
+  },
+  "Clan-Radar": {
+    "subtitle": "Family location sharing through Home Assistant",
+    "verdict_use": "Your household agrees to share locations on its own Home Assistant server.",
+    "verdict_skip": "You need guaranteed emergency response."
+  },
+  "tern": {
+    "subtitle": "A persistent terminal workspace with built-in file viewers",
+    "verdict_use": "If you review code and logs together in persistent panes.",
+    "verdict_skip": "If you only need a server-side text interface."
+  },
+  "bob": {
+    "subtitle": "A scriptable 3D engine with feedback for coding agents",
+    "verdict_use": "If an agent will generate model variants from scripts.",
+    "verdict_skip": "If you want to sculpt geometry directly with a mouse."
+  },
+  "OpenUltron": {
+    "subtitle": "Voice assistance and screen control for Windows and Android",
+    "verdict_use": "If you can supervise voice-driven actions on screen.",
+    "verdict_skip": "If critical actions must run unattended."
+  },
+  "frame-rust": {
+    "subtitle": "Live wallpapers from video and Live2D models on Windows",
+    "verdict_use": "If you mix videos and Live2D assets on Windows.",
+    "verdict_skip": "If you need proven support across Linux desktops."
+  },
+  "grad": {
+    "subtitle": "Tools to fine-tune, evaluate and deploy task-specific models",
+    "verdict_use": "If you have labeled examples and a metric for a recurring task.",
+    "verdict_skip": "If you only need inference with an existing model."
+  },
+  "re-pixel": {
+    "subtitle": "Local image upscaling and restoration on the desktop",
+    "verdict_use": "You want to restore a collection locally.",
+    "verdict_skip": "Missing details must be historically accurate."
+  },
+  "pretrain-index": {
+    "subtitle": "A source-linked index of model pretraining techniques",
+    "verdict_use": "You need a sourced shortlist for a pretraining experiment.",
+    "verdict_skip": "You expect a ready-to-run training system."
+  },
+  "opentick": {
+    "subtitle": "Charting and paper trading terminal",
+    "verdict_use": "You want offline chart practice.",
+    "verdict_skip": "You need native live feeds out of the box or real order routing."
+  },
+  "susuki": {
+    "subtitle": "A Rust game engine for stacked pixel art",
+    "verdict_use": "You want to build and test a pixel world in code.",
+    "verdict_skip": "Your team needs a drag-and-drop editor."
+  },
+  "TsubuNova": {
+    "subtitle": "Offline browser editor for 3D game effects",
+    "verdict_use": "If you want to try one effect across engines.",
+    "verdict_skip": "If you need engine exports from the web demo alone."
+  },
+  "notchling": {
+    "subtitle": "Mac desktop assistant that tracks coding sessions above your workspace",
+    "verdict_use": "If you monitor several coding sessions on a Mac.",
+    "verdict_skip": "If you need equally detailed events from every agent."
+  },
+  "supergif": {
+    "subtitle": "Rust GIF encoder that weighs compression cost when choosing colors",
+    "verdict_use": "If GIF is required and file size matters.",
+    "verdict_skip": "If you require a guaranteed reduction on every clip."
+  },
+  "mote": {
+    "subtitle": "WebGPU terrain engine that renders planets from a density field",
+    "verdict_use": "If you study procedural terrain on a capable desktop GPU.",
+    "verdict_skip": "If you need mobile browser support."
+  },
+  "BarkLM": {
+    "subtitle": "Prototype that estimates canine intent from barks and facial images",
+    "verdict_use": "If you want to explore a multimodal research prototype.",
+    "verdict_skip": "If you need a reliable translation or a health decision."
+  },
+  "open-voice-cursor": {
+    "subtitle": "voice control for the Mac mouse and keyboard",
+    "verdict_use": "If you want to steer Mac apps by voice and can supervise actions.",
+    "verdict_skip": "If screenshots must stay on the device."
+  },
+  "rustify": {
+    "subtitle": "a Mac app for comparing Rust ports with the original program",
+    "verdict_use": "If you have repeatable cases for evaluating a Rust port.",
+    "verdict_skip": "If you need proof of equivalence across all inputs."
+  },
+  "html-canvas": {
+    "subtitle": "a local board for comparing and annotating interactive HTML prototypes",
+    "verdict_use": "If you want to select interactions from working HTML variants.",
+    "verdict_skip": "If you expect automatic implementation of the selected changes."
+  },
+  "swash": {
+    "subtitle": "a real-time WebGPU beach simulation in the browser",
+    "verdict_use": "If you want to study interactive surf and sand effects together.",
+    "verdict_skip": "If your target devices lack WebGPU."
+  },
+  "DiskShelf": {
+    "subtitle": "a Windows tool for comparing disk usage and organizing files",
+    "verdict_use": "If you want to track Windows disk usage and review proposed moves.",
+    "verdict_skip": "If you require signed installers or scans while the app is closed."
+  },
+  "fcode": {
+    "subtitle": "Rust coding agent with shared terminal and desktop sessions",
+    "verdict_use": "If you want several interfaces into one agent session.",
+    "verdict_skip": "If you cannot run a background service."
+  },
+  "iris": {
+    "subtitle": "17 agent skills for scientific plots and illustrations",
+    "verdict_use": "If you want scientific figures with editable sources.",
+    "verdict_skip": "If you need a standalone one-click charting app."
+  },
+  "embody": {
+    "subtitle": "TestMu tools for giving agents cloud machines and real phones",
+    "verdict_use": "If an agent needs to observe app behavior across devices.",
+    "verdict_skip": "If builds must remain on premises."
+  },
+  "nightglass-afterstrike": {
+    "subtitle": "11 timed attack effects for Three.js",
+    "verdict_use": "If you want to synchronize effects with gameplay in Three.js.",
+    "verdict_skip": "If you need animated characters."
+  },
+  "poseidons-kiss": {
+    "subtitle": "A two-dimensional study of toilet splashback",
+    "verdict_use": "If you want to examine how assumptions shape results.",
+    "verdict_skip": "If you need validated real-world product performance."
+  },
+  "halcyon": {
+    "subtitle": "Home Assistant themes and cards that adapt to each device",
+    "verdict_use": "If you want consistent device panels on phones and tablets.",
+    "verdict_skip": "If you must stay on an older Home Assistant version."
+  },
+  "kimodo-qwen-adapter": {
+    "subtitle": "a smaller text encoder for generating motion with Kimodo",
+    "verdict_use": "If the original encoder exceeds your Kimodo memory budget.",
+    "verdict_skip": "If you need clips that require no checks on the target rig."
+  },
+  "animation-engine": {
+    "subtitle": "an agent skill for timing 3D camera moves to narration",
+    "verdict_use": "If you want to code short 3D scenes around narration.",
+    "verdict_skip": "If you need manual editing on a visual timeline."
+  },
+  "mazat": {
+    "subtitle": "a rigged VRM character editor for games",
+    "verdict_use": "If you want to iterate quickly on one character’s appearance.",
+    "verdict_skip": "If you need to sculpt custom facial topology."
+  },
+  "Strada": {
+    "subtitle": "a browser driving game on a 24 km mountain road",
+    "verdict_use": "If you want to master a mountain route and improve your time in a browser.",
+    "verdict_skip": "If you want public multiplayer races."
+  },
+  "openhoot": {
+    "subtitle": "Offline English and Chinese dictation for Mac",
+    "verdict_use": "If you want to dictate English or Chinese directly into Mac apps.",
+    "verdict_skip": "If Turkish support is essential or you cannot grant screen recording access."
+  },
+  "benson": {
+    "subtitle": "A voice assistant that operates apps on your screen",
+    "verdict_use": "If you want voice control with visual walkthroughs.",
+    "verdict_skip": "If every action must wait until you finish speaking."
+  },
+  "ZeroKit": {
+    "subtitle": "A Swift library for drawing macOS and iOS interfaces directly with Metal",
+    "verdict_use": "If you need control over frame time in a dense custom Apple interface.",
+    "verdict_skip": "If you primarily build forms quickly with system controls."
+  },
+  "opendive": {
+    "subtitle": "A desktop agent that works across apps by voice or text",
+    "verdict_use": "If you want to guide visual tasks across apps by voice or text.",
+    "verdict_skip": "If you require deterministic unattended runs."
+  },
+  "project-blueprint": {
+    "subtitle": "An agent skill for documenting scope and delivery before coding",
+    "verdict_use": "If people and agents need a shared phased plan tied to requirements.",
+    "verdict_skip": "If you have a small fix or nobody to review stages."
   }
 }

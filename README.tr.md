@@ -17,7 +17,7 @@ Star Signal, Türkçe ve İngilizce olarak elle yazılmış açık kaynak GitHub
 
 Yıldız sayısı popülerliği ölçer, işe yararlığı değil. Star Signal depoları pratikte ne işe yaradığına göre değerlendirir:
 
-- **14 temada 249 repo incelemesi** (ajanlar, video, tasarım, hafıza, finans, güvenlik, ses, sistem araçları, model/veri, web, medya, doküman/ofis, DSH eklentileri ve daha fazlası).
+- **14 temada 474 repo incelemesi** (ajanlar, video, tasarım, hafıza, finans, güvenlik, ses, sistem araçları, model/veri, web, medya, doküman/ofis, DSH eklentileri ve daha fazlası).
 - **Çift dilli (TR + EN):** Paralel katalog üst verisiyle tam Türkçe ve İngilizce incelemeler.
 - **Tutarlı yapı:** Her incelemede ne işe yaradığı, kullanım alanları, avantajlar/dezavantajlar, repo sağlığı (yıldız, fork, sürüm temposu, açık issue), best practices, alternatifler ve **Kullan / Kullanma** (`Ship / Skip`) kararı yer alır.
 - **Bağımsız:** Reklamsız, sponsorsuz ve ücretsiz.

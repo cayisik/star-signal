@@ -123,6 +123,60 @@ for _theme, _slugs in {
             raise SystemExit(f"tema cakismasi: {_slug} ({THEME_BY_SLUG[_slug]} vs {_theme})")
         THEME_BY_SLUG[_slug] = _theme
 
+# 2026-12-27: wingmode tek repo tema eslemesi
+for _theme, _slugs in {
+    "sistem": "wingmode smooth pectin iosmux naimer-keyboard phonebox-dekko cat-cursor",
+    "ses": "Psyflow speechless voice-disco-codex firing-order dardo",
+    "ajan": "alma cli-kit OpenFactory botstack madison piratecontextprotocol",
+    "tasarim": "Reyk good-rag blood-native paywall-expert talktofit-3d-exercises",
+    "ofis": "darkline hyperbox textglide",
+    "video": "bloodshot viral-hook-launch",
+    "web": "native-kit slop-sans-extension",
+    "veri": "inferrax Last-Drop project-genesis loop0",
+    "guvenlik": "Chronos-OSINT",
+}.items():
+    for _slug in _slugs.split():
+        if _slug in THEME_BY_SLUG and THEME_BY_SLUG[_slug] != _theme:
+            raise SystemExit(f"tema cakismasi: {_slug} ({THEME_BY_SLUG[_slug]} vs {_theme})")
+        THEME_BY_SLUG[_slug] = _theme
+
+# 2026-12-27: 35 repo
+for _theme, _slugs in {
+    "sistem": "blood kuku-remote ChipCell jillclimb hypermouse skyfall freedive",
+    "hafiza": "spannercg grove",
+    "ses": "wingsuit notype hover tempu echo TerpPilot",
+    "web": "webxtract proxy-server",
+    "veri": "P-Accept NemoSand Harmonic-Reasoning",
+    "tasarim": "open-ui UiUi caldera gym3d slopsans",
+    "ofis": "inboxctl tables papero-engine",
+    "ajan": "bento Ui_Nexus_Agent patchbay satoshi-portal",
+    "video": "prisma-render antitype",
+    "medya": "Rustyrar"
+}.items():
+    for _slug in _slugs.split():
+        if _slug in THEME_BY_SLUG and THEME_BY_SLUG[_slug] != _theme:
+            raise SystemExit(f"tema cakismasi: {_slug}")
+        THEME_BY_SLUG[_slug] = _theme
+
+# 2026-12-28: toplu repo analizleri
+for _theme, _slugs in {
+    "ajan": "101-percent-of-astra-6.3 OpenUltron SakanaCode a0lite airglide atel atlas benson claude-exit droidpod embody fcode freemux git-mq infinitary-apps lumo-code notchling ohmyGO omega opendive opensky openwaka owlr-ai problems-of-life project-blueprint rustify stardive tensorfold-iphone ui-harness",
+    "finans": "opentick quant-trading-math",
+    "guvenlik": "VoxAuth anneal aperture code-proof proof-of-humanity",
+    "medya": "holodisc mesh-2-hair open-scenes popost",
+    "ofis": "PaperDraw canvi offidia pmd-rs",
+    "ses": "ACE-Music-V1-Flash BarkLM caramel-2 cohere-asr.c open-voice-cursor openhoot openpiano",
+    "sistem": "Clan-Radar DiskShelf GCPU MacOS-on-Raspberry-Pi NoModem PixelPerch Sweep direct-screen-sharing disbar fibmalloc figOS frame-rust getfoss headerphant rustyard tear tern underlay weird-silicon",
+    "tasarim": "GeoMeshy ProcThreeTree ZeroKit bob design-hillclimb fast-justify halcyon html-canvas humanoit icon-design liquid-glass lumos-ar mazat nocamera re-pixel sketch-svg-match tastelab terrabanana visi winkfold",
+    "veri": "InSpatio-R2S2R Tsuki grad inference-optimization iris leanvidhan ontology-anything open-recursion pitch-replay plinth poseidons-kiss pretrain-index segsmith tachyon universal-brain warehouse-twin",
+    "video": "NeDO-Web-Sim TsubuNova animation-engine baku blender-anything cinematic-city-blender cloud-lab cpp-3d-styles cpp-motion-guide foil kimodo-qwen-adapter mote motionscript mov2rig nanolize nightglass-afterstrike physika playbanana3 sagrada-familia supergif susuki swash true-story-video watershed",
+    "web": "RustXNG Strada freedns openaeo rustjx"
+}.items():
+    for _slug in _slugs.split():
+        if _slug in THEME_BY_SLUG:
+            raise SystemExit(f"tema cakismasi: {_slug}")
+        THEME_BY_SLUG[_slug] = _theme
+
 # Tek dosyalik karsilastirma analizi: repo satiri ve standart bolumleri yok.
 SPECIAL = {
     "hyperframes-vs-motionmaxxing": {

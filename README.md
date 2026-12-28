@@ -17,7 +17,7 @@ Star Signal is a hand-written archive of open-source GitHub repository reviews i
 
 Star counts measure hype, not utility. Star Signal evaluates repositories by what they do in practice:
 
-- **249 reviewed repositories** across **14 themes** (agents, video, design, memory, finance, security, audio, system tools, models/data, web, media, docs/office, DSH plugins, and more).
+- **474 reviewed repositories** across **14 themes** (agents, video, design, memory, finance, security, audio, system tools, models/data, web, media, docs/office, DSH plugins, and more).
 - **Bilingual (TR + EN):** Full Turkish and English reviews with parallel catalog metadata.
 - **Consistent structure:** Every review covers what it does, use cases, pros, cons, repo health (stars, forks, release cadence, open issues), best practices, alternatives, and a **Ship / Skip** (`Kullan / Kullanma`) verdict.
 - **Independent:** Ad-free, sponsor-free, and free to use.
