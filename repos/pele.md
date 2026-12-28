@@ -33,8 +33,8 @@ Mermaid metnini SVG'ye çeviriyor; ama Mermaid.js'in kendisini kullanmıyor: ken
 - **230 kB gzip yine de boş değil:** tüm türler ana girişte; yalnızca gereken modülleri kaydetmezseniz mobil bütçede hissedilir.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **5.099** · Fork: **159** · Açık issue/PR: **64** · Son commit: **2026-10-31** · Son sürüm: **1.13.0** (2026-10-31) · Son push: 2026-10-31 · Arşiv: hayır
-- Değerlendirme: **bakımda** — Son commit, son sürüm (1.13.0) ve son push 2026-10-31'de (52 gün önce); 3 Aralık 2026'daki önceki kontrolden beri yeni commit gelmedi, sürüm temposu durdu.
+- **Veri tarihi 2026-12-22:** Yıldız: **5.099** · Fork: **159** · Açık issue/PR: **64** · Son commit: **2026-10-31** · Son sürüm: **1.13.0** (2026-10-31) · Son push: 2026-10-31 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **bakımda** — Son commit, son sürüm (1.13.0) ve son push 2026-10-31'de (2026-10-31); 3 Aralık 2026'daki önceki kontrolden beri yeni commit gelmedi, sürüm temposu durdu.
 
 ## Best practices
 - **Senaryo:** Mermaid'den geçiş → **Nasıl kullanılır:** Kendi diyagram setinizi (en karmaşık 10–20 örnek) Pele ile çizip ekran görüntüsü diff'i alın; layout farklarını kabul edilebilir bulmadan kodu değiştirmeyin.

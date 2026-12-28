@@ -30,8 +30,8 @@ An Agent Skills (`SKILL.md`) skill that applies ICM (Interpretable Context Metho
 - **File-based work only:** Not a runnable solution for API calls, real-time data, or long human-approval processes — it is a template.
 
 ## Repo health
-- **Live (2026-12-23):** Stars: **14,788** · Forks: **1,231** · Open issues/PRs: **43** (13 issues + 30 PRs) · Last commit: **2026-10-24** · Latest release: **none** (no releases/tags) · Last push: 2026-10-24 · Archived: no
-- Assessment: **stale** — despite 14.8k stars and issues/PRs still arriving in December 2026, there have been no commits since 24 October 2026 and 30 PRs wait unanswered; a single maintainer is not keeping up with the load.
+- **Data as of 2026-12-23:** Stars: **14,788** · Forks: **1,231** · Open issues/PRs: **43** (13 issues + 30 PRs) · Last commit: **2026-10-24** · Latest release: **none** (no releases/tags) · Last push: 2026-10-24 · Archived: no
+- Assessment (2026-12-23): **stale** — despite 14.8k stars and issues/PRs still arriving in December 2026, there have been no commits since 24 October 2026 and 30 PRs wait unanswered; a single maintainer is not keeping up with the load.
 
 ## Best practices
 - **Scenario:** Recurring content production (weekly newsletter, video script, lecture notes) → **How to use:** Copy the skill into `~/.agents/skills/icm-architect/` (the folder name must stay `icm-architect`) and tell the agent "ICM this: my weekly newsletter works like this…"; let Build mode choose the Pipeline form; per invariant 5 keep stable pieces (voice, templates) in `factory/` and per-run outputs in `product/`.

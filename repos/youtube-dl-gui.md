@@ -32,8 +32,8 @@ yt-dlp'nin komut satırı gücünü, komut satırına dokunmadan kullanmanı sa�
 - **Az bakımcı:** 20 katkıcı, ama son dönemdeki commit'ler ağırlıklı olarak otomatik bağımlılık güncellemeleri.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **9.919** · Fork: **708** · Açık issue/PR: **112** · Son commit: **2026-08-01** · Son sürüm: **app-v3.2.1** (2026-07-05) · Son push: 2026-10-31 · Arşiv: hayır
-- Değerlendirme: **bakımda** — Son commit 143 gün önce (2026-08-01), son push 52 gün önce (2026-10-31), son sürüm 5 Temmuz 2026 (app-v3.2.1); geliştirme durmuş, yalnız seyrek push var.
+- **Veri tarihi 2026-12-22:** Yıldız: **9.919** · Fork: **708** · Açık issue/PR: **112** · Son commit: **2026-08-01** · Son sürüm: **app-v3.2.1** (2026-07-05) · Son push: 2026-10-31 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **bakımda** — Son commit 2026-08-01, son push 2026-10-31, son sürüm 5 Temmuz 2026 (app-v3.2.1); geliştirme durmuş, yalnız seyrek push var.
 
 ## Best practices
 - **Senaryo:** Site artık indirmiyor → **Nasıl kullanılır:** Önce uygulama içinden yt-dlp'yi güncelle, olmazsa yt-dlp'yi CLI'dan manuel güncelle (aynı ikiliyi kullanır); hata devam ederse ilgili issue'yu kontrol et.

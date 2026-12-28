@@ -18,7 +18,7 @@
 - Evidence-based approach: prioritizes measurable traces (tags, frame cadence, noise) rather than just saying "looks like AI"
 - Transparent limitations: the README and `eval/RESULTS.md` clearly document what gets confused on which datasets (e.g., loss of noise evidence in compressed video)
 - Useful multi-format output for a single video: layered `VIDEO.md` + report + SRT/ASS + storyboard rather than plain text alone
-- Very fast development: 20K stars in 7 weeks, last commit 2 days ago, quick responses and fixes on issues
+- Very fast development: 20K stars in 7 weeks, quick responses and fixes on issues
 - Mature agent integration: available via Codex/Claude Code marketplace, Antigravity, and `npx skills`
 
 ## Cons
@@ -31,8 +31,8 @@
 - Does not generate video by itself; reproduction requires additional tools (`capsule-cinema` / Hypit / Remotion) and their model costs
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **20,949** · Forks: **2,944** · Open issues/PRs: **7** · Last commit: **2026-12-22** · Latest release: **v0.1.0** (2026-11-11) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — Last commit today (2026-12-22), latest release v0.1.0 (2026-11-11) unchanged for over a month; interest continues with 20,949 stars and 2,944 forks, but the project is still at v0.1 level.
+- **Data as of 2026-12-22:** Stars: **20,949** · Forks: **2,944** · Open issues/PRs: **7** · Last commit: **2026-12-22** · Latest release: **v0.1.0** (2026-11-11) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit 2026-12-22, latest release v0.1.0 (2026-11-11) unchanged for over a month; interest continues with 20,949 stars and 2,944 forks, but the project is still at v0.1 level.
 
 ## Best practices
 - **Free pilot first:** Run `decompose` on a short (30–60s) video for which you have the original file, and inspect confidence scores in `report.html`. Consider attaching a vision model for scenes below 60%.

@@ -28,8 +28,8 @@ Reason Network is a local daemon and CLI that lets coding agent sessions on team
 - The project and its releases are very new; reliability, scale, and maintenance track record are still limited
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **1,927** · Forks: **175** · Open issues/PRs: **59** · Last commit: **2026-12-19** · Latest release: **v0.12.18** (2026-12-18) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — Last commit 2026-12-19 (3 days ago), release line picked up again with latest release v0.12.18 (2026-12-18); the 1,927-star project is 2 months old so its long-term operating history is still short.
+- **Data as of 2026-12-22:** Stars: **1,927** · Forks: **175** · Open issues/PRs: **59** · Last commit: **2026-12-19** · Latest release: **v0.12.18** (2026-12-18) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit 2026-12-19, release line picked up again with latest release v0.12.18 (2026-12-18); the 1,927-star project is 2 months old so its long-term operating history is still short.
 
 ## Best practices
 - **Scenario:** Connecting a small dev team → **How to use:** Set up a test network first; align with the team on what session metadata will be shared and exclude personal directories from the network.

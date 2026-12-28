@@ -28,8 +28,8 @@ As a Git hook, Sphinx generates questions from an AI reviewer about the pending 
 - Requires Node.js 22.19+, Git, and macOS/Linux/WSL; native Windows is not supported, and there are no published Releases
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **518** · Forks: **24** · Open issues/PRs: **7** · Last commit: **2026-12-12** · Latest release: **none** · Last push: 2026-12-12 · Archived: no
-- Assessment: **active** — Last commit 10 days ago (2026-12-12) and stars rose from 512 to 518 in 3 weeks; however there is still no GitHub release and the repo is a one-person project.
+- **Data as of 2026-12-22:** Stars: **518** · Forks: **24** · Open issues/PRs: **7** · Last commit: **2026-12-12** · Latest release: **none** · Last push: 2026-12-12 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit 2026-12-12 and stars rose from 512 to 518 in 3 weeks; however there is still no GitHub release and the repo is a one-person project.
 
 ## Best practices
 - **Scenario:** Installing on a personal dev machine → **How to use:** Review the global hook scope and your existing hook chain; install in a test repo first and run `sphinx doctor`.

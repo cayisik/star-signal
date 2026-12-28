@@ -30,8 +30,8 @@ AirDrop is a proprietary protocol that Apple devices speak over a Wi-Fi link cal
 - **Security surface:** custom AWDL/AirDrop protocol implementation; use with caution on untrusted networks and corporate machines.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **3,518** · Forks: **307** · Open issues/PRs: **50** · Last commit: **2026-12-08** · Latest release: **v0.5.0** (2026-12-02) · Last push: 2026-12-08 · Archived: no
-- Assessment: **active** — Last commit 2026-12-08 (14 days ago) and latest release v0.5.0 came out on 2026-12-02; opened on 8 October 2026, the repo reached 3,518 stars, no new commits in the last two weeks.
+- **Data as of 2026-12-22:** Stars: **3,518** · Forks: **307** · Open issues/PRs: **50** · Last commit: **2026-12-08** · Latest release: **v0.5.0** (2026-12-02) · Last push: 2026-12-08 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit 2026-12-08 and latest release v0.5.0 came out on 2026-12-02; opened on 8 October 2026, the repo reached 3,518 stars, no new commits in the last two weeks.
 
 ## Best practices
 - **Scenario:** Setup → **How to use:** Run `owly doctor` first to check whether your card and channel are supported. Install via `yay -S owly` or Omdrop on Arch/Omarchy, or `.deb` on Debian/Ubuntu.

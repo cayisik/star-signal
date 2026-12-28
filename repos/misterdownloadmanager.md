@@ -19,7 +19,7 @@ Mister Download Manager (MDM), Internet Download Manager'ın (IDM) pencere düze
 - Video/arşiv/torrent/debrid tek uygulamada; tarayıcı eklentileri mağazalarda yayında
 - Otomasyona açık: başsız CLI, yerel API, aria2 JSON-RPC uyumu ve AI asistanları için MCP sunucusu
 - Platform kapsamı geniş: Windows (x64/ARM64/32-bit, Win7 SP1), Linux (deb/rpm/AppImage), macOS, Android APK, Docker/headless
-- Çok canlı gelişim: açılışından ~7 haftada v0.6.1'e ulaştı, son sürüm dün yayınlandı
+- Çok canlı gelişim: açılışından ~7 haftada v0.6.1'e ulaştı
 
 ## Dezavantajlar
 - Proje çok genç (29 Ekim 2026'da açıldı); v0.6.x hâlâ erken sürüm, özellikler ve dosya formatları değişebilir
@@ -30,8 +30,8 @@ Mister Download Manager (MDM), Internet Download Manager'ın (IDM) pencere düze
 - 87 dilin çevirileri çoğunlukla makine çevirisi; GPL-3.0 türev çalışmalarda copyleft yükümlülüğü getirir
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **26.403** · Fork: **2.174** · Açık issue/PR: **83** · Son commit: **2026-12-22** · Son sürüm: **v0.6.1** (2026-12-20) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit 2026-12-22 (bugün) ve son sürüm v0.6.1 (2026-12-20); 26,4 bin yıldız ve 83 açık issue/PR ile hızlı büyüme sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **26.403** · Fork: **2.174** · Açık issue/PR: **83** · Son commit: **2026-12-22** · Son sürüm: **v0.6.1** (2026-12-20) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit 2026-12-22 ve son sürüm v0.6.1 (2026-12-20); 26,4 bin yıldız ve 83 açık issue/PR ile hızlı büyüme sürüyor.
 
 ## Best practices
 - **IDM'den geçiş:** Önce `winget install AhmedNefzaoui.MisterDownloadManager` (veya sürüm sayfasından `-setup.exe`) kur; tarayıcı eklentisini mağazadan ekle; indirme kategorilerini ve kuyruğu eski düzenine göre ayarla. Büyük dosyalarda bağlantı sayısını 8'de bırak — bağımsız test 16 bağlantının daha yavaş olduğunu göstermiş.

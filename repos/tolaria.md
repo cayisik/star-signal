@@ -29,8 +29,8 @@ Notlarını diskte düz Markdown dosyası olarak tutan bir masaüstü uygulamas�
 - **AGPL-3.0:** Üzerine kapalı kaynak/servis işi kurmak isteyenler için lisans kısıtı. Ayrıca klasör yönetimi (drag-and-drop, dosya gezgini tipi panel) ve tek-note bazlı git commit gibi eksikler açık feature request'ler arasında.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **20.730** · Fork: **1.437** · Açık issue/PR: **87** · Son commit: **2026-12-19** · Son sürüm: **v2026-12-04** (2026-12-04) · Son push: 2026-12-19 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit ve son push 2026-12-19 (3 gün önce), son sürüm v2026-12-04 (2026-12-04); 20.730 yıldıza rağmen geliştirme ve sürüm temposu canlı.
+- **Veri tarihi 2026-12-22:** Yıldız: **20.730** · Fork: **1.437** · Açık issue/PR: **87** · Son commit: **2026-12-19** · Son sürüm: **v2026-12-04** (2026-12-04) · Son push: 2026-12-19 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit ve son push 2026-12-19, son sürüm v2026-12-04; 20.730 yıldıza rağmen geliştirme ve sürüm temposu canlı.
 
 ## Best practices
 - **Senaryo:** Geliştirici ikinci beyni + AI ajan entegrasyonu → **Nasıl kullanılır:** Vault'u kendi Git remote'una bağla (GitHub/GitLab private repo); yerleşik MCP sunucusunu Claude Code/Codex CLI'ya tanıt ve ajanların notları doğrudan okuyup yazmasını sağla.

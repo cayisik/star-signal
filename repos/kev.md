@@ -33,8 +33,8 @@ Kev, bir metni (destek talebi, sözleşme, e-posta, GitHub issue) ve ona sorulan
 - README'deki ana benchmark'lar yazarın kendi harness'ı; Jev'in eğitim verisi bilinmediği için kontrollü mimari karşılaştırma değil
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **10.938** · Fork: **772** · Açık issue/PR: **50** · Son commit: **2026-12-21** · Son sürüm: **kev-1.0** (2026-10-01) · Son push: 2026-12-21 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit ve son push dün (2026-12-21); tek sürüm kev-1.0 hâlâ 2026-10-01 tarihli, sürüm temposu yavaş ama geliştirme sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **10.938** · Fork: **772** · Açık issue/PR: **50** · Son commit: **2026-12-21** · Son sürüm: **kev-1.0** (2026-10-01) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit ve son push 2026-12-21; tek sürüm kev-1.0 hâlâ 2026-10-01 tarihli, sürüm temposu yavaş ama geliştirme sürüyor.
 
 ## Best practices
 - **İlk deneme (kurulum maliyeti sıfır):** `git clone` + `uv sync --extra serve` + `uv run --extra serve python -m kev.serve --run jaredpalmer/kev-4b --port 8009`. README'deki örnek destek talebini `curl` ile gönder; kendi 20–30 gerçek örneğinle yanıt dağılımlarını karşılaştır. Tarayıcıdan denemek için HF Space yeterli.

@@ -3,14 +3,16 @@
 Date: 2026-10-15
 
 > ↗ Comparison note: this entry points to the `heygen-com/hyperframes` page; a separate `repos/hyperframes.md` record in the archive goes to the same URL. Both are intentional: one is a framework analysis, and this file is a HyperFrames–motionmaxxing comparison.
->
-> **Live (2026-12-03):** HyperFrames ★95,009 · 8,950 forks · latest release v0.10.10 (2026-12-02) · last push 2026-12-03 — motionmaxxing ★1,970 · 198 forks · no releases · last push 2026-10-06. So the "one is infrastructure, one is a taste layer" distinction in this comparison holds; motionmaxxing has been quiet for two months, while HyperFrames moves at a daily pace.
+
+## Repo health
+- **hyperframes** · **Data as of 2026-12-22:** Stars: **111,674** · Forks: **10,484** · Open issues/PRs: **303** · Last commit: **2026-12-22** · Latest release: **v0.10.60** (2026-12-22) · Last push: 2026-12-22 · Archived: no
+- **motionmaxxing** · **Data as of 2026-12-22:** Stars: **2,350** · Forks: **249** · Open issues/PRs: **5** · Last commit: **2026-10-06** · Latest release: **none** · Last push: 2026-10-06 · Archived: no
 
 ## In one sentence
 - **HyperFrames (HeyGen):** A company-backed, open-source rendering framework with a broad ecosystem that turns HTML/CSS/JS into deterministic MP4s — **the infrastructure layer**.
 - **motionmaxxing:** A standalone agent skill with measured motion rules and QA gates that uses the same rendering technique, but whose real value is producing "films that look like design decisions were made" — **the taste/audit layer**.
 
-## Quick comparison
+## Quick comparison (2026-10-15)
 | | HyperFrames | motionmaxxing |
 |---|---|---|
 | Repo | heygen-com/hyperframes | Tejashmakwana/motionmaxxing |
@@ -19,8 +21,8 @@ Date: 2026-10-15
 | License | Apache-2.0 | Apache-2.0 (bundled GSAP: GreenSock Standard License) |
 | Stars / Forks | 64.0k / 5.7k | 529 / 47 |
 | Open issues | 287 | 0 |
-| Created / last commit | Mar 10, 2026 / today (2026-10-15) | Oct 6, 2026 / launch day (quiet for 9 days) |
-| Latest release | v0.8.160 (today) | none (no tags/releases) |
+| Created / last commit | Mar 10, 2026 / 2026-10-15 | Oct 6, 2026 / launch day (quiet for 9 days) |
+| Latest release | v0.8.160 (2026-10-15) | none (no tags/releases) |
 | Repo size | ~504 MB | ~22 MB |
 | Setup | CLI/npx, npm packages, Docker, Studio app | git clone + install.sh (skill folder) |
 | Requirements | Node 22+, FFmpeg (+Docker optional) | Node 22+, Python 3, ffmpeg, Chrome |

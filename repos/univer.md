@@ -30,8 +30,8 @@ Univer, kendi ürününün içine çalışma sayfası (Sheets) ve doküman (Docs
 - Büyük mono-repo ve bağımlılık yükü: Node >=22.18 gerekli (headless için >=18.17), React 18 tabanlı arayüz, `Intl.Segmenter` polyfill ihtiyacı, paket boyutu/performans ayarı gerektirir
 
 ## Repo sağlığı
-- **Canlı (2026-12-23):** Yıldız: **32.738** · Fork: **2.833** · Açık issue/PR: **200** (95 issue + 105 PR) · Son commit: **2026-12-23** · Son sürüm: **v1.6.3** (2026-12-05; en son etiket v1.7.0-alpha.2, 2026-12-17) · Son push: 2026-12-23 · Arşiv: hayır
-- Değerlendirme: **aktif** — son commit bugün (23 Aralık 2026), son push aynı gün, kararlı sürüm 5 Aralık'ta çıktı; 2.100'den fazla kapatılmış issue ve haftalık sürüm temposu var.
+- **Veri tarihi 2026-12-23:** Yıldız: **32.738** · Fork: **2.833** · Açık issue/PR: **200** (95 issue + 105 PR) · Son commit: **2026-12-23** · Son sürüm: **v1.6.3** (2026-12-05; en son etiket v1.7.0-alpha.2, 2026-12-17) · Son push: 2026-12-23 · Arşiv: hayır
+- Değerlendirme (2026-12-23): **aktif** — son commit 2026-12-23 (23 Aralık 2026), son push aynı gün, kararlı sürüm 5 Aralık'ta çıktı; 2.100'den fazla kapatılmış issue ve haftalık sürüm temposu var.
 
 ## Best practices
 - **Web uygulamasına tablo gömme →** `pnpm add @univerjs/presets @univerjs/preset-sheets-core`; kapsayıcıyı `height: 100vh` yap, `createUniver` ile preset başlat, `univerAPI.createWorkbook({})` çağır; bileşen kalkınca `univer.dispose()` et.

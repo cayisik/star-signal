@@ -28,8 +28,8 @@ Adds two buttons beneath the options card whenever the DSH agent asks a multiple
 - README and code are marked as "AI-assisted generation"; requires review for anyone unwilling to introduce unaudited behavior.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **1** · Forks: **0** · Open issues/PRs: **0** · Last commit: **2026-09-04** · Latest release: **v0.1.6** (2026-09-04) · Last push: 2026-09-04 · Archived: no
-- Assessment: **stagnant** — Last commit and latest release on 2026-09-04 (109 days ago), no push, issue or PR traffic since then.
+- **Data as of 2026-12-22:** Stars: **1** · Forks: **0** · Open issues/PRs: **0** · Last commit: **2026-09-04** · Latest release: **v0.1.6** (2026-09-04) · Last push: 2026-09-04 · Archived: no
+- Assessment (2026-12-22): **stagnant** — Last commit and latest release on 2026-09-04, no push, issue or PR traffic since then.
 
 ## Best practices
 - **Scenario:** First try → **How to use:** Install with `dsh plugin --profile web add dsh-plugin-choice-refresh` and refresh the browser (no restart needed if `dsh-client-hmr` is in the profile).

@@ -22,7 +22,7 @@ An animation engine compatible with the API of Manim Community Edition (the comm
 - Engineering discipline: comparative render corpus against CE, benchmark regression gate, coverage badge, cross-platform CI
 
 ## Cons
-- v0.1.x and open-sourced only days ago; API is "largely" compatible — behavioral differences exist (quality flags change, LaTeX packages/`\def` don't convert to Typst, plugin dependencies break)
+- At v0.1.x when reviewed; API is "largely" compatible — behavioral differences exist (quality flags change, LaTeX packages/`\def` don't convert to Typst, plugin dependencies break)
 - Benchmarks are self-published: single machine (M4 Pro), single scene set; not independently verified; speedup ranges from 6× to 130× depending on the scene
 - License nuance: own code is MIT, but wheels bundling x264 are GPL-3.0-or-later as a whole — legal review is mandatory if you plan commercial/closed distribution
 - Requires Python 3.13+; projects on older Python versions cannot use it
@@ -30,8 +30,8 @@ An animation engine compatible with the API of Manim Community Edition (the comm
 - Controversy in team history: in June 2026, their closed-source browser editor drew criticism on HN/Reddit as "rewriting and closing open source"; the team explained they wrote the engine from scratch — even though this repo is MIT open source, community skepticism persists
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **3,133** · Forks: **228** · Open issues/PRs: **51** · Last commit: **2026-10-24** · Latest release: **v0.1.1** (2026-10-07) · Last push: 2026-12-21 · Archived: no
-- Assessment: **active** — Last push 2026-12-21 was only to a dependabot branch; the last commit on default branch main is 2026-10-24 (59 days ago) and latest release v0.1.1 (2026-10-07) — maintenance on main appears stopped.
+- **Data as of 2026-12-22:** Stars: **3,133** · Forks: **228** · Open issues/PRs: **51** · Last commit: **2026-10-24** · Latest release: **v0.1.1** (2026-10-07) · Last push: 2026-12-21 · Archived: no
+- Assessment (2026-12-22): **active** — Last push 2026-12-21 was only to a dependabot branch; the last commit on default branch main is 2026-10-24 and latest release v0.1.1 (2026-10-07) — maintenance on main appears stopped.
 
 ## Best practices
 - **Scenario:** Fast explainer video generation with an agent → **How to use:** Point the agent to `https://manimgx.academa.ai/llms.txt` and say "Install ManimGX, create a 3D animation about X, and open it"; on every iteration, have it check storyboard and layout issues (clipped content, overlapping text) with `manimgx inspect`

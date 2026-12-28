@@ -31,7 +31,7 @@ omux is a native macOS app written with SwiftUI + SwiftTerm that gathers multipl
 
 - **Apple Silicon + macOS 14+ required:** binary is `arm64` only. The universal build request (#10) was **closed on November 27** — "no demand from Intel, may return later as a separate `build.sh` change." That means Intel support is not on the roadmap, and there is no Windows/Linux client either (the remote machine *host* runs on Linux, not the client)
 - **"Small download" claim is relative:** zip is **35.2 MB**, dmg **37.0 MB**, installed app **53 MB** (22 MB main binary + two 13 MB Linux host archives). Smaller than competing Electron apps, but a surprise if you expect a "5 MB terminal"
-- **Very young and fast-moving:** launched October 27, 2026; 334 commits and 25 releases in 32 days (v0.12.7 today). UI concepts shift from release to release; the `workspace.json` format may still change
+- **Very young and fast-moving:** launched October 27, 2026; 334 commits and 25 releases in 32 days (v0.12.7 at review time). UI concepts shift from release to release; the `workspace.json` format may still change
 - **Recurring class of security bugs:** 0.12.6 closed an issue where text read by the agent turned into clickable elements on the page (#73); 0.12.7 closed two more vulnerabilities in the same class — all sessions sharing a single `omux` token (one session could write to a sibling via `OMUX_TAB_ID`, #83) and Changes notes executing `$(…)` in the shell while the agent was closed (#76). Adding an MCP server now requires confirmation in its own window. In a tool that executes agent output, this class of bug recurring across 0.x is expected; tracking releases in production is mandatory
 - **Relies on undocumented formats of external CLIs:** Claude Code transcripts (`~/.claude/projects`, `CLAUDE_CONFIG_DIR`), Codex threads (Codex 0.165.0+), and the quota indicator rely on Anthropic's **undocumented** `/api/oauth/usage` endpoint and login credentials read from Keychain. If a provider changes its format, transcripts/statistics will break
 - **Single-person dependency:** 237 of 334 commits (71%) are by the owner; most of the 18 contributors have a single PR. No enterprise support, SLA, or roadmap commitment. There is also a name collision: `Happenmass/omux` (TypeScript, orchestration on top of tmux) is a completely different project
@@ -39,8 +39,8 @@ omux is a native macOS app written with SwiftUI + SwiftTerm that gathers multipl
 - Worktrees separate files, not ports; two sessions' servers can collide on the same port
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **199** · Forks: **43** · Open issues/PRs: **4** · Last commit: **2026-12-21** · Latest release: **v0.13.2** (2026-12-21) · Last push: 2026-12-21 · Archived: no
-- Assessment: **active** — Last commit and latest release yesterday (2026-12-21, v0.13.2), last push the same day; weekly or even near-daily release pace continues.
+- **Data as of 2026-12-22:** Stars: **199** · Forks: **43** · Open issues/PRs: **4** · Last commit: **2026-12-21** · Latest release: **v0.13.2** (2026-12-21) · Last push: 2026-12-21 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and latest release 2026-12-21 (v0.13.2), last push the same day; weekly or even near-daily release pace continues.
 
 ## Best practices
 

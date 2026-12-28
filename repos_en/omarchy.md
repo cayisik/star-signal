@@ -33,8 +33,8 @@ DHH's "omakase" Linux distribution: based on Arch, built on Hyprland tiling wind
 - **Repo size and contribution cost:** ~1.25 GB heavy repo; contributing to source requires Quickshell/QML/Arch knowledge.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **48,877** · Forks: **6,767** · Open issues/PRs: **7,979** · Last commit: **2026-12-22** · Latest release: **v4.6.1** (2026-12-10) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — Last commit and last push today (2026-12-22), latest release 12 days ago (v4.6.1, 2026-12-10); release pace continues, but 7,979 open issues/PRs are far beyond maintenance capacity.
+- **Data as of 2026-12-22:** Stars: **48,877** · Forks: **6,767** · Open issues/PRs: **7,979** · Last commit: **2026-12-22** · Latest release: **v4.6.1** (2026-12-10) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and last push 2026-12-22, latest release 2026-12-10 (v4.6.1, 2026-12-10); release pace continues, but 7,979 open issues/PRs are far beyond maintenance capacity.
 
 ## Best practices
 - **Scenario:** Trying on an Apple Silicon Mac → **How to use:** First check your model against `scripts/supported-models.json` in the `omarchy-mac-installer` repo (M4+ not supported); take a backup, ensure macOS 15+, free space, and power/network readiness. Installation is pre-release/rc; proceed knowing there is no recovery key.

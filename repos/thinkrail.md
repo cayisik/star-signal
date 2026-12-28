@@ -31,8 +31,8 @@ JetBrains'in incubator projesi olarak yayınladığı, ajan-öncelikli bir IDE. 
 - **Teknik önizleme:** üretim ekibi için değil, deneme/araştırma için uygun.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **8.634** · Fork: **568** · Açık issue/PR: **239** · Son commit: **2026-12-21** · Son sürüm: **v0.5.0** (2026-11-27) · Son push: 2026-12-21 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit 1 gün önce (2026-12-21), son sürüm v0.5.0 25 gün önce (2026-11-27); 239 açık issue/PR ile issue birikimi yüksek.
+- **Veri tarihi 2026-12-22:** Yıldız: **8.634** · Fork: **568** · Açık issue/PR: **239** · Son commit: **2026-12-21** · Son sürüm: **v0.5.0** (2026-11-27) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit 2026-12-21, son sürüm v0.5.0 2026-11-27; 239 açık issue/PR ile issue birikimi yüksek.
 
 ## Best practices
 - **Senaryo:** İlk deneme → **Nasıl kullanılır:** Mevcut IDE'ni bırakmadan paralel kur; tek bir yan projede 1–2 hafta kullan, ajan iş akışını karşılaştır.

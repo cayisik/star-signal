@@ -30,8 +30,8 @@ DSH'nin yerleşik `workflow` aracı "bu seferlik birkaç işi paralel koştur" d
 - **Kırılgan ve dik öğrenme eğrisi:** 0.1.2-rc.1'de `session.events` çökmesi (#5), yeni Cordis'te eksik `inject` hatası (#2) var; trusted-local workflow ise Node host yetkisiyle çalışır, kum havuzu koruması yok.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **160** · Fork: **13** · Açık issue/PR: **6** · Son commit: **2026-11-22** · Son sürüm: **v0.1.3** (2026-08-13) · Son push: 2026-11-22 · Arşiv: hayır
-- Değerlendirme: **bakımda** — Son commit ve son push 2026-11-22 (30 gün önce), son sürüm ise 2026-08-13'te v0.1.3'te (131 gün önce) kalmış; 6 açık issue'ya yeni sürüm gelmemiş, yalnızca hafif/kesintili bakım görünümünde.
+- **Veri tarihi 2026-12-22:** Yıldız: **160** · Fork: **13** · Açık issue/PR: **6** · Son commit: **2026-11-22** · Son sürüm: **v0.1.3** (2026-08-13) · Son push: 2026-11-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **bakımda** — Son commit ve son push 2026-11-22, son sürüm ise 2026-08-13'te v0.1.3'te (2026-08-13) kalmış; 6 açık issue'ya yeni sürüm gelmemiş, yalnızca hafif/kesintili bakım görünümünde.
 
 ## Best practices
 - **Senaryo:** Kurulum öncesi uyum kontrolü → **Nasıl kullanılır:** `dsh --version` çıktısını `compatibility.json`'daki 0.0.1-rc.2 hedefiyle karşılaştır (v0.1.3 release notu 0.1.0-rc.5 diyor); 0.2.x kullanıyorsan kurma veya dalı ayrı profilde dene.

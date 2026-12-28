@@ -32,8 +32,8 @@ A command set that gives coding agents a shared design language. Installed at th
 - No independent measurement proving it genuinely improves an agent's "design taste"—evidence is largely anecdotal.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **129,386** · Forks: **7,922** · Open issues/PRs: **78** · Last commit: **2026-12-22** · Latest release: **engine-v0.1.55** (2026-12-21) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — Last commit today (2026-12-22), latest release engine-v0.1.55 came out yesterday (2026-12-21); daily commit and release pace continues, stars passed 129k.
+- **Data as of 2026-12-22:** Stars: **129,386** · Forks: **7,922** · Open issues/PRs: **78** · Last commit: **2026-12-22** · Latest release: **engine-v0.1.55** (2026-12-21) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit 2026-12-22, latest release engine-v0.1.55 came out 2026-12-21; daily commit and release pace continues, stars passed 129k.
 
 ## Best practices
 - **Scenario:** Initial setup → **How to use:** Run `npx impeccable install` at the project root, reload the agent, and run `/impeccable init`; pin the version (`cli-v4.9.2`) and plan upgrades intentionally.

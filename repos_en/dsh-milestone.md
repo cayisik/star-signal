@@ -26,8 +26,8 @@ Adds a strip on the right side of the DSH web UI that draws a dot for every user
 - None of the open issues are bug reports: #4 (draggable orb) was implemented in v0.7.0 but left open; #1 and #3 are directory-listing feature requests. UI is Chinese/English only.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **25** · Forks: **1** · Open issues/PRs: **2** · Last commit: **2026-09-12** · Latest release: **v0.7.2** (2026-09-12) · Last push: 2026-09-12 · Archived: no
-- Assessment: **stagnant** — Last commit and latest release stuck on 2026-09-12 (101 days ago), no push since; the base is steady with 25 stars and 2 open issues/PRs.
+- **Data as of 2026-12-22:** Stars: **25** · Forks: **1** · Open issues/PRs: **2** · Last commit: **2026-09-12** · Latest release: **v0.7.2** (2026-09-12) · Last push: 2026-09-12 · Archived: no
+- Assessment (2026-12-22): **stagnant** — Last commit and latest release stuck on 2026-09-12, no push since; the base is steady with 25 stars and 2 open issues/PRs.
 
 ## Best practices
 - **Installation:** `dsh plugin --profile web add dsh-milestone` → `dsh web`. From source: `github:SnowCrescenter-tech/dsh-milestone#main`.

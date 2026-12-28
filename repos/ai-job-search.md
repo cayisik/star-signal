@@ -19,7 +19,7 @@ Claude Code'u tam kapsamlı bir iş başvuru asistanına dönüştüren şablon 
 - Yerel çalışıyor: veri makinenizden çıkmıyor, 3. parti başvuru SaaS'ı yok
 - Drafter-reviewer akışı: ikinci bir ajan taslağı eleştiriyor; "asla bilgi uydurma" kuralı var
 - PDF ve ATS doğrulaması: derlenen PDF gerçekten ölçülüyor (sayfa sayısı, taşma, ATS metin katmanı, anahtar kelime kapsamı)
-- Çok aktif: bugün bile commit var; CI, güvenlik guard'ları, düzenli release ve katkı rehberi mevcut
+- Çok aktif: inceleme sırasında aktifti; CI, güvenlik guard'ları, düzenli release ve katkı rehberi mevcut
 - Genişletilebilir: portal skill'i, şablon ve değerlendirme kriterleri eklenebiliyor; her şey düz markdown, okunabilir ve düzenlenebilir
 - Ücretsiz ve açık: MIT lisansı; iş akışının yaklaşık yarısı kod değil, sade İngilizce talimat
 
@@ -32,8 +32,8 @@ Claude Code'u tam kapsamlı bir iş başvuru asistanına dönüştüren şablon 
 - Otomatik başvuru yok (bilinçli tasarım): gönderim her zaman elle yapılıyor
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **76.784** · Fork: **24.164** · Açık issue/PR: **14** · Son commit: **2026-12-21** · Son sürüm: **v2.4.0** (2026-12-21) · Son push: 2026-12-21 · Arşiv: hayır
-- Değerlendirme: **aktif** — son commit ve v2.4.0 sürümü 2026-12-21'de (dün) yayımlandı; 14 açık issue/PR ile düzenli bakım sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **76.784** · Fork: **24.164** · Açık issue/PR: **14** · Son commit: **2026-12-21** · Son sürüm: **v2.4.0** (2026-12-21) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — son commit ve v2.4.0 sürümü 2026-12-21'de (2026-12-21) yayımlandı; 14 açık issue/PR ile düzenli bakım sürüyor.
 
 ## Best practices
 - **Yeni başlayan → İlk kurulum:** Fork etme; SETUP.md §8'deki tarifle private repo + upstream remote kur (fork'lar sonradan private yapılamıyor) → `tools/install_portal_clis.py` çalıştır → `/setup` ile profili doldur.

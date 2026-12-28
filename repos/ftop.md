@@ -30,8 +30,8 @@ Apple Silicon Mac'ler için native bir sistem monitörü: masaüstünde istediğ
 - Arayüz yalnızca İngilizce + Çince; otomatik güncelleme varsayılan açık (kapatılabilir)
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **468** · Fork: **29** · Açık issue/PR: **2** · Son commit: **2026-11-14** · Son sürüm: **v0.2.11** (2026-11-11) · Son push: 2026-11-14 · Arşiv: hayır
-- Değerlendirme: **bakımda** — Son commit 38 gün önce (2026-11-14), son sürüm 41 gün önce (v0.2.11, 2026-11-11); 2026-12-03'ten bu yana yeni commit yok, hızlı başlangıç temposu durmuş.
+- **Veri tarihi 2026-12-22:** Yıldız: **468** · Fork: **29** · Açık issue/PR: **2** · Son commit: **2026-11-14** · Son sürüm: **v0.2.11** (2026-11-11) · Son push: 2026-11-14 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **bakımda** — Son commit 2026-11-14, son sürüm 2026-11-11 (v0.2.11, 2026-11-11); 2026-12-03'ten bu yana yeni commit yok, hızlı başlangıç temposu durmuş.
 
 ## Best practices
 - **Senaryo:** Yerel model/agent çalıştırırken izleme → **Nasıl kullanılır:** Paneli köşeye pinle (üst kenar → pin); GPU satırında watt + hover sıcaklık ile termal throttle'ı takip et; iş bitince `ftop toggle` ile gizle (gizliyken neredeyse sıfır maliyet)

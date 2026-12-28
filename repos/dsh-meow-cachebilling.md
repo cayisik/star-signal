@@ -27,8 +27,9 @@ Her API yanıtındaki `usage` alanını (giriş, cacheRead, cacheWrite, çıkı�
 - Sürüm 0.8.0 olmasına karşın hiç release/tag yok. Ayar hatası sessiz: açık issue #6, hatalı saat dilimi formatının uyarı vermeden yok sayıldığını söylüyor.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **51** · Fork: **0** · Açık issue/PR: **1** · Son commit: **2026-11-29** · Son sürüm: **yok** · Son push: 2026-11-29 · Arşiv: hayır
-- Değerlendirme: **aktif** — son commit ve push 29 Kasım 2026 (23 gün önce); GitHub release yok, 1 açık issue/PR var ve fiyat listesine bağlı bir eklenti.
+- **Veri tarihi 2026-12-22:** Yıldız: **51** · Fork: **0** · Açık issue/PR: **1** · Son commit: **2026-11-29** · Son sürüm: **yok** · Son push: 2026-11-29 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — son commit ve push 29 Kasım 2026 (2026-11-29); GitHub release yok, 1 açık issue/PR var ve fiyat listesine bağlı bir eklenti.
+
 ## Best practices
 - **Kurulum:** `dsh plugin --profile web add github:Phant0Meow/dsh-meow-cachebilling` → pnpm `allowBuilds` uyarısı çıkarsa anahtarı profilin `pnpm-workspace.yaml` dosyasına ekle, yinele → `dsh web`.
 - **İlk ayar:** `rates.yml` içindeki `timezone` alanını sağlayıcının IANA adıyla (`Asia/Shanghai`, `Europe/Istanbul`) doldur; format bozulursa uyarı gelmez, kaydettikten sonra bir tur atıp tutarın değiştiğini gözle.

@@ -30,8 +30,8 @@ macOS'ta ekran görüntüsü çektikçe, görüntü masaüstüne düşmek yerine
 - Açık hata kaydı: "The line always not responding" (#67) gibi yanıt verme sorunları ve çoklu monitör davranışı için olgunlaşma sürüyor; toplu silme, sabitleme, kopyalanan metni asma gibi istekler henüz karşılanmadı.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **3.649** · Fork: **319** · Açık issue/PR: **38** · Son commit: **2026-12-17** · Son sürüm: **v2.3.0** (2026-12-17) · Son push: 2026-12-17 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit ve son sürüm v2.3.0 5 gün önce (2026-12-17) aynı gün çıkmış; yıldız 3.649'a, fork 319'a ulaşmış ve haftalık sürüm temposu sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **3.649** · Fork: **319** · Açık issue/PR: **38** · Son commit: **2026-12-17** · Son sürüm: **v2.3.0** (2026-12-17) · Son push: 2026-12-17 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit ve son sürüm v2.3.0 2026-12-17 aynı gün çıkmış; yıldız 3.649'a, fork 319'a ulaşmış ve haftalık sürüm temposu sürüyor.
 
 ## Best practices
 - **UI incelemesi/hata raporu akışı** → Inbox modunu aç (masaüstü ve küçük önizleme kapanır), ip boyutunu "medium", kapasiteyi 25 yap. Hata görüntüsünü al, ipin üzerinden doğrudan Slack/Jira penceresine sürükle; ip üzerindekiler kopya olarak kalır, işin bitince çarpıyla bırak.

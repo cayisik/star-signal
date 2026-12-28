@@ -30,8 +30,8 @@ Filee, internete yüklemeden bilgisayarında dosya dönüştüren açık kaynakl
 - Donut hareketi alışma ister: Ctrl/Option basılı sürükleme bazı uygulamalardaki kısayollarla çakışabilir, yanlışlıkla tetiklenebilir
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **38.329** · Fork: **2.169** · Açık issue/PR: **146** · Son commit: **2026-12-22** · Son sürüm: **v2.7.0** (2026-12-17) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — son commit bugün (2026-12-22), son sürüm v2.7.0 2026-12-17'de; haftalık sürüm ve günlük commit temposu sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **38.329** · Fork: **2.169** · Açık issue/PR: **146** · Son commit: **2026-12-22** · Son sürüm: **v2.7.0** (2026-12-17) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — son commit 2026-12-22, son sürüm v2.7.0 2026-12-17'de; haftalık sürüm ve günlük commit temposu sürüyor.
 
 ## Best practices
 - **Senaryo:** Kurumsal/gizli belgeyi PDF'e çevirme → **Nasıl kullanılır:** Dosyayı sürükle, donut'ta PDF'i seç; bulut servisi yerine yerel dönüşüm hassas veriyi dışarı çıkarmaz. Kurumda AI özelliklerini kapatmak ve motorları internetsiz kurmak için README'deki BT yöneticisi bölümündeki Group Policy yolunu izle.

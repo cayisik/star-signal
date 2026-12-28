@@ -32,8 +32,8 @@ An agent skill (Claude Code, Antigravity, OpenCode, Codex, MiniMax Code): you gi
 - **Install size:** ~10 MB including examples; there is also quality noise in the issue tracker (like #141 "AI business value report" titles).
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **32,421** · Forks: **2,779** · Open issues/PRs: **76** · Last commit: **2026-10-18** · Latest release: **v1.1.0** (2026-10-12) · Last push: 2026-10-18 · Archived: no
-- Assessment: **maintained** — development has stopped since the last commit on 2026-10-18 (65 days ago), 76 open issues/PRs accumulated and no new release after v1.1.0.
+- **Data as of 2026-12-22:** Stars: **32,421** · Forks: **2,779** · Open issues/PRs: **76** · Last commit: **2026-10-18** · Latest release: **v1.1.0** (2026-10-12) · Last push: 2026-10-18 · Archived: no
+- Assessment (2026-12-22): **maintained** — development has stopped since the last commit on 2026-10-18, 76 open issues/PRs accumulated and no new release after v1.1.0.
 
 ## Best practices
 - **Scenario:** Figure for blog/docs → **How to use:** `/anatomy "<idea> + real numbers"` (TTL 60s, 10 connections) + specify where it will live (standalone HTML / .svg / React) and the theme; "state the idea, not the drawing" — let the skill invent the machine.

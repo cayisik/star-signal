@@ -26,8 +26,8 @@ Injects a `<style>` block into every `index.html` served by DSH to change its co
 - Color controls are disabled in the `stock` preset; users expecting "customize everything" may be misled.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **4** · Forks: **1** · Open issues/PRs: **0** · Last commit: **2026-08-14** · Latest release: **none** · Last push: 2026-08-14 · Archived: no
-- Assessment: **stagnant** — Last commit and last push 2026-08-14 (130 days ago), no release published (package.json 0.1.0); a small experimental project with 4 stars/1 fork, untouched for four months.
+- **Data as of 2026-12-22:** Stars: **4** · Forks: **1** · Open issues/PRs: **0** · Last commit: **2026-08-14** · Latest release: **none** · Last push: 2026-08-14 · Archived: no
+- Assessment (2026-12-22): **stagnant** — Last commit and last push 2026-08-14, no release published (package.json 0.1.0); a small experimental project with 4 stars/1 fork, untouched for four months.
 
 ## Best practices
 - **Back up:** Before installing, run `cp ~/.dsh/profiles/web/cordis.patch.yml ~/.dsh/profiles/web/cordis.patch.yml.bak`.

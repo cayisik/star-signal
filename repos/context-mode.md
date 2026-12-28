@@ -17,7 +17,7 @@ Context Mode, kodlama ajanının okuduğu dosyaları, çalıştırdığı komutl
 - **Yerel ve telemetrisiz:** her proje için `~/.context-mode` altında bir `context.db`; dört ağ çağrısı README'de listeli ve kaynakta `D-PRIVACY-NET-1` guard testi tarıyor. Kurulumdan sonra çevrimdışı çalışır.
 - **Sıkıştırma sürekliliği:** 442.893 B'lık 40 çıktılı oturum + bir sıkıştırma senaryosunda `ctx_resume` bloğu 2.019 B; 666.796 B'lık log 3.380 B ile döndü, tam metin dizinde kaldı. Tam kelime aramasında Porter kök + trigram (3 harfli alt diziler) tabloları BM25 + Reciprocal Rank Fusion (sıralama birleştirme) ile aranır.
 - **Çok ajanlı kurulum ve tamir:** her ajanın kendi kurulum komutu var; evrensel yol `npm i -g context-mode` + `context-mode setup`. Setup eski yapılandırmayı yedekler, yarım kalırsa geri yükler. `/ctx-doctor` her kontrol için PASS veya düzeltme komutu basar.
-- **Benimsenme ve tempo:** 43.484 yıldız, 2.867 fork, 1,3M npm indirmesi (README, 2026-12-21); Hacker News ana sayfası 2026-02-28 (570+ puan). Son sürüm v2.2.23 bugün yayımlandı, son commitler bugün.
+- **Benimsenme ve tempo:** 43.484 yıldız, 2.867 fork, 1,3M npm indirmesi (README, 2026-12-21); Hacker News ana sayfası 2026-02-28 (570+ puan). İncelenen sürüm v2.2.23.
 
 ## Dezavantajlar
 - **"Sandbox" izolasyon değildir:** README açıkça söylüyor — `ctx_execute` kodu senin kullanıcın olarak, dosya/ağ/ortam erişimiyle çalışır (yalnızca `NODE_OPTIONS` gibi preload değişkenleri çıkarılır). Ajanın izin istemlerini kapatmak güvenlik duvarı yerine geçmez; yanlış kurgulanmış bir script, hatalı cevabı ucuzca ve sessizce döndürür.
@@ -28,8 +28,9 @@ Context Mode, kodlama ajanının okuduğu dosyaları, çalıştırdığı komutl
 - **Sözcüksel arama, anlamsal değil:** FTS5 kelime eşleştirir, anlam değil. Sorguyu `grep` gibi yazmak gerekir; yanlış kelime seçimi gürültülü veya eksik sonuç verir. Ayrıca her ajana hook+MCP+skill kurmak, ajan tuhaflaştığında debug edilecek bir parça daha demek.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **43.747** · Fork: **2.880** · Açık issue/PR: **42** · Son commit: **2026-12-22** · Son sürüm: **v2.2.23** (2026-12-21) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit 2026-12-22 (bugün), son sürüm v2.2.23 (2026-12-21, 1 gün önce); 43.747 yıldızla hızlı sürüm temposu sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **43.747** · Fork: **2.880** · Açık issue/PR: **42** · Son commit: **2026-12-22** · Son sürüm: **v2.2.23** (2026-12-21) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit 2026-12-22, son sürüm v2.2.23 (2026-12-21, 2026-12-21); 43.747 yıldızla hızlı sürüm temposu sürüyor.
+
 ## Best practices
 - **Senaryo:** Büyük log/test çıktısı ayıklamak → **Nasıl kullanılır:** Ajanın tam çıktıyı okumasına izin verme; `ctx_execute` ile sayma/filtreleme scripti yazdır (ör. "authentication failure say, en çok gelen 3 hostu ver"), dönen kısa cevabı `ctx_search` ile doğrula. İlk işin sonunda `/ctx-stats` (OpenCode'da "Call ctx_stats and show me the report") ile tasarrufu kendin ölç; 10 KB altı satırların manşete dahil olmadığını unutma.
 - **Senaryo:** Doküman/API/büyük dosya araştırması → **Nasıl kullanılır:** WebFetch ve büyük `Read` hook tarafından kum havuzuna gönderilir; gerekirse `ctx_index` ile sayfayı/dosyayı dizine alıp `ctx_search` sorgularını grep mantığıyla (tam ifade, alan adı) yaz. Arama sonucu gürültülüyse sorguyu daralt, tüm çıktıyı bağlama geri dökme.

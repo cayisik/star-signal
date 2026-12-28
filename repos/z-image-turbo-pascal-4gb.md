@@ -33,8 +33,8 @@ Z-Image-Turbo'yu (6,6 GB Q8_0 GGUF) 4 GB VRAM'li GTX 1050 Ti'de, 768x1344 çöz�
 - **Kalite ölçümü dar:** PSNR bağımsız bir referansa değil, kendi motorunun CPU decode'una göre; prompt sadakati kısmi, görsel içi metin ve gerçek mekânlar değerlendirilmemiş.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **212** · Fork: **43** · Açık issue/PR: **0** · Son commit: **2026-12-21** · Son sürüm: **v0.3.0** (2026-11-25) · Son push: 2026-12-21 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit dün (2026-12-21), son push 2026-12-21, son sürüm 25 Kasım 2026 (v0.3.0); 212 yıldız ve 0 açık issue ile hızlı büyüyen yeni repo.
+- **Veri tarihi 2026-12-22:** Yıldız: **212** · Fork: **43** · Açık issue/PR: **0** · Son commit: **2026-12-21** · Son sürüm: **v0.3.0** (2026-11-25) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit 2026-12-21, son push 2026-12-21, son sürüm 25 Kasım 2026 (v0.3.0); 212 yıldız ve 0 açık issue ile hızlı büyüyen yeni repo.
 
 ## Best practices
 - **Senaryo:** Elindeki kart uygun mu → **Nasıl kullanılır:** Önce `nvidia-smi --query-gpu=name,memory.total --format=csv` çalıştır; 4 GB Pascal değilse 12 GB'ı indirme, `docs/OTHER_GPUS.md`deki yolu seç.

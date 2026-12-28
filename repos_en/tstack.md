@@ -31,8 +31,8 @@ A set of agent skills built for Claude Code and Codex that manages the PR lifecy
 - **Security:** skills open PRs, post comments, and merge on your behalf; combined with a malicious prompt or PR, this creates a privilege abuse risk.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **5,361** · Forks: **437** · Open issues/PRs: **30** · Last commit: **2026-12-14** · Latest release: **none** · Last push: 2026-12-14 · Archived: no
-- Assessment: **active** — Last commit and last push 2026-12-14 (8 days ago); after the late-October lull, commits returned in December, but there is still no GitHub release.
+- **Data as of 2026-12-22:** Stars: **5,361** · Forks: **437** · Open issues/PRs: **30** · Last commit: **2026-12-14** · Latest release: **none** · Last push: 2026-12-14 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and last push 2026-12-14; after the late-October lull, commits returned in December, but there is still no GitHub release.
 
 ## Best practices
 - **Scenario:** Autonomous merge → **How to use:** Use only on low-risk, well-tested repos alongside protected branches, required CI, `CODEOWNERS`, and at least one human approval. Never run `full-send` directly on main.

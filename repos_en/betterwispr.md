@@ -31,8 +31,8 @@ BetterWispr lets you hold a shortcut in any Mac app, speak, and release to paste
 - Meeting summaries require Apple Intelligence or a separate Ollama installation; model downloads are large
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **574** · Forks: **70** · Open issues/PRs: **23** · Last commit: **2026-12-21** · Latest release: **v0.1.6** (2026-11-13) · Last push: 2026-12-21 · Archived: no
-- Assessment: **active** — last commit and last push yesterday (2026-12-21); however the latest release stayed at v0.1.6 on 2026-11-13 (39 days), release pace lags behind commit pace.
+- **Data as of 2026-12-22:** Stars: **574** · Forks: **70** · Open issues/PRs: **23** · Last commit: **2026-12-21** · Latest release: **v0.1.6** (2026-11-13) · Last push: 2026-12-21 · Archived: no
+- Assessment (2026-12-22): **active** — last commit and last push 2026-12-21; however the latest release stayed at v0.1.6 on 2026-11-13 (39 days), release pace lags behind commit pace.
 
 ## Best practices
 - **Scenario:** Dictating prompts to AI agents (Claude Code, Codex) → **How to use:** Define a separate writing mode for terminals/IDEs in settings; add technical terms and project names to the vocabulary; stay local with Parakeet Ultra instead of a cloud model.

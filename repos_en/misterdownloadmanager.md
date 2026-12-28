@@ -19,7 +19,7 @@ Mister Download Manager (MDM) is a free download manager written from scratch in
 - Video/archive/torrent/debrid in a single app; browser extensions are published on extension stores
 - Automation-ready: headless CLI, local API, aria2 JSON-RPC compatibility, and an MCP server for AI assistants
 - Wide platform coverage: Windows (x64/ARM64/32-bit, Win7 SP1), Linux (deb/rpm/AppImage), macOS, Android APK, Docker/headless
-- Very lively development: reached v0.6.1 in ~7 weeks since launch, with the latest release published yesterday
+- Very lively development: reached v0.6.1 in ~7 weeks since launch
 
 ## Cons
 - Project is very young (launched October 29, 2026); v0.6.x is still an early release, and features and file formats may change
@@ -30,8 +30,8 @@ Mister Download Manager (MDM) is a free download manager written from scratch in
 - Translations for the 87 languages are mostly machine-translated; GPL-3.0 imposes copyleft obligations on derivative works
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **26,403** · Forks: **2,174** · Open issues/PRs: **83** · Last commit: **2026-12-22** · Latest release: **v0.6.1** (2026-12-20) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — Last commit 2026-12-22 (today) and latest release v0.6.1 (2026-12-20); rapid growth continues with 26.4k stars and 83 open issues/PRs.
+- **Data as of 2026-12-22:** Stars: **26,403** · Forks: **2,174** · Open issues/PRs: **83** · Last commit: **2026-12-22** · Latest release: **v0.6.1** (2026-12-20) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit 2026-12-22 and latest release v0.6.1 (2026-12-20); rapid growth continues with 26.4k stars and 83 open issues/PRs.
 
 ## Best practices
 - **Migrating from IDM:** First install via `winget install AhmedNefzaoui.MisterDownloadManager` (or `-setup.exe` from the releases page); add the browser extension from the store; configure download categories and queues to match your old layout. Leave the connection count at 8 for large files — independent tests showed 16 connections to be slower.

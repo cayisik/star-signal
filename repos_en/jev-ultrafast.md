@@ -31,8 +31,8 @@ Important note: according to the README, this idea has now been folded into the 
 - Field-reported behaviors: task-failure issues such as getting stuck in a loop while browsing catalogs (browsing items instead of sorting them)
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **25,119** · Forks: **1,923** · Open issues/PRs: **214** · Last commit: **2026-11-30** · Latest release: **none** · Last push: 2026-11-30 · Archived: no
-- Assessment: **active** — Last commit and last push 22 days ago (2026-11-30), so within the 30-day threshold; however no release and the README positions the project as an experiment moved into `browser-use`.
+- **Data as of 2026-12-22:** Stars: **25,119** · Forks: **1,923** · Open issues/PRs: **214** · Last commit: **2026-11-30** · Latest release: **none** · Last push: 2026-11-30 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and last push 2026-11-30, so within the 30-day threshold; however no release and the README positions the project as an experiment moved into `browser-use`.
 
 ## Best practices
 - **In a new project:** Instead of cloning this repo, use `pip install browser-use` → `Agent(task, mode='ultrafast')` (or `model: "bu-ultrafast"` in the cloud); you get the same idea along with longer multi-step tasks.

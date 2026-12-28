@@ -27,8 +27,9 @@ Sohbet mesajlarındaki mermaid kod çitlerini yakalayıp SVG diyagrama dönüşt
 - `strict` modda diyagram içi tıklama etkileşimi yok. Arayüz yalnızca Çince ve İngilizce.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **10** · Fork: **3** · Açık issue/PR: **1** · Son commit: **2026-08-17** · Son sürüm: **yok** · Son push: 2026-08-18 · Arşiv: hayır
-- Değerlendirme: **durgun** — son commit 17 Ağustos 2026'nın (127 gün önce) ötesine geçmedi, son push 18 Ağustos; release yok ve 1 açık issue/PR duruyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **10** · Fork: **3** · Açık issue/PR: **1** · Son commit: **2026-08-17** · Son sürüm: **yok** · Son push: 2026-08-18 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **durgun** — son commit 17 Ağustos 2026'nın (2026-08-17) ötesine geçmedi, son push 18 Ağustos; release yok ve 1 açık issue/PR duruyor.
+
 ## Best practices
 - **Uyumluluk kontrolü:** Kurmadan önce DSH sürümünüzün kod bloklarında araç çubuğu gösterip göstermediğine bakın. Gösteriyorsa PR dalını deneyin: `gh pr checkout 3` → `npm ci && npm run build` → `dsh plugin --profile web add .`.
 - **Kurulum:** `dsh plugin --profile web add github:AKS1st/dsh-mermaid`; pnpm `ERR_PNPM_GIT_DEP_PREPARE_NOT_ALLOWED` derse paketi profilin `pnpm-workspace.yaml` → `allowBuilds` listesine ekleyip yineleyin, sonra `dsh web`.

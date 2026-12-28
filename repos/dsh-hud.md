@@ -29,8 +29,9 @@ Composer araç çubuğuna bir gösterge düğmesi ekliyor; tıklanınca resmi sa
 - README'deki sürüm matrisi geride: gereksinimler hâlâ `v1.8.1`'i anlatıyor, son sürüm `v1.9.3`; npm'de aynı adda 0.1.0'lık bir paket var, README kurulumu GitHub'dan yapıyor.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **10** · Fork: **2** · Açık issue/PR: **5** · Son commit: **2026-12-15** · Son sürüm: **v1.9.15** (2026-12-15) · Son push: 2026-12-15 · Arşiv: hayır
-- Değerlendirme: **aktif** — son commit ve v1.9.15 sürümü 15 Aralık 2026'da (7 gün önce) çıktı; sürüm temposu sürüyor, 5 açık issue/PR var.
+- **Veri tarihi 2026-12-22:** Yıldız: **10** · Fork: **2** · Açık issue/PR: **5** · Son commit: **2026-12-15** · Son sürüm: **v1.9.15** (2026-12-15) · Son push: 2026-12-15 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — son commit ve v1.9.15 sürümü 15 Aralık 2026'da (2026-12-15) çıktı; sürüm temposu sürüyor, 5 açık issue/PR var.
+
 ## Best practices
 - **Senaryo:** Yalnız yerel durum → **Nasıl kullanılır:** `DSH_HUD_BALANCE=off` (veya panel ayarında `balanceMode: off`) ver; hiçbir dış istek yapılmaz.
 - **Senaryo:** Dev repolarda yavaşlama → **Nasıl kullanılır:** `DSH_HUD_NO_WATCH=1` ile dosya izlemeyi kapat, 30 saniyelik yoklamaya bırak.

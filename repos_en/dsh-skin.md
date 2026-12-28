@@ -27,8 +27,8 @@ Registers 7 curated palettes into DSH's theme runtime and adds three rows under 
 - The mascot is non-functional and takes up screen space. No Turkish UI.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **19** · Forks: **7** · Open issues/PRs: **4** · Last commit: **2026-08-18** · Latest release: **none** · Last push: 2026-08-18 · Archived: no
-- Assessment: **stagnant** — Last commit and push 2026-08-18 (126 days ago), no GitHub release; 4 open issues/PRs remain unanswered.
+- **Data as of 2026-12-22:** Stars: **19** · Forks: **7** · Open issues/PRs: **4** · Last commit: **2026-08-18** · Latest release: **none** · Last push: 2026-08-18 · Archived: no
+- Assessment (2026-12-22): **stagnant** — Last commit and push 2026-08-18, no GitHub release; 4 open issues/PRs remain unanswered.
 
 ## Best practices
 - **Installation:** `dsh plugin --profile web add -w /path/dsh-skin` — `-w` is required; plain `add` throws `ERR_PNPM_ADDING_TO_ROOT` due to `pnpm-workspace.yaml` in the profile. Then run `dsh web`.

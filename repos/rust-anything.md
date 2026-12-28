@@ -31,8 +31,8 @@
 - Yüksek yıldız ≠ yaygın kullanım: topluluk yorumları yıldızların çoğunlukla "fikir doğru"dan geldiğini, gerçek kullanımın başlangıçta sınırlı olduğunu söylüyor
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **17.933** · Fork: **1.511** · Açık issue/PR: **22** · Son commit: **2026-12-21** · Son sürüm: **v6.3.0** (2026-12-18) · Son push: 2026-12-21 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit 2026-12-21, son sürüm v6.3.0 (2026-12-18), son push 2026-12-21; 16 Kasım 2026'da açılan proje 17.933 yıldıza ulaştı ve açık issue/PR 63'ten 22'ye düştü.
+- **Veri tarihi 2026-12-22:** Yıldız: **17.933** · Fork: **1.511** · Açık issue/PR: **22** · Son commit: **2026-12-21** · Son sürüm: **v6.3.0** (2026-12-18) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit 2026-12-21, son sürüm v6.3.0 (2026-12-18), son push 2026-12-21; 16 Kasım 2026'da açılan proje 17.933 yıldıza ulaştı ve açık issue/PR 63'ten 22'ye düştü.
 
 ## Best practices
 - **Senaryo:** Tek bir yavaş fonksiyonu güvenle taşımak → önce `worth-it . -- <komut>` ile tavan kazancı ölç, `analyze` ile adayı seç, `record --inputs` ile gerçek çağıranlardan alınmış örnekleri de kayda ekle (yalnız üretilmiş JSON girdiler yetersiz kalıyor), sonra `diff`/`gate`.

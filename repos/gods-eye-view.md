@@ -17,7 +17,7 @@ Casus uydu simülatörü görünümünde ama verisi gerçek: Cesium/WebGL tabanl
 - Zengin canlı katmanlar: 125 prosedürel 3B model, kokpit görünümü (üçüncü kişi + kokpit), FLIR/NVG/CRT/Noir görünümleri, tespit kutuları, askeri HUD, GFS/ECMWF rüzgârı ve siklon konileri anahtarsız hava durumu
 - Yerel-first ve genişletilebilir: kod MIT lisanslı, her katman ayrı modül; Pinokio ile tek tık (Windows/macOS/Linux), terminal (`npm run dev`, `http://localhost:4173`) veya Docker Compose yolları var
 - Ajan/MCP dostu: sesli doğal dil sorguları küreyi işaretler; MCP sunucusu ajanların aynı resmi sorgulamasını sağlar
-- Çok aktif: Haziran 2026'da açılıp ~6 ayda 69.875 yıldıza ulaştı, GitHub Trending'de #1 oldu; son commit dün, CI ve düzenli sürümler var
+- Çok aktif: Haziran 2026'da açılıp ~6 ayda 69.875 yıldıza ulaştı, GitHub Trending'de #1 oldu; CI ve düzenli sürümler var
 
 ## Dezavantajlar
 - **Veri her zaman "gözlem" değil:** Trafik gerçek yollar üzerinde simüle edilir; CCTV kamera pozları ve roket yörüngeleri kaba tahminlerdir. README uyarır: veri gecikmeli, eksik, modellenmiş veya yanlış olabilir; uçuş/deniz navigasyonu, acil müdahale veya güvenlik-kritik kararlarda kullanma, yetkili kaynaktan doğrula
@@ -28,8 +28,8 @@ Casus uydu simülatörü görünümünde ama verisi gerçek: Cesium/WebGL tabanl
 - **Ticari anahtar karmaşıklığı ve paylaşım riski:** Fotorealistik 3B için Cesium ion token'ı (kişisel/ticari olmayan) veya ücretli Google Maps anahtarı gerekir; örneklemeyi genişletirsen Provider Settings anahtarları da dışarı açar — README güvenlik notlarını oku, `.env`'i elle koy
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **69.938** · Fork: **13.942** · Açık issue/PR: **420** · Son commit: **2026-12-22** · Son sürüm: **v0.4.0** (2026-12-04) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit ve son push bugün (2026-12-22), son sürüm 18 gün önce (v0.4.0, 2026-12-04); açılışının ~6. ayında 69.938 yıldızla çok yüksek tempolu hareket sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **69.938** · Fork: **13.942** · Açık issue/PR: **420** · Son commit: **2026-12-22** · Son sürüm: **v0.4.0** (2026-12-04) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit ve son push 2026-12-22, son sürüm 2026-12-04 (v0.4.0, 2026-12-04); açılışının ~6. ayında 69.938 yıldızla çok yüksek tempolu hareket sürüyor.
 
 ## Best practices
 - **Tek tık kurulum:** Pinokio 8.2+ ile kur → başlat. Küre gömülü pencerede takılırsa sunucu URL'sini kopyalayıp normal (GPU hızlandırmalı) tarayıcıda aç (issue #365'teki çözüm)

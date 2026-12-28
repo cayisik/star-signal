@@ -31,8 +31,8 @@ doorlessai/explainer-video, kodlama ajanlarına (Claude Code, Codex, Google Anti
 - **Bakım yükü tek kişiye yakın:** 46 commit'in tamamına yakını `kaomei` adlı tek yazar; 6 açık issue var, PR akışı küçük. Hızlı büyüyen 300 MB'lık katalogun uzun vadeli sürdürülebilirliği belirsiz
 
 ## Repo sağlığı
-- **Canlı (2026-12-23):** Yıldız: **5.621** · Fork: **897** · Açık issue/PR: **6** (6 issue, 0 PR) · Son commit: **2026-12-20** · Son sürüm: **yok** (release/tag yok; `package.json` 4.0.0, CHANGELOG 1.0.0 / 2026-12-04) · Son push: 2026-12-20 · Arşiv: hayır
-- Değerlendirme: **aktif** — 6 Aralık 2026'da açılan repo, 20 Aralık'ta 132 örnekli thumbnail galerisini eklemiş; 5,6 bin yıldız ve 897 fork ile hızlı büyüyor. Ancak son commit'ten 3 gün geçmiş, sürüm etiketi yok ve açık issue'lar yanıtsız kalabiliyor — "aktif" erken aşama temposu.
+- **Veri tarihi 2026-12-23:** Yıldız: **5.621** · Fork: **897** · Açık issue/PR: **6** (6 issue, 0 PR) · Son commit: **2026-12-20** · Son sürüm: **yok** (release/tag yok; `package.json` 4.0.0, CHANGELOG 1.0.0 / 2026-12-04) · Son push: 2026-12-20 · Arşiv: hayır
+- Değerlendirme (2026-12-23): **aktif** — 6 Aralık 2026'da açılan repo, 20 Aralık'ta 132 örnekli thumbnail galerisini eklemiş; 5,6 bin yıldız ve 897 fork ile hızlı büyüyor. Ancak son commit'ten 3 gün geçmiş, sürüm etiketi yok ve açık issue'lar yanıtsız kalabiliyor — "aktif" erken aşama temposu.
 
 ## Best practices
 - **Senaryo:** İlk kurulum → **Nasıl kullanılır:** Ajana kurulum komutunu ver (`clone → npm install → skills/explainer-video bağla → SKILL.md oku`) veya `npx skills add doorlessai/explainer-video`; Node 20+, headless Chromium için Playwright bağımlılığı, FFmpeg ve Python 3 (edge-tts/numpy/scipy) gerektiğini baştan doğrula. Tanıtım sponsorlarına değil kendi ihtiyacına göre paket kur.

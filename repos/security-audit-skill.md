@@ -27,8 +27,9 @@ Bu depo, araç kullanabilen ve paralel alt ajan çalıştırabilen kodlama ajanl
 - Bağımlılık CVE’leri gibi dış kaynakla doğrulama gerektiren taramaların yerine geçmez; bağımsız paket tarayıcıları gerekir
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **89.470** · Fork: **6.171** · Açık issue/PR: **44** · Son commit: **2026-12-17** · Son sürüm: **yok** · Son push: 2026-12-17 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit ve push 2026-12-17 (5 gün önce); release yayınlanmasa da 89.470 yıldız ve 6.171 forkluk repoda geliştirme sürüyor, 44 açık issue/PR bulunuyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **89.470** · Fork: **6.171** · Açık issue/PR: **44** · Son commit: **2026-12-17** · Son sürüm: **yok** · Son push: 2026-12-17 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit ve push 2026-12-17; release yayınlanmasa da 89.470 yıldız ve 6.171 forkluk repoda geliştirme sürüyor, 44 açık issue/PR bulunuyor.
+
 ## Best practices
 - **Senaryo:** Küçük bir servis için kod denetimi → **Nasıl kullanılır:** Önce hedefi ve kapsamı sınırlı tut; sandbox hazır değilse hedef kodu çalıştırma ve doğrulanmamış bulguları teyit edilmiş gibi raporlama.
 - **Senaryo:** CI’da pull request öncesi kontrol → **Nasıl kullanılır:** Skill’i tek başına güvenlik kapısı yapma; çıktıları geliştirici incelemesine yönlendir ve dependency taramasını ayrı araçla çalıştır.

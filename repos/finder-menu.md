@@ -31,8 +31,8 @@ macOS Finder'a kurulan bir Finder Sync uzantısı + küçük yardımcı uygulama
 - Küçük yan etki: uzantının çalıştığı diskler Finder kenar çubuğunda Finder Menu ikonu alır (issue #14; ayarlardan kapatılabilir)
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **599** · Fork: **45** · Açık issue/PR: **19** · Son commit: **2026-10-16** · Son sürüm: **v1.5.6** (2026-10-16) · Son push: 2026-10-16 · Arşiv: hayır
-- Değerlendirme: **bakımda** — son commit, son push ve son sürüm v1.5.6 2026-10-16'da (67 gün önce); 31–90 gün aralığında, iki aydır yeni geliştirme yok.
+- **Veri tarihi 2026-12-22:** Yıldız: **599** · Fork: **45** · Açık issue/PR: **19** · Son commit: **2026-10-16** · Son sürüm: **v1.5.6** (2026-10-16) · Son push: 2026-10-16 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **bakımda** — son commit, son push ve son sürüm v1.5.6 2026-10-16'da (2026-10-16); 31–90 gün aralığında, iki aydır yeni geliştirme yok.
 
 ## Best practices
 - **Senaryo:** Geliştirici kurulumu → **Nasıl kullanılır:** `brew install nikgrbn/tap/finder-menu && finder-menu enable`; terminal tercihini ayarla (`finder-menu terminal Ghostty`); sık kullandığın dosya tiplerini New File dialogunda "Save as template" ile kaydet (`.env`, `notes.md`)

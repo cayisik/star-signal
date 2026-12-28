@@ -34,8 +34,8 @@ DeepSeek Harness (DSH) için yazılmış bir eklenti: DSH'yi "bot ekibine" çevi
 - **Grup koordinasyonu kırılgan olabilir:** botlar "Got it" ping-pong'una girerse 6 turda duruyor; Office render/oluşturma DSH Web'de kısıtlı.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **10.871** · Fork: **1.133** · Açık issue/PR: **783** · Son commit: **2026-12-20** · Son sürüm: **v0.4.15** (2026-12-20) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit ve son sürüm v0.4.15 2026-12-20'de, son push 2026-12-22'de; yıldız 10.871, açık issue/PR 783 ile ilgi yoğun.
+- **Veri tarihi 2026-12-22:** Yıldız: **10.871** · Fork: **1.133** · Açık issue/PR: **783** · Son commit: **2026-12-20** · Son sürüm: **v0.4.15** (2026-12-20) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit ve son sürüm v0.4.15 2026-12-20'de, son push 2026-12-22'de; yıldız 10.871, açık issue/PR 783 ile ilgi yoğun.
 
 ## Best practices
 - **Senaryo:** İlk deneme → **Nasıl kullanılır:** Windows'ta `DS-Bot-<sürüm>-win-x64.exe`; macOS'ta arm64/x64 zip; Linux'ta .deb (Ubuntu 24.04'te AppImage yerine). Kurulumdan sonra Chief'e tek cümleyle bot ekibini kurdurt; model ayarını Settings'ten yap.

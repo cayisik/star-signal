@@ -32,8 +32,8 @@ Claude Code, Cursor ya da Codex gibi bir kodlama ajanına kurulan bir beceri (sk
 - **Sürüm yönetimi yok:** release/tag yok, kurulum hep `main`'in ucundan. "cinecode'u güncelle" dediğinizde ne aldığınızın garantisi yok.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **3.571** · Fork: **582** · Açık issue/PR: **22** · Son commit: **2026-12-08** · Son sürüm: **yok** · Son push: 2026-12-08 · Arşiv: hayır
-- Değerlendirme: **aktif** — son commit 14 gün önce (2026-12-08), 12 Kasım'dan sonraki ilk hareket; yıldız 3.338'den 3.571'e yükseldi, release etiketi hâlâ yok.
+- **Veri tarihi 2026-12-22:** Yıldız: **3.571** · Fork: **582** · Açık issue/PR: **22** · Son commit: **2026-12-08** · Son sürüm: **yok** · Son push: 2026-12-08 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — son commit 2026-12-08, 12 Kasım'dan sonraki ilk hareket; yıldız 3.338'den 3.571'e yükseldi, release etiketi hâlâ yok.
 
 ## Best practices
 - **İlk deneme:** boş bir klasörde Hızlı mod + 30 sn + 9:16 isteyin. "İki sahne" kapısında erken onay verin — adımların çoğu revizyonda harcanıyor, ilk turda az not en büyük tasarruf.

@@ -30,8 +30,8 @@ Google Colab GPU'larını (T4, L4, A100, H100, G4) tek yerel portta (`:8765`) Op
 - **Kurulum ve model lisans karmaşıklığı:** Drive OAuth, HF token'ı (kapılı modeller için) ve her servisin ayrı Python bağımlılık pinleri ayrı adımlar ister. Model ağırlıkları MIT değildir; her HF modelinin kendi lisansı var, BILGE modellerinde kamuya açık demoda "Built with Bilge" zorunluluğu ve demo kaldırma uyarısı bulunuyor.
 
 ## Repo sağlığı
-- Son commit: 2026-12-18 · Yıldız: 15 · Açık issue: 3 · Son sürüm: v0.7.1 (2026-12-18)
-- Değerlendirme: aktif ama çok genç ve tek geliştirici ağırlıklı
+- **Veri tarihi 2026-12-27:** Yıldız: **18** · Fork: **4** · Açık issue/PR: **3** · Son commit: [2026-12-18](https://github.com/mbilalbenli/colab-dashboard/commit/af9c284a1f4e1e68544016f20edcf3d67f44bc40) · Son sürüm: [v0.7.1](https://github.com/mbilalbenli/colab-dashboard/releases/tag/v0.7.1) (2026-12-18) · Son push: 2026-12-18 · Arşiv: hayır · [GitHub](https://github.com/mbilalbenli/colab-dashboard)
+- İlk incelemedeki değerlendirme: aktif ama çok genç ve tek geliştirici ağırlıklı
 
 ## Best practices
 - **Senaryo:** Claude Code/Codex'i Colab modeline bağlamak → **Nasıl kullanılır:** Önce Ayarlar'da günlük CU limiti ve boşta kapatma süresini yazın, yerel API anahtarını açın; sonra Claude Code'u `http://127.0.0.1:8765/anthropic`, Codex/OpenAI SDK'yı `http://127.0.0.1:8765/openai/v1` adresine yönlendirin. İlk isteğin VM açılışı + model indirme nedeniyle dakikalar sürebileceğini varsayın.

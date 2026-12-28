@@ -30,8 +30,8 @@ The DSH counterpart to Claude Code's `outputStyles` feature. Styles live in `sty
 - `/transcript --save` writes files to the workspace; if there is no approval service it refuses to write (fail-closed), but when approval is present the write capability is real.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **17** · Forks: **2** · Open issues/PRs: **0** · Last commit: **2026-12-21** · Latest release: **v0.8.15** (2026-12-21) · Last push: 2026-12-21 · Archived: no
-- Assessment: **active** — Last commit and latest release on 2026-12-21 (1 day ago), clean with release rhythm advancing from v0.8.5 to v0.8.15 in three weeks and 0 open issues/PRs.
+- **Data as of 2026-12-22:** Stars: **17** · Forks: **2** · Open issues/PRs: **0** · Last commit: **2026-12-21** · Latest release: **v0.8.15** (2026-12-21) · Last push: 2026-12-21 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and latest release on 2026-12-21, clean with release rhythm advancing from v0.8.5 to v0.8.15 in three weeks and 0 open issues/PRs.
 
 ## Best practices
 - **Scenario:** Daily coding → **How to use:** `dsh plugin --profile web add dsh-output-styles`, then `/style concise`; verify installation with `dsh --profile web --dump-config | grep -A3 'id: output-styles'`.

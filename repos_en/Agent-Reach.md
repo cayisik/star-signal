@@ -30,8 +30,8 @@ Agent Reach brings together web search/reading and search/reading workflows acro
 - Explicitly warns that the identically named package on PyPI is not this repo; risk of installing from the wrong source
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **122,792** · Forks: **11,157** · Open issues/PRs: **269** · Last commit: **2026-12-22** · Latest release: **v1.6.2** (2026-12-12) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — last commit and push 2026-12-22 (today); the repo reached 122,792 stars and published release v1.6.2 on 2026-12-12.
+- **Data as of 2026-12-22:** Stars: **122,792** · Forks: **11,157** · Open issues/PRs: **269** · Last commit: **2026-12-22** · Latest release: **v1.6.2** (2026-12-12) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-22): **active** — last commit and push 2026-12-22; the repo reached 122,792 stars and published release v1.6.2 on 2026-12-12.
 
 ## Best practices
 - **Initial setup:** Use only the official GitHub release/install instructions; do not install the `agent-reach` package on PyPI. After `agent-reach setup`, inspect status with `agent-reach channels` and `agent-reach doctor --text`.

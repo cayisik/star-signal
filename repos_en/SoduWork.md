@@ -31,8 +31,8 @@ Instead of replacing coding agent harnesses (Pi, OpenCode, DeepSeek Harness, Qwe
 - Virtually no independent evaluation: community coverage comes mostly from launch/roundup sites; no impartial user experience reports or benchmarks exist
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **10,435** · Forks: **1,054** · Open issues/PRs: **93** · Last commit: **2026-12-22** · Latest release: **v1.14.2** (2026-12-10) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — Last commit and push today (2026-12-22), latest release v1.14.2 12 days ago (2026-12-10); brisk development continues with 10,435 stars and 93 open issues/PRs.
+- **Data as of 2026-12-22:** Stars: **10,435** · Forks: **1,054** · Open issues/PRs: **93** · Last commit: **2026-12-22** · Latest release: **v1.14.2** (2026-12-10) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and push 2026-12-22, latest release v1.14.2 2026-12-10; brisk development continues with 10,435 stars and 93 open issues/PRs.
 
 ## Best practices
 - **First trial (solo, non-sensitive repo):** From source `sh start.sh --desktop` → set admin password → add a provider in Model catalog, then define the chat model under the same provider via **Add model** → test a small task on Pi. Point to your own Hub address so traffic doesn't go to the hosted service.

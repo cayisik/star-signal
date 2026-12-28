@@ -23,14 +23,14 @@ OpenReply, Instagram gönderi ve reel yorumlarında belirlediğin anahtar kelime
 ## Dezavantajlar
 - Ciddi kurulum ve işletme yükü: PostgreSQL, Redis (TCP), her zaman açık worker, HTTPS'li web uygulaması, Resend ve Meta uygulaması/webhook (App Review dahil) ya da ücretli Zernio gerekir; demo sitesi hizmet değil, kendi kopyanı deploy etmelisin
 - Meta tarafı kırılgan: Unified login uygulamalarında postback/DM webhook'ları ulaşmıyor (#141, #138), takip kapısı buton tıklaması sonrası DM sessizce düşebiliyor (#152), sihirli link e-posta tarayıcıları token'ı tüketebiliyor (#99); düzeltme PR'ları var ama henüz birleşmemiş
-- Bakım ve sürüm riski: 17 Temmuz 2026'da açılmış genç bir proje, sürüm etiketi yok, son commit 26 Kasım 2026 (26 gün önce), 16 açık issue + 23 açık PR birikmiş; ana geliştirici tek kişi, güncelleme ve geri alma (rollback) senin sorumluluğunda
+- Bakım ve sürüm riski: 17 Temmuz 2026'da açılmış genç bir proje, sürüm etiketi yok, son commit 26 Kasım 2026, 16 açık issue + 23 açık PR birikmiş; ana geliştirici tek kişi, güncelleme ve geri alma (rollback) senin sorumluluğunda
 - Instagram'ın yayınlanmayan hız sınırları: 750 DM/saat belgelenmiş olsa da `docs/setup.md` ~134/saat ve 12 saatte 960 DM sonrası ~85/saat civarında hesap bloklanabildiğini yazıyor; muhafazakâr hız ayarı şart
 - Kapsam Instagram'la sınırlı: Facebook, LinkedIn veya başka kanal yok (#40); arayüzde Türkçe yok (İngilizce, Geleneksel Çince, Portekizce, Rusça, İspanyolca; Almanca PR aşamasında)
 - Zernio hızlı yolu ücretli sponsor servis; bazı özellik kısıtları var. ManyChat'ten geçerken eski aracı kapatmazsan "thread owner" hatası alırsın
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **3881** · Fork: **2112** · Açık issue/PR: **39** (16 issue + 23 PR) · Son commit: **2026-11-26** · Son sürüm: **yok** · Son push: 2026-11-26 · Arşiv: hayır
-- Değerlendirme: **aktif** — 17 Temmuz 2026'da açılan repo 5 ayda 3,9K yıldız topladı; son commit 26 gün önce ve Aralık'ta topluluk PR'ları gelmeye devam ediyor, ancak sürüm etiketi yok ve PR kuyruğu birikmiş durumda.
+- **Veri tarihi 2026-12-22:** Yıldız: **3881** · Fork: **2112** · Açık issue/PR: **39** (16 issue + 23 PR) · Son commit: **2026-11-26** · Son sürüm: **yok** · Son push: 2026-11-26 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — 17 Temmuz 2026'da açılan repo 5 ayda 3,9K yıldız topladı; son commit 2026-11-26 ve Aralık'ta topluluk PR'ları gelmeye devam ediyor, ancak sürüm etiketi yok ve PR kuyruğu birikmiş durumda.
 
 ## Best practices
 - **Kurulumdan önce sağlayıcı seç:** Kendi Meta uygulamanı kurmak istemiyorsan ücretli Zernio bağlantısını, Meta app istemiyorsan AI asistanına `docs/setup.md` içindeki kurulum istemini klonun içinde çalıştır; iki yolun ayarlarını karıştırma.

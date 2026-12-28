@@ -29,8 +29,8 @@ Argus is a Rust-based Windows alternative to the built-in Task Manager that show
 - Speed advantage relies on self-benchmarks: no independent verification found via web search; file-lock scanning can return incomplete results on protected processes or timeouts, and records prior to v0.5.0 cannot be read in History
 
 ## Repo health
-- **Live (2026-12-23):** Stars: **33,384** · Forks: **1,101** · Open issues/PRs: **231** (202 issues + 29 PRs) · Last commit: **2026-12-22** · Latest release: **v0.9.2** (2026-12-21) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — last commit on 22 December 2026 and latest release v0.9.2 came out on 21 December 2026; the two-month-old project with 33k+ stars is moving fast.
+- **Data as of 2026-12-23:** Stars: **33,384** · Forks: **1,101** · Open issues/PRs: **231** (202 issues + 29 PRs) · Last commit: **2026-12-22** · Latest release: **v0.9.2** (2026-12-21) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-23): **active** — last commit on 22 December 2026 and latest release v0.9.2 came out on 21 December 2026; the two-month-old project with 33k+ stars is moving fast.
 
 ## Best practices
 - **Replacing daily Task Manager:** Start with the portable build and invoke it with Ctrl+Alt+Esc for a while; only enable replacement (Ctrl+Shift+Esc) once you're happy with it. If your antivirus alerts, restore Windows Task Manager via Settings → Permissions.

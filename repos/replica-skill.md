@@ -32,8 +32,8 @@ Claude Code için yazılmış 11 parçalı bir "uygulama klonlama" hattı: `/rep
 - **App Store/Play riski ve ekosistem teşviki:** "copycat" reddi (App Store 4.1) ve marka şikâyeti olasılığı; `listing.py` bunu kısmen kontrol ediyor, garanti etmiyor. opusjake.ai ve diğer skill'lere trafik çeken bir vitrin; ücretsiz kalacağının garantisi yok.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **12.731** · Fork: **2.320** · Açık issue/PR: **63** · Son commit: **2026-10-03** · Son sürüm: **yok** · Son push: 2026-10-03 · Arşiv: hayır
-- Değerlendirme: **bakımda** — Tek commit 2026-10-03'te (80 gün önce) kalmış, hiç release yok ve 63 açık issue/PR'ye rağmen birleşen PR yok; 90 gün eşiğine 10 gün kaldığı için sınıf bakımda, fiilen durgun.
+- **Veri tarihi 2026-12-22:** Yıldız: **12.731** · Fork: **2.320** · Açık issue/PR: **63** · Son commit: **2026-10-03** · Son sürüm: **yok** · Son push: 2026-10-03 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **bakımda** — Tek commit 2026-10-03'te (2026-10-03) kalmış, hiç release yok ve 63 açık issue/PR'ye rağmen birleşen PR yok; 90 gün eşiğine 10 gün kaldığı için sınıf bakımda, fiilen durgun.
 
 ## Best practices
 - **Senaryo:** Kurmak → **Nasıl kullanılır:** Bugün `/plugin install` güvenilir değil; `git clone` sonrası `cp -r replica-* ~/.claude/skills/` ile kopyala. Claude Code dışındaysan tek bir `SKILL.md`yi sohbete yapıştır (Python araçları olmadan çalışır).

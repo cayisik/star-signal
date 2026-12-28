@@ -31,8 +31,8 @@ TradingAgents builds a multi-agent LLM system that mirrors the division of labor
 - **Not production-ready:** does not route orders or enforce risk limits; output is decision support, not investment advice.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **127,010** · Forks: **24,230** · Open issues/PRs: **193** · Last commit: **2026-12-13** · Latest release: **v1.0.3** (2026-12-13) · Last push: 2026-12-15 · Archived: no
-- Assessment: **active** — Last commit 2026-12-13, latest release v1.0.3 (2026-12-13) and last push 2026-12-15 (7 days ago); regular release and development pace continues.
+- **Data as of 2026-12-22:** Stars: **127,010** · Forks: **24,230** · Open issues/PRs: **193** · Last commit: **2026-12-13** · Latest release: **v1.0.3** (2026-12-13) · Last push: 2026-12-15 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit 2026-12-13, latest release v1.0.3 (2026-12-13) and last push 2026-12-15; regular release and development pace continues.
 
 ## Best practices
 - **Scenario:** Quick, reasoned second opinion on a single stock → **How to use:** Pass `--ticker` and `--date` to the CLI using preconfigured models; read the generated HTML report for the rationale rather than blindly executing the decision.

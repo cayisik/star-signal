@@ -30,8 +30,8 @@ reminal, bir makinede tek komutla başlatılan bir araç. Çalıştırınca bir 
 - Genç proje (Haziran 2026'da açıldı); CLI/oturum davranışı hızlı değişebilir. Açık issue'larda oturum kalıcılığı beklentisi (#22) ve `expose` yönlendirme sorunu (#9) gibi pürüzler var.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **313** · Fork: **15** · Açık issue/PR: **14** · Son commit: **2026-12-22** · Son sürüm: **v3.22.84** (2026-12-22) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit 2026-12-22, son sürüm v3.22.84 (2026-12-22) ve son push aynı gün; 313 yıldızla tek geliştirici etrafında hızlı dönen genç bir proje.
+- **Veri tarihi 2026-12-22:** Yıldız: **313** · Fork: **15** · Açık issue/PR: **14** · Son commit: **2026-12-22** · Son sürüm: **v3.22.84** (2026-12-22) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit 2026-12-22, son sürüm v3.22.84 (2026-12-22) ve son push aynı gün; 313 yıldızla tek geliştirici etrafında hızlı dönen genç bir proje.
 
 ## Best practices
 - **Senaryo:** Evdeki Mac'i kapak kapalı sunucu yapıp telefondan ajan takibi → Settings'ten closed-lid mode'u açın, `reminal new claude` ile arka plan oturumu başlatın, QR'ı telefonla tarayın; kapak kapansa da oturum yaşar.

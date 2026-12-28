@@ -31,8 +31,8 @@ A macOS/Linux/Windows desktop toolkit consisting of two applications. **CCBaga-A
 - **Trust model:** the identity vault and browser profile store sensitive data locally; do not run on a corporate machine without auditing the source code.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **3,880** · Forks: **397** · Open issues/PRs: **23** · Last commit: **2026-10-28** · Latest release: **v0.2.50** (2026-10-28) · Last push: 2026-12-06 · Archived: no
-- Assessment: **active** — last push 2026-12-06 (16 days ago) keeps it in the active class; however, the last commit on the default branch is stuck at 2026-10-28 and the latest release at v0.2.50 (28 October), so core development has slowed.
+- **Data as of 2026-12-22:** Stars: **3,880** · Forks: **397** · Open issues/PRs: **23** · Last commit: **2026-10-28** · Latest release: **v0.2.50** (2026-10-28) · Last push: 2026-12-06 · Archived: no
+- Assessment (2026-12-22): **active** — last push 2026-12-06 keeps it in the active class; however, the last commit on the default branch is stuck at 2026-10-28 and the latest release at v0.2.50 (28 October), so core development has slowed.
 
 ## Best practices
 - **Scenario:** Managing only your own account → **How to use:** Archive the identity and back up the working directory before making changes; use fingerprint/region switching for environment consistency rather than account security.

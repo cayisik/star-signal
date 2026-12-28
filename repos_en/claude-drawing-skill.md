@@ -29,8 +29,8 @@ A skill and ready-made painting library that makes Claude Code "draw" scenes in 
 - Tailored for Claude Code (`~/.claude/skills/` installation path and trigger phrases); install paths and triggers must be adapted for other agent harnesses.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **723** · Forks: **90** · Open issues/PRs: **3** · Last commit: **2026-11-08** · Latest release: **none** · Last push: 2026-11-08 · Archived: no
-- Assessment: **maintained** — last commit 2026-11-08 (44 days ago), no release; quiet for ~1.5 months after rapid growth between September and November.
+- **Data as of 2026-12-22:** Stars: **723** · Forks: **90** · Open issues/PRs: **3** · Last commit: **2026-11-08** · Latest release: **none** · Last push: 2026-11-08 · Archived: no
+- Assessment (2026-12-22): **maintained** — last commit 2026-11-08, no release; quiet for ~1.5 months after rapid growth between September and November.
 
 ## Best practices
 - **Scenario:** Step-by-step draw-on illustration for Reels/video → **How to use:** run `python3 examples/moon_river.py out.png --stages stages/` to capture every stage frame and convert them to a GIF (see `docs/GIFS.md`).

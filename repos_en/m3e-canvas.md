@@ -29,8 +29,8 @@ m3e-canvas is an entirely browser-based sketchpad tool that lets you drag and dr
 - Tied strictly to the Material 3 Expressive ecosystem: the component library won't help projects targeting iOS or custom design systems
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **11,252** · Forks: **1,262** · Open issues/PRs: **9** · Last commit: **2026-11-25** · Latest release: **v1.0.0** (2026-11-23) · Last push: 2026-12-01 · Archived: no
-- Assessment: **active** — Last commit 2026-11-25 (27 days ago), last push 2026-12-01 and latest release v1.0.0 (2026-11-23); 11.3k stars and 9 open issues/PRs, low maintenance load.
+- **Data as of 2026-12-22:** Stars: **11,252** · Forks: **1,262** · Open issues/PRs: **9** · Last commit: **2026-11-25** · Latest release: **v1.0.0** (2026-11-23) · Last push: 2026-12-01 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit 2026-11-25, last push 2026-12-01 and latest release v1.0.0 (2026-11-23); 11.3k stars and 9 open issues/PRs, low maintenance load.
 
 ## Best practices
 - **Greenfield MVP plan:** Open `lnkiai.github.io/m3e-canvas` → sketch 3–5 screens with components → wire click targets → test the flow in Preview → copy the Prompt, select Android/web target → paste into Claude Code/Codex. Compare the agent's output against the same screens.

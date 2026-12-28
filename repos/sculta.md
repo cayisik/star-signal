@@ -28,8 +28,9 @@ Sculta, AI ajanlarının Blender'ın ağır Python arayüzü (`bpy`) yerine kıs
 - Yüzey tutarsızlıkları: `inspect` komutu npm/WASM paketinde yok (native'e özel); MCP tarafında konak süreç dosya okuma sınırına dikkat — ajanın adlandırdığı yolları host süreç çözer
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **35.454** · Fork: **2.713** · Açık issue/PR: **280** · Son commit: **2026-12-22** · Son sürüm: **v0.4.7** (2026-12-14) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit ve push bugün (2026-12-22), son sürüm v0.4.7 8 gün önce (2026-12-14); 20 günlük repoda 35.454 yıldız ve 280 açık issue/PR var.
+- **Veri tarihi 2026-12-22:** Yıldız: **35.454** · Fork: **2.713** · Açık issue/PR: **280** · Son commit: **2026-12-22** · Son sürüm: **v0.4.7** (2026-12-14) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit ve push 2026-12-22, son sürüm v0.4.7 2026-12-14; 20 günlük repoda 35.454 yıldız ve 280 açık issue/PR var.
+
 ## Best practices
 - **Ajanla parça üreteceksin:** Önce ajana `SKILL.md`/`sculta spec` çıktısını yüklet (soğuk keşif token maliyetini tersine çeviriyor) → `npx -y sculta-3d eval --strict --out parca.glb --render onizleme.png` ile katı modda çalıştır, `WT=ok` ve beklenen `g=` (delik) sayısını doğrula.
 - **3D baskı:** `units("mm")` ilan et → STEP/3MF dışa aktar, dilimleyici öncesi `sculta lint --json` ile iç içe geçme/temas denetimi yap; kritik deliklerde silindir segmentini artır.

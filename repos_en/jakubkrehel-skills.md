@@ -30,8 +30,8 @@ An agent skill collection written by Jakub Krehel (jakub.kr and the Interfaces m
 - **skills.sh listing differs from the repo:** skills.sh shows 25 entries (including legacy/renamed `teardown`, `technical-drawing`, `make-interfaces-feel-better`, etc.) while the repo has 17 SKILL.md files. The 597k installs figure is a download count; there is no independent comparative quality measurement.
 
 ## Repo health
-- **Live (2026-12-23):** Stars: **14,524** · Forks: **582** · Open issues/PRs: **6** (1 issue + 5 PRs, search API) · Last commit: **2026-12-19** · Latest release: **none** (plugin v1.26.2) · Last push: 2026-12-19 · Archived: no
-- Assessment: **active** — Last commit 4 days ago; 23 commits in the last 30 days, weekly dependabot and PR lint CI are running. 5 of the open items are PRs piling up; no release tag.
+- **Data as of 2026-12-23:** Stars: **14,524** · Forks: **582** · Open issues/PRs: **6** (1 issue + 5 PRs, search API) · Last commit: **2026-12-19** · Latest release: **none** (plugin v1.26.2) · Last push: 2026-12-19 · Archived: no
+- Assessment (2026-12-23): **active** — Last commit 2026-12-19; 23 commits in the last 30 days, weekly dependabot and PR lint CI are running. 5 of the open items are PRs piling up; no release tag.
 
 ## Best practices
 - **Scenario:** First review of a new screen/flow → after `npx skills add jakubkrehel/skills`, tell `better-interface` the scope explicitly (screen, flow, or repo); take the single ranked report and apply findings in severity order. For change diffs, route to `interface-review` rather than `better-interface`.

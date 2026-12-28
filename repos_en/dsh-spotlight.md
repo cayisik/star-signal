@@ -29,8 +29,8 @@ In DSH, commands, sessions, settings, and plugin inventory live on separate surf
 - Installing from Git builds locally via `prepare`; if scripts are disabled, you're stuck on npm version 0.0.2.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **23** · Forks: **7** · Open issues/PRs: **8** · Last commit: **2026-08-24** · Latest release: **none** · Last push: 2026-08-24 · Archived: no
-- Assessment: **stagnant** — Last commit and push 2026-08-24 (120 days ago), no GitHub release; 8 open issues/PRs accumulated.
+- **Data as of 2026-12-22:** Stars: **23** · Forks: **7** · Open issues/PRs: **8** · Last commit: **2026-08-24** · Latest release: **none** · Last push: 2026-08-24 · Archived: no
+- Assessment (2026-12-22): **stagnant** — Last commit and push 2026-08-24, no GitHub release; 8 open issues/PRs accumulated.
 
 ## Best practices
 - **Scenario:** Quick install → **How to use:** install the npm release with `dsh plugin --profile web add "@0xsline/dsh-spotlight"` to avoid the `prepare` build; then start `dsh --profile web`.

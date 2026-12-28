@@ -17,7 +17,7 @@ Instead of dumping files read by a coding agent, command outputs, and fetched pa
 - **Local and telemetry-free:** One `context.db` per project under `~/.context-mode`; the four network calls are listed in the README and checked in source by the `D-PRIVACY-NET-1` guard test. Works offline after installation.
 - **Compaction continuity:** In a 442,893 B 40-output session + compaction scenario, the `ctx_resume` block was 2,019 B; a 666,796 B log returned in 3,380 B while keeping full text indexed. Full-text search queries Porter-stemmed + trigram (3-character substring) tables using BM25 + Reciprocal Rank Fusion.
 - **Multi-agent setup and repair:** Each agent has its own install command; the universal path is `npm i -g context-mode` + `context-mode setup`. Setup backs up existing config and restores it on partial failure. `/ctx-doctor` prints PASS or a fix command for every check.
-- **Adoption and pace:** 43,484 stars, 2,867 forks, 1.3M npm downloads (README, 2026-12-21); Hacker News front page 2026-02-28 (570+ points). Latest release v2.2.23 shipped today, with commits today.
+- **Adoption and pace:** 43,484 stars, 2,867 forks, 1.3M npm downloads (README, 2026-12-21); Hacker News front page 2026-02-28 (570+ points). Version reviewed: v2.2.23.
 
 ## Cons
 - **"Sandbox" is not isolation:** The README states this explicitly—`ctx_execute` runs code as your user with filesystem/network/environment access (only preload variables like `NODE_OPTIONS` are stripped). Turning off agent permission prompts does not replace a security boundary; a poorly written script will cheaply and silently return the wrong answer.
@@ -28,8 +28,8 @@ Instead of dumping files read by a coding agent, command outputs, and fetched pa
 - **Lexical search, not semantic:** FTS5 matches words, not meaning. Queries need to be written like `grep`; poor keyword choice yields noisy or incomplete results. Adding hooks+MCP+skills to every agent also adds another moving part to debug when an agent behaves oddly.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **43,747** · Forks: **2,880** · Open issues/PRs: **42** · Last commit: **2026-12-22** · Latest release: **v2.2.23** (2026-12-21) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — Last commit 2026-12-22 (today), latest release v2.2.23 (2026-12-21, 1 day ago); fast release pace continues with 43,747 stars.
+- **Data as of 2026-12-22:** Stars: **43,747** · Forks: **2,880** · Open issues/PRs: **42** · Last commit: **2026-12-22** · Latest release: **v2.2.23** (2026-12-21) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit 2026-12-22, latest release v2.2.23 (2026-12-21, 2026-12-21); fast release pace continues with 43,747 stars.
 
 ## Best practices
 - **Scenario:** Debugging large log/test outputs → **How to use:** Don't let the agent read the full output; have `ctx_execute` run a counting/filtering script (e.g., "count authentication failures, return top 3 hosts"), and verify the short reply with `ctx_search`. At the end of your first task, measure savings yourself with `/ctx-stats` (in OpenCode: "Call ctx_stats and show me the report"); keep in mind lines under 10 KB aren't counted in the headline metric.

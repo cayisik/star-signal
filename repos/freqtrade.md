@@ -37,8 +37,8 @@
 - Mevzuat/vergi: kripto bot kullanımı ve kazanç beyanı ülkeye göre değişir.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **58.180** · Fork: **11.980** · Açık issue/PR: **24** · Son commit: **2026-12-22** · Son sürüm: **2026.11** (2026-11-30) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit ve son push bugün (2026-12-22), son sürüm 2026.11 (2026-11-30); aylık sürüm ve yoğun commit temposu sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **58.180** · Fork: **11.980** · Açık issue/PR: **24** · Son commit: **2026-12-22** · Son sürüm: **2026.11** (2026-11-30) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit ve son push 2026-12-22, son sürüm 2026.11 (2026-11-30); aylık sürüm ve yoğun commit temposu sürüyor.
 
 ## Best practices
 - **Senaryo:** İlk deneme → **Nasıl kullanılır:** Docker imajıyla başla, `freqtrade trade --dry-run` ile günlerce çalıştır; canlıya geçmeden önce dry-run davranışını ve logları oku.

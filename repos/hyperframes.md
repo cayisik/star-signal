@@ -30,8 +30,8 @@ Bir videoyu HTML dosyası olarak yazarsın; elementlere `data-start`, `data-dura
 - Çok hızlı geliştirme (günde birden fazla release) = sık breaking change riski; ayrıca Git LFS ile ~240MB test videosu içerdiğinden full klon ağır
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **111.674** · Fork: **10.484** · Açık issue/PR: **303** · Son commit: **2026-12-22** · Son sürüm: **v0.10.60** (2026-12-22) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — bugün (2026-12-22) hem yeni commit hem v0.10.60 sürümü çıkmış; günlük geliştirme ve sürüm temposu sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **111.674** · Fork: **10.484** · Açık issue/PR: **303** · Son commit: **2026-12-22** · Son sürüm: **v0.10.60** (2026-12-22) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — 2026-12-22 hem yeni commit hem v0.10.60 sürümü çıkmış; günlük geliştirme ve sürüm temposu sürüyor.
 
 ## Best practices
 - **Claude Code ile video üretimi:** Plugin marketplace üzerinden versiyonlu kur → `/hyperframes:hyperframes` ile başla; diğer ajanlarda (OpenCode dahil) `npx skills add heygen-com/hyperframes` core set'i kur, `npx hyperframes skills update` ile güncel tut

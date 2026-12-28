@@ -30,8 +30,9 @@ Claude Code'un `outputStyles` özelliğinin DSH karşılığı. Stiller `styles/
 - `/transcript --save` workspace'e dosya yazıyor; onay servisi yoksa yazmıyor (fail-closed) ama onay varsa yazma yetkisi gerçek.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **17** · Fork: **2** · Açık issue/PR: **0** · Son commit: **2026-12-21** · Son sürüm: **v0.8.15** (2026-12-21) · Son push: 2026-12-21 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit ve son sürüm 2026-12-21'de (1 gün önce), v0.8.5'ten v0.8.15'e üç haftada ilerleyen sürüm ritmi ve 0 açık issue/PR ile temiz.
+- **Veri tarihi 2026-12-22:** Yıldız: **17** · Fork: **2** · Açık issue/PR: **0** · Son commit: **2026-12-21** · Son sürüm: **v0.8.15** (2026-12-21) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit ve son sürüm 2026-12-21'de (2026-12-21), v0.8.5'ten v0.8.15'e üç haftada ilerleyen sürüm ritmi ve 0 açık issue/PR ile temiz.
+
 ## Best practices
 - **Senaryo:** Günlük kodlama → **Nasıl kullanılır:** `dsh plugin --profile web add dsh-output-styles`, sonra `/style concise`; kurulumu `dsh --profile web --dump-config | grep -A3 'id: output-styles'` ile doğrula.
 - **Senaryo:** Kendi stilin → **Nasıl kullanılır:** `stylesDir: ["./styles"]` ekle, `styles/mystyle.md` içine `name` ve `description` frontmatter'ı ile gövde yaz; `watchStyles: true` sayesinde reload beklemeden dene.

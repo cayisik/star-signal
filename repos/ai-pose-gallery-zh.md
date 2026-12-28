@@ -31,8 +31,8 @@
 - Aşırı yeni sürüm yığını (React 19.3, TypeScript 7, Vite 8) ve ana geliştirici ağırlıklı katkı (en yüksek katkı 58 commit); release/tag yok
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **10.848** · Fork: **2.802** · Açık issue/PR: **19** · Son commit: **2026-12-19** · Son sürüm: **yok** · Son push: 2026-12-19 · Arşiv: hayır
-- Değerlendirme: **aktif** — son commit 2026-12-19 (3 gün önce); 2026-10-27'de açılan repo ~2 ayda 10.848 yıldıza ulaştı, release/tag yayımlanmıyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **10.848** · Fork: **2.802** · Açık issue/PR: **19** · Son commit: **2026-12-19** · Son sürüm: **yok** · Son push: 2026-12-19 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — son commit 2026-12-19; 2026-10-27'de açılan repo ~2 ayda 10.848 yıldıza ulaştı, release/tag yayımlanmıyor.
 
 ## Best practices
 - **İlk deneme (kurulum yok):** Önce çevrimiçi demoyu aç, poz/kıyafet/portre seç ve 1800×1200 kolajı indir; modelin referansı ne kadar takip ettiğini gör. Kod klonlamaya gerek yok.

@@ -31,8 +31,9 @@ Emil Kowalski'nin (Vercel ve Linear'da çalışmış; Sonner ve Vaul'un yazarı)
 - **Kapsam ve doküman kayması:** `write-swift` README'de listelenmiyor (19 beceri var, 18'i belgeli); 4 beceri (`review-animations`, `pick-ui-library`, `prototype`, `learn-taste`) yalnızca elle çağrılabiliyor, yani ajanın kendi kendine keşfetmesi zor. İçerik İngilizce ve web/React varsayımlarıyla yazılmış; Android/Flutter kapsam dışı.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **67.258** · Fork: **4.098** · Açık issue/PR: **10** · Son commit: **2026-12-17** · Son sürüm: **yok** · Son push: 2026-12-17 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit ve push 2026-12-17 (5 gün önce); 67.258 yıldız ve 10 açık issue/PR var, ancak hiç GitHub release/tag yayınlanmamış.
+- **Veri tarihi 2026-12-22:** Yıldız: **67.258** · Fork: **4.098** · Açık issue/PR: **10** · Son commit: **2026-12-17** · Son sürüm: **yok** · Son push: 2026-12-17 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit ve push 2026-12-17; 67.258 yıldız ve 10 açık issue/PR var, ancak hiç GitHub release/tag yayınlanmamış.
+
 ## Best practices
 - **Senaryo:** Yeni bir animasyon/geçiş → `animate` ile kararları sırayla ver (animate etmeli mi → amaç → hangi property → hangi curve/süre → kesinti → çıkış); değerler için `emil-design-eng`'e bak; çıkan diff'i `review-animations` ile denetle. Tek başına "animasyon ekle" demek yerine bu sırayı açıkça iste.
 - **Senaryo:** Mevcut uygulamayı iyileştirme → `improve-animations` çalıştır, `AUDIT.md` + planları al; planları tek tek (gerekirse daha ucuz bir modele) uygulat, her plan sonrası `review-animations` ile kapı koy. Planları aynı anda uygulatma; çakışan diff'ler çıkar.

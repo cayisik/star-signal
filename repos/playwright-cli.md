@@ -28,8 +28,8 @@ Playwright CLI, ajanın terminal komutlarıyla gerçek bir tarayıcı açıp say
 - **Bilinen açık issue:** Attach işleminin yarı başlatılmış sayfada `page.title()` beklerken zaman aşımı olmadan takılabildiği raporlanmış
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **16.143** · Fork: **1.022** · Açık issue/PR: **0** · Son commit: **2026-12-21** · Son sürüm: **v0.1.27** (2026-12-17) · Son push: 2026-12-21 · Arşiv: hayır
-- Değerlendirme: **aktif** — son commit dün (2026-12-21), son sürüm 5 gün önce (v0.1.27, 2026-12-17) ve açık issue/PR 0; düzenli sürüm temposu sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **16.143** · Fork: **1.022** · Açık issue/PR: **0** · Son commit: **2026-12-21** · Son sürüm: **v0.1.27** (2026-12-17) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — son commit 2026-12-21, son sürüm 2026-12-17 (v0.1.27, 2026-12-17) ve açık issue/PR 0; düzenli sürüm temposu sürüyor.
 
 ## Best practices
 - **Hızlı smoke test:** İsimli session aç, sayfanın snapshot’ını al, kritik akışı çalıştır ve başarılı/başarısız durumların ekran görüntüsünü kaydet.

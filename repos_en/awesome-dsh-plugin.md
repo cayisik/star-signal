@@ -16,7 +16,7 @@ A curated directory of community-built plugins for DeepSeek Harness (`dsh`). It 
 ## Pros
 - Massive scope: 16,705 entries, 23 categories, English + Chinese descriptions—one of the largest indexes in the DSH ecosystem
 - Installability checks: CI validates manifest, filename, URL, category, and description format; before merging, maintainers read the target repo to verify description accuracy and categorization
-- Actively maintained: latest commit today (December 21, 2026), averaging ~100 data-update commits per day; dead or broken repos are pruned
+- Actively maintained: commit (December 21, 2026), averaging ~100 data-update commits per day; dead or broken repos are pruned
 - Bilingual, low-conflict contribution flow: one YAML file per plugin, with READMEs auto-generated
 - Machine-readable index: fast marketplace index over jsDelivr, website (`awesome-dsh-plugin.com`), plus star and download stats
 - Public-domain license (CC0-1.0) and clear disclaimer: explicitly states the list is not a security audit and installation is at the user's own risk
@@ -30,8 +30,8 @@ A curated directory of community-built plugins for DeepSeek Harness (`dsh`). It 
 - No quality ranking: being listed does not mean a plugin is trustworthy or good; no official affiliation with DeepSeek
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **26,974** · Forks: **12,206** · Open issues/PRs: **953** · Last commit: **2026-12-21** · Latest release: **none** · Last push: 2026-12-21 · Archived: no
-- Assessment: **active** — last commit and last push yesterday (2026-12-21); opened on 13 August 2026, the repo reached 26.9k stars in ~4 months and daily data/README updates continue.
+- **Data as of 2026-12-22:** Stars: **26,974** · Forks: **12,206** · Open issues/PRs: **953** · Last commit: **2026-12-21** · Latest release: **none** · Last push: 2026-12-21 · Archived: no
+- Assessment (2026-12-22): **active** — last commit and last push 2026-12-21; opened on 13 August 2026, the repo reached 26.9k stars in ~4 months and daily data/README updates continue.
 
 ## Best practices
 - **Fast search:** Instead of browsing the README, add the jsDelivr index to Discover inside `dsh` or install the marketplace UI via `dsh plugin --profile web add dshmarket`.

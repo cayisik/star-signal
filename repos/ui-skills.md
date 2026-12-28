@@ -23,14 +23,14 @@ ui-skills, kodlama ajanlarına (Claude Code, Cursor, Codex...) arayüz kurallar�
 ## Dezavantajlar
 - Çift depo kafa karışıklığı: eski adresler `ui-skills`'i beceri deposu sanıyor; asıl beceriler `ibelick/skills`'te (3,8K yıldız) ve eski incelemeler o sürümü anlatıyor
 - Çalışma zamanı güven riski: yönlendirme becerisi `npx ui-skills`'ı **sürüm sabitlemeden** çağırıp sunucudan üçüncü taraf beceri metni çekiyor; bağımsız güven notu B, "dizine giren metin istem enjeksiyonu yüzeyi"
-- Bakım dengesizliği: site sürekli değişiyor (son commit 2026-12-22) ama son sürüm v0.2.3 6 ay önce (npm 0.2.4); 37 açık issue/PR'ın 30'u PR ve topluluk PR'ları yanıtsız kalabiliyor
+- Bakım dengesizliği: site sürekli değişiyor (son commit 2026-12-22) ama son sürüm v0.2.3 (npm 0.2.4); 37 açık issue/PR'ın 30'u PR ve topluluk PR'ları yanıtsız kalabiliyor
 - Görüşlü varsayılanlar: baseline-ui Tailwind + motion/react + Base UI şart koşuyor; farklı yığınlarda çatışma üretebilir, fixing-metadata gibi bazı becerilerde ölçülebilir katkı zayıf
 - Registry kalitesi garanti değil: 127 kaynağın SKILL.md'leri dışarıda bakılıyor; kırık link ve güncelliğini yitirmiş beceriler görülebiliyor, içeriği kurmadan okumak gerek
 - Node >= 22.19 ve modern araç zinciri gerektiriyor; katkı için Astro/Cloudflare/D1 ortamı öğrenme eğrisi
 
 ## Repo sağlığı
-- **Canlı (2026-12-23):** Yıldız: **12.604** · Fork: **602** · Açık issue/PR: **37** (search API: 7 issue + 30 PR) · Son commit: **2026-12-22** · Son sürüm: **v0.2.3** (2026-06-22) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — 2026-01'de açıldı, neredeyse her gün commit var, 9 katkıcı ve düzenli bakım betikleri; ancak sürüm etiketi 6 ay geride ve PR birikimi (30) bakım yükünü gösteriyor
+- **Veri tarihi 2026-12-23:** Yıldız: **12.604** · Fork: **602** · Açık issue/PR: **37** (search API: 7 issue + 30 PR) · Son commit: **2026-12-22** · Son sürüm: **v0.2.3** (2026-06-22) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-23): **aktif** — 2026-01'de açıldı, neredeyse her gün commit var, 9 katkıcı ve düzenli bakım betikleri; ancak sürüm etiketi 6 ay geride ve PR birikimi (30) bakım yükünü gösteriyor
 
 ## Best practices
 - **Senaryo:** Var olan React + Tailwind + shadcn/Base UI ürününde ajanın ürettiği dağınık arayüzü toparlamak → **Nasıl kullanılır:** `npx skills add ibelick/skills` ile önce `baseline-ui`'yi kurun; yalnız Tailwind yoksa skill metnindeki "unless explicitly requested" kaçışlarını gözden geçirin, farklı yığınlarda kural yerine referans olarak okuyun

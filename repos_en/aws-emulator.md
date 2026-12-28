@@ -29,8 +29,8 @@ AWS Emulator is a server/program that responds locally to APIs for over 200 AWS 
 - Telemetry is enabled by default (must be turned off with `--telemetry off` or `EMULATOR_TELEMETRY=off`), especially easy to overlook in CI
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **11,100** · Forks: **629** · Open issues/PRs: **601** · Last commit: **2026-12-22** · Latest release: **v1.0.1355** (2026-12-22) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — last commit, last push and latest release v1.0.1355 were published today (2026-12-22); a multi-release-per-day stream continues, 601 open issues/PRs should be watched.
+- **Data as of 2026-12-22:** Stars: **11,100** · Forks: **629** · Open issues/PRs: **601** · Last commit: **2026-12-22** · Latest release: **v1.0.1355** (2026-12-22) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-22): **active** — last commit, last push and latest release v1.0.1355 were published 2026-12-22; a multi-release-per-day stream continues, 601 open issues/PRs should be watched.
 
 ## Best practices
 - **Pilot: check scores for the services you use:** Inspect the per-service "k/n" scores on the Releases page and `issues/things-that-do-not-work/`; move only high-scoring services to the emulator and keep the rest on a real AWS sandbox.

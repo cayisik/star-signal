@@ -32,8 +32,8 @@ DeepSeek Harness'ın web arayüzünü çatallamadan, resmi Cordis bundle/profile
 - **Issue sinyali yanıltıcı:** Açık issue 0 görünüyor, ama numaralar 2150+'ya dayanmış ve son 24 saatte açılan hatalar da kapalı; ya çok hızlı triyaj ya da toplu kapatma var — "0 açık issue = sorun yok" okuması yanlış. Sürüm notları da 83 sürüme rağmen kısa.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **10.868** · Fork: **658** · Açık issue/PR: **0** · Son commit: **2026-12-22** · Son sürüm: **v0.4.33** (2026-12-21) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit ve son push 2026-12-22 (bugün), son sürüm 2026-12-21'de v0.4.33; günde birkaç commit ritmiyle 10.868 yıldız ve 0 açık issue/PR ile istikrarlı.
+- **Veri tarihi 2026-12-22:** Yıldız: **10.868** · Fork: **658** · Açık issue/PR: **0** · Son commit: **2026-12-22** · Son sürüm: **v0.4.33** (2026-12-21) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit ve son push 2026-12-22, son sürüm 2026-12-21'de v0.4.33; günde birkaç commit ritmiyle 10.868 yıldız ve 0 açık issue/PR ile istikrarlı.
 
 ## Best practices
 - **Senaryo:** İlk kurulum → **Nasıl kullanılır:** Temiz bir `web` profile'da `pnpm-workspace.yaml` içine `allowBuilds: {cloudflared: true, cpu-features: true, ssh2: true}` map'ini ve `minimumReleaseAgeExclude: ['@linxin666/*']` satırını yaz, sonra `dsh plugin --profile web add @linxin666/dsh-web-all@latest`; `dsh --profile web --dump-config` ile katmanı doğrula ve `dsh web`'i tamamen yeniden başlat. Yüklü gelmiş ama "görünmüyor" dersen SSH (`web-ui-ssh`) ve skill merkezi (`web-ui-skill-explorer`) varsayılan kapalıdır, Eklentiler sayfasından aç.

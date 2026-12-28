@@ -30,8 +30,8 @@ Lingshu is a memory infrastructure that writes conversations from DSH sessions i
 - **Heavy and complex:** npm package is 8.3 MB / 1,830 files (27.4 MB unpacked); 30+ settings; includes a Rust engine, swarm, compiler, and hive layers. Requires Node 22.19+, Python, and a Rust toolchain for full benchmarks. Docs are Chinese-first; the README header still says v0.9.17 (latest release is 0.9.22), the discipline list has 18 items in one place and 19 in another; 2,160 commits belong to the author and 69 to the second contributor.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **810** · Forks: **79** · Open issues/PRs: **9** · Last commit: **2026-12-21** · Latest release: **v0.12.0** (2026-12-07) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — last commit 21 December 2026 (yesterday), last push 22 December 2026 (today); v0.12.0 came out on 7 December, 9 open issues/PRs.
+- **Data as of 2026-12-22:** Stars: **810** · Forks: **79** · Open issues/PRs: **9** · Last commit: **2026-12-21** · Latest release: **v0.12.0** (2026-12-07) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-22): **active** — last commit 21 December 2026 (2026-12-21), last push 22 December 2026 (2026-12-22); v0.12.0 came out on 7 December, 9 open issues/PRs.
 
 ## Best practices
 - **Scenario:** Initial setup → **How to use:** Run `npx @furongjun1999/dsh-memory init` and answer the three prompts; run `python -m md_cg.mcp_server` and verify the `initialize` response. Default `guest` is read-only; writing requires a token.

@@ -30,8 +30,8 @@ This repo doesn't author new content; it compiles and publishes the `eternity471
 - Note: Chinese only; a VitePress proposal for a multi-page reading UI remains open in issue #8
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **15,646** · Forks: **1,159** · Open issues/PRs: **11** · Last commit: **2026-12-22** · Latest release: **none** · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — last commit and last push today (2026-12-22); opened on 2026-09-18, the repo reached 15,646 stars, the automated regeneration flow works but there is no release/tag.
+- **Data as of 2026-12-22:** Stars: **15,646** · Forks: **1,159** · Open issues/PRs: **11** · Last commit: **2026-12-22** · Latest release: **none** · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-22): **active** — last commit and last push 2026-12-22; opened on 2026-09-18, the repo reached 15,646 stars, the automated regeneration flow works but there is no release/tag.
 
 ## Best practices
 - **Scenario:** You want to read offline while traveling → **How to use:** Download `index.html` (raw) from the repo home page, transfer it to your phone, and open it in a browser; no ebook app required.

@@ -18,7 +18,7 @@ Collects small memory/scheduling patches and run recipes for stable-diffusion.cp
 - Evidence tags ([measured]/[read]/[guess]) and honest documentation of limits ("clean-root test pending")
 - Quality gates, automated tests, CI, fixed error codes, and a troubleshooting table
 - README in 30 languages, strict policy against degrading quality settings
-- Active: commits even today, 28 contributors, 345 stars
+- Active: commits at review time, 28 contributors, 345 stars
 
 ## Cons
 - Verified only on a GTX 1050 Ti 4 GB; other cards are community-reported
@@ -30,8 +30,8 @@ Collects small memory/scheduling patches and run recipes for stable-diffusion.cp
 - Model license is heavily restricted: use/distribution/publishing is prohibited outside the EU, UK, South Korea, and US territories, including generated videos (V.4)
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **363** · Forks: **67** · Open issues/PRs: **0** · Last commit: **2026-12-21** · Latest release: **v0.1.4** (2026-11-27) · Last push: 2026-12-21 · Archived: no
-- Assessment: **active** — Last commit and last push 2026-12-21, latest release v0.1.4 (2026-11-27); stars 345 → 363, no open issues/PRs.
+- **Data as of 2026-12-22:** Stars: **363** · Forks: **67** · Open issues/PRs: **0** · Last commit: **2026-12-21** · Latest release: **v0.1.4** (2026-11-27) · Last push: 2026-12-21 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and last push 2026-12-21, latest release v0.1.4 (2026-11-27); stars 345 → 363, no open issues/PRs.
 
 ## Best practices
 - **Scenario:** First trial on 4 GB NVIDIA + Windows → download into a short path (e.g., `C:\vt`), run `kur.cmd`, verify first with the 56-frame sample prompt (`uret.cmd docs\ornek_istem_R0.txt`), then move up to 209 frames.

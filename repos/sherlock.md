@@ -32,8 +32,9 @@ Verdiğiniz kullanıcı adını yüzlerce sitenin profil adresinde deneyerek "bu
 - **Hukuki/etik boşluk:** README'de belirgin bir yasal uyarı yok; site kullanım şartları, KVKK/GDPR ve profil çıkarma riski tamamen kullanıcıda. Üçüncü taraf Ubuntu 24.04 ve Parrot paketleri bozuk.
 
 ## Repo sağlığı
-- **Canlı (2026-12-23):** Yıldız: **123.959** · Fork: **13.991** · Açık issue/PR: **108** (33 issue + 75 PR) · Son commit: **2026-12-22** · Son sürüm: **v0.16.2** (2026-09-08) · Son push: 2026-12-23 · Arşiv: hayır
-- Değerlendirme: **aktif** — son commit 2026-12-22, son push 2026-12-23 ve son 30 günde 200'den fazla commit; son sürüm v0.16.2 (2026-09-08) ve 108 açık issue/PR ile olgun proje canlılığını koruyor.
+- **Veri tarihi 2026-12-23:** Yıldız: **123.959** · Fork: **13.991** · Açık issue/PR: **108** (33 issue + 75 PR) · Son commit: **2026-12-22** · Son sürüm: **v0.16.2** (2026-09-08) · Son push: 2026-12-23 · Arşiv: hayır
+- Değerlendirme (2026-12-23): **aktif** — son commit 2026-12-22, son push 2026-12-23 ve son 30 günde 200'den fazla commit; son sürüm v0.16.2 (2026-09-08) ve 108 açık issue/PR ile olgun proje canlılığını koruyor.
+
 ## Best practices
 - **Senaryo:** Kendi hesap envanterinizi çıkarmak → **Nasıl kullanılır:** `pipx install sherlock-project` sonrası `sherlock kullaniciadi --print-found --csv`; çıkan CSV'yi gözden geçirin, `--browse` ile şüpheli sonuçları tek tek doğrulayın.
 - **Senaryo:** Kurumsal keşif/pentest → **Nasıl kullanılır:** Kapsamı daraltın: `--site GitHub --site Reddit --site Instagram`, `--timeout 20`, gerekiyorsa `--proxy socks5://...`. Sonuçları `--csv` ile kanıt dosyası olarak saklayın; otomatik "bulundu" sonucunu rapora yazmadan önce elle doğrulayın.

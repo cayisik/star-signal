@@ -23,14 +23,14 @@ OpenReply is an open-source, self-hosted ManyChat alternative that sends a priva
 ## Cons
 - Heavy setup and operations burden: PostgreSQL, Redis (TCP), an always-on worker, an HTTPS web app, Resend, and a Meta app/webhook (App Review included) or paid Zernio; the demo site is not a service — you must deploy your own copy
 - Fragile Meta side: postback/DM webhooks don't arrive on Unified-login apps (#141, #138), the follow-gate DM can silently drop after a button tap (#152), and magic-link email scanners can consume the token (#99); fix PRs exist but have not merged yet
-- Maintenance and version risk: a young project opened 17 July 2026, no release tags, last commit 26 November 2026 (26 days ago), 16 open issues + 23 open PRs piled up; a single lead developer, and updates/rollbacks are your responsibility
+- Maintenance and version risk: a young project opened 17 July 2026, no release tags, last commit 26 November 2026, 16 open issues + 23 open PRs piled up; a single lead developer, and updates/rollbacks are your responsibility
 - Instagram's unpublished rate limits: even though 750 DMs/hour is documented, `docs/setup.md` says accounts can get throttled to ~134/hour and ~85/hour after 960 DMs in 12 hours; conservative rate settings are essential
 - Scope limited to Instagram: no Facebook, LinkedIn, or other channels (#40); no Turkish UI (English, Traditional Chinese, Portuguese, Russian, Spanish; German in PR)
 - The Zernio fast path is a paid sponsor service with some feature limits. When migrating from ManyChat, if you don't disconnect the old tool you get a "thread owner" error
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **3,881** · Forks: **2,112** · Open issues/PRs: **39** (16 issues + 23 PRs) · Last commit: **2026-11-26** · Latest release: **none** · Last push: 2026-11-26 · Archived: no
-- Assessment: **active** — opened 17 July 2026 and gathered 3.9K stars in 5 months; last commit 26 days ago and community PRs kept arriving in December, but there are no release tags and the PR queue has piled up.
+- **Data as of 2026-12-22:** Stars: **3,881** · Forks: **2,112** · Open issues/PRs: **39** (16 issues + 23 PRs) · Last commit: **2026-11-26** · Latest release: **none** · Last push: 2026-11-26 · Archived: no
+- Assessment (2026-12-22): **active** — opened 17 July 2026 and gathered 3.9K stars in 5 months; last commit 2026-11-26 and community PRs kept arriving in December, but there are no release tags and the PR queue has piled up.
 
 ## Best practices
 - **Scenario:** Choosing a provider before setup → **How to use:** If you don't want to build your own Meta app, use the paid Zernio connection; if you don't want a Meta app at all, run the AI-assistant setup prompt from `docs/setup.md` inside the clone; don't mix the two paths' settings.

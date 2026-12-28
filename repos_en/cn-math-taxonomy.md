@@ -31,8 +31,8 @@ Presents learning points, "know-this-first" (prerequisite) links between them, a
 - Backlog of open PRs accumulated (most of the 14 open issues/PRs are PRs); contribution acceptance may be slow. 357 of the repo's 369 commits are from a single author
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **11,421** · Forks: **3,088** · Open issues/PRs: **14** · Last commit: **2026-12-21** · Latest release: **v2026.12.11** (2026-12-11) · Last push: 2026-12-21 · Archived: no
-- Assessment: **active** — Last commit 2026-12-21 (1 day ago), latest release v2026.12.11 (2026-12-11); reached 11,421 stars in 2 months and data updates almost daily.
+- **Data as of 2026-12-22:** Stars: **11,421** · Forks: **3,088** · Open issues/PRs: **14** · Last commit: **2026-12-21** · Latest release: **v2026.12.11** (2026-12-11) · Last push: 2026-12-21 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit 2026-12-21, latest release v2026.12.11 (2026-12-11); reached 11,421 stars in 2 months and data updates almost daily.
 
 ## Best practices
 - **Scenario: adding a Chinese curriculum map to your own quiz app** → download the dated zip via `gh api repos/xiaoyang111222/cn-math-taxonomy/releases/latest`, grab `data/topics.json` + `data/dependencies.json` + `data/questions/<subject>.json`; `main` may be ahead of the release, so pin a tagged version in production.

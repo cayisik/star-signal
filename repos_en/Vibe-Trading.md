@@ -35,8 +35,8 @@ A research platform developed by HKU Data Intelligence Lab (HKUDS) that turns fi
 - Backtest ≠ live performance; the tool does not provide investment advice, the decision is yours.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **41,900** · Forks: **6,713** · Open issues/PRs: **73** · Last commit: **2026-12-22** · Latest release: **v0.1.21** (2026-12-18) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — Last commit and push today (2026-12-22), latest release v0.1.21 4 days ago (2026-12-18); stars 39,548 → 41,900, open issues/PRs 72 → 73.
+- **Data as of 2026-12-22:** Stars: **41,900** · Forks: **6,713** · Open issues/PRs: **73** · Last commit: **2026-12-22** · Latest release: **v0.1.21** (2026-12-18) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and push 2026-12-22, latest release v0.1.21 2026-12-18; stars 39,548 → 41,900, open issues/PRs 72 → 73.
 
 ## Best practices
 - **Scenario:** First trial → **How to use:** Spin it up with Docker Compose, leave the `pip install vibe-trading-ai` route for later; first run research + backtest for a single stock in the Web UI, and do **not** connect any broker connector at all.

@@ -31,8 +31,8 @@ Spor salonu antrenmanlarını planlamak, setleri kaydetmek ve ilerlemeyi (1RM, k
 - Tek bakımcı riski: sürümler ve mimari kararlar tek geliştiricinin inisiyatifinde; proje hızla büyüdüğü için uzun vadeli sürdürülebilirlik henüz kanıtlanmadı.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **27.256** · Fork: **3.751** · Açık issue/PR: **534** · Son commit: **2026-12-13** · Son sürüm: **v1.4.7** (2026-12-13) · Son push: 2026-12-20 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son push 2 gün önce (2026-12-20), son commit ve son sürüm 9 gün önce (v1.4.7, 2026-12-13); sürüm temposu sürüyor ancak 534 açık issue/PR operasyonel yük oluşturuyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **27.256** · Fork: **3.751** · Açık issue/PR: **534** · Son commit: **2026-12-13** · Son sürüm: **v1.4.7** (2026-12-13) · Son push: 2026-12-20 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son push 2026-12-20, son commit ve son sürüm 2026-12-13 (v1.4.7, 2026-12-13); sürüm temposu sürüyor ancak 534 açık issue/PR operasyonel yük oluşturuyor.
 
 ## Best practices
 - **Sunucu kurulumu:** Repoyu klonla, `.env.example`'dan `.env` üret, HTTPS'li alan adını `RP_ID` ve `ORIGIN`'e yaz, `docker compose up -d` çalıştır, ilk profilden önce `INVITE_ONLY=1` ve `FIRST_USER_ADMIN=1` ayarla.

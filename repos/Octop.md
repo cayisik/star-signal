@@ -31,8 +31,8 @@ Octop, Tencent Cloud'un açık kaynak yaptığı ve kendi makinesinde çalışt�
 - **Ağırlık:** Python 3.12 + React panel + gömülü Chromium/uzak masaüstü bileşenleri nedeniyle küçük VPS'lerde değil, birkaç GB RAM'li makinede rahat çalışır
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **13.771** · Fork: **1.951** · Açık issue/PR: **750** · Son commit: **2026-12-21** · Son sürüm: **v1.0.3b13** (2026-12-21) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit 2026-12-21, son push 2026-12-22, son sürüm 2026-12-21 (v1.0.3b13); beta çizgisine rağmen günlük tempo ve 750 açık issue/PR ile aktif bakım sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **13.771** · Fork: **1.951** · Açık issue/PR: **750** · Son commit: **2026-12-21** · Son sürüm: **v1.0.3b13** (2026-12-21) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit 2026-12-21, son push 2026-12-22, son sürüm 2026-12-21 (v1.0.3b13); beta çizgisine rağmen günlük tempo ve 750 açık issue/PR ile aktif bakım sürüyor.
 
 ## Best practices
 - **Pilot kurulum:** Tek satırlık betiği okumadan çalıştırma; `install.sh` içeriğini incele veya repodan `uv sync` ile kur. İlk denemeyi hassas olmayan tek makinede, `octop init` sonrası varsayılan ayarlarla yap.

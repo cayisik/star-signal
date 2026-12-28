@@ -19,7 +19,7 @@ EffectCraft, Adobe After Effects'in katman/keyframe mantığını taklit eden ü
 - Lottie içe/dışa aktarma yerleşik; `.ecproj` düz JSON olduğu için Git'te diff'lenebilir
 - FFmpeg'siz saf Rust codec'ler (H.264, ProRes, HEVC, VP9, AV1, Opus) → dağıtım ve lisans bağımlılığı sade
 - Ajanlar için birinci sınıf: MCP sunucusu, CLI, kontrol kanalı ve repoda hazır OpenCode skill'i
-- Çok hızlı gelişim: ilk commit 1 Ekim 2026, bugün 10 binden fazla yıldız, günlük/nightly sürümler
+- Çok hızlı gelişim: ilk commit 1 Ekim 2026, inceleme sırasında 10 binden fazla yıldız, günlük/nightly sürümler
 
 ## Dezavantajlar
 - **Alpha ve kararsız:** README kendisi "müşteri işi için önerilmez" diyor; proje kendi tahminiyle özelliklerin ~%91'i var ama profesyonel üretime hazırlık yalnızca ~%45 (stabilite %45, performans %35)
@@ -31,8 +31,8 @@ EffectCraft, Adobe After Effects'in katman/keyframe mantığını taklit eden ü
 - **Köken ve sürdürülebilirlik soru işareti:** 13 uygulamalı ArtCraft ailesinin parçası, büyük ölçüde AI ajanlarıyla (Claude Opus 5.5) 10 günde üretildi; Hacker News'te "bir yıl sonra bakımı sürer mi belirsiz" türü eleştiriler var (topluluk görüşü, kanıt değil)
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **10.058** · Fork: **4.892** · Açık issue/PR: **1.621** · Son commit: **2026-12-22** · Son sürüm: **v0.27.0** (2026-12-20) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — son commit bugün (2026-12-22), son sürüm v0.27.0 2 gün önce (2026-12-20); günlük geliştirme ve sık sürüm temposu sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **10.058** · Fork: **4.892** · Açık issue/PR: **1.621** · Son commit: **2026-12-22** · Son sürüm: **v0.27.0** (2026-12-20) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — son commit 2026-12-22, son sürüm v0.27.0 2026-12-20; günlük geliştirme ve sık sürüm temposu sürüyor.
 
 ## Best practices
 - **Senaryo:** AE'yi bırakmak isteyen kişisel motion graphics → **Nasıl kullanılır:** Önce getartcraft.com/apps/effectcraft veya Releases'tan kendi platformunun kurulumunu indir (macOS Apple silicon/Intel, Windows MSI, Linux AppImage/Flatpak/deb). İşi `.ecproj` JSON olarak sakla, böylece bozulursa diff'leyip geri dönebilirsin.

@@ -34,8 +34,8 @@ A plugin built for DeepSeek Harness (DSH) that turns DSH into a "bot team." You 
 - **Group coordination can be fragile:** if bots get stuck in a `"Got it"` ping-pong loop, it halts after 6 turns; Office rendering/creation is limited in DSH Web.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **10,871** · Forks: **1,133** · Open issues/PRs: **783** · Last commit: **2026-12-20** · Latest release: **v0.4.15** (2026-12-20) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — Last commit and latest release v0.4.15 on 2026-12-20, last push on 2026-12-22; 10,871 stars and 783 open issues/PRs show strong interest.
+- **Data as of 2026-12-22:** Stars: **10,871** · Forks: **1,133** · Open issues/PRs: **783** · Last commit: **2026-12-20** · Latest release: **v0.4.15** (2026-12-20) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and latest release v0.4.15 on 2026-12-20, last push on 2026-12-22; 10,871 stars and 783 open issues/PRs show strong interest.
 
 ## Best practices
 - **Scenario:** First trial → **How to use:** Use `DS-Bot-<version>-win-x64.exe` on Windows, the arm64/x64 zip on macOS, or `.deb` on Linux (instead of AppImage on Ubuntu 24.04). After installation, ask Chief in one sentence to set up your bot team and configure models in Settings.

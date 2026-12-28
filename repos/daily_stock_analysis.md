@@ -33,8 +33,8 @@ A股, Hong Kong, ABD, Japonya, Kore ve Tayvan hisselerinden oluşan takip listes
 - Mevzuat: Çin/A股 verisiyle çalışan bir aracın çıktısı, bulunduğun ülkenin yatırım danışmanlığı kurallarına tabi olabilir.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **78.316** · Fork: **60.290** · Açık issue/PR: **63** · Son commit: **2026-12-21** · Son sürüm: **v3.37.0** (2026-12-20) · Son push: 2026-12-21 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit 2026-12-21 (1 gün önce), son sürüm v3.37.0 2026-12-20'de çıkmış; yıldız 78.316 ve fork 60.290 ile sürüm temposu sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **78.316** · Fork: **60.290** · Açık issue/PR: **63** · Son commit: **2026-12-21** · Son sürüm: **v3.37.0** (2026-12-20) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit 2026-12-21, son sürüm v3.37.0 2026-12-20'de çıkmış; yıldız 78.316 ve fork 60.290 ile sürüm temposu sürüyor.
 
 ## Best practices
 - **Senaryo:** İlk deneme → **Nasıl kullanılır:** Önce Docker ile yerelde çalıştır, tek hisse ve tek kanalla (Telegram) dene; GitHub Actions'a ancak çıktıyı beğendikten sonra geç.

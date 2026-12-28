@@ -30,8 +30,8 @@ A plugin for DSH claiming "proactive associative memory." Without waiting for th
 - No `engines` field, DSH version compatibility isn't guaranteed in the README; the Python layer requires a separate venv and a 563 MB model, and uninstalling requires manual `rm -rf ~/.dsh/python-engine`.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **217** · Forks: **24** · Open issues/PRs: **30** · Last commit: **2026-12-16** · Latest release: **v3.4.10** (2026-12-16) · Last push: 2026-12-19 · Archived: no
-- Assessment: **active** — Last commit and latest release on 16 December 2026 (v3.4.10, 6 days ago), last push on 19 December; four patch steps from v3.4.6 on 26 November to v3.4.10, a queue of 30 open issues/PRs continues.
+- **Data as of 2026-12-22:** Stars: **217** · Forks: **24** · Open issues/PRs: **30** · Last commit: **2026-12-16** · Latest release: **v3.4.10** (2026-12-16) · Last push: 2026-12-19 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and latest release on 16 December 2026 (v3.4.10, 2026-12-16), last push on 19 December; four patch steps from v3.4.6 on 26 November to v3.4.10, a queue of 30 open issues/PRs continues.
 
 ## Best practices
 - **Scenario:** First trial → **How to use:** Install stable 3.3.17 from npm (`pnpm add @a9i5k4/dsh-auto-memory@latest`); try alpha only in a separate, backed-up profile.

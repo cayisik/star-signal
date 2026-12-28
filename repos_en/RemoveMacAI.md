@@ -30,8 +30,8 @@ macOS 27 does not offer a single master switch to turn off Apple Intelligence, a
 - Requires installing a configuration profile (MDM); users have raised questions about persistent traces left by the profile on the device
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **6,885** · Forks: **194** · Open issues/PRs: **15** · Last commit: **2026-12-21** · Latest release: **v1.5.0** (2026-12-21) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — Last commit 2026-12-21, latest release v1.5.0 (2026-12-21) and last push 2026-12-22; a fast release cycle continues with 6,885 stars and 15 open issues/PRs, but it is a 3-month-old project.
+- **Data as of 2026-12-22:** Stars: **6,885** · Forks: **194** · Open issues/PRs: **15** · Last commit: **2026-12-21** · Latest release: **v1.5.0** (2026-12-21) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit 2026-12-21, latest release v1.5.0 (2026-12-21) and last push 2026-12-22; a fast release cycle continues with 6,885 stars and 15 open issues/PRs, but it is a 3-month-old project.
 
 ## Best practices
 - **One-time major cleanup:** On a new or freshly updated Mac, run `removemacai clean` via the CLI first → see how much space can be reclaimed, then explicitly move chosen items to Trash (files aren't permanently deleted until emptied).

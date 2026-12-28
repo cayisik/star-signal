@@ -31,8 +31,8 @@
 - **English-centric:** The 26 hook formulas, 154-phrase slop list, and scorer assume spoken English; for a Turkish creator, scores become meaningless unless `slop.json` and `hooks.json` are manually adapted.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **14,025** · Forks: **2,232** · Open issues/PRs: **97** · Last commit: **2026-09-13** · Latest release: **none** · Last push: 2026-09-13 · Archived: no
-- Assessment: **stagnant** — Last commit and last push stuck 100 days ago (2026-09-13), no release/tag; even though `archived: false`, there has been no update for more than 3 months and 97 open issues/PRs accumulated.
+- **Data as of 2026-12-22:** Stars: **14,025** · Forks: **2,232** · Open issues/PRs: **97** · Last commit: **2026-09-13** · Latest release: **none** · Last push: 2026-09-13 · Archived: no
+- Assessment (2026-12-22): **stagnant** — Last commit and last push stuck 2026-09-13, no release/tag; even though `archived: false`, there has been no update for more than 3 months and 97 open issues/PRs accumulated.
 
 ## Best practices
 - **Scenario:** Initial setup → **How to use:** Copy `templates/voice.md` to `~/.claude/instagram/voice.md` and fill it in first (or feed 3 of your own Reels and say "write my voice.md"); don't leave the proof/numbers section blank, or every draft will come back with `{{your number}}`.

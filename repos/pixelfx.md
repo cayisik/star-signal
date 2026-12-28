@@ -22,7 +22,7 @@ pixelfx, oyunlarda kullanılan ateş, patlama, kılıç darbesi, buz, yıldırı
 - Claude Code skill'i sadece prompt değil: önce kütüphanede arama, 3-5 taslak, görüntüyü gerçekten açıp bakma ve düzeltme adımlarını dayatıyor
 
 ## Dezavantajlar
-- Çok genç ve tek atımlık gibi: 30 Ekim 2026'da açıldı, son commit 12 Kasım 2026 (bugün ~6 hafta sessiz); API 0.x, breaking değişim riski yüksek
+- Çok genç ve tek atımlık gibi: 30 Ekim 2026'da açıldı, son commit 12 Kasım 2026; API 0.x, breaking değişim riski yüksek
 - npm registry'de yok; `npm i github:patch-gg/pixelfx` ile kuruluyor, sürüm sabitleme/güncelleme akışı ham; resmi tag/release yok (package.json 0.3.1)
 - Bilinen export hatası: sprite sheet'e yarı saydam pikseller ön-çarpılmış (premultiplied) RGB yazıyor, Aseprite/Godot/Unity/Phaser'da parlaklıklar koyu çıkıyor (issue #4; düzeltme PR #17 var, birleştirilmemiş)
 - Karakter üstüne çizilen efektler 24×38 sabit kukla için yazılmış; kendi karakterinle kullanmak için yeniden üretmek gerekir
@@ -31,8 +31,8 @@ pixelfx, oyunlarda kullanılan ateş, patlama, kılıç darbesi, buz, yıldırı
 - Stok efektlerin süresi/ölçeği oyunun tempo ve kamerasına uymayabilir; hızlı dövüşte kırpmak neredeyse zorunlu (bağımsız inceleme)
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **13.627** · Fork: **1.693** · Açık issue/PR: **26** · Son commit: **2026-11-12** · Son sürüm: **yok** · Son push: 2026-11-13 · Arşiv: hayır
-- Değerlendirme: **bakımda** — son commit 40 gün, son push 39 gün önce (2026-11-12/13) ve yayınlanmış GitHub release yok; 13.6K yıldıza rağmen geliştirme 6 haftadır durmuş görünüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **13.627** · Fork: **1.693** · Açık issue/PR: **26** · Son commit: **2026-11-12** · Son sürüm: **yok** · Son push: 2026-11-13 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **bakımda** — son commit 2026-11-12, son push 2026-11-13 ve yayınlanmış GitHub release yok; 13.6K yıldıza rağmen geliştirme 6 haftadır durmuş görünüyor.
 
 ## Best practices
 - **Tarayıcı oyununa hızlı VFX:** `npm i github:patch-gg/pixelfx` → `createFrame`/`ImageData` kur → `createFx(effect, {x, y, palette, flip})` ile `fx.update(dt)` + `fx.draw(frame, "back"|"front")` + `composite(...)` döngüsü; karakterli vuruşlarda `createAct` kullanıp `act.shake` değerini kameraya uygula.

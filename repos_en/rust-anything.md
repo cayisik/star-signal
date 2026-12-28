@@ -31,8 +31,8 @@
 - High stars ≠ widespread usage: community comments note stars mostly reflect "the right idea," while real-world adoption is still limited early on
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **17,933** · Forks: **1,511** · Open issues/PRs: **22** · Last commit: **2026-12-21** · Latest release: **v6.3.0** (2026-12-18) · Last push: 2026-12-21 · Archived: no
-- Assessment: **active** — Last commit 2026-12-21, latest release v6.3.0 (2026-12-18), last push 2026-12-21; opened on 16 November 2026, the project reached 17,933 stars and open issues/PRs dropped from 63 to 22.
+- **Data as of 2026-12-22:** Stars: **17,933** · Forks: **1,511** · Open issues/PRs: **22** · Last commit: **2026-12-21** · Latest release: **v6.3.0** (2026-12-18) · Last push: 2026-12-21 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit 2026-12-21, latest release v6.3.0 (2026-12-18), last push 2026-12-21; opened on 16 November 2026, the project reached 17,933 stars and open issues/PRs dropped from 63 to 22.
 
 ## Best practices
 - **Scenario:** Safely porting a single slow function → first measure the ceiling with `worth-it . -- <command>`, pick candidates with `analyze`, include samples captured from real callers with `record --inputs` (synthetic JSON inputs alone fall short), then run `diff`/`gate`.

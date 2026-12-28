@@ -32,8 +32,8 @@ Bridges DeepSeek Harness with OpenPencil (an open-source, Rust-written AI-native
 - While the local daemon, loopback proxy, and signed capability flow are well thought out for security, they widen the attack surface; debugging is harder than for an ordinary plugin
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **274** · Forks: **18** · Open issues/PRs: **2** · Last commit: **2026-12-18** · Latest release: **none** · Last push: 2026-12-18 · Archived: no
-- Assessment: **active** — Last commit 2026-12-18 (4 days ago), last push the same day; stars rose from 271 to 274, 2 open issues/PRs and no GitHub release published.
+- **Data as of 2026-12-22:** Stars: **274** · Forks: **18** · Open issues/PRs: **2** · Last commit: **2026-12-18** · Latest release: **none** · Last push: 2026-12-18 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit 2026-12-18, last push the same day; stars rose from 271 to 274, 2 open issues/PRs and no GitHub release published.
 
 ## Best practices
 - **Simple work:** Use the `openpencil_new` path for one-line requests like "design a landing page"; switch to the two-batch `pipeline_begin → batch → finish` flow for production-quality work.

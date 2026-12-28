@@ -32,8 +32,9 @@ DSH web arayüzünde giriş kutusunun yanına bir "optimize" düğmesi ekliyor. 
 - **Doğrulama sınırı:** Başarılı çıktı testleri Windows + gerçek 0.2.2-rc.3 üzerinde, ama geri kalan her şey yazarın kendi testleri.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **42** · Fork: **3** · Açık issue/PR: **1** · Son commit: **2026-12-19** · Son sürüm: **v0.7.2** (2026-12-19) · Son push: 2026-12-19 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit ve v0.7.2 sürümü 2026-12-19'da (3 gün önce); yıldız 35'ten 42'ye çıktı, tek açık issue/PR ile küçük ölçekli bakım sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **42** · Fork: **3** · Açık issue/PR: **1** · Son commit: **2026-12-19** · Son sürüm: **v0.7.2** (2026-12-19) · Son push: 2026-12-19 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit ve v0.7.2 sürümü 2026-12-19'da (2026-12-19); yıldız 35'ten 42'ye çıktı, tek açık issue/PR ile küçük ölçekli bakım sürüyor.
+
 ## Best practices
 - **Senaryo:** İlk kurulum → **Nasıl kullanılır:** `dsh plugin --profile web add @y1x1n/dsh-prompt-optimizer`, sonra `dsh web`'i yeniden başlat. Açılmazsa `dsh plugin --profile web list` ile sürümü doğrula; ayarlar → eklentiler → "提示词优化" sekmesinden önce "test bağlantı"ya bas.
 - **Senaryo:** Kalite → **Nasıl kullanılır:** "Oturumu izle" yerine güçlü modeli sabitle, modu "hızlı" bırak; sadece teşhis raporu gerektiğinde "tam" moda geç. Uzun taslakta çıktı sınırını artır, yoksa kırpılma uyarısı alırsın.

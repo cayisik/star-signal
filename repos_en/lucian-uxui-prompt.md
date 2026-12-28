@@ -28,8 +28,8 @@ Lucian UX/UI Prompt is an interactive gallery of 400 interface elements you can 
 - The repo is new with no published GitHub Releases; long-term maintenance history is short
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **580** · Forks: **67** · Open issues/PRs: **2** · Last commit: **2026-11-23** · Latest release: **none** · Last push: 2026-11-23 · Archived: no
-- Assessment: **active** — Last commit and last push 2026-11-23 (29 days ago), right on the edge of the 30-day window; no release ever published.
+- **Data as of 2026-12-22:** Stars: **580** · Forks: **67** · Open issues/PRs: **2** · Last commit: **2026-11-23** · Latest release: **none** · Last push: 2026-11-23 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and last push 2026-11-23, right on the edge of the 30-day window; no release ever published.
 
 ## Best practices
 - **Scenario:** Adding an element to a React/Next/Vue project → **How to use:** Test the gallery item first, copy only the code you need, and map it to your project's theme tokens; test event handling, narrow viewports, and keyboard navigation.

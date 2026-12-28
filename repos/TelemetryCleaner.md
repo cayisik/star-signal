@@ -28,8 +28,8 @@
 - Genç ve hızlı hareket eden proje: kırılgan arayüz/cihaz uyumluluğu, 5 haftada 10.9K yıldız büyük ölçüde haberlere/viral paylaşıma bağlı, olgunluk göstergesi değil
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **11.019** · Fork: **658** · Açık issue/PR: **12** · Son commit: **2026-12-16** · Son sürüm: **v1.7** (2026-12-16) · Son push: 2026-12-16 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit ve son sürüm v1.7 6 gün önce (2026-12-16) aynı gün çıkmış; 2026-11-11'deki açılışından 6 haftada 11.019 yıldız ve 658 fork toplamış.
+- **Veri tarihi 2026-12-22:** Yıldız: **11.019** · Fork: **658** · Açık issue/PR: **12** · Son commit: **2026-12-16** · Son sürüm: **v1.7** (2026-12-16) · Son push: 2026-12-16 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit ve son sürüm v1.7 2026-12-16 aynı gün çıkmış; 2026-11-11'deki açılışından 6 haftada 11.019 yıldız ve 658 fork toplamış.
 
 ## Best practices
 - **Senaryo:** Çin pazarı telefon, Root'suz temizlik → **Nasıl kullanılır:** Önce Shizuku'yu (v11+ kablosuz hata ayıklama ya da ADB) etkinleştirin, uygulamayı kurup tüm listeyi tarayın; önce yalnızca doğrulanmış paketleri (ör. `SystemHelper`) kaldırın, yeniden başlatıp arama/veri/VoLTE'yi kontrol edin.

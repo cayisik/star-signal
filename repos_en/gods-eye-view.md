@@ -17,7 +17,7 @@ It looks like a spy satellite simulator, but the data is real: on a Cesium/WebGL
 - Rich live layers: 125 procedural 3D models, cockpit view (third-person + cockpit), FLIR/NVG/CRT/Noir modes, detection boxes, military HUD, and keyless weather with GFS/ECMWF wind and cyclone cones
 - Local-first and extensible: code is MIT-licensed, each layer is a separate module; installation options include one-click via Pinokio (Windows/macOS/Linux), terminal (`npm run dev`, `http://localhost:4173`), or Docker Compose
 - Agent/MCP-friendly: natural-language voice queries point the globe; the MCP server lets agents query the same picture
-- Very active: launched in June 2026 and reached 69,875 stars in ~6 months, hit #1 on GitHub Trending; last commit yesterday, with CI and regular releases
+- Very active: launched in June 2026 and reached 69,875 stars in ~6 months, hit #1 on GitHub Trending; with CI and regular releases
 
 ## Cons
 - **Data is not always "observation":** Traffic is simulated on real roads; CCTV camera poses and rocket trajectories are rough estimates. The README warns: data may be delayed, incomplete, modeled, or inaccurate; do not use for flight/maritime navigation, emergency response, or safety-critical decisions—verify from authoritative sources
@@ -28,8 +28,8 @@ It looks like a spy satellite simulator, but the data is real: on a Cesium/WebGL
 - **Commercial key complexity and sharing risk:** Photorealistic 3D requires a Cesium ion token (personal/non-commercial) or a paid Google Maps key; if you expand sampling, Provider Settings also expose keys externally — read the README security notes and set `.env` manually
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **69,938** · Forks: **13,942** · Open issues/PRs: **420** · Last commit: **2026-12-22** · Latest release: **v0.4.0** (2026-12-04) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — Last commit and last push today (2026-12-22), latest release 18 days ago (v0.4.0, 2026-12-04); at ~6 months since launch, very high-paced activity continues with 69,938 stars.
+- **Data as of 2026-12-22:** Stars: **69,938** · Forks: **13,942** · Open issues/PRs: **420** · Last commit: **2026-12-22** · Latest release: **v0.4.0** (2026-12-04) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and last push 2026-12-22, latest release 2026-12-04 (v0.4.0, 2026-12-04); at ~6 months since launch, very high-paced activity continues with 69,938 stars.
 
 ## Best practices
 - **One-click setup:** Install via Pinokio 8.2+ → launch. If the globe stutters in the embedded window, copy the server URL and open it in a normal (GPU-accelerated) browser (the workaround in issue #365)

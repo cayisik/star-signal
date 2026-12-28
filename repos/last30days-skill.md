@@ -31,8 +31,8 @@ Bir AI agent'a (Claude Code, Codex, Cursor, Copilot, Gemini CLI, OpenClaw, Grok 
 - **Agent host zorunlu:** bağımsız çalışmaz; Windows desteği kısmi; sosyal medyada konuşulmayan niş konularda veri zayıf.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **86.576** · Fork: **7.705** · Açık issue/PR: **20** · Son commit: **2026-12-21** · Son sürüm: **v5.1.2** (2026-12-21) · Son push: 2026-12-21 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit 2026-12-21 ve son sürüm v5.1.2 (2026-12-21) ile günlük tempo sürüyor; 86,5 bin yıldız ve yalnız 20 açık issue/PR.
+- **Veri tarihi 2026-12-22:** Yıldız: **86.576** · Fork: **7.705** · Açık issue/PR: **20** · Son commit: **2026-12-21** · Son sürüm: **v5.1.2** (2026-12-21) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit 2026-12-21 ve son sürüm v5.1.2 (2026-12-21) ile günlük tempo sürüyor; 86,5 bin yıldız ve yalnız 20 açık issue/PR.
 
 ## Best practices
 - **Senaryo:** Satış/toplantı öncesi şirket araştırması → **Nasıl kullanılır:** `/last30days "<şirket>" --hiring-signals` ile işe alım sayfalarından odak kaymalarını çıkar; sonucu iddia değil "öncelikli ipucu" say.

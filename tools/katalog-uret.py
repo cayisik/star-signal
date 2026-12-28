@@ -133,7 +133,6 @@ SPECIAL = {
         "summary": "HTML'den video üreten iki agent iş akışının karşılaştırması: HyperFrames altyapı katmanı, "
                    "motionmaxxing zevk/denetim katmanı.",
         "use_cases": ["Render altyapısı mı yoksa motion kalite katmanı mı gerektiğine karar vermek"],
-        "health": "Canlı (2026-12-22): HyperFrames ★111.674 · 10.484 fork · v0.10.60 (2026-12-22) · son push 2026-12-22 — motionmaxxing ★2.350 · 249 fork · sürüm yok · son push 2026-10-06. Karşılaştırma 2026-10-15'te yazıldı; sayılar 2026-12-22 anlık.",
         "verdict_use": "İki yaklaşım arasında seçim yapacaksan.",
         "verdict_skip": "Tek bir reponun güncel durumunu arıyorsan.",
     }
@@ -177,6 +176,7 @@ def bullets(body, limit=None):
 
 
 def strip_md(value):
+    value = re.sub(r"\[([^]]+)\]\(https?://[^)]+\)", r"\1", value)
     value = re.sub(r"\*\*(.+?)\*\*", r"\1", value)
     value = re.sub(r"`(.+?)`", r"\1", value)
     return re.sub(r"\s+", " ", value).strip()
@@ -204,7 +204,7 @@ def parse_file(path):
             "license": special["license"],
             "summary": special["summary"],
             "use_cases": special["use_cases"],
-            "health": special["health"],
+            "health": " · ".join(strip_md(line) for line in bullets(sections(text)["Repo sağlığı"])),
             "verdict_use": special["verdict_use"],
             "verdict_skip": special["verdict_skip"],
             "theme": THEME_BY_SLUG.get(slug, "diger"),

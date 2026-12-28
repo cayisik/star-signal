@@ -29,8 +29,8 @@ OpenIDEA, IntelliJ IDEA kullanıcılarının alıştığı tuş haritasını, ar
 - Olgunlaşmamış ürün riski: günlük sürüm/gece derlemesi temposu kırıcı değişiklik ve regresyon ihtimalini artırıyor; isimlendirme ve arayüz benzerliği nedeniyle hukuki/etik tartışma da sürüyor
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **16.262** · Fork: **1.604** · Açık issue/PR: **554** · Son commit: **2026-12-22** · Son sürüm: **v0.1.62** (2026-12-21) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit ve son push 2026-12-22'de (bugün), son sürüm v0.1.62 2026-12-21'de yayınlandı; 21 Ekim 2026'da açılan repo 2 ayda 16.262 yıldıza ulaştı ve günlük sürüm temposu sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **16.262** · Fork: **1.604** · Açık issue/PR: **554** · Son commit: **2026-12-22** · Son sürüm: **v0.1.62** (2026-12-21) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit ve son push 2026-12-22'de (2026-12-22), son sürüm v0.1.62 2026-12-21'de yayınlandı; 21 Ekim 2026'da açılan repo 2 ayda 16.262 yıldıza ulaştı ve günlük sürüm temposu sürüyor.
 
 ## Best practices
 - **Senaryo:** IntelliJ'den sıkıldın ama geçiş maliyeti istemiyorsun → **Nasıl kullanılır:** Önce güncel ana sürümü (v0.1.62) kur, bir hafta boyunca asıl projenle değil, küçük bir yardımcı repoda dene; tuş haritası ve Git/terminal akışını kendi iş akışınla karşılaştır.

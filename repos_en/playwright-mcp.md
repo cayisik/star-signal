@@ -29,8 +29,8 @@ Playwright MCP provides browser control tools to an MCP client. The agent can op
 - **Known open issue:** It has been reported that the MCP server can exit with code 1 when a page event listener throws an error
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **41,325** · Forks: **3,653** · Open issues/PRs: **0** · Last commit: **2026-12-21** · Latest release: **v0.0.88** (2026-12-17) · Last push: 2026-12-21 · Archived: no
-- Assessment: **active** — last commit yesterday (2026-12-21), latest release 5 days ago (v0.0.88, 2026-12-17) and 0 open issues/PRs; Microsoft maintenance continues regularly.
+- **Data as of 2026-12-22:** Stars: **41,325** · Forks: **3,653** · Open issues/PRs: **0** · Last commit: **2026-12-21** · Latest release: **v0.0.88** (2026-12-17) · Last push: 2026-12-21 · Archived: no
+- Assessment (2026-12-22): **active** — last commit 2026-12-21, latest release 2026-12-17 (v0.0.88, 2026-12-17) and 0 open issues/PRs; Microsoft maintenance continues regularly.
 
 ## Best practices
 - **Quick QA with a coding agent:** Enable only the MCP tools you need; narrow snapshot scope or use `--snapshot-mode none` on responses where it is unnecessary.

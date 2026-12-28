@@ -28,8 +28,8 @@ Lucian UX/UI Prompt, tarayıcıda denenebilen 400 arayüz öğesinden oluşan et
 - Repo yeni ve yayımlanmış GitHub Release yok; uzun dönem bakım geçmişi kısa
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **580** · Fork: **67** · Açık issue/PR: **2** · Son commit: **2026-11-23** · Son sürüm: **yok** · Son push: 2026-11-23 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit ve son push 2026-11-23 (29 gün önce) ile 30 günlük pencerenin sınırında; hiç sürüm yayınlanmamış.
+- **Veri tarihi 2026-12-22:** Yıldız: **580** · Fork: **67** · Açık issue/PR: **2** · Son commit: **2026-11-23** · Son sürüm: **yok** · Son push: 2026-11-23 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit ve son push 2026-11-23 ile 30 günlük pencerenin sınırında; hiç sürüm yayınlanmamış.
 
 ## Best practices
 - **Senaryo:** React/Next/Vue projesine öğe ekleme → **Nasıl kullanılır:** Önce galeri öğesini dene, sadece gereken kodu al ve proje tema token’larına eşle; olay yönetimi, dar ekran ve klavye kullanımını test et.

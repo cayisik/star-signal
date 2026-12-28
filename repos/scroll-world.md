@@ -28,8 +28,9 @@ Claude Code, Codex ve `SKILL.md` uyumlu ajanlar için hazırlanmış bir "beceri
 - Her siteye uymaz: gerçek zamanlı etkileşim, veri, form veya sık değişen içerik gereken SaaS/kurumsal siteler için pahalı bir gösteriş; en az 5–7 güçlü fiziki sahne hikâyesi gerekir
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **11.966** · Fork: **1.262** · Açık issue/PR: **11** · Son commit: **2026-07-29** · Son sürüm: **yok** · Son push: 2026-07-29 · Arşiv: hayır
-- Değerlendirme: **durgun** — Son commit ve push 2026-07-29 (146 gün önce); 11.966 yıldız ve 1.262 forka rağmen ~5 aydır hiçbir geliştirme ve sürüm yok, 11 açık issue/PR yanıtsız.
+- **Veri tarihi 2026-12-22:** Yıldız: **11.966** · Fork: **1.262** · Açık issue/PR: **11** · Son commit: **2026-07-29** · Son sürüm: **yok** · Son push: 2026-07-29 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **durgun** — Son commit ve push 2026-07-29; 11.966 yıldız ve 1.262 forka rağmen ~5 aydır hiçbir geliştirme ve sürüm yok, 11 açık issue/PR yanıtsız.
+
 ## Best practices
 - **İlk denemeyi küçük tut:** 3 sahne + yalnız masaüstü ile başla; maliyet tahmini onay ekranını gör, akışı (uçuş, metin, CTA) doğrulamadan mobil 9:16 zinciri açma.
 - **Sanat yönetimini sabitle:** Onaylamadan önce tüm sahne duraklarını üret ve tutarlılığı (stil öneki, ışık, palet) denetle; beğenmediklerini video üretimine geçmeden yeniden dene.

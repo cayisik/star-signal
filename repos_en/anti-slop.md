@@ -31,8 +31,8 @@ anti-slop is not a style guide, it's a filter: as an AI agent builds or edits UI
 - Name confusion: the `antislop` package on npm is not this project—use `antislop-ai`; the README includes a separate warning about unrelated crypto/token scams
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **11,735** · Forks: **778** · Open issues/PRs: **2** · Last commit: **2026-12-21** · Latest release: **v4.1.4** (2026-12-21) · Last push: 2026-12-21 · Archived: no
-- Assessment: **active** — last commit 21 December 2026 (1 day ago) and v4.1.4 released the same day keep daily maintenance going, only 2 open issues/PRs.
+- **Data as of 2026-12-22:** Stars: **11,735** · Forks: **778** · Open issues/PRs: **2** · Last commit: **2026-12-21** · Latest release: **v4.1.4** (2026-12-21) · Last push: 2026-12-21 · Archived: no
+- Assessment (2026-12-22): **active** — last commit 21 December 2026 (2026-12-21) and v4.1.4 released the same day keep daily maintenance going, only 2 open issues/PRs.
 
 ## Best practices
 - **Pilot install (a small landing page):** Clone the repo or run `npx antislop-ai` → select the project folder scope → install only core + `antislop-ui` first, inspect the marked block appended to `CLAUDE.md`/`AGENTS.md` → wait for the agent to ask "during" or "after" on your first UI task.

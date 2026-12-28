@@ -31,8 +31,8 @@ Claude Code, Codex, Cursor gibi ajanlara pazarlama işini yaptıran bir beceri (
 - **"Geniş paket mi, dar beceri mi" tartışması açık:** Topluluk incelemesi (r/skillfully) kapsamı övüyor, eval'ların bağımsız koşulmadığını ve paketin tek işe odaklanmış becerilere göre daha "her şeyi yapan ama ortalama" olma riskini eleştiriyor.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **67.672** · Fork: **10.152** · Açık issue/PR: **67** · Son commit: **2026-12-22** · Son sürüm: **v2.14.65** (2026-12-22) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit ve son sürüm v2.14.65 aynı gün (2026-12-22); 67,7 bin yıldız ve 10,2 bin fork ile günlük sürüm temposu sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **67.672** · Fork: **10.152** · Açık issue/PR: **67** · Son commit: **2026-12-22** · Son sürüm: **v2.14.65** (2026-12-22) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit ve son sürüm v2.14.65 aynı gün (2026-12-22); 67,7 bin yıldız ve 10,2 bin fork ile günlük sürüm temposu sürüyor.
 
 ## Best practices
 - **Senaryo:** Bu makinede DSH ile kullanmak → **Nasıl kullanılır:** Hepsini kurma. `npx skills add coreyhaines31/marketingskills --skill cro copywriting seo-audit ai-seo` ile seç, ya da repodan ilgili `skills/<ad>/` klasörünü `~/.agents/skills/` altına kopyala. Mevcut 24 becerinin üstüne 53 tanesi eklenirse beceri listesi kesilir ve tetikleme düşer.

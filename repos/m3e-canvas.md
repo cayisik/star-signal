@@ -29,8 +29,8 @@ m3e-canvas, gerçek Material 3 Expressive bileşenleriyle (buton, FAB, kart, alt
 - Yalnızca Material 3 Expressive evrenine bağlı: iOS/özel tasarım sistemi hedefleyen projelerde parça kütüphanesi işine yaramaz
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **11.252** · Fork: **1.262** · Açık issue/PR: **9** · Son commit: **2026-11-25** · Son sürüm: **v1.0.0** (2026-11-23) · Son push: 2026-12-01 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit 2026-11-25 (27 gün önce), son push 2026-12-01 ve son sürüm v1.0.0 (2026-11-23); 11,3 bin yıldız ve 9 açık issue/PR ile düşük bakım yükü.
+- **Veri tarihi 2026-12-22:** Yıldız: **11.252** · Fork: **1.262** · Açık issue/PR: **9** · Son commit: **2026-11-25** · Son sürüm: **v1.0.0** (2026-11-23) · Son push: 2026-12-01 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit 2026-11-25, son push 2026-12-01 ve son sürüm v1.0.0 (2026-11-23); 11,3 bin yıldız ve 9 açık issue/PR ile düşük bakım yükü.
 
 ## Best practices
 - **Sıfırdan MVP planı:** `lnkiai.github.io/m3e-canvas`'ı aç → 3-5 ekranı parçalarla çiz → tıklama hedeflerini bağla → Preview ile akışı dene → Prompt'u kopyala, hedefi Android/web seç → Claude Code/Codex'e yapıştır. Ajan çıktısını aynı ekranlarla karşılaştır.

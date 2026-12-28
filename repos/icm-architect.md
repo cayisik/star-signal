@@ -30,8 +30,8 @@ ICM (Interpretable Context Methodology) yaklaşımını uygulayan bir Agent Skil
 - **Yalnızca dosya tabanlı işler:** API çağrısı, gerçek zamanlı veri veya insan onaylı uzun süreçler için doğrudan çalıştırılabilir çözüm değil, şablon.
 
 ## Repo sağlığı
-- **Canlı (2026-12-23):** Yıldız: **14.788** · Fork: **1.231** · Açık issue/PR: **43** (13 issue + 30 PR) · Son commit: **2026-10-24** · Son sürüm: **yok** (release/tag yok) · Son push: 2026-10-24 · Arşiv: hayır
-- Değerlendirme: **durgun** — 14,8 bin yıldıza ve Aralık 2026'da hâlâ gelen issue/PR'lere rağmen 24 Ekim 2026'dan beri commit yok, 30 PR yanıtsız bekliyor; tek bakımcı yükü sürdüremiyor.
+- **Veri tarihi 2026-12-23:** Yıldız: **14.788** · Fork: **1.231** · Açık issue/PR: **43** (13 issue + 30 PR) · Son commit: **2026-10-24** · Son sürüm: **yok** (release/tag yok) · Son push: 2026-10-24 · Arşiv: hayır
+- Değerlendirme (2026-12-23): **durgun** — 14,8 bin yıldıza ve Aralık 2026'da hâlâ gelen issue/PR'lere rağmen 24 Ekim 2026'dan beri commit yok, 30 PR yanıtsız bekliyor; tek bakımcı yükü sürdüremiyor.
 
 ## Best practices
 - **Senaryo:** Tekrarlayan içerik üretimi (haftalık bülten, video senaryosu, ders notu) → **Nasıl kullanılır:** Beceriyi `~/.agents/skills/icm-architect/` altına kopyalayın (klasör adı `icm-architect` kalmalı), ajana "ICM this: haftalık bültenim şöyle işliyor…" diye anlatın; Build modu Pipeline formunu seçsin; değişmez kural 5 gereği ses/şablon gibi sabitleri `factory/`, her koşuda yeni çıkanları `product/` altında ayrı tutun.

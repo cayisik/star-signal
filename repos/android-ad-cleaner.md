@@ -30,8 +30,8 @@ Xiaomi (HyperOS), OPPO/OnePlus/realme (ColorOS), vivo/iQOO (OriginOS), Honor (Ma
 - Yükseltme/dağıtım sürtünmesi: Windows'ta SmartScreen uyarısı, Gitee'den indirilen portable sürümün eski sürümü değiştirmemesi gibi ek adımlar; her markada USB hata ayıklama / kablosuz hata ayıklama kurulumu gerekiyor
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **9.905** · Fork: **824** · Açık issue/PR: **273** · Son commit: **2026-11-24** · Son sürüm: **v0.4.5** (2026-11-18) · Son push: 2026-12-12 · Arşiv: hayır
-- Değerlendirme: **aktif** — son push 12 Aralık 2026 (10 gün önce), son commit 24 Kasım 2026 (28 gün önce) ile 30 gün eşiğinin içinde; son sürüm 18 Kasım 2026'da v0.4.5 olarak kalmış ve 273 açık issue/PR bakım yükünü gösteriyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **9.905** · Fork: **824** · Açık issue/PR: **273** · Son commit: **2026-11-24** · Son sürüm: **v0.4.5** (2026-11-18) · Son push: 2026-12-12 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — son push 12 Aralık 2026 (2026-12-12), son commit 24 Kasım 2026 (2026-11-24) ile 30 gün eşiğinin içinde; son sürüm 18 Kasım 2026'da v0.4.5 olarak kalmış ve 273 açık issue/PR bakım yükünü gösteriyor.
 
 ## Best practices
 - **Önce yedek, sonra değişiklik:** `backup` adımını atlamadan çalıştır; sorun çıkarsa `docs/05-还原.md`'deki geri alma komutlarını ve ayar listelerini kullan. Değişiklik öncesi/sonrası hotspot ve temel uygulama bildirimlerini kontrol et.

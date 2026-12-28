@@ -29,8 +29,8 @@ AWS Emulator, 200'den fazla AWS servisinin API'sine yerel olarak cevap veren bir
 - Telemetri varsayılan olarak açık (`--telemetry off` veya `EMULATOR_TELEMETRY=off` ile kapatılmalı), özellikle CI'da unutulmamalı
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **11.100** · Fork: **629** · Açık issue/PR: **601** · Son commit: **2026-12-22** · Son sürüm: **v1.0.1355** (2026-12-22) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — son commit, son push ve son sürüm v1.0.1355 bugün (2026-12-22) yayınlandı; günde birden çok sürüm akışı sürüyor, 601 açık issue/PR izlenmeli.
+- **Veri tarihi 2026-12-22:** Yıldız: **11.100** · Fork: **629** · Açık issue/PR: **601** · Son commit: **2026-12-22** · Son sürüm: **v1.0.1355** (2026-12-22) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — son commit, son push ve son sürüm v1.0.1355 2026-12-22 yayınlandı; günde birden çok sürüm akışı sürüyor, 601 açık issue/PR izlenmeli.
 
 ## Best practices
 - **Pilot: kullandığın servislerin skoruna bak:** Release sayfasındaki servis başına "k/n" skorlarını ve `issues/things-that-do-not-work/` klasörünü kontrol et; sadece yüksek skorlu servisleri emülatöre taşı, gerisini gerçek AWS sandbox'ta tut.

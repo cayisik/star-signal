@@ -32,8 +32,8 @@ Claude Code, Cursor, Codex, Windsurf gibi ajanların çıktısı olan web sayfal
 - Kural içi çatışma: B7 "sadece transform/opacity" ile B11'in renk geçişi arasındaki çelişki #5 no.lu issue'da hâlâ açık; skills.sh 3 skill listelerken main ağacında yalnız 2 skill var (`design-to-motion` yok)
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **17.860** · Fork: **1.473** · Açık issue/PR: **16** · Son commit: **2026-11-01** · Son sürüm: **yok** · Son push: 2026-11-01 · Arşiv: hayır
-- Değerlendirme: **bakımda** — son commit 2026-11-01'den (51 gün önce) beri yeni commit yok, 16 açık issue/PR birikmiş ve release yayımlanmıyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **17.860** · Fork: **1.473** · Açık issue/PR: **16** · Son commit: **2026-11-01** · Son sürüm: **yok** · Son push: 2026-11-01 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **bakımda** — son commit 2026-11-01'den (2026-11-01) beri yeni commit yok, 16 açık issue/PR birikmiş ve release yayımlanmıyor.
 
 ## Best practices
 - **Kurulum:** Önce `npx skills add elayadesign/ai-design-skills --list` ile hangi skill'lerin geldiğini gör, sonra yalnız ihtiyacın olanı kur (`--skill landing-page-design`); kullanılmayan `figma-designer`'ı projeye bulaştırma.

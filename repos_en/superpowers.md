@@ -34,8 +34,8 @@ Superpowers is a set of composable skills and bootstrap instructions that push a
 
 ## Repo health
 
-- **Live (2026-12-23):** Stars: **342,512** · Forks: **30,341** · Open issues/PRs: **244** (174 issues + 70 PRs) · Last commit: **2026-12-12** · Latest release: **v7.1.0** (2026-12-12) · Last push: 2026-12-18 · Archived: no
-- Assessment: **active** — latest release 11 days ago, last push 5 days ago, last commit December 2026; a fast, regular release cadence has held since October 2025.
+- **Data as of 2026-12-23:** Stars: **342,512** · Forks: **30,341** · Open issues/PRs: **244** (174 issues + 70 PRs) · Last commit: **2026-12-12** · Latest release: **v7.1.0** (2026-12-12) · Last push: 2026-12-18 · Archived: no
+- Assessment (2026-12-23): **active** — latest release 2026-12-12, last push 2026-12-18, last commit December 2026; a fast, regular release cadence has held since October 2025.
 
 ## Best practices
 

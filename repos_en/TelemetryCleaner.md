@@ -28,8 +28,8 @@ Detects data-collection components pre-installed by carriers/OEMs—such as `Sys
 - Young, fast-moving project: fragile UI/device compatibility; 10.9K stars in 5 weeks owes largely to news/viral sharing rather than proven maturity
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **11,019** · Forks: **658** · Open issues/PRs: **12** · Last commit: **2026-12-16** · Latest release: **v1.7** (2026-12-16) · Last push: 2026-12-16 · Archived: no
-- Assessment: **active** — Last commit and latest release v1.7 came out the same day 6 days ago (2026-12-16); since its opening on 2026-11-11 it has gathered 11,019 stars and 658 forks in 6 weeks.
+- **Data as of 2026-12-22:** Stars: **11,019** · Forks: **658** · Open issues/PRs: **12** · Last commit: **2026-12-16** · Latest release: **v1.7** (2026-12-16) · Last push: 2026-12-16 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and latest release v1.7 came out the same day 2026-12-16; since its opening on 2026-11-11 it has gathered 11,019 stars and 658 forks in 6 weeks.
 
 ## Best practices
 - **Scenario:** Chinese-market phone, Root-free cleanup → **How to use:** Activate Shizuku first (v11+ wireless debugging or ADB), install the app, and scan the full list; uninstall only verified packages first (e.g., `SystemHelper`), reboot, and verify calls/data/VoLTE.

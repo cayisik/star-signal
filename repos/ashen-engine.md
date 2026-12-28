@@ -31,8 +31,8 @@ Ashen Engine, adım adım kod yazmadan "izleyici ne görsün?" sorusuyla 3D film
 - **Sessiz film ve sınırlı çıktı:** filmlere ses parçası dahil değil; ses, müzik ve dış görselleri kullanıcı kendisi ekleyip haklarını temizlemek zorunda
 
 ## Repo sağlığı
-- **Canlı (2026-12-23):** Yıldız: **99** · Fork: **28** · Açık issue/PR: **1** (yeni) · Son commit: **2026-12-22** · Son sürüm: **v0.1.0rc6** (2026-12-21, prerelease) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — iki günlük repo, dün son commit'i aldı ve tek yazarlı ilerliyor; "aktif" yalnızca taze hareketi gösterir, olgunluk veya sürdürülebilirlik kanıtı değil.
+- **Veri tarihi 2026-12-23:** Yıldız: **99** · Fork: **28** · Açık issue/PR: **1** (yeni) · Son commit: **2026-12-22** · Son sürüm: **v0.1.0rc6** (2026-12-21, prerelease) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-23): **aktif** — iki günlük repo, 2026-12-22 son commit'i aldı ve tek yazarlı ilerliyor; "aktif" yalnızca taze hareketi gösterir, olgunluk veya sürdürülebilirlik kanıtı değil.
 
 ## Best practices
 - **Senaryo:** İlk kurulum → **Nasıl kullanılır:** Repoyu kaynak arşivi olarak indirmeden, sürümdeki `Ashen-Core-0.1.0rc6.zip` (2,68 MB) dosyasını kullan; SHA-256'yı ashenengine.com'daki sahibin bağımsız parmak iziyle ve boyutla karşılaştır; boş bir klasöre aç; `TESTING.md` adımlarını sırayla PowerShell'de bir komut bir komut yürüt.

@@ -31,8 +31,8 @@ Glint, Mac ekranının üst ortasındaki çentiğe (notch, kameranın olduğu si
 - **İsim çakışması:** GitHub'da aynı adlı başka "Glint" repoları var (Mac hafıza uygulaması, Dynamic Island, menü çubuğu AI asistanı); arama sonucu karışıyor.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **4** · Fork: **1** · Açık issue/PR: **0** · Son commit: **2026-12-19** · Son sürüm: **v0.2.2** (2026-12-18) · Son push: 2026-12-19 · Arşiv: hayır
-- Değerlendirme: **aktif** — 2026-12-15'te açılan repo 4 günde v0.2.2'ye (2026-12-18) ulaştı ve son commit 3 gün önce (2026-12-19); genç ve tek geliştirici projesi, olgunluk düşük.
+- **Veri tarihi 2026-12-22:** Yıldız: **4** · Fork: **1** · Açık issue/PR: **0** · Son commit: **2026-12-19** · Son sürüm: **v0.2.2** (2026-12-18) · Son push: 2026-12-19 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — 2026-12-15'te açılan repo 4 günde v0.2.2'ye (2026-12-18) ulaştı ve son commit 2026-12-19; genç ve tek geliştirici projesi, olgunluk düşük.
 
 ## Best practices
 - **Senaryo:** Claude + Codex kotalarını tek bakışta görmek → **Nasıl kullanılır:** Çentiğe sağ tıklayıp "Glint Ayarları" → "Servisler"de istediğiniz sağlayıcıları ayrı ayrı etkinleştirin, her birinin izin adımını gözden geçirin; sağlayıcı uygulamasını sonradan kurduysanız "Yeniden tara"ya basın. Kompakt görünüm en düşük kalan yüzdeyi gösterir; iki pencereyi görmek için çentiğe tıklayın, kapatmak için Esc.

@@ -28,8 +28,8 @@ MemT-1.0 is a model architecture and inference implementation aimed at maintaini
 - The repo is very new with no GitHub Release; maintenance and field usage history are limited
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **677** · Forks: **53** · Open issues/PRs: **4** · Last commit: **2026-12-21** · Latest release: **none** · Last push: 2026-12-21 · Archived: no
-- Assessment: **active** — Last commit and last push 2026-12-21 (1 day ago) keep it live, but there are no GitHub releases at all.
+- **Data as of 2026-12-22:** Stars: **677** · Forks: **53** · Open issues/PRs: **4** · Last commit: **2026-12-21** · Latest release: **none** · Last push: 2026-12-21 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and last push 2026-12-21 keep it live, but there are no GitHub releases at all.
 
 ## Best practices
 - **Scenario:** Long-conversation agent prototype → **How to use:** Write recall and misremembering tests for your own tasks first; measure loss of critical details alongside speed and storage.

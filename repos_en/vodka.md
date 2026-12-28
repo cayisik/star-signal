@@ -14,7 +14,7 @@ VODKA is a standalone Windows x64 compatibility layer forked from `larp` (LarpCi
 - Serving as an open-source reference for compatibility-layer developers on HLSL shader translation, D3D12 descriptor/VRAM management, and PSO compilation techniques
 
 ## Pros
-- Very active development: 515 commits and 47 releases in 15 days; 2 days ago, v0.8.0 brought a PS5 Pro profile, RDNA 4 crash fixes, VRAM estimation, a 120 FPS cap, and 13 languages
+- Very active development: 515 commits and 47 releases in 15 days; v0.8.0 brought a PS5 Pro profile, RDNA 4 crash fixes, VRAM estimation, a 120 FPS cap, and 13 languages
 - Feature-rich launcher: automatic runtime setup (D3D12 Agility SDK, DLSS, FSR, Streamline, SDL3), system health recommendations, version rollback, save backup/transfer, and an in-game settings menu
 - Performance claims come with measurable reporting: in the developer's RTX 3070 benchmark, +19.7% in the city and -38% CPU frame prep compared to LarpCity; frame time/VRAM metrics are published transparently
 - Clean GPL-3.0 licensing and upstream attribution (LarpCity, VIctory, VI-Ultrawide, MFG-Unlocker, etc.); source build and test scripts (`check.ps1`, `build-release.ps1`) are included
@@ -29,8 +29,8 @@ VODKA is a standalone Windows x64 compatibility layer forked from `larp` (LarpCi
 - Downloads closed-source runtimes and loads `.dll` mods; mods access files and execute code, and "PC recommendations" require admin privileges and a reboot—creating a broad security surface
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **17,421** · Forks: **2,052** · Open issues/PRs: **3,541** · Last commit: **2026-12-19** · Latest release: **v0.8.1** (2026-12-19) · Last push: 2026-12-21 · Archived: no
-- Assessment: **active** — Last commit 2026-12-19 (3 days ago), last push 2026-12-21, latest release v0.8.1 (2026-12-19); stars 16,583 → 17,421 and open issues/PRs rose from 2,086 to 3,541 (API total).
+- **Data as of 2026-12-22:** Stars: **17,421** · Forks: **2,052** · Open issues/PRs: **3,541** · Last commit: **2026-12-19** · Latest release: **v0.8.1** (2026-12-19) · Last push: 2026-12-21 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit 2026-12-19, last push 2026-12-21, latest release v0.8.1 (2026-12-19); stars 16,583 → 17,421 and open issues/PRs rose from 2,086 to 3,541 (API total).
 
 ## Best practices
 - **Verify first, install second:** Use only official GitHub Releases (or the `git.gtahub.st/skuza/vodka` mirror); verify the SHA-256 of `vodka-win64.zip` or `VODKA-Setup.exe` against `SHA256SUMS.txt`. Extract outside the game folder and configure settings/save/cache paths via **Settings → Launcher → Folders**.

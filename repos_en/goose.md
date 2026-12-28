@@ -30,8 +30,8 @@ goose is an open-source AI agent that goes beyond code suggestions: it builds an
 - **`oi-kit` is still alpha:** If you want to embed your own agent from Rust, watch version matching and maturity; the Python/Kotlin bindings cover only core pieces.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **58,019** · Forks: **6,827** · Open issues/PRs: **660** · Last commit: **2026-12-18** · Latest release: **v1.64.0** (2026-12-17) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — last push today (2026-12-22), latest release 5 days ago (v1.64.0, 2026-12-17); weekly release cadence continues.
+- **Data as of 2026-12-22:** Stars: **58,019** · Forks: **6,827** · Open issues/PRs: **660** · Last commit: **2026-12-18** · Latest release: **v1.64.0** (2026-12-17) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-22): **active** — last push 2026-12-22, latest release 2026-12-17 (v1.64.0, 2026-12-17); weekly release cadence continues.
 
 ## Best practices
 - **Scenario:** Daily coding, free model choice → **How to use:** Install the desktop app, pick a provider (e.g., Anthropic/OpenRouter or a local model), write project rules in `.goosehints`/`AGENTS.md`; turn on approval mode for critical commands. Carry the same setup to CI with `goose run` in the CLI.

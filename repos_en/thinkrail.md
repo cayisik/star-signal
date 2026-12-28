@@ -31,8 +31,8 @@ An agent-first IDE released by JetBrains as an incubator project. At its core is
 - **Tech preview:** suitable for experimentation/research, not for production teams.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **8,634** · Forks: **568** · Open issues/PRs: **239** · Last commit: **2026-12-21** · Latest release: **v0.5.0** (2026-11-27) · Last push: 2026-12-21 · Archived: no
-- Assessment: **active** — Last commit 1 day ago (2026-12-21), latest release v0.5.0 25 days ago (2026-11-27); issue backlog is high with 239 open issues/PRs.
+- **Data as of 2026-12-22:** Stars: **8,634** · Forks: **568** · Open issues/PRs: **239** · Last commit: **2026-12-21** · Latest release: **v0.5.0** (2026-11-27) · Last push: 2026-12-21 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit 2026-12-21, latest release v0.5.0 2026-11-27; issue backlog is high with 239 open issues/PRs.
 
 ## Best practices
 - **Scenario:** First trial → **How to use:** Install alongside your current IDE without abandoning it; use on a single side project for 1–2 weeks and compare agent workflows.

@@ -30,8 +30,8 @@ VectorCraft is a vector graphics editor modeled on Adobe Illustrator's layout, t
 - **Platform rough edges:** Drag-and-drop, clipboard, and tablet stylus pressure issues persist on Linux Wayland (XWayland works around them); the project flags itself as "in active development," so production stability should not be expected
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **12,693** · Forks: **5,900** · Open issues/PRs: **1,417** · Last commit: **2026-12-22** · Latest release: **v0.27.0** (2026-12-21) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — Last commit and push today (2026-12-22), latest release v0.27.0 came out yesterday (2026-12-21); stars slowly rose from 12,672 → 12,693 in 5 days, open issues/PRs declined from 1,466 → 1,417.
+- **Data as of 2026-12-22:** Stars: **12,693** · Forks: **5,900** · Open issues/PRs: **1,417** · Last commit: **2026-12-22** · Latest release: **v0.27.0** (2026-12-21) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and push 2026-12-22, latest release v0.27.0 came out 2026-12-21; stars slowly rose from 12,672 → 12,693 in 5 days, open issues/PRs declined from 1,466 → 1,417.
 
 ## Best practices
 - **Testing an Illustrator migration:** Start on a new document first; import existing `.ai` projects and verify layers and effects are preserved **before saving**. Exchange files via SVG/PDF, and only try `.ai` when both sides are on the same version.

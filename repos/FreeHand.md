@@ -28,8 +28,8 @@ Freehand, kodlama ajanlarına (Codex, Claude Code, OpenCode vb.) alıştığım�
 - "Durmaya karar vermek" de modele kalıyor; bağımsız testte zayıf modeller bazen döngüde kaldı veya hata durumuyla bitti
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **14.102** · Fork: **1.185** · Açık issue/PR: **596** · Son commit: **2026-12-21** · Son sürüm: **yok** · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — son commit dün (2026-12-21), son push 2026-12-22; GitHub Release yayımlanmasa da neredeyse günlük commit akışı sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **14.102** · Fork: **1.185** · Açık issue/PR: **596** · Son commit: **2026-12-21** · Son sürüm: **yok** · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — son commit 2026-12-21, son push 2026-12-22; GitHub Release yayımlanmasa da neredeyse günlük commit akışı sürüyor.
 
 ## Best practices
 - **İlk deneme (güvenli ortam):** Projeyi container veya ayrı bir kullanıcı hesabında aç → `freehand login` (ChatGPT planı veya API key) → `freehand -p "testleri düzelt"` ile headless dene, çıktı ve maliyet metresini gör. Kendi makinenizde doğrudan çalıştırmayın.

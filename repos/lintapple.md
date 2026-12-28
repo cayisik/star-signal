@@ -30,8 +30,8 @@
 - Node 22+ ve JS ekosistemi şartı; framework'e özel değil, genel DOM odaklı
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **612** · Fork: **12** · Açık issue/PR: **19** · Son commit: **2026-12-22** · Son sürüm: **v0.1.23** (2026-10-16) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit ve son push 2026-12-22 (bugün) ile aktif geliştirme var, ancak son sürüm hâlâ v0.1.23 (2026-10-16).
+- **Veri tarihi 2026-12-22:** Yıldız: **612** · Fork: **12** · Açık issue/PR: **19** · Son commit: **2026-12-22** · Son sürüm: **v0.1.23** (2026-10-16) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit ve son push 2026-12-22 ile aktif geliştirme var, ancak son sürüm hâlâ v0.1.23 (2026-10-16).
 
 ## Best practices
 - **Senaryo:** Agent'lı frontend geliştirmede kalite kapısı → **Nasıl kullanılır:** `npm install -D lintapple && npx lintapple init`; policy'yi kendi design system'ine göre doldur (fontlar, boyutlar, viewport'lar); CI'ya `npm run lint:ui` ekle; agent'a "bulguları arayüzü düzelterek çöz, policy'yi değiştirme" kuralı ver

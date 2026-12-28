@@ -24,15 +24,15 @@ Fine-line isometric figures designed for use as hero visuals or documentation ac
 
 ## Cons
 - **Purely decorative:** Not data visualization, charts, tables, or functional diagrams; conveys no information.
-- **Maintenance pause:** 194 commits but **1 contributor**; last commit **October 14, 2026** (3 weeks ago), latest release v0.5.1 on the same day. 5 open PRs queued up.
+- **Maintenance pause:** 194 commits but **1 contributor**; last commit **October 14, 2026**, latest release v0.5.1 on the same day. 5 open PRs queued up.
 - **Fixed aspect ratio and DOM dependency:** Every figure is 5:4; the functions require a DOM, so SSR outputs only an empty box (no visual).
 - **Narrow catalog:** 33 figures; if you want something new, you rely on the skill or hand-drawing. Putting all figures on one page should be benchmarked for bundle/CPU impact.
 - **Aesthetic preference:** The fine-line/isometric style won't suit every brand; some may find it close to an "AI-generated visual" feel.
 - **Limited test/CI visibility:** The README has a CI badge, but with the release cadence stalled there is no guarantee of long-term compatibility.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **5,227** · Forks: **347** · Open issues/PRs: **8** · Last commit: **2026-11-13** · Latest release: **v0.5.1** (2026-10-14) · Last push: 2026-11-13 · Archived: no
-- Assessment: **maintained** — Last commit and last push 39 days ago (2026-11-13), latest release 69 days ago (v0.5.1, 2026-10-14); looks like light maintenance at irregular intervals.
+- **Data as of 2026-12-22:** Stars: **5,227** · Forks: **347** · Open issues/PRs: **8** · Last commit: **2026-11-13** · Latest release: **v0.5.1** (2026-10-14) · Last push: 2026-11-13 · Archived: no
+- Assessment (2026-12-22): **maintained** — Last commit and last push 2026-11-13, latest release 2026-10-14 (v0.5.1, 2026-10-14); looks like light maintenance at irregular intervals.
 
 ## Best practices
 - **Scenario:** Hero visual → **How to use:** Import a single figure (`Terrain`, `Riffle`...), place it in a 5:4 container; tune exaggeration with `intensity`; test text contrast behind the figure.

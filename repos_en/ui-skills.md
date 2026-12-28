@@ -29,8 +29,8 @@ ui-skills is a curated directory of "skill" (SKILL.md) files that teach coding a
 - Requires Node >= 22.19 and a modern toolchain; contributing has a learning curve around Astro/Cloudflare/D1
 
 ## Repo health
-- **Live (2026-12-23):** Stars: **12,604** · Forks: **602** · Open issues/PRs: **37** (search API: 7 issues + 30 PRs) · Last commit: **2026-12-22** · Latest release: **v0.2.3** (2026-06-22) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — created 2026-01, commits almost daily, 9 contributors and regular maintenance scripts; however the release tag is 6 months behind and the PR backlog (30) shows maintenance load
+- **Data as of 2026-12-23:** Stars: **12,604** · Forks: **602** · Open issues/PRs: **37** (search API: 7 issues + 30 PRs) · Last commit: **2026-12-22** · Latest release: **v0.2.3** (2026-06-22) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-23): **active** — created 2026-01, commits almost daily, 9 contributors and regular maintenance scripts; however the release tag is 6 months behind and the PR backlog (30) shows maintenance load
 
 ## Best practices
 - **Scenario:** Tidy up messy agent-generated UI in an existing React + Tailwind + shadcn/Base UI product → **How to use:** install `baseline-ui` first with `npx skills add ibelick/skills`; check the skill text's "unless explicitly requested" escapes if you are not on Tailwind, and treat the rules as reference rather than law on other stacks

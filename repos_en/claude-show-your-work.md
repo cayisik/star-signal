@@ -29,8 +29,8 @@ Displays images and screen recordings produced by Claude Code directly inside th
 - Claude Code only; does not work in Codex, Cursor, or other agents. Video requires `ffmpeg` and has a 5 min / 3,600 frame limit
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **354** · Forks: **31** · Open issues/PRs: **0** · Last commit: **2026-12-21** · Latest release: **show-your-work--v1.2.2** (2026-12-21) · Last push: 2026-12-21 · Archived: no
-- Assessment: **active** — last commit 2026-12-21, latest release show-your-work--v1.2.2 came out the same day; since its October opening it has 354 stars and regular releases.
+- **Data as of 2026-12-22:** Stars: **354** · Forks: **31** · Open issues/PRs: **0** · Last commit: **2026-12-21** · Latest release: **show-your-work--v1.2.2** (2026-12-21) · Last push: 2026-12-21 · Archived: no
+- Assessment (2026-12-22): **active** — last commit 2026-12-21, latest release show-your-work--v1.2.2 came out the same day; since its October opening it has 354 stars and regular releases.
 
 ## Best practices
 - **Scenario:** Frontend developer using Ghostty/Warp → after installing, ask Claude to "build the component, test with Playwright, and show the recording"; visually verify the change via before/after comparison

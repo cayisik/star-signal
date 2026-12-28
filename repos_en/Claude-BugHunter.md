@@ -30,8 +30,8 @@ A ready-made "agent skills" bundle for Claude Code (and OpenCode, Codex CLI, Her
 - Content quality and freshness depend heavily on the author's CVE refresh pace; there is no audit report from a formal, independent body (verification is lab and in-project eval)
 
 ## Repo health
-- **Live (2026-12-23):** Stars: **40,463** · Forks: **3,517** · Open issues/PRs: **26** (10 issues + 16 PRs; 88 issues and 367 PRs total) · Last commit: **2026-12-23** · Latest release: **v2.1.1** (2026-12-15) · Last push: 2026-12-23 · Archived: no
-- Assessment: **active** — last commit/push today; multiple meaningful changes per day (`hunt-crypto` on 20 Dec), fast release and GHSA response; open PR flow is lively. Still, it looks run by a small core team for 40k stars, and real bug reports are piling up in the issue queue.
+- **Data as of 2026-12-23:** Stars: **40,463** · Forks: **3,517** · Open issues/PRs: **26** (10 issues + 16 PRs; 88 issues and 367 PRs total) · Last commit: **2026-12-23** · Latest release: **v2.1.1** (2026-12-15) · Last push: 2026-12-23 · Archived: no
+- Assessment (2026-12-23): **active** — last commit/push 2026-12-23; multiple meaningful changes per day (`hunt-crypto` on 20 Dec), fast release and GHSA response; open PR flow is lively. Still, it looks run by a small core team for 40k stars, and real bug reports are piling up in the issue queue.
 
 ## Best practices
 - **Scenario:** A beginner bug-bounty hunter or someone who wants a repeatable workflow → **How to use:** Install as a plugin first (`/plugin marketplace add elementalsouls/Claude-BugHunter`), pull the target scope into `scope.md` with `cbh scope import`, then start `/hunt` by saying "I'll test acme.com, do not step out of scope".

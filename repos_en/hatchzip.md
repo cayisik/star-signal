@@ -28,8 +28,8 @@ HatchZip is a desktop app and CLI for extracting ZIP, 7z, RAR, tar, and split ar
 - v0.1.5 introduces security fixes; earlier versions had reported risks of file deletion/modification and external symlink creation via crafted state files alongside archives
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **3,939** · Forks: **152** · Open issues/PRs: **20** · Last commit: **2026-12-22** · Latest release: **v0.2.0** (2026-12-15) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — there is a fresh commit and push today (2026-12-22), latest release v0.2.0 came out on 15 December 2026; weekly release pace continues.
+- **Data as of 2026-12-22:** Stars: **3,939** · Forks: **152** · Open issues/PRs: **20** · Last commit: **2026-12-22** · Latest release: **v0.2.0** (2026-12-15) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-22): **active** — there is a fresh commit and push 2026-12-22, latest release v0.2.0 came out on 15 December 2026; weekly release pace continues.
 
 ## Best practices
 - **Important/single-copy archive:** Back it up to another disk first; use `--verify-first` or extract normally with `--keep-archive`.

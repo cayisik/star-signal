@@ -30,8 +30,8 @@ AirDrop, Apple cihazlarının AWDL adlı Wi-Fi bağlantısı üzerinden konuştu
 - **Güvenlik yüzeyi:** AWDL/AirDrop protokol uygulaması; güvenilmeyen ağlarda ve kurumsal makinelerde dikkatli kullanılmalı.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **3.518** · Fork: **307** · Açık issue/PR: **50** · Son commit: **2026-12-08** · Son sürüm: **v0.5.0** (2026-12-02) · Son push: 2026-12-08 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit 2026-12-08 (14 gün önce) ve son sürüm v0.5.0 2026-12-02'de çıktı; 8 Ekim 2026'da açılan repo 3.518 yıldıza ulaştı, son iki haftadır yeni commit gelmedi.
+- **Veri tarihi 2026-12-22:** Yıldız: **3.518** · Fork: **307** · Açık issue/PR: **50** · Son commit: **2026-12-08** · Son sürüm: **v0.5.0** (2026-12-02) · Son push: 2026-12-08 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit 2026-12-08 ve son sürüm v0.5.0 2026-12-02'de çıktı; 8 Ekim 2026'da açılan repo 3.518 yıldıza ulaştı, son iki haftadır yeni commit gelmedi.
 
 ## Best practices
 - **Senaryo:** Kurulum → **Nasıl kullanılır:** Önce `owly doctor` çalıştır; kartın ve kanalın desteklenip desteklenmediğini gör. Arch/Omarchy'de `yay -S owly` veya Omdrop; Debian/Ubuntu'da .deb.

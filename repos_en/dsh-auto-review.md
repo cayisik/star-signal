@@ -30,8 +30,8 @@ In DSH, any tool call that crosses the sandbox boundary normally falls through t
 - One package bundles the approval answerer + `dsh-eval` + MCP server + Web panel. It is tied to the DSH `0.2.1-rc` line, and because `ignorable` markers cannot be written on rc hosts, the audit trail falls back to an in-memory mirror.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **262** · Forks: **12** · Open issues/PRs: **7** · Last commit: **2026-12-21** · Latest release: **v0.16.7** (2026-12-21) · Last push: 2026-12-21 · Archived: no
-- Assessment: **active** — Last commit and latest release on 21 December 2026 (v0.16.7, 1 day ago), last push the same day; moved to the v0.16.x series since v0.15.5 on 23 November and 7 open issues/PRs are tracked.
+- **Data as of 2026-12-22:** Stars: **262** · Forks: **12** · Open issues/PRs: **7** · Last commit: **2026-12-21** · Latest release: **v0.16.7** (2026-12-21) · Last push: 2026-12-21 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and latest release on 21 December 2026 (v0.16.7, 2026-12-21), last push the same day; moved to the v0.16.x series since v0.15.5 on 23 November and 7 open issues/PRs are tracked.
 
 ## Best practices
 - **Scenario:** Initial setup → **How to use:** `dsh plugin --profile web add dsh-auto-review`, then verify the entry with `dsh --profile web --dump-config | grep -A4 'id: auto-review'`; do not set `edit` to `ai`.

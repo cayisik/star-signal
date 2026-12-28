@@ -32,8 +32,8 @@ OpenFilm turns any coding agent—Claude Code, Codex, Cursor, etc.—into a vide
 - 34 open issues and high churn; pricing for the paid OpenFilm account/credit model is not publicly posted
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **11,059** · Forks: **1,146** · Open issues/PRs: **12** · Last commit: **2026-12-21** · Latest release: **v0.5.8** (2026-12-18) · Last push: 2026-12-21 · Archived: no
-- Assessment: **active** — Last commit and last push yesterday (2026-12-21), latest release 4 days ago (v0.5.8, 2026-12-18); near-daily commits and frequent release pace continue.
+- **Data as of 2026-12-22:** Stars: **11,059** · Forks: **1,146** · Open issues/PRs: **12** · Last commit: **2026-12-21** · Latest release: **v0.5.8** (2026-12-18) · Last push: 2026-12-21 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and last push 2026-12-21, latest release 2026-12-18 (v0.5.8, 2026-12-18); near-daily commits and frequent release pace continue.
 
 ## Best practices
 - **Scenario:** First launch video with Claude Code/Codex → **How to use:** Install `npx skills add openfilm/openfilm` first, then give a crisp brief in an empty folder like "Make a 20-second launch video for my CLI, with music". Open the output in Studio with `npx openfilm open`, verify frames with `look`/check, and start with a single 6–20 second piece.

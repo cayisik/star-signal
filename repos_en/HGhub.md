@@ -29,8 +29,8 @@ HGhub is a general-purpose video player that hosts no content: the app ships emp
 - **Distribution/trust signals:** Chinese-only docs; unsigned iOS IPA; repo was created 2026-11-03—the community (NodeSeek) says this is a "rebirth"/rewrite of a previously deleted HGhub, with old API/decryption code removed and old accounts/history not migrated
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **15,199** · Forks: **10,011** · Open issues/PRs: **25** · Last commit: **2026-12-14** · Latest release: **v0.0.11** (2026-12-14) · Last push: 2026-12-18 · Archived: no
-- Assessment: **active** — last commit 14 December 2026 (8 days ago), last push 18 December 2026; opened on 3 November 2026, the repo reached 15.2K stars and 10K forks in ~7 weeks.
+- **Data as of 2026-12-22:** Stars: **15,199** · Forks: **10,011** · Open issues/PRs: **25** · Last commit: **2026-12-14** · Latest release: **v0.0.11** (2026-12-14) · Last push: 2026-12-18 · Archived: no
+- Assessment (2026-12-22): **active** — last commit 14 December 2026 (2026-12-14), last push 18 December 2026; opened on 3 November 2026, the repo reached 15.2K stars and 10K forks in ~7 weeks.
 
 ## Best practices
 - **Test on a non-sensitive device first:** Install the Windows 11 x64 build or Android 14 (API 35) APK; launch without plugins, import a plugin from file in the plugin center, and verify playback and history persistence. Do not treat behavior on secondary platforms (macOS/iOS/Linux) as verified.

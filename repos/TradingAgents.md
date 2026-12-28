@@ -31,8 +31,8 @@ TradingAgents, gerçek bir trading firmasının iş bölümünü taklit eden ço
 - **Üretim için değil:** emir göndermez, risk limiti uygulamaz; çıktı yatırım tavsiyesi değil, karar destek malzemesidir.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **127.010** · Fork: **24.230** · Açık issue/PR: **193** · Son commit: **2026-12-13** · Son sürüm: **v1.0.3** (2026-12-13) · Son push: 2026-12-15 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit 2026-12-13, son sürüm v1.0.3 (2026-12-13) ve son push 2026-12-15 (7 gün önce) ile düzenli sürüm ve geliştirme temposu sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **127.010** · Fork: **24.230** · Açık issue/PR: **193** · Son commit: **2026-12-13** · Son sürüm: **v1.0.3** (2026-12-13) · Son push: 2026-12-15 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit 2026-12-13, son sürüm v1.0.3 (2026-12-13) ve son push 2026-12-15 ile düzenli sürüm ve geliştirme temposu sürüyor.
 
 ## Best practices
 - **Senaryo:** Tek hisse hakkında hızlı ama gerekçeli ikinci görüş → **Nasıl kullanılır:** CLI'da `--ticker` ve `--date` verip koşuyu önceden ayarlanmış modellerle çalıştır; çıkan HTML raporu karar gerekçesi olarak oku, kararı doğrudan uygulama.

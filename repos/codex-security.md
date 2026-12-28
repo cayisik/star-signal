@@ -29,8 +29,9 @@ OpenAI'nin Codex Security komut satırı aracı ve TypeScript SDK'sıdır: kod t
 - "Ücretsiz" sadece yazılım için: gerçek taramalar ChatGPT planı veya API kredisi tüketir
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **14.840** · Fork: **1.221** · Açık issue/PR: **97** · Son commit: **2026-12-22** · Son sürüm: **action-v0.15.1** (2026-12-21) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit 2026-12-22 (bugün), son sürüm action-v0.15.1 (2026-12-21, 1 gün önce); günlük commit ve neredeyse günlük sürüm temposu sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **14.840** · Fork: **1.221** · Açık issue/PR: **97** · Son commit: **2026-12-22** · Son sürüm: **action-v0.15.1** (2026-12-21) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit 2026-12-22, son sürüm action-v0.15.1 (2026-12-21, 2026-12-21); günlük commit ve neredeyse günlük sürüm temposu sürüyor.
+
 ## Best practices
 - **Pilot: hassas olmayan tek repoda ölçümlü ilk tarama:** `cs scan . --path src --max-cost 3` ile başla; çıkan raporun kalitesini ve gerçek maliyeti ölç. `--mode deep` ve `--include-dependencies` ekstra tur demek, ancak maliyeti gördükten sonra aç.
 - **Bütçe koruması:** `--max-cost` sınırını gerçek üst limitin belirgin altına koy (devam eden bir worker turu kadar aşabilir); CI'da kurulu Action sürümünü tam commit SHA'sına pinle ve sürüm yükseltmesinde bir kez test taraması yap.

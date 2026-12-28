@@ -33,8 +33,8 @@ Ekranın üstünde, her zaman üstte duran küçük bir "çentik" (notch) açıy
 - **Pencereyi derlemek ayrı beceri:** WPF/C# ve `dotnet` SDK gerekiyor; JS tarafına katkı kolay, görsel tarafa katkı zor
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **20** · Fork: **0** · Açık issue/PR: **0** · Son commit: **2026-11-10** · Son sürüm: **v0.2.1** (2026-11-10) · Son push: 2026-11-10 · Arşiv: hayır
-- Değerlendirme: **bakımda** — Son commit ve son sürüm v0.2.1 10 Kasım 2026'da kalmış (42 gün önce); 3 Aralık'taki aktif değerlendirmesinden sonra 30 günlük eşik aşıldı.
+- **Veri tarihi 2026-12-22:** Yıldız: **20** · Fork: **0** · Açık issue/PR: **0** · Son commit: **2026-11-10** · Son sürüm: **v0.2.1** (2026-11-10) · Son push: 2026-11-10 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **bakımda** — Son commit ve son sürüm v0.2.1 10 Kasım 2026'da kalmış (2026-11-10); 3 Aralık'taki aktif değerlendirmesinden sonra 30 günlük eşik aşıldı.
 
 ## Best practices
 - **Kurulum:** `dsh plugin --profile web add dsh-agents-notch` (kendi profiliniz farklıysa adını değiştirin). İlk çalıştırmada pencere indirilir; çentik görünmezse `$DSH_HOME/state/agents-notch/host-report.jsonl` dosyasının son satırına bakın — pencereyi nerede aradığını, indirmenin çalışıp çalışmadığını ve düzeltme komutunu yazıyor.

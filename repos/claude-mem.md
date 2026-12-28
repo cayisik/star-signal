@@ -32,8 +32,8 @@ Ajanların oturumlar arası bağlam kaybını çözmeyi hedefliyor. Ajan çalı�
 - **Kilitlenme riski:** hafıza katmanı bozulursa ajan davranışı öngörülemez hale gelebilir; devre dışı bırakma yolu net olmalı.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **123.768** · Fork: **10.909** · Açık issue/PR: **108** · Son commit: **2026-12-22** · Son sürüm: **v17.18.1** (2026-12-21) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — son commit 2026-12-22 (bugün), son sürüm v17.18.1 2026-12-21'de çıktı; günlük sürüm ve commit temposu sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **123.768** · Fork: **10.909** · Açık issue/PR: **108** · Son commit: **2026-12-22** · Son sürüm: **v17.18.1** (2026-12-21) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — son commit 2026-12-22, son sürüm v17.18.1 2026-12-21'de çıktı; günlük sürüm ve commit temposu sürüyor.
 
 ## Best practices
 - **Senaryo:** İlk deneme → **Nasıl kullanılır:** Kişisel/deneme projesinde başlat, kaydettiği dosyaları ve dizini incele, hassas bilgi yakalıyor mu kontrol et; sonra ekip projesine geç.

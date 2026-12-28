@@ -27,8 +27,8 @@ Detects mermaid code fences in chat messages and converts them into SVG diagrams
 - No in-diagram click interactivity in `strict` mode. UI supports Chinese and English only.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **10** · Forks: **3** · Open issues/PRs: **1** · Last commit: **2026-08-17** · Latest release: **none** · Last push: 2026-08-18 · Archived: no
-- Assessment: **stagnant** — last commit has not moved past 17 August 2026 (127 days ago), last push 18 August; no release and 1 open issue/PR remains.
+- **Data as of 2026-12-22:** Stars: **10** · Forks: **3** · Open issues/PRs: **1** · Last commit: **2026-08-17** · Latest release: **none** · Last push: 2026-08-18 · Archived: no
+- Assessment (2026-12-22): **stagnant** — last commit has not moved past 17 August 2026 (2026-08-17), last push 18 August; no release and 1 open issue/PR remains.
 
 ## Best practices
 - **Compatibility check:** Before installing, check whether your DSH version shows a toolbar on code blocks. If it does, try the PR branch: `gh pr checkout 3` → `npm ci && npm run build` → `dsh plugin --profile web add .`.

@@ -30,8 +30,8 @@ VectorCraft, Adobe Illustrator'ın düzenini, araçlarını, panellerini ve kıs
 - **Platform pürüzleri:** Linux Wayland'da sürükle-bırak, pano ve tablet kalem basıncı sorunları sürüyor (XWayland iş görüyor); proje kendini "in active development" olarak işaretliyor, üretim istikrarı beklenmemeli
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **12.693** · Fork: **5.900** · Açık issue/PR: **1.417** · Son commit: **2026-12-22** · Son sürüm: **v0.27.0** (2026-12-21) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit ve push bugün (2026-12-22), son sürüm v0.27.0 dün (2026-12-21) çıktı; yıldız 5 günde 12.672 → 12.693'e yavaşça arttı, açık issue/PR 1.466 → 1.417'ye geriledi.
+- **Veri tarihi 2026-12-22:** Yıldız: **12.693** · Fork: **5.900** · Açık issue/PR: **1.417** · Son commit: **2026-12-22** · Son sürüm: **v0.27.0** (2026-12-21) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit ve push 2026-12-22, son sürüm v0.27.0 2026-12-21 çıktı; yıldız 5 günde 12.672 → 12.693'e yavaşça arttı, açık issue/PR 1.466 → 1.417'ye geriledi.
 
 ## Best practices
 - **Illustratordan geçiş denemesi:** Önce yeni belgede çalış; mevcut `.ai` projelerini içe aktarıp katmanların ve efektlerin korunduğunu **kaydetmeden önce** kontrol et. Paylaşımı SVG/PDF üzerinden yap, `.ai`'yi yalnızca taraflar aynı sürümdeyse dene.

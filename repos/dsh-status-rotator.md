@@ -30,8 +30,8 @@ DSH Web'de bir tur çalışırken görünen "Deep diving…" / "深度求索中�
 - **Güvenlik yüzeyi ve hızlı değişim:** yerel HTTP config rotası (same-origin + renk whitelist ile korunuyor) ve 0.x sürüm hattında sık davranış değişikliği var.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **244** · Fork: **7** · Açık issue/PR: **0** · Son commit: **2026-12-21** · Son sürüm: **v0.39.0** (2026-12-11) · Son push: 2026-12-21 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit 2026-12-21 (1 gün önce), son sürüm 2026-12-11'de v0.39.0; açık issue/PR 0'a inmiş, iki haftalık sürüm ritmi sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **244** · Fork: **7** · Açık issue/PR: **0** · Son commit: **2026-12-21** · Son sürüm: **v0.39.0** (2026-12-11) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit 2026-12-21, son sürüm 2026-12-11'de v0.39.0; açık issue/PR 0'a inmiş, iki haftalık sürüm ritmi sürüyor.
 
 ## Best practices
 - **Senaryo:** Kurulum → **Nasıl kullanılır:** Web'de `dsh plugin --profile web add dsh-status-rotator`, Desktop'ta `--profile desktop`; ilk kurulumdan sonra host'u yeniden başlat.

@@ -30,8 +30,8 @@ SolidCraft is an open-source CAD application offering a Fusion 360-style paramet
 - Web version writes to browser storage; archiving important work without exporting is risky
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **22,507** · Forks: **3,289** · Open issues/PRs: **7,105** · Last commit: **2026-12-22** · Latest release: **v0.69.1** (2026-12-22) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — Last commit and latest release v0.69.1 came out the same day (2026-12-22); stars rose from 22,411 to 22,507 in 1 day, open issues/PRs from 6,952 to 7,105.
+- **Data as of 2026-12-22:** Stars: **22,507** · Forks: **3,289** · Open issues/PRs: **7,105** · Last commit: **2026-12-22** · Latest release: **v0.69.1** (2026-12-22) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and latest release v0.69.1 came out the same day (2026-12-22); stars rose from 22,411 to 22,507 in 1 day, open issues/PRs from 6,952 to 7,105.
 
 ## Best practices
 - **First trial:** Open `solidcraft.io/app` in the browser → load a bundled sample design → change a parameter and watch the timeline rebuild → install the desktop build if you like it. A 10-minute evaluation is enough before installing.

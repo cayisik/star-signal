@@ -17,7 +17,7 @@ Bir site ve hedef veriyorsun ("Apple'ın kariyer sayfasından tüm işleri çek"
 - **Çok ajanlı seçim:** Claude varsayılan; OpenCode, Codex, Cursor, Copilot, Hermes de var. OpenCode tarafında ücretsiz model ve yerel Ollama yolu, koşu başına API faturasını düşürür ya da kaldırır.
 - **Betiklenebilir:** `--json`/`--json-stream` çıktısı, 0/1/2 çıkış kodları ve ajan becerisi (`npx skills add kalil0321/reverse-api-engineer`) sayesinde başka ajanlar da CLI'ı sürebiliyor.
 - **Gizlilik seçenekleri:** "isolated" modunda HAR yerelde yalnızca istek yapısına indirgenir, kimlik bilgileri maskelenir, yalnızca yerel Ollama modeli görür ve gizli-tarama (secret scan) geçmeden istemci yazılmaz; yeni sürümde çerez/token'lar `.env`'de tutulur.
-- **Gerçekten bakımı var:** PyPI'da sürümlü kurulum (`uv tool install reverse-api-engineer`), son sürüm v0.18.0 dün çıkmış, son commit bugün; hata mesajları ve `--json` hata türleri her sürümde netleşiyor.
+- **Gerçekten bakımı var:** PyPI'da sürümlü kurulum (`uv tool install reverse-api-engineer`), v0.18.0 sürümü 21 Aralık 2026’da yayımlandı; hata mesajları ve `--json` hata türleri her sürümde netleşiyor.
 
 ## Dezavantajlar
 - **Model maliyeti:** araç ücretsiz (MIT) ama varsayılan Claude ücretli; kamuya açıklanmış bir yakalamanın bedeli yaklaşık 2,88 dolar. Ücretsiz/zayıf modeller ve Ollama, uzun trafikte kalitesiz ya da eksik istemci üretebilir; Ollama için 64K+ bağlam şart.
@@ -28,8 +28,8 @@ Bir site ve hedef veriyorsun ("Apple'ın kariyer sayfasından tüm işleri çek"
 - **Hukuk ve kullanım şartı:** birçok site otomatik veri çıkarmayı şartlarında yasaklar; kişisel veride KVKK/GDPR devreye girer. Yalnızca izinli ya da kamusal veriyle çalış. Açık sorunlarda hız (~3 sn açılış), 600 sn sabit bekleme ve 429/5xx ele alınmaması gibi notlar da hâlâ duruyor.
 
 ## Repo sağlığı
-- Son commit: **2026-12-22** · Yıldız: **7.498** · Fork: 764 · Açık issue: 17 · Son sürüm: **v0.18.0 (2026-12-21)**
-- Değerlendirme: **aktif** — 23 Aralık 2025'te açılmış, yaklaşık bir yılda 7,5 bin yıldız; son sürüm dün, son commit bugün. Katkıların çoğu tek geliştiricide (655 commit) yoğunlaşıyor, yani bakım hızı yüksek ama ana kişi riski de var.
+- **Veri tarihi 2026-12-27:** Yıldız: **13.546** · Fork: **1.245** · Açık issue/PR: **23** · Son commit: [2026-12-26](https://github.com/kalil0321/reverse-api-engineer/commit/523fa9809818e04a296859d47a7f111666c966fb) · Son sürüm: [v0.19.0](https://github.com/kalil0321/reverse-api-engineer/releases/tag/v0.19.0) (2026-12-23) · Son push: 2026-12-26 · Arşiv: hayır · [GitHub](https://github.com/kalil0321/reverse-api-engineer)
+- İlk incelemedeki değerlendirme: **aktif** — 23 Aralık 2025'te açılmış, yaklaşık bir yılda 7,5 bin yıldız; son sürüm 2026-12-21, son commit 2026-12-22. Katkıların çoğu tek geliştiricide (655 commit) yoğunlaşıyor, yani bakım hızı yüksek ama ana kişi riski de var.
 
 ## Best practices
 - **Resmî API'si olmayan iş sitesi:** önce `agent --dry-run` ile ön kontrol yap; hedefi tıklama değil veri olarak yaz ("başlık, konum, takım ve sayfalama dahil tüm açık roller"). Kamusal veride `auto` sağlayıcıyla HAR'lı yakala ki sonra `engineer` ile tekrar gezmeden düzeltebilesin.

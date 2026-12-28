@@ -32,8 +32,8 @@ A personal experiment that rewrites the four commands of the official (Rust) Fir
 - **AGPL-3.0 copyleft:** Terms apply to network use too; it cannot be quietly embedded in a closed product.
 
 ## Repo health
-- **Live (2026-12-24):** Stars: **28** · Forks: **0** · Open issues/PRs: **3** · Last commit: **2026-12-23** · Latest release: **v0.3.0** (2026-12-23) · Last push: 2026-12-23 · Archived: no
-- Assessment: **new and experimental** — a single commit and a single release on the same day; no maintenance track record yet.
+- **Data as of 2026-12-24:** Stars: **28** · Forks: **0** · Open issues/PRs: **3** · Last commit: **2026-12-23** · Latest release: **v0.3.0** (2026-12-23) · Last push: 2026-12-23 · Archived: no
+- Assessment (2026-12-24): **new and experimental** — a single commit and a single release on the same day; no maintenance track record yet.
 
 ## Best practices
 - **Scenario:** Archiving static docs → **How to use:** set `export FIRECRAWL_CLOUD=off` first, then run `crawl <url> --limit 100 --out docs`. Spot-check a few pages' Markdown bodies by eye; without JS rendering an incomplete page can arrive silently.

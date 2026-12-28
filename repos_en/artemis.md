@@ -30,8 +30,8 @@ ARTEMIS translates natural-language instructions—such as "Open Settings and te
 - Maintenance appears stagnant: no commits since late September, 77 open issues and ~127 open PRs piling up, and bug reports filed in December have gone unanswered
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **19,266** · Forks: **2,204** · Open issues/PRs: **204** · Last commit: **2026-09-29** · Latest release: **none** · Last push: 2026-10-01 · Archived: no
-- Assessment: **maintained** — last commit 29 September 2026 (84 days ago) and last push 1 October 2026 (82 days ago), no release at all; 6 days until the 90-day stagnant threshold.
+- **Data as of 2026-12-22:** Stars: **19,266** · Forks: **2,204** · Open issues/PRs: **204** · Last commit: **2026-09-29** · Latest release: **none** · Last push: 2026-10-01 · Archived: no
+- Assessment (2026-12-22): **maintained** — last commit 29 September 2026 (2026-09-29) and last push 1 October 2026 (2026-10-01), no release at all; 6 days until the 90-day stagnant threshold.
 
 ## Best practices
 - **First run (single device, low risk):** Connect an emulator/phone with USB debugging enabled → run `./start.sh` → verify the environment with `uv run artemis doctor` → test a simple task via `uv run artemis run "Open Settings, find Battery and tell me current level" --profile flash`.

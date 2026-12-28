@@ -34,8 +34,8 @@ Bir gün içi işlemin (day trade) etrafındaki işleri 11 ayrı Claude skill'in
 - **Claude'a bağlı format:** Python araçları başka ajanlarda çalışır ama akış SKILL.md talimatlarına bağlı; başka bir CLI'da elle yürütmen gerekir. Claude Desktop'ta zip'li fixture'lar yüzünden kurulum sorun çıkarabiliyor (#104).
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **12.928** · Fork: **3.151** · Açık issue/PR: **94** · Son commit: **2026-10-20** · Son sürüm: **yok** · Son push: 2026-10-20 · Arşiv: hayır
-- Değerlendirme: **bakımda** — Tek seferlik 2026-10-20 yayınından beri (63 gün) commit ve push yok, release yok; açık issue/PR 94'e çıkmış.
+- **Veri tarihi 2026-12-22:** Yıldız: **12.928** · Fork: **3.151** · Açık issue/PR: **94** · Son commit: **2026-10-20** · Son sürüm: **yok** · Son push: 2026-10-20 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **bakımda** — Tek seferlik 2026-10-20 yayınından beri (63 gün) commit ve push yok, release yok; açık issue/PR 94'e çıkmış.
 
 ## Best practices
 - **Senaryo:** İlk kurulum → **Nasıl kullanılır:** Klonla, `python3 -m unittest discover -s tests -v` ile testleri çalıştır, sonra README'deki TSLA örneğini (19 Ekim 2026, seed 19) kendi makinende yeniden üret. Sayılar tutuyorsa araçlara güvenebilirsin.

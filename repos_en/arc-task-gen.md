@@ -30,8 +30,8 @@ ARC-AGI-1's 400-question public evaluation set has ended up in training data via
 - Some fields such as `--mechanics`/categories are in English; since it's a small tool, you need to run your own tests on newer models/endpoints as APIs change
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **10,758** · Forks: **78** · Open issues/PRs: **3** · Last commit: **2026-08-11** · Latest release: **none** · Last push: 2026-08-11 · Archived: no
-- Assessment: **stagnant** — last commit and last push 11 August 2026 (133 days ago); it stopped a week after opening and no release was ever published.
+- **Data as of 2026-12-22:** Stars: **10,758** · Forks: **78** · Open issues/PRs: **3** · Last commit: **2026-08-11** · Latest release: **none** · Last push: 2026-08-11 · Archived: no
+- Assessment (2026-12-22): **stagnant** — last commit and last push 11 August 2026 (2026-08-11); it stopped a week after opening and no release was ever published.
 
 ## Best practices
 - **Measure parameters first:** Run `python describe_eval_tasks.py` (~5 min) and `python label_eval_tasks.py` once to warm the cache; otherwise the similarity filter against real eval questions is disabled with a warning.

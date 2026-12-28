@@ -29,8 +29,8 @@ DSH'nin sağ kenar çubuğunu dosya ağacı, düzenlenebilir editör, git paneli
 - **Bilinçli eksikler:** git push/pull/fetch yok, ağaç yalnızca açılmış dizinleri izliyor, Markdown önizlemesi kaydedilmiş dosyayı gösteriyor, 768px altında alt panel yok, tablo/PDF/Office önizlemesi host sürümüne bağlı.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **5.549** · Fork: **578** · Açık issue/PR: **155** · Son commit: **2026-12-20** · Son sürüm: **v0.35.1** (2026-12-13) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit 20 Aralık, son push 22 Aralık 2026 (bugün); son sürüm v0.35.1 (13 Aralık) ile 3 Aralık'taki v0.33.0'ın ötesine geçilmiş, yıldız 5.412'den 5.549'a çıkmış ve açık issue/PR 246'dan 155'e düşmüş.
+- **Veri tarihi 2026-12-22:** Yıldız: **5.549** · Fork: **578** · Açık issue/PR: **155** · Son commit: **2026-12-20** · Son sürüm: **v0.35.1** (2026-12-13) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit 20 Aralık, son push 22 Aralık 2026 (2026-12-22); son sürüm v0.35.1 (13 Aralık) ile 3 Aralık'taki v0.33.0'ın ötesine geçilmiş, yıldız 5.412'den 5.549'a çıkmış ve açık issue/PR 246'dan 155'e düşmüş.
 
 ## Best practices
 - **Senaryo:** DSH 0.2.1-rc.5 (npm `latest`) kullanıyorsunuz → **Nasıl kullanılır:** `@latest` yazmayın; `dsh plugin --profile web add dsh-better-sidebar@0.28.2` ile sabitleyin. 0.2.2-rc.1'e geçince `@0.30.1`'e yükseltip tarayıcıyı Cmd/Ctrl+Shift+R ile yenileyin.

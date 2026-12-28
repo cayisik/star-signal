@@ -31,8 +31,8 @@ BetterWispr, Mac'te herhangi bir uygulamada kısayola basılı tutup konuşmanı
 - Toplantı özeti için Apple Intelligence ya da ayrıca Ollama kurulumu gerekiyor; model indirmeleri büyük
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **574** · Fork: **70** · Açık issue/PR: **23** · Son commit: **2026-12-21** · Son sürüm: **v0.1.6** (2026-11-13) · Son push: 2026-12-21 · Arşiv: hayır
-- Değerlendirme: **aktif** — son commit ve son push dün (2026-12-21); ancak son sürüm v0.1.6 2026-11-13'te kaldı (39 gün), sürüm temposu commit temposunun gerisinde.
+- **Veri tarihi 2026-12-22:** Yıldız: **574** · Fork: **70** · Açık issue/PR: **23** · Son commit: **2026-12-21** · Son sürüm: **v0.1.6** (2026-11-13) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — son commit ve son push 2026-12-21; ancak son sürüm v0.1.6 2026-11-13'te kaldı (39 gün), sürüm temposu commit temposunun gerisinde.
 
 ## Best practices
 - **Senaryo:** AI ajanlarına sesle prompt yazmak (Claude Code, Codex) → **Nasıl kullanılır:** Ayarlardan terminal/IDE için ayrı yazım modu tanımlayın; tekni̇k terimleri ve proje adlarını sözlüğe ekleyin; bulut modeli yerine Parakeet Ultra ile yerel kalın.

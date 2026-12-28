@@ -36,8 +36,8 @@ Claude için 11 ayrı beceri ve saf Python aracından oluşan bir yatırım ara�
 - Vergi ve risk hesapları aritmetik yapar; kişisel danışmanlık yerine geçmez, hatalı girdi sonucu bozar.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **2.685** · Fork: **579** · Açık issue/PR: **14** · Son commit: **2026-10-14** · Son sürüm: **yok** · Son push: 2026-10-14 · Arşiv: hayır
-- Değerlendirme: **bakımda** — Tek seferlik yayın: son commit ve son push 2026-10-14'te (69 gün önce) kalmış, hiç GitHub sürümü yok; 2.685 yıldız ve 579 forka rağmen 69 gündür güncelleme gelmedi.
+- **Veri tarihi 2026-12-22:** Yıldız: **2.685** · Fork: **579** · Açık issue/PR: **14** · Son commit: **2026-10-14** · Son sürüm: **yok** · Son push: 2026-10-14 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **bakımda** — Tek seferlik yayın: son commit ve son push 2026-10-14'te (2026-10-14) kalmış, hiç GitHub sürümü yok; 2.685 yıldız ve 579 forka rağmen 69 gündür güncelleme gelmedi.
 
 ## Best practices
 - **Senaryo:** İlk kurulum → **Nasıl kullanılır:** `trader/config.json` içine `sec_user_agent` olarak adını ve e-postanı yaz (SEC kimliksiz isteği reddeder); `python3 -m unittest discover -s tests` ile testleri çalıştır; sonra README'deki Berkshire örneğini kendi makinende yeniden üret.

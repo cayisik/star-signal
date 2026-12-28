@@ -30,8 +30,8 @@ Magnitude is a local inference engine that runs open-weight LLMs (especially ult
 - **Heavy monorepo, pivoted history:** The repo was created in 2026-06 and gained visibility with the late-September 2026 inference-engine launch; `packages/agent`, `web`, and `packages/sdk` remain from the earlier agent platform. ~225 MB / 6,500+ files; building needs Rust, Bun, and the CUDA/Metal toolchain; do not install the old npm package.
 
 ## Repo health
-- **Live (2026-12-23):** Stars: **24,473** · Forks: **2,064** · Open issues/PRs: **164** (128 issues + 36 PRs) · Last commit: **2026-12-23** · Latest release: **@magnitudedev/cli@0.3.50** (2026-12-22) · Last push: 2026-12-23 · Archived: no
-- Assessment: **active** — last commit today, last release yesterday, five patches in two days; 24.4k stars and 109 watchers. But the agenda is mostly bug fixes and platform compatibility; 128 open issues and frequent releases signal the risk of a fast-moving early-stage product.
+- **Data as of 2026-12-23:** Stars: **24,473** · Forks: **2,064** · Open issues/PRs: **164** (128 issues + 36 PRs) · Last commit: **2026-12-23** · Latest release: **@magnitudedev/cli@0.3.50** (2026-12-22) · Last push: 2026-12-23 · Archived: no
+- Assessment (2026-12-23): **active** — last commit 2026-12-23, last release 2026-12-22, five patches in two days; 24.4k stars and 109 watchers. But the agenda is mostly bug fixes and platform compatibility; 128 open issues and frequent releases signal the risk of a fast-moving early-stage product.
 
 ## Best practices
 - **Scenario:** Desktop + coding agent → **How to use:** Install from the app, wait for hardware measurement to finish on first launch, download one of the three recommended models; copy the agent command from **Connections → Connect**, run it in your project folder, and pick the Magnitude model in the agent's model selector.

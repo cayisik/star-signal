@@ -30,8 +30,8 @@ A collection of coding-agent skills curated from Matt Pocock's personal workflow
 - Skill prompts don't replace tests or CI; how reliably a model follows instructions varies
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **354,852** · Forks: **30,043** · Open issues/PRs: **233** · Last commit: **2026-12-19** · Latest release: **v1.3.2** (2026-10-29) · Last push: 2026-12-21 · Archived: no
-- Assessment: **active** — Last commit 2026-12-19 and last push 2026-12-21; latest release v1.3.2 (2026-10-29), but heavy traffic continues with 354,852 stars and 233 open issues/PRs.
+- **Data as of 2026-12-22:** Stars: **354,852** · Forks: **30,043** · Open issues/PRs: **233** · Last commit: **2026-12-19** · Latest release: **v1.3.2** (2026-10-29) · Last push: 2026-12-21 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit 2026-12-19 and last push 2026-12-21; latest release v1.3.2 (2026-10-29), but heavy traffic continues with 354,852 stars and 233 open issues/PRs.
 
 ## Best practices
 - **Ambiguous product idea:** Clarify goals and decisions with `/grill-me` first; for technical changes, review the glossary/ADR output with `/grill-with-docs`.

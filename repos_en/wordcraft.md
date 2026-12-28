@@ -36,8 +36,8 @@ An open-source word processor that reads and writes .docx files with a familiar 
 - **Ecosystem marketing:** Part of the ArtCraft series; concerns over "astroturfing" and future monetization were raised on HN.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **19,568** · Forks: **5,416** · Open issues/PRs: **4,415** · Last commit: **2026-12-22** · Latest release: **v0.21.0** (2026-12-09) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — Last commit and last push today (2026-12-22), latest release 13 days ago (v0.21.0); high-speed development and nightlies continue.
+- **Data as of 2026-12-22:** Stars: **19,568** · Forks: **5,416** · Open issues/PRs: **4,415** · Last commit: **2026-12-22** · Latest release: **v0.21.0** (2026-12-09) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and last push 2026-12-22, latest release 2026-12-09 (v0.21.0); high-speed development and nightlies continue.
 
 ## Best practices
 - **Scenario:** Trying it out → **How to use:** Download the signed package (notarized macOS DMG), open with a sample document; make a copy before opening critical files and inspect `wordcraft.log` (problematic parts are logged there).

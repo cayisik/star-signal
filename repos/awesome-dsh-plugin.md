@@ -16,7 +16,7 @@ DeepSeek Harness (`dsh`) için topluluk tarafından geliştirilen eklentilerin k
 ## Avantajlar
 - Geniş kapsam: 16.705 kayıt, 23 kategori, İngilizce + Çince açıklama; DSH ekosisteminin en büyük dizinlerinden biri
 - Kurulabilirlik denetimi: CI manifest, dosya adı, URL, kategori ve açıklama biçimini doğrular; birleştirme öncesi bakımcı hedef repoyu okuyup açıklamanın doğruluğunu ve sınıflandırmayı kontrol eder
-- Bakımlı ve canlı: son commit bugün (21 Aralık 2026), günde ortalama ~100 commit'lik veri güncellemesi; ölü/bozuk depolar listeden çıkarılıyor
+- Bakımlı ve canlı: commit (21 Aralık 2026), günde ortalama ~100 commit'lik veri güncellemesi; ölü/bozuk depolar listeden çıkarılıyor
 - İki dilli ve düşük çatışmalı katkı akışı: eklenti başına tek YAML dosyası, README'ler otomatik üretiliyor
 - Makine-okunur endeks: jsDelivr üzerinden hızlı market indeksi, web sitesi (`awesome-dsh-plugin.com`), yıldız ve indirme istatistikleri
 - Açık lisans (CC0-1.0) ve net uyarı: liste güvenlik denetimi değildir, kurulumun kullanıcı sorumluluğunda olduğu açıkça yazılır
@@ -30,8 +30,8 @@ DeepSeek Harness (`dsh`) için topluluk tarafından geliştirilen eklentilerin k
 - Liste kalite sıralaması yapmaz: bir eklentinin listede olması güvenilir veya iyi olduğu anlamına gelmez; DeepSeek ile resmi bağlantı yoktur
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **26.974** · Fork: **12.206** · Açık issue/PR: **953** · Son commit: **2026-12-21** · Son sürüm: **yok** · Son push: 2026-12-21 · Arşiv: hayır
-- Değerlendirme: **aktif** — son commit ve son push dün (2026-12-21); 13 Ağustos 2026'da açılan repo ~4 ayda 26,9 bin yıldıza ulaştı ve günlük veri/README güncellemeleri sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **26.974** · Fork: **12.206** · Açık issue/PR: **953** · Son commit: **2026-12-21** · Son sürüm: **yok** · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — son commit ve son push 2026-12-21; 13 Ağustos 2026'da açılan repo ~4 ayda 26,9 bin yıldıza ulaştı ve günlük veri/README güncellemeleri sürüyor.
 
 ## Best practices
 - **Hızlı arama:** README'yi taramak yerine `dsh` içinde Discover'a jsDelivr endeksini ekle veya `dsh plugin --profile web add dshmarket` ile market arayüzünü kur.

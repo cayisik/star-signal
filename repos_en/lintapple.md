@@ -30,8 +30,8 @@ A linter that opens your running web app in a headless browser (Playwright), mea
 - Requires Node 22+ and the JS ecosystem; framework-agnostic, focused on the general DOM
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **612** · Forks: **12** · Open issues/PRs: **19** · Last commit: **2026-12-22** · Latest release: **v0.1.23** (2026-10-16) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — Last commit and last push 2026-12-22 (today) show active development, but the latest release is still v0.1.23 (2026-10-16).
+- **Data as of 2026-12-22:** Stars: **612** · Forks: **12** · Open issues/PRs: **19** · Last commit: **2026-12-22** · Latest release: **v0.1.23** (2026-10-16) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and last push 2026-12-22 show active development, but the latest release is still v0.1.23 (2026-10-16).
 
 ## Best practices
 - **Scenario:** Quality gate in agent-assisted frontend development → **How to use:** `npm install -D lintapple && npx lintapple init`; populate the policy for your own design system (fonts, sizes, viewports); add `npm run lint:ui` to CI; instruct the agent to "resolve findings by fixing the UI, never modify the policy"

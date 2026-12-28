@@ -177,6 +177,7 @@ Star Signal is a static-first archive paired with a lightweight Cloudflare Worke
 ### Requirements
 
 - **Python 3** — catalog and static site generation, Python unit tests
+- **Playwright + Chromium** — regenerate social cards from the catalog on every site build (`python3 -m pip install playwright`, `python3 -m playwright install chromium`)
 - **Node.js** — Worker and MCP test suite (`node:test`)
 - **Cloudflare account / Wrangler** — deployment (`npx --yes wrangler deploy`)
 

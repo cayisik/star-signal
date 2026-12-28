@@ -31,8 +31,8 @@ Ashen Engine is a core built for making 3D films step by step from the question 
 - **Silent films and limited output:** films include no audio track; users must add sound, music and external imagery themselves and clear the rights
 
 ## Repo health
-- **Live (2026-12-23):** Stars: **99** · Forks: **28** · Open issues/PRs: **1** (new) · Last commit: **2026-12-22** · Latest release: **v0.1.0rc6** (2026-12-21, prerelease) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — a two-day-old repo that received its last commit yesterday and is driven by one author; "active" only shows fresh movement, not maturity or sustainability.
+- **Data as of 2026-12-23:** Stars: **99** · Forks: **28** · Open issues/PRs: **1** (new) · Last commit: **2026-12-22** · Latest release: **v0.1.0rc6** (2026-12-21, prerelease) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-23): **active** — a two-day-old repo that received its last commit 2026-12-22 and is driven by one author; "active" only shows fresh movement, not maturity or sustainability.
 
 ## Best practices
 - **Scenario:** First setup → **How to use:** Instead of downloading the repo as a source archive, use the `Ashen-Core-0.1.0rc6.zip` (2.68 MB) from the release; compare its SHA-256 with the owner's independent fingerprint and the size on ashenengine.com; extract into an empty folder; run the `TESTING.md` steps in order, one PowerShell command at a time.

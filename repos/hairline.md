@@ -24,15 +24,15 @@ Bir hero görseli veya dokümantasyon süsü olarak kullanılan, ince çizgilerl
 
 ## Dezavantajlar
 - **Dekoratif:** veri görselleştirme, grafik, tablo veya işlevsel diyagram değil; bilgi taşımıyor.
-- **Bakım molası:** 194 commit ama **1 katkıcı**; son commit **14 Ekim 2026** (3 hafta), son sürüm v0.5.1 aynı gün. 5 açık PR birikmiş.
+- **Bakım molası:** 194 commit ama **1 katkıcı**; son commit **14 Ekim 2026**, son sürüm v0.5.1 aynı gün. 5 açık PR birikmiş.
 - **Sabit oran ve DOM bağımlılığı:** her figür 5:4; fonksiyonlar DOM ister, SSR'de yalnızca boş kutu çıkar (görsel yok).
 - **Kapsam dar:** 33 figür; yeni bir şey istiyorsan skill'e veya elle çizime bağımlısın. Tüm figürleri aynı sayfaya koymak bundle/CPU açısından ölçülmeli.
 - **Estetik tercih:** ince çizgi/izometrik stil her markaya uymaz; "AI üretimi görsel" hissine yakın duranlar olabilir.
 - **Test/CI görünürlüğü sınırlı:** README CI rozeti var; ama sürüm temposu durduğu için uzun vadeli uyumluluk garantisi yok.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **5.227** · Fork: **347** · Açık issue/PR: **8** · Son commit: **2026-11-13** · Son sürüm: **v0.5.1** (2026-10-14) · Son push: 2026-11-13 · Arşiv: hayır
-- Değerlendirme: **bakımda** — Son commit ve son push 39 gün önce (2026-11-13), son sürüm 69 gün önce (v0.5.1, 2026-10-14); düzensiz aralıklı hafif bakım görünümünde.
+- **Veri tarihi 2026-12-22:** Yıldız: **5.227** · Fork: **347** · Açık issue/PR: **8** · Son commit: **2026-11-13** · Son sürüm: **v0.5.1** (2026-10-14) · Son push: 2026-11-13 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **bakımda** — Son commit ve son push 2026-11-13, son sürüm 2026-10-14 (v0.5.1, 2026-10-14); düzensiz aralıklı hafif bakım görünümünde.
 
 ## Best practices
 - **Senaryo:** Hero görseli → **Nasıl kullanılır:** Tek bir figürü içe aktar (`Terrain`, `Riffle`...), 5:4 kapsayıcıya koy; `intensity` ile abartıyı ayarla; metin kontrastını figürün arkasında test et.

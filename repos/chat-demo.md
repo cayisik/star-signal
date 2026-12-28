@@ -31,8 +31,8 @@ DeepSeek'in kendi API'si için yayımladığı resmî web sohbet istemcisi. Uygu
 - **Olgunluk iddiası yok:** adı "demo", sürümü v0.1.x. SLA, güvenlik denetimi, erişilebilirlik beyanı ve performans bütçesi yok; veri kaybına karşı tek güvence dışa aktarma.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **5.860** · Fork: **1.451** · Açık issue/PR: **1** · Son commit: **2026-11-24** · Son sürüm: **v0.1.4** (2026-11-24) · Son push: 2026-11-24 · Arşiv: hayır
-- Değerlendirme: **aktif** — son commit 28 gün önce (2026-11-24) ve son sürüm v0.1.4 aynı gün çıktı; o günden beri yeni push yok, 30 gün eşiğine yaklaştı.
+- **Veri tarihi 2026-12-22:** Yıldız: **5.860** · Fork: **1.451** · Açık issue/PR: **1** · Son commit: **2026-11-24** · Son sürüm: **v0.1.4** (2026-11-24) · Son push: 2026-11-24 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — son commit 2026-11-24 ve son sürüm v0.1.4 aynı gün çıktı; o günden beri yeni push yok, 30 gün eşiğine yaklaştı.
 
 ## Best practices
 - **Senaryo:** Kendi sohbet istemcini yazacaksın → önce yalnız `src/services/api/` altını oku (`sse.ts`, `parseEvent.ts`, `types.ts`). Protokolün kendisi bu üç dosya; UI'a hiç dokunmadan kendi istemcine taşıyabilirsin.

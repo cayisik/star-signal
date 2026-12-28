@@ -28,8 +28,8 @@ Ollaya, metin üretmeyen karar modellerini (sınıflandırma, skor ve seçenek s
 - Çok genç proje ve hızlı değişen model kataloğu; sürüm ve model etiketlerini sabitlemek gerekebilir
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **1.532** · Fork: **98** · Açık issue/PR: **9** · Son commit: **2026-12-18** · Son sürüm: **v0.18.0** (2026-10-25) · Son push: 2026-12-18 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit ve son push 4 gün önce (2026-12-18); son sürüm v0.18.0 (2026-10-25) tarihli olsa da haftalık geliştirme akışı sürüyor, 1.532 yıldız ve 98 fork ile erken aşamada hızlı büyüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **1.532** · Fork: **98** · Açık issue/PR: **9** · Son commit: **2026-12-18** · Son sürüm: **v0.18.0** (2026-10-25) · Son push: 2026-12-18 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit ve son push 2026-12-18; son sürüm v0.18.0 (2026-10-25) tarihli olsa da haftalık geliştirme akışı sürüyor, 1.532 yıldız ve 98 fork ile erken aşamada hızlı büyüyor.
 
 ## Best practices
 - **Ticket yönlendirme:** Gerçek etiketli örneklerden test seti ayır; modelin olasılık kalibrasyonunu ve yanlış yönlendirme maliyetini ölç.

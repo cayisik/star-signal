@@ -30,8 +30,8 @@ ARC-AGI-1'in 400 soruluk açık değerlendirme seti web kazıma ile eğitim veri
 - `--mechanics`/kategoriler gibi bazı alanlar İngilizce; küçük bir araç olduğundan API değişen yeni modellerde/endpoint'lerde kendi testinizi yapmanız gerekir
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **10.758** · Fork: **78** · Açık issue/PR: **3** · Son commit: **2026-08-11** · Son sürüm: **yok** · Son push: 2026-08-11 · Arşiv: hayır
-- Değerlendirme: **durgun** — son commit ve son push 11 Ağustos 2026 (133 gün önce); açılıştan bir hafta sonra durmuş ve hiç sürüm yayınlanmamış.
+- **Veri tarihi 2026-12-22:** Yıldız: **10.758** · Fork: **78** · Açık issue/PR: **3** · Son commit: **2026-08-11** · Son sürüm: **yok** · Son push: 2026-08-11 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **durgun** — son commit ve son push 11 Ağustos 2026 (2026-08-11); açılıştan bir hafta sonra durmuş ve hiç sürüm yayınlanmamış.
 
 ## Best practices
 - **Önce parametreleri ölç:** `python describe_eval_tasks.py` (~5 dk) ve `python label_eval_tasks.py`'yi bir kez çalıştırıp önbelleği hazırla; aksi halde gerçek eval sorusuna benzerlik filtresi devre dışı kalır ve uyarı alırsın.

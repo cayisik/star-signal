@@ -31,8 +31,8 @@ A motion design skill installed inside your coding agent (Claude Code, Codex). Y
 - **Visual ceiling:** since everything is drawn in code, there are no photorealistic humans/faces or photographic imagery; without brand/reference assets, output stays stylized.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **9,333** · Forks: **593** · Open issues/PRs: **42** · Last commit: **2026-12-19** · Latest release: **v3.0.0** (2026-12-16) · Last push: 2026-12-19 · Archived: no
-- Assessment: **active** — last commit 2026-12-19 (3 days ago), latest release v3.0.0 came out on 2026-12-16; reached 9,333 stars in ~3 months since its opening on 28 September.
+- **Data as of 2026-12-22:** Stars: **9,333** · Forks: **593** · Open issues/PRs: **42** · Last commit: **2026-12-19** · Latest release: **v3.0.0** (2026-12-16) · Last push: 2026-12-19 · Archived: no
+- Assessment (2026-12-22): **active** — last commit 2026-12-19, latest release v3.0.0 came out on 2026-12-16; reached 9,333 stars in ~3 months since its opening on 28 September.
 
 ## Best practices
 - **Scenario:** 20-second feature film (translator example) → **How to use:** state the exact change clearly in the brief ("friendly tone instead of formal German"), specify dimensions and duration, and ask for the editable source and credits file alongside the video.

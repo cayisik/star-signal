@@ -30,8 +30,8 @@ Replaces the "Deep diving…" / "深度求索中…" text displayed while a turn
 - **Security surface and rapid churn:** exposes a local HTTP config route (protected by same-origin + color allowlist) and sees frequent behavior changes on the 0.x release line.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **244** · Forks: **7** · Open issues/PRs: **0** · Last commit: **2026-12-21** · Latest release: **v0.39.0** (2026-12-11) · Last push: 2026-12-21 · Archived: no
-- Assessment: **active** — Last commit 2026-12-21 (1 day ago), latest release v0.39.0 on 2026-12-11; open issues/PRs dropped to 0, a two-week release rhythm continues.
+- **Data as of 2026-12-22:** Stars: **244** · Forks: **7** · Open issues/PRs: **0** · Last commit: **2026-12-21** · Latest release: **v0.39.0** (2026-12-11) · Last push: 2026-12-21 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit 2026-12-21, latest release v0.39.0 on 2026-12-11; open issues/PRs dropped to 0, a two-week release rhythm continues.
 
 ## Best practices
 - **Scenario:** Installation → **How to use:** `dsh plugin --profile web add dsh-status-rotator` on Web, `--profile desktop` on Desktop; restart the host after first install.

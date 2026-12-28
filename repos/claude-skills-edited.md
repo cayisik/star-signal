@@ -34,8 +34,8 @@ Addy Osmani, Anthropic, Corey Haines, Emil Kowalski, Matt Pocock, shadcn, GSAP, 
 - **Türkçe değil:** README iki dilli, beceriler yalnız İngilizce; yerel üslup/talep için ayrıca dil katmanı gerekir.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **63** · Fork: **1** · Açık issue/PR: **0** · Son commit: **2026-10-14** · Son sürüm: **yok** · Son push: 2026-10-14 · Arşiv: hayır
-- Değerlendirme: **bakımda** — son commit 2026-10-14 (69 gün önce) tek commitlik yayın; o tarihten beri değişiklik veya release yok.
+- **Veri tarihi 2026-12-22:** Yıldız: **63** · Fork: **1** · Açık issue/PR: **0** · Son commit: **2026-10-14** · Son sürüm: **yok** · Son push: 2026-10-14 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **bakımda** — son commit 2026-10-14 tek commitlik yayın; o tarihten beri değişiklik veya release yok.
 
 ## Best practices
 - **Senaryo:** Claude Code'da beceri listesi taşıyor → **Nasıl kullanılır:** Yalnızca açıklaması uzun olan 3-5 beceriyi buradan al; `diff <upstream>/SKILL.md skills/<ad>/SKILL.md` ile farkı gör, sadece description satırını kendi dosyana taşı. Gövdeyi olduğu gibi devralma.

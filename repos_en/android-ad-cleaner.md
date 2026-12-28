@@ -30,8 +30,8 @@ Disables system ads, search/negative-screen recommendations, news feeds, and mar
 - Upgrade/distribution friction: extra hurdles like Windows SmartScreen warnings and the Gitee portable build not overwriting older versions; each brand requires setting up USB debugging or wireless debugging
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **9,905** · Forks: **824** · Open issues/PRs: **273** · Last commit: **2026-11-24** · Latest release: **v0.4.5** (2026-11-18) · Last push: 2026-12-12 · Archived: no
-- Assessment: **active** — last push 12 December 2026 (10 days ago), last commit 24 November 2026 (28 days ago), inside the 30-day threshold; latest release stayed at v0.4.5 on 18 November 2026 and 273 open issues/PRs show the maintenance load.
+- **Data as of 2026-12-22:** Stars: **9,905** · Forks: **824** · Open issues/PRs: **273** · Last commit: **2026-11-24** · Latest release: **v0.4.5** (2026-11-18) · Last push: 2026-12-12 · Archived: no
+- Assessment (2026-12-22): **active** — last push 12 December 2026 (2026-12-12), last commit 24 November 2026 (2026-11-24), inside the 30-day threshold; latest release stayed at v0.4.5 on 18 November 2026 and 273 open issues/PRs show the maintenance load.
 
 ## Best practices
 - **Backup first, change second:** Run the `backup` step without skipping it; if trouble hits, use the rollback commands and setting lists in `docs/05-还原.md`. Verify hotspot and core app notifications before and after changes.

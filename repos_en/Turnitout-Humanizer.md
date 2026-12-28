@@ -30,8 +30,8 @@ Turnitout is a tool claiming to lower scores on AI detectors (Turnitin, GPTZero,
 - **Version confusion:** No GitHub releases/tags; the README carries an "Engine v2.8" badge while the changelog stops at 1.6.0 (July 31, 2026). Issue #24 also reports DOCX formatting corruption
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **13,223** · Forks: **395** · Open issues/PRs: **1** · Last commit: **2026-12-17** · Latest release: **none** · Last push: 2026-12-17 · Archived: no
-- Assessment: **active** — Last commit and last push 2026-12-17 (5 days ago); activity continues, but there is still no GitHub release/tag.
+- **Data as of 2026-12-22:** Stars: **13,223** · Forks: **395** · Open issues/PRs: **1** · Last commit: **2026-12-17** · Latest release: **none** · Last push: 2026-12-17 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and last push 2026-12-17; activity continues, but there is still no GitHub release/tag.
 
 ## Best practices
 - **Verify against your institution's detector before relying on it:** Check the output with tools like GPTZero/QuillBot/Turnitin; given the 100% AI complaints in issues, do not trust "guaranteed bypass" claims.

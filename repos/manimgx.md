@@ -22,7 +22,7 @@ Manim Community Edition'ın (3Blue1Brown'un matematik animasyonlarının arkası
 - Mühendislik disiplini: CE ile karşılaştırmalı render corpus'u, benchmark regression kapısı, kapsam rozeti, çapraz platform CI
 
 ## Dezavantajlar
-- v0.1.x ve günler önce herkese açıldı; API "büyük ölçüde" uyumlu — davranış farkları var (kalite flag'leri değişir, LaTeX paketleri/`\def` Typst'e dönüşmez, eklenti bağımlılıkları kırılır)
+- İnceleme sırasında v0.1.x aşamasındaydı; API "büyük ölçüde" uyumlu — davranış farkları var (kalite flag'leri değişir, LaTeX paketleri/`\def` Typst'e dönüşmez, eklenti bağımlılıkları kırılır)
 - Benchmark'lar kendi yayınları: tek makine (M4 Pro), tek sahne seti; bağımsız doğrulanmadı; sahneye göre hızlanma 6×–130× arasında değişiyor
 - Lisans nüansı: kendi kodu MIT ama x264 içeren wheel'ler bütün olarak GPL-3.0-or-later — ticari/kapalı dağıtım planlıyorsan hukuki inceleme şart
 - Python 3.13+ zorunlu; eski Python'lu projeler kullanamaz
@@ -30,8 +30,8 @@ Manim Community Edition'ın (3Blue1Brown'un matematik animasyonlarının arkası
 - Ekip geçmişinde tartışma: Haziran 2026'da kapalı kaynak tarayıcı editörleri HN/Reddit'te "açık kaynağı yeniden yazıp kapatanlar" eleştirisi aldı; ekip motoru sıfırdan yazdıklarını açıkladı — bu repo MIT açık kaynak olsa da topluluk şüpheciliği sürüyor
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **3.133** · Fork: **228** · Açık issue/PR: **51** · Son commit: **2026-10-24** · Son sürüm: **v0.1.1** (2026-10-07) · Son push: 2026-12-21 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son push 2026-12-21 yalnız dependabot dalına; varsayılan dal main'in son commit'i 2026-10-24 (59 gün önce) ve son sürüm v0.1.1 (2026-10-07) — main üzerinde bakım durmuş görünüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **3.133** · Fork: **228** · Açık issue/PR: **51** · Son commit: **2026-10-24** · Son sürüm: **v0.1.1** (2026-10-07) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son push 2026-12-21 yalnız dependabot dalına; varsayılan dal main'in son commit'i 2026-10-24 ve son sürüm v0.1.1 (2026-10-07) — main üzerinde bakım durmuş görünüyor.
 
 ## Best practices
 - **Senaryo:** Agent'la hızlı açıklayıcı video üretimi → **Nasıl kullanılır:** Agent'a `https://manimgx.academa.ai/llms.txt` adresini gösterip "ManimGX kur, X konusunda 3D animasyon yap ve aç" de; her iterasyonda `manimgx inspect` ile storyboard ve layout hatalarını (kesilen içerik, üst üste binen metin) kontrol ettir

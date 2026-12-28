@@ -31,8 +31,8 @@ Compositor is a native photo and image compositing editor for macOS users who do
 - Even if 17 open issues looks small, basic requests (perspective correction, canvas-relative rotation, etc.) can remain open at this early stage; rapid star growth doesn't equal maturity
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **19,357** · Forks: **1,930** · Open issues/PRs: **17** · Last commit: **2026-12-22** · Latest release: **v2.1.1** (2026-12-22) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — Last commit and latest release on the same day: 2026-12-22 (today, v2.1.1); several releases per week.
+- **Data as of 2026-12-22:** Stars: **19,357** · Forks: **1,930** · Open issues/PRs: **17** · Last commit: **2026-12-22** · Latest release: **v2.1.1** (2026-12-22) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and latest release on the same day: 2026-12-22 (v2.1.1); several releases per week.
 
 ## Best practices
 - **Pilot migration (for teams with PSD archives):** Open a copy of a representative PSD → read the conversion report → inspect masks, effects, and text → export PNG/JPEG and do a pixel comparison against the original. Always keep originals and verify before committing to `.comp`.

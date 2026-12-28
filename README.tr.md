@@ -177,6 +177,7 @@ Star Signal, hafif bir Cloudflare Worker ile desteklenen statik öncelikli bir a
 ### Gereksinimler
 
 - **Python 3** — katalog ve statik site üretimi, Python birim testleri
+- **Playwright + Chromium** — her site derlemesinde paylaşım kartlarını katalogdan yeniden üretir (`python3 -m pip install playwright`, `python3 -m playwright install chromium`)
 - **Node.js** — Worker ve MCP test paketi (`node:test`)
 - **Cloudflare hesabı / Wrangler** — yayınlama (`npx --yes wrangler deploy`)
 

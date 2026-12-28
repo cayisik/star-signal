@@ -33,8 +33,8 @@ Searches photos, PDFs, documents, audio, video, and code on your computer **by w
 - **Out of scope:** no cloud sync, mobile, team/sharing, or server mode; single machine, single user. The warning against unofficial download sites also points to brand impersonation risks.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **7,121** · Forks: **559** · Open issues/PRs: **107** · Last commit: **2026-10-26** · Latest release: **v0.6.2** (2026-10-21) · Last push: 2026-10-26 · Archived: no
-- Assessment: **maintained** — Last commit 2026-10-26 (57 days ago) and latest release v0.6.2 (2026-10-21); no new commit/release for two months, 107 open issues/PRs.
+- **Data as of 2026-12-22:** Stars: **7,121** · Forks: **559** · Open issues/PRs: **107** · Last commit: **2026-10-26** · Latest release: **v0.6.2** (2026-10-21) · Last push: 2026-10-26 · Archived: no
+- Assessment (2026-12-22): **maintained** — Last commit 2026-10-26 and latest release v0.6.2 (2026-10-21); no new commit/release for two months, 107 open issues/PRs.
 
 ## Best practices
 - **Scenario:** Trying it out → **How to use:** Pick a small folder first (e.g., a subfolder of Downloads), note the installer's time estimate, and don't add your entire disk before the initial pass finishes.

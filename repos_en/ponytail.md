@@ -31,8 +31,8 @@ A skill that places a single prompt (`skills/ponytail/SKILL.md`) identically acr
 - **Fake copy warning:** The README says "install only from GitHub/npm; any copy carrying `.exe`/`.dll` is not mine" — watch out for lookalike package names.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **217,904** · Forks: **12,865** · Open issues/PRs: **451** · Last commit: **2026-12-14** · Latest release: **v5.4.0** (2026-12-12) · Last push: 2026-12-14 · Archived: no
-- Assessment: **active** — last commit 8 days ago (2026-12-14), latest release v5.4.0 (2026-12-12) and 217,904 stars; regular maintenance continues within the 30-day threshold.
+- **Data as of 2026-12-22:** Stars: **217,904** · Forks: **12,865** · Open issues/PRs: **451** · Last commit: **2026-12-14** · Latest release: **v5.4.0** (2026-12-12) · Last push: 2026-12-14 · Archived: no
+- Assessment (2026-12-22): **active** — last commit 2026-12-14, latest release v5.4.0 (2026-12-12) and 217,904 stars; regular maintenance continues within the 30-day threshold.
 
 ## Best practices
 - **Scenario:** First trial → **How to use:** In Claude Code, `/plugin marketplace add DietrichGebert/ponytail` + `/plugin install ponytail@ponytail`; in another agent, copy `AGENTS.md` to the repo root. Don't start with `ultra` right away; start with `full`.

@@ -33,8 +33,8 @@ A Windows setup that runs Z-Image-Turbo (6.6 GB Q8_0 GGUF) at full quality and 7
 - **Narrow quality evaluation:** PSNR is measured against the engine's own CPU decode rather than an independent reference; prompt adherence is partial, and in-image text or real-world scenes were not evaluated.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **212** · Forks: **43** · Open issues/PRs: **0** · Last commit: **2026-12-21** · Latest release: **v0.3.0** (2026-11-25) · Last push: 2026-12-21 · Archived: no
-- Assessment: **active** — Last commit yesterday (2026-12-21), last push 2026-12-21, latest release 25 November 2026 (v0.3.0); a fast-growing new repo with 212 stars and 0 open issues.
+- **Data as of 2026-12-22:** Stars: **212** · Forks: **43** · Open issues/PRs: **0** · Last commit: **2026-12-21** · Latest release: **v0.3.0** (2026-11-25) · Last push: 2026-12-21 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit 2026-12-21, last push 2026-12-21, latest release 25 November 2026 (v0.3.0); a fast-growing new repo with 212 stars and 0 open issues.
 
 ## Best practices
 - **Scenario:** Is my GPU compatible? → **How to use:** Run `nvidia-smi --query-gpu=name,memory.total --format=csv` first; if it's not a 4 GB Pascal card, skip the 12 GB download and follow the path in `docs/OTHER_GPUS.md`.

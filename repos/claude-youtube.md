@@ -29,8 +29,8 @@ Claude Code'a kurulan, tek `SKILL.md` orkestratörü 14 alt beceriyi `/youtube a
 - Platform verisi hızlı eskir + ücretli katmanlar: benchmark'lar 2024-2025 kaynaklarına dayanıyor; canlı anahtar kelime verisi için DataForSEO (komut başına ~0,002-0,04 $ iddiası), gerçek kapak görseli için Gemini anahtarlı NanoBanana MCP gerekiyor
 
 ## Repo sağlığı
-- Son commit: **2026-12-14** · Yıldız: **1.139** · Fork: **216** · Açık issue/PR: **5** · Son sürüm: **yok** (plugin 0.1.0)
-- Değerlendirme: bakımda — tek geliştiricili beta; ana dal Aralık'ta 14 Aralık commit'iyle kıpırdadı ve 23 Aralık'ta büyük 1.0.0 PR yığını açıldı, ama hiçbiri ana dala birleşmedi, sürüm ve test yok.
+- **Veri tarihi 2026-12-27:** Yıldız: **1.198** · Fork: **225** · Açık issue/PR: **5** · Son commit: [2026-12-14](https://github.com/AgriciDaniel/claude-youtube/commit/6b4b9d94c3b2c0f07058610a7d241fb2cea53c1e) · Son sürüm: yok · Son push: 2026-12-24 · Arşiv: hayır · [GitHub](https://github.com/AgriciDaniel/claude-youtube)
+- İlk incelemedeki değerlendirme: bakımda — tek geliştiricili beta; ana dal Aralık'ta 14 Aralık commit'iyle kıpırdadı ve 23 Aralık'ta büyük 1.0.0 PR yığını açıldı, ama hiçbiri ana dala birleşmedi, sürüm ve test yok.
 
 ## Best practices
 - **İlk deneme (API'siz):** Skill'i `~/.claude/skills/claude-youtube` altına kopyala, niş/boyut/hedefini ver ve `/youtube audit` + `/youtube ideate` ile başla → canlı veri kurmadan çıktı kalitesini ve şablon uyumunu gör

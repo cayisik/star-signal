@@ -31,8 +31,8 @@ Notlarınız Markdown dosyası olarak Obsidian kasasında kalır; ajan (Claude C
 - **Bakım yüzeyi geniş:** 53 modül, tek başına 8,2 bin satırlık `beyin_v3_yakala.py`; tam test paketi 13 dakika sürüyor ve CI'da macOS/Ubuntu timeout'u 15 dakika — dar pay, yavaş bir runner'da kırılabilir. Hata ayıklamak için Türkçe doküman okumak gerekiyor.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **1.505** · Fork: **150** · Açık issue/PR: **140** · Son commit: **2026-12-19** · Son sürüm: **v3.29.0** (2026-12-19) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — son commit 3 gün önce (2026-12-19) ve son sürüm v3.29.0 aynı gün çıktı; son push bugün, yıldız 15 günde 938'den 1.505'e çıktı.
+- **Veri tarihi 2026-12-22:** Yıldız: **1.505** · Fork: **150** · Açık issue/PR: **140** · Son commit: **2026-12-19** · Son sürüm: **v3.29.0** (2026-12-19) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — son commit 2026-12-19 ve son sürüm v3.29.0 aynı gün çıktı; son push 2026-12-22, yıldız 15 günde 938'den 1.505'e çıktı.
 
 ## Best practices
 - **Senaryo:** Mevcut Obsidian kasanız var, Claude Code kullanıyorsunuz → **Nasıl kullanılır:** Önce `install_v3.py --vault <kasa> --plan` ile yazılacak 76 dosyayı görün; kurulumdan sonra `git status` ile yalnız `CLAUDE.md`, `AGENTS.md` ve `.agents/`, `.claude/` altının değiştiğini doğrulayın.

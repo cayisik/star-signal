@@ -29,8 +29,8 @@ A YouTube content pack installed into Claude Code, where a single `SKILL.md` orc
 - Fast-aging platform data and paid layers: benchmarks rest on 2024-2025 sources; live keyword data needs DataForSEO (claimed ~$0.002-0.04 per command) and real thumbnail images need the NanoBanana MCP with a Gemini key
 
 ## Repo health
-- Last commit: **2026-12-14** · Stars: **1,139** · Forks: **216** · Open issues/PRs: **5** · Latest release: **none** (plugin 0.1.0)
-- Assessment: maintained — a single-developer beta; the main branch moved again with a December 14 commit and a large 1.0.0 PR stack opened on December 23, but nothing has merged to main yet and there is no release or test suite.
+- **Data as of 2026-12-27:** Stars: **1,198** · Forks: **225** · Open issues/PRs: **5** · Last commit: [2026-12-14](https://github.com/AgriciDaniel/claude-youtube/commit/6b4b9d94c3b2c0f07058610a7d241fb2cea53c1e) · Latest release: none · Last push: 2026-12-24 · Archived: no · [GitHub](https://github.com/AgriciDaniel/claude-youtube)
+- Original assessment: maintained — a single-developer beta; the main branch moved again with a December 14 commit and a large 1.0.0 PR stack opened on December 23, but nothing has merged to main yet and there is no release or test suite.
 
 ## Best practices
 - **First trial (no API):** Copy the skill into `~/.claude/skills/claude-youtube`, give your niche/size/goal, and start with `/youtube audit` + `/youtube ideate` → judge output quality and template fit before wiring up any live data

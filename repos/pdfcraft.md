@@ -30,8 +30,8 @@ PdfCraft, Adobe Acrobat'ın ücretsiz ve açık kaynak alternatifi olarak konuml
 - Marka/logo (ArtCraft) lisansı açık kaynak değil; çatallanmış sürümlerin logoları kaldırması gerekiyor. `pdfcrafttool` adlı JS/WASM projesiyle isim karışıklığı da yaşanıyor
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **24.187** · Fork: **8.162** · Açık issue/PR: **4.582** · Son commit: **2026-12-22** · Son sürüm: **v0.23.2** (2026-12-02) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit ve son push 2026-12-22'de (bugün), son sürüm v0.23.2 2026-12-02'de çıktı; 30 Eylül 2026'da açılan repo 24.187 yıldıza ulaştı ve günlük commit temposu sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **24.187** · Fork: **8.162** · Açık issue/PR: **4.582** · Son commit: **2026-12-22** · Son sürüm: **v0.23.2** (2026-12-02) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit ve son push 2026-12-22'de (2026-12-22), son sürüm v0.23.2 2026-12-02'de çıktı; 30 Eylül 2026'da açılan repo 24.187 yıldıza ulaştı ve günlük commit temposu sürüyor.
 
 ## Best practices
 - **Riskli belge düzenleme:** Redaksiyon veya kapsamlı metin düzenlemeden önce mutlaka dosyanın bir kopyasında çalış; tarayıcı (görüntü tabanlı) PDF'lerde redaksiyonu ayrı bir araçla doğrula.

@@ -30,8 +30,8 @@ In Chinese "高性价比人生指南" (High Cost-Effectiveness Life Guide): 785 
 - Does not solve the "I know it, but I don't do it" problem: the author also admits not doing most of the inventory; the book is an information tool, not a habit-change tool
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **79,851** · Forks: **7,082** · Open issues/PRs: **15** · Last commit: **2026-12-21** · Latest release: **epub-latest** (2026-09-18) · Last push: 2026-12-21 · Archived: no
-- Assessment: **active** — last commit 21 December 2026 (1 day ago), 79,851 stars; although the epub-latest release has stayed at 18 September 2026, content updates keep flowing as commits.
+- **Data as of 2026-12-22:** Stars: **79,851** · Forks: **7,082** · Open issues/PRs: **15** · Last commit: **2026-12-21** · Latest release: **epub-latest** (2026-09-18) · Last push: 2026-12-21 · Archived: no
+- Assessment (2026-12-22): **active** — last commit 21 December 2026 (2026-12-21), 79,851 stars; although the epub-latest release has stayed at 18 September 2026, content updates keep flowing as commits.
 
 ## Best practices
 - **If you live in China, before a specific decision:** Start on the online browse page filtering by cost "no money" and effort "none", then check the evidence grade and "who benefits" column; never mark an item 'done' without looking at the actual figure

@@ -30,8 +30,8 @@ unslop bir uygulama kütüphanesi değil, kodlama ajanına yüklenen talimatlar 
 - CC BY 4.0 atıf şartı: kopya/uyarlamada Damir Sokolovsky'ye kredi + repoya link gerekir
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **32.720** · Fork: **2.205** · Açık issue/PR: **5** · Son commit: **2026-12-18** · Son sürüm: **yok** · Son push: 2026-12-18 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit ve son push 2026-12-18 (4 gün önce); 2026-10-29'da açılan repo 32.720 yıldıza ulaşmış, ancak sürüm yayımlanmamış.
+- **Veri tarihi 2026-12-22:** Yıldız: **32.720** · Fork: **2.205** · Açık issue/PR: **5** · Son commit: **2026-12-18** · Son sürüm: **yok** · Son push: 2026-12-18 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit ve son push 2026-12-18; 2026-10-29'da açılan repo 32.720 yıldıza ulaşmış, ancak sürüm yayımlanmamış.
 
 ## Best practices
 - **Claude Code kurulumu:** `claude plugin install unslop --marketplace heydamir/unslop` çalıştır, yeni oturumda `/unslop bu dashboard` de. Eski `~/.claude/skills/` kopyası varsa sil; yoksa `/unslop` onu çalıştırır

@@ -33,8 +33,8 @@ DHH'nin "omakase" Linux dağıtımı: Arch tabanlı, Hyprland tiling pencereleri
 - **Repo boyutu ve katkı maliyeti:** ~1,25 GB ağırlıklı repo; kaynak katkısı için Quickshell/QML/Arch bilgisi gerekir.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **48.877** · Fork: **6.767** · Açık issue/PR: **7.979** · Son commit: **2026-12-22** · Son sürüm: **v4.6.1** (2026-12-10) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit ve son push bugün (2026-12-22), son sürüm 12 gün önce (v4.6.1, 2026-12-10); sürüm temposu sürüyor ancak 7.979 açık issue/PR bakım kapasitesinin çok üzerinde.
+- **Veri tarihi 2026-12-22:** Yıldız: **48.877** · Fork: **6.767** · Açık issue/PR: **7.979** · Son commit: **2026-12-22** · Son sürüm: **v4.6.1** (2026-12-10) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit ve son push 2026-12-22, son sürüm 2026-12-10 (v4.6.1, 2026-12-10); sürüm temposu sürüyor ancak 7.979 açık issue/PR bakım kapasitesinin çok üzerinde.
 
 ## Best practices
 - **Senaryo:** Apple Silicon Mac'te denemek → **Nasıl kullanılır:** Önce `omarchy-mac-installer` deposundaki `scripts/supported-models.json` ile modelinizi kontrol edin (M4+ desteklenmiyor); yedek alın, macOS 15+, boş alan ve güç/şebeke hazır olsun. Kurulum pre-release/rc; kurtarma anahtarı olmadığını bilerek ilerleyin.

@@ -28,8 +28,8 @@ Bu repo, iOS App Store ve Google Play için ASO (mağaza araması ve sayfa dön�
 - Örnek çıktılar ve takvimler model üretimi; ülke, kategori ve gerçek mağaza verisiyle doğrulanmadan kullanılmamalı
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **480** · Fork: **55** · Açık issue/PR: **8** · Son commit: **2026-05-19** · Son sürüm: **v1.1.0** (2026-05-19) · Son push: 2026-05-25 · Arşiv: hayır
-- Değerlendirme: **durgun** — son commit 2026-05-19 (217 gün önce), son push 2026-05-25; yaklaşık 7 aydır yeni commit veya sürüm yok.
+- **Veri tarihi 2026-12-22:** Yıldız: **480** · Fork: **55** · Açık issue/PR: **8** · Son commit: **2026-05-19** · Son sürüm: **v1.1.0** (2026-05-19) · Son push: 2026-05-25 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **durgun** — son commit 2026-05-19, son push 2026-05-25; yaklaşık 7 aydır yeni commit veya sürüm yok.
 
 ## Best practices
 - **Senaryo:** Yeni uygulama için metadata taslağı → **Nasıl kullanılır:** Taslağı al; alanları güncel mağaza sayaçlarında doğrula ve ürün iddialarını elle teyit et.

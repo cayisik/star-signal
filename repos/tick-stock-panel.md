@@ -33,8 +33,8 @@
 - **Güvenlik yüzeyi:** self-hosted servis + tarayıcı arayüzü + API anahtarları; erişim kontrolü ve ağ izolasyonu kullanıcıya kalıyor.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **9.274** · Fork: **2.281** · Açık issue/PR: **90** · Son commit: **2026-12-21** · Son sürüm: **v0.5.3** (2026-12-19) · Son push: 2026-12-21 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit 1 gün önce (2026-12-21) ve son sürüm v0.5.3 3 gün önce (2026-12-19); 19 günde yıldız 8.618'den 9.274'e çıkmış, sürüm temposu sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **9.274** · Fork: **2.281** · Açık issue/PR: **90** · Son commit: **2026-12-21** · Son sürüm: **v0.5.3** (2026-12-19) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit 2026-12-21 ve son sürüm v0.5.3 2026-12-19; 19 günde yıldız 8.618'den 9.274'e çıkmış, sürüm temposu sürüyor.
 
 ## Best practices
 - **Senaryo:** İlk kurulum → **Nasıl kullanılır:** Docker imajını sabit bir tag ile çek (latest değil), veriyi kalıcı bir volume'a bağla; ilk açılışta veri indirme/güncelleme işini tamamlamadan strateji çalıştırma.

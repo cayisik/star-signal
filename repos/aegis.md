@@ -30,8 +30,8 @@ Aegis bir çalışma zamanı güvenlik duvarı ya da kod tarayıcısı değil; k
 - **Tek geliştirici ağırlıklı:** 294 commit ana geliştiriciye, 21 commit ikinci katkıcıya ait; otobüs faktörü düşük. Claude Code tarafında SessionStart kancası bash çalıştırıyor (v2.15.0'da Windows launcher sertleştirildi).
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **1.470** · Fork: **85** · Açık issue/PR: **2** · Son commit: **2026-12-17** · Son sürüm: **v2.17.0** (2026-12-07) · Son push: 2026-12-21 · Arşiv: hayır
-- Değerlendirme: **aktif** — son commit 2026-12-17 (5 gün önce), v2.17.0 sürümü 2026-12-07'de yayımlandı; 1.470 yıldız ve yalnızca 2 açık issue ile bakım sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **1.470** · Fork: **85** · Açık issue/PR: **2** · Son commit: **2026-12-17** · Son sürüm: **v2.17.0** (2026-12-07) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — son commit 2026-12-17, v2.17.0 sürümü 2026-12-07'de yayımlandı; 1.470 yıldız ve yalnızca 2 açık issue ile bakım sürüyor.
 
 ## Best practices
 - **Senaryo:** DSH'ye kurulum → **Nasıl kullanılır:** `dsh plugin --profile web add "git+https://github.com/GanyuanRan/Aegis.git#v2.15.0"` ile sürümü sabitle; ardından paket kökünde `python scripts/aegis-doctor.py --write-config --json` çalıştır ve `"ok": true`, `"workspaceSupport": "available"`, `"configStatus": "configured"` üçlüsünü görmeden kurulumu tamam sayma. Doctor'ı hedef proje dizininde çalıştırma.

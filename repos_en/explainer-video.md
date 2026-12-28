@@ -31,8 +31,8 @@ doorlessai/explainer-video is a skill and engine set you can hand to coding agen
 - **Maintenance load is nearly one person:** almost all 46 commits are by `kaomei`; 6 open issues, little PR flow. The long-term sustainability of a fast-growing 300 MB catalog is uncertain
 
 ## Repo health
-- **Live (2026-12-23):** Stars: **5,621** · Forks: **897** · Open issues/PRs: **6** (6 issues, 0 PRs) · Last commit: **2026-12-20** · Latest release: **none** (no release/tag; `package.json` 4.0.0, CHANGELOG 1.0.0 / 2026-12-04) · Last push: 2026-12-20 · Archived: no
-- Assessment: **active** — opened on 6 December 2026, added the 132-example thumbnail gallery on 20 December; growing fast with 5.6k stars and 897 forks. But last commit was 3 days ago, there are no release tags and open issues can go unanswered — "active" reflects early-stage pace.
+- **Data as of 2026-12-23:** Stars: **5,621** · Forks: **897** · Open issues/PRs: **6** (6 issues, 0 PRs) · Last commit: **2026-12-20** · Latest release: **none** (no release/tag; `package.json` 4.0.0, CHANGELOG 1.0.0 / 2026-12-04) · Last push: 2026-12-20 · Archived: no
+- Assessment (2026-12-23): **active** — opened on 6 December 2026, added the 132-example thumbnail gallery on 20 December; growing fast with 5.6k stars and 897 forks. But last commit was 2026-12-20, there are no release tags and open issues can go unanswered — "active" reflects early-stage pace.
 
 ## Best practices
 - **Scenario:** First setup → **How to use:** Give the agent the setup command (`clone → npm install → link skills/explainer-video → read SKILL.md`) or run `npx skills add doorlessai/explainer-video`; confirm upfront that Node 20+, the Playwright dependency for headless Chromium, FFmpeg and Python 3 (edge-tts/numpy/scipy) are present. Install according to your own needs, not the promo sponsors.

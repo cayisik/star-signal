@@ -28,8 +28,8 @@ Coqui TTS (🐸TTS) is a Python library and training toolkit that packs deep-lea
 - **Cloning risk:** voice cloning requires the recorded speaker's explicit consent; a noisy/too-short reference gives robotic or broken output. Models also download from the network on first use — unpinned, the output can silently change
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **46,354** · Forks: **6,173** · Open issues/PRs: **4** (1 issue + 3 PRs) · Last commit: **2024-02-10** · Latest release: **v0.22.0 (2023-12-12)** · Last push: 2024-08-16 · Archived: no
-- Assessment: **stale** — official development stopped when the company shut down; meanwhile the community fork `idiap/coqui-ai-TTS` (`coqui-tts` PyPI package, v0.29.0 · 2026-12-17) keeps the same API and models maintained.
+- **Data as of 2026-12-22:** Stars: **46,354** · Forks: **6,173** · Open issues/PRs: **4** (1 issue + 3 PRs) · Last commit: **2024-02-10** · Latest release: **v0.22.0 (2023-12-12)** · Last push: 2024-08-16 · Archived: no
+- Assessment (2026-12-22): **stale** — official development stopped when the company shut down; meanwhile the community fork `idiap/coqui-ai-TTS` (`coqui-tts` PyPI package, v0.29.0 · 2026-12-17) keeps the same API and models maintained.
 
 ## Best practices
 - **Scenario:** A quick trial → **How to use:** In a Python 3.11 virtualenv run `pip install TTS`, then `TTS("tts_models/multilingual/multi-dataset/xtts_v2").to(device)` and `tts.tts_to_file(text="Hello world!", speaker_wav="sample.wav", language="en", file_path="output.wav")`; `speaker_wav` and `language` are mandatory for XTTS

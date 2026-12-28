@@ -19,7 +19,7 @@ Astryx, Meta'nın sekiz yıldır şirket içinde kullandığı (13.000+ uygulama
 - Stil kilidi yok: CSS önceden derli olduğu için Tailwind, CSS modules veya düz CSS ile `className` üzerinden özelleştirilebiliyor; StyleX'e geçmek şart değil
 - Ajan-öncelikli tasarım: `astryx init` kılavuzu `AGENTS.md`/`CLAUDE.md`'ye yazıyor; CLI'da docs, arama, şablon, iskelet ve codemod var (ayrıca MCP sunucusu)
 - Kaynağı sahiplenmek kolay: `swizzle` bir bileşenin tüm kaynağını projeye çıkarıyor; tema fork etmeden CSS custom property override'ı
-- Hızlı ve şeffaf geliştirme: son commit bugün (2026-12-23), son sürüm dün (v0.7.33); 13K+ kapanmış PR ve ayrıntılı sürüm notları
+- Hızlı ve şeffaf geliştirme: commit (2026-12-23), v0.7.33 sürümü (2026-12-22); 13K+ kapanmış PR ve ayrıntılı sürüm notları
 
 ## Dezavantajlar
 - Beta (0.x) ve hızlı değişim: v0.7.31 → v0.7.33 üç günde çıktı; her sürümde "Know before you upgrade" davranış değişiklikleri (SelectableCard göstergesi, FileInput boyutu, Spinner rolü vb.) ve `astryx upgrade --from ... --apply` codemod'u gerekiyor
@@ -30,8 +30,8 @@ Astryx, Meta'nın sekiz yıldır şirket içinde kullandığı (13.000+ uygulama
 - Tek şirket yönetiminde yol haritası: MIT olsa da yön Meta'nın; `lab`, `charts` ve `vega` gibi parçalar kararlı sürümde değil (yalnız `@canary`)
 
 ## Repo sağlığı
-- **Canlı (2026-12-23):** Yıldız: **37045** · Fork: **2812** · Açık issue/PR: **813** (345 issue + 468 PR) · Son commit: **2026-12-23** · Son sürüm: **v0.7.33** (2026-12-22) · Son push: 2026-12-23 · Arşiv: hayır
-- Değerlendirme: **aktif** — 9 Ocak 2026'da oluşturulan repo bugün hâlâ günlük commit alıyor; son üç sürüm üç günde yayınlandı, 13K+ kapanmış PR ve tek başına 4.7K commit'li ana geliştirici var. Yoğun geliştirme aynı zamanda hızlı API değişimi demek.
+- **Veri tarihi 2026-12-23:** Yıldız: **37045** · Fork: **2812** · Açık issue/PR: **813** (345 issue + 468 PR) · Son commit: **2026-12-23** · Son sürüm: **v0.7.33** (2026-12-22) · Son push: 2026-12-23 · Arşiv: hayır
+- Değerlendirme (2026-12-23): **aktif** — 9 Ocak 2026'da oluşturulan repo 2026-12-23 hâlâ günlük commit alıyor; son üç sürüm üç günde yayınlandı, 13K+ kapanmış PR ve tek başına 4.7K commit'li ana geliştirici var. Yoğun geliştirme aynı zamanda hızlı API değişimi demek.
 
 ## Best practices
 - **Yeni React 19 projesi + ajan ağırlıklı UI:** `npm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex` ve `-D @astryxdesign/cli`; `npx @astryxdesign/cli init` çalıştır, `package.json`'a `"astryx": "node node_modules/@astryxdesign/cli/clients/cli/bin/astryx.mjs"` scriptini ekle ki ajanlar CLI'ı sorunsuz çağırsın.

@@ -31,8 +31,8 @@ Runs Claude Code and Claude Desktop in a lightweight Debian 13 virtual machine (
 - Linux deployment involves extra setup steps and Intel Macs have a separate verification flow; as a fast-moving project, breaking-change risk is high.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **12,262** · Forks: **1,424** · Open issues/PRs: **240** · Last commit: **2026-12-21** · Latest release: **v0.2.8** (2026-12-22) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — last commit 2026-12-21, latest release v0.2.8 published on 2026-12-22 (today); growth continues with 12,262 stars and 240 open issues/PRs in 7 weeks.
+- **Data as of 2026-12-22:** Stars: **12,262** · Forks: **1,424** · Open issues/PRs: **240** · Last commit: **2026-12-21** · Latest release: **v0.2.8** (2026-12-22) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-22): **active** — last commit 2026-12-21, latest release v0.2.8 published on 2026-12-22; growth continues with 12,262 stars and 240 open issues/PRs in 7 weeks.
 
 ## Best practices
 - **First trial with a disposable account:** Test first with a non-sensitive project folder and a fresh Claude account; confirm all critical checks show "passed" in Cage's built-in network and isolation dashboard. Cross-check that outbound traffic actually exits from the proxy IP.

@@ -29,8 +29,8 @@ A desktop application (macOS, Windows, Linux) that stores your notes as plain Ma
 - **AGPL-3.0:** Licensing restriction for anyone looking to build a closed-source/hosted service on top of it. Folder management (drag-and-drop, file-explorer-style pane) and per-note git commits are also among open feature requests.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **20,730** · Forks: **1,437** · Open issues/PRs: **87** · Last commit: **2026-12-19** · Latest release: **v2026-12-04** (2026-12-04) · Last push: 2026-12-19 · Archived: no
-- Assessment: **active** — Last commit and last push 2026-12-19 (3 days ago), latest release v2026-12-04 (2026-12-04); despite 20,730 stars, development and release pace is live.
+- **Data as of 2026-12-22:** Stars: **20,730** · Forks: **1,437** · Open issues/PRs: **87** · Last commit: **2026-12-19** · Latest release: **v2026-12-04** (2026-12-04) · Last push: 2026-12-19 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and last push 2026-12-19, latest release v2026-12-04; despite 20,730 stars, development and release pace is live.
 
 ## Best practices
 - **Scenario:** Developer second brain + AI agent integration → **How to use:** Connect the vault to your own Git remote (GitHub/GitLab private repo); register the built-in MCP server with Claude Code/Codex CLI so agents can read and write notes directly.

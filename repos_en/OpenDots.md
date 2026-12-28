@@ -30,8 +30,8 @@ OpenDots is an application skeleton (template) released by CopilotKit as an open
 - **Weak call experience**: Outputs requested during a voice call don't arrive mid-call; progress isn't visible, and results land afterward.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **6,961** · Forks: **1,021** · Open issues/PRs: **82** · Last commit: **2026-12-17** · Latest release: **none** · Last push: 2026-12-19 · Archived: no
-- Assessment: **active** — Last commit 5 days ago (2026-12-17), last push 3 days ago (2026-12-19); a regular commit stream continues, but there is still no GitHub release.
+- **Data as of 2026-12-22:** Stars: **6,961** · Forks: **1,021** · Open issues/PRs: **82** · Last commit: **2026-12-17** · Latest release: **none** · Last push: 2026-12-19 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit 2026-12-17, last push 2026-12-19; a regular commit stream continues, but there is still no GitHub release.
 
 ## Best practices
 - **Scenario:** Personal research assistant where data must not leave your infra → **How to use:** Plan for a Team self-hosted license and your own Kubernetes/Postgres/Redis setup first; do not open chats with sensitive content on the free cloud plan.

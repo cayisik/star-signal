@@ -34,8 +34,9 @@
 - **Makinede kod çalıştırıyor:** Skill build ve script çalıştırdığı için kurmadan önce `awwwards/SKILL.md` okumanız öneriliyor (README bunu kendisi söylüyor)
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **2.060** · Fork: **107** · Açık issue/PR: **1** · Son commit: **2026-12-09** · Son sürüm: **yok** · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son push bugün (2026-12-22), son commit 2026-12-09 (13 gün önce); 2.060 yıldız, 107 fork ve yalnız 1 açık issue ile canlı geliştirme sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **2.060** · Fork: **107** · Açık issue/PR: **1** · Son commit: **2026-12-09** · Son sürüm: **yok** · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son push 2026-12-22, son commit 2026-12-09; 2.060 yıldız, 107 fork ve yalnız 1 açık issue ile canlı geliştirme sürüyor.
+
 ## Best practices
 
 - **Kişisel portfolyo:** `npx skills add juliobsz/skills -g` → yeni oturumda `/awwwards` → brief'e gerçek adınızı, işinizi, şehrinizi ve 2-3 gerçek projenizi yazın. Konsept placeholder'dan değil sizin hikayenizden çıkar

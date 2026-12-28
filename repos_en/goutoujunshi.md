@@ -30,8 +30,8 @@ Known in China as "狗头军师" (Goutoujunshi), this is a relationship advisor 
 - Sensitive data risk: providing real relationship/chat data is the user's responsibility; enabling memory creates a local personal profile file on the machine
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **10,971** · Forks: **1,098** · Open issues/PRs: **13** · Last commit: **2026-09-15** · Latest release: **none** · Last push: 2026-09-20 · Archived: no
-- Assessment: **stagnant** — Last commit 98 days ago (2026-09-15), last push 93 days ago (2026-09-20); no releases, development has been stopped for ~3 months.
+- **Data as of 2026-12-22:** Stars: **10,971** · Forks: **1,098** · Open issues/PRs: **13** · Last commit: **2026-09-15** · Latest release: **none** · Last push: 2026-09-20 · Archived: no
+- Assessment (2026-12-22): **stagnant** — Last commit 2026-09-15, last push 2026-09-20; no releases, development has been stopped for ~3 months.
 
 ## Best practices
 - **Quick install (Codex):** Clone into the skills directory (`~/.codex/skills/goutoujunshi`) → validate structure with `python3 scripts/validate_skill.py` → invoke with `$goutoujunshi`. For other agents (Claude Code/OpenCode), use the `skills` CLI or copy `SKILL.md` to the appropriate directory.

@@ -28,8 +28,8 @@ Günlük olarak yeni AI model, ürün, araç ve repo adlarını X, Hugging Face,
 - Akışta harici içeriklerin modele gönderilmesi söz konusu; hangi verinin hangi sağlayıcıya gittiğini ve anahtar izinlerini gözden geçirmek gerekir
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **2.302** · Fork: **674** · Açık issue/PR: **5** · Son commit: **2026-12-14** · Son sürüm: **v0.8.0** (2026-11-26) · Son push: 2026-12-14 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit 2026-12-14 (8 gün önce), son sürüm 2026-11-26 (v0.8.0); 2.302 yıldıza ulaşan düzenli geliştirme temposu sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **2.302** · Fork: **674** · Açık issue/PR: **5** · Son commit: **2026-12-14** · Son sürüm: **v0.8.0** (2026-11-26) · Son push: 2026-12-14 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit 2026-12-14, son sürüm 2026-11-26 (v0.8.0); 2.302 yıldıza ulaşan düzenli geliştirme temposu sürüyor.
 
 ## Best practices
 - **İlk deneme:** Önce ücretsiz Hugging Face/GitHub/sitemap sinyallerini çalıştır; ücretli kaynakları açmadan maliyet ve API ayarlarını incele.

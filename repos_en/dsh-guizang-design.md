@@ -31,8 +31,8 @@ Bundles five skills from Chinese content creator 歸藏 into a single DSH plugin
 - **Skill snapshots pinned to fixed commits:** updates in the standalone repos reach the plugin with a delay; manually editing the `skills/` directory is not supported
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **1,291** · Forks: **69** · Open issues/PRs: **11** · Last commit: **2026-11-30** · Latest release: **none** · Last push: 2026-11-30 · Archived: no
-- Assessment: **active** — last commit 30 November 2026 (22 days ago); stars reached 1,291, but no GitHub release and 11 open issues/PRs exist.
+- **Data as of 2026-12-22:** Stars: **1,291** · Forks: **69** · Open issues/PRs: **11** · Last commit: **2026-11-30** · Latest release: **none** · Last push: 2026-11-30 · Archived: no
+- Assessment (2026-12-22): **active** — last commit 30 November 2026 (2026-11-30); stars reached 1,291, but no GitHub release and 11 open issues/PRs exist.
 
 ## Best practices
 - **Initial setup:** Install the plugin via the UI and click "enable immediately" (if you dismiss it, the plugin stays installed but disabled). Then run `npx playwright install chromium` and set `CHROME_PATH` if PDF export is needed; generate a small test card before your first real job.

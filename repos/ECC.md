@@ -31,8 +31,8 @@ Kendisini "agent harness performans optimizasyon sistemi" olarak tanımlıyor: b
 - **Kaldırma zorluğu:** derin entegrasyon, sorun çıktığında temiz çıkışı zorlaştırabilir.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **326.426** · Fork: **47.668** · Açık issue/PR: **212** · Son commit: **2026-12-21** · Son sürüm: **v2.2.3** (2026-10-01) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit 2026-12-21 (1 gün önce) ve son push 2026-12-22; 326.426 yıldız/47.668 fork'a ulaşmış ancak son sürüm v2.2.3 2026-10-01'de kalmış (82 gün) ve 212 açık issue/PR birikmiş.
+- **Veri tarihi 2026-12-22:** Yıldız: **326.426** · Fork: **47.668** · Açık issue/PR: **212** · Son commit: **2026-12-21** · Son sürüm: **v2.2.3** (2026-10-01) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit 2026-12-21 ve son push 2026-12-22; 326.426 yıldız/47.668 fork'a ulaşmış ancak son sürüm v2.2.3 2026-10-01'de kalmış (82 gün) ve 212 açık issue/PR birikmiş.
 
 ## Best practices
 - **Senaryo:** İlk kurulum → **Nasıl kullanılır:** Tümünü kurma. Önce `skills/` ve güvenlik kurallarını oku, yalnızca ihtiyacın olan 3–5 modülü allowlist ile al.

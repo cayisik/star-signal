@@ -30,8 +30,8 @@ herdr, terminalde çalışan kodlama ajanlarını (Claude Code, Codex, Cursor, O
 - **Katkı eşiği yüksek:** Kod tabanı devasa ve Rust; hata bulup PR göndermek isteyen biri için öğrenme eğrisi dik
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **56.146** · Fork: **4.520** · Açık issue/PR: **632** · Son commit: **2026-12-05** · Son sürüm: **v0.9.5** (2026-10-14) · Son push: 2026-12-05 · Arşiv: hayır
-- Değerlendirme: **aktif** — son commit 5 Aralık 2026 (17 gün önce) ve yıldız 56 bine çıkmış; son sürüm v0.9.5 14 Ekim 2026'da kalmış, sürüm temposu yavaşlamış.
+- **Veri tarihi 2026-12-22:** Yıldız: **56.146** · Fork: **4.520** · Açık issue/PR: **632** · Son commit: **2026-12-05** · Son sürüm: **v0.9.5** (2026-10-14) · Son push: 2026-12-05 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — son commit 5 Aralık 2026 (2026-12-05) ve yıldız 56 bine çıkmış; son sürüm v0.9.5 14 Ekim 2026'da kalmış, sürüm temposu yavaşlamış.
 
 ## Best practices
 - **Senaryo:** Paralel ajan çalıştırıp hangisinin onay beklediğini kaçırmamak → **Nasıl kullanılır:** `herdr agent list` ile durumları çek; script'te `herdr agent wait <ajan> --until blocked --timeout 300000` ile bloklanana kadar bekle, zaman aşımında bildirim at.

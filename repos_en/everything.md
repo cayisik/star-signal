@@ -31,8 +31,8 @@ A monorepo launched by the Puter team aiming to "rewrite the world's software fr
 - Large monorepo (~490 MB); cloning the entire repo is slow
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **11,291** · Forks: **1,270** · Open issues/PRs: **76** · Last commit: **2026-12-18** · Latest release: **none** · Last push: 2026-12-18 · Archived: no
-- Assessment: **active** — last commit and last push 4 days ago (2026-12-18); development continues regularly even though no release is published.
+- **Data as of 2026-12-22:** Stars: **11,291** · Forks: **1,270** · Open issues/PRs: **76** · Last commit: **2026-12-18** · Latest release: **none** · Last push: 2026-12-18 · Archived: no
+- Assessment (2026-12-22): **active** — last commit and last push 2026-12-18; development continues regularly even though no release is published.
 
 ## Best practices
 - **Try the demo first, clone second:** Open the `*.puter.com` demo for the app you care about to see if it meets expectations, then clone/copy just `src/<app>`. Avoid downloading the whole repo.

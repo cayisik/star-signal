@@ -31,8 +31,8 @@ DeskDive is a single-binary local desktop control tool for Linux (X11 + Wayland)
 - **Quality claims are self-measured:** benchmarks come from the project team's own hardware; no independent third-party verification yet. The "OpenAI Skydive alternative" comparison is also written as of 20 December 2026
 
 ## Repo health
-- **Live (2026-12-23):** Stars: **5,637** · Forks: **639** · Open issues/PRs: **58** (32 issues + 26 PRs) · Last commit: **2026-12-23** · Latest release: **v0.4.2** (2026-12-21; main is preparing 0.5.0) · Last push: 2026-12-23 · Archived: no
-- Assessment: **active** — an 8-day-old repo that took multiple commits today; five releases shipped between 16–21 December and contribution flow is lively. Still, the single maintainer and fast architecture churn keep early-stage stability risk alive.
+- **Data as of 2026-12-23:** Stars: **5,637** · Forks: **639** · Open issues/PRs: **58** (32 issues + 26 PRs) · Last commit: **2026-12-23** · Latest release: **v0.4.2** (2026-12-21; main is preparing 0.5.0) · Last push: 2026-12-23 · Archived: no
+- Assessment (2026-12-23): **active** — an 8-day-old repo that took multiple commits 2026-12-23; five releases shipped between 16–21 December and contribution flow is lively. Still, the single maintainer and fast architecture churn keep early-stage stability risk alive.
 
 ## Best practices
 - **Scenario:** First setup with an agent → **How to use:** Have the agent read `skills/deskdive/SKILL.md`, or manually: download the platform archive + `SHA256SUMS` from the release, verify the hash, extract; run `deskdive doctor --json` and `deskdive self-check`; on macOS clear quarantine and grant Screen Recording + Accessibility.

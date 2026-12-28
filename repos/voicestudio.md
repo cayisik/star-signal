@@ -32,8 +32,8 @@ Sesi buluta göndermeden, kendi bilgisayarında konuşma üreten bir masaüstü 
 - **"646 dil" motorun iddiası:** Dil sayısı ve kalite motordan motora değişiyor; Türkçe kalitesi seçtiğin motora bağlı, sabit değil.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **133.540** · Fork: **14.999** · Açık issue/PR: **24** · Son commit: **2026-12-22** · Son sürüm: **v0.6.1** (2026-12-12) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit ve push bugün (2026-12-22), son sürüm v0.6.1 10 gün önce (2026-12-12), yıldız 121.986 → 133.540; taşındı: debpalash/voicestudio → debpalash/VoiceStudio (yalnızca harf büyüklüğü).
+- **Veri tarihi 2026-12-22:** Yıldız: **133.540** · Fork: **14.999** · Açık issue/PR: **24** · Son commit: **2026-12-22** · Son sürüm: **v0.6.1** (2026-12-12) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit ve push 2026-12-22, son sürüm v0.6.1 2026-12-12, yıldız 121.986 → 133.540; taşındı: debpalash/voicestudio → debpalash/VoiceStudio (yalnızca harf büyüklüğü).
 
 ## Best practices
 - **Senaryo:** Apple Silicon Mac'te ilk kurulum → **Nasıl kullanılır:** `brew tap debpalash/tap && brew install --cask debpalash/tap/voicestudio`; açtıktan sonra Settings → Performance → Device bölümünde `mps` ve "GPU active" gördüğünü doğrula. İlk açılışta yalnız varsayılan OmniVoice modelini indir, diğer motorları ihtiyaç oldukça ekle.

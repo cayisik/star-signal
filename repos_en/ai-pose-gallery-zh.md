@@ -31,8 +31,8 @@ A reference library that consolidates three separate Japanese AI drawing referen
 - Bleeding-edge stack (React 19.3, TypeScript 7, Vite 8) and primary-author-heavy contributions (top contributor has 58 commits); no releases/tags
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **10,848** · Forks: **2,802** · Open issues/PRs: **19** · Last commit: **2026-12-19** · Latest release: **none** · Last push: 2026-12-19 · Archived: no
-- Assessment: **active** — last commit 2026-12-19 (3 days ago); opened on 2026-10-27, the repo reached 10,848 stars in ~2 months, no release/tag is published.
+- **Data as of 2026-12-22:** Stars: **10,848** · Forks: **2,802** · Open issues/PRs: **19** · Last commit: **2026-12-19** · Latest release: **none** · Last push: 2026-12-19 · Archived: no
+- Assessment (2026-12-22): **active** — last commit 2026-12-19; opened on 2026-10-27, the repo reached 10,848 stars in ~2 months, no release/tag is published.
 
 ## Best practices
 - **First trial (no setup):** Open the online demo first, pick pose/outfit/portrait, and download the 1800×1200 collage; check how closely the model follows the reference. No need to clone the code.

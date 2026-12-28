@@ -29,8 +29,8 @@ Claude Code ve Claude.ai için hazırlanmış bir skill (yetenek dosyası). Kurd
 - CONTRIBUTING, changelog, test yok; açık issue 0 olduğu için bakım refleksi de görülemiyor
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **410** · Fork: **28** · Açık issue/PR: **0** · Son commit: **2026-10-04** · Son sürüm: **v1.0.0** (2026-10-04) · Son push: 2026-10-04 · Arşiv: hayır
-- Değerlendirme: **bakımda** — tek seferlik v1.0.0 yayınından (2026-10-04) bu yana 79 gündür commit yok; açık issue/PR bulunmuyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **410** · Fork: **28** · Açık issue/PR: **0** · Son commit: **2026-10-04** · Son sürüm: **v1.0.0** (2026-10-04) · Son push: 2026-10-04 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **bakımda** — tek seferlik v1.0.0 yayınından (2026-10-04) bu yana 79 gündür commit yok; açık issue/PR bulunmuyor.
 
 ## Best practices
 - **Senaryo:** Hero görsel / demo objesi → **Nasıl kullanılır:** Etkileşimi promptta netleştir: "iso figure of a kitchen timer with minute buttons and a display that counts down" gibi nesne + parça + çıktı kalıbını kullan.

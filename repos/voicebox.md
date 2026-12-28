@@ -31,8 +31,8 @@ jamiepine/voicebox, ElevenLabs (ses üretimi) ve WisprFlow (dikte) yerine geçme
 - **Geliştirme ortamı ağır:** kaynaktan derlemek için Bun, Rust, Python 3.12, Tauri ön koşulları, macOS'ta Xcode ve `just` gerekiyor; repo ~105 MB; tüm platformlarda eşit kalite/performans yok (Intel Mac, AMD RDNA 1 CPU'ya düşüyor, Intel Arc kaynaktan)
 
 ## Repo sağlığı
-- **Canlı (2026-12-23):** Yıldız: **63.516** · Fork: **8.083** · Açık issue/PR: **529** (418 issue, 111 PR) · Son commit: **2026-12-16** · Son sürüm: **v0.7.3** (2026-12-11) · Son push: 2026-12-16 · Arşiv: hayır
-- Değerlendirme: **aktif** — 25 Ocak 2026'da açıldı; 0.6.1 (27 Kasım), 0.7.0 (1 Aralık), 0.7.1–0.7.3 (2–11 Aralık) ile hızlı sürüm temposu; son commit'ten 7 gün geçmiş. 63 bin yıldıza rağmen katkının çoğu tek geliştiricide ve açık kayıt sayısı yüksek: bakımı zorlayan bir hızda büyüyor.
+- **Veri tarihi 2026-12-23:** Yıldız: **63.516** · Fork: **8.083** · Açık issue/PR: **529** (418 issue, 111 PR) · Son commit: **2026-12-16** · Son sürüm: **v0.7.3** (2026-12-11) · Son push: 2026-12-16 · Arşiv: hayır
+- Değerlendirme (2026-12-23): **aktif** — 25 Ocak 2026'da açıldı; 0.6.1 (27 Kasım), 0.7.0 (1 Aralık), 0.7.1–0.7.3 (2–11 Aralık) ile hızlı sürüm temposu; son commit 2026-12-16. 63 bin yıldıza rağmen katkının çoğu tek geliştiricide ve açık kayıt sayısı yüksek: bakımı zorlayan bir hızda büyüyor.
 
 ## Best practices
 - **Senaryo:** İlk kurulum → **Nasıl kullanılır:** Resmî sürümden (macOS DMG, Windows MSI, Linux AppImage/deb) veya `docker compose up` ile kur; macOS'ta erişilebilirlik + girdi izleme izinlerini ilk açılış sihirbazından ver. Modelleri tek tek seçip indir; disk/VRAM bütçene göre `VOICEBOX_MODELS_DIR`'ı harici diske yönlendir.

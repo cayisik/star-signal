@@ -31,7 +31,7 @@ omux, birden çok Claude Code / Codex oturumunu tek pencerede toplayan, SwiftUI 
 
 - **Apple Silicon + macOS 14+ zorunlu:** binary yalnız `arm64`. Evrensel sürüm talebi (#10) **27 Kasım'da kapatıldı** — "Intel'den talep yok, ileride ayrı bir `build.sh` değişikliği olarak dönebilir". Yani Intel desteği yol haritasında değil; Windows/Linux istemci de yok (uzak makine *host*'u Linux'ta çalışıyor, istemci değil)
 - **"Küçük indirme" iddiası göreli:** zip **35,2 MB**, dmg **37,0 MB**, kurulu uygulama **53 MB** (ana binary 22 MB + 13 MB'lık iki Linux host arşivi). Rakip Electron uygulamalarından küçük ama "5 MB terminal" beklentisiyle inen için sürpriz
-- **Çok genç ve hızlı:** 27 Ekim 2026'da açıldı, 32 günde 334 commit ve 25 sürüm (bugün v0.12.7). Arayüz kavramları sürümden sürüme değişiyor; `workspace.json` biçimi hâlâ oynayabilir
+- **Çok genç ve hızlı:** 27 Ekim 2026'da açıldı, 32 günde 334 commit ve 25 sürüm (inceleme sırasında v0.12.7). Arayüz kavramları sürümden sürüme değişiyor; `workspace.json` biçimi hâlâ oynayabilir
 - **Güvenlik hatası sınıfı tekrar ediyor:** 0.12.6 ajanın okuduğu metnin sayfada öğeye dönüşüp tıklanmasını (#73) kapatmıştı; 0.12.7 iki aynı sınıf açık daha kapattı — tüm oturumların tek `omux` token'ını paylaşması (bir oturum kardeşine `OMUX_TAB_ID` ile yazabiliyordu, #83) ve Changes notlarının ajan kapalıyken shell'de `$(…)` çalıştırması (#76). MCP sunucusu ekleme artık kendi penceresinde onay istiyor. Ajan çıktısını çalıştıran bir araçta bu sınıf hatanın 0.x boyunca tekrar etmesi normal; üretimde sürüm takibi şart
 - **Dış CLI'ların belgelenmemiş biçimlerine bağlı:** Claude Code transkriptleri (`~/.claude/projects`, `CLAUDE_CONFIG_DIR`), Codex thread'leri (Codex 0.165.0+), kota göstergesi Anthropic'in **belgelenmemiş** `/api/oauth/usage` ucuna ve Keychain'den okunan logine dayanıyor. Sağlayıcı biçimi değişirse transcript/istatistik kırılır
 - **Tek kişiye bağlı:** 334 commit'in 237'si (%71) sahibinde; 18 katkıcının çoğu tek PR. Kurumsal destek, SLA veya yol haritası taahhüdü yok. İsim çakışması da var: `Happenmass/omux` (TypeScript, tmux üstünde orkestrasyon) tamamen başka bir proje
@@ -39,8 +39,8 @@ omux, birden çok Claude Code / Codex oturumunu tek pencerede toplayan, SwiftUI 
 - Worktree'ler dosyayı ayırıyor ama portu ayırmıyor; iki oturumun sunucusu aynı portta çakışabiliyor
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **199** · Fork: **43** · Açık issue/PR: **4** · Son commit: **2026-12-21** · Son sürüm: **v0.13.2** (2026-12-21) · Son push: 2026-12-21 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit ve son sürüm dün (2026-12-21, v0.13.2), son push da aynı gün; haftalık hatta neredeyse günlük sürüm temposu sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **199** · Fork: **43** · Açık issue/PR: **4** · Son commit: **2026-12-21** · Son sürüm: **v0.13.2** (2026-12-21) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit ve son sürüm 2026-12-21 (v0.13.2), son push da aynı gün; haftalık hatta neredeyse günlük sürüm temposu sürüyor.
 
 ## Best practices
 

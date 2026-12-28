@@ -30,8 +30,8 @@ Magnitude, açık ağırlıklı LLM'leri (özellikle ultra seyrek MoE'leri) GPU 
 - **Ağır monorepo, dönüşmüş geçmiş:** Depo 2026-06'da açılmış, görünürlüğü Eylül 2026 sonundaki çıkarım motoru lansmanıyla gelmiş; `packages/agent`, `web`, `packages/sdk` eski ajan platformundan kalma. ~225 MB / 6.500+ dosya; derleme Rust, Bun ve CUDA/Metal araç zinciri istiyor; eski npm paketi kurulmamalı.
 
 ## Repo sağlığı
-- **Canlı (2026-12-23):** Yıldız: **24.473** · Fork: **2.064** · Açık issue/PR: **164** (128 issue + 36 PR) · Son commit: **2026-12-23** · Son sürüm: **@magnitudedev/cli@0.3.50** (2026-12-22) · Son push: 2026-12-23 · Arşiv: hayır
-- Değerlendirme: **aktif** — son commit bugün, son sürüm dün, iki günde beş patch; 24,4 bin yıldız ve 109 izleyici. Ancak gündem ağırlıkla hata düzeltme ve platform uyumu; 128 açık issue ve sık sürüm, hızlı hareket eden erken aşama ürün riskini gösteriyor.
+- **Veri tarihi 2026-12-23:** Yıldız: **24.473** · Fork: **2.064** · Açık issue/PR: **164** (128 issue + 36 PR) · Son commit: **2026-12-23** · Son sürüm: **@magnitudedev/cli@0.3.50** (2026-12-22) · Son push: 2026-12-23 · Arşiv: hayır
+- Değerlendirme (2026-12-23): **aktif** — son commit 2026-12-23, son sürüm 2026-12-22, iki günde beş patch; 24,4 bin yıldız ve 109 izleyici. Ancak gündem ağırlıkla hata düzeltme ve platform uyumu; 128 açık issue ve sık sürüm, hızlı hareket eden erken aşama ürün riskini gösteriyor.
 
 ## Best practices
 - **Senaryo:** Masaüstü + kodlama ajanı → **Nasıl kullanılır:** Kurulumu uygulamadan yap, ilk açılışta donanım ölçümünün bitmesini bekle, önerilen üç modelden birini indir; **Connections → Connect** ile ajanın komutunu kopyala, proje klasöründe çalıştır, ajanın model seçicisinden Magnitude modelini seç.

@@ -30,8 +30,8 @@ motionmaxxing is a skill directory that teaches motion graphics production to Cl
 - Style/genre limit: measurements are based on short SaaS launch clips (3–7s); statistics may not transfer to corporate/cinematic genres
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **2,350** · Forks: **249** · Open issues/PRs: **5** · Last commit: **2026-10-06** · Latest release: **none** · Last push: 2026-10-06 · Archived: no
-- Assessment: **maintained** — Last commit and last push stuck on 2026-10-06 (77 days ago); despite 2,350 stars, no new commit or release since opening day.
+- **Data as of 2026-12-22:** Stars: **2,350** · Forks: **249** · Open issues/PRs: **5** · Last commit: **2026-10-06** · Latest release: **none** · Last push: 2026-10-06 · Archived: no
+- Assessment (2026-12-22): **maintained** — Last commit and last push stuck on 2026-10-06; despite 2,350 stars, no new commit or release since opening day.
 
 ## Best practices
 - **Scenario:** Launch film from your website → **How to use:** `/motionmaxxing make a 20s launch film for <URL>; show the concept and storyboard first` — use the pre-build approval gate and ask at the concept stage while changes are cheap

@@ -31,8 +31,8 @@ DeskDive, Linux (X11 + Wayland), macOS ve Windows'ta çalışan tek ikililik, ye
 - **Kalite iddiaları kendi ölçümü:** Benchmark'lar proje ekibinin kendi donanımında; bağımsız üçüncü taraf doğrulaması henüz yok. "OpenAI Skydive alternatifi" karşılaştırması da 20 Aralık 2026 durumuna göre yazılmış
 
 ## Repo sağlığı
-- **Canlı (2026-12-23):** Yıldız: **5.637** · Fork: **639** · Açık issue/PR: **58** (32 issue + 26 PR) · Son commit: **2026-12-23** · Son sürüm: **v0.4.2** (2026-12-21; ana dal 0.5.0'a hazırlanıyor) · Son push: 2026-12-23 · Arşiv: hayır
-- Değerlendirme: **aktif** — 8 günlük repo, bugün birden çok commit almış; 16–21 Aralık arasında beş sürüm çıkmış ve katkı akışı canlı. Ancak tek bakımcı ve hızlı mimari değişim, kararlılık açısından erken aşama riskini sürdürüyor.
+- **Veri tarihi 2026-12-23:** Yıldız: **5.637** · Fork: **639** · Açık issue/PR: **58** (32 issue + 26 PR) · Son commit: **2026-12-23** · Son sürüm: **v0.4.2** (2026-12-21; ana dal 0.5.0'a hazırlanıyor) · Son push: 2026-12-23 · Arşiv: hayır
+- Değerlendirme (2026-12-23): **aktif** — 8 günlük repo, 2026-12-23 birden çok commit almış; 16–21 Aralık arasında beş sürüm çıkmış ve katkı akışı canlı. Ancak tek bakımcı ve hızlı mimari değişim, kararlılık açısından erken aşama riskini sürdürüyor.
 
 ## Best practices
 - **Senaryo:** Ajanla ilk kurulum → **Nasıl kullanılır:** Ajana `skills/deskdive/SKILL.md`'yi okut veya elle: sürümden platform arşivini + `SHA256SUMS` indir, hash'i doğrula, çıkar; `deskdive doctor --json` ve `deskdive self-check` çalıştır; macOS'ta karantinayı kaldırıp Ekran Kaydı + Erişilebilirlik izni ver.

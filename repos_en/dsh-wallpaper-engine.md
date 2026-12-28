@@ -31,8 +31,8 @@ Places local Wallpaper Engine wallpapers (Scene, Web, Video, Picture) behind the
 - Many settings (six tabs, glass/color/font/presets) increase the learning curve and misconfiguration surface; risk of conflicts with other UI/theme plugins
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **10,430** · Forks: **149** · Open issues/PRs: **14** · Last commit: **2026-12-21** · Latest release: **v1.5.4** (2026-12-13) · Last push: 2026-12-21 · Archived: no
-- Assessment: **active** — Last commit and last push 2026-12-21 (1 day ago), latest release v1.5.4 on 2026-12-13; reached ~10.4k stars in 4 months and a weekly release rhythm continues with 14 open issues.
+- **Data as of 2026-12-22:** Stars: **10,430** · Forks: **149** · Open issues/PRs: **14** · Last commit: **2026-12-21** · Latest release: **v1.5.4** (2026-12-13) · Last push: 2026-12-21 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and last push 2026-12-21, latest release v1.5.4 on 2026-12-13; reached ~10.4k stars in 4 months and a weekly release rhythm continues with 14 open issues.
 
 ## Best practices
 - **Initial setup (clean profile):** Fully close DSH → run `dsh plugin --profile desktop add dsh-plugin-wallpaper-engine` (`web` for web) → open it and test a lightweight Video or single image under `Settings → Wallpaper Engine → Wallpaper Library` before trying Scene wallpapers. If issues occur, isolate by disabling the `wallpaper-engine-glass` sub-package.

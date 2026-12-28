@@ -28,8 +28,8 @@ editonny, Claude Code veya Codex’e doğal dille talimat vererek video düzenle
 - Üçüncü taraf modeller, yazı tipleri ve medya birinci taraf MIT lisansına otomatik olarak dahil değil; yeniden dağıtımda ayrı lisanslara bakılmalı
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **868** · Fork: **109** · Açık issue/PR: **14** · Son commit: **2026-10-21** · Son sürüm: **yok** · Son push: 2026-10-21 · Arşiv: hayır
-- Değerlendirme: **bakımda** — son commit 2026-10-21 (62 gün önce), son push aynı gün; 90 günlük durgunluk sınırına yaklaşan sessizlik var ve GitHub Release yok.
+- **Veri tarihi 2026-12-22:** Yıldız: **868** · Fork: **109** · Açık issue/PR: **14** · Son commit: **2026-10-21** · Son sürüm: **yok** · Son push: 2026-10-21 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **bakımda** — son commit 2026-10-21, son push aynı gün; 90 günlük durgunluk sınırına yaklaşan sessizlik var ve GitHub Release yok.
 
 ## Best practices
 - **Senaryo:** İlk kez kurulum → **Nasıl kullanılır:** README’deki ajan kurulum isteğini veya terminal kurulumunu uygula; `doctor` ve sentetik örnek kontrolleri başarılı olmadan gerçek medyada çalıştırma.

@@ -31,8 +31,8 @@ Your notes remain Markdown files inside your Obsidian vault; in every session, t
 - **Large maintenance surface:** 53 modules, including the 8.2k-line `beyin_v3_yakala.py` alone; the full test suite takes 13 minutes and the CI macOS/Ubuntu timeout is 15 minutes — tight headroom that could break on a slower runner. Debugging requires reading Turkish documentation.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **1,505** · Forks: **150** · Open issues/PRs: **140** · Last commit: **2026-12-19** · Latest release: **v3.29.0** (2026-12-19) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — last commit 3 days ago (2026-12-19) and latest release v3.29.0 came out the same day; last push today, stars rose from 938 to 1,505 in 15 days.
+- **Data as of 2026-12-22:** Stars: **1,505** · Forks: **150** · Open issues/PRs: **140** · Last commit: **2026-12-19** · Latest release: **v3.29.0** (2026-12-19) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-22): **active** — last commit 2026-12-19 and latest release v3.29.0 came out the same day; last push 2026-12-22, stars rose from 938 to 1,505 in 15 days.
 
 ## Best practices
 - **Scenario:** You have an existing Obsidian vault and use Claude Code → **How to use:** Preview the 76 files to be written with `install_v3.py --vault <vault> --plan` first; after installation, run `git status` to verify only `CLAUDE.md`, `AGENTS.md`, and paths under `.agents/` and `.claude/` changed.

@@ -30,8 +30,8 @@ OpenWiki turns a code repository (or your personal knowledge sources) into a lin
 - Personal mode only writes locally to `~/.openwiki/wiki`; team sharing and agent integrations do not yet support the personal brain
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **18,435** · Forks: **1,358** · Open issues/PRs: **265** · Last commit: **2026-12-20** · Latest release: **v0.11.0** (2026-12-20) · Last push: 2026-12-21 · Archived: no
-- Assessment: **active** — Last commit 2026-12-20, v0.11.0 released the same day and last push 2026-12-21; opened on 22 June 2026, the repo reached 18,435 stars and weekly release pace continues.
+- **Data as of 2026-12-22:** Stars: **18,435** · Forks: **1,358** · Open issues/PRs: **265** · Last commit: **2026-12-20** · Latest release: **v0.11.0** (2026-12-20) · Last push: 2026-12-21 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit 2026-12-20, v0.11.0 released the same day and last push 2026-12-21; opened on 22 June 2026, the repo reached 18,435 stars and weekly release pace continues.
 
 ## Best practices
 - **First trial (agent integration):** `npm i -g openwiki` → `openwiki integrations install claude` (or codex/opencode) → restart the agent → "Initialize this repository's OpenWiki from the current source and tests." This path requires no extra API keys and produces a clean wiki under `openwiki/` per repo. If you don't want a global install, use `pi install --local npm:openwiki` for Pi.

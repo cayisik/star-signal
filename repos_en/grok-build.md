@@ -30,8 +30,8 @@ Grok Build (`grok`) is SpaceXAI's terminal-based AI coding agent: it understands
 - No releases on GitHub (404); version tracking requires checking `x.ai/build/changelog`
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **28,363** · Forks: **5,312** · Open issues/PRs: **0** · Last commit: **2026-09-29** · Latest release: **none** · Last push: 2026-09-29 · Archived: no
-- Assessment: **maintained** — Last commit and last push 84 days ago (2026-09-29); mirroring has stopped with 6 days until the 90-day stagnation threshold, no GitHub release.
+- **Data as of 2026-12-22:** Stars: **28,363** · Forks: **5,312** · Open issues/PRs: **0** · Last commit: **2026-09-29** · Latest release: **none** · Last push: 2026-09-29 · Archived: no
+- Assessment (2026-12-22): **maintained** — Last commit and last push 2026-09-29; mirroring has stopped with 6 days until the 90-day stagnation threshold, no GitHub release.
 
 ## Best practices
 - **Scenario:** First trial on a copy of the main repo → **How to use:** Install the prebuilt binary (`curl -fsSL https://x.ai/cli/install.sh | bash`), run headless `grok -p "..."` for a one-off task to observe permission/checkpoint behavior; only move to your production repo once you trust it.

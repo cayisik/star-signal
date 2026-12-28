@@ -34,8 +34,8 @@ Superpowers, kodlama ajanına (Claude Code, Codex, Cursor, OpenCode, Gemini CLI 
 
 ## Repo sağlığı
 
-- **Canlı (2026-12-23):** Yıldız: **342.512** · Fork: **30.341** · Açık issue/PR: **244** (174 issue + 70 PR) · Son commit: **2026-12-12** · Son sürüm: **v7.1.0** (2026-12-12) · Son push: 2026-12-18 · Arşiv: hayır
-- Değerlendirme: **aktif** — son sürüm 11 gün önce, son push 5 gün önce, son commit Aralık 2026'da; 2025-10'dan bu yana hızlı ve düzenli sürüm ritmi sürüyor.
+- **Veri tarihi 2026-12-23:** Yıldız: **342.512** · Fork: **30.341** · Açık issue/PR: **244** (174 issue + 70 PR) · Son commit: **2026-12-12** · Son sürüm: **v7.1.0** (2026-12-12) · Son push: 2026-12-18 · Arşiv: hayır
+- Değerlendirme (2026-12-23): **aktif** — son sürüm 2026-12-12, son push 2026-12-18, son commit Aralık 2026'da; 2025-10'dan bu yana hızlı ve düzenli sürüm ritmi sürüyor.
 
 ## Best practices
 

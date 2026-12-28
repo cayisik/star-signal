@@ -32,8 +32,8 @@ Kodlama ajanlarına tasarım dili kazandıran bir komut seti. `npx impeccable in
 - Ajanın "tasarım zevkini" gerçekten geliştirdiğine dair bağımsız ölçüm yok — etki büyük ölçüde anekdotal.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **129.386** · Fork: **7.922** · Açık issue/PR: **78** · Son commit: **2026-12-22** · Son sürüm: **engine-v0.1.55** (2026-12-21) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit bugün (2026-12-22), son sürüm engine-v0.1.55 dün (2026-12-21) çıkmış; günlük commit ve sürüm temposu sürüyor, yıldız 129 bini aşmış.
+- **Veri tarihi 2026-12-22:** Yıldız: **129.386** · Fork: **7.922** · Açık issue/PR: **78** · Son commit: **2026-12-22** · Son sürüm: **engine-v0.1.55** (2026-12-21) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit 2026-12-22, son sürüm engine-v0.1.55 2026-12-21 çıkmış; günlük commit ve sürüm temposu sürüyor, yıldız 129 bini aşmış.
 
 ## Best practices
 - **Senaryo:** İlk kurulum → **Nasıl kullanılır:** Proje kökünde `npx impeccable install`, ajanı yeniden yükle, `/impeccable init` çalıştır; sürümü sabitle (`cli-v4.9.2`) ve yükseltmeyi planlı yap.

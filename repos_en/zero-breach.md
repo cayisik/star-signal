@@ -27,8 +27,8 @@ Zero Breach is a local scanner that checks published indicators associated with 
 - Before running in a sensitive security context, users must verify the source and the downloaded file's signature/hash, and must not treat the scan as a security guarantee
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **1,345** · Forks: **112** · Open issues/PRs: **2** · Last commit: **2026-10-20** · Latest release: **v0.1.8** (2026-10-20) · Last push: 2026-10-20 · Archived: no
-- Assessment: **maintained** — Last commit and last push 63 days ago (2026-10-20), latest release v0.1.8 (2026-10-20); development stopped after the first week.
+- **Data as of 2026-12-22:** Stars: **1,345** · Forks: **112** · Open issues/PRs: **2** · Last commit: **2026-10-20** · Latest release: **v0.1.8** (2026-10-20) · Last push: 2026-10-20 · Archived: no
+- Assessment (2026-12-22): **maintained** — Last commit and last push 2026-10-20, latest release v0.1.8 (2026-10-20); development stopped after the first week.
 
 ## Best practices
 - **Scenario:** Personal device suspected of being targeted by the campaign → **How to use:** Download from the official source, verify the signature and hash, close browsers, and carefully review uncovered areas in the report; seek expert assistance if serious suspicion remains.

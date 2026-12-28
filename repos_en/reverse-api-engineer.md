@@ -17,7 +17,7 @@ You give it a site and a target ("pull all jobs from Apple's careers page"), a b
 - **Multi-agent choice:** Claude by default; OpenCode, Codex, Cursor, Copilot, Hermes also supported. On the OpenCode side, free-model and local Ollama paths cut or remove the per-run API bill
 - **Scriptable:** `--json`/`--json-stream` output, 0/1/2 exit codes, and an agent skill (`npx skills add kalil0321/reverse-api-engineer`) let other agents drive the CLI too
 - **Privacy options:** in "isolated" mode the HAR is reduced locally to request structure only, credentials are masked, only a local Ollama model sees it, and no client is written before a secret scan passes; in the new version cookies/tokens are kept in `.env`
-- **Actually maintained:** versioned PyPI install (`uv tool install reverse-api-engineer`), latest release v0.18.0 came out yesterday, last commit today; error messages and `--json` error types get clearer every release
+- **Actually maintained:** versioned PyPI install (`uv tool install reverse-api-engineer`), v0.18.0 came out on December 21, 2026; error messages and `--json` error types get clearer every release
 
 ## Cons
 - **Model cost:** the tool is free (MIT) but the default Claude is paid; a publicly disclosed capture cost about $2.88. Free/weak models and Ollama may produce a poor or incomplete client on long traffic; Ollama needs 64K+ context
@@ -28,8 +28,8 @@ You give it a site and a target ("pull all jobs from Apple's careers page"), a b
 - **Legal and terms risk:** many sites ban automated extraction in their terms; personal data triggers KVKK/GDPR. Work only with permitted or public data. Open-issue notes on speed (~3s startup), a fixed 600s wait, and unhandled 429/5xx are still open
 
 ## Repo health
-- Last commit: **2026-12-22** · Stars: **7,498** · Forks: 764 · Open issues: 17 · Latest release: **v0.18.0 (2026-12-21)**
-- Assessment: **active** — opened 23 December 2025, ~7.5K stars in about a year; latest release yesterday, last commit today. Most contributions concentrate on a single developer (655 commits), i.e. fast maintenance but also key-person risk.
+- **Data as of 2026-12-27:** Stars: **13,546** · Forks: **1,245** · Open issues/PRs: **23** · Last commit: [2026-12-26](https://github.com/kalil0321/reverse-api-engineer/commit/523fa9809818e04a296859d47a7f111666c966fb) · Latest release: [v0.19.0](https://github.com/kalil0321/reverse-api-engineer/releases/tag/v0.19.0) (2026-12-23) · Last push: 2026-12-26 · Archived: no · [GitHub](https://github.com/kalil0321/reverse-api-engineer)
+- Original assessment: **active** — opened 23 December 2025, ~7.5K stars in about a year; latest release 2026-12-21, last commit 2026-12-22. Most contributions concentrate on a single developer (655 commits), i.e. fast maintenance but also key-person risk.
 
 ## Best practices
 - **Scenario:** A job site with no official API → **How to use:** Run a pre-check with `agent --dry-run` first; phrase the target as data, not clicks ("all open roles including title, location, team, and pagination"). On public data, capture with HAR via the `auto` provider so you can fix it later with `engineer` without re-walking the site.

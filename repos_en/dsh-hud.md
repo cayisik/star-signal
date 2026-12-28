@@ -29,8 +29,8 @@ Adds a status indicator button to the composer toolbar; clicking it opens a tab 
 - Version matrix in the README lags behind: requirements still describe `v1.8.1` while the latest release is `v1.9.3`; npm has a 0.1.0 package under the same name, while the README installs from GitHub.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **10** · Forks: **2** · Open issues/PRs: **5** · Last commit: **2026-12-15** · Latest release: **v1.9.15** (2026-12-15) · Last push: 2026-12-15 · Archived: no
-- Assessment: **active** — last commit and v1.9.15 release came out on 15 December 2026 (7 days ago); release pace continues, 5 open issues/PRs.
+- **Data as of 2026-12-22:** Stars: **10** · Forks: **2** · Open issues/PRs: **5** · Last commit: **2026-12-15** · Latest release: **v1.9.15** (2026-12-15) · Last push: 2026-12-15 · Archived: no
+- Assessment (2026-12-22): **active** — last commit and v1.9.15 release came out on 15 December 2026 (2026-12-15); release pace continues, 5 open issues/PRs.
 
 ## Best practices
 - **Scenario:** Local-only status → **How to use:** Set `DSH_HUD_BALANCE=off` (or `balanceMode: off` in panel settings); no outbound requests will be made.

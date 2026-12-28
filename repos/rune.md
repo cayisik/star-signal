@@ -30,8 +30,8 @@ Rune, OpenCode ekibinin (Anomaly) Rust ile yazdığı native UI çatısıdır. m
 - **Dokümantasyon ve demo:** canlı web demosu yok; README ve belgeler hızla değişen koda göre geride kalabiliyor; Windows'ta `dxcompiler.dll`/`d3dcompiler_47.dll` eksikliği gibi kurulum sürtünmeleri var
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **13.662** · Fork: **614** · Açık issue/PR: **198** · Son commit: **2026-12-22** · Son sürüm: **yok** · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit ve son push bugün (2026-12-22), 13.662 yıldız ve 614 fork'a rağmen hâlâ release yok; günlük commit temposu dev dalında sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **13.662** · Fork: **614** · Açık issue/PR: **198** · Son commit: **2026-12-22** · Son sürüm: **yok** · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit ve son push 2026-12-22, 13.662 yıldız ve 614 fork'a rağmen hâlâ release yok; günlük commit temposu dev dalında sürüyor.
 
 ## Best practices
 - **Ajanla UI geliştirme:** Ajana "Build me a X with Rune (github.com/anomalyco/rune). Start from examples/hello and check your work headlessly." komutunu ver; `examples/hello`, `examples/README.md` ve `crates/rune/README.md` başlangıç noktası olsun, her değişiklikte `--snap` + `--tree` ile doğrula.

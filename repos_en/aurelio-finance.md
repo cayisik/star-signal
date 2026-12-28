@@ -32,8 +32,8 @@ Aurelio is a wealth management and financial planning app that keeps your record
 - Nearly all of its 3.4k stars arrived in the last 9 days — a viral spike, not maturity
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **332** · Forks: **46** · Open issues/PRs: **0** · Last commit: **2026-10-30** · Latest release: **none** · Last push: 2026-10-30 · Archived: no
-- Assessment: **maintained** — last commit and last push 30 October 2026 (53 days ago), no release and 0 open issues/PRs; development has been stopped for two months with 332 stars/46 forks.
+- **Data as of 2026-12-22:** Stars: **332** · Forks: **46** · Open issues/PRs: **0** · Last commit: **2026-10-30** · Latest release: **none** · Last push: 2026-10-30 · Archived: no
+- Assessment (2026-12-22): **maintained** — last commit and last push 30 October 2026 (2026-10-30), no release and 0 open issues/PRs; development has been stopped for two months with 332 stars/46 forks.
 
 ## Best practices
 - **New user evaluating Aurelio:** Try `./start.sh --demo` with the synthetic household first; decide whether you trust the UI and numbers before entering your own data.

@@ -28,8 +28,8 @@ Sphinx, Git hook’u olarak push öncesi değişiklikle ilgili bir yapay zekâ g
 - Kurulum için Node.js 22.19+, Git ve macOS/Linux/WSL gerekir; Windows yerel olarak desteklenmiyor, ayrıca yayımlanmış Release yok
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **518** · Fork: **24** · Açık issue/PR: **7** · Son commit: **2026-12-12** · Son sürüm: **yok** · Son push: 2026-12-12 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit 10 gün önce (2026-12-12) ve yıldız 3 haftada 512'den 518'e çıkmış; ancak GitHub release'i hâlâ yok ve repo tek kişilik.
+- **Veri tarihi 2026-12-22:** Yıldız: **518** · Fork: **24** · Açık issue/PR: **7** · Son commit: **2026-12-12** · Son sürüm: **yok** · Son push: 2026-12-12 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit 2026-12-12 ve yıldız 3 haftada 512'den 518'e çıkmış; ancak GitHub release'i hâlâ yok ve repo tek kişilik.
 
 ## Best practices
 - **Senaryo:** Kişisel geliştirme makinesine kurulum → **Nasıl kullanılır:** Global hook kapsamını ve mevcut hook zincirini gözden geçir; önce test reposunda kurup `sphinx doctor` çalıştır.

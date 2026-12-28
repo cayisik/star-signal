@@ -30,8 +30,8 @@ Laya bir dil modeli gibi metin yazmıyor; verdiğin metni (talep, e-posta, ilan,
 - **Popülerlik/muhasebe sinyali karışık:** ~36,5 bin yıldıza karşılık takipçi oranı düşük, bağımsız tartışma sınırlı; 125 açık issue arasında haftalardır kapanmayan doğruluk raporları var. "100+ dil" yalnızca 51 dilde ölçülmüş; atıf yapılan makale preprint (Preprints 2026), hakemli dergi değil.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **36.467** · Fork: **3.265** · Açık issue/PR: **125** · Son commit: **2026-12-19** · Son sürüm: **v0.6.0** (2026-12-09) · Son push: 2026-12-19 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit 2026-12-19 (3 gün önce), son sürüm v0.6.0 (2026-12-09) ve 36,5 bin yıldız; 125 açık issue/PR ile hızlı geliştirme dönemi sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **36.467** · Fork: **3.265** · Açık issue/PR: **125** · Son commit: **2026-12-19** · Son sürüm: **v0.6.0** (2026-12-09) · Son push: 2026-12-19 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit 2026-12-19, son sürüm v0.6.0 (2026-12-09) ve 36,5 bin yıldız; 125 açık issue/PR ile hızlı geliştirme dönemi sürüyor.
 
 ## Best practices
 - **Senaryo:** Destek triyajı → `Router(preload=True)` ile iki kontrol noktasını bellekte tut; tek `predict` çağrısında departman + aciliyet + churn sor; kararı `route`/`abstain`/`prediction_set` üzerinden ver, ham güvene göre eşik koyma. 20'den fazla seçenek varsa önce kısa liste kullan (issue #102'de BANKING77 %54,3 → %60,8).

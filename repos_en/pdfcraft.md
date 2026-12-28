@@ -30,8 +30,8 @@ PdfCraft is a desktop PDF reader and editor written in pure Rust, positioned as 
 - Brand/logo (ArtCraft) license is not open source; forks must remove logos. Name confusion also occurs with the JS/WASM project `pdfcrafttool`
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **24,187** · Forks: **8,162** · Open issues/PRs: **4,582** · Last commit: **2026-12-22** · Latest release: **v0.23.2** (2026-12-02) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — Last commit and last push on 2026-12-22 (today), latest release v0.23.2 came out on 2026-12-02; opened on 30 September 2026, the repo reached 24,187 stars and daily commit pace continues.
+- **Data as of 2026-12-22:** Stars: **24,187** · Forks: **8,162** · Open issues/PRs: **4,582** · Last commit: **2026-12-22** · Latest release: **v0.23.2** (2026-12-02) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and last push on 2026-12-22, latest release v0.23.2 came out on 2026-12-02; opened on 30 September 2026, the repo reached 24,187 stars and daily commit pace continues.
 
 ## Best practices
 - **Editing risky documents:** Always work on a copy before redacting or doing heavy text edits; verify redactions on scanned (image-based) PDFs with a separate tool.

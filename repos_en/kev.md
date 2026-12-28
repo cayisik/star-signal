@@ -33,8 +33,8 @@ Kev is a small family of "decision models" that reads a piece of text (support t
 - Primary benchmarks in the README use the author's own harness; since Jev's training data is unknown, this is not a controlled architectural comparison
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **10,938** · Forks: **772** · Open issues/PRs: **50** · Last commit: **2026-12-21** · Latest release: **kev-1.0** (2026-10-01) · Last push: 2026-12-21 · Archived: no
-- Assessment: **active** — Last commit and last push yesterday (2026-12-21); the only release kev-1.0 still dates from 2026-10-01, release pace is slow but development continues.
+- **Data as of 2026-12-22:** Stars: **10,938** · Forks: **772** · Open issues/PRs: **50** · Last commit: **2026-12-21** · Latest release: **kev-1.0** (2026-10-01) · Last push: 2026-12-21 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and last push 2026-12-21; the only release kev-1.0 still dates from 2026-10-01, release pace is slow but development continues.
 
 ## Best practices
 - **First test (zero setup cost):** `git clone` + `uv sync --extra serve` + `uv run --extra serve python -m kev.serve --run jaredpalmer/kev-4b --port 8009`. Send the sample support ticket from the README via `curl`; compare response distributions against 20–30 of your own real examples. The HF Space is enough for browser testing.

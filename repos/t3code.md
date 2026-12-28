@@ -30,8 +30,8 @@ t3code kendi ajanını üretmez; makinede zaten kurulu ve giriş yapılmış aja
 - **T3 Connect bulut rölesi ticari kapı:** ücretsizde 3 host makine; 10 makine için T3 Chat Pro, 100 için Premier gerekiyor. Tailscale/self-host ile aşılabilir ama "tamamen ücretsiz" değil; ayrıca relay'de 10 sn zaman aşımı (#50657) ve yerel ağda `http://` link reddi (#26840) gibi açık sorunlar var.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **107.991** · Fork: **17.975** · Açık issue: **2.117** · Açık PR: **3.442** (toplam 5.560) · Son commit: **2026-12-22** · Son sürüm: **v0.1.17** (2026-12-19; nightly günlük) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — olağanüstü hızlı; 19 günde yıldız 87,8k'dan 108k'ya çıkarken açık issue/PR kuyruğu 5.560'a ulaşmış. Katkı: 475 kayıtlı katkımcı (anonim e-postalarla 1.839); v0.1.17 = 2.562 değişiklik / 240 katkımcı; son 7 günde 1.269 issue açıldı / 1.119 kapandı, 4.908 PR açıldı / 3.020 merge; npm `t3` paketi ~46,6k indirme/hafta (14–20 Ara).
+- **Veri tarihi 2026-12-22:** Yıldız: **107.991** · Fork: **17.975** · Açık issue: **2.117** · Açık PR: **3.442** (toplam 5.560) · Son commit: **2026-12-22** · Son sürüm: **v0.1.17** (2026-12-19; nightly günlük) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — olağanüstü hızlı; 19 günde yıldız 87,8k'dan 108k'ya çıkarken açık issue/PR kuyruğu 5.560'a ulaşmış. Katkı: 475 kayıtlı katkımcı (anonim e-postalarla 1.839); v0.1.17 = 2.562 değişiklik / 240 katkımcı; son 7 günde 1.269 issue açıldı / 1.119 kapandı, 4.908 PR açıldı / 3.020 merge; npm `t3` paketi ~46,6k indirme/hafta (14–20 Ara).
 
 ## Best practices
 - **Senaryo:** Evdeki Mac mini / VPS'te ajan çalıştırıp gün içinde telefondan onay vermek → `t3 up` ile o makinede sunucuyu başlat, Tailscale ile bağlan, mobil uygulamayı eşleştir. T3 Connect'in 3 makine sınırına takılmamak için Tailscale tercih et.

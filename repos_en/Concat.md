@@ -30,8 +30,8 @@ Concat is a local video editor running on macOS, Windows, Linux, and Android wit
 - Platform note: official support covers macOS/Windows/Linux/Android; some promo mentions of "iPhone" don't match the README
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **29,029** · Forks: **3,536** · Open issues/PRs: **409** · Last commit: **2026-12-18** · Latest release: **v0.2.14** (2026-12-09) · Last push: 2026-12-21 · Archived: no
-- Assessment: **active** — Last commit 2026-12-18 (4 days ago), last push 2026-12-21, latest release v0.2.14 (2026-12-09); 29,029 stars in 4 months.
+- **Data as of 2026-12-22:** Stars: **29,029** · Forks: **3,536** · Open issues/PRs: **409** · Last commit: **2026-12-18** · Latest release: **v0.2.14** (2026-12-09) · Last push: 2026-12-21 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit 2026-12-18, last push 2026-12-21, latest release v0.2.14 (2026-12-09); 29,029 stars in 4 months.
 
 ## Best practices
 - **Short-form video production:** Download auto-captions locally and calibrate once → add TTS/voice cloning → export 4K in H.264; with no watermarks or subscription gates, it fits batch production pipelines well.

@@ -30,8 +30,8 @@ FrancoEscob/toolkit-video-ia, Claude Code'a (AGENTS.md okuyan Codex gibi diğer 
 - **Uçtan uca kalite testi yok:** Otomatik doğrulama kurulum, araçlar ve `FRAME.md` şemasıyla sınırlı; kesim doğruluğu, altyazı senkronu ve görsel zevk "izle ve dinle" talimatına ve kullandığınız modelin rehberi ne kadar izlediğine bağlı
 
 ## Repo sağlığı
-- **Canlı (2026-12-23):** Yıldız: **3** · Fork: **0** · Açık issue/PR: **0** · Son commit: **2026-12-22** · Son sürüm: **yok** (release/tag yok, `package.json` sürümsüz (private)) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif (yeni)** — 1 günlük repo; 4 commit'in hepsi 22 Aralık'ta, CI 3 platformda çalışıyor, ancak topluluk ve bakım geçmişi henüz yok. "Aktif" burada erken aşama denemesi demek.
+- **Veri tarihi 2026-12-23:** Yıldız: **3** · Fork: **0** · Açık issue/PR: **0** · Son commit: **2026-12-22** · Son sürüm: **yok** (release/tag yok, `package.json` sürümsüz (private)) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-23): **aktif (yeni)** — 1 günlük repo; 4 commit'in hepsi 22 Aralık'ta, CI 3 platformda çalışıyor, ancak topluluk ve bakım geçmişi henüz yok. "Aktif" burada erken aşama denemesi demek.
 
 ## Best practices
 - **Senaryo:** İlk kurulum → **Nasıl kullanılır:** Node 22 ve FFmpeg'i doğrula, ~3 GB yer aç; repo'yu `~/toolkit-video-ia`'ya klonla ve `npm run instalar`'ı uzun zaman aşımıyla/arka planda çalıştır. Linux'ta tarayıcı açılmazsa rehberdeki `apt-get` kütüphanelerini kur. Kurulum "Todo listo" demeden işe başlama.

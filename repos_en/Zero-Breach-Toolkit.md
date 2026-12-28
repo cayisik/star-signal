@@ -33,8 +33,8 @@ A read-only triage tool that searches a user's own devices for **published trace
 - **False sense of security:** blocklists (`dist/`) are not detection; not a substitute for general antivirus/EDR. If a targeted attack is suspected, seek expert help (Access Now/Amnesty) first.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **5,607** · Forks: **579** · Open issues/PRs: **1** · Last commit: **2026-12-18** · Latest release: **v3.0.4** (2026-12-05) · Last push: 2026-12-18 · Archived: no
-- Assessment: **active** — Last commit 4 days ago (2026-12-18), last push 2026-12-18, latest release 5 December 2026 (v3.0.4); regular maintenance continues.
+- **Data as of 2026-12-22:** Stars: **5,607** · Forks: **579** · Open issues/PRs: **1** · Last commit: **2026-12-18** · Latest release: **v3.0.4** (2026-12-05) · Last push: 2026-12-18 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit 2026-12-18, last push 2026-12-18, latest release 5 December 2026 (v3.0.4); regular maintenance continues.
 
 ## Best practices
 - **Scenario:** Suspected targeted attack → **How to use:** Contact Access Now Digital Security Helpline or Amnesty Security Lab first; scanning can leave traces on the device. Run the tool only as supplementary triage under expert guidance.

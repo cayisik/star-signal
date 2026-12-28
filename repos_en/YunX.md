@@ -31,8 +31,8 @@ YunX (云析) is a share-link resolver and download manager for Android. It reco
 - The project is young (created August 2026), and high star growth may be hype-driven; no API maturity or long-term maintenance guarantee
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **11,325** · Forks: **532** · Open issues/PRs: **107** · Last commit: **2026-12-15** · Latest release: **v1.3.1** (2026-10-31) · Last push: 2026-12-15 · Archived: no
-- Assessment: **active** — Last commit and last push 7 days ago (2026-12-15), latest release 31 October 2026 (v1.3.1); development continues but the release cadence has slowed.
+- **Data as of 2026-12-22:** Stars: **11,325** · Forks: **532** · Open issues/PRs: **107** · Last commit: **2026-12-15** · Latest release: **v1.3.1** (2026-10-31) · Last push: 2026-12-15 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and last push 2026-12-15, latest release 31 October 2026 (v1.3.1); development continues but the release cadence has slowed.
 
 ## Best practices
 - **Pilot before suspicious links:** Test downloading a small, non-critical file from Quark/UC/Lanzou to verify speed and parsing before regular use. Never test a Baidu account holding your primary archive.

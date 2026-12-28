@@ -33,8 +33,8 @@ Converts Mermaid text into SVG without using Mermaid.js itself: it has its own p
 - **230 kB gzip is still non-trivial:** all types are in the main entry point; if you don't register only needed modules, you'll feel it in mobile budgets.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **5,099** · Forks: **159** · Open issues/PRs: **64** · Last commit: **2026-10-31** · Latest release: **1.13.0** (2026-10-31) · Last push: 2026-10-31 · Archived: no
-- Assessment: **maintained** — Last commit, latest release (1.13.0) and last push on 2026-10-31 (52 days ago); no new commits since the previous check on 3 December 2026, release pace has stopped.
+- **Data as of 2026-12-22:** Stars: **5,099** · Forks: **159** · Open issues/PRs: **64** · Last commit: **2026-10-31** · Latest release: **1.13.0** (2026-10-31) · Last push: 2026-10-31 · Archived: no
+- Assessment (2026-12-22): **maintained** — Last commit, latest release (1.13.0) and last push on 2026-10-31; no new commits since the previous check on 3 December 2026, release pace has stopped.
 
 ## Best practices
 - **Scenario:** Migrating from Mermaid → **How to use:** Render your own diagram set (your 10–20 most complex examples) with Pele and take screenshot diffs; don't switch code before verifying layout differences are acceptable.

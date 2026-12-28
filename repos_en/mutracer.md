@@ -30,8 +30,8 @@ MuTracer is an open-source engine that takes a Three.js scene and renders it in 
 - Megakernel (all bounces in a single pass) architecture can create ray divergence on the GPU; no temporal reuse across frames
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **275** · Forks: **36** · Open issues/PRs: **4** · Last commit: **2026-12-15** · Latest release: **v0.4.0** (2026-11-18) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — Last commit 2026-12-15, last push 2026-12-22 and latest release 2026-11-18 (v0.4.0); despite a single developer, a regular monthly pace continues.
+- **Data as of 2026-12-22:** Stars: **275** · Forks: **36** · Open issues/PRs: **4** · Last commit: **2026-12-15** · Latest release: **v0.4.0** (2026-11-18) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit 2026-12-15, last push 2026-12-22 and latest release 2026-11-18 (v0.4.0); despite a single developer, a regular monthly pace continues.
 
 ## Best practices
 - **Scenario:** glTF product viewer → **How to use:** Connect the scene with `THREESync`, start `RenderLoop`, and if needed clean up the converged frame with `loop.final.setDenoiser({ type: 'oidn' })`.

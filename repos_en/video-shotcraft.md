@@ -28,8 +28,8 @@ Just tell Claude Code or Codex "make a promo video for my product": the skill ca
 - Watch the version numbers: no tagged semver releases; the latest release tag is `showcase-media` for visuals, so reliable usage may require pinning a commit
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **28,314** · Forks: **2,568** · Open issues/PRs: **8** · Last commit: **2026-12-21** · Latest release: **showcase-media** (2026-09-01) · Last push: 2026-12-21 · Archived: no
-- Assessment: **active** — Last commit and last push 2026-12-21 (one day ago); the latest GitHub release is not a version tag but the showcase-media media tag dated 2026-09-01; stars 28,180 → 28,314.
+- **Data as of 2026-12-22:** Stars: **28,314** · Forks: **2,568** · Open issues/PRs: **8** · Last commit: **2026-12-21** · Latest release: **showcase-media** (2026-09-01) · Last push: 2026-12-21 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and last push 2026-12-21; the latest GitHub release is not a version tag but the showcase-media media tag dated 2026-09-01; stars 28,180 → 28,314.
 
 ## Best practices
 - **Fast first video (template path):** Say "make a launch video with the Ink Press template" → screenshots, copy, and logo slot into a verified template, much faster than building a storyboard from scratch.

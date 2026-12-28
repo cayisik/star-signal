@@ -22,7 +22,7 @@ pixelfx delivers game effects—fire, explosions, sword slashes, ice, lightning,
 - The Claude Code skill isn't just a prompt: it enforces searching the library first, drafting 3–5 sketches, actually opening and inspecting the rendered image, and iterating on fixes
 
 ## Cons
-- Very young and seemingly one-off: created October 30, 2026, last commit November 12, 2026 (~6 weeks quiet as of today); 0.x API with high breaking-change risk
+- Very young and seemingly one-off: created October 30, 2026, last commit November 12, 2026; 0.x API with high breaking-change risk
 - Not on the npm registry; installed via `npm i github:patch-gg/pixelfx`, making version pinning/updating rough; no official tags/releases (`package.json` is 0.3.1)
 - Known export bug: sprite sheets write premultiplied RGB for semi-transparent pixels, causing glows to render dark in Aseprite/Godot/Unity/Phaser (issue #4; fix in PR #17 is unmerged)
 - Effects drawn over a character are authored for a fixed 24×38 puppet; using them with your own character requires regenerating
@@ -31,8 +31,8 @@ pixelfx delivers game effects—fire, explosions, sword slashes, ice, lightning,
 - Stock effect durations/scales may not match your game's pacing and camera; trimming is almost mandatory for fast-paced combat (independent review)
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **13,627** · Forks: **1,693** · Open issues/PRs: **26** · Last commit: **2026-11-12** · Latest release: **none** · Last push: 2026-11-13 · Archived: no
-- Assessment: **maintained** — last commit 40 days ago, last push 39 days ago (2026-11-12/13) and no published GitHub release; despite 13.6K stars, development appears stopped for 6 weeks.
+- **Data as of 2026-12-22:** Stars: **13,627** · Forks: **1,693** · Open issues/PRs: **26** · Last commit: **2026-11-12** · Latest release: **none** · Last push: 2026-11-13 · Archived: no
+- Assessment (2026-12-22): **maintained** — last commit 2026-11-12, last push 2026-11-13 and no published GitHub release; despite 13.6K stars, development appears stopped for 6 weeks.
 
 ## Best practices
 - **Fast VFX for a browser game:** `npm i github:patch-gg/pixelfx` → set up `createFrame`/`ImageData` → run `createFx(effect, {x, y, palette, flip})` with `fx.update(dt)` + `fx.draw(frame, "back"|"front")` + `composite(...)`; use `createAct` for character hits and apply `act.shake` to the camera.

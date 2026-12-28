@@ -30,8 +30,8 @@ Univer is an Office SDK written in TypeScript for embedding a spreadsheet (Sheet
 - Large monorepo and dependency burden: requires Node >=22.18 (>=18.17 for headless), a React 18-based view layer, an `Intl.Segmenter` polyfill, and bundle size/performance tuning
 
 ## Repo health
-- **Live (2026-12-23):** Stars: **32,738** · Forks: **2,833** · Open issues/PRs: **200** (95 issues + 105 PRs) · Last commit: **2026-12-23** · Latest release: **v1.6.3** (2026-12-05; latest tag v1.7.0-alpha.2, 2026-12-17) · Last push: 2026-12-23 · Archived: no
-- Assessment: **active** — last commit today (23 December 2026), last push the same day, stable release on 5 December; over 2,100 closed issues and a weekly release cadence.
+- **Data as of 2026-12-23:** Stars: **32,738** · Forks: **2,833** · Open issues/PRs: **200** (95 issues + 105 PRs) · Last commit: **2026-12-23** · Latest release: **v1.6.3** (2026-12-05; latest tag v1.7.0-alpha.2, 2026-12-17) · Last push: 2026-12-23 · Archived: no
+- Assessment (2026-12-23): **active** — last commit 2026-12-23 (23 December 2026), last push the same day, stable release on 5 December; over 2,100 closed issues and a weekly release cadence.
 
 ## Best practices
 - **Embedding a sheet in a web app →** `pnpm add @univerjs/presets @univerjs/preset-sheets-core`; give the container `height: 100vh`, start the preset with `createUniver`, call `univerAPI.createWorkbook({})`; call `univer.dispose()` when the component unmounts.

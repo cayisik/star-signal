@@ -30,8 +30,8 @@ HydraDB, graf verisini (düğüm, etiket, tipli ilişki ve özellikler) S3 uyuml
 - Topluluk sinyali zayıf: 13 binden fazla yıldız ve 5.323 fork'a karşılık yalnızca 9 izleyici; yıldız sayısı olgunluk göstergesi sayılmamalı. Bu depo motor; ajan hafızası/GraphRAG için öne çıkarılan bulut ürünü ayrı ve ücretli ($25 / 30 gün deneme, sahiplenilmeyen veritabanı 30 günde silinir)
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **13.162** · Fork: **5.321** · Açık issue/PR: **223** · Son commit: **2026-12-18** · Son sürüm: **v0.6.0** (2026-12-15) · Son push: 2026-12-18 · Arşiv: hayır
-- Değerlendirme: **aktif** — son commit 18 Aralık 2026 (4 gün önce), son sürüm v0.6.0 15 Aralık 2026'da çıkmış; 223 açık issue/PR yükü yüksek ama geliştirme düzenli.
+- **Veri tarihi 2026-12-22:** Yıldız: **13.162** · Fork: **5.321** · Açık issue/PR: **223** · Son commit: **2026-12-18** · Son sürüm: **v0.6.0** (2026-12-15) · Son push: 2026-12-18 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — son commit 18 Aralık 2026 (2026-12-18), son sürüm v0.6.0 15 Aralık 2026'da çıkmış; 223 açık issue/PR yükü yüksek ama geliştirme düzenli.
 
 ## Best practices
 - **İlk deneme (Docker, tek düğüm):** `ghcr.io/hydra-db/hydradb:latest` imajını README'deki loopback'e bağlı, `CLOUD_PROVIDER=local`, `GRAPH_ALLOW_PLAINTEXT=true` ve 0600 izinli token dosyasıyla çalıştır → `/readyz` ile bekle → Neo4j Python sürücüsüyle `MERGE`/`MATCH` duman testi yap. Yalnız yerel geliştirme için; üretimde TLS'i aç (`GRAPH_ALLOW_PLAINTEXT` kaldır) ve token'ı secret manager'dan ver.

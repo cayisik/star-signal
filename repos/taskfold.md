@@ -30,8 +30,8 @@ Uzun DSH oturumlarında tamamlanan işleri adlandırılmış görevlere bölüp 
 - **Hızlı değişim ve CI yok:** 31 sürüm kısa sürede çıkmış; otomatik compaction ile etkileşim karmaşık (0.40.1'de düzeltilen takılı "folding…" satırı). Repo'da CI iş akışı görünmüyor.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **12** · Fork: **0** · Açık issue/PR: **0** · Son commit: **2026-12-03** · Son sürüm: **v0.40.1** (2026-11-03) · Son push: 2026-12-03 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit 19 gün önce (2026-12-03) olduğu için eşiğin içinde; ancak son sürüm v0.40.1 49 gün önce (2026-11-03) çıkmış ve 12 yıldız / 0 fork / 0 issue ile görünürlük düşük.
+- **Veri tarihi 2026-12-22:** Yıldız: **12** · Fork: **0** · Açık issue/PR: **0** · Son commit: **2026-12-03** · Son sürüm: **v0.40.1** (2026-11-03) · Son push: 2026-12-03 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit 2026-12-03 olduğu için eşiğin içinde; ancak son sürüm v0.40.1 2026-11-03 çıkmış ve 12 yıldız / 0 fork / 0 issue ile görünürlük düşük.
 
 ## Best practices
 - **Senaryo:** Kurulum → **Nasıl kullanılır:** `dsh plugin --profile desktop add dsh-taskfold@0.40.1` (Web için `--profile web`); sürümü pinle, 24 saat kuralını ve bozuk 0.37.7/0.38.0'ı atla; sonra host'u yeniden başlat.

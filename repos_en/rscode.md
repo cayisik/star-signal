@@ -30,8 +30,8 @@ RSCode rewrites VS Code 1.151.0's UI, editor, and services from scratch in Rust 
 - Faster than VS Code and Zed only in self-reported measurements (README/benchmarks); no independent third-party benchmarks exist yet
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **14,600** · Forks: **898** · Open issues/PRs: **407** · Last commit: **2026-12-21** · Latest release: **v1.151.0.5** (2026-12-21) · Last push: 2026-12-21 · Archived: no
-- Assessment: **active** — Last commit and latest release v1.151.0.5 (2026-12-21) keep daily commit pace going; in the 27-day-old project, 14,600 stars and 407 open issues/PRs also bring single-maintainer risk.
+- **Data as of 2026-12-22:** Stars: **14,600** · Forks: **898** · Open issues/PRs: **407** · Last commit: **2026-12-21** · Latest release: **v1.151.0.5** (2026-12-21) · Last push: 2026-12-21 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and latest release v1.151.0.5 (2026-12-21) keep daily commit pace going; in the 27-day-old project, 14,600 stars and 407 open issues/PRs also bring single-maintainer risk.
 
 ## Best practices
 - **First trial (isolated):** `brew install --cask rscode` (or `scoop install extras/rscode`) → import your existing VS Code settings → run it for a week on your own repo alongside your completion/Cursor/Claude extensions. Test your extensions' webviews one by one and log whatever breaks.

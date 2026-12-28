@@ -29,8 +29,9 @@ Codex / ChatGPT masaüstü uygulamasının arayüzüne duvar kağıdı, renk ve 
 - **Telif/hukuk:** Paketteki karakter/portre görselleri yalnızca örnek; ticari yeniden dağıtımda benzerlik, varlık ve marka hakları ayrıca temizlenmeli
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **15.609** · Fork: **1.407** · Açık issue/PR: **70** · Son commit: **2026-12-22** · Son sürüm: **v1.5.26** (2026-12-09) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit 2026-12-22 (bugün) ve son push aynı gün; kararlı sürüm v1.5.26 (2026-12-09) 13 gün önce çıkmış, 70 açık issue bakım yükü sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **15.609** · Fork: **1.407** · Açık issue/PR: **70** · Son commit: **2026-12-22** · Son sürüm: **v1.5.26** (2026-12-09) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit 2026-12-22 ve son push aynı gün; kararlı sürüm v1.5.26 (2026-12-09) 2026-12-09 çıkmış, 70 açık issue bakım yükü sürüyor.
+
 ## Best practices
 - **Kişisel makinede pilot:** Önce resmi Codex'i kapat → Release'ten kendi platform paketini kur → "Gothic Void Crusade" varsayılan temayla aç → yan menü, proje seçici ve giriş kutusunun çalıştığını doğrula; Restore komutunu daha ihtiyaç duymadan öğren.
 - **Hassas iş yaparken temayı kapat:** İmzalı/oturumlu veriyle çalışıyorsan ya da makinede bilinmeyen uzantı/servis varsa temayı kapat ve Codex'i tamamen kapatıp normal yoldan aç; sadece injector'ı durdurmak portu kapatmaz.

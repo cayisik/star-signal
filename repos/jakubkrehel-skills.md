@@ -30,8 +30,8 @@ Jakub Krehel'in (jakub.kr ve Interfaces dergisi) yazdığı, ürün arayüzlerin
 - **skills.sh listesi ile repo farkı:** skills.sh 25 kayıt gösteriyor (eski/yeniden adlandırılmış `teardown`, `technical-drawing`, `make-interfaces-feel-better` vb. dahil); repoda 17 SKILL.md var. 597 bin kurulum indirme sayısı; bağımsız karşılaştırmalı kalite ölçümü yok.
 
 ## Repo sağlığı
-- **Canlı (2026-12-23):** Yıldız: **14.524** · Fork: **582** · Açık issue/PR: **6** (1 issue + 5 PR, search API) · Son commit: **2026-12-19** · Son sürüm: **yok** (plugin v1.26.2) · Son push: 2026-12-19 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit 4 gün önce; son 30 günde 23 commit, haftalık dependabot ve PR lint CI'ı çalışıyor. Açık PR'lerin 5'i birikmiş durumda; sürüm etiketi yok.
+- **Veri tarihi 2026-12-23:** Yıldız: **14.524** · Fork: **582** · Açık issue/PR: **6** (1 issue + 5 PR, search API) · Son commit: **2026-12-19** · Son sürüm: **yok** (plugin v1.26.2) · Son push: 2026-12-19 · Arşiv: hayır
+- Değerlendirme (2026-12-23): **aktif** — Son commit 2026-12-19; son 30 günde 23 commit, haftalık dependabot ve PR lint CI'ı çalışıyor. Açık PR'lerin 5'i birikmiş durumda; sürüm etiketi yok.
 
 ## Best practices
 - **Senaryo:** Yeni ekran/akışın ilk denetimi → `npx skills add jakubkrehel/skills` sonrası `better-interface`'e kapsamı açıkça söyle (ekran, akış veya repo); tek sıralı raporu al, bulguları önem sırasına göre uygula. Değişiklik diff'i için `better-interface`'e değil `interface-review`'e yönlendir.

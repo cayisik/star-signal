@@ -32,8 +32,8 @@ A skill kit installed into a coding agent such as Claude Code, Cursor, or Codex.
 - **No release management:** no releases or tags; installation always pulls from the tip of `main`, so there is no guarantee what "update cinecode" gives you.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **3,571** · Forks: **582** · Open issues/PRs: **22** · Last commit: **2026-12-08** · Latest release: **none** · Last push: 2026-12-08 · Archived: no
-- Assessment: **active** — last commit 14 days ago (2026-12-08), the first activity after 12 November; stars rose from 3,338 to 3,571, still no release tag.
+- **Data as of 2026-12-22:** Stars: **3,571** · Forks: **582** · Open issues/PRs: **22** · Last commit: **2026-12-08** · Latest release: **none** · Last push: 2026-12-08 · Archived: no
+- Assessment (2026-12-22): **active** — last commit 2026-12-08, the first activity after 12 November; stars rose from 3,338 to 3,571, still no release tag.
 
 ## Best practices
 - **First run:** in an empty folder, ask for Quick mode + 30s + 9:16. Approve early at the "two scenes" gate—most steps are burned on revisions, so concise notes in round one yield the biggest savings.

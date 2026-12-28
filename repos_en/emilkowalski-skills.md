@@ -31,8 +31,8 @@ A skill collection that transfers Emil Kowalski's (formerly Vercel and Linear; c
 - **Scope and doc drift:** `write-swift` is not listed in the README (19 skills exist, 18 are documented); 4 skills (`review-animations`, `pick-ui-library`, `prototype`, `learn-taste`) are manual-invocation only, making them hard for the agent to discover on its own. Content is written in English with web/React assumptions; Android/Flutter are out of scope.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **67,258** · Forks: **4,098** · Open issues/PRs: **10** · Last commit: **2026-12-17** · Latest release: **none** · Last push: 2026-12-17 · Archived: no
-- Assessment: **active** — Last commit and push 2026-12-17 (5 days ago); 67,258 stars and 10 open issues/PRs, but no GitHub release/tag was ever published.
+- **Data as of 2026-12-22:** Stars: **67,258** · Forks: **4,098** · Open issues/PRs: **10** · Last commit: **2026-12-17** · Latest release: **none** · Last push: 2026-12-17 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and push 2026-12-17; 67,258 stars and 10 open issues/PRs, but no GitHub release/tag was ever published.
 
 ## Best practices
 - **Scenario:** New animation/transition → make decisions in order with `animate` (should it animate → purpose → which property → which curve/duration → interruption → exit); check `emil-design-eng` for values; audit the resulting diff with `review-animations`. Explicitly request this sequence instead of just saying "add animation".

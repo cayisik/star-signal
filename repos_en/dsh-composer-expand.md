@@ -29,8 +29,8 @@ Is it necessary? The pain point is real but small: 336px is annoying for long pr
 - Fragile against composer refactors like the Lexical migration; a dedicated fix was previously needed for 0.1.2-alpha.1+.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **6** · Forks: **0** · Open issues/PRs: **0** · Last commit: **2026-11-27** · Latest release: **none** · Last push: 2026-11-27 · Archived: no
-- Assessment: **active** — Last commit and last push 27 November 2026 (25 days ago), so within the 30-day threshold; however no GitHub release, a small one-person extension with 0 open issues and 6 stars.
+- **Data as of 2026-12-22:** Stars: **6** · Forks: **0** · Open issues/PRs: **0** · Last commit: **2026-11-27** · Latest release: **none** · Last push: 2026-11-27 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and last push 27 November 2026 (2026-11-27), so within the 30-day threshold; however no GitHub release, a small one-person extension with 0 open issues and 6 stars.
 
 ## Best practices
 - **Scenario:** Long prompts → **How to use:** Install with `dsh plugin --profile web add dsh-composer-expand`, click ⬆, and get used to Ctrl/Cmd+Enter to send.

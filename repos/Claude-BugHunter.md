@@ -30,8 +30,8 @@ Claude Code (ve açık `SKILL.md` biçimini okuyan OpenCode, Codex CLI, Hermes A
 - İçerik kalitesi ve güncelliği büyük ölçüde yazarın CVE yenileme temposuna bağlı; resmi/güvenilir bir denetim kuruluşunun test raporu yok (doğrulamalar lab ve proje içi eval)
 
 ## Repo sağlığı
-- **Canlı (2026-12-23):** Yıldız: **40.463** · Fork: **3.517** · Açık issue/PR: **26** (10 issue + 16 PR; toplam 88 issue, 367 PR) · Son commit: **2026-12-23** · Son sürüm: **v2.1.1** (2026-12-15) · Son push: 2026-12-23 · Arşiv: hayır
-- Değerlendirme: **aktif** — son commit/push bugün; günde birden çok anlamlı değişiklik (20 Aralık'ta `hunt-crypto`), sürüm ve GHSA yanıtı hızlı; açık PR akışı canlı. Ancak 40 bin yıldıza göre küçük bir çekirdek ekiple yürüyor izlenimi veriyor, issue kuyruğunda gerçek hata bildirimleri birikiyor.
+- **Veri tarihi 2026-12-23:** Yıldız: **40.463** · Fork: **3.517** · Açık issue/PR: **26** (10 issue + 16 PR; toplam 88 issue, 367 PR) · Son commit: **2026-12-23** · Son sürüm: **v2.1.1** (2026-12-15) · Son push: 2026-12-23 · Arşiv: hayır
+- Değerlendirme (2026-12-23): **aktif** — son commit/push 2026-12-23; günde birden çok anlamlı değişiklik (20 Aralık'ta `hunt-crypto`), sürüm ve GHSA yanıtı hızlı; açık PR akışı canlı. Ancak 40 bin yıldıza göre küçük bir çekirdek ekiple yürüyor izlenimi veriyor, issue kuyruğunda gerçek hata bildirimleri birikiyor.
 
 ## Best practices
 - **Senaryo:** Yeni başlayan veya tekrarlanabilir iş akışı isteyen bug bounty avcısı → **Nasıl kullanılır:** Önce eklenti olarak kur (`/plugin marketplace add elementalsouls/Claude-BugHunter`), `cbh scope import` ile hedefin kapsamını `scope.md`'ye çek; "acme.com'u test edeceğim, kapsam dışına çıkma" diyerek `/hunt` başlat.

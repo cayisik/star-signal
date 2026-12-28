@@ -17,7 +17,7 @@ Tinycast is a single-shortcut command palette for macOS: it launches apps, searc
 - Native Swift, zero dependencies, no Electron; community measurements report under 100 MB memory usage
 - No telemetry, no account, free; easy installation via Homebrew cask and notarized DMG
 - Broad feature set: launcher, clipboard history, window management, snippets, notes, calculator, quick links, Raycast extensions, AI commands
-- Very active development: created 2026-06-29, reached 10.6K+ stars in 6 months; commit 2 days ago, release 3 days ago
+- Very active development: created 2026-06-29, reached 10.6K+ stars in 6 months
 - Low issue count (6 open issues) and clear product boundaries: `docs/not-planned.md` explicitly lists what it won't build and why
 - AGPL-3.0: inspect the code or maintain your own fork
 
@@ -30,8 +30,8 @@ Tinycast is a single-shortcut command palette for macOS: it launches apps, searc
 - AGPL-3.0 license is restrictive for commercial/proprietary derivatives; the project is young (6 months old) and changing fast
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **10,658** · Forks: **706** · Open issues/PRs: **5** · Last commit: **2026-12-21** · Latest release: **v0.22.0** (2026-12-18) · Last push: 2026-12-21 · Archived: no
-- Assessment: **active** — Last commit 2026-12-21 (1 day ago), latest release v0.22.0 (2026-12-18) and last push 2026-12-21 keep near-daily commits and a release-every-3-days pace going.
+- **Data as of 2026-12-22:** Stars: **10,658** · Forks: **706** · Open issues/PRs: **5** · Last commit: **2026-12-21** · Latest release: **v0.22.0** (2026-12-18) · Last push: 2026-12-21 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit 2026-12-21, latest release v0.22.0 (2026-12-18) and last push 2026-12-21 keep near-daily commits and a release-every-3-days pace going.
 
 ## Best practices
 - **Testing migration from Raycast:** Install via `brew install --cask tinycast` without deleting Raycast first → import your Raycast v2 `.rayconfig` → test critical extensions one by one; keep Raycast around for a bit for any missing ones.

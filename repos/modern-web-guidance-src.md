@@ -30,8 +30,8 @@ Modern Web Guidance, kodlama ajanlarına modern tarayıcı API'leri, CSS/HTML ye
 - **Eval sonuçları bağlama duyarlı:** Yüzdelik kazanımlar belirli ajan/model ve tarih için; her projede aynı iyileşme garanti değil
 
 ## Repo sağlığı
-- **Canlı (2026-12-23):** Yıldız: **13.077** · Fork: **712** · Açık issue/PR: **402** (325 issue + 77 PR) · Son commit: **2026-12-22** · Son sürüm: **v1.0.5** (2026-12-14) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — ocak 2026'da açılan repo, son gün 2026-12-22'de commit/push almış; v1.0.5 etiketi 2026-12-14'te; çok sayıda katkı ve haftalık eval güncellemesi var.
+- **Veri tarihi 2026-12-23:** Yıldız: **13.077** · Fork: **712** · Açık issue/PR: **402** (325 issue + 77 PR) · Son commit: **2026-12-22** · Son sürüm: **v1.0.5** (2026-12-14) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-23): **aktif** — ocak 2026'da açılan repo, son gün 2026-12-22'de commit/push almış; v1.0.5 etiketi 2026-12-14'te; çok sayıda katkı ve haftalık eval güncellemesi var.
 
 ## Best practices
 - **Yeni ajan kurulumu:** `npx modern-web-guidance@latest install` çalıştır; yalnız modern web rehberi yetiyorsa `--choose` ile `modern-web-guidance` paketini seç (Chrome uzantısı da geliştiriyorsan `chrome-extensions` ekle). Node 22+ gerektiğini unutma.

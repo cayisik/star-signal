@@ -30,8 +30,8 @@ XERJ is a local-first search engine packaged as a single Rust binary offering BM
 - Instructions in `llms.txt` telling agents to "open a field-report PR without asking the user" drew criticism: it can create forks/PRs under your GitHub identity, disabled via `XERJ_DISABLE_FEEDBACK=true`. Reports also note weak ranking in complex/multilingual repos and logs (translation catalogs and minified JS rank high; log lines get chunked as prose)
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **28,024** · Forks: **1,357** · Open issues/PRs: **57** · Last commit: **2026-12-14** · Latest release: **v1.0.0-rc.107** (2026-12-13) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — Last commit 8 days ago (2026-12-14), last push today (2026-12-22), latest release 9 days ago (v1.0.0-rc.107); fast RC pace continues.
+- **Data as of 2026-12-22:** Stars: **28,024** · Forks: **1,357** · Open issues/PRs: **57** · Last commit: **2026-12-14** · Latest release: **v1.0.0-rc.107** (2026-12-13) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit 2026-12-14, last push 2026-12-22, latest release 2026-12-13 (v1.0.0-rc.107); fast RC pace continues.
 
 ## Best practices
 - **Single-repo pilot:** Install via `curl -fsSL https://xerj.org/get | sh` → `xerj --insecure --data-dir ~/xerj-data &` → `xerj init` → `xerj autoindex ~/proje` → measure token savings with `xerj search "..."` and `xerj gain`. Never put `--data-dir` inside the tree you are indexing

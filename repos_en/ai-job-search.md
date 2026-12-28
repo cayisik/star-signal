@@ -19,7 +19,7 @@ A template repo that turns Claude Code into a full-featured job application assi
 - Runs locally: your data never leaves your machine, no 3rd-party application SaaS
 - Drafter-reviewer flow: a second agent critiques the draft; enforces a "never fabricate info" rule
 - PDF and ATS verification: compiled PDFs are actually measured (page count, overflow, ATS text layer, keyword coverage)
-- Very active: commits even today; CI, safety guards, regular releases, and a contribution guide are in place
+- Very active: commits at review time; CI, safety guards, regular releases, and a contribution guide are in place
 - Extensible: you can add portal skills, templates, and evaluation criteria; everything is plain markdown, readable and editable
 - Free and open: MIT license; roughly half the workflow isn't code, just plain English instructions
 
@@ -32,8 +32,8 @@ A template repo that turns Claude Code into a full-featured job application assi
 - No auto-apply (by design): submission is always done manually
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **76,784** · Forks: **24,164** · Open issues/PRs: **14** · Last commit: **2026-12-21** · Latest release: **v2.4.0** (2026-12-21) · Last push: 2026-12-21 · Archived: no
-- Assessment: **active** — last commit and release v2.4.0 published on 2026-12-21 (yesterday); regular maintenance continues with 14 open issues/PRs.
+- **Data as of 2026-12-22:** Stars: **76,784** · Forks: **24,164** · Open issues/PRs: **14** · Last commit: **2026-12-21** · Latest release: **v2.4.0** (2026-12-21) · Last push: 2026-12-21 · Archived: no
+- Assessment (2026-12-22): **active** — last commit and release v2.4.0 published on 2026-12-21; regular maintenance continues with 14 open issues/PRs.
 
 ## Best practices
 - **Beginners → Initial setup:** Do not fork; follow the recipe in SETUP.md §8 to create a private repo + upstream remote (forks cannot be made private later) → run `tools/install_portal_clis.py` → fill out your profile with `/setup`.

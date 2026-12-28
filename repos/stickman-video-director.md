@@ -30,8 +30,8 @@ Claude Code, Codex gibi dosya okuyup komut çalıştırabilen AI ajanlarına kur
 - README'de sponsor/ortak bağlantıları ve "yıldız topla, özellik aç" roadmapi var; topluluk algısını ticari pazarlama gölgeleyebilir
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **13.076** · Fork: **2.159** · Açık issue/PR: **3** · Son commit: **2026-12-21** · Son sürüm: **v2026.12.21** (2026-12-21) · Son push: 2026-12-21 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit ve sürüm 1 gün önce (2026-12-21), yalnız 3 açık issue/PR var; 2026-08-03'teki açılışından beri 4,7 ayda 13.076 yıldıza ulaşmış.
+- **Veri tarihi 2026-12-22:** Yıldız: **13.076** · Fork: **2.159** · Açık issue/PR: **3** · Son commit: **2026-12-21** · Son sürüm: **v2026.12.21** (2026-12-21) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit ve sürüm 2026-12-21, yalnız 3 açık issue/PR var; 2026-08-03'teki açılışından beri 4,7 ayda 13.076 yıldıza ulaşmış.
 
 ## Best practices
 - **İlk deneme (B yolu, kısa video):** Ajanına kurulumu yaptır, `doctor` benzeri ortam kontrolünü çalıştır; 60 saniyelik 9:16 B1 videosu iste ve mutlaka 20 sn ön izlemeyi onayladıktan sonra tam render'ı başlat.

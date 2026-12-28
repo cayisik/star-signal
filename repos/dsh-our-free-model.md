@@ -30,8 +30,9 @@ Our Free Model (OFM), DeepSeek Harness (DSH) içinde eklenti olarak, masaüstü 
 - Platform ve olgunluk: macOS derlemesi imzalanmamış ve topluluk üretimi (ilk açılışta Gatekeeper engeli); v3.2.1, 3.1.5/3.2.0'daki DSH ana süreç kilitlenmesi için acil düzeltme olarak yayımlandı, yani sürüm çalkantısı yüksek.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **100.665** · Fork: **2.940** · Açık issue/PR: **86** · Son commit: **2026-12-21** · Son sürüm: **v3.2.3** (2026-12-21) · Son push: 2026-12-21 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit ve v3.2.3 sürümü 2026-12-21'de (1 gün önce); yıldız 100.445'ten 100.665'e çıktı, günlük commit ve sürüm temposu sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **100.665** · Fork: **2.940** · Açık issue/PR: **86** · Son commit: **2026-12-21** · Son sürüm: **v3.2.3** (2026-12-21) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit ve v3.2.3 sürümü 2026-12-21'de (2026-12-21); yıldız 100.445'ten 100.665'e çıktı, günlük commit ve sürüm temposu sürüyor.
+
 ## Best practices
 - **İzole profille başlat:** Önce hassas olmayan tek repoda ayrı bir DSH profiliyle kur, bir hafta panodaki istekleri ve ağ sınırlarını (docs/privacy-and-network.md) incele; sonra günlük ortama al.
 - **Ücretsiz hattı ana araç yapma:** Ücretsiz/Kilo/EAC hatlarından yalnızca hassas olmayan iş için yararlan; zincirin sonuna kendi anahtarınla çalışan ücretli bir modeli yedek olarak koy (combo düşüşü).

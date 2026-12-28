@@ -29,8 +29,8 @@ NectarLink brings your Android phone's notifications, messages, calls, clipboard
 - Single developer (`thtbee`) with rapid issue accumulation; macOS support is preview-only with limited features, and there is no iPhone support
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **10,529** · Forks: **826** · Open issues/PRs: **137** · Last commit: **2026-12-22** · Latest release: **v0.1.7** (2026-12-14) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — Last commit and last push 2026-12-22 (today), latest release 2026-12-14 (v0.1.7); intensive development continues with 10,529 stars and 137 open issues/PRs.
+- **Data as of 2026-12-22:** Stars: **10,529** · Forks: **826** · Open issues/PRs: **137** · Last commit: **2026-12-22** · Latest release: **v0.1.7** (2026-12-14) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and last push 2026-12-22, latest release 2026-12-14 (v0.1.7); intensive development continues with 10,529 stars and 137 open issues/PRs.
 
 ## Best practices
 - **Initial setup:** Download from official GitHub Releases and verify the SHA-256 checksum; bypass SmartScreen on Windows via "More info → Run anyway" and acknowledge the unsigned-build warning on macOS consciously. Prefer the Microsoft Store build where available.

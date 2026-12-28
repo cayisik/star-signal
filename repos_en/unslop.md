@@ -30,8 +30,8 @@ unslop is not an application library; it is a skill made up of instructions and 
 - CC BY 4.0 attribution requirement: copies/adaptations require credit to Damir Sokolovsky + a link to the repo
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **32,720** · Forks: **2,205** · Open issues/PRs: **5** · Last commit: **2026-12-18** · Latest release: **none** · Last push: 2026-12-18 · Archived: no
-- Assessment: **active** — Last commit and last push 2026-12-18 (4 days ago); opened on 2026-10-29, the repo reached 32,720 stars, but no release has been published.
+- **Data as of 2026-12-22:** Stars: **32,720** · Forks: **2,205** · Open issues/PRs: **5** · Last commit: **2026-12-18** · Latest release: **none** · Last push: 2026-12-18 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and last push 2026-12-18; opened on 2026-10-29, the repo reached 32,720 stars, but no release has been published.
 
 ## Best practices
 - **Claude Code installation:** Run `claude plugin install unslop --marketplace heydamir/unslop`, then say `/unslop this dashboard` in a new session. Delete any old `~/.claude/skills/` copy if present; otherwise `/unslop` will invoke that instead

@@ -27,8 +27,9 @@ cmux, Ghostty’nin terminal render motorunu kullanan yerel macOS terminal uygul
 - Sadece terminal isteyen kullanıcılar için tmux/WezTerm/Ghostty’ye kıyasla daha fazla arayüz ve ayar getiriyor
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **29.272** · Fork: **2.776** · Açık issue/PR: **16.154** · Son commit: **2026-12-21** · Son sürüm: **v0.65.2.2** (2026-10-27) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit 2026-12-21 (1 gün önce) ve son push 2026-12-22; ancak son sürüm 2026-10-27'de kalmış ve 16.154 açık issue/PR birikmiş.
+- **Veri tarihi 2026-12-22:** Yıldız: **29.272** · Fork: **2.776** · Açık issue/PR: **16.154** · Son commit: **2026-12-21** · Son sürüm: **v0.65.2.2** (2026-10-27) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit 2026-12-21 ve son push 2026-12-22; ancak son sürüm 2026-10-27'de kalmış ve 16.154 açık issue/PR birikmiş.
+
 ## Best practices
 - **Paralel ajanlar:** Her görev için ayrı workspace aç; sekme adları ve git branch bilgileriyle işleri ayır.
 - **Bildirim kurulumu:** `cmux hooks setup` ile ajan hook’larını kur; bildirimlerin doğru panele geldiğini basit bir görevle test et.

@@ -31,8 +31,8 @@ Claude Code'a kurulan 13 skill (`/ig-reel`, `/ig-viral`, `/ig-caption` … `/ig-
 - **İngilizce merkezli:** 26 hook formülü, 154 sözlüklü slop listesi ve skorlayıcı İngilizce konuşma varsayar; Türkçe üreticide `slop.json` ve `hooks.json` elle uyarlanmadan skorlar anlamsızlaşır.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **14.025** · Fork: **2.232** · Açık issue/PR: **97** · Son commit: **2026-09-13** · Son sürüm: **yok** · Son push: 2026-09-13 · Arşiv: hayır
-- Değerlendirme: **durgun** — Son commit ve son push 100 gün önce (2026-09-13) kalmış, release/tag yok; `archived: false` olsa da 3 aydan uzun süredir tek güncelleme yok ve 97 açık issue/PR birikmiş.
+- **Veri tarihi 2026-12-22:** Yıldız: **14.025** · Fork: **2.232** · Açık issue/PR: **97** · Son commit: **2026-09-13** · Son sürüm: **yok** · Son push: 2026-09-13 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **durgun** — Son commit ve son push 2026-09-13 kalmış, release/tag yok; `archived: false` olsa da 3 aydan uzun süredir tek güncelleme yok ve 97 açık issue/PR birikmiş.
 
 ## Best practices
 - **Senaryo:** İlk kurulum → **Nasıl kullanılır:** Önce `templates/voice.md`'yi `~/.claude/instagram/voice.md` olarak kopyalayıp doldur (veya kendi 3 Reels'ini gönderip "voice.md'mi yaz" de); kanıt/sayı bölümünü boş bırakma, yoksa her taslak `{{your number}}` döner.

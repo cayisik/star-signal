@@ -30,8 +30,8 @@ Terminalde çalışan bir AI kodlama agent'ı (harness): TUI arayüzü, oturum y
 - Tek kişilik proje (bus factor 1) + isteğe bağlı ücretli planlar ($10–1000/ay); performans avantajı 1–3 oturumda hissedilmez, LLM yanıt süresi baskın kalır
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **23.521** · Fork: **2.764** · Açık issue/PR: **1.233** · Son commit: **2026-12-22** · Son sürüm: **v1.11.7** (2026-12-19) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit bugün (2026-12-22), son sürüm v1.11.7 3 gün önce (2026-12-19) çıkmış; günlük commit ve sık sürüm temposu sürüyor, açık issue/PR 1.233 ile yüksek.
+- **Veri tarihi 2026-12-22:** Yıldız: **23.521** · Fork: **2.764** · Açık issue/PR: **1.233** · Son commit: **2026-12-22** · Son sürüm: **v1.11.7** (2026-12-19) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit 2026-12-22, son sürüm v1.11.7 2026-12-19 çıkmış; günlük commit ve sık sürüm temposu sürüyor, açık issue/PR 1.233 ile yüksek.
 
 ## Best practices
 - **Senaryo:** Çok oturumlu/paralel geliştirme → **Nasıl kullanılır:** Aynı repoda swarm başlat ama düşük eşzamanlılıkla başla (2-3 agent), görevleri dosya sahipliğine göre ayır; tek dosyalık refactor'ları tek agent'a bırak

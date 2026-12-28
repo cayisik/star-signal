@@ -32,8 +32,8 @@ Aims to solve cross-session context loss for agents. It captures what an agent d
 - **Lock-in/failure risk:** if the memory layer corrupts, agent behavior can become unpredictable; you need a clear way to disable it.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **123,768** · Forks: **10,909** · Open issues/PRs: **108** · Last commit: **2026-12-22** · Latest release: **v17.18.1** (2026-12-21) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — last commit 2026-12-22 (today), latest release v17.18.1 came out on 2026-12-21; daily release and commit pace continues.
+- **Data as of 2026-12-22:** Stars: **123,768** · Forks: **10,909** · Open issues/PRs: **108** · Last commit: **2026-12-22** · Latest release: **v17.18.1** (2026-12-21) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-22): **active** — last commit 2026-12-22, latest release v17.18.1 came out on 2026-12-21; daily release and commit pace continues.
 
 ## Best practices
 - **Scenario:** Initial trial → **How to use:** Start on a personal/test project, inspect the files and directory it records, and verify whether it captures sensitive data before moving to a team project.

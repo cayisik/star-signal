@@ -33,8 +33,8 @@ Ribbon arayüzü, stiller, tablolar, izleme değişiklikleri, kaynakça ve adres
 - **Kurulum sürtünmesi:** Rust derlemesi; çeviriler için ayrı `craft-i18n` checkout'u; Wayland'de XWayland veya `WORDCRAFT_WAYLAND=1`; Windows'ta GPU arka ucu seçimi (`WGPU_BACKEND`).
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **19.568** · Fork: **5.416** · Açık issue/PR: **4.415** · Son commit: **2026-12-22** · Son sürüm: **v0.21.0** (2026-12-09) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit ve son push bugün (2026-12-22), son sürüm 13 gün önce (v0.21.0); yüksek hızlı geliştirme ve gecelemeler sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **19.568** · Fork: **5.416** · Açık issue/PR: **4.415** · Son commit: **2026-12-22** · Son sürüm: **v0.21.0** (2026-12-09) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit ve son push 2026-12-22, son sürüm 2026-12-09 (v0.21.0); yüksek hızlı geliştirme ve gecelemeler sürüyor.
 
 ## Best practices
 - **Senaryo:** Denemek → **Nasıl kullanılır:** İmzalı paketi indir (macOS DMG notarized, Windows code-signed), `--sample` ile örnek belgeyi aç; kritik dosyanın kopyasında çalış ve `wordcraft.log`u incele (okunamayan parçalar ve atlanan görseller oraya yazılır).

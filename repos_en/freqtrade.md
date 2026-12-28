@@ -37,8 +37,8 @@ A Python-based crypto trading bot developed since 2017. You can write a strategy
 - Regulation/tax: legality of crypto bot usage and capital gains reporting vary by jurisdiction.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **58,180** · Forks: **11,980** · Open issues/PRs: **24** · Last commit: **2026-12-22** · Latest release: **2026.11** (2026-11-30) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — Last commit and last push today (2026-12-22), latest release 2026.11 (2026-11-30); monthly releases and heavy commit pace continue.
+- **Data as of 2026-12-22:** Stars: **58,180** · Forks: **11,980** · Open issues/PRs: **24** · Last commit: **2026-12-22** · Latest release: **2026.11** (2026-11-30) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and last push 2026-12-22, latest release 2026.11 (2026-11-30); monthly releases and heavy commit pace continue.
 
 ## Best practices
 - **Scenario:** First trial → **How to use:** Start with the Docker image, run `freqtrade trade --dry-run` for days; inspect dry-run behavior and logs before going live.

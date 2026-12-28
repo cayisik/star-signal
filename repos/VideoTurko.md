@@ -18,7 +18,7 @@ stable-diffusion.cpp için küçük bellek/zamanlama yamaları ve çalıştırma
 - Kanıt etiketleri ([measured]/[read]/[guess]) ve sınırların dürüstçe yazılması ("clean-root test pending")
 - Kalite kapıları, otomatik testler, CI, sabit hata kodları ve hata giderme tablosu
 - 30 dilde README, kalite ayarlarının asla düşürülmemesi ilkesi
-- Aktif: bugün bile commit var, 28 katkıcı, 345 yıldız
+- Aktif: inceleme sırasında aktifti, 28 katkıcı, 345 yıldız
 
 ## Dezavantajlar
 - Yalnızca GTX 1050 Ti 4 GB'de doğrulanmış; diğer kartlar topluluk bildirimi
@@ -30,8 +30,8 @@ stable-diffusion.cpp için küçük bellek/zamanlama yamaları ve çalıştırma
 - Model lisansı ciddi kısıtlı: AB, Birleşik Krallık, Güney Kore ve ABD toprakları dışında kullanım/dağıtım/yayın yasak, üretilen videolar dahil (V.4)
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **363** · Fork: **67** · Açık issue/PR: **0** · Son commit: **2026-12-21** · Son sürüm: **v0.1.4** (2026-11-27) · Son push: 2026-12-21 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit ve son push 2026-12-21, son sürüm v0.1.4 (2026-11-27); yıldız 345 → 363, açık issue/PR yok.
+- **Veri tarihi 2026-12-22:** Yıldız: **363** · Fork: **67** · Açık issue/PR: **0** · Son commit: **2026-12-21** · Son sürüm: **v0.1.4** (2026-11-27) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit ve son push 2026-12-21, son sürüm v0.1.4 (2026-11-27); yıldız 345 → 363, açık issue/PR yok.
 
 ## Best practices
 - **Senaryo:** 4 GB NVIDIA + Windows'ta ilk deneme → kısa bir klasöre (ör. `C:\vt`) indir, `kur.cmd` çalıştır, önce 56 karelik örnek istemle (`uret.cmd docs\ornek_istem_R0.txt`) doğrula, sonra 209 kareye çık.

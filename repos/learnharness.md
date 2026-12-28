@@ -32,8 +32,8 @@ LearnHarness (Electron + Next.js) açık kaynak bir masaüstü uygulaması; bir 
 - **Grafikte bayat bilgi riski:** Yanlış bir önerme grafiğe girdiyse her oturumda geri gelir; periyodik denetim/manuel silme gerekir
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **18.798** · Fork: **2.187** · Açık issue/PR: **1.044** · Son commit: **2026-12-20** · Son sürüm: **v0.9.3** (2026-12-21) · Son push: 2026-12-20 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit 2026-12-20 (2 gün önce), son sürüm v0.9.3 (2026-12-21) ve 18,8 bin yıldız; buna karşın 1.044 açık issue/PR kuyruğu büyük.
+- **Veri tarihi 2026-12-22:** Yıldız: **18.798** · Fork: **2.187** · Açık issue/PR: **1.044** · Son commit: **2026-12-20** · Son sürüm: **v0.9.3** (2026-12-21) · Son push: 2026-12-20 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit 2026-12-20, son sürüm v0.9.3 (2026-12-21) ve 18,8 bin yıldız; buna karşın 1.044 açık issue/PR kuyruğu büyük.
 
 ## Best practices
 - **Pilot (resmi yükleyici ile):** Kaynak derleme yerine resmi DMG/Windows kurulumunu/Linux AppImage'ı kur → tek model sağlayıcısı seç → küçük bir hedefle ("türev nedir") bir oturumda ölçme → plan → öğretme adımlarını gözle.

@@ -31,8 +31,8 @@ Peach is a local-first media manager and player that consolidates your personal 
 - If the AI assistant is enabled, library-related queries go to the external provider; use cautiously with sensitive archives
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **16,151** · Forks: **1,867** · Open issues/PRs: **146** · Last commit: **2026-12-06** · Latest release: **v0.65.0** (2026-12-06) · Last push: 2026-12-21 · Archived: no
-- Assessment: **active** — Last push 2026-12-21 (yesterday) and last commit 2026-12-06, the newest version v0.65.0 came out the same day as a prerelease; since all releases are prereleases, /releases/latest returns 404 and there is no stable release.
+- **Data as of 2026-12-22:** Stars: **16,151** · Forks: **1,867** · Open issues/PRs: **146** · Last commit: **2026-12-06** · Latest release: **v0.65.0** (2026-12-06) · Last push: 2026-12-21 · Archived: no
+- Assessment (2026-12-22): **active** — Last push 2026-12-21 and last commit 2026-12-06, the newest version v0.65.0 came out the same day as a prerelease; since all releases are prereleases, /releases/latest returns 404 and there is no stable release.
 
 ## Best practices
 - **NAS setup:** Copy `compose.yaml` from the repo, define a persistent volume for `/data`, mount `/media` read-only, bind `PEACH_BIND` to your LAN IP, and set an access password during initial setup; regularly back up `ledger.db` and the data volume.

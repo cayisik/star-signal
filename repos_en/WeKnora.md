@@ -19,7 +19,7 @@ An open-source LLM knowledge platform from the WeChat team. It lets you use uplo
 - Enterprise features free in an MIT-licensed repo: 4-role RBAC, audit logging, AES-256-GCM encryption, Langfuse tracing — paid tiers in competitors
 - Go-based backend: low resource usage, high concurrency; SQLite-based "Lite" single-binary mode for minimal setup
 - Wide integration surface: 10 IM channels, MCP server + MCP client, Chrome extension, CLI, Go SDK, embeddable site widget
-- Engine behind Tencent's production product + very active development (commits today, releases every 3 weeks)
+- Engine behind Tencent's production product + very active development (commits at review time, releases every 3 weeks)
 
 ## Cons
 - **Chinese-first documentation:** `.env` descriptions, API reference, and FAQ are largely in Chinese; English content is limited
@@ -30,8 +30,8 @@ An open-source LLM knowledge platform from the WeChat team. It lets you use uplo
 - **Security is on you:** Registration is open by default, README recommends running on an internal network in production; steep learning curve
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **39,813** · Forks: **5,720** · Open issues/PRs: **1,670** · Last commit: **2026-12-22** · Latest release: **v0.9.1** (2026-11-24) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — Last commit and push today (2026-12-22), latest release v0.9.1 (2026-11-24); stars 38,738 → 39,813, open issues/PRs 1,380 → 1,670.
+- **Data as of 2026-12-22:** Stars: **39,813** · Forks: **5,720** · Open issues/PRs: **1,670** · Last commit: **2026-12-22** · Latest release: **v0.9.1** (2026-11-24) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and push 2026-12-22, latest release v0.9.1 (2026-11-24); stars 38,738 → 39,813, open issues/PRs 1,380 → 1,670.
 
 ## Best practices
 - **Scenario:** Internal knowledge base where data never leaves the company → **How to use:** Self-host with Docker Compose, pin `WEKNORA_VERSION` in `.env`, run on an internal network; connect Ollama or an enterprise API key for the model.

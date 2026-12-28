@@ -31,8 +31,8 @@ It describes itself as an "agent harness performance optimization system": bundl
 - **Hard to uninstall:** Deep integration can make clean removal difficult if issues arise.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **326,426** · Forks: **47,668** · Open issues/PRs: **212** · Last commit: **2026-12-21** · Latest release: **v2.2.3** (2026-10-01) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — Last commit 2026-12-21 (1 day ago) and last push 2026-12-22; reached 326,426 stars/47,668 forks, but the latest release is stuck at v2.2.3 on 2026-10-01 (82 days) and 212 open issues/PRs have accumulated.
+- **Data as of 2026-12-22:** Stars: **326,426** · Forks: **47,668** · Open issues/PRs: **212** · Last commit: **2026-12-21** · Latest release: **v2.2.3** (2026-10-01) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit 2026-12-21 and last push 2026-12-22; reached 326,426 stars/47,668 forks, but the latest release is stuck at v2.2.3 on 2026-10-01 (82 days) and 212 open issues/PRs have accumulated.
 
 ## Best practices
 - **Scenario:** Initial setup → **How to use:** Don't install everything. Read `skills/` and the security rules first, then allowlist only the 3–5 modules you actually need.

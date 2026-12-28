@@ -19,7 +19,7 @@ EffectCraft is a free motion graphics and compositing application modeled on Ado
 - Built-in Lottie import/export; `.ecproj` is plain JSON, making it diffable in Git
 - Pure Rust codecs without FFmpeg (H.264, ProRes, HEVC, VP9, AV1, Opus) → clean distribution and licensing dependencies
 - First-class agent support: MCP server, CLI, control channel, and a ready-made OpenCode skill in the repo
-- Very rapid development: first commit October 1, 2026, over 10K stars today, with daily/nightly builds
+- Very rapid development: first commit October 1, 2026, over 10K stars at review time, with daily/nightly builds
 
 ## Cons
 - **Alpha and unstable:** the README itself warns "not recommended for client work"; the project's own estimate puts feature coverage at ~91% but professional production readiness at only ~45% (stability 45%, performance 35%)
@@ -31,8 +31,8 @@ EffectCraft is a free motion graphics and compositing application modeled on Ado
 - **Origin and sustainability questions:** part of the 13-app ArtCraft suite built largely with AI agents (Claude Opus 5.5) in 10 days; Hacker News comments question whether maintenance will last a year (community opinion, not proof)
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **10,058** · Forks: **4,892** · Open issues/PRs: **1,621** · Last commit: **2026-12-22** · Latest release: **v0.27.0** (2026-12-20) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — last commit today (2026-12-22), latest release v0.27.0 2 days ago (2026-12-20); daily development and frequent release pace continue.
+- **Data as of 2026-12-22:** Stars: **10,058** · Forks: **4,892** · Open issues/PRs: **1,621** · Last commit: **2026-12-22** · Latest release: **v0.27.0** (2026-12-20) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-22): **active** — last commit 2026-12-22, latest release v0.27.0 2026-12-20; daily development and frequent release pace continue.
 
 ## Best practices
 - **Scenario:** Personal motion graphics looking to leave AE → **How to use:** Download your platform's installer from getartcraft.com/apps/effectcraft or Releases (macOS Apple silicon/Intel, Windows MSI, Linux AppImage/Flatpak/deb). Store work as `.ecproj` JSON so you can diff and roll back if anything breaks.

@@ -27,8 +27,8 @@ Zero Breach, AdFection/Candiru casus yazılım kampanyasıyla ilişkili yayımla
 - Hassas güvenlik bağlamında çalıştırmadan önce kaynağı ve indirilen dosyanın imza/hash değerini kullanıcı doğrulamalı; taramayı güvenlik garantisi saymamalı
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **1.345** · Fork: **112** · Açık issue/PR: **2** · Son commit: **2026-10-20** · Son sürüm: **v0.1.8** (2026-10-20) · Son push: 2026-10-20 · Arşiv: hayır
-- Değerlendirme: **bakımda** — Son commit ve son push 63 gün önce (2026-10-20), son sürüm v0.1.8 (2026-10-20); ilk haftadan sonra geliştirme durmuş.
+- **Veri tarihi 2026-12-22:** Yıldız: **1.345** · Fork: **112** · Açık issue/PR: **2** · Son commit: **2026-10-20** · Son sürüm: **v0.1.8** (2026-10-20) · Son push: 2026-10-20 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **bakımda** — Son commit ve son push 2026-10-20, son sürüm v0.1.8 (2026-10-20); ilk haftadan sonra geliştirme durmuş.
 
 ## Best practices
 - **Senaryo:** Kampanya hedefi olabileceğinden endişe edilen kişisel cihaz → **Nasıl kullanılır:** Resmî kaynaktan indir, imza ve hash’i doğrula, tarayıcıları kapat ve rapordaki kapsama alınmayan alanları dikkatle oku; ciddi şüphede uzman yardımına başvur.

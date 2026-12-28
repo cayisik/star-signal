@@ -28,8 +28,9 @@ DSH ajanı `ask_user_question` / `ask_user_choice` ile çoktan seçmeli soru sor
 - README ve kod "AI destekli üretim" olarak işaretli; denetlenmemiş davranış eklemek istemeyenler için inceleme gerekir.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **1** · Fork: **0** · Açık issue/PR: **0** · Son commit: **2026-09-04** · Son sürüm: **v0.1.6** (2026-09-04) · Son push: 2026-09-04 · Arşiv: hayır
-- Değerlendirme: **durgun** — Son commit ve son sürüm 2026-09-04'te (109 gün önce), o tarihten beri push, issue veya PR trafiği yok.
+- **Veri tarihi 2026-12-22:** Yıldız: **1** · Fork: **0** · Açık issue/PR: **0** · Son commit: **2026-09-04** · Son sürüm: **v0.1.6** (2026-09-04) · Son push: 2026-09-04 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **durgun** — Son commit ve son sürüm 2026-09-04'te (2026-09-04), o tarihten beri push, issue veya PR trafiği yok.
+
 ## Best practices
 - **Senaryo:** İlk deneme → **Nasıl kullanılır:** `dsh plugin --profile web add dsh-plugin-choice-refresh` ile kur, tarayıcıyı yenile (profilde `dsh-client-hmr` varsa yeniden başlatma gerekmez).
 - **Senaryo:** Seçenekler ıskaladı → **Nasıl kullanılır:** 🔄'ye bir kez bas, yeni soruyu bekle; sonuç yine kötüyse ikinci kez basmak yerine serbest metinle ne istediğini yaz.

@@ -18,7 +18,7 @@ rea-video bir video üretici değil, bir "video otopsisi" aracı. Videoyu sahnel
 - Kanıta dayalı yaklaşım: "AI gibi görünüyor" demek yerine ölçülebilir izleri (etiket, kare ritmi, gürültü) önceliklendirir
 - Şeffaf kısıtlar: README ve `eval/RESULTS.md` hangi veri setinde neyin karıştığını (ör. sıkıştırılmış videoda gürültü kanıtının kaybolması) açıkça yazıyor
 - Tek video için sadece metin değil, katmanlı `VIDEO.md` + rapor + SRT/ASS + hikâye panosu gibi kullanışlı çıktılar
-- Çok hızlı gelişim: 7 haftada 20 bin yıldız, son commit 2 gün önce, issue'lara hızlı dönüş ve düzeltme
+- Çok hızlı gelişim: 7 haftada 20 bin yıldız, issue'lara hızlı dönüş ve düzeltme
 - Ajan entegrasyonu olgun: Codex/Claude Code marketplace, Antigravity ve `npx skills` kurulumları mevcut
 
 ## Dezavantajlar
@@ -31,8 +31,8 @@ rea-video bir video üretici değil, bir "video otopsisi" aracı. Videoyu sahnel
 - Kendi başına video üretmez; yeniden üretim için ek araç (capsule-cinema / Hypit / Remotion) ve ilgili model maliyeti gerekir
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **20.949** · Fork: **2.944** · Açık issue/PR: **7** · Son commit: **2026-12-22** · Son sürüm: **v0.1.0** (2026-11-11) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit bugün (2026-12-22), son sürüm v0.1.0 (2026-11-11) bir aydan uzun süredir aynı; 20.949 yıldız ve 2.944 fork ile ilgi sürüyor ama proje hâlâ v0.1 seviyesinde.
+- **Veri tarihi 2026-12-22:** Yıldız: **20.949** · Fork: **2.944** · Açık issue/PR: **7** · Son commit: **2026-12-22** · Son sürüm: **v0.1.0** (2026-11-11) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit 2026-12-22, son sürüm v0.1.0 (2026-11-11) bir aydan uzun süredir aynı; 20.949 yıldız ve 2.944 fork ile ilgi sürüyor ama proje hâlâ v0.1 seviyesinde.
 
 ## Best practices
 - **Önce ücretsiz pilot:** Kısa (30-60 sn) ve elinde orijinal dosyası olan bir video ile `decompose` çalıştır; `report.html` içindeki güven değerlerine bak. %60 altındaki sahneler için görüntü modeli bağlamayı düşün.

@@ -29,8 +29,8 @@
 - Opus 5.5 sürümüne bağlı; model emekliye ayrıldığında promptların davranışı yeni modellerde değişebilir.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **18.073** · Fork: **1.961** · Açık issue/PR: **14** · Son commit: **2026-12-19** · Son sürüm: **yok** · Son push: 2026-12-19 · Arşiv: hayır
-- Değerlendirme: **aktif** — 13 Ekim 2026'dan beri sessizdi, 2026-12-19 tarihli commit ile iki aylık aranın ardından yeniden hareket etti; yıldız 17.052'den 18.073'e çıktı, hâlâ release yok.
+- **Veri tarihi 2026-12-22:** Yıldız: **18.073** · Fork: **1.961** · Açık issue/PR: **14** · Son commit: **2026-12-19** · Son sürüm: **yok** · Son push: 2026-12-19 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — 13 Ekim 2026'dan beri sessizdi, 2026-12-19 tarihli commit ile iki aylık aranın ardından yeniden hareket etti; yıldız 17.052'den 18.073'e çıktı, hâlâ release yok.
 
 ## Best practices
 - **Senaryo:** 30 saniyelik motion graphic prototipi → **Nasıl kullanılır:** Promptu kopyala, sonuna "tek HTML dosyası, 1920×1080, 30 fps, deterministik; MediaRecorder ile kaydet" ekle ve tarayıcıda çalıştır.

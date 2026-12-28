@@ -30,8 +30,9 @@ Matt Pocock’un kişisel iş akışlarından derlenmiş, kodlama ajanları içi
 - Beceri metinleri test/CI’nin yerini tutmaz; modelin talimatları uygulama kalitesi değişken olabilir
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **354.852** · Fork: **30.043** · Açık issue/PR: **233** · Son commit: **2026-12-19** · Son sürüm: **v1.3.2** (2026-10-29) · Son push: 2026-12-21 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit 2026-12-19 ve son push 2026-12-21; son sürüm v1.3.2 (2026-10-29) olmakla birlikte 354.852 yıldız ve 233 açık issue/PR ile yoğun trafik sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **354.852** · Fork: **30.043** · Açık issue/PR: **233** · Son commit: **2026-12-19** · Son sürüm: **v1.3.2** (2026-10-29) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit 2026-12-19 ve son push 2026-12-21; son sürüm v1.3.2 (2026-10-29) olmakla birlikte 354.852 yıldız ve 233 açık issue/PR ile yoğun trafik sürüyor.
+
 ## Best practices
 - **Belirsiz ürün fikri:** Önce `/grill-me` ile hedefi ve kararları netleştir; teknik değişiklikte `/grill-with-docs` ile glossary/ADR çıktısını incele.
 - **Küçük bug fix:** Uzun grilling akışını varsayılan çalıştırmak yerine uygun debugging/TDD becerisini çağır; görev sınırını belirt.

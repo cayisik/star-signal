@@ -30,8 +30,9 @@ DSH oturumlarını Feishu/Lark botu üzerinden kullanmayı sağlayan bir köprü
 - **Doküman bakımı geride:** README'deki test sayısı 264'te kalmış; ayrıca ~1,6 MB ve çok sayıda modül, hata ayıklamayı zorlaştırıyor.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **47** · Fork: **12** · Açık issue/PR: **0** · Son commit: **2026-12-03** · Son sürüm: **v0.6.3** (2026-12-03) · Son push: 2026-12-03 · Arşiv: hayır
-- Değerlendirme: **aktif** — son commit ve v0.6.3 sürümü 3 Aralık 2026'da (19 gün önce) çıktı; açık issue/PR yok.
+- **Veri tarihi 2026-12-22:** Yıldız: **47** · Fork: **12** · Açık issue/PR: **0** · Son commit: **2026-12-03** · Son sürüm: **v0.6.3** (2026-12-03) · Son push: 2026-12-03 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — son commit ve v0.6.3 sürümü 3 Aralık 2026'da (2026-12-03) çıktı; açık issue/PR yok.
+
 ## Best practices
 - **Senaryo:** Kurulum → **Nasıl kullanılır:** `dsh plugin --profile web add dsh-lark-link@0.6.2 --ignore-scripts`, `dsh web`, `/lark setup`, `/lark start`. Sürümü pinle; README'nin uyardığı gibi `@latest` mirror etiketine güvenme.
 - **Senaryo:** İlk sertleştirme → **Nasıl kullanılır:** `/lark-config permissionMode=workspace-write`, `groupPolicy=mention`; `allowlist`'e kendi open_id'ni ekle; `denyList` ile istemediğin komut öneklerini kapat.

@@ -30,8 +30,8 @@ Modern Web Guidance is a skill and CLI set that gives coding agents expert-curat
 - **Eval results are context-dependent:** Percentage gains are for specific agents/models and dates; the same improvement is not guaranteed on every project
 
 ## Repo health
-- **Live (2026-12-23):** Stars: **13,077** · Forks: **712** · Open issues/PRs: **402** (325 issues + 77 PRs) · Last commit: **2026-12-22** · Latest version: **v1.0.5** (2026-12-14) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — opened in January 2026; last commit/push on 2026-12-22 (the day before); v1.0.5 tag on 2026-12-14; many contributions and weekly eval updates.
+- **Data as of 2026-12-23:** Stars: **13,077** · Forks: **712** · Open issues/PRs: **402** (325 issues + 77 PRs) · Last commit: **2026-12-22** · Latest version: **v1.0.5** (2026-12-14) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-23): **active** — opened in January 2026; last commit/push on 2026-12-22 (the day before); v1.0.5 tag on 2026-12-14; many contributions and weekly eval updates.
 
 ## Best practices
 - **New agent setup:** Run `npx modern-web-guidance@latest install`; if you only need modern web guidance, pick the `modern-web-guidance` pack with `--choose` (add `chrome-extensions` if you also build Chrome extensions). Remember Node 22+ is required.

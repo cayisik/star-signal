@@ -17,7 +17,7 @@ Puter ekibinin "dünyanın yazılımını sıfırdan yeniden yazıp açık kayna
 - MIT lisansı: ticari kullanım, değiştirme ve dağıtım serbest; lisans kısıtı yok
 - Tek monorepo, tek komutla çalışan 51 uygulama dizini ve README'de 52 uygulamanın demosu; hepsi aynı yığın (JavaScript/Vite)
 - Çok aktif: Ekim 2026'da açıldı, Aralık 2026'ya kadar neredeyse günlük commit (son commit 18 Aralık 2026)
-- Yıldız yağmuru dikkat çekmiş: ilk günlerde 1.398'den 1.790'a çıktı (AC0.AI notu) ve bugün 11.2K+ yıldız
+- Yıldız yağmuru dikkat çekmiş: ilk günlerde 1.398'den 1.790'a çıktı (AC0.AI notu) ve inceleme sırasında 11.2K+ yıldız
 - Geniş kapsam: tek repoda ofisten finansa, oyundan CAD'e kadar tekrar eden "ücretli abonelik" kategorileri
 - Puter ana platformu ve kendi topluluğuyla uyumlu; uygulamalar bağımsız da çalışabilir
 
@@ -31,8 +31,8 @@ Puter ekibinin "dünyanın yazılımını sıfırdan yeniden yazıp açık kayna
 - Monorepo boyutu büyük (~490 MB); tüm repoyu klonlamak yavaş
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **11.291** · Fork: **1.270** · Açık issue/PR: **76** · Son commit: **2026-12-18** · Son sürüm: **yok** · Son push: 2026-12-18 · Arşiv: hayır
-- Değerlendirme: **aktif** — son commit ve son push 4 gün önce (2026-12-18); sürüm yayımlanmasa da geliştirme düzenli ilerliyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **11.291** · Fork: **1.270** · Açık issue/PR: **76** · Son commit: **2026-12-18** · Son sürüm: **yok** · Son push: 2026-12-18 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — son commit ve son push 2026-12-18; sürüm yayımlanmasa da geliştirme düzenli ilerliyor.
 
 ## Best practices
 - **Önce demoyu dene, sonra klonla:** İlgilendiğin uygulamanın `*.puter.com` demosunu aç, beklentini karşılıyor mu bak; sonra `src/<uygulama>` klasörünü ayrı klonla. Tüm repoyu indirme.

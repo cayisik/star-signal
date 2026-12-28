@@ -33,8 +33,8 @@ Paralı casus yazılımların (Pegasus, Predator, Graphite, Candiru/DevilsTongue
 - **Yanlış güven hissi:** engelleme listeleri (`dist/`) tespit değildir; genel antivirüs/EDR yerine geçmez. Hedefli bir saldırı şüphesinde önce uzman yardımı (Access Now/Amnesty) alınmalı.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **5.607** · Fork: **579** · Açık issue/PR: **1** · Son commit: **2026-12-18** · Son sürüm: **v3.0.4** (2026-12-05) · Son push: 2026-12-18 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit 4 gün önce (2026-12-18), son push 2026-12-18, son sürüm 5 Aralık 2026 (v3.0.4); düzenli bakım sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **5.607** · Fork: **579** · Açık issue/PR: **1** · Son commit: **2026-12-18** · Son sürüm: **v3.0.4** (2026-12-05) · Son push: 2026-12-18 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit 2026-12-18, son push 2026-12-18, son sürüm 5 Aralık 2026 (v3.0.4); düzenli bakım sürüyor.
 
 ## Best practices
 - **Senaryo:** Hedefli saldırı şüphesi → **Nasıl kullanılır:** Önce Access Now Digital Security Helpline veya Amnesty Security Lab'a başvur; tarama cihazda iz bırakabilir. Aracı yalnızca ek triyaj olarak, uzmanın yönlendirmesiyle çalıştır.

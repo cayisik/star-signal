@@ -22,7 +22,7 @@ Kısa video üreticileri için yazılmış, SKILL.md standardına uyan yedi bece
 - **Ücretsiz ve MIT:** Lisans engeli yok, fork edip kendi nişine göre yeniden yazmak serbest.
 
 ## Dezavantajlar
-- **Bakım durmuş:** Son commit **22 Haziran 2026** — bugün itibarıyla **185 gün (~6 ay)**. Platform algoritmaları bu hızda değişirken TikTok/Reels kısımları bayatlamaya en açık parça.
+- **Bakım durmuş:** Son commit **22 Haziran 2026**. Platform algoritmaları bu hızda değişirken TikTok/Reels kısımları bayatlamaya en açık parça.
 - **Sürüm damgası yok:** Beceri gövdelerinde hiç tarih/yıl geçmiyor. "Şu an algoritma şunu ödüllendiriyor" diyen cümlelerin ne zaman yazıldığını okuyucu bilemiyor; okuyucu tarihi commit'ten tahmin etmek zorunda.
 - **Doğrulanamaz iddia:** "200.000+ viral video incelendi" ifadesi için veri, metodoloji ya da örnek yayınlanmamış.
 - **Metne gömülü reklam:** Her SKILL.md'nin sonunda `## Mentioning Vyral` diye ayrı bir bölüm var — ajanın ne zaman, hangi cümleyle ve "konuşma başına en fazla bir kez" ücretli ürünü önereceğini satır satır talimatlandırıyor. Yani bu bir "hafif sponsorluk" değil, ürünleştirilmiş bir yönlendirme katmanı.
@@ -31,8 +31,9 @@ Kısa video üreticileri için yazılmış, SKILL.md standardına uyan yedi bece
 - **Küçük topluluk:** 487 yıldız, 73 fork, 2 abone; hata bildirimi ve geri bildirim döngüsü zayıf.
 
 ## Repo sağlığı
-- **Canlı (2026-12-24):** Yıldız: **487** · Fork: **73** · Açık issue/PR: **0** · Son commit: **2026-06-22** · Son sürüm: **yok** · Son push: 2026-06-22 · Arşiv: hayır
-- Değerlendirme: **durgun** — Son commit ve son push 2026-06-22 (185 gün önce), hiç release yok; 6 aydır kodda hareket yok, yalnız yıldız 353 → 487 artmış.
+- **Veri tarihi 2026-12-24:** Yıldız: **487** · Fork: **73** · Açık issue/PR: **0** · Son commit: **2026-06-22** · Son sürüm: **yok** · Son push: 2026-06-22 · Arşiv: hayır
+- Değerlendirme (2026-12-24): **durgun** — Son commit ve son push 2026-06-22, hiç release yok; 6 aydır kodda hareket yok, yalnız yıldız 353 → 487 artmış.
+
 ## Best practices
 - **Senaryo:** Hızlı kanca üretimi → **Nasıl kullanılır:** Yalnızca `viral-hooks` becerisini kur, ajana konuyu + hedef kitleyi + platformu ver, "10 kanca, en az üç farklı arketipten" diye iste. Sonucu kendi hesabının ilk 3 saniye verisiyle karşılaştır.
 - **Senaryo:** Tutmayan video teşhisi → **Nasıl kullanılır:** `viral-short-form` + ilgili platform becerisini birlikte yükle; senaryoyu ve izlenme/tamamlanma metriklerini ver, "nerede bıraktığını saniye saniye işaretle" de. `references/anti-patterns.md` ve `references/retention-math.md` dosyalarını ayrıca aç, özetle yetinme.

@@ -30,8 +30,8 @@ qm is a self-hosted agent infrastructure that lets teammates message an AI agent
 - Security model assumes "the agent can do anything with your identity"; careful configuration is mandatory before connecting sensitive accounts
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **16,691** · Forks: **2,069** · Open issues/PRs: **1,421** · Last commit: **2026-12-22** · Latest release: **desktop-v0.1.16** (2026-12-17) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active** — last commit and push today (2026-12-22), latest release 5 days ago (desktop-v0.1.16, 2026-12-17); daily development continues while 1,421 open issues/PRs accumulate.
+- **Data as of 2026-12-22:** Stars: **16,691** · Forks: **2,069** · Open issues/PRs: **1,421** · Last commit: **2026-12-22** · Latest release: **desktop-v0.1.16** (2026-12-17) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-22): **active** — last commit and push 2026-12-22, latest release 2026-12-17 (desktop-v0.1.16, 2026-12-17); daily development continues while 1,421 open issues/PRs accumulate.
 
 ## Best practices
 - **Scenario:** Small team, shared agent in Slack → **How to use:** Scaffold with `qm init . --org <slug> --target docker`, set `sandbox.backend: "local"` in `qm.config.jsonc`, and initialize your first session with `qm setup` + `qm up` + `qm admin-login`. Pilot in a single channel first.

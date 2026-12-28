@@ -28,8 +28,8 @@ When `dsh web` starts, it opens a native macOS window rather than an embedded pa
 - Consumes a persistent background process and screen space; the package name differs from the repo name, and updates won't pull the new version unless `@latest` is specified.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **6** · Forks: **1** · Open issues/PRs: **1** · Last commit: **2026-08-20** · Latest release: **v0.3.0** (2026-08-19) · Last push: 2026-08-20 · Archived: no
-- Assessment: **stagnant** — Last commit 20 August 2026 (124 days ago), latest release v0.3.0 (19 August); no updates since then and 1 open issue remains.
+- **Data as of 2026-12-22:** Stars: **6** · Forks: **1** · Open issues/PRs: **1** · Last commit: **2026-08-20** · Latest release: **v0.3.0** (2026-08-19) · Last push: 2026-08-20 · Archived: no
+- Assessment (2026-12-22): **stagnant** — Last commit 20 August 2026 (2026-08-20), latest release v0.3.0 (19 August); no updates since then and 1 open issue remains.
 
 ## Best practices
 - **Scenario:** Initial setup → **How to use:** Run `dsh plugin --profile web add deepseek-desk-pet@latest` and start `dsh web`; without `@latest`, you stay on an older version.

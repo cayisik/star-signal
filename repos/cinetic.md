@@ -31,8 +31,8 @@ Kodlama ajanınızın (Claude Code, Codex) içine kurulan bir motion design (har
 - **Görsel tavan:** Her şey kodla çizildiği için gerçekçi insan/yüz ve fotoğrafik görüntü yok; marka/ref görseli vermezseniz sonuç stilize kalır.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **9.333** · Fork: **593** · Açık issue/PR: **42** · Son commit: **2026-12-19** · Son sürüm: **v3.0.0** (2026-12-16) · Son push: 2026-12-19 · Arşiv: hayır
-- Değerlendirme: **aktif** — son commit 2026-12-19 (3 gün önce), son sürüm v3.0.0 2026-12-16'da çıktı; 28 Eylül'deki açılıştan bu yana ~3 ayda 9.333 yıldıza ulaştı.
+- **Veri tarihi 2026-12-22:** Yıldız: **9.333** · Fork: **593** · Açık issue/PR: **42** · Son commit: **2026-12-19** · Son sürüm: **v3.0.0** (2026-12-16) · Son push: 2026-12-19 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — son commit 2026-12-19, son sürüm v3.0.0 2026-12-16'da çıktı; 28 Eylül'deki açılıştan bu yana ~3 ayda 9.333 yıldıza ulaştı.
 
 ## Best practices
 - **Senaryo:** 20 saniyelik özellik filmi (çevirmen örneği) → **Nasıl kullanılır:** Brief'e değişen şeyi açıkça yazın ("resmî Almanca yerine arkadaş tonu"), boyutu ve süreyi belirtin, filmin yanında düzenlenebilir kaynağı ve kredi dosyasını isteyin.

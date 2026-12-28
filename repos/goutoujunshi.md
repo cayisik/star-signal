@@ -30,8 +30,8 @@
 - Hassas veri riski: gerçek ilişki/sohbet verisi vermek kullanıcı sorumluluğunda; hafıza özelliği açılırsa makinede kişisel profil dosyası oluşur
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **10.971** · Fork: **1.098** · Açık issue/PR: **13** · Son commit: **2026-09-15** · Son sürüm: **yok** · Son push: 2026-09-20 · Arşiv: hayır
-- Değerlendirme: **durgun** — Son commit 98 gün (2026-09-15), son push 93 gün (2026-09-20) önce; sürüm yayınlanmıyor, ~3 aydır geliştirme durmuş.
+- **Veri tarihi 2026-12-22:** Yıldız: **10.971** · Fork: **1.098** · Açık issue/PR: **13** · Son commit: **2026-09-15** · Son sürüm: **yok** · Son push: 2026-09-20 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **durgun** — Son commit 2026-09-15, son push 2026-09-20; sürüm yayınlanmıyor, ~3 aydır geliştirme durmuş.
 
 ## Best practices
 - **Hızlı kurulum (Codex):** Skill dizinine klonla (`~/.codex/skills/goutoujunshi`) → `python3 scripts/validate_skill.py` ile yapıyı doğrula → `$goutoujunshi` ile çağır. Farklı ajanlarda (Claude Code/OpenCode) `skills` CLI veya SKILL.md'yi ilgili dizine kopyala.

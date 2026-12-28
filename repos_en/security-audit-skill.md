@@ -27,8 +27,8 @@ This repository provides a skill that directs tool-using coding agents capable o
 - Does not replace scans requiring external data sources such as dependency CVEs; standalone package scanners are still needed
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **89,470** · Forks: **6,171** · Open issues/PRs: **44** · Last commit: **2026-12-17** · Latest release: **none** · Last push: 2026-12-17 · Archived: no
-- Assessment: **active** — Last commit and push 2026-12-17 (5 days ago); although no release is published, development continues in the 89,470-star and 6,171-fork repo, with 44 open issues/PRs.
+- **Data as of 2026-12-22:** Stars: **89,470** · Forks: **6,171** · Open issues/PRs: **44** · Last commit: **2026-12-17** · Latest release: **none** · Last push: 2026-12-17 · Archived: no
+- Assessment (2026-12-22): **active** — Last commit and push 2026-12-17; although no release is published, development continues in the 89,470-star and 6,171-fork repo, with 44 open issues/PRs.
 
 ## Best practices
 - **Scenario:** Auditing a small service → **How to use:** Keep the target and scope bounded first; if a sandbox is not ready, do not execute target code and do not report unverified findings as confirmed.

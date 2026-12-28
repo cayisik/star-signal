@@ -30,8 +30,8 @@ motionmaxxing, Claude Code veya `SKILL.md` okuyan herhangi bir AI ajanına harek
 - Tarz/tür sınırı: ölçümler kısa SaaS launch klipleri (3-7 sn) üzerinden; kurumsal/sinematik türlere istatistikler taşınmayabilir
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **2.350** · Fork: **249** · Açık issue/PR: **5** · Son commit: **2026-10-06** · Son sürüm: **yok** · Son push: 2026-10-06 · Arşiv: hayır
-- Değerlendirme: **bakımda** — Son commit ve son push 2026-10-06'da (77 gün önce) kalmış; 2.350 yıldıza rağmen açılış gününden beri yeni commit veya sürüm yok.
+- **Veri tarihi 2026-12-22:** Yıldız: **2.350** · Fork: **249** · Açık issue/PR: **5** · Son commit: **2026-10-06** · Son sürüm: **yok** · Son push: 2026-10-06 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **bakımda** — Son commit ve son push 2026-10-06'da (2026-10-06) kalmış; 2.350 yıldıza rağmen açılış gününden beri yeni commit veya sürüm yok.
 
 ## Best practices
 - **Senaryo:** Sitenizden launch filmi → **Nasıl kullanılır:** `/motionmaxxing <URL> için 20 sn'lik launch filmi yap; önce fikri ve storyboard'u göster` — inşaat öncesi onay kapısını kullanın, değişiklik ucuzken fikir aşamasında isteyin

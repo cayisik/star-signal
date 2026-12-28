@@ -27,8 +27,8 @@ Motion2Code, kodlama ajanlarına kısa motion-design videolarını düzenlenebil
 - Repo çok yeni; altı demo uzun dönem kalite ölçümü sayılmaz
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **384** · Fork: **35** · Açık issue/PR: **2** · Son commit: **2026-10-20** · Son sürüm: **yok** · Son push: 2026-10-20 · Arşiv: hayır
-- Değerlendirme: **bakımda** — Son commit ve son push 2026-10-20'de (63 gün önce) kalmış; repo açıldığı gün dışında güncelleme görülmemiş ve hiç sürüm çıkmamış.
+- **Veri tarihi 2026-12-22:** Yıldız: **384** · Fork: **35** · Açık issue/PR: **2** · Son commit: **2026-10-20** · Son sürüm: **yok** · Son push: 2026-10-20 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **bakımda** — Son commit ve son push 2026-10-20'de (2026-10-20) kalmış; repo açıldığı gün dışında güncelleme görülmemiş ve hiç sürüm çıkmamış.
 
 ## Best practices
 - **Kısa motion klibi:** Önce `study_video.py` çıktısındaki kareleri ve varsa kaynak prompt’u incele; animasyonu hafızadan tahmin etme.

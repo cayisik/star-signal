@@ -29,8 +29,8 @@ Claude Code'un ürettiği görselleri ve ekran kayıtlarını, kitty grafik prot
 - Yalnızca Claude Code için; Codex, Cursor gibi diğer ajanlarda çalışmaz. Video için ffmpeg şart, 5 dk / 3600 kare sınırı var
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **354** · Fork: **31** · Açık issue/PR: **0** · Son commit: **2026-12-21** · Son sürüm: **show-your-work--v1.2.2** (2026-12-21) · Son push: 2026-12-21 · Arşiv: hayır
-- Değerlendirme: **aktif** — son commit 2026-12-21, son sürüm show-your-work--v1.2.2 aynı gün çıktı; Ekim'deki açılıştan bu yana 354 yıldız ve düzenli sürüm var.
+- **Veri tarihi 2026-12-22:** Yıldız: **354** · Fork: **31** · Açık issue/PR: **0** · Son commit: **2026-12-21** · Son sürüm: **show-your-work--v1.2.2** (2026-12-21) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — son commit 2026-12-21, son sürüm show-your-work--v1.2.2 aynı gün çıktı; Ekim'deki açılıştan bu yana 354 yıldız ve düzenli sürüm var.
 
 ## Best practices
 - **Senaryo:** Ghostty/Warp kullanan frontend geliştiricisi → kurduktan sonra Claude'a "bileşeni yap, Playwright ile test et, kaydı göster" diye iste; önce/sonra karşılaştırmasıyla değişikliği gözle doğrula

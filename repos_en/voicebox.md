@@ -31,8 +31,8 @@ jamiepine/voicebox is a fully local voice I/O studio aiming to replace both Elev
 - **Heavy development setup:** building from source needs Bun, Rust, Python 3.12, Tauri prerequisites, Xcode on macOS and `just`; the repo is ~105 MB; parity across platforms is uneven (Intel Mac, AMD RDNA 1 falls back to CPU, Intel Arc source-only)
 
 ## Repo health
-- **Live (2026-12-23):** Stars: **63,516** · Forks: **8,083** · Open issues/PRs: **529** (418 issues, 111 PRs) · Last commit: **2026-12-16** · Latest release: **v0.7.3** (2026-12-11) · Last push: 2026-12-16 · Archived: no
-- Assessment: **active** — opened on 25 January 2026; fast release cadence with 0.6.1 (27 November), 0.7.0 (1 December), 0.7.1–0.7.3 (2–11 December); last commit was 7 days ago. Despite 63k stars, most contribution is from one developer and the open-item count is high: it is growing faster than maintenance can comfortably keep up.
+- **Data as of 2026-12-23:** Stars: **63,516** · Forks: **8,083** · Open issues/PRs: **529** (418 issues, 111 PRs) · Last commit: **2026-12-16** · Latest release: **v0.7.3** (2026-12-11) · Last push: 2026-12-16 · Archived: no
+- Assessment (2026-12-23): **active** — opened on 25 January 2026; fast release cadence with 0.6.1 (27 November), 0.7.0 (1 December), 0.7.1–0.7.3 (2–11 December); last commit was 2026-12-16. Despite 63k stars, most contribution is from one developer and the open-item count is high: it is growing faster than maintenance can comfortably keep up.
 
 ## Best practices
 - **Scenario:** First install → **How to use:** Install from official releases (macOS DMG, Windows MSI, Linux AppImage/deb) or `docker compose up`; grant macOS accessibility + input monitoring permissions in the first-run wizard. Download models one at a time; point `VOICEBOX_MODELS_DIR` at an external disk according to your disk/VRAM budget.

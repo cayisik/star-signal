@@ -28,8 +28,8 @@ Coqui TTS (🐸TTS), metni doğal konuşmaya çeviren derin öğrenme modellerin
 - **Klonlama riski:** Ses klonlama için kayıt sahibinin açık rızası gerekir; gürültülü/kısa referans kaydı robotik veya bozuk çıktı verir. Ayrıca modeller ilk kullanımda ağdan iniyor; sürümü pinlemezsen çıktı sessizce değişebilir
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **46354** · Fork: **6173** · Açık issue/PR: **4** (1 issue + 3 PR) · Son commit: **2024-02-10** · Son sürüm: **v0.22.0 (2023-12-12)** · Son push: 2024-08-16 · Arşiv: hayır
-- Değerlendirme: **durgun** — şirket kapandığından beri resmi geliştirme durdu; buna karşılık topluluk forku `idiap/coqui-ai-TTS` (`coqui-tts` PyPI paketi, v0.29.0 · 2026-12-17) aynı API ve modellerle bakımı sürdürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **46354** · Fork: **6173** · Açık issue/PR: **4** (1 issue + 3 PR) · Son commit: **2024-02-10** · Son sürüm: **v0.22.0 (2023-12-12)** · Son push: 2024-08-16 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **durgun** — şirket kapandığından beri resmi geliştirme durdu; buna karşılık topluluk forku `idiap/coqui-ai-TTS` (`coqui-tts` PyPI paketi, v0.29.0 · 2026-12-17) aynı API ve modellerle bakımı sürdürüyor.
 
 ## Best practices
 - **Senaryo:** Hızlı deneme → **Nasıl kullanılır:** Python 3.11 sanal ortamında `pip install TTS`, sonra `TTS("tts_models/multilingual/multi-dataset/xtts_v2").to(device)` ve `tts.tts_to_file(text="Merhaba", speaker_wav="ornek.wav", language="en", file_path="cikti.wav")`; XTTS'te `speaker_wav` ve `language` zorunlu

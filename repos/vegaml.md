@@ -31,8 +31,8 @@ Vega'ya bir metin (durum) ve cevabın tipi önceden sabitlenmiş bir soru verirs
 - Ağırlıklar ayrı bir Hugging Face deposundan gelir; kod Apache-2.0 ama checkpoint kullanım şartlarını ayrıca kontrol etmek gerekir
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **329** · Fork: **43** · Açık issue/PR: **12** · Son commit: **2026-12-02** · Son sürüm: **v0.20.8** (2026-12-02) · Son push: 2026-12-18 · Arşiv: hayır
-- Değerlendirme: **aktif** — Varsayılan daldaki son commit 20 gün önce (2026-12-02) olsa da son push 4 gün önce (2026-12-18); son sürüm v0.20.8 (2026-12-02), yıldız 324 → 329.
+- **Veri tarihi 2026-12-22:** Yıldız: **329** · Fork: **43** · Açık issue/PR: **12** · Son commit: **2026-12-02** · Son sürüm: **v0.20.8** (2026-12-02) · Son push: 2026-12-18 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Varsayılan daldaki son commit 2026-12-02 olsa da son push 2026-12-18; son sürüm v0.20.8 (2026-12-02), yıldız 324 → 329.
 
 ## Best practices
 - **Senaryo:** Destek ticket triyajı → **Nasıl kullanılır:** `team` tipi choice sorusu tanımlayın, `criteria` açıklamalarını kısa ve ayrık tutun; `abstain` dönen kayıtları insana yönlendirin, eşikleri kendi verinizle kalibre edin

@@ -17,7 +17,7 @@ Tinycast, macOS'ta tek kısayolla açılan komut paletidir: uygulama başlatır,
 - Native Swift, sıfır bağımlılık, Electron yok; topluluk ölçümlerine göre 100 MB altı bellek kullanımı
 - Telemetri yok, hesap yok, ücretsiz; Homebrew cask ve notarized DMG ile kolay kurulum
 - Kapsam geniş: başlatıcı, pano geçmişi, pencere yönetimi, snippet, not, hesap makinesi, hızlı link, Raycast uzantıları, AI komutları
-- Çok aktif gelişim: 2026-06-29'da açılan repo 6 ayda 10.6K+ yıldıza ulaştı; 2 gün önce commit, 3 gün önce sürüm
+- Çok aktif gelişim: 2026-06-29'da açılan repo 6 ayda 10.6K+ yıldıza ulaştı
 - Düşük issue yükü (6 açık issue) ve net ürün duruşu: `docs/not-planned.md` neyi neden yapmayacağını açıkça listeliyor
 - AGPL-3.0: kodu inceleyebilir, kendi fork'unu yapabilirsin
 
@@ -30,8 +30,8 @@ Tinycast, macOS'ta tek kısayolla açılan komut paletidir: uygulama başlatır,
 - AGPL-3.0 lisansı ticari/gizli türev ürünler için kısıtlayıcı; proje genç (6 aylık) ve hızlı değişiyor
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **10.658** · Fork: **706** · Açık issue/PR: **5** · Son commit: **2026-12-21** · Son sürüm: **v0.22.0** (2026-12-18) · Son push: 2026-12-21 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit 2026-12-21 (1 gün önce), son sürüm v0.22.0 (2026-12-18) ve son push 2026-12-21 ile neredeyse günlük commit ve 3 günde bir sürüm temposu sürüyor.
+- **Veri tarihi 2026-12-22:** Yıldız: **10.658** · Fork: **706** · Açık issue/PR: **5** · Son commit: **2026-12-21** · Son sürüm: **v0.22.0** (2026-12-18) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit 2026-12-21, son sürüm v0.22.0 (2026-12-18) ve son push 2026-12-21 ile neredeyse günlük commit ve 3 günde bir sürüm temposu sürüyor.
 
 ## Best practices
 - **Raycast'ten geçiş denemesi:** Önce Raycast'i silmeden `brew install --cask tinycast` ile kur → Raycast v2 `.rayconfig` dosyanı içe aktar → kritik uzantılarını tek tek dene; eksik olanlar için Raycast'i bir süre daha tut.

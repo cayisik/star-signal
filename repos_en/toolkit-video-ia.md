@@ -30,8 +30,8 @@ FrancoEscob/toolkit-video-ia is a skill and tool kit that turns your computer in
 - **No end-to-end quality test:** automated checks are limited to installation, tools and the `FRAME.md` schema; cut accuracy, caption sync and visual taste depend on the "watch and listen" instruction and on how well your model follows the guides
 
 ## Repo health
-- **Live (2026-12-23):** Stars: **3** · Forks: **0** · Open issues/PRs: **0** · Last commit: **2026-12-22** · Latest release: **none** (no release/tag, `package.json` untagged (private)) · Last push: 2026-12-22 · Archived: no
-- Assessment: **active (new)** — a 1-day-old repo; all 4 commits are from 22 December and CI runs on 3 platforms, but there is no community or maintenance history yet. "Active" here means an early-stage experiment.
+- **Data as of 2026-12-23:** Stars: **3** · Forks: **0** · Open issues/PRs: **0** · Last commit: **2026-12-22** · Latest release: **none** (no release/tag, `package.json` untagged (private)) · Last push: 2026-12-22 · Archived: no
+- Assessment (2026-12-23): **active (new)** — a 1-day-old repo; all 4 commits are from 22 December and CI runs on 3 platforms, but there is no community or maintenance history yet. "Active" here means an early-stage experiment.
 
 ## Best practices
 - **Scenario:** First setup → **How to use:** Verify Node 22 and FFmpeg, free ~3 GB; clone the repo to `~/toolkit-video-ia` and run `npm run instalar` with a long timeout or in the background. If the browser won't start on Linux, install the guide's `apt-get` libraries. Don't start work until the installer prints "Todo listo".

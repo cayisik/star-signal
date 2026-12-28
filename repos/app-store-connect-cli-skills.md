@@ -29,8 +29,8 @@ Bu repo, Rorkai’nin `asc` komut satırı aracını kullanarak App Store Connec
 - Repo README’si açıkça topluluk yapımı ve Apple’dan bağımsız olduğunu belirtiyor; resmi Apple desteği yok
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **1.199** · Fork: **74** · Açık issue/PR: **1** · Son commit: **2026-12-18** · Son sürüm: **yok** · Son push: 2026-12-18 · Arşiv: hayır
-- Değerlendirme: **aktif** — son commit ve son push 18 Aralık 2026 (4 gün önce), 1.199 yıldız ve 74 fork ile son güncelleme Ekim sonundan bu yana tazelenmiş; sürüm etiketi yok.
+- **Veri tarihi 2026-12-22:** Yıldız: **1.199** · Fork: **74** · Açık issue/PR: **1** · Son commit: **2026-12-18** · Son sürüm: **yok** · Son push: 2026-12-18 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — son commit ve son push 18 Aralık 2026 (2026-12-18), 1.199 yıldız ve 74 fork ile son güncelleme Ekim sonundan bu yana tazelenmiş; sürüm etiketi yok.
 
 ## Best practices
 - **Senaryo:** İlk kurulum → **Nasıl kullanılır:** Önce yalnızca okuma yapan komutlarla `asc auth status --validate` ve listeleme işlemlerini dene; gereken en düşük Apple rolünü ver.

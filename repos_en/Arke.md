@@ -31,8 +31,8 @@ Arke is an open-source file manager aiming to replace Windows File Explorer on W
 - AGPL-3.0: free for home/work use, but modifying and distributing Arke or serving it over a network triggers source-disclosure obligations
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **23,236** · Forks: **923** · Open issues/PRs: **791** · Last commit: **2026-12-21** · Latest release: **v0.14.1** (2026-12-20) · Last push: 2026-12-21 · Archived: no
-- Assessment: **active** — last commit 21 December 2026 (1 day ago), latest release v0.14.1 on 20 December 2026; daily commit pace continues while the backlog grows to 791 open issues/PRs.
+- **Data as of 2026-12-22:** Stars: **23,236** · Forks: **923** · Open issues/PRs: **791** · Last commit: **2026-12-21** · Latest release: **v0.14.1** (2026-12-20) · Last push: 2026-12-21 · Archived: no
+- Assessment (2026-12-22): **active** — last commit 21 December 2026 (2026-12-21), latest release v0.14.1 on 20 December 2026; daily commit pace continues while the backlog grows to 791 open issues/PRs.
 
 ## Best practices
 - **Pilot rollout:** Run the portable `arke.exe` from a folder before installing; leave "Open folders in Arke" off for a few days while testing on 100K-file directories, and only enable default replacement if satisfied. Revert anytime with `arke --restore-explorer`.

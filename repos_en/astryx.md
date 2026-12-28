@@ -19,7 +19,7 @@ Astryx is the open source beta of the design system Meta has used internally for
 - No styling lock-in: CSS is precompiled, so you can override via `className` with Tailwind, CSS modules or plain CSS; migrating to StyleX is optional
 - Agent-first design: `astryx init` writes a guide into `AGENTS.md`/`CLAUDE.md`; the CLI offers docs, search, templates, scaffolding and codemods (plus an MCP server)
 - Easy to own: `swizzle` ejects a component's full source into your project; theming is CSS custom property overrides without forking
-- Fast, transparent development: last commit today (2026-12-23), last release yesterday (v0.7.33); 13K+ merged/closed PRs and detailed release notes
+- Fast, transparent development: commit (2026-12-23), release v0.7.33 (2026-12-22); 13K+ merged/closed PRs and detailed release notes
 
 ## Cons
 - Beta (0.x) and rapid change: v0.7.31 → v0.7.33 shipped in three days; each release brings "Know before you upgrade" behavior changes (SelectableCard indicator, FileInput size, Spinner role, etc.) and requires the `astryx upgrade --from ... --apply` codemod
@@ -30,8 +30,8 @@ Astryx is the open source beta of the design system Meta has used internally for
 - Single-company roadmap: MIT, but Meta steers it; parts like `lab`, `charts` and `vega` have no stable release (only `@canary`)
 
 ## Repo health
-- **Live (2026-12-23):** Stars: **37045** · Forks: **2812** · Open issues/PRs: **813** (345 issues + 468 PRs) · Last commit: **2026-12-23** · Latest release: **v0.7.33** (2026-12-22) · Last push: 2026-12-23 · Archived: no
-- Assessment: **active** — created on 9 January 2026, the repo still gets commits daily; the last three releases went out in three days, with 13K+ closed PRs and a lead developer who has 4.7K commits alone. Intense development also means fast API churn.
+- **Data as of 2026-12-23:** Stars: **37045** · Forks: **2812** · Open issues/PRs: **813** (345 issues + 468 PRs) · Last commit: **2026-12-23** · Latest release: **v0.7.33** (2026-12-22) · Last push: 2026-12-23 · Archived: no
+- Assessment (2026-12-23): **active** — created on 9 January 2026, the repo still gets commits daily; the last three releases went out in three days, with 13K+ closed PRs and a lead developer who has 4.7K commits alone. Intense development also means fast API churn.
 
 ## Best practices
 - **New React 19 project + agent-heavy UI:** `npm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex` and `-D @astryxdesign/cli`; run `npx @astryxdesign/cli init`, then add the `"astryx": "node node_modules/@astryxdesign/cli/clients/cli/bin/astryx.mjs"` script to `package.json` so agents can call the CLI cleanly.

@@ -19,7 +19,7 @@ WeChat ekibinden çıkan, açık kaynaklı bir LLM bilgi platformu. Yüklediğin
 - Kurumsal özellikler MIT lisanslı repoda ücretsiz: 4 rollü RBAC, denetim logu, AES-256-GCM şifreleme, Langfuse izleme — rakiplerinde ücretli katman
 - Go tabanlı backend: düşük kaynak tüketimi, yüksek eşzamanlılık; SQLite tabanlı "Lite" tek ikili dosya modu ile minimal kurulum
 - Geniş entegrasyon yüzeyi: 10 IM kanalı, MCP server + MCP client, Chrome eklentisi, CLI, Go SDK, site gömme widget'ı
-- Tencent'in üretimdeki ürününün motoru + çok aktif geliştirme (bugün commit, 3 haftada bir sürüm)
+- Tencent'in üretimdeki ürününün motoru + çok aktif geliştirme (inceleme sırasında aktif, 3 haftada bir sürüm)
 
 ## Dezavantajlar
 - **Dokümantasyon Çince öncelikli:** `.env` açıklamaları, API referansı ve FAQ büyük ölçüde Çince; İngilizce içerik sınırlı
@@ -30,8 +30,8 @@ WeChat ekibinden çıkan, açık kaynaklı bir LLM bilgi platformu. Yüklediğin
 - **Güvenlik sizin sorumluluğunuz:** Kayıt varsayılan açık, README üretimde iç ağda çalıştırmanızı öneriyor; öğrenme eğrisi dik
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **39.813** · Fork: **5.720** · Açık issue/PR: **1.670** · Son commit: **2026-12-22** · Son sürüm: **v0.9.1** (2026-11-24) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit ve push bugün (2026-12-22), son sürüm v0.9.1 (2026-11-24); yıldız 38.738 → 39.813, açık issue/PR 1.380 → 1.670.
+- **Veri tarihi 2026-12-22:** Yıldız: **39.813** · Fork: **5.720** · Açık issue/PR: **1.670** · Son commit: **2026-12-22** · Son sürüm: **v0.9.1** (2026-11-24) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit ve push 2026-12-22, son sürüm v0.9.1 (2026-11-24); yıldız 38.738 → 39.813, açık issue/PR 1.380 → 1.670.
 
 ## Best practices
 - **Senaryo:** Verisi şirket dışına çıkmayacak iç bilgi tabanı → **Nasıl kullanılır:** Docker Compose ile self-host edin, `.env`'de `WEKNORA_VERSION`'ı sabitleyin, iç ağda çalıştırın; model için Ollama veya kurumsal API anahtarı bağlayın.

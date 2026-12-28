@@ -32,8 +32,8 @@ Resmi (Rust) Firecrawl Local'daki dört komutu — `scrape`, `crawl`, `map`, `se
 - **AGPL-3.0 copyleft:** Ağ üzerinden kullanım dahil koşullara tabi; kapalı ürüne sessizce gömülemez.
 
 ## Repo sağlığı
-- **Canlı (2026-12-24):** Yıldız: **28** · Fork: **0** · Açık issue/PR: **3** · Son commit: **2026-12-23** · Son sürüm: **v0.3.0** (2026-12-23) · Son push: 2026-12-23 · Arşiv: hayır
-- Değerlendirme: **yeni ve deneysel** — tek commit ve tek release aynı gün; bakım sürekliliği henüz yok.
+- **Veri tarihi 2026-12-24:** Yıldız: **28** · Fork: **0** · Açık issue/PR: **3** · Son commit: **2026-12-23** · Son sürüm: **v0.3.0** (2026-12-23) · Son push: 2026-12-23 · Arşiv: hayır
+- Değerlendirme (2026-12-24): **yeni ve deneysel** — tek commit ve tek release aynı gün; bakım sürekliliği henüz yok.
 
 ## Best practices
 - **Senaryo:** Statik doküman arşivi → **Nasıl kullanılır:** Önce `export FIRECRAWL_CLOUD=off` yap, sonra `crawl <url> --limit 100 --out docs` çalıştır. Çıktıda birkaç sayfanın Markdown gövdesini elle kontrol et; JS render olmadığı için eksik sayfa sessiz gelebilir.

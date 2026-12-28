@@ -30,8 +30,8 @@ Explains that Opus 5.5 does not generate video files directly, and instead codes
 - Not suitable for no-code users: requires installing Claude Code, Node.js, Chrome, and FFmpeg.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **1,459** · Forks: **151** · Open issues/PRs: **0** · Last commit: **2026-09-27** · Latest release: **none** · Last push: 2026-09-27 · Archived: no
-- Assessment: **maintained** — Last commit and last push on 2026-09-27 (86 days ago, a single commit), no published release; content does not change and it will move to the stagnant class when the 90-day threshold fills on 2026-12-26.
+- **Data as of 2026-12-22:** Stars: **1,459** · Forks: **151** · Open issues/PRs: **0** · Last commit: **2026-09-27** · Latest release: **none** · Last push: 2026-09-27 · Archived: no
+- Assessment (2026-12-22): **maintained** — Last commit and last push on 2026-09-27 (a single commit), no published release; content does not change and it will move to the stagnant class when the 90-day threshold fills on 2026-12-26.
 
 ## Best practices
 - **Scenario:** 30-second business promo → **How to use:** Take template #07, fill in the bracketed business/color fields, play it as a single HTML page, and screen-record it; ask for revisions one by one ("slow it down a bit", "add a pricing scene").

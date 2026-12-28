@@ -30,8 +30,8 @@ Kimi K3'ün 1,56 TB'lık (2,78T parametre) resmî checkpoint'ini, Mixture-of-Exp
 - Topluluk beklentisi belirsiz: HN/Reddit'te "etkileyici mühendislik ama elektrik parası API ücretini aşar" ve "8 GB iddiası yanıltıcı, asıl yük 2 TB disk" eleştirileri baskın; kendi notlarında bile "bunu kullanmak için değil, anlamak için yaptım" diyor
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **13.435** · Fork: **2.086** · Açık issue/PR: **8** · Son commit: **2026-11-16** · Son sürüm: **v2.0.0** (2026-11-15) · Son push: 2026-11-16 · Arşiv: hayır
-- Değerlendirme: **bakımda** — Son commit 36 gün önce (2026-11-16), son sürüm v2.0.0 2026-11-15'te çıkmış; 30 gün eşiği aşıldığı için aktif sınıfından bakımda sınıfına düştü, açık issue yalnız 8.
+- **Veri tarihi 2026-12-22:** Yıldız: **13.435** · Fork: **2.086** · Açık issue/PR: **8** · Son commit: **2026-11-16** · Son sürüm: **v2.0.0** (2026-11-15) · Son push: 2026-11-16 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **bakımda** — Son commit 2026-11-16, son sürüm v2.0.0 2026-11-15'te çıkmış; 30 gün eşiği aşıldığı için aktif sınıfından bakımda sınıfına düştü, açık issue yalnız 8.
 
 ## Best practices
 - **Önce ağırlıksız doğrula:** `make -j && make test` çalıştır; "ALL WEIGHTLESS TESTS PASSED" görmeden 1,56 TB indirmeye başlama. Bu, motorun referansla eşleştini ve derleyicinin AVX2/NEON'u doğru ürettiğini 1 dakikada kanıtlar.

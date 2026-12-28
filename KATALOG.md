@@ -1,6 +1,6 @@
 # Star Signal kataloğu
 
-> Üretildi: 2026-12-27 10:19 · Kaynak: `repos/*.md` (269 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-27 16:14 · Kaynak: `repos/*.md` (269 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
@@ -37,7 +37,7 @@ _Kodla video, render, motion design_
 - **awesome-opus5-5-videos** — İnsanların Claude Opus 5.5'e kod yazdırarak ürettiği kısa videoların (motion graphic, explainer, 3D sahne, oyun) promptlarını tek yerde topluyor. Her… · [repo](https://github.com/yihui-dev/awesome-opus5-5-videos) · yok (Markdown + JSON) · MIT · ⭐ 18.073
 - **cinecode** — Claude Code, Cursor ya da Codex gibi bir kodlama ajanına kurulan bir beceri (skill) kiti. "Kısa film yap" dediğinizde ajan sizinle konuşup planı… · [repo](https://github.com/sarpstar/cinecode) · Python (%82) + HTML/JavaScript · MIT · ⭐ 3.571
 - **cinetic** — Kodlama ajanınızın (Claude Code, Codex) içine kurulan bir motion design (hareketli grafik/tasarım) becerisi. Kısa bir brief yazıyorsunuz: ürün… · [repo](https://github.com/Leonxlnx/cinetic) · TypeScript + JavaScript + Python · MIT (kod; ses kayıtları kendi şartlarında) · ⭐ 9.333
-- **claude-youtube** — Claude Code'a kurulan, tek SKILL.md orkestratörü 14 alt beceriyi /youtube audit, /youtube seo, /youtube script gibi komutlara yönlendiren bir YouTube… · [repo](https://github.com/AgriciDaniel/claude-youtube) · Python · MIT · ⭐ 1.139
+- **claude-youtube** — Claude Code'a kurulan, tek SKILL.md orkestratörü 14 alt beceriyi /youtube audit, /youtube seo, /youtube script gibi komutlara yönlendiren bir YouTube… · [repo](https://github.com/AgriciDaniel/claude-youtube) · Python · MIT · ⭐ 1.198
 - **ClaudeAnimationBase** — p5.js ve p5.brush üzerine kurulu; "Clawd" karakterinin 31 hazır duygu pozu, 5 temel görünüm açısı, animasyon kuralları ve headless render altyapısını… · [repo](https://github.com/JohnHeibel/ClaudeAnimationBase) · JavaScript (p5.js + p5.brush, Node.js) · MIT · ⭐ 3.747
 - **Concat** — Concat; macOS, Windows, Linux ve Android'de çalışan, filigran/üyelik/abonelik/yükleme gerektirmeyen yerel bir video editörüdür. Otomatik altyazı, ses… · [repo](https://github.com/jub0t/Concat) · Rust · AGPL-3.0 · ⭐ 29.029
 - **dsh-media-desk** — DeepSeek Harness'ın kenar çubuğuna bir "içerik masası" sayfası ekliyor: tek satırla fikir kaydediyorsun, o fikirden tek tuşla başlık, konuşma metni… · [repo](https://github.com/woniuniuniu/dsh-media-desk) · JavaScript · MIT · ⭐ 1.981
@@ -117,7 +117,7 @@ _Denetim, iz avı, keşif_
 - **Claude-Cage** — Claude Code ve Claude Desktop'ı ana bilgisayardan ayrı, hafif bir Debian 13 sanal makinesinde (Lima + gvisor-tap-vsock) çalıştırır; terminal… · [repo](https://github.com/Lee-xeo/Claude-Cage) · Go · MIT · ⭐ 12.262
 - **codex-security** — OpenAI'nin Codex Security komut satırı aracı ve TypeScript SDK'sıdır: kod tabanını tarayıp tehdit modeli çıkarır, şüpheli bulguları doğrular, saldırı… · [repo](https://github.com/openai/codex-security) · TypeScript · Apache-2.0 · ⭐ 14.840
 - **gods-eye-view** — Casus uydu simülatörü görünümünde ama verisi gerçek: Cesium/WebGL tabanlı 3B kürede uçak transponderları, gemi beacon'ları (AIS), uydu yörünge… · [repo](https://github.com/bilawalsidhu/gods-eye-view) · JavaScript · MIT (kod; GitHub API NOASSERTION — veri/lisanslar ayrı, aşağıya bak) · ⭐ 69.938
-- **rea** — Yerel bir MCP sunucusu ve CLI. Kodlama agent'ını (Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Windsurf vb. 17+ istemci) tersine mühendislik… · [repo](https://github.com/morluto/rea) · TypeScript (Node.js) · MIT · ⭐ 507.023
+- **rea** — Yerel bir MCP sunucusu ve CLI. Kodlama agent'ını (Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Windsurf vb.) tersine mühendislik araçlarına… · [repo](https://github.com/morluto/rea) · TypeScript (Node.js) · MIT · ⭐ 507.023
 - **security-audit-skill** — Bu depo, araç kullanabilen ve paralel alt ajan çalıştırabilen kodlama ajanlarına tek bir kod tabanında güvenlik denetimi yaptıran bir skill içerir.… · [repo](https://github.com/cloudflare/security-audit-skill) · JavaScript (skill yönergeleri ağırlıkla Markdown) · MIT · ⭐ 89.470
 - **sherlock** — Verdiğiniz kullanıcı adını yüzlerce sitenin profil adresinde deneyerek "bu sitede hesap var mı?" sorusunu yanıtlar. Her site için bulundu /… · [repo](https://github.com/sherlock-project/sherlock) · Python · MIT · ⭐ 123.959
 - **watermarks-remover** — Kendi içeriğinizde AI üretimi olduğunu ele veren izleri kaldırmak için tasarlanmış bir araç: agent skill'i (Claude Code, Codex, Cursor, Grok, Cowork… · [repo](https://github.com/guillaumemeyer/watermarks-remover) · Python · MIT · ⭐ 31.009
@@ -138,7 +138,7 @@ _Arama, scraping, tarayıcı otomasyonu_
 - **openreply** — OpenReply, Instagram gönderi ve reel yorumlarında belirlediğin anahtar kelimeyi yakalayınca yorumcuya Meta'nın resmi API'siyle özel mesaj gönderen… · [repo](https://github.com/diwennee/openreply) · TypeScript · MIT · ⭐ 3.881
 - **playwright-cli** — Playwright CLI, ajanın terminal komutlarıyla gerçek bir tarayıcı açıp sayfayı incelemesini, tıklama/yazma yapmasını, snapshot ve ekran görüntüsü… · [repo](https://github.com/microsoft/playwright-cli) · TypeScript · Apache-2.0 · ⭐ 16.143
 - **playwright-mcp** — Playwright MCP, bir MCP istemcisine tarayıcı kontrol araçları verir. Ajan sayfaları açabilir, erişilebilirlik ağacı (accessibility tree) tabanlı… · [repo](https://github.com/microsoft/playwright-mcp) · TypeScript · Apache-2.0 · ⭐ 41.325
-- **reverse-api-engineer** — Bir site ve hedef veriyorsun ("Apple'ın kariyer sayfasından tüm işleri çek"), tarayıcı — sen elle ya da yapay zekâ ajanı — siteyi geziyor, ağ trafiği… · [repo](https://github.com/kalil0321/reverse-api-engineer) · Python (büyük çoğunluk) + TypeScript (web/MCP köprüleri) · MIT · ⭐ 7.498
+- **reverse-api-engineer** — Bir site ve hedef veriyorsun ("Apple'ın kariyer sayfasından tüm işleri çek"), tarayıcı — sen elle ya da yapay zekâ ajanı — siteyi geziyor, ağ trafiği… · [repo](https://github.com/kalil0321/reverse-api-engineer) · Python (büyük çoğunluk) + TypeScript (web/MCP köprüleri) · MIT · ⭐ 13.546
 - **Scrapling** — Hızlı HTTP istekleri, gizlenen (stealth) tarayıcılar, güçlü seçiciler ve eşzamanlı tarayıcı (spider) altyapısını tek pakete toplayan bir web kazıma… · [repo](https://github.com/D4Vinci/Scrapling) · Python · BSD-3-Clause · ⭐ 110.206
 - **Turnitout-Humanizer** — Turnitout, "AI kullanmadan" (100% kural tabanlı) metinleri yeniden yazarak AI dedektörlerinde (Turnitin, GPTZero, CopyLeaks, ZeroGPT) ve benzerlik… · [repo](https://github.com/AhmadHassan-BTed/Turnitout-Humanizer) · HTML · yok (özel/proprietary lisans) · ⭐ 13.223
 
@@ -166,7 +166,7 @@ _ML modelleri, çıkarım, veri işleme_
 
 - **arc-task-gen** — ARC-AGI-1'in 400 soruluk açık değerlendirme seti web kazıma ile eğitim verilerine girmiş durumda; bir modelin bu setteki skoru ezber mi yoksa gerçek… · [repo](https://github.com/pathwaycom/arc-task-gen) · Python · MIT · ⭐ 10.758
 - **cn-math-taxonomy** — Çin'deki ilk ve orta öğretim (1–12. sınıf) için 13 dersin (matematik, Çince, İngilizce, fizik, kimya, biyoloji, tarih, coğrafya, siyaset… · [repo](https://github.com/xiaoyang111222/cn-math-taxonomy) · Python · CC BY-NC 4.0 (API'de NOASSERTION; LICENSE ve package.json CC BY-NC 4.0 diyor) · ⭐ 11.421
-- **colab-dashboard** — Google Colab GPU'larını (T4, L4, A100, H100, G4) tek yerel portta (:8765) OpenAI ve Anthropic uyumlu bir API ağ geçidine dönüştürür; aynı zamanda 10… · [repo](https://github.com/mbilalbenli/colab-dashboard) · Rust · MIT
+- **colab-dashboard** — Google Colab GPU'larını (T4, L4, A100, H100, G4) tek yerel portta (:8765) OpenAI ve Anthropic uyumlu bir API ağ geçidine dönüştürür; aynı zamanda 10… · [repo](https://github.com/mbilalbenli/colab-dashboard) · Rust · MIT · ⭐ 18
 - **DeepInfer** — DeepSeek'in kendi büyük ölçekli servisini çalıştıran çıkarım motorunun açık kaynak sürümü. Yalnızca DeepSeek-V4.1-Flash'ı destekliyor ve NVIDIA SM100… · [repo](https://github.com/deepseek-ai/DeepInfer) · Python (+ C++/CUDA) · Apache-2.0 · ⭐ 28.192
 - **Edge0** — Edge0, seyrek (MoE) büyük dil modellerinin tüm ağırlıklarını belleğe sığdırmak yerine uzman katmanlarını SSD'de tutup yalnızca gerekenleri akıtan bir… · [repo](https://github.com/Edge0-AI/Edge0) · C++ · Apache-2.0 (kod; modeller ayrı lisanslı) · ⭐ 11.429
 - **harness2** — Bir ajanın etrafındaki sistemi (system prompt, guardrails, memory, tool guidance, subagents, skills, scripts, plugins) "harness" olarak ele alıp… · [repo](https://github.com/google-research/harness2) · Python · Apache-2.0 · ⭐ 31.862

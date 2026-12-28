@@ -30,8 +30,8 @@ It turns Google Colab GPUs (T4, L4, A100, H100, G4) into an OpenAI- and Anthropi
 - **Setup and model-license complexity:** Drive OAuth, Hugging Face tokens (for gated models), and per-service pinned Python dependencies are separate steps. Model weights are not MIT; each HF model carries its own license, and BILGE models require "Built with Bilge" attribution for public demos, with a reported demo takedown warning.
 
 ## Repo health
-- Last commit: 2026-12-18 · Stars: 15 · Open issues: 3 · Latest release: v0.7.1 (2026-12-18)
-- Assessment: active but very young and single-maintainer-led
+- **Data as of 2026-12-27:** Stars: **18** · Forks: **4** · Open issues/PRs: **3** · Last commit: [2026-12-18](https://github.com/mbilalbenli/colab-dashboard/commit/af9c284a1f4e1e68544016f20edcf3d67f44bc40) · Latest release: [v0.7.1](https://github.com/mbilalbenli/colab-dashboard/releases/tag/v0.7.1) (2026-12-18) · Last push: 2026-12-18 · Archived: no · [GitHub](https://github.com/mbilalbenli/colab-dashboard)
+- Original assessment: active but very young and single-maintainer-led
 
 ## Best practices
 - **Scenario:** Connecting Claude Code/Codex to a Colab model → **How to use:** First set the daily CU limit, idle shutdown timeout, and a local API key in Settings; then point Claude Code at `http://127.0.0.1:8765/anthropic` and Codex/OpenAI SDKs at `http://127.0.0.1:8765/openai/v1`. Expect the first request to take minutes while the VM boots and the model loads.

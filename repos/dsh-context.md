@@ -29,8 +29,8 @@ DeepSeek Harness (DSH) oturumlarında modelin bağlam penceresinin neyle dolduğ
 - **Tek kişi ağırlıklı geliştirme:** 1.289 commit'in neredeyse tamamı tek geliştiriciye ait; tek kişiye bağımlılık yüksek.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **5.706** · Fork: **283** · Açık issue/PR: **4** · Son commit: **2026-12-22** · Son sürüm: **v0.99.0** (2026-12-22) · Son push: 2026-12-22 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit, son sürüm (v0.99.0) ve son push 22 Aralık 2026'da (bugün); 2 Aralık'taki v0.90.1'den bu yana sürüm serisi 0.99'a kadar ilerlemiş ve açık issue/PR yalnız 4.
+- **Veri tarihi 2026-12-22:** Yıldız: **5.706** · Fork: **283** · Açık issue/PR: **4** · Son commit: **2026-12-22** · Son sürüm: **v0.99.0** (2026-12-22) · Son push: 2026-12-22 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit, son sürüm (v0.99.0) ve son push 22 Aralık 2026'da (2026-12-22); 2 Aralık'taki v0.90.1'den bu yana sürüm serisi 0.99'a kadar ilerlemiş ve açık issue/PR yalnız 4.
 
 ## Best practices
 - **Senaryo:** Bağlam neden doldu? → **Nasıl kullanılır:** Context sekmesi → Context Trend'de `Step` + `Delta` seç; dikey düşüşleri (compaction) işaretlerinden bul; ardından Context Browser'da Tools kategorisini boyuta göre sıralayıp kullanılmayan `mcp:` şemalarını devre dışı bırak.

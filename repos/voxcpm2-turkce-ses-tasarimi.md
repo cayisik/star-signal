@@ -33,8 +33,8 @@ VoxCPM2 (2B parametreli TTS modeli) üzerine kurulu, Türkçe odaklı bir ses ta
 - **Klonlama etiği kullanıcıda:** guardrail'ler var ama kötüye kullanım teknik olarak mümkün; taklit, dolandırıcılık ve yanıltma yasal risk doğurur.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **523** · Fork: **76** · Açık issue/PR: **4** · Son commit: **2026-12-21** · Son sürüm: **v0.3.2** (2026-11-08) · Son push: 2026-12-21 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit ve son push 2026-12-21, son sürüm v0.3.2 (2026-11-08); yıldız 502 → 523, açık issue/PR 4'te sabit.
+- **Veri tarihi 2026-12-22:** Yıldız: **523** · Fork: **76** · Açık issue/PR: **4** · Son commit: **2026-12-21** · Son sürüm: **v0.3.2** (2026-11-08) · Son push: 2026-12-21 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit ve son push 2026-12-21, son sürüm v0.3.2 (2026-11-08); yıldız 502 → 523, açık issue/PR 4'te sabit.
 
 ## Best practices
 - **Senaryo:** 4 GB kartta çalıştırmak → **Nasıl kullanılır:** Q8_0 GGUF modelini ve `VOXCPM2_KV_CAPACITY=auto` ayarını kullan; tarayıcı/OBS gibi VRAM tüketen uygulamaları kapat, aksi halde OOM alırsın.

@@ -32,8 +32,8 @@ An SEO auditing plugin/skill pack written for Claude Code. It consists of 26 sub
 - Bulk change suggestions can be risky: automated edits across hundreds of URLs can cause indexing losses.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **36,520** · Forks: **4,779** · Open issues/PRs: **58** · Last commit: **2026-12-16** · Latest release: **v3.0.0** (2026-12-14) · Last push: 2026-12-16 · Archived: no
-- Assessment: **active** — last commit 2026-12-16 (6 days ago), latest release v3.0.0 published on 2026-12-14; growth continues with 36,520 stars.
+- **Data as of 2026-12-22:** Stars: **36,520** · Forks: **4,779** · Open issues/PRs: **58** · Last commit: **2026-12-16** · Latest release: **v3.0.0** (2026-12-14) · Last push: 2026-12-16 · Archived: no
+- Assessment (2026-12-22): **active** — last commit 2026-12-16, latest release v3.0.0 published on 2026-12-14; growth continues with 36,520 stars.
 
 ## Best practices
 - **Scenario:** First audit → **How to use:** Start on a single subdirectory (e.g., blog), cross-check findings against Search Console and PageSpeed Insights; don't send the raw report directly to a client.

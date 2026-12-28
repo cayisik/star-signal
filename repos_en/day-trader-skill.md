@@ -34,8 +34,8 @@ Splits the workflow around a day trade into 11 separate Claude skills: chart sca
 - **Claude-coupled format:** The Python tools work in other agents, but the workflow relies on `SKILL.md` instructions; in another CLI you have to drive the steps manually.
 
 ## Repo health
-- **Live (2026-12-22):** Stars: **12,928** · Forks: **3,151** · Open issues/PRs: **94** · Last commit: **2026-10-20** · Latest release: **none** · Last push: 2026-10-20 · Archived: no
-- Assessment: **maintained** — no commits or pushes since the one-off release on 2026-10-20 (63 days), no release; open issues/PRs have risen to 94.
+- **Data as of 2026-12-22:** Stars: **12,928** · Forks: **3,151** · Open issues/PRs: **94** · Last commit: **2026-10-20** · Latest release: **none** · Last push: 2026-10-20 · Archived: no
+- Assessment (2026-12-22): **maintained** — no commits or pushes since the one-off release on 2026-10-20 (63 days), no release; open issues/PRs have risen to 94.
 
 ## Best practices
 - **Scenario:** Initial setup → **How to use:** Clone, run `python3 -m unittest discover -s tests -v`, then reproduce the README's TSLA example (October 19, 2026, seed 19) on your machine. If the numbers match, you can trust the tools.

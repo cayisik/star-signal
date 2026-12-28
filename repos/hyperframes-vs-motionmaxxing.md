@@ -3,14 +3,16 @@
 Tarih: 2026-10-15
 
 > ↗ Karşılaştırma kaydı: bu dosya `heygen-com/hyperframes` sayfasını gösteriyor; arşivde ayrı bir `repos/hyperframes.md` kaydı da aynı URL'ye gider. İkisi bilinçli: biri framework analizi, bu dosya HyperFrames–motionmaxxing karşılaştırması.
->
-> **Canlı (2026-12-22):** HyperFrames ★111.674 · 10.484 fork · son sürüm v0.10.60 (22.12.2026) · son push 2026-12-22 — motionmaxxing ★2.350 · 249 fork · son sürüm yok · son push 2026-10-06. HyperFrames aynı gün hem commit hem yeni sürüm çıkararak günlük temposunu sürdürüyor; motionmaxxing son commit'i 6 Ekim 2026'dan beri (~2,5 ay) sessiz, «biri altyapı, biri zevk katmanı» ayrımı korunuyor.
+
+## Repo sağlığı
+- **hyperframes** · **Veri tarihi 2026-12-22:** Yıldız: **111.674** · Fork: **10.484** · Açık issue/PR: **303** · Son commit: **2026-12-22** · Son sürüm: **v0.10.60** (2026-12-22) · Son push: 2026-12-22 · Arşiv: hayır
+- **motionmaxxing** · **Veri tarihi 2026-12-22:** Yıldız: **2.350** · Fork: **249** · Açık issue/PR: **5** · Son commit: **2026-10-06** · Son sürüm: **yok** · Son push: 2026-10-06 · Arşiv: hayır
 
 ## Tek cümlede
 - **HyperFrames (HeyGen):** HTML/CSS/JS'i deterministik MP4'e çeviren, şirket destekli, geniş ekosistemli açık kaynak render framework'ü — **altyapı katmanı**.
 - **motionmaxxing:** Aynı render tekniğini kullanan ama asıl değeri "tasarım kararı verilmiş gibi görünen film" üretmek olan, ölçülmüş motion kuralları + QA gate'leri içeren bağımsız bir agent skill'i — **zevk/denetim katmanı**.
 
-## Künye karşılaştırması
+## Künye karşılaştırması (2026-10-15)
 | | HyperFrames | motionmaxxing |
 |---|---|---|
 | Repo | heygen-com/hyperframes | Tejashmakwana/motionmaxxing |
@@ -19,8 +21,8 @@ Tarih: 2026-10-15
 | Lisans | Apache-2.0 | Apache-2.0 (gömülü GSAP: GreenSock Standard License) |
 | Yıldız / Fork | 64.0k / 5.7k | 529 / 47 |
 | Açık issue | 287 | 0 |
-| Oluşturma / son commit | 10 Mar 2026 / bugün (2026-10-15) | 6 Eki 2026 / açılış günü (9 gündür sessiz) |
-| Son sürüm | v0.8.160 (bugün) | yok (tag/release yok) |
+| Oluşturma / son commit | 10 Mar 2026 / 2026-10-15 | 6 Eki 2026 / açılış günü (9 gündür sessiz) |
+| Son sürüm | v0.8.160 (2026-10-15) | yok (tag/release yok) |
 | Repo boyutu | ~504 MB | ~22 MB |
 | Kurulum | CLI/npx, npm paketleri, Docker, Studio uygulaması | git clone + install.sh (skill klasörü) |
 | Gereksinimler | Node 22+, FFmpeg (+Docker opsiyonel) | Node 22+, Python 3, ffmpeg, Chrome |

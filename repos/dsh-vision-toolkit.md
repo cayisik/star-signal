@@ -30,8 +30,8 @@ DeepSeek Harness'ta yalnızca metin kabul eden modellere 10 görsel araç ve `vi
 - **Maliyet ve veri:** her inceleme ayrı multimodal istek; bağlam birikmiyor, uzun OCR çok istek demek. `reasoningEffort` token ve gecikmeyi artırıyor; `store: false` yalnızca Responses'ta geçiyor, sağlayıcının saklama politikası ayrıca geçerli.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **961** · Fork: **48** · Açık issue/PR: **4** · Son commit: **2026-12-19** · Son sürüm: **v0.1.56** (2026-12-19) · Son push: 2026-12-19 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit ve son sürüm v0.1.56 2026-12-19'da (3 gün önce), son push aynı gün; açık issue/PR 4.
+- **Veri tarihi 2026-12-22:** Yıldız: **961** · Fork: **48** · Açık issue/PR: **4** · Son commit: **2026-12-19** · Son sürüm: **v0.1.56** (2026-12-19) · Son push: 2026-12-19 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit ve son sürüm v0.1.56 2026-12-19'da (2026-12-19), son push aynı gün; açık issue/PR 4.
 
 ## Best practices
 - **Senaryo:** Kurulum öncesi uyumluluk → **Nasıl kullanılır:** `dsh --version` ile sürümü kontrol et; `package.json` içindeki `dsh.compatibility.dsh` listesinde yoksa DSH'yi desteklenen bir rc'ye sabitle (#185).

@@ -25,8 +25,8 @@
 - 26 yıldız, 2 fork, 11 commit, 1 katkıcı, 0 issue, release yok. Hata bildirimi için görünür kanal yok; README yalnızca Çince ve İngilizce.
 
 ## Repo sağlığı
-- **Canlı (2026-12-22):** Yıldız: **43** · Fork: **4** · Açık issue/PR: **0** · Son commit: **2026-12-15** · Son sürüm: **yok** · Son push: 2026-12-15 · Arşiv: hayır
-- Değerlendirme: **aktif** — Son commit 15 Aralık 2026 (7 gün önce), yıldız 3 Aralık'taki 37'den 43'e çıkmış; GitHub release yok, 0 açık issue/PR ile küçük ama canlı bir eklenti.
+- **Veri tarihi 2026-12-22:** Yıldız: **43** · Fork: **4** · Açık issue/PR: **0** · Son commit: **2026-12-15** · Son sürüm: **yok** · Son push: 2026-12-15 · Arşiv: hayır
+- Değerlendirme (2026-12-22): **aktif** — Son commit 15 Aralık 2026 (2026-12-15), yıldız 3 Aralık'taki 37'den 43'e çıkmış; GitHub release yok, 0 açık issue/PR ile küçük ama canlı bir eklenti.
 
 ## Best practices
 - **Kurulum:** `dsh plugin --profile web add dsh-anthropic-fonts` (npm sürümü font içermez) → fontları ayrıca kur → `dsh web` ile yeniden başlat.
