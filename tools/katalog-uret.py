@@ -180,7 +180,7 @@ for _theme, _slugs in {
 # 2026-12-30: cera tek repo tema eslemesi
 for _theme, _slugs in {
     "hafiza": "cera",
-    "video": "claude-video-vision scarlet",
+    "video": "claude-video-vision scarlet dub-studio",
     "ses": "music-skill",
     "web": "geo-check",
     "tasarim": "concept-app-skill",

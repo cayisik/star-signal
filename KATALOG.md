@@ -1,12 +1,12 @@
 # Star Signal kataloğu
 
-> Üretildi: 2026-12-30 17:09 · Kaynak: `repos/*.md` (480 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-30 17:22 · Kaynak: `repos/*.md` (481 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
 |---|---|
 | Ses ve konuşma | 26 |
-| Video ve animasyon | 60 |
+| Video ve animasyon | 61 |
 | Tasarım ve arayüz | 59 |
 | Finans ve trading | 12 |
 | Güvenlik ve OSINT | 16 |
@@ -49,7 +49,7 @@ _TTS, STT, dikte, ses analizi ve üretimi_
 - **voxcpm2-turkce-ses-tasarimi** — VoxCPM2 (2B parametreli TTS modeli) üzerine kurulu, Türkçe odaklı bir ses tasarım aracı. İngilizce bir tarifle ("kalın sesli, sıcak tonlu bir… · [repo](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi) · Python (+ Swift) · Apache-2.0 · ⭐ 523
 - **Wingsuit** — Wingsuit sesli isteğinizi uygulama içindeki adımlara çevirir. Wilco adlı asistan macOS Erişilebilirlik arayüzünden düğmeleri ve alanları okuyarak… · [repo](https://github.com/loperdev/wingsuit) · Swift · MIT · ⭐ 585
 
-## Video ve animasyon (60)
+## Video ve animasyon (61)
 _Kodla video, render, motion design_
 
 - **animation-engine** — animation-engine, anlatımlı kısa 3B videonun kamera ve sahnesini konuşmanın kelimelerine göre hazırlayan ajan becerisidir. Claude Code veya Codex… · [repo](https://github.com/nocodehack/animation-engine) · Python · Apache-2.0 · ⭐ 328
@@ -70,6 +70,7 @@ _Kodla video, render, motion design_
 - **cpp-3d-styles** — Bu repo, kodlama ajanlarının C++ ile yaptığı 630 kısa 3B filmi kaynak koduyla sunar. Her stil altı saniyelik video, görünümün kısa tarifi ve onu… · [repo](https://github.com/petergpt/cpp-3d-styles) · C++ · MIT · ⭐ 3.316
 - **cpp-motion-guide** — C++ Motion Guide, yapay zekâ videosu üretmeden önce kamera ve kurgu zamanlamasını denemeni sağlar. Kodlama ajanı basit bir 3B sahne yazar… · [repo](https://github.com/cth9191/cpp-motion-guide) · C++ · MIT · ⭐ 531
 - **dsh-media-desk** — DeepSeek Harness'ın kenar çubuğuna bir "içerik masası" sayfası ekliyor: tek satırla fikir kaydediyorsun, o fikirden tek tuşla başlık, konuşma metni… · [repo](https://github.com/woniuniuniu/dsh-media-desk) · JavaScript · MIT · ⭐ 1.981
+- **Dub Studio** — Dub Studio, bir videodaki konuşmaları yazıya döker, kimin ne zaman konuştuğunu belirler ve çevrilmiş metni seçtiğiniz seslerle yeniden okur. İlk… · [repo](https://github.com/timoncool/dub-studio) · Rust · MIT (uygulama kodu, modellerin koşulları ayrı) · ⭐ 378
 - **editonny** — editonny, Claude Code veya Codex’e doğal dille talimat vererek video düzenleme iş akışını çalıştıran, bilgisayarda kurulan açık kaynak bir skill’dir.… · [repo](https://github.com/soumatheusgomes/editonny) · Python · MIT (birinci taraf kod; üçüncü taraf medya ve bileşenlerin lisansları ayrı) · ⭐ 868
 - **EffectCraft** — EffectCraft, Adobe After Effects'in katman/keyframe mantığını taklit eden ücretsiz bir motion graphics ve compositing uygulamasıdır: kompozisyonlar… · [repo](https://github.com/storytold/effectcraft) · Rust · Apache-2.0 (README: MIT veya Apache-2.0 çift lisans) · ⭐ 10.058
 - **explainer-video** — Kodlama ajanı anlatımı Three.js ve Canvas sahnelerine dönüştürür. Chromium kareleri üretir, FFmpeg ses ve görüntüyü 1080p MP4 dosyasında birleştirir. · [repo](https://github.com/doorlessai/explainer-video) · HTML · MIT · ⭐ 7.328

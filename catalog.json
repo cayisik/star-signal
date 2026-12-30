@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-30 17:09",
+  "generated": "2026-12-30 17:22",
   "source": "repos/*.md",
-  "count": 480,
+  "count": 481,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -3310,6 +3310,28 @@
       "verdict_skip": "Güncel DSH 0.2.x ile üretimde çalışacaksan; issue yanıtı/sürüm bekliyorsan; güvenilmeyen trusted-local workflow çalıştıracaksan.",
       "theme": "dsh",
       "file": "repos/dsh-workflow.md"
+    },
+    {
+      "slug": "dub-studio",
+      "name": "Dub Studio",
+      "title": "Dub Studio — Videoları yerelde çeviren, seslendiren ve ekrandaki yazıları uyarlayan dublaj editörü",
+      "url": "https://github.com/timoncool/dub-studio",
+      "language": "Rust",
+      "license": "MIT (uygulama kodu, modellerin koşulları ayrı)",
+      "summary": "Dub Studio, bir videodaki konuşmaları yazıya döker, kimin ne zaman konuştuğunu belirler ve çevrilmiş metni seçtiğiniz seslerle yeniden okur. İlk taslak çıktıktan sonra yanlış tanınan kelimeleri, konuşmacıları, altyazıları ve görüntüye gömülü başlıkları aynı editörde düzeltebilirsiniz. Örneğin İngilizce bir ürün eğitimini Türkçeye aktarırken anlatıcının sesini değiştirebilir, arka plan sesini…",
+      "use_cases": [
+        "Kendi eğitim videolarınızı Türkçe ses ve İngilizce altyazıyla ikinci bir izleyici kitlesine hazırlamak.",
+        "İki kişilik bir söyleşide her konuşmacıya ayrı ses atamak ve üst üste konuşulan yerleri elle düzeltmek.",
+        "Ekran kaydındaki başlıkları ve açıklama kutularını başka bir dile uyarlamak.",
+        "Bir seminerden zaman kodlu altyazı ve konuşmacılara göre ayrılmış bir okuma metni çıkarmak.",
+        "Onaylanmış altyazısı bulunan bir videoyu baştan yazıya dökmeden yeniden seslendirmek."
+      ],
+      "health": "Veri tarihi 2026-12-30: Yıldız: 378 · Fork: 65 · Açık issue/PR: 24 · Son commit: 2026-12-30 · Son sürüm: v4.6.1 (2026-11-19) · Son push: 2026-12-30 · Arşiv: hayır · Değerlendirme (2026-12-30): Aktif. Son commit yıldız grafiğini güncelliyor. Son kararlı sürüm, ilk kurulumdaki ONNX Runtime indirme sorununu farklı bir indirme adresiyle çözen bakım sürümü.",
+      "stars": 378,
+      "verdict_use": "Kendi videolarını yerelde Türkçeye uyarlamak, sesleri ve altyazıları aynı yerde düzeltmek istiyorsan ve donanımın uygunsa.",
+      "verdict_skip": "Türkçe arayüz, Intel Mac desteği veya tüm modeller için tek bir ticari lisans gerekiyorsa.",
+      "theme": "video",
+      "file": "repos/dub-studio.md"
     },
     {
       "slug": "earshot",

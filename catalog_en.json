@@ -2398,5 +2398,10 @@
     "subtitle": "A one-page agent skill that turns an app idea into a playable phone screen and a looping video",
     "verdict_use": "If you want to make shareable, single-interaction concept screens and a short working order is enough for you, and you will supply the recording tool and visuals yourself.",
     "verdict_skip": "If you expect ready-made templates and one-command video, a publishable mobile app, or a guarantee of the quality shown in the examples."
+  },
+  "dub-studio": {
+    "subtitle": "A local video dubbing editor for translation, narration and on-screen text",
+    "verdict_use": "If you have suitable hardware and want to adapt your own videos into Turkish locally, editing voices and captions together.",
+    "verdict_skip": "If you need a Turkish interface, Intel Mac support or one commercial license covering every model."
   }
 }
