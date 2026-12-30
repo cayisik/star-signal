@@ -3,39 +3,41 @@
 **Repo:** https://github.com/ftooling/fcode · **Dil:** Rust · **Lisans:** AGPL-3.0-or-later
 
 ## Ne işe yarar?
-fcode, ajanın adımlarını arka planda çalışan bir hizmet üzerinden SQLite günlüğüne kaydeder. Terminalde başlattığınız işi masaüstünde aynı geçmişle açabilirsiniz.
+fcode, terminal, masaüstü uygulaması ve kod düzenleyicisinden kullanılabilen yerel bir kodlama ajanıdır. Aynı oturumu farklı arayüzlerde sürdürür ve geçmişi bilgisayarında saklar. Kendi API anahtarını veya Ollama gibi yerel model sunucusunu bağlayabilirsin. Değişikliği geri alma, ayrı Git kopyasında deneme ve komutları yalıtma özellikleri vardır.
 
 ## Kullanım alanları
-- Terminalde hata ayıklamak.
-- Masaüstünde değişiklikleri incelemek.
-- Ollama ile yerel model denemek.
-- Bağımsız modülleri farklı ajanlara vermek.
+- Terminalde başlayan işi masaüstünde incelemek.
+- Yerel modelle kod sorusu sormak.
+- Riskli değişikliği ayrı çalışma ağacında denemek.
+- Büyük işi birkaç ajana paylaştırmak.
 
 ## Avantajlar
-- Arayüzler tek geçmişi paylaşır.
-- Geliştirme ve kararlı sürüm profilleri verileri ayırır.
-- /swarm çalışanları ayrı Git çalışma ağaçları kullanır.
-- Gerekli yalıtım aracı eksikse komut engellenir.
+- **Sınır yoksa durur:** işletim sistemi yalıtımı başlayamazsa komut çalışmıyor.
+- **Eski dosyayı ezmemeye çalışır:** okunan satırlar değişmişse düzenleme reddediliyor.
+- **Geri alma ve deneme:** `/undo` ile `--worktree=try` var.
+- **Çok platform:** Windows, macOS ve Linux; model seçimi geniş.
 
 ## Dezavantajlar
-- Ortak oturumlar arka plan hizmetine bağlıdır.
-- Komut yalıtımı işletim sistemine göre değişir.
-- Çoklu ajanlar model çağrısı maliyetini artırabilir.
-- Yerel modeller için ayrıca model sunucusu gerekir.
+- **WSL ve SSH oturumlarında yalıtım yok:** README bunu henüz desteklemediğini söylüyor.
+- **Tüm dosya yazımında boşluk:** okunduktan sonra değişen dosyanın ezilmesini engelleme isteği hâlâ açık (#139).
+- **Uzun iş yeniden başlamayı bütünüyle sürdüremez:** makine kapanması ve sağlayıcı sınırı desteği isteniyor (#148).
+- **Paralel ajan pahalı olabilir** ve aynı işi tekrarlayabilir.
+- **İmzalama tamamlanmamış;** Windows dosyasını SHA-256 ile doğrula. AGPL koşullarını ürüne katmadan önce incele.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **359** · Fork: **10** · Açık issue/PR: **20** · Son commit: [2026-12-28](https://github.com/ftooling/fcode/commit/d565229e3662720ef4ff25240115a1204e746d27) · Son sürüm: [v1.0.10](https://github.com/ftooling/fcode/releases/tag/v1.0.10) (2026-12-28) · Son push: 2026-12-28 · Arşiv: hayır · [GitHub](https://github.com/ftooling/fcode)
-- Değerlendirme (2026-12-28): Aktif. Sürüm geçişlerinde oturum devamlılığını kontrol edin.
+- **Veri tarihi 2026-12-30:** Yıldız: **362** · Fork: **12** · Açık issue/PR: **36** · Son commit: [2026-12-30](https://github.com/ftooling/fcode/commit/b16c47026ee0a52d87adc940c4e5ae440fe901b3) · Son sürüm: [v1.0.10](https://github.com/ftooling/fcode/releases/tag/v1.0.10) (2026-12-28) · Son push: 2026-12-30 · Arşiv: hayır · [GitHub](https://github.com/ftooling/fcode)
+- Değerlendirme (2026-12-30): **çok aktif** — 17 Aralık 2026'da açıldı, 1.0.10 yayımlandı ve 1.1 hazırlanıyor. Belgeler ve kayıtlar incelendi, araç kurulmadı.
 
 ## Best practices
-- **Senaryo:** Deneme → **Nasıl kullanılır:** Yeni ayarları dev profilinde sınayın.
-- **Senaryo:** Geçiş → **Nasıl kullanılır:** Terminaldeki son adımı masaüstü günlüğüyle karşılaştırın.
-- **Senaryo:** Paralel iş → **Nasıl kullanılır:** Testleri ve belgeleri ayrı çalışanlara verip birleşik farkı inceleyin.
+- **Senaryo:** İlk iş → **Nasıl kullanılır:** `fcode doctor`, sonra `fcode run --worktree=try` ile küçük bir hata düzelt ve farkı oku.
+- **Senaryo:** Uzak makine → **Nasıl kullanılır:** SSH veya WSL'de ayrı kullanıcı ya da kapsayıcı kullan; fcode'un kendi sınırına güvenme.
+- **Senaryo:** Paralel iş → **Nasıl kullanılır:** Dosyaları çakışmayan iki görev ver, model maliyetini tek ajanla karşılaştır.
 
 ## Alternatifler
-- **Aider** — Terminalde Git odaklı düzenleme için.
-- **Codex** — IDE eklentisiyle çalışmak için.
+- **a0lite** — Daha küçük ve kolay okunur terminal ajanı istiyorsan.
+- **Codex CLI** — OpenAI hesabınla daha yerleşik bir araç kullanacaksan.
+- **Aider** — Git merkezli basit kod düzenleme yetiyorsa.
 
 ## Karar özeti
-- ✅ **Kullan:** Aynı ajan oturumuna birkaç arayüzden erişmek istiyorsan.
-- ❌ **Kullanma:** Arka plan hizmeti çalıştıramıyorsan.
+- ✅ **Kullan:** Aynı kodlama oturumunu birkaç arayüzde, kendi modelinle sürdürmek istiyorsan.
+- ❌ **Kullanma:** SSH'ta zorunlu yalıtım, kusursuz uzun oturum veya serbest lisanslı gömülebilir çekirdek gerekiyorsa.

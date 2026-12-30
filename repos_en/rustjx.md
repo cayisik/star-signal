@@ -3,37 +3,41 @@
 **Repo:** https://github.com/RustJX/rustjx · **Language:** Rust · **License:** MIT
 
 ## What does it do?
-RustJX defines pages and layouts in TSX and loads data in Rust. The first request returns HTML and React handles subsequent navigation in the browser.
+RustJX is a web framework where pages are written in React/TSX and data loading in Rust. It sends ready HTML on first load and React handles later navigation. The app can be published as one executable. It also has static page generation, redirects and experimental TypeScript API support.
 
 ## Use cases
-- Serve product pages with prices.
-- Add an admin panel to Rust services.
-- Build a documentation site with a shared layout.
+- Add a web panel to a Rust service.
+- Build a product or documentation site visible to search engines.
+- Publish an app as one file on a small server.
+- Join a React interface with Rust data code.
 
 ## Pros
-- The app can ship as a single executable.
-- The CLI verifies starter package checksums.
-- Development mode restarts the server and reloads pages on changes.
+- **Simple deployment:** a basic app needs no separate Node server.
+- **Ready initial HTML:** content is visible before JavaScript loads.
+- **A development loop:** `cargo rustjx dev` rebuilds and refreshes after changes.
+- **Downloaded starter packages are verified;** the license is MIT.
 
 ## Cons
-- Requires both Rust and TSX skills.
-- Initial setup downloads esbuild and React packages.
-- Extra npm dependencies need separate installation.
-- TypeScript API handlers are experimental.
+- **You need two worlds:** Rust, React and TSX share a project.
+- **A crash in data code does not return 500:** an open report shows the connection closing without a reply ([#129](https://github.com/RustJX/rustjx/issues/129)).
+- **A Windows development problem:** rebuilding can fail while the server runs ([#128](https://github.com/RustJX/rustjx/issues/128)).
+- **npm does not vanish:** additional React packages need separate installation.
+- **Cloud commands are still planned;** RJX Cloud has an early access waitlist. The TypeScript API is experimental.
 
 ## Repo health
-- **Data as of 2026-12-28:** Stars: **364** · Forks: **29** · Open issues/PRs: **21** · Last commit: [2026-12-26](https://github.com/RustJX/rustjx/commit/b558ecf1038ef7c4748e66a3d54c21b7fe0c66ad) · Latest release: [v0.3.2](https://github.com/RustJX/rustjx/releases/tag/v0.3.2) (2026-12-22) · Last push: 2026-12-26 · Archived: no · [GitHub](https://github.com/RustJX/rustjx)
-- Assessment (2026-12-28): Active. Retest experimental endpoints on upgrades.
+- **Data as of 2026-12-30:** Stars: **374** · Forks: **30** · Open issues/PRs: **23** · Last commit: [2026-12-26](https://github.com/RustJX/rustjx/commit/b558ecf1038ef7c4748e66a3d54c21b7fe0c66ad) · Latest release: [v0.3.2](https://github.com/RustJX/rustjx/releases/tag/v0.3.2) (2026-12-22) · Last push: 2026-12-26 · Archived: no · [GitHub](https://github.com/RustJX/rustjx)
+- Assessment (2026-12-30): **active, early release** — opened on December 6, 2026, with 0.3.2 released and last changed December 26. The documentation and reports were reviewed; no app was built.
 
 ## Best practices
-- **Scenario:** Initial load → **How to use:** Check product name and price with JavaScript disabled.
-- **Scenario:** Redirects → **How to use:** Verify query parameters survive redirects from old URLs.
-- **Scenario:** Deployment → **How to use:** Run the binary in a clean target environment and check static assets.
+- **Scenario:** First page → **How to use:** Disable JavaScript and check that product name and price appear in HTML.
+- **Scenario:** Error handling → **How to use:** Return an error instead of using `panic!` in data loading and watch for empty replies at the proxy.
+- **Scenario:** Release → **How to use:** Run the built file on a clean machine and test images, redirects and rollback.
 
 ## Alternatives
-- **Next.js** — for TypeScript-centric teams.
-- **Leptos** — to write the UI in Rust too.
+- **Next.js** — If a React team wants broader packages and hosting support.
+- **Leptos** — If you will write the interface in Rust too.
+- **Axum + simple HTML** — If a few pages do not need React.
 
 ## Verdict summary
-- ✅ **Use:** If you want to ship Rust data loading and React pages in one binary.
-- ❌ **Skip:** If your team supports only JavaScript tooling.
+- ✅ **Use:** If you want Rust data and a React interface in one program and can accept a young framework changing.
+- ❌ **Skip:** If you need trouble-free Windows development, a broad plugin ecosystem or a stable long-term API.

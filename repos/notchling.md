@@ -3,32 +3,41 @@
 **Repo:** https://github.com/Souravdey777/notchling · **Dil:** TypeScript · **Lisans:** MIT
 
 ## Ne işe yarar?
-Bob her oturumu ekranın üstünde bir kartla gösterir. Claude Code olaylarını kancalarla alır, Codex ve Cursor gibi araçları çalışan süreçlerden bulur.
+Notchling, Mac ekranının üstündeki çentikte yaşayan Bob adlı küçük bir asistandır. Claude Code, Codex, Cursor ve benzeri kodlama oturumlarını izler; biri yanıt beklediğinde haber verir. Sesle konuşabilir, imlecin olduğu yere dikte yazabilir veya Mac'inde basit işleri yapabilir. Claude, Gemini ya da yerel model kullanır.
 
 ## Kullanım alanları
-- Yanıt bekleyen Claude Code oturumunu bulmak.
-- İmlecin olduğu alana sesle taslak yazmak.
+- Bir ajanın senden yanıt beklediğini fark etmek.
+- E-postaya sesle taslak yazmak.
+- Açık PR ve başarısız test uyarısını görmek.
+- Müzik, odak sayacı ve toplantıyı üst köşeden izlemek.
 
 ## Avantajlar
-- Siz yokken biten işler kartı açana kadar görünür kalır.
-- Konuşma Mac’te yazıya çevrilir. Metin düzenleme için yerel model seçilebilir.
+- **Tek bakışta durum:** biten işler sen görene kadar kartta kalıyor.
+- **Basit işler modelsiz:** kilitleme, karanlık kip ve müzik gibi komutlar API harcamıyor.
+- **Ses yerelde yazıya dönüyor;** metin temizliği de yerel modele verilebiliyor.
+- **Riskli işte onay ister;** lisans MIT.
 
 ## Dezavantajlar
-- Yalnızca macOS desteklenir. Süreç taraması Claude kancalarının sağladığı olay ayrıntılarını vermez.
-- Bulut modeli seçildiğinde işlenen içerik sağlayıcıya gidebilir.
+- **Onayda açık boşluklar bildirilmiş:** eski "Allow" yanıtı sonraki işlemi etkileyebiliyor ve bazı açma işlemleri sorulmuyor ([#45](https://github.com/Souravdey777/notchling/issues/45)).
+- **Yalnız macOS ana dalda hazır;** Windows ve Linux çalışmaları PR'da.
+- **Her ajandan aynı ayrıntı gelmez:** Claude Code kancalarla, diğerleri süreç taramasıyla izleniyor.
+- **Apple onaylı değil:** ilk açılışta uyarı çıkar. Geniş ekran ve erişilebilirlik izinleri ister.
+- **Bulut modelinde yazı ve ekran bağlamı sağlayıcıya gidebilir;** Claude aboneliği yerine API anahtarı gerekiyor.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **344** · Fork: **49** · Açık issue/PR: **14** · Son commit: [2026-12-23](https://github.com/Souravdey777/notchling/commit/94881c9a91fe7d7bb807072d91ac439b30f4a263) · Son sürüm: [v0.0.5](https://github.com/Souravdey777/notchling/releases/tag/v0.0.5) (2026-12-23) · Son push: 2026-12-25 · Arşiv: hayır · [GitHub](https://github.com/Souravdey777/notchling)
-- Değerlendirme (2026-12-28): v0.0.5 erken bir sürüm. Son değişiklik test ve Swift derlemesini ele alıyor.
+- **Veri tarihi 2026-12-30:** Yıldız: **350** · Fork: **49** · Açık issue/PR: **14** · Son commit: [2026-12-28](https://github.com/Souravdey777/notchling/commit/a06e9d722bd05a4d155b530b2b438a853e1d133b) · Son sürüm: [v0.0.5](https://github.com/Souravdey777/notchling/releases/tag/v0.0.5) (2026-12-23) · Son push: 2026-12-28 · Arşiv: hayır · [GitHub](https://github.com/Souravdey777/notchling)
+- Değerlendirme (2026-12-30): **aktif** — 16 Aralık 2026'da açıldı, 0.0.5 yayımlandı, son değişiklik 28 Aralık. Belgeler ve kayıtlar incelendi, uygulama kurulmadı.
 
 ## Best practices
-- **Senaryo:** Odaklanma → **Nasıl kullanılır:** Nudges and alerts menüsünden gereksiz uyarıları kapatın.
-- **Senaryo:** Yerel dikte → **Nasıl kullanılır:** Metin düzeltme için Ollama seçip önce boş bir belgede deneyin.
+- **Senaryo:** Yalnız izleme → **Nasıl kullanılır:** Önce ajan kartlarını aç, "hands" izinlerini verme.
+- **Senaryo:** Dikte → **Nasıl kullanılır:** Yerel ses ve Ollama ile boş belgede Türkçe örnek dene, sonra e-postaya geç.
+- **Senaryo:** Bilgisayar kontrolü → **Nasıl kullanılır:** #45 kapanana kadar silme, gönderme veya ödeme yaptırma; onay düğmesini iki kez kontrol et.
 
 ## Alternatifler
-- **macOS Dikte** — yalnızca sesle yazmak için.
-- **Hammerspoon** — özel masaüstü otomasyonları için.
+- **herdr** — Ajanları terminal bölmelerinde yönetmek istiyorsan.
+- **benson** — Asıl amacın sesle bilgisayar kontrolüyse.
+- **macOS Dikte** — Yalnız konuşmayı yazıya çevireceksen.
 
 ## Karar özeti
-- ✅ **Kullan:** Birden çok kodlama oturumunu Mac’te takip ediyorsan.
-- ❌ **Kullanma:** Tüm ajanlardan aynı ayrıntıda olay kaydı bekliyorsan.
+- ✅ **Kullan:** Mac'te birkaç kodlama ajanını görünür tutmak ve basit sesli yardım denemek istiyorsan.
+- ❌ **Kullanma:** Güvenilir kritik onay, başka işletim sistemi veya kurumsal imzalı uygulama gerekiyorsa.

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30 14:05",
+  "generated": "2026-12-30 14:08",
   "source": "repos/*.md",
   "count": 480,
   "themes": {
@@ -86,16 +86,17 @@
       "url": "https://github.com/agent0ai/a0lite",
       "language": "Python",
       "license": "MIT",
-      "summary": "Agent Zero Lite görevleri tek bir araçla, terminal üzerinden yürütür. Eklentiler çekirdek işlevleri sarabilir veya değiştirebilir.",
+      "summary": "Agent Zero Lite, bütün işini terminal komutlarıyla yapan küçük bir yapay zekâ ajanıdır. Ayrı dosya okuma veya düzenleme aracı yerine yalnız terminal kullanır. Python standart kütüphanesiyle çalışır, ek paket istemez ve eklentilerle genişletilir. Ayarlar genel, klasör veya tek sohbet için verilebilir. macOS, Linux ve Windows'ta WSL ile kullanılır.",
       "use_cases": [
-        "Test çıktılarını özetlemek.",
-        "Küçük bir web sitesi taslağı hazırlamak.",
-        "Projeye özgü komutları eklentiye taşımak."
+        "Test çıktısını okuyup hatayı araştırmak.",
+        "Dosya düzenleyen küçük görevleri terminalden yapmak.",
+        "Kaynağı okunabilir bir ajanı kendine uyarlamak.",
+        "Az bellekli sunucuda ajan çalıştırmak."
       ],
-      "health": "Veri tarihi 2026-12-28: Yıldız: 384 · Fork: 34 · Açık issue/PR: 0 · Son commit: 2026-12-27 · Son sürüm: v0.21.0 (2026-12-27) · Son push: 2026-12-27 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-28): Aktif. Bellek ölçümleri seçilen görev ve modele bağlı.",
-      "stars": 384,
-      "verdict_use": "Terminal işlerini az bağımlılıkla özelleştirmek istiyorsan.",
-      "verdict_skip": "Yerel Windows desteği veya zorunlu komut yalıtımı gerekiyorsa.",
+      "health": "Veri tarihi 2026-12-30: Yıldız: 388 · Fork: 34 · Açık issue/PR: 0 · Son commit: 2026-12-30 · Son sürüm: v0.21.4 (2026-12-30) · Son push: 2026-12-30 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif — 9 Aralık 2026'da açıldı, 0.21.4'e geldi ve açık kayıt görünmüyor. README incelendi, ajan çalıştırılmadı.",
+      "stars": 388,
+      "verdict_use": "Okuyabileceğin küçük bir terminal ajanını kendi işine göre değiştirmek istiyorsan.",
+      "verdict_skip": "Zorunlu güvenlik yalıtımı, doğrudan Windows desteği veya hazır görsel arayüz gerekiyorsa.",
       "theme": "ajan",
       "file": "repos/a0lite.md"
     },
@@ -326,17 +327,17 @@
       "url": "https://github.com/castor639/airglide",
       "language": "C#",
       "license": "MIT",
-      "summary": "Mac menü çubuğundan komut alır ve ekrandaki öğeleri işaretleyebilir. Windows sürümü de var. Basit kısayollar yerelde çalışır, daha karmaşık işler için model seçersiniz.",
+      "summary": "airglide, sesle veya yazıyla uygulama açan, sekme değiştiren, sayfa kaydıran ve ekranda yer gösteren bir masaüstü asistanıdır. Mac ve Windows sürümleri var. Hesaplama, grafik, saat ve basit kısayollar model olmadan çalışır. Daha karmaşık isteklerde bulut modeli, yerel model veya kendi sunucunu seçersin.",
       "use_cases": [
-        "Sesle uygulama açma",
-        "Sekmeler arasında çalışırken yeni sekme açma",
-        "Bir ayarın yerini ekranda gösterme",
-        "Kısa hesaplar yapma"
+        "Tarayıcıda sesle sekme açmak ve kaydırmak.",
+        "Bir ayarın yerini ekranda göstermek.",
+        "Basit hesap ve grafik hazırlamak.",
+        "Yerel modelle masaüstü komutu denemek."
       ],
-      "health": "Veri tarihi 2026-12-28: Yıldız: 348 · Fork: 34 · Açık issue/PR: 2 · Son commit: 2026-12-21 · Son sürüm: v0.2.3 (2026-12-17) · Son push: 2026-12-21 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-28): aktif.",
-      "stars": 348,
-      "verdict_use": "Sesli kısayollarla ekran yardımını bir arada istiyorsanız.",
-      "verdict_skip": "Her adımın aynı sırada yürütülmesi gerekiyorsa.",
+      "health": "Veri tarihi 2026-12-30: Yıldız: 350 · Fork: 34 · Açık issue/PR: 2 · Son commit: 2026-12-21 · Son sürüm: v0.2.3 (2026-12-17) · Son push: 2026-12-21 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif değil, kullanılabilir — 15 Aralık 2026'da açıldı, 0.2.3 yayımlandı, son değişiklik 21 Aralık. Belgeler incelendi, uygulama kurulmadı.",
+      "stars": 350,
+      "verdict_use": "Basit masaüstü komutlarını model kotası harcamadan sesle yapmak istiyorsan.",
+      "verdict_skip": "Linux, Intel Mac, imzalı kurumsal kurulum veya her zaman aynı çalışan otomasyon gerekiyorsa.",
       "theme": "ajan",
       "file": "repos/airglide.md"
     },
@@ -3541,17 +3542,17 @@
       "url": "https://github.com/ftooling/fcode",
       "language": "Rust",
       "license": "AGPL-3.0-or-later",
-      "summary": "fcode, ajanın adımlarını arka planda çalışan bir hizmet üzerinden SQLite günlüğüne kaydeder. Terminalde başlattığınız işi masaüstünde aynı geçmişle açabilirsiniz.",
+      "summary": "fcode, terminal, masaüstü uygulaması ve kod düzenleyicisinden kullanılabilen yerel bir kodlama ajanıdır. Aynı oturumu farklı arayüzlerde sürdürür ve geçmişi bilgisayarında saklar. Kendi API anahtarını veya Ollama gibi yerel model sunucusunu bağlayabilirsin. Değişikliği geri alma, ayrı Git kopyasında deneme ve komutları yalıtma özellikleri vardır.",
       "use_cases": [
-        "Terminalde hata ayıklamak.",
-        "Masaüstünde değişiklikleri incelemek.",
-        "Ollama ile yerel model denemek.",
-        "Bağımsız modülleri farklı ajanlara vermek."
+        "Terminalde başlayan işi masaüstünde incelemek.",
+        "Yerel modelle kod sorusu sormak.",
+        "Riskli değişikliği ayrı çalışma ağacında denemek.",
+        "Büyük işi birkaç ajana paylaştırmak."
       ],
-      "health": "Veri tarihi 2026-12-28: Yıldız: 359 · Fork: 10 · Açık issue/PR: 20 · Son commit: 2026-12-28 · Son sürüm: v1.0.10 (2026-12-28) · Son push: 2026-12-28 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-28): Aktif. Sürüm geçişlerinde oturum devamlılığını kontrol edin.",
-      "stars": 359,
-      "verdict_use": "Aynı ajan oturumuna birkaç arayüzden erişmek istiyorsan.",
-      "verdict_skip": "Arka plan hizmeti çalıştıramıyorsan.",
+      "health": "Veri tarihi 2026-12-30: Yıldız: 362 · Fork: 12 · Açık issue/PR: 36 · Son commit: 2026-12-30 · Son sürüm: v1.0.10 (2026-12-28) · Son push: 2026-12-30 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): çok aktif — 17 Aralık 2026'da açıldı, 1.0.10 yayımlandı ve 1.1 hazırlanıyor. Belgeler ve kayıtlar incelendi, araç kurulmadı.",
+      "stars": 362,
+      "verdict_use": "Aynı kodlama oturumunu birkaç arayüzde, kendi modelinle sürdürmek istiyorsan.",
+      "verdict_skip": "SSH'ta zorunlu yalıtım, kusursuz uzun oturum veya serbest lisanslı gömülebilir çekirdek gerekiyorsa.",
       "theme": "ajan",
       "file": "repos/fcode.md"
     },
@@ -3605,17 +3606,17 @@
       "url": "https://github.com/lcoutodemos/figOS",
       "language": "C",
       "license": "Apache-2.0",
-      "summary": "Saat ekranı, uygulama menüsü ve bildirimleri tek bir sistemde toplar. Masaüstü simülatörüyle kartı edinmeden önce uygulama akışını deneyebilirsiniz.",
+      "summary": "figOS, yuvarlak dokunmatik ekranlı ESP32-S3 cihazlar için küçük bir işletim sistemidir. Saat ekranı, uygulama menüsü, bildirim, hızlı ayar ve hazır arayüz parçaları sunar. Uygulamalar C ile yazılabilir veya WebAssembly olarak USB'den yüklenebilir. Kart almadan önce bütün sistemi macOS ya da Windows'taki simülatörde deneyebilirsin.",
       "use_cases": [
-        "Masaüstü kumandası tasarlama",
-        "Dairesel termostat arayüzü hazırlama",
-        "Kaydırma hareketlerini sınama",
-        "Örneklerden C uygulaması öğrenme"
+        "Masa üstü kumanda veya akıllı düğme yapmak.",
+        "Yuvarlak ekranda saat, hava durumu ve zamanlayıcı göstermek.",
+        "Termostat arayüzü denemek.",
+        "Ajanla küçük cihaz uygulaması geliştirmek."
       ],
-      "health": "Veri tarihi 2026-12-28: Yıldız: 221 · Fork: 26 · Açık issue/PR: 15 · Son commit: 2026-12-18 · Son sürüm: yok · Son push: 2026-12-18 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-28): aktif.",
-      "stars": 221,
-      "verdict_use": "Desteklenen yuvarlak kartlarda C ile uygulama geliştirecekseniz.",
-      "verdict_skip": "Bağımsız uygulama paketleri yüklemeniz gerekiyorsa.",
+      "health": "Veri tarihi 2026-12-30: Yıldız: 372 · Fork: 39 · Açık issue/PR: 17 · Son commit: 2026-12-18 · Son sürüm: yok · Son push: 2026-12-18 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): erken aşama — 15 Aralık 2026'da açıldı. Yeni kart katkıları sürüyor, ama kararlı sürüm yok. Belgeler ve kayıtlar incelendi, karta yazılmadı.",
+      "stars": 372,
+      "verdict_use": "Desteklenen yuvarlak ESP32-S3 kartında kendi küçük arayüzünü geliştirmek istiyorsan.",
+      "verdict_skip": "Günlük akıllı saat, telefon bildirimi veya değişmeyen uygulama arayüzü gerekiyorsa.",
       "theme": "sistem",
       "file": "repos/figOS.md"
     },
@@ -3905,16 +3906,17 @@
       "url": "https://github.com/Generated-Computers/GCPU",
       "language": "Python",
       "license": "Apache-2.0",
-      "summary": "CPU modeli yükleyip bir CUDA grafiği başlatır. Ardından GPU ajanları sıraya alır, model çıktısını üretir ve araç çağrılarını işler.",
+      "summary": "GCPU, dil modelini ve ajanların çalışma alanını aynı NVIDIA ekran kartında tutan deneysel bir sistemdir. Ajan bir test çalıştırıp dosya değiştirirken işlemci ile kart arasında gidip gelmeyi azaltmayı hedefler. Kart üzerinde bash, Git, Python ve SQLite benzeri araçlar çalışır. Ağ veya gerçek süreç isteyen işler sınırlı bir ana makine işçisine gönderilebilir.",
       "use_cases": [
-        "Kısa araç çağrılarının gecikmesini ölçmek.",
-        "Aynı dosyalardan farklı çözüm dalları üretmek.",
-        "Eşzamanlı ajanların bellek tüketimini incelemek."
+        "Çok sayıda kısa ajan görevinin gecikmesini ölçmek.",
+        "Aynı projeden hızlı çalışma dalları açmak.",
+        "Model sunucusunun işlemci kullanımını araştırmak.",
+        "GPU üzerindeki işletim ortamlarını incelemek."
       ],
-      "health": "Veri tarihi 2026-12-28: Yıldız: 371 · Fork: 42 · Açık issue/PR: 2 · Son commit: 2026-12-27 · Son sürüm: python-3.12-sm80-3 (2026-12-18) · Son push: 2026-12-27 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-28): Aktif. Yayın etiketi belirli bir Python derlemesini tanımlıyor.",
-      "stars": 371,
-      "verdict_use": "CUDA üzerinde çok sayıda kısa ajan işleminin maliyetini ölçüyorsan.",
-      "verdict_skip": "Tam Linux uyumluluğu veya farklı GPU markaları gerekiyorsa.",
+      "health": "Veri tarihi 2026-12-30: Yıldız: 376 · Fork: 44 · Açık issue/PR: 3 · Son commit: 2026-12-29 · Son sürüm: python-3.12-sm80-3 (2026-12-18) · Son push: 2026-12-29 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): deneysel ve aktif — 9 Aralık 2026'da açıldı, son değişiklik 29 Aralık. Belgeler ve sınır notları incelendi, donanımda denenmedi.",
+      "stars": 376,
+      "verdict_use": "Uygun NVIDIA sunucun varsa ve kısa ajan işlerinin mimari maliyetini araştırıyorsan.",
+      "verdict_skip": "Üretimde kararlı hizmet, tam Linux geliştirme ortamı veya farklı ekran kartı desteği gerekiyorsa.",
       "theme": "sistem",
       "file": "repos/GCPU.md"
     },
@@ -3947,15 +3949,17 @@
       "url": "https://github.com/LucasLuchetta/GeoMeshy",
       "language": "Rust",
       "license": "MIT",
-      "summary": "GeoMeshy, geometrik parçaları hacim işlemleriyle birleştirip oyun motoruna aktarılabilir modeller üretir. Bir ajan MCP üzerinden çalışabilir ve varyasyonları tek görselde karşılaştırabilir.",
+      "summary": "GeoMeshy, kısa .rhai betiklerinden 3B oyun modelleri üreten Rust aracıdır. Kapı, gövde ve tekerlek gibi adlandırılmış parçaları birleştirir; aynı betik ve tohum aynı modeli verir. Ajan MCP ile modeli kurup resimlerine bakabilir. Çıktı GLB, OBJ, STL ve tarayıcıda dönen HTML görüntüleyici olarak gelir. Ekran kartı veya API anahtarı gerekmez.",
       "use_cases": [
-        "Aynı binanın farklı çatılarını üretmek.",
-        "Hareketli kapısı olan bir araç hazırlamak."
+        "Aynı binanın farklı çatı ve pencere düzenlerini üretmek.",
+        "Kapısı veya tekerleği ayrı dönen oyun nesnesi yapmak.",
+        "Ajanın ürettiği modeli kod farkıyla incelemek.",
+        "Basit karakter ve animasyon taslağı hazırlamak."
       ],
-      "health": "Veri tarihi 2026-12-28: Yıldız: 330 · Fork: 37 · Açık issue/PR: 0 · Son commit: 2026-12-27 · Son sürüm: v0.2.1 (2026-12-27) · Son push: 2026-12-27 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-28): Aktif 0.2 serisi. Örnekleri kullandığınız sürümle eşleştirin.",
-      "stars": 330,
-      "verdict_use": "Benzer oyun nesnelerini koddan tekrar üretmek istiyorsan.",
-      "verdict_skip": "Modeli doğrudan fırçayla şekillendirmek istiyorsan.",
+      "health": "Veri tarihi 2026-12-30: Yıldız: 358 · Fork: 39 · Açık issue/PR: 2 · Son commit: 2026-12-27 · Son sürüm: v0.2.1 (2026-12-27) · Son push: 2026-12-27 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif — 6 Aralık 2026'da açıldı, 0.2.1 yayımlandı, son değişiklik 27 Aralık. Belgeler incelendi, model üretilmedi.",
+      "stars": 358,
+      "verdict_use": "Ajanla, kodu incelenebilir ve tekrar üretilebilir oyun nesneleri hazırlamak istiyorsan.",
+      "verdict_skip": "Güvenilmeyen betik çalıştıracaksan veya bitmiş organik karakteri elle yontmak istiyorsan.",
       "theme": "tasarim",
       "file": "repos/GeoMeshy.md"
     },
@@ -4865,17 +4869,17 @@
       "url": "https://github.com/inspatio/InSpatio-R2S2R",
       "language": "Python",
       "license": "Apache-2.0",
-      "summary": "Ekip, gerçek bir ürün toplama istasyonunu simülasyonda kurup üç kontrol yöntemini aynı PiPER robotunda sınadı. Hedef görev için gerçek robot gösterimi kullanmadan hangi yöntemin ürünü sepete bırakabildiğini ölçtü.",
+      "summary": "InSpatio-R2S2R, robotu simülasyonda eğitip gerçek masada deneme sürecini paylaşan bir araştırma projesidir. Ekip gerçek çalışma alanını dijital olarak kurmuş, çift kollu PiPER robotuna ürünü alıp sepete koyma görevi vermiştir. Hedef görev için gerçek robot gösterimi kullanılmamış. Üç yöntemin kodu, nesneleri, verisi ve sonuçları birlikte incelenebiliyor.",
       "use_cases": [
-        "MuJoCo içinde masa düzenini incelemek.",
-        "Sentetik hareket kayıtları üretmek.",
-        "Değişen ışığın başarıya etkisini ölçmek.",
-        "Yeni nesnelerle kavrama başarısını sınamak."
+        "Simülasyondan gerçeğe geçişi araştırmak.",
+        "Tutma ve yerleştirme için sentetik veri üretmek.",
+        "Işık veya yeni nesnenin başarıyı nasıl düşürdüğünü görmek.",
+        "MuJoCo'da küçük robot denemesi yapmak."
       ],
-      "health": "Veri tarihi 2026-12-28: Yıldız: 373 · Fork: 5 · Açık issue/PR: 0 · Son commit: 2026-12-15 · Son sürüm: yok · Son push: 2026-12-15 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-28): aktif, ilk yayımdan sonra teknik rapor bağlantısı eklenmiş.",
-      "stars": 373,
-      "verdict_use": "Simülasyonda geliştirilen yöntemlerin gerçek ürünlerdeki sonuçlarını inceleyeceksen.",
-      "verdict_skip": "Gözetimsiz çalışması doğrulanmış bir üretim sistemi arıyorsan.",
+      "health": "Veri tarihi 2026-12-30: Yıldız: 378 · Fork: 5 · Açık issue/PR: 0 · Son commit: 2026-12-15 · Son sürüm: yok · Son push: 2026-12-15 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): durgun araştırma sürümü — Belgeler ve sonuç tabloları incelendi. Simülasyon veya fiziksel robot çalıştırılmadı.",
+      "stars": 378,
+      "verdict_use": "Simülasyondan gerçek robota geçişin sınırlarını sayılarla araştırmak istiyorsan.",
+      "verdict_skip": "Üretimde gözetimsiz çalışan robot, tek kurulum veya her nesnede yüksek başarı bekliyorsan.",
       "theme": "veri",
       "file": "repos/InSpatio-R2S2R.md"
     },
@@ -5404,15 +5408,17 @@
       "url": "https://github.com/yrlmz14/MacOS-on-Raspberry-Pi",
       "language": "C",
       "license": "GPL-3.0-or-later (README)",
-      "summary": "Proje, macOS uygulamalarını Pi 5 üzerinde Linux süreçleri olarak çalıştırmayı gösteriyor. ARM kodunu işlemci yürütüyor, iDroid ise uygulamaların beklediği sistem çağrılarını karşılıyor.",
+      "summary": "Bu proje, macOS 27'nin kullanıcı programlarını Raspberry Pi 5 üzerinde Linux süreçleri gibi çalıştırmayı deniyor. Finder, Terminal ve Sistem Ayarları açılabiliyor; ARM komutlarını Pi'nin işlemcisi yürütürken uyumluluk katmanı macOS sistem çağrılarını karşılıyor. HDMI veya tarayıcıdan görüntü alınabiliyor. Proje kendisini açıkça kavram denemesi olarak tanımlıyor.",
       "use_cases": [
-        "İşletim sistemi uyumluluk katmanlarını incelemek.",
-        "Masaüstü çiziminin işlemci yükünü araştırmak."
+        "macOS ve Linux sistem çağrılarını araştırmak.",
+        "Pi 5'te Metal ve Vulkan sınırlarını incelemek.",
+        "Uyumluluk katmanının nasıl kurulduğunu öğrenmek.",
+        "Teknik gösterim hazırlamak."
       ],
-      "health": "Veri tarihi 2026-12-28: Yıldız: 373 · Fork: 43 · Açık issue/PR: 1 · Son commit: 2026-12-16 · Son sürüm: yok · Son push: 2026-12-16 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-28): Sürüm yayımlanmamış. Performans bilgileri proje sahibinin deneylerine dayanıyor.",
-      "stars": 373,
-      "verdict_use": "ARM üzerinde sistem çağrıları ve grafik uyumluluğunu araştırıyorsan.",
-      "verdict_skip": "Kararlı ve tam hızlandırmalı bir macOS masaüstü arıyorsan.",
+      "health": "Veri tarihi 2026-12-30: Yıldız: 378 · Fork: 43 · Açık issue/PR: 1 · Son commit: 2026-12-16 · Son sürüm: yok · Son push: 2026-12-16 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): durgun deney — 13 Aralık 2026'da açıldı, son değişiklik 16 Aralık. GPL-3.0-or-later beyanı README'de, ayrı lisans dosyası yok. Belgeler incelendi, Pi'ye kurulmadı.",
+      "stars": 378,
+      "verdict_use": "İşletim sistemi uyumluluğunu araştırıyor ve bozulabilecek ayrı bir Pi 5 ayırabiliyorsan.",
+      "verdict_skip": "Ucuz Mac, iCloud, akıcı masaüstü veya desteklenen günlük sistem arıyorsan.",
       "theme": "sistem",
       "file": "repos/MacOS-on-Raspberry-Pi.md"
     },
@@ -6025,15 +6031,17 @@
       "url": "https://github.com/Souravdey777/notchling",
       "language": "TypeScript",
       "license": "MIT",
-      "summary": "Bob her oturumu ekranın üstünde bir kartla gösterir. Claude Code olaylarını kancalarla alır, Codex ve Cursor gibi araçları çalışan süreçlerden bulur.",
+      "summary": "Notchling, Mac ekranının üstündeki çentikte yaşayan Bob adlı küçük bir asistandır. Claude Code, Codex, Cursor ve benzeri kodlama oturumlarını izler; biri yanıt beklediğinde haber verir. Sesle konuşabilir, imlecin olduğu yere dikte yazabilir veya Mac'inde basit işleri yapabilir. Claude, Gemini ya da yerel model kullanır.",
       "use_cases": [
-        "Yanıt bekleyen Claude Code oturumunu bulmak.",
-        "İmlecin olduğu alana sesle taslak yazmak."
+        "Bir ajanın senden yanıt beklediğini fark etmek.",
+        "E-postaya sesle taslak yazmak.",
+        "Açık PR ve başarısız test uyarısını görmek.",
+        "Müzik, odak sayacı ve toplantıyı üst köşeden izlemek."
       ],
-      "health": "Veri tarihi 2026-12-28: Yıldız: 344 · Fork: 49 · Açık issue/PR: 14 · Son commit: 2026-12-23 · Son sürüm: v0.0.5 (2026-12-23) · Son push: 2026-12-25 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-28): v0.0.5 erken bir sürüm. Son değişiklik test ve Swift derlemesini ele alıyor.",
-      "stars": 344,
-      "verdict_use": "Birden çok kodlama oturumunu Mac’te takip ediyorsan.",
-      "verdict_skip": "Tüm ajanlardan aynı ayrıntıda olay kaydı bekliyorsan.",
+      "health": "Veri tarihi 2026-12-30: Yıldız: 350 · Fork: 49 · Açık issue/PR: 14 · Son commit: 2026-12-28 · Son sürüm: v0.0.5 (2026-12-23) · Son push: 2026-12-28 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif — 16 Aralık 2026'da açıldı, 0.0.5 yayımlandı, son değişiklik 28 Aralık. Belgeler ve kayıtlar incelendi, uygulama kurulmadı.",
+      "stars": 350,
+      "verdict_use": "Mac'te birkaç kodlama ajanını görünür tutmak ve basit sesli yardım denemek istiyorsan.",
+      "verdict_skip": "Güvenilir kritik onay, başka işletim sistemi veya kurumsal imzalı uygulama gerekiyorsa.",
       "theme": "ajan",
       "file": "repos/notchling.md"
     },
@@ -8024,16 +8032,17 @@
       "url": "https://github.com/RustJX/rustjx",
       "language": "Rust",
       "license": "MIT",
-      "summary": "RustJX sayfa ve düzenleri TSX ile tanımlar, veriyi Rust ile yükler. İlk istekte HTML döner ve sonraki gezinmeyi tarayıcıda React yönetir.",
+      "summary": "RustJX, sayfaları React/TSX ile, veri yüklemeyi Rust ile yazdığın bir web çatısıdır. İlk açılışta hazır HTML gönderir, sonraki geçişleri React yapar. Uygulamayı tek çalıştırılabilir dosya olarak yayımlayabilirsin. Statik sayfa üretimi, yönlendirme ve deneysel TypeScript API desteği de bulunur.",
       "use_cases": [
-        "Ürün sayfalarını fiyat bilgisiyle sunmak.",
-        "Rust servislerine yönetim paneli eklemek.",
-        "Ortak sayfa düzeniyle belge sitesi kurmak."
+        "Var olan Rust servisine web paneli eklemek.",
+        "Arama motoruna açık ürün veya belge sitesi hazırlamak.",
+        "Küçük sunucuda tek dosyayla uygulama yayımlamak.",
+        "React arayüzünü Rust veri koduyla birleştirmek."
       ],
-      "health": "Veri tarihi 2026-12-28: Yıldız: 364 · Fork: 29 · Açık issue/PR: 21 · Son commit: 2026-12-26 · Son sürüm: v0.3.2 (2026-12-22) · Son push: 2026-12-26 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-28): Aktif. Deneysel uç noktaları sürüm yükseltirken yeniden sınayın.",
-      "stars": 364,
-      "verdict_use": "Rust veri katmanını React sayfalarıyla tek dosyada dağıtmak istiyorsan.",
-      "verdict_skip": "Ekibin yalnızca JavaScript araçlarını destekliyorsa.",
+      "health": "Veri tarihi 2026-12-30: Yıldız: 374 · Fork: 30 · Açık issue/PR: 23 · Son commit: 2026-12-26 · Son sürüm: v0.3.2 (2026-12-22) · Son push: 2026-12-26 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif, erken sürüm — 6 Aralık 2026'da açıldı, 0.3.2 yayımlandı, son değişiklik 26 Aralık. Belgeler ve kayıtlar incelendi, uygulama kurulmadı.",
+      "stars": 374,
+      "verdict_use": "Rust veri katmanını React arayüzüyle tek programda sunmak ve genç çatının değişmesini kaldırmak istiyorsan.",
+      "verdict_skip": "Windows'ta sorunsuz geliştirme, geniş eklenti ekosistemi veya kararlı uzun vadeli API gerekiyorsa.",
       "theme": "web",
       "file": "repos/rustjx.md"
     },
@@ -8128,17 +8137,17 @@
       "url": "https://github.com/SakanaAI/SakanaCode",
       "language": "Rust",
       "license": "Apache-2.0",
-      "summary": "Sakana Code aynı ajanı terminalden kullanmak veya kendi arayüzünüze bağlamak için iki yol sunuyor. Rust çekirdeği oturumu yönetirken eklenti SDK’ları özel araçlar eklemeye yarıyor.",
+      "summary": "Sakana Code, Sakana AI'nin terminalde çalışan açık kaynak kodlama ajanıdır. İstersen aynı ajan çekirdeğini kendi Rust uygulamana da bağlayabilirsin. Komut satırı kod okur, dosya düzenler ve etkileşimsiz görev çalıştırır. Standart kullanımda Sakana hesabı veya API anahtarı gerekir. Şirket yazılımı açıkça deneysel ve destek garantisiz olarak tanımlıyor.",
       "use_cases": [
-        "Terminalde bir test hatasını araştırmak.",
-        "Etkileşimsiz kod incelemesi denemek.",
-        "Rust uygulamasına ajan oturumu eklemek.",
-        "Ekibe özel bir araç bağlamak."
+        "Terminalde test hatasını araştırmak.",
+        "Etkileşimsiz kod inceleme işi çalıştırmak.",
+        "Rust veya TypeScript arayüzüne ajan eklemek.",
+        "Ekibe özel araç modülü geliştirmek."
       ],
-      "health": "Veri tarihi 2026-12-28: Yıldız: 353 · Fork: 47 · Açık issue/PR: 81 · Son commit: 2026-12-27 · Son sürüm: yok · Son push: 2026-12-28 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-28): Aktif. CLI ile çekirdek paketinin sürümlerini ayrı kaydedin.",
-      "stars": 353,
-      "verdict_use": "Aynı ajanı terminalde ve özel bir Rust arayüzünde kullanacaksan.",
-      "verdict_skip": "Harici model hizmeti kullanamıyorsan ve hazır çevrimdışı kurulum arıyorsan.",
+      "health": "Veri tarihi 2026-12-30: Yıldız: 358 · Fork: 49 · Açık issue/PR: 94 · Son commit: 2026-12-29 · Son sürüm: yok · Son push: 2026-12-30 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif ama güvenlik düzeltmeleri bekliyor — 10 Aralık 2026'da açıldı, son değişiklik 29 Aralık. Belgeler ve açık kayıtlar incelendi; açıklar bizde yeniden üretilmedi.",
+      "stars": 358,
+      "verdict_use": "Sakana modelini gözetimli bir deneme projesinde kullanmak veya ajan çekirdeğini araştırmak istiyorsan.",
+      "verdict_skip": "Yabancı eklenti ve depo açacaksan, çevrimdışı çalışacaksan veya kararlı kurumsal destek bekliyorsan.",
       "theme": "ajan",
       "file": "repos/SakanaCode.md"
     },
@@ -10358,17 +10367,17 @@
       "url": "https://github.com/OskarGroth/ZeroKit",
       "language": "Swift",
       "license": "MIT",
-      "summary": "ZeroKit arayüzü tek bir NSView veya UIView içinde GPU ile çizer. Ortak çekirdeği platforma özgü pencere ve giriş katmanlarından ayırır.",
+      "summary": "ZeroKit, macOS ve iOS arayüzünü SwiftUI yerine doğrudan ekran kartıyla çizen Swift ve Metal kodudur. Tek pencere görünümünün içinde düğme, liste, cam efekti ve özel tuval oluşturur. Bileşenleri kopyalayıp kendi projene göre değiştirirsin. Yazı girişi, VoiceOver, menü ve dosya seçici gibi sistem özelliklerine de bağlanır.",
       "use_cases": [
-        "Büyük günlük dosyalarını göstermek.",
-        "Fotoğraf üzerine araç çubuğu çizmek.",
-        "Özel kaydırıcı tasarlamak.",
-        "Hızlı güncellenen gösterge paneli hazırlamak."
+        "Çok hızlı kayan günlük veya veri ekranı yapmak.",
+        "Fotoğraf ve video düzenleyicisine özel tuval çizmek.",
+        "SwiftUI'da zor olan arayüz hareketini denemek.",
+        "Metal ile uygulama arayüzü öğrenmek."
       ],
-      "health": "Veri tarihi 2026-12-28: Yıldız: 350 · Fork: 11 · Açık issue/PR: 0 · Son commit: 2026-12-28 · Son sürüm: v1.3.0 (2026-12-27) · Son push: 2026-12-28 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-28): aktif. Sürümle gelen Showcase uygulaması ilk değerlendirmeyi kolaylaştırıyor.",
-      "stars": 350,
-      "verdict_use": "Özel çizim gerektiren yoğun bir Apple arayüzünde kare süresini yönetmek istiyorsan.",
-      "verdict_skip": "Önceliğin standart sistem kontrolleriyle hızlı form geliştirmekse.",
+      "health": "Veri tarihi 2026-12-30: Yıldız: 382 · Fork: 11 · Açık issue/PR: 0 · Son commit: 2026-12-30 · Son sürüm: v2.0.0 (2026-12-29) · Son push: 2026-12-30 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif, çok genç — 18 Aralık 2026'da açıldı ve 2.0.0'a geldi. Belgeler incelendi, örnek uygulama çalıştırılmadı.",
+      "stars": 382,
+      "verdict_use": "Özel ve yoğun bir Apple arayüzü yapıyor, Metal kodunu uzun süre sürdürebilecek durumdaysan.",
+      "verdict_skip": "Normal ekranları hızlı üretmek, eski sistemleri desteklemek veya erişilebilirliği tamamen sisteme bırakmak istiyorsan.",
       "theme": "tasarim",
       "file": "repos/ZeroKit.md"
     }

@@ -1776,8 +1776,8 @@
   },
   "SakanaCode": {
     "subtitle": "a terminal coding agent with an embeddable Rust core",
-    "verdict_use": "If you want the same agent in a terminal and a custom Rust interface.",
-    "verdict_skip": "If you need a ready-made offline setup without an external model service."
+    "verdict_use": "If you want to use Sakana's model in a supervised test project or study its agent core.",
+    "verdict_skip": "If you will open outside plugins and repos, work offline, or expect stable company support."
   },
   "fibmalloc": {
     "subtitle": "C++23 allocator with per-worker memory budgets",
@@ -1806,8 +1806,8 @@
   },
   "InSpatio-R2S2R": {
     "subtitle": "Testing simulation transfer on a dual-arm robot",
-    "verdict_use": "If you want to examine how simulated policies perform on physical products.",
-    "verdict_skip": "If you need a production system validated for unattended operation."
+    "verdict_use": "If you want to study, with numbers, the limits of moving from simulation to a real robot.",
+    "verdict_skip": "If you expect an unsupervised production robot, one installation, or high success on every object."
   },
   "headerphant": {
     "subtitle": "C data structure exercises with predefined interfaces and memory tests",
@@ -1831,8 +1831,8 @@
   },
   "airglide": {
     "subtitle": "A desktop assistant that controls apps by voice or text",
-    "verdict_use": "If you want voice shortcuts alongside on-screen guidance.",
-    "verdict_skip": "If every step must run in a fixed order."
+    "verdict_use": "If you want simple desktop commands by voice without spending model quota.",
+    "verdict_skip": "If you need Linux, an Intel Mac, signed company deployment or automation that always behaves the same."
   },
   "weird-silicon": {
     "subtitle": "Neural network experiments in video decoders, fonts and PDFs",
@@ -1851,8 +1851,8 @@
   },
   "figOS": {
     "subtitle": "An operating system for round touchscreen ESP32-S3 boards",
-    "verdict_use": "If you build C apps for the supported round boards.",
-    "verdict_skip": "If you need separately installable app packages."
+    "verdict_use": "If you want to develop your own small interface on a supported round ESP32-S3 board.",
+    "verdict_skip": "If you need a daily smartwatch, phone notifications or an unchanging app interface."
   },
   "ProcThreeTree": {
     "subtitle": "TreeGen Studio for editable trees and forest scenes in the browser",
@@ -1961,8 +1961,8 @@
   },
   "MacOS-on-Raspberry-Pi": {
     "subtitle": "a macOS user-space experiment on Raspberry Pi 5",
-    "verdict_use": "You study system calls and graphics compatibility on ARM.",
-    "verdict_skip": "You need a stable, fully accelerated macOS desktop."
+    "verdict_use": "If you research operating system compatibility and can set aside a Pi 5 that may break.",
+    "verdict_skip": "If you want a cheap Mac, iCloud, a smooth desktop or a supported daily system."
   },
   "Sweep": {
     "subtitle": "Mac storage monitoring with review before removal",
@@ -2001,13 +2001,13 @@
   },
   "a0lite": {
     "subtitle": "A terminal agent built on the Python standard library",
-    "verdict_use": "If you want customizable shell tasks with few dependencies.",
-    "verdict_skip": "If you require native Windows support or mandatory command isolation."
+    "verdict_use": "If you want to adapt a small terminal agent whose code you can read.",
+    "verdict_skip": "If you need enforced isolation, direct Windows support or a ready graphical interface."
   },
   "GCPU": {
     "subtitle": "A runtime for models and agent workspaces on one GPU",
-    "verdict_use": "If you are benchmarking many short agent operations on CUDA.",
-    "verdict_skip": "If you need full Linux compatibility or multiple GPU vendors."
+    "verdict_use": "If you have a suitable NVIDIA server and are researching the cost of short agent tasks.",
+    "verdict_skip": "If you need stable production service, a full Linux development environment or other graphics cards."
   },
   "ui-harness": {
     "subtitle": "MCP control of Chrome and native Mac apps",
@@ -2016,8 +2016,8 @@
   },
   "rustjx": {
     "subtitle": "Server-rendered React with a Rust backend",
-    "verdict_use": "If you want to ship Rust data loading and React pages in one binary.",
-    "verdict_skip": "If your team supports only JavaScript tooling."
+    "verdict_use": "If you want Rust data and a React interface in one program and can accept a young framework changing.",
+    "verdict_skip": "If you need trouble-free Windows development, a broad plugin ecosystem or a stable long-term API."
   },
   "cohere-asr.c": {
     "subtitle": "Local speech transcription with Cohere Transcribe 2 and Nano",
@@ -2146,8 +2146,8 @@
   },
   "GeoMeshy": {
     "subtitle": "building 3D game assets in code",
-    "verdict_use": "If you need repeatable families of game props from code.",
-    "verdict_skip": "If you prefer sculpting directly with brushes."
+    "verdict_use": "If you want an agent to prepare repeatable game objects whose code can be reviewed.",
+    "verdict_skip": "If you will run untrusted scripts or sculpt a finished organic character by hand."
   },
   "icon-design": {
     "subtitle": "An agent skill for drawing SVG icons to match an existing interface",
@@ -2251,8 +2251,8 @@
   },
   "notchling": {
     "subtitle": "Mac desktop assistant that tracks coding sessions above your workspace",
-    "verdict_use": "If you monitor several coding sessions on a Mac.",
-    "verdict_skip": "If you need equally detailed events from every agent."
+    "verdict_use": "If you want to keep several coding agents visible on a Mac and try simple voice help.",
+    "verdict_skip": "If you need reliable critical approvals, another operating system or a company-signed app."
   },
   "supergif": {
     "subtitle": "Rust GIF encoder that weighs compression cost when choosing colors",
@@ -2296,8 +2296,8 @@
   },
   "fcode": {
     "subtitle": "Rust coding agent with shared terminal and desktop sessions",
-    "verdict_use": "If you want several interfaces into one agent session.",
-    "verdict_skip": "If you cannot run a background service."
+    "verdict_use": "If you want one coding session across interfaces with your own model.",
+    "verdict_skip": "If you need enforced SSH isolation, flawless long sessions or a permissively licensed embeddable core."
   },
   "iris": {
     "subtitle": "17 agent skills for scientific plots and illustrations",
@@ -2356,8 +2356,8 @@
   },
   "ZeroKit": {
     "subtitle": "A Swift library for drawing macOS and iOS interfaces directly with Metal",
-    "verdict_use": "If you need control over frame time in a dense custom Apple interface.",
-    "verdict_skip": "If you primarily build forms quickly with system controls."
+    "verdict_use": "If you are building a dense custom Apple interface and can maintain Metal code for a long time.",
+    "verdict_skip": "If you want ordinary screens fast, support for old systems, or accessibility handled entirely by the system."
   },
   "opendive": {
     "subtitle": "A desktop agent that works across apps by voice or text",

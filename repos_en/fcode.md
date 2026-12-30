@@ -3,39 +3,41 @@
 **Repo:** https://github.com/ftooling/fcode · **Language:** Rust · **License:** AGPL-3.0-or-later
 
 ## What does it do?
-fcode records agent actions in a SQLite journal through a background service. Open a task started in the terminal on the desktop with its history intact.
+fcode is a local coding agent usable from a terminal, desktop app or code editor. The same session continues across interfaces and history stays on your computer. Connect your own API key or a local model server such as Ollama. It offers undo, trials in a separate Git copy and command isolation.
 
 ## Use cases
-- Debug in the terminal.
-- Review changes on the desktop.
-- Try a local model with Ollama.
-- Assign independent modules to separate agents.
+- Review work started in the terminal on a desktop.
+- Ask code questions with a local model.
+- Try a risky change in a separate worktree.
+- Split a large job among agents.
 
 ## Pros
-- Interfaces share one history.
-- Development and stable profiles isolate data.
-- /swarm workers use separate Git worktrees.
-- Commands are blocked if required sandbox helpers are missing.
+- **It stops without a boundary:** commands do not run if system isolation cannot start.
+- **It tries not to overwrite newer files:** an edit is refused if read lines changed.
+- **Undo and trials:** `/undo` and `--worktree=try` are available.
+- **Many platforms:** Windows, macOS and Linux with broad model choice.
 
 ## Cons
-- Shared sessions depend on the daemon.
-- Shell isolation varies by operating system.
-- Multiple agents can increase model costs.
-- Local models require a separate inference server.
+- **No isolation in WSL and SSH sessions:** the README says this is not supported yet.
+- **A gap in whole-file writes:** a request to block overwriting a file changed after reading remains open (#139).
+- **Long work cannot fully resume:** support after restarts and provider limits is still requested (#148).
+- **Parallel agents can be costly** and may repeat work.
+- **Signing is unfinished;** verify Windows files with SHA-256. Review AGPL terms before using it in a product.
 
 ## Repo health
-- **Data as of 2026-12-28:** Stars: **359** · Forks: **10** · Open issues/PRs: **20** · Last commit: [2026-12-28](https://github.com/ftooling/fcode/commit/d565229e3662720ef4ff25240115a1204e746d27) · Latest release: [v1.0.10](https://github.com/ftooling/fcode/releases/tag/v1.0.10) (2026-12-28) · Last push: 2026-12-28 · Archived: no · [GitHub](https://github.com/ftooling/fcode)
-- Assessment (2026-12-28): Active. Check session continuity across upgrades.
+- **Data as of 2026-12-30:** Stars: **362** · Forks: **12** · Open issues/PRs: **36** · Last commit: [2026-12-30](https://github.com/ftooling/fcode/commit/b16c47026ee0a52d87adc940c4e5ae440fe901b3) · Latest release: [v1.0.10](https://github.com/ftooling/fcode/releases/tag/v1.0.10) (2026-12-28) · Last push: 2026-12-30 · Archived: no · [GitHub](https://github.com/ftooling/fcode)
+- Assessment (2026-12-30): **very active** — opened on December 17, 2026, with 1.0.10 released and 1.1 in preparation. The documentation and items were reviewed; it was not installed.
 
 ## Best practices
-- **Scenario:** Trial → **How to use:** Test new settings in the dev profile.
-- **Scenario:** Handoff → **How to use:** Compare the last terminal action with the desktop journal.
-- **Scenario:** Parallel work → **How to use:** Assign tests and docs separately and review the combined diff.
+- **Scenario:** First job → **How to use:** Run `fcode doctor`, then fix a small bug with `fcode run --worktree=try` and read the diff.
+- **Scenario:** Remote machine → **How to use:** Use a separate user or container over SSH or WSL; do not rely on fcode's boundary.
+- **Scenario:** Parallel work → **How to use:** Give two tasks with separate files and compare model cost with one agent.
 
 ## Alternatives
-- **Aider** — For Git-oriented terminal editing.
-- **Codex** — For working through an IDE extension.
+- **a0lite** — If you want a smaller terminal agent that is easy to read.
+- **Codex CLI** — If you will use a more established tool with an OpenAI account.
+- **Aider** — If simple, Git-centered code editing is enough.
 
 ## Verdict summary
-- ✅ **Use:** If you want several interfaces into one agent session.
-- ❌ **Skip:** If you cannot run a background service.
+- ✅ **Use:** If you want one coding session across interfaces with your own model.
+- ❌ **Skip:** If you need enforced SSH isolation, flawless long sessions or a permissively licensed embeddable core.
