@@ -27,6 +27,7 @@ Four takes are made by default and the cleanest is chosen. This aims for quality
 - **Try six tones:** normal, thinking, happy, excited, serious and shout can use one text.
 - **Setup follows a sequence:** an agent checks the computer, asks for a topic, prepares short parts and joins them later.
 - **The license fits products:** you may use it commercially while keeping notices when sharing the model.
+- **The model file can be inspected:** the flow is not hidden in a large app. `caramel.py` gives a Python developer a direct start for reading model and sound steps.
 
 ## Cons
 - **It does not speak Turkish;** there are only two English voices and no support yet for adding your own.
@@ -51,6 +52,8 @@ Four takes are made by default and the cleanest is chosen. This aims for quality
 - **Scenario:** Cleaning audio → **How to use:** Listen to 48 kHz WAV on headphones before cutting. Mark breath, broken words and missing final syllables rather than trusting only a wave picture.
 - **Scenario:** Joining dialogue → **How to use:** Do not add equal silence everywhere. Leave a short gap after a question and a longer one before a thoughtful answer.
 - **Scenario:** Publishing → **How to use:** Do not call it an artist recording. State clearly that a synthetic voice is used, especially with real people or news.
+- **Scenario:** Silence → **How to use:** Do not add pause marks randomly after sentences. Read aloud yourself, mark where you breathe and compare that timing with generated sound.
+- **Scenario:** Audio archive → **How to use:** Keep text, voice, tone, seed and model version beside each WAV. Recreating a character is then easier than from its filename.
 
 ## Alternatives
 - **VoxCPM2** — If you need Turkish or multilingual speech.

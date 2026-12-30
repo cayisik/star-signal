@@ -29,6 +29,7 @@ The timeline has normal Git commits and Claude turns. The latter show work not c
 - **Old and new share one timeline:** choose several commits to see added and removed links rather than only the last picture.
 - **Questions have a limit:** about 60 KB of code under a box is read and known secret values are masked; the full repo does not go to the model each time.
 - **A local page can update live:** `/atlas live` rebuilds the map on your computer after file changes or Claude turns.
+- **Your layout can remain:** move boxes into your order. Restoring the same view after an update reduces the need to find your way through a large project again.
 
 ## Cons
 - **The default page is not local:** `/atlas` publishes a private Claude artifact. That copy contains code excerpts, diffs and your prompts.
@@ -55,6 +56,7 @@ The timeline has normal Git commits and Claude turns. The latter show work not c
 - **Scenario:** PR review → **How to use:** Choose a changed box, then open the real difference and database migration. A drawn arrow does not prove a request works.
 - **Scenario:** Sharing → **How to use:** Search the `--no-source` copy for prompts and changed lines too. Open it from another account to confirm what others really see.
 - **Scenario:** Updating → **How to use:** Rebuild after a large merge. Do not base a new team choice on a two-week-old model; record the commit it describes.
+- **Scenario:** Review question → **How to use:** Do not only ask a box to "explain this". Ask something testable, such as which record is undone when a payment fails in that path.
 
 ## Alternatives
 - **owlr-ai** — If you want to watch an agent live in the editor and use different agents.

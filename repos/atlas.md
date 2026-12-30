@@ -29,6 +29,7 @@ Zaman çizgisinde iki tür kayıt vardır: normal Git commit'leri ve Claude ile 
 - **Eski ile yeni aynı zaman çizgisinde:** birkaç commit seçerek eklenen ve kalkan bağları görebiliyorsun; tek son fotoğrafa mahkûm değilsin.
 - **Soru sınırlandırılmış:** kutunun altındaki kodun yaklaşık 60 KB'lık bölümü inceleniyor, bilinen gizli değerler maskeleniyor. Bütün depo her soruda modele gitmiyor.
 - **Yerel sayfa canlı yenileniyor:** `/atlas live` dosya veya Claude turu değişince haritayı kendi bilgisayarında yeniden kuruyor.
+- **Çizim yerin korunuyor:** kutuları sürükleyip kendi düzenini kurabiliyorsun. Harita yenilense de aynı görünümü geri getirmesi, büyük projede her seferinde yeniden yön bulmayı azaltıyor.
 
 ## Dezavantajlar
 - **Varsayılan sayfa yerel değildir:** `/atlas`, özel Claude artifact'i yayımlar. Bu kopyada kod parçaları, farklar ve istemlerin bulunur.
@@ -55,6 +56,7 @@ Zaman çizgisinde iki tür kayıt vardır: normal Git commit'leri ve Claude ile 
 - **Senaryo:** PR incelemesi → **Nasıl kullanılır:** Haritada değişen kutuyu seç, sonra gerçek farkı ve veritabanı göçünü aç. Bir okun var olması isteğin çalıştığını kanıtlamaz.
 - **Senaryo:** Paylaşım hazırlığı → **Nasıl kullanılır:** `--no-source` ile üretilmiş kopyada da istem ve değişiklik satırlarını ara. Sayfayı başka hesaptan açıp gerçekten görünenleri kontrol et.
 - **Senaryo:** Yenileme düzeni → **Nasıl kullanılır:** Büyük birleştirme sonrası haritayı yeniden üret. İki hafta eski modele yeni ekip kararı bağlama; sayfanın hangi commit'e ait olduğunu not et.
+- **Senaryo:** İnceleme sorusu → **Nasıl kullanılır:** Kutuya yalnız "bunu açıkla" deme. "Bu akışta ödeme başarısız olursa hangi kayıt geri alınır?" gibi yanıtı test edilebilecek bir soru sor.
 
 ## Alternatifler
 - **owlr-ai** — Ajanı editörde canlı izlemek ve farklı ajan kullanmak istiyorsan.

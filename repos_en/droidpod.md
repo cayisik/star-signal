@@ -55,6 +55,7 @@ Android apps and the managed browser work differently. An agent reads and taps a
 - **Scenario:** Approval → **How to use:** Stop on a draft and read recipient and final text yourself. Begin with a task where the agent never uses send or pay.
 - **Scenario:** Network test → **How to use:** After Wi-Fi works, turn off the screen, wait an hour on mobile data and retry a notification reply. One connection does not prove steady service.
 - **Scenario:** Safe ending → **How to use:** Choose Pause, sign out of the browser and review Tailscale access. Uninstalling the app does not delete accounts before selling a phone.
+- **Scenario:** Activity log → **How to use:** Compare the agent's story with Recent activity after supervised work. If a tap is missing or added, pause access before giving another task.
 
 ## Alternatives
 - **scrcpy** — If you want to control the phone yourself from a computer.

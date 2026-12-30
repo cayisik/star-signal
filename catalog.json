@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30 15:51",
+  "generated": "2026-12-30 15:55",
   "source": "repos/*.md",
   "count": 480,
   "themes": {
@@ -1374,7 +1374,8 @@
         "Kodla kurulmuş büyük bir Blender sahnesini incelemek.",
         "Referans videodan kamera yolu ve güneş yönü bulmayı öğrenmek.",
         "Beceriyle kendi kısa çekimini hazırlamak.",
-        "Kalabalık, trafik ve bina çeşitliliği tekniklerini görmek."
+        "Kalabalık, trafik ve bina çeşitliliği tekniklerini görmek.",
+        "Gerçek video ile kod sahnesinin güneş yönünü karşılaştırmak."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 701 · Fork: 81 · Açık issue/PR: 0 · Son commit: 2026-12-16 · Son sürüm: v1.0 (2026-12-16) · Son push: 2026-12-22 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): tamamlanmış örnek — 16 Aralık 2026'da 1.0 olarak açıldı ve değişmedi. Eğitim projesi için bu normal. Belgeler incelendi, sahne render edilmedi.",
       "stars": 701,
@@ -1811,7 +1812,8 @@
         "Bir işlevin açıklamasına uyup uymadığını denetlemek.",
         "Kuyruk veya önbellekte sıra ve sınır hatası aramak.",
         "C kitaplığındaki tanımsız davranışı araştırmak.",
-        "Kod incelemesinde kanıtın sınırını yazmak."
+        "Kod incelemesinde kanıtın sınırını yazmak.",
+        "Belgeyle çelişen küçük ayrıştırma işlevinde karşı örnek aramak."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 568 · Fork: 38 · Açık issue/PR: 1 · Son commit: 2026-12-18 · Son sürüm: yok · Son push: 2026-12-18 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): araştırma projesi — 9 Aralık 2026'da açıldı, son değişiklik 18 Aralık. Belgeler ve lisans incelendi, ispat çalıştırılmadı.",
       "stars": 568,
@@ -2071,7 +2073,8 @@
         "Uçak veya araç takibinde kamera yolunu denemek.",
         "Aynı sahnenin iki kesme ritmini karşılaştırmak.",
         "Video modeline net zamanlama referansı vermek.",
-        "Ajanla kısa bir çekim listesi hazırlamak."
+        "Ajanla kısa bir çekim listesi hazırlamak.",
+        "Oyunda ekran geçişinin kaç saniye sürmesi gerektiğini anlatmak."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 531 · Fork: 70 · Açık issue/PR: 4 · Son commit: 2026-12-14 · Son sürüm: v1.1.0 (2026-12-14) · Son push: 2026-12-14 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): durgun — 13 Aralık 2026'da açıldı, 1.1.0 yayımlandı, ertesi günden beri değişmedi. Belgeler incelendi, video üretilmedi.",
       "stars": 531,
@@ -4835,7 +4838,8 @@
         "Kendi donanımına uygun bir teknik aramak.",
         "Önbellek ve niceleme yöntemlerinin ödünlerini öğrenmek.",
         "Bir hız iddiasının hangi koşulda ölçüldüğünü bulmak.",
-        "Araştırma ajanına kaynaklı teknik dizin vermek."
+        "Araştırma ajanına kaynaklı teknik dizin vermek.",
+        "Yavaş yanıtın ağ mı, model mi, kuyruk mu kaynaklı olduğunu ayırmaya hazırlanmak."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 608 · Fork: 104 · Açık issue/PR: 1 · Son commit: 2026-12-22 · Son sürüm: yok · Son push: 2026-12-22 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif olarak kullanılabilir — 9 Aralık 2026'da açıldı, son değişiklik 22 Aralık. README incelendi, teknik kayıtların doğruluğu tek tek sınanmadı.",
       "stars": 608,
@@ -5593,7 +5597,8 @@
         "Tripo veya Meshy ile üretilmiş büstün saçını ayırmak.",
         "MetaHuman karakterine özgün saç hazırlamak.",
         "Sakal ve kaş yönünü elle düzeltmek.",
-        "Oyun içinde saç fiziğini tarayıcıda ön izlemek."
+        "Oyun içinde saç fiziğini tarayıcıda ön izlemek.",
+        "Tek modelden aynı saçın kısa ve uzun sürümünü denemek."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 655 · Fork: 87 · Açık issue/PR: 11 · Son commit: 2026-12-23 · Son sürüm: yok · Son push: 2026-12-23 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif, erken aşama — 14 Aralık 2026'da açıldı, sürüm yok; son değişiklik 23 Aralık. Belgeler ve kayıtlar incelendi, saç üretilmedi.",
       "stars": 655,
@@ -6026,7 +6031,8 @@
         "Kumaş, kâğıt veya yapraktan yaklaşık renk almak.",
         "Işık sensörünün nasıl çalıştığını göstermek.",
         "Renk kalibrasyonunun neden gerektiğini öğretmek.",
-        "Kendi MacBook modeline sensör ayarı uyarlamak."
+        "Kendi MacBook modeline sensör ayarı uyarlamak.",
+        "Beyaz bir kâğıdın farklı Mac ekranlarında nasıl okunduğunu göstermek."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 617 · Fork: 35 · Açık issue/PR: 16 · Son commit: 2026-12-15 · Son sürüm: v1.0 (2026-12-15) · Son push: 2026-12-15 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): durgun — 15 Aralık 2026'da açıldı ve aynı gün son kez değişti. Açık hataların çoğu temel ölçümün çalışmaması üzerine. Kod notları ve kayıtlar incelendi, ölçüm yapılmadı.",
       "stars": 617,
@@ -6176,7 +6182,8 @@
         "USB bellekte taşınabilir proje defteri tutmak.",
         "El kitabını çalışan düzenleyicisiyle birlikte teslim etmek.",
         "Görevleri tablo, pano ve takvimde görmek.",
-        "Notları yapay zekâ ajanının okuyabileceği JSON olarak saklamak."
+        "Notları yapay zekâ ajanının okuyabileceği JSON olarak saklamak.",
+        "Saha ziyaretinde internetsiz gözlem ve fotoğraf notu tutmak."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 627 · Fork: 104 · Açık issue/PR: 0 · Son commit: 2026-12-30 · Son sürüm: v1.4.349 (2026-12-30) · Son push: 2026-12-30 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): çok aktif — 12 Aralık 2026'da açıldı, 1.4.349'a geldi. Açık kayıt olmaması kullanım riskini sıfırlamaz. README incelendi, uygulama denenmedi.",
       "stars": 627,
@@ -7261,7 +7268,8 @@
         "Antrenmanda takım boyunu ve boşlukları göstermek.",
         "Açık Metrica veya SkillCorner verisini incelemek.",
         "Bir oyuncunun koşu ve hızını izlemek.",
-        "Taktik anlatımı için kısa video hazırlamak."
+        "Taktik anlatımı için kısa video hazırlamak.",
+        "Oyuncunun belirli bir hücumda ne kadar alan bıraktığını göstermek."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 525 · Fork: 92 · Açık issue/PR: 5 · Son commit: 2026-12-15 · Son sürüm: yok · Son push: 2026-12-15 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif değil, kullanılabilir — 8 Aralık 2026'da açıldı, son değişiklik 15 Aralık. Futsal desteği katkı olarak bekliyor. Belgeler incelendi, demo çalıştırılmadı.",
       "stars": 525,
@@ -10218,7 +10226,8 @@
         "Profil fotoğrafı olmayan kullanıcılara tutarlı görsel vermek.",
         "Yorum ve ekip listelerini canlandırmak.",
         "boring-avatars yerine daha çeşitli çizim kullanmak.",
-        "Sunucuda tarayıcı kodu göndermeden avatar üretmek."
+        "Sunucuda tarayıcı kodu göndermeden avatar üretmek.",
+        "Çevrimdışı kullanıcıda fotoğraf yerine sabit yüz göstermek."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 664 · Fork: 29 · Açık issue/PR: 4 · Son commit: 2026-12-30 · Son sürüm: avatars-v2.9.0 (2026-12-30) · Son push: 2026-12-30 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): çok aktif — 6 Aralık 2026'da açıldı, avatar paketi 2.9.0'da. Yalnız birkaç PR açık. Belgeler incelendi, paket boyutu ölçülmedi.",
       "stars": 664,

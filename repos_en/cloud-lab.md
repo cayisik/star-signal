@@ -29,6 +29,7 @@ The engine does not move a photo card. For each screen point it samples cloud de
 - **Source ideas are traceable:** the guide says which papers inspired light formulas instead of leaving only pleasant-looking numbers.
 - **Tests start without a browser:** Node checks geometry and camera, while a separate light test needs a real WebGL window.
 - **Ownership is clear:** the engine controls its canvas and asks you to call `dispose()`, important for avoiding leaks in a page left open.
+- **The small repo helps learning:** there are only 22 files, with form, sampling and display parts named separately, so you need not search inside a large game engine.
 
 ## Cons
 - **It needs WebGL 2 and a good graphics card;** sampling continues even in empty sky.
@@ -40,6 +41,7 @@ The engine does not move a photo card. For each screen point it samples cloud de
 - **Thin dark edges may flicker:** one good moving frame is not enough. The waiting fix targets these transitions.
 - **It is not a Three.js object:** it does not directly share your lights and shadows. Match separate canvas, color and transparency by hand.
 - **Memory differs by device:** a large 3D texture may work on desktop but fail or close a phone tab.
+- **A wrong path can look like an empty screen:** if shaders, noise data and modules are not together, no cloud appears. Check 404s in the browser network tab before changing light.
 
 ## Repo health
 - **Data as of 2026-12-30:** Stars: **1,066** · Forks: **109** · Open issues/PRs: **6** · Last commit: [2026-12-14](https://github.com/lovisdotio/cloud-lab/commit/ca81df11147cdfc32b9a65cac83fc8c7dc6e5ba3) · Latest release: none · Last push: 2026-12-14 · Archived: no · [GitHub](https://github.com/lovisdotio/cloud-lab)
@@ -55,6 +57,7 @@ The engine does not move a photo card. For each screen point it samples cloud de
 - **Scenario:** Mobile protection → **How to use:** Lower drawing size on small screens and show video in low-power mode. Narrowing a desktop window is not a phone test.
 - **Scenario:** Class use → **How to use:** Show section and direct-light views together, helping students understand density and light before color.
 - **Scenario:** Adding to a page → **How to use:** Stop drawing when a tab is hidden and continue afterward. A cloud running unseen reduces battery life without helping anyone.
+- **Scenario:** Updating → **How to use:** Do not copy PR #7 directly into a live site. Record both versions with one camera, see brightness and flicker differences and note the patch you use.
 
 ## Alternatives
 - **Three.js Sky** — If atmosphere and sun alone are enough.

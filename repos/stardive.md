@@ -40,6 +40,7 @@ Komut tamamlanmadan güvenli ilk hareket başlayabilir. Uygulamayı açmak gibi 
 - **Imzalama süresi sınırlı olabilir:** kişisel Apple hesabıyla kurulan uygulama yeniden imza ister. Her gün kullanılan ürün gibi kabul etme.
 - **Ses modeli yetenekleri farklıdır:** sağlayıcı değiştirince düğme seçimi, bekleme süresi ve maliyet de değişir. Tek kısa Calculator videosu genel başarıyı kanıtlamaz.
 - **Durdurma hatalı işlemi geri almaz:** gönderilen mesaj veya değişen form için ayrıca uygulamanın geri alma özelliğine güvenmen gerekir.
+- **Modelin adını bilmek yetmez:** sesi yazıya çeviren servis ile düğmeyi seçen model ayrı olabilir. Gecikme veya yanlış tıklamada ikisini tek hata sanırsan ayarı düzeltmek zorlaşır.
 
 ## Repo sağlığı
 - **Veri tarihi 2026-12-30:** Yıldız: **977** · Fork: **157** · Açık issue/PR: **5** · Son commit: [2026-12-18](https://github.com/DanielOu1208/stardive/commit/9b6167355567ea8e61b223c3ab4e98c788dea256) · Son sürüm: [v0.1.0-beta.2](https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.2) (2026-12-18) · Son push: 2026-12-18 · Arşiv: hayır · [GitHub](https://github.com/DanielOu1208/stardive)
@@ -55,6 +56,8 @@ Komut tamamlanmadan güvenli ilk hareket başlayabilir. Uygulamayı açmak gibi 
 - **Senaryo:** Güvenli taslak → **Nasıl kullanılır:** Test hesabında tek kişiye mesaj yaz ama gönderme düğmesini uygulamadan kaldıramıyorsan ajanı onay ekranından önce durdur.
 - **Senaryo:** Ölçüm → **Nasıl kullanılır:** Beş uygulama, beş kısa iş ve üç tekrar kullan. İlk eylem hızını doğru biten görev sayısından ayrı yaz; hızlı yanlış dokunuş başarı değildir.
 - **Senaryo:** Gizlilik → **Nasıl kullanılır:** Bildirim önizlemesini kapat, ekranda belge bırakma ve OpenRouter ile ses sağlayıcısının saklama koşullarını oku.
+- **Senaryo:** Sesli kontrol → **Nasıl kullanılır:** Komutun başında uygulama adını, sonunda duracağı ekranı söyle. "Mesajı hazırla ama gönderme" ifadesini yazılı deneyip ajanın hangi sözcüğe kadar anladığını ayrıca kontrol et.
+- **Senaryo:** Sürüm geçişi → **Nasıl kullanılır:** Uygulama ile yardımcıyı birlikte güncelle. Eski çalışan yardımcı yeni ses uygulamasına bağlı görünse bile düzelen yazma sorununu içermeyebilir.
 
 ## Alternatifler
 - **Apple Sesle Denetim** — Yapay zekâya ekran göndermeden sesli kullanım istiyorsan.

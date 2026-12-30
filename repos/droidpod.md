@@ -55,6 +55,7 @@ Yerel Android uygulamaları ile yönetilen tarayıcı farklı çalışır. Uygul
 - **Senaryo:** Onay sınırı → **Nasıl kullanılır:** Ajanı taslak ekranında durdur, alıcı adını ve son metni sen oku. Gönderme veya ödeme düğmesini ajanın hiç kullanmadığı bir görevle başla.
 - **Senaryo:** Ağ testi → **Nasıl kullanılır:** Wi-Fi'da başarılı olduktan sonra ekranı kapat, mobil veride bir saat bekle ve bildirime yanıtı tekrar dene. Tek bağlantı başarısı sürekli çalışma değildir.
 - **Senaryo:** Emniyetli kapatma → **Nasıl kullanılır:** İş bitince Pause seç, tarayıcı oturumunu kapat ve Tailscale erişimini gözden geçir. Telefon satılmadan önce uygulamayı kaldırmak tek başına hesap silmez.
+- **Senaryo:** Günlük kaydı → **Nasıl kullanılır:** Her gözetimli işten sonra ajanın anlattığını Recent activity ile karşılaştır. Eksik veya fazladan bir dokunuş görürsen yeni görev verme, önce erişimi duraklat.
 
 ## Alternatifler
 - **scrcpy** — Telefonu bilgisayardan kendin yönetmek istiyorsan.

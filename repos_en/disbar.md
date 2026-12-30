@@ -9,6 +9,8 @@ This tool neither gives nor removes app access. It changes how macOS shows that 
 
 There are three views: show nothing, leave a small menu icon or keep Live Activity. "Untrusted Apps" aims to quiet known tools while leaving new ones visible.
 
+Do not think of Disbar as a cleaner. A distracting mark becomes quieter, but the apps your computer trusts do not change. Its value depends on reviewing access separately after hiding a sign.
+
 ## Use cases
 - Reduce constant notices from trusted tools such as window managers.
 - Use a small icon instead of a large Live Activity.
@@ -27,6 +29,7 @@ There are three views: show nothing, leave a small menu icon or keep Live Activi
 - **Waking is considered:** it watches login, wake and menu changes in case macOS brings back an icon.
 - **It remembers old settings:** the menu uninstaller aims to restore the first saved state, unlike only throwing away an app.
 - **Network limits are clear:** settings are said not to leave the Mac, though you should still download the current app from its official source.
+- **It separates permissions:** narrow access changes a setting file, while broader access helps confirm a sign is gone. The guide explains why these are different steps.
 
 ## Cons
 - **It hides a security signal:** you may notice late that a malicious app is using broad powers.
@@ -37,6 +40,7 @@ There are three views: show nothing, leave a small menu icon or keep Live Activi
 - **It creates a blind spot:** you may miss a new app gaining broad access. The alert can be useful even when it is annoying.
 - **Trust lists age:** an app can be sold, changed or unused. Hiding its sign does not check those changes.
 - **Future macOS may break it:** two internal settings and log records are not a permanent Apple contract.
+- **Other live signs are outside its scope:** open items ask to hide microphone and screen recording marks. Do not assume a remaining one means Disbar failed.
 
 ## Repo health
 - **Data as of 2026-12-30:** Stars: **770** · Forks: **24** · Open issues/PRs: **3** · Last commit: [2026-12-29](https://github.com/stuible/disbar/commit/e47ed4cf269e6ebd99f62ef37fa2b36ace025d10) · Latest release: [v1.7.3](https://github.com/stuible/disbar/releases/tag/v1.7.3) (2026-12-29) · Last push: 2026-12-29 · Archived: no · [GitHub](https://github.com/stuible/disbar)
@@ -51,6 +55,8 @@ There are three views: show nothing, leave a small menu icon or keep Live Activi
 - **Scenario:** Suspicious case → **How to use:** If an unknown tool asks for access, show alerts again. Find its publisher and reason instead of marking it trusted.
 - **Scenario:** After an update → **How to use:** Wake and restart the Mac, then check the menu. Read Disbar's status line before assuming the old method still works.
 - **Scenario:** Company Mac → **How to use:** Do not hide signs as a personal choice. A security team may depend on them, so obtain written permission first.
+- **Scenario:** Untrusted app test → **How to use:** Run a second tool not on your list and confirm its sign appears. Testing only a known window manager does not prove the "untrusted only" option works.
+- **Scenario:** Going back → **How to use:** Write down your chosen view before uninstalling. After the menu remover finishes, remove access in System Settings and confirm the former sign returns.
 
 ## Alternatives
 - **The macOS default** — If clearly seeing every use is your priority.

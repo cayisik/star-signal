@@ -55,6 +55,7 @@ For an empty project there are starting measures: 1.25 pixels of line at 16 pixe
 - **Scenario:** Team delivery → **How to use:** Write size, color variable and filled state beside the SVG, so the next person does not add fixed black color.
 - **Scenario:** Folder scan → **How to use:** Check the first five reports by hand. Do not change everything if an intentional white part is treated as an error.
 - **Scenario:** Meaning test → **How to use:** Show the icon without text to five people. If three name another action, make its label visible instead of adding decoration.
+- **Scenario:** Filled state → **How to use:** Do not make an active icon only by adding color inside. Close tiny details, keep the outer shape and switch both states in one menu to see whether it jumps.
 
 ## Alternatives
 - **Lucide** — If a ready, consistent and broad icon set is enough.

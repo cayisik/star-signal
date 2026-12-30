@@ -9,6 +9,8 @@ Instead of coding a screen first, an agent may ask whether information or open s
 
 One long discussion becomes several choices. If you dislike a draft, "pivot" can ask for a different direction, while small repairs continue in the same session.
 
+This is most useful when an agent would choose a design alone from a three-line request. The decision becomes visible: purpose and density first, then layout and wording, and code last.
+
 ## Use cases
 - Compare two layouts for a new settings page.
 - Edit empty-state and button text in place.
@@ -37,6 +39,7 @@ One long discussion becomes several choices. If you dislike a draft, "pivot" can
 - **A draft may hide real data:** a layout that fits short English boxes can fail with long names and errors in another language. Choose sample data early.
 - **Missing labels limit editing:** if an agent does not mark editable text, clicking it will not help; issue #6 also asks for clearer positions.
 - **It is not a visual fit test:** two neat boxes do not prove keyboard, small screens or real data work.
+- **Many rounds cause decision fatigue:** asking for a draft for every button makes results hard to remember. Move to building after two or three meaningful choices.
 
 ## Repo health
 - **Data as of 2026-12-30:** Stars: **834** · Forks: **23** · Open issues/PRs: **3** · Last commit: [2026-12-22](https://github.com/PostHog/tastelab/commit/5a83a91710c380f80beda410a48583f079bc51c1) · Latest release: [v0.2.1](https://github.com/PostHog/tastelab/releases/tag/v0.2.1) (2026-12-21) · Last push: 2026-12-22 · Archived: no · [GitHub](https://github.com/PostHog/tastelab)
@@ -51,6 +54,8 @@ One long discussion becomes several choices. If you dislike a draft, "pivot" can
 - **Scenario:** Real content → **How to use:** Include the longest label, empty state and error text in the draft. Text overflow later may remove the original reason for choosing it.
 - **Scenario:** Before building → **How to use:** Have the agent list files or parts to change before pressing "Build this". Choosing a draft does not permit rewriting the project.
 - **Scenario:** Final check → **How to use:** View the real page at the same width. Test keyboard focus, loading and an error before accepting it.
+- **Scenario:** Sharing a choice → **How to use:** Write the approved draft, rejected option and reason in team notes, so someone seeing only a picture a week later understands the decision.
+- **Scenario:** Updating → **How to use:** Do not expect a new feature before restarting an agent. After replacing the binary, confirm its MCP client connects to the new version.
 
 ## Alternatives
 - **html-canvas** — If you want to mark up HTML drafts more freely.

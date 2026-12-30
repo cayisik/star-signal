@@ -29,6 +29,7 @@ Motor bir fotoğraf düzlemini hareket ettirmez. Ekrandaki her nokta için bulut
 - **Kaynak yolu izlenebilir:** kapak yazısı, temel ışık denklemlerinin hangi çalışmadan esinlendiğini açıklıyor; yalnız güzel görünen bir sayı karışımı bırakmıyor.
 - **Testler tarayıcıdan bağımsız başlıyor:** geometri ve kamera denetimleri Node ile çalışıyor. Ayrı ışık testi ise gerçek WebGL penceresi istiyor.
 - **Sahiplik sınırı net:** motor kendi canvas bağlamını yönetiyor, bitince `dispose()` çağırman gerekiyor. Uzun açık bir sitede kaynak kaçağını azaltmak için önemli.
+- **Küçük depo öğrenmeyi kolaylaştırıyor:** yalnız 22 dosya var. Şekil, örnekleme ve görüntüleme adlarının ayrı tutulması, büyük bir oyun motorunun içinde kaybolmadan yöntemi izletiyor.
 
 ## Dezavantajlar
 - **WebGL 2 ve iyi ekran kartı gerekir;** boş gökyüzünde bile örnekleme sürüyor.
@@ -40,6 +41,7 @@ Motor bir fotoğraf düzlemini hareket ettirmez. Ekrandaki her nokta için bulut
 - **Koyu ince kenarlar titreyebilir:** hareket eden bulutta bir karenin iyi olması yetmez. Bekleyen düzeltme özellikle bu geçişleri hedefliyor.
 - **Three.js nesnesi değildir:** doğrudan ışıklarını ve gölgelerini paylaşmaz. Ayrı canvas, renk ve şeffaflık uyumunu elle ayarlaman gerekir.
 - **Her cihazın bellek sınırı farklıdır:** büyük üç boyutlu doku, masaüstünde çalışırken telefonda açılmayabilir veya tarayıcı sekmesini kapatabilir.
+- **Dosya yolu hatası boş ekran gibi görünür:** gölgelendirici, gürültü verisi ve modüller birlikte gelmezse bulut hiç çıkmayabilir. Tarayıcı ağ panelindeki 404 kaydı, ışık ayarından önce kontrol edilmelidir.
 
 ## Repo sağlığı
 - **Veri tarihi 2026-12-30:** Yıldız: **1.066** · Fork: **109** · Açık issue/PR: **6** · Son commit: [2026-12-14](https://github.com/lovisdotio/cloud-lab/commit/ca81df11147cdfc32b9a65cac83fc8c7dc6e5ba3) · Son sürüm: yok · Son push: 2026-12-14 · Arşiv: hayır · [GitHub](https://github.com/lovisdotio/cloud-lab)
@@ -55,6 +57,7 @@ Motor bir fotoğraf düzlemini hareket ettirmez. Ekrandaki her nokta için bulut
 - **Senaryo:** Mobil koruma → **Nasıl kullanılır:** Ekran küçükse çizim boyutunu düşür ve düşük güç modunda video göster. Yalnız masaüstü tarayıcı penceresini daraltmak gerçek telefon testi değildir.
 - **Senaryo:** Ders kullanımı → **Nasıl kullanılır:** Kesit ve doğrudan ışık görünümünü yan yana göster. Öğrencinin renkten önce yoğunluk ve ışık yolunu anlamasına yardımcı ol.
 - **Senaryo:** Sayfaya ekleme → **Nasıl kullanılır:** Sekme gizlenince çizimi durdur, geri gelince zamanı kaldığı yerden sürdür. Arkada gereksiz çalışan bulut, pil süresini görünmeden azaltır.
+- **Senaryo:** Güncelleme → **Nasıl kullanılır:** Ana dal bekleyen düzeltmeyi almadıysa PR #7'yi doğrudan yayına kopyalama. Aynı kamerada iki sürümü kaydet, parlaklık ve titreme farkını gördükten sonra yamayı not et.
 
 ## Alternatifler
 - **Three.js Sky** — Yalnız atmosfer ve güneş yetiyorsa.

@@ -27,6 +27,7 @@ Varsayılan olarak dört aday üretip en temizini seçmesi kaliteyi artırmayı 
 - **Altı ton denenebilir:** normal, düşünceli, mutlu, heyecanlı, ciddi ve bağıran sesler aynı metin üzerinde karşılaştırılabiliyor.
 - **Adım adım kurulum yazılmış:** ajan isteği bilgisayarı kontrol etmeyi, önce konuyu sormayı, kısa parçalar hazırlamayı ve sonra birleştirmeyi anlatıyor.
 - **Lisans ürün için uygun:** model paylaşımında bildirimleri koruyarak ticari iş hazırlanabiliyor; kaynak yalnız kişisel denemeye kapatılmamış.
+- **Model dosyası incelenebilir:** bütün akış büyük bir uygulamanın içinde saklı değil. `caramel.py`, model ve ses üretimi yolunu görmek isteyen Python geliştiricisi için ayrı bir başlangıç noktası.
 
 ## Dezavantajlar
 - **Türkçe konuşmaz;** yalnız iki İngilizce ses var, kendi sesini ekleme desteği henüz yok.
@@ -51,6 +52,8 @@ Varsayılan olarak dört aday üretip en temizini seçmesi kaliteyi artırmayı 
 - **Senaryo:** Kayıt temizliği → **Nasıl kullanılır:** 48 kHz WAV'ı kesmeden önce kulaklıkla dinle. Nefes, kırık kelime ve son hecenin kesilmediğini işaretle; yalnız dalga görünümüne güvenme.
 - **Senaryo:** Diyalog birleştirme → **Nasıl kullanılır:** Her cümlenin arasına aynı boşluğu koyma. Sorunun ardından kısa, düşünülen cümleden önce daha uzun boşluk vererek konuşmayı doğal tut.
 - **Senaryo:** Yayın bildirimi → **Nasıl kullanılır:** Sesi sanatçı kaydı gibi tanıtma. Özellikle gerçek kişi veya haber konusunda yapay ses kullandığını izleyenin görebileceği yerde yaz.
+- **Senaryo:** Sessizlik → **Nasıl kullanılır:** Aralık işaretlerini cümlenin sonuna rastgele ekleme. Önce konuşmayı kendi sesinle oku, nefes aldığın yerleri işaretle ve modelin ürettiği aralığı bununla karşılaştır.
+- **Senaryo:** Kayıt arşivi → **Nasıl kullanılır:** Her WAV yanında metin, ses adı, ton, tohum ve model sürümünü sakla. Aynı karakteri sonraki bölümde yeniden üretmek yalnız dosya adından daha kolay olur.
 
 ## Alternatifler
 - **VoxCPM2** — Türkçe veya çok dilli ses gerekiyorsa.

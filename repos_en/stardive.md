@@ -40,6 +40,7 @@ A safe first action may begin before a sentence ends. Opening an app can start w
 - **Signing may expire:** a personal Apple account may need another signature. Do not treat this like a permanent daily app.
 - **Models behave differently:** provider changes alter button choices, delay and cost. One Calculator video does not prove general success.
 - **Stopping does not undo an action:** a sent message or changed form still depends on the target app's own undo.
+- **Knowing one model is not enough:** the service turning sound into text may differ from the model choosing a button. Treating them as one makes delay and wrong taps harder to fix.
 
 ## Repo health
 - **Data as of 2026-12-30:** Stars: **977** · Forks: **157** · Open issues/PRs: **5** · Last commit: [2026-12-18](https://github.com/DanielOu1208/stardive/commit/9b6167355567ea8e61b223c3ab4e98c788dea256) · Latest release: [v0.1.0-beta.2](https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.2) (2026-12-18) · Last push: 2026-12-18 · Archived: no · [GitHub](https://github.com/DanielOu1208/stardive)
@@ -55,6 +56,8 @@ A safe first action may begin before a sentence ends. Opening an app can start w
 - **Scenario:** Safe draft → **How to use:** Use a test account and write to one person. If the send button cannot be removed, stop the agent before the confirmation screen.
 - **Scenario:** Measuring → **How to use:** Use five apps, five short tasks and three repeats. Record first action speed separately from completed tasks; a fast wrong tap is not success.
 - **Scenario:** Privacy → **How to use:** Hide notification previews, leave no documents on screen and read retention rules for OpenRouter and the voice provider.
+- **Scenario:** Voice control → **How to use:** Name the app at the start and the stopping screen at the end. Test "prepare but do not send" in writing first and see which words the agent understands.
+- **Scenario:** Changing versions → **How to use:** Update the app and helper together. An old connected helper may still miss a repaired typing problem.
 
 ## Alternatives
 - **Apple Voice Control** — If you want voice use without sending the screen to AI.

@@ -55,6 +55,7 @@ Boş bir projede ise hazır başlangıç ölçüleri vardır: 16 piksel için 1,
 - **Senaryo:** Ekip teslimi → **Nasıl kullanılır:** SVG'nin yanında kullanım boyunu, renk değişkenini ve dolu hâlini yaz. Sonraki kişi dosyayı kopyalarken sabit siyah renk eklemesin.
 - **Senaryo:** Toplu tarama → **Nasıl kullanılır:** Denetleyicinin ilk beş bulgusunu elle kontrol et. Kasıtlı beyaz parça hata sayılıyorsa bütün klasörü otomatik değiştirme.
 - **Senaryo:** Anlam testi → **Nasıl kullanılır:** Simgeyi metinsiz olarak beş kişiye göster. Üçü başka işlem söylüyorsa çizimi süslemek yerine etiketi görünür yap.
+- **Senaryo:** Dolu hâl → **Nasıl kullanılır:** Etkin simgeyi yalnız içini boyayarak yapma. İnce ayrıntıları kapat, dış biçimi koru ve iki hâli aynı menüde art arda açıp geçişin sıçrayıp sıçramadığını gör.
 
 ## Alternatifler
 - **Lucide** — Hazır, tutarlı ve geniş bir ikon seti yetiyorsa.

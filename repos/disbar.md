@@ -9,6 +9,8 @@ Bu araç uygulamalara yeni yetki vermez ve verilen yetkiyi geri almaz. macOS'un 
 
 Üç görünüm vardır. Hiçbir şey göstermeyebilir, küçük menü simgesi bırakabilir veya canlı etkinliği sürdürebilirsin. "Untrusted Apps" seçeneği, tanıdığın araçları sakin tutup yeni ve güvenmediğin uygulamaları görünür bırakmayı amaçlar.
 
+Disbar'ı bir temizlik aracı olarak düşünmek hatalı olur. Rahatsız eden ekran işareti azalır, ama bilgisayarın hangi uygulamaya güvendiği değişmez. Kararın değeri, işareti gizledikten sonra yetkileri ayrıca gözden geçirmene bağlıdır.
+
 ## Kullanım alanları
 - Pencere düzenleyici gibi güvendiğin araçların sürekli uyarısını azaltmak.
 - Büyük Canlı Etkinlik yerine küçük simge kullanmak.
@@ -27,6 +29,7 @@ Bu araç uygulamalara yeni yetki vermez ve verilen yetkiyi geri almaz. macOS'un 
 - **Uykudan dönüş de düşünülmüş:** macOS simgeyi yeniden getirirse uygulama giriş, uyanma ve menü yenilemesini izlemeye çalışıyor.
 - **Eski ayarı hatırlıyor:** menüdeki kaldırıcı, başta saklanan görünüm bilgisini geri vermeyi hedefliyor. Dosyayı çöpe atmakla aynı değil.
 - **Tek satırlık ağ sınırı:** belgede ayarların bilgisayardan çıkmadığı yazıyor. Yine de güncel uygulamayı resmî kaynaktan indirdiğini doğrulamalısın.
+- **İzinleri iki parçaya ayırıyor:** simge ayar dosyasını değiştirmek için dar erişim istenirken, simgenin gerçekten kalktığını görmek için daha geniş izin öneriliyor. Neden iki adım bulunduğu belgede açıklanıyor.
 
 ## Dezavantajlar
 - **Güvenlik işaretini gizler:** kötü niyetli bir uygulamanın geniş yetki kullandığını geç fark edebilirsin.
@@ -37,6 +40,7 @@ Bu araç uygulamalara yeni yetki vermez ve verilen yetkiyi geri almaz. macOS'un 
 - **Uyarı kör noktası oluşturur:** yeni ve zararsız görünen uygulama geniş yetkiye geçince gözünden kaçabilir. İşaret rahatsız etse de bazı durumlarda erken uyarı değeri vardır.
 - **Güvenilen liste zamanla eskir:** eskiden seçtiğin uygulama satılabilir, güncellenebilir veya artık kullanılmayabilir. İşareti gizlemek bu değişimi incelemenin yerini tutmaz.
 - **Gelecek macOS sürümü kırabilir:** aracın kullandığı iki dahili ayar ve günlük kaydı Apple için kalıcı arayüz sözü değildir.
+- **Diğer canlı uyarılar kapsam dışında:** mikrofon ve ekran kaydı gibi göstergeleri de saklamasını isteyen kayıtlar var. Aynı düzen onlara uygulanmıyor; menüde kalan işareti Disbar hatası sanmamalısın.
 
 ## Repo sağlığı
 - **Veri tarihi 2026-12-30:** Yıldız: **770** · Fork: **24** · Açık issue/PR: **3** · Son commit: [2026-12-29](https://github.com/stuible/disbar/commit/e47ed4cf269e6ebd99f62ef37fa2b36ace025d10) · Son sürüm: [v1.7.3](https://github.com/stuible/disbar/releases/tag/v1.7.3) (2026-12-29) · Son push: 2026-12-29 · Arşiv: hayır · [GitHub](https://github.com/stuible/disbar)
@@ -51,6 +55,8 @@ Bu araç uygulamalara yeni yetki vermez ve verilen yetkiyi geri almaz. macOS'un 
 - **Senaryo:** Şüpheli durum → **Nasıl kullanılır:** Bilinmeyen araç yetki isterse uyarıyı tekrar aç. Disbar'da "trusted" yapıp soruyu kapatmak yerine yayıncı ve izin nedenini araştır.
 - **Senaryo:** Güncelleme sonrası → **Nasıl kullanılır:** Mac'i uyandır, yeniden başlat ve menü görünümünü kontrol et. Eski yöntemin çalıştığını varsaymadan önce Disbar durum satırını oku.
 - **Senaryo:** Şirket bilgisayarı → **Nasıl kullanılır:** Kişisel tercih diye işareti gizleme. Yönetim ekibi yetki uyarılarını güvenlik kaydı olarak kullanıyor olabilir; yazılı izin almadan kurma.
+- **Senaryo:** Güvenilmez uygulama testi → **Nasıl kullanılır:** Listeye eklemediğin ikinci bir aracı çalıştırıp uyarısının gerçekten geldiğini gör. Yalnız tanıdığın pencere düzenleyicide deneme yapmak, "sadece bilinmeyenlerde göster" ayarının çalıştığını kanıtlamaz.
+- **Senaryo:** Geri dönüş → **Nasıl kullanılır:** Kaldırmadan önce hangi göstergeyi seçtiğini yaz. Menüdeki kaldırıcıdan sonra Sistem Ayarları'nda erişimi kapat ve eski işaretin geri geldiğini kontrol et.
 
 ## Alternatifler
 - **macOS varsayılanı** — Her kullanımı açıkça görmek önceliğinse.

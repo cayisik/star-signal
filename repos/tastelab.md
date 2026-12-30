@@ -9,6 +9,8 @@ Ajan önce ekranı kodlamak yerine iki kısa soru sorabilir: bilgi mi yoğun olm
 
 Tek oturumda uzun bir arayüz tartışması yapmak yerine kararlar adımlara ayrılır. Bir taslağı beğenmediğinde "pivot" ile bütünüyle farklı yön isteyebilir, küçük düzeltmede ise aynı oturumla devam edebilirsin.
 
+Aracın en yararlı olduğu an, ajan üç satırlık istekten tek başına bir tasarım seçmeye çalıştığı andır. Burada karar anı görünür olur: önce amaç ve yoğunluk, sonra yerleşim ve metin, en son kod uygulaması gelir.
+
 ## Kullanım alanları
 - Yeni ayar sayfası için iki yerleşimi karşılaştırmak.
 - Boş sayfa ve düğme metinlerini yerinde düzeltmek.
@@ -37,6 +39,7 @@ Tek oturumda uzun bir arayüz tartışması yapmak yerine kararlar adımlara ayr
 - **Taslak gerçek veriyi saklayabilir:** kısa İngilizce kutuya sığan düzen, Türkçe ad ve hata mesajında bozulabilir. Örnek veriyi baştan seçmek önemlidir.
 - **Etiketler unutulursa düzenleme eksik kalır:** ajan her değiştirilebilir metni doğru işaretlemezse sen kutuya tıklasan da yazamazsın; açık #6 kaydı da yer gösterme sorununu anlatıyor.
 - **Görsel uyum testi değildir:** seçtiğin iki kutunun yan yana güzel durması, klavye, küçük ekran veya gerçek veriyle çalıştığını göstermez.
+- **Çok tur karar yorgunluğu yaratır:** her düğme için yeni taslak istemek, sonuçları hatırlamayı zorlaştırır. İki veya üç anlamlı seçimden sonra uygulamaya geçmek daha sağlıklıdır.
 
 ## Repo sağlığı
 - **Veri tarihi 2026-12-30:** Yıldız: **834** · Fork: **23** · Açık issue/PR: **3** · Son commit: [2026-12-22](https://github.com/PostHog/tastelab/commit/5a83a91710c380f80beda410a48583f079bc51c1) · Son sürüm: [v0.2.1](https://github.com/PostHog/tastelab/releases/tag/v0.2.1) (2026-12-21) · Son push: 2026-12-22 · Arşiv: hayır · [GitHub](https://github.com/PostHog/tastelab)
@@ -51,6 +54,8 @@ Tek oturumda uzun bir arayüz tartışması yapmak yerine kararlar adımlara ayr
 - **Senaryo:** Gerçek içerik → **Nasıl kullanılır:** En uzun Türkçe etiketi, boş durumu ve hata yazısını taslağa koy. Sonradan yazının taşması seçimin asıl nedenini yok edebilir.
 - **Senaryo:** Uygulama sınırı → **Nasıl kullanılır:** "Build this" tuşundan önce değişecek dosya veya bileşenleri ajandan özetletip onayla. Taslağı onaylamak bütün projeyi yeniden yazma izni değildir.
 - **Senaryo:** Son kontrol → **Nasıl kullanılır:** Seçilen tasarımı canlı sayfada aynı pencere genişliğinde aç. Klavye odağını, yükleme hâlini ve hatayı da deneyip ancak sonra teslim et.
+- **Senaryo:** Aynı seçimi paylaşmak → **Nasıl kullanılır:** Son onayladığın taslağı, reddettiğin seçeneği ve nedenini ekip notuna yaz. Bir hafta sonra yalnız ekran görüntüsüne bakan kişi hangi düşünceyle karar verildiğini anlayabilsin.
+- **Senaryo:** Güncelleme → **Nasıl kullanılır:** Ajanı kapatıp açmadan yeni özelliği varsayma. İkili dosya yenilendikten sonra MCP istemcisinin gerçekten yeni sürüme bağlandığını kontrol et.
 
 ## Alternatifler
 - **html-canvas** — HTML taslaklarını daha serbest biçimde işaretlemek istiyorsan.
