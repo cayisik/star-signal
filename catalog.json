@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30 13:05",
+  "generated": "2026-12-30 13:14",
   "source": "repos/*.md",
   "count": 480,
   "themes": {
@@ -1956,7 +1956,7 @@
         "Bir uygulama fikrini gerçek geliştirmeye girmeden önce elle denenebilir hâle getirmek.",
         "Portfolyo için tek etkileşime odaklanan küçük ekranlar üretmek.",
         "Sıradan bir işi (hatırlatıcı, hava durumu, abonelik iptali) akılda kalan bir nesneyle yeniden düşünmek.",
-        "Kendi tasarım becerini yazarken kısa ve sıralı bir örnek olarak incelemek."
+        "Bir özelliğin tanıtımında uzun liste yerine tek bir \"işte çalıştığı an\" göstermek."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 0 · Fork: 0 · Açık issue/PR: 0 · Son commit: 2026-12-29 · Son sürüm: yok · Son push: 2026-12-29 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif, çok yeni — repo 29 Aralık 2026'da açıldı, iki commit de aynı kişiden. Bakım geçmişi henüz yok; tek metin dosyası olduğu için bakım riski düşük. İnceleme dosyalar okunarak yapıldı, beceriyle uygulama üretilip denenmedi.",
       "stars": 0,
