@@ -3,39 +3,45 @@
 **Repo:** https://github.com/DanielOu1208/stardive · **Dil:** Swift · **Lisans:** Apache-2.0
 
 ## Ne işe yarar?
-Stardive sesli komutu ekrandaki bilgilerle birleştirip uygulamalar arasında dokunma, yazma ve kaydırma işlemleri yapıyor. Kontrol telefonda çalışıyor ancak eylemi seçen model ekran görüntüsünü, ekran metnini ve konuşma dökümünü alıyor.
+Stardive, iPhone'da sesli komutla uygulama açan, dokunan, yazan ve kaydıran deneysel bir ajandır. Dynamic Island'da duyduğu komutu ve yaptığı işi gösterir. Telefonda iki parça çalışır: ses uygulaması ve ekrana dokunmayı sağlayan yardımcı uygulama. Kararı veren model buluttadır; konuşma dökümünü, ekran görüntüsünü ve ekrandaki metni alır.
 
 ## Kullanım alanları
-- Hesap makinesinde işlem denemek.
-- Uzun bir sayfayı sesle kaydırmak.
-- Deneme hesabında taslak hazırlamak.
-- İki modelin aynı düğmeyi bulma başarısını karşılaştırmak.
+- Yedek iPhone'da eller serbest gezinmeyi denemek.
+- Uygulamalar arasında taslak hazırlatmak.
+- Farklı modellerin düğme bulma başarısını karşılaştırmak.
+- Mobil ajan araştırması veya demosu hazırlamak.
+- Uzun sayfada sesle kaydırmak.
 
 ## Avantajlar
-- Dynamic Island algılanan komutu gösteriyor.
-- Durdurma komutu eylem modelini beklemiyor.
-- Ses ve eylem modelleri ayrı seçilebiliyor.
-- Sağlayıcı anahtarları iPhone Keychain’de tutuluyor.
+- **Gerçek telefonda çalışır;** Mac yalnız kurulumda gerekiyor.
+- **Hızlı başlar:** geliştirici iPhone 15 Pro Max'te ilk eylemi 0,3-0,5 saniyede ölçmüş.
+- **Durdurmak kolay:** "stop", ana ekran ve kaydırma komutları model beklemeden çalışır.
+- **Riskli işe geri sayım koyar:** gönderme, ödeme veya silme algılanırsa üç saniye tanır.
+- **Anahtarlar iPhone Keychain'de** ve kod Apache 2.0 lisanslı.
 
 ## Dezavantajlar
-- iOS 27 ve imzalanmış iki uygulama gerekiyor.
-- Telefon yeniden başlayınca kontrol servisi de yeniden başlatılmalı.
-- Seçilen konuşma hizmetine ses kaydı gidebilir.
-- Üç saniyelik iptal süresi yalnızca riskli olduğu algılanan eylemlerde devreye giriyor.
+- **Ekran sağlayıcıya gider:** özel mesaj, bildirim veya hesap ekranı modele ulaşabilir.
+- **Üç saniye tam onay değildir:** araç riski tanımazsa geri sayım çıkmaz.
+- **Kurulum zor:** iOS 27, Xcode 27'li Mac, Developer Mode ve Apple hesabıyla imzalama gerekiyor. Windows yolu doğrulanmamış.
+- **Yeniden başlatınca yardımcı durur;** bilgisayardan tekrar başlatmak gerekebilir.
+- **Yardımcı uygulama açılmayabilir:** iCTRL'nin kapandığı bildirilen kayıt açık ([#8](https://github.com/DanielOu1208/stardive/issues/8)).
+- **Beta ve durgun:** son değişiklik 18 Aralık; model ve ses hizmeti ücretli olabilir.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **935** · Fork: **154** · Açık issue/PR: **3** · Son commit: [2026-12-18](https://github.com/DanielOu1208/stardive/commit/9b6167355567ea8e61b223c3ab4e98c788dea256) · Son sürüm: [v0.1.0-beta.2](https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.2) (2026-12-18) · Son push: 2026-12-18 · Arşiv: hayır · [GitHub](https://github.com/DanielOu1208/stardive)
-- Değerlendirme (2026-12-28): Aktif beta. Gözetimsiz kullanımda yanlış dokunuşlar ciddi sonuç doğurabilir.
+- **Veri tarihi 2026-12-30:** Yıldız: **977** · Fork: **157** · Açık issue/PR: **5** · Son commit: [2026-12-18](https://github.com/DanielOu1208/stardive/commit/9b6167355567ea8e61b223c3ab4e98c788dea256) · Son sürüm: [v0.1.0-beta.2](https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.2) (2026-12-18) · Son push: 2026-12-18 · Arşiv: hayır · [GitHub](https://github.com/DanielOu1208/stardive)
+- Değerlendirme (2026-12-30): **durgun beta** — 16 Aralık 2026'da açıldı, iki günde beta 2'ye geldi. Günlük kullanım yerine denemeye uygun. Belgeler incelendi, iPhone'a kurulmadı.
 
 ## Best practices
-- **Senaryo:** İlk deneme → **Nasıl kullanılır:** Hesap makinesinde beş kere beş işlemini isteyin ve tuş sırasını izleyin.
-- **Senaryo:** Gizlilik → **Nasıl kullanılır:** Deneme telefonunda bildirim önizlemelerini kapatın.
-- **Senaryo:** Durdurma → **Nasıl kullanılır:** Önce uzun bir sayfada kaydırmayı sesle durdurmayı deneyin.
+- **Senaryo:** Güvenli deneme → **Nasıl kullanılır:** Ayrı telefon ve boş hesap kullan, bildirim önizlemesini kapat.
+- **Senaryo:** İlk komut → **Nasıl kullanılır:** Hesap makinesinde 5 çarpı 5 yaptır, sonra "stop" komutunun çalıştığını gör.
+- **Senaryo:** Mesaj → **Nasıl kullanılır:** Yalnız taslak yazdır; gönderme düğmesine kendin dokun.
+- **Senaryo:** Sorun ayıklama → **Nasıl kullanılır:** Önce yardımcı uygulamanın açık ve eşleşmiş olduğunu kontrol et; ses modelini sonra değiştir.
 
 ## Alternatifler
-- **Apple Sesle Denetim** — Belirli ekran komutları için.
-- **Kestirmeler** — Her seferinde aynı adımları uygulamak için.
+- **Apple Sesle Denetim** — Yapay zekâya ekran göndermeden sesli kullanım istiyorsan.
+- **Kestirmeler** — Aynı adımları her seferinde güvenilir yapacaksan.
+- **droidpod** — Ajanı Android telefonda çalıştırman mümkünse.
 
 ## Karar özeti
-- ✅ **Kullan:** Test telefonunda sesli kontrolü gözetim altında deneyeceksen.
-- ❌ **Kullanma:** Ekrandaki bilgilerin harici modele gitmemesi gerekiyorsa.
+- ✅ **Kullan:** Xcode biliyor, yedek iPhone'da mobil ajanı gözetim altında denemek istiyorsan.
+- ❌ **Kullanma:** Ana telefonunda kullanacaksan, App Store kolaylığı bekliyorsan veya ekran içeriği dışarı çıkamıyorsa.

@@ -3,37 +3,45 @@
 **Repo:** https://github.com/lovisdotio/cloud-lab · **Language:** JavaScript · **License:** MIT
 
 ## What does it do?
-Cloud Lab generates a three-dimensional cloud from a seed. Fly inside it or keep the shape fixed and change the light.
+Cloud Lab is a small WebGL 2 engine that draws three-dimensional clouds you can fly through in a browser. It combines eight cloud types with seven lighting setups, and you can keep the same shape while changing only the light. Your app controls wind and camera movement. It can be copied into a web page without a build or npm package.
 
 ## Use cases
 - Add a moving sky to a web page.
-- Compare one cloud under seven lighting setups.
-- Teach density fields through cross sections.
+- Make a short promo scene that flies through a cloud.
+- Apply sunset and moonlight to the same cloud.
+- Teach volumetric rendering with cutaways.
+- Supply a separate sky texture to a Three.js scene.
 
 ## Pros
-- Eight cloud families work independently of lighting.
-- No build step or runtime packages are required.
-- The host application controls time and camera position.
+- **Easy to move:** copy the engine folder, with no package or build step.
+- **Repeatable shape:** the same seed gives the same cloud.
+- **Light and form are separate:** the composition stays while the look changes.
+- **Educational:** density, lighting and starting shapes can be viewed separately.
+- **The license is now clear:** the old "no license" item is open, but the repo contains an MIT file.
 
 ## Cons
-- Requires WebGL 2. Sampling continues even in clear air.
-- Motion is approximated without a fluid solver.
-- The renderer owns its canvas context.
-- GLSL files and the noise volume must ship alongside the modules.
+- **It needs WebGL 2 and a good graphics card;** sampling continues even in empty sky.
+- **Known lighting and flicker problems:** fixes are in [PR #7](https://github.com/lovisdotio/cloud-lab/pull/7), not yet merged.
+- **Not a fluid simulation:** motion is a visual approximation and gives no weather forecast.
+- **Files must be served together:** it fails without its shaders and noise data, and local use needs an HTTP server.
+- **Tone mapping can be applied twice:** colors may break when it is used as a texture in another renderer.
+- **Maintenance has slowed:** main has not changed since December 14.
 
 ## Repo health
-- **Data as of 2026-12-28:** Stars: **1,026** · Forks: **107** · Open issues/PRs: **6** · Last commit: [2026-12-14](https://github.com/lovisdotio/cloud-lab/commit/ca81df11147cdfc32b9a65cac83fc8c7dc6e5ba3) · Latest release: none · Last push: 2026-12-14 · Archived: no · [GitHub](https://github.com/lovisdotio/cloud-lab)
-- Assessment (2026-12-28): active. Record the commit for reproducible renders.
+- **Data as of 2026-12-30:** Stars: **1,066** · Forks: **109** · Open issues/PRs: **6** · Last commit: [2026-12-14](https://github.com/lovisdotio/cloud-lab/commit/ca81df11147cdfc32b9a65cac83fc8c7dc6e5ba3) · Latest release: none · Last push: 2026-12-14 · Archived: no · [GitHub](https://github.com/lovisdotio/cloud-lab)
+- Assessment (2026-12-30): **quiet** — opened on December 12, 2026. It is an attractive starting engine, but useful fixes wait in PRs. The documentation was reviewed; frame rate was not measured.
 
 ## Best practices
-- **Scenario:** Lighting test → **How to use:** Fix the seed at 18, freeze time and camera position and vary only the light.
-- **Scenario:** Cutaway → **How to use:** Inspect the interior with `pass = 2` and `slice = 0.45`.
-- **Scenario:** Engine integration → **How to use:** Use a separate canvas as a texture and avoid applying tone mapping twice.
+- **Scenario:** Web background → **How to use:** Start with a fixed camera and low resolution, and stop drawing when the tab is hidden.
+- **Scenario:** Comparison → **How to use:** Fix the seed, time and camera and change only the lighting name.
+- **Scenario:** Three.js → **How to use:** Use a separate canvas as a texture and leave tone mapping on one side only.
+- **Scenario:** Release → **How to use:** Measure heat and frame rate on a mid-range phone; show a still image when reduced motion is set.
 
 ## Alternatives
-- **Blender Cycles** — for offline volume rendering.
-- **Three.js Sky** — if you only need atmosphere and sunlight.
+- **Three.js Sky** — If atmosphere and sun alone are enough.
+- **Blender Cycles** — If you need high-quality clouds that are not real time.
+- **A ready video or image** — If the user will not move the camera.
 
 ## Verdict summary
-- ✅ **Use:** If you want independent control of cloud lighting and motion in a browser.
-- ❌ **Skip:** If you need weather prediction or support for devices without WebGL 2.
+- ✅ **Use:** If you want to build an interactive cloud scene in a browser or learn volumetric rendering.
+- ❌ **Skip:** If weak phones are your main target, you need weather simulation, or want assured maintenance.

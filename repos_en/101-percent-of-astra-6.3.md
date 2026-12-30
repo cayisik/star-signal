@@ -3,39 +3,45 @@
 **Repo:** https://github.com/51bodila/101-percent-of-astra-6.3 · **Language:** PowerShell · **License:** MIT
 
 ## What does it do?
-The package turns recurring work from task definition to verification into Codex skills. The full installer also adds AGENTS.md rules and a medium-effort profile.
+This package installs 16 skills, 10 short AGENTS.md rules and a separate profile to run Codex in a more orderly way with GPT-6.3 Astra. Steps such as clarifying a task, planning big work, verifying results, reviewing code and checking an interface come ready. It neither supplies nor changes the model; it only tells Codex how to work. The 101 percent in the name is not a measurement.
 
 ## Use cases
-- Turn a vague bug report into a testable task.
-- Trim old project instructions.
-- Define stopping conditions for long tasks.
-- Create evaluation cases for recurring mistakes.
+- Turn a vague request into a workable brief.
+- Plan big work before coding.
+- Have work called "done" checked with tests and evidence.
+- Trim a bloated AGENTS.md file.
+- Improve one success measure overnight.
 
 ## Pros
-- Each skill can be invoked by name.
-- The plugin installs just the skills.
-- The profile leaves the main config.toml intact.
-- The instruction editor makes backups and shows a diff.
+- **Not intrusive:** nine of the skills open only when you type their name.
+- **Known sources:** rules are linked in `SOURCES.md`, with the project's own views marked.
+- **It does not overwrite your settings:** it uses a separate Astra profile instead of the main `config.toml`.
+- **Removable:** the installer adds a marked block and there is an uninstaller.
+- **Windows and Ubuntu** are tested automatically on every change.
 
 ## Cons
-- Users need their own Astra access.
-- The profile requires Codex 0.134.0 or later.
-- Using both installation paths duplicates skill entries.
-- The percentage in the name gives no measured performance gain.
+- **You need Astra access:** the package gives no account, model or quota.
+- **Better results are not proven:** the name is marketing and no independent before/after measurement is offered.
+- **Rules affect every request:** text added to AGENTS.md uses context and may conflict with your own.
+- **Do not mix the two installs:** using both the plugin and script lists every skill twice.
+- **Long overnight jobs can be costly;** the budget and stopping condition are your responsibility.
+- **Maintenance was brief:** nothing has changed since December 18.
 
 ## Repo health
-- **Data as of 2026-12-28:** Stars: **1,606** · Forks: **94** · Open issues/PRs: **0** · Last commit: [2026-12-18](https://github.com/51bodila/101-percent-of-astra-6.3/commit/9a169a78d07850f09da5a276dd472f3ea27cb02a) · Latest release: none · Last push: 2026-12-18 · Archived: no · [GitHub](https://github.com/51bodila/101-percent-of-astra-6.3)
-- Assessment (2026-12-28): Active. Record the commit you try since there is no GitHub release.
+- **Data as of 2026-12-30:** Stars: **1,618** · Forks: **96** · Open issues/PRs: **0** · Last commit: [2026-12-18](https://github.com/51bodila/101-percent-of-astra-6.3/commit/9a169a78d07850f09da5a276dd472f3ea27cb02a) · Latest release: none · Last push: 2026-12-18 · Archived: no · [GitHub](https://github.com/51bodila/101-percent-of-astra-6.3)
+- Assessment (2026-12-30): **quiet** — opened on December 17, 2026 and last changed the next day. Having no open items does not prove it is flawless. The README was reviewed; the package was not installed.
 
 ## Best practices
-- **Scenario:** First trial → **How to use:** Start with the plugin and inspect the task-brief output for one bug.
-- **Scenario:** Rule cleanup → **How to use:** Remove one rule and rerun the same test.
-- **Scenario:** Profile choice → **How to use:** Run the same task in two clean copies and compare time and passing tests.
+- **Scenario:** Low-risk start → **How to use:** Choose only the plugin route; use `$astra-task-brief` first, then `$astra-verify-done`.
+- **Scenario:** Installing rules → **How to use:** Back up AGENTS.md, read the ten added rules and remove any that conflict with yours.
+- **Scenario:** Measuring the effect → **How to use:** Run the same three tasks with and without the package and compare time, tests and tokens.
+- **Scenario:** Overnight work → **How to use:** Write a spending ceiling, one number to measure and an exact stopping condition.
 
 ## Alternatives
-- **AGENTS.md** — For sharing project rules alone.
-- **OpenAI Skills** — For picking a skill for one specific task.
+- **superpowers** — If you want a broader working method for different agents.
+- **Your own AGENTS.md** — If a few project rules are enough.
+- **andrej-karpathy-skills** — If you want a smaller set of coding rules.
 
 ## Verdict summary
-- ✅ **Use:** If you want a shared checklist for Codex tasks.
-- ❌ **Skip:** If you only need one project rule.
+- ✅ **Use:** If you use Codex with Astra and want to make task briefs and result checks routine.
+- ❌ **Skip:** If you use another model, want proven performance gains, or your rules already work well.

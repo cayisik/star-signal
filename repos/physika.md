@@ -3,39 +3,45 @@
 **Repo:** https://github.com/voyager-so/physika · **Dil:** C++ · **Lisans:** Motor MIT veya Apache-2.0, Blender eklentisi GPL-3.0
 
 ## Ne işe yarar?
-Physika bir duvarı birbirine bağlı parçalara ayırıp çarpışmada bağların nasıl koptuğunu hesaplayabiliyor. Hareketi önceden hesaplayıp Blender sahnesine kaydederek aynı çekimi tekrar kullanabilirsiniz.
+Physika, Blender ve Python için kırılma, katı cisim, kumaş, yumuşak cisim, saç, parçacık, gaz ve sıvı hesaplayan bir fizik motorudur. Blender'daki var olan ayarları okuyup hareketi sahneye kaydedebilir. Ajanlar için hazır komutlar ve denetim raporları da sunar. Python ile Blender açmadan sahne kurup USD, Alembic veya glTF çıktısı alabilirsin.
 
 ## Kullanım alanları
-- Beton duvara çarpma sahnesi hazırlamak.
-- Rüzgârda dalgalanan bayrak üretmek.
-- Suya düşen kutunun hareketini incelemek.
-- Godot için hareketli GLB hazırlamak.
+- Duvar, bina veya kule yıkım sahnesi hazırlamak.
+- Kumaş ve yumuşak cisimleri mevcut Blender ayarlarıyla hesaplamak.
+- Çok sayıda domino veya taş içeren sahne kurmak.
+- Aynı kırılmanın farklı tohumlarını toplu üretmek.
+- Oyun motoru için hareketi dışa aktarmak.
 
 ## Avantajlar
-- Python ile Blender dışında da çalışıyor.
-- Kırılma deseni için sabit tohum seçilebiliyor.
-- Katı cisim hareketleri eklentisiz render alınabilecek şekilde saklanıyor.
-- Örnekler Blender çözücüsüyle karşılaştırma sağlıyor.
+- **Blender düzenini korur:** birçok ayar yeniden kurulmadan hesaplanabiliyor.
+- **Geniş kapsam:** kırılmadan sıvıya kadar farklı fizik türleri tek motorda.
+- **Eklentisiz sonuç:** katı cisim hareketi kaydedilince sahne Physika olmadan görüntülenebilir.
+- **Ajanla doğrulama:** kısa deneme ve JSON denetimi destekleniyor.
+- **Esnek motor lisansı:** Python ve motor MIT veya Apache 2.0.
 
 ## Dezavantajlar
-- Blender iş akışı 4.5 veya üstünü gerektiriyor.
-- Gaz ve sıvılar için Metal veya Vulkan gerekiyor.
-- Saç ve kürk desteği önizleme aşamasında.
-- Projenin hız iddiası her sahneye genellenemez.
+- **Blender eklentisi farklı lisanslı:** GPL-3.0-or-later; ürünün parçası yapacaksan ayrımı kontrol et.
+- **Donanım koşulu değişiyor:** gaz ve sıvı Metal ya da Vulkan ister, kumaş için ayrıca uygun sistem tablosuna bakmalısın.
+- **Blender ile birebir aynı olmayabilir:** bazı ayarlar reddediliyor, sonuç çözücüye göre değişebilir.
+- **Saç ve kürk önizleme aşamasında;** hareket ileride değişebilir.
+- **Hız her sahnede yüksek değil:** ekran kartsız Windows örneklerinden biri yalnız 1,25 kat hızlanma gösteriyor.
+- **Mühendislik hesabı değildir:** bina yıkımını veya parça dayanımını güvenlik kararı için kullanma.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **754** · Fork: **50** · Açık issue/PR: **2** · Son commit: [2026-12-28](https://github.com/voyager-so/physika/commit/0f85b4b79f680903b0f3dda217656692e07072c0) · Son sürüm: [v0.4.1](https://github.com/voyager-so/physika/releases/tag/v0.4.1) (2026-12-28) · Son push: 2026-12-28 · Arşiv: hayır · [GitHub](https://github.com/voyager-so/physika)
-- Değerlendirme (2026-12-28): Aktif. v0.4.0 ile kendi çekiminizde süre ve temas doğruluğunu ölçün.
+- **Veri tarihi 2026-12-30:** Yıldız: **952** · Fork: **65** · Açık issue/PR: **4** · Son commit: [2026-12-30](https://github.com/voyager-so/physika/commit/6f44e4c79b9a0908db9e74eb79b541f6fdeb0ec2) · Son sürüm: [v0.5.0](https://github.com/voyager-so/physika/releases/tag/v0.5.0) (2026-12-30) · Son push: 2026-12-30 · Arşiv: hayır · [GitHub](https://github.com/voyager-so/physika)
+- Değerlendirme (2026-12-30): **aktif** — 16 Aralık 2026'da açıldı, 0.5.0'a geldi. Açık kayıt az. Belgeler incelendi, simülasyon çalıştırılmadı.
 
 ## Best practices
-- **Senaryo:** Kurulum kontrolü → **Nasıl kullanılır:** tower-split örneğinin dört karelik kısa sürümüyle başlayın.
-- **Senaryo:** Kırılma → **Nasıl kullanılır:** Tohumu sabit tutup yalnızca parça sayısını değiştirin.
-- **Senaryo:** Teslim → **Nasıl kullanılır:** Sahneyi eklentisiz açıp ilk çarpışma karesini render alın.
+- **Senaryo:** Kurulum → **Nasıl kullanılır:** `physika doctor --json` çalıştır, ardından `tower-split` örneğinin `--tiny` sürümünü dene.
+- **Senaryo:** Var olan sahne → **Nasıl kullanılır:** Dosyanın kopyasında kısa aralık hesapla ve dönüştürülemeyen ayarları tek tek kontrol et.
+- **Senaryo:** Kırılma çeşitleri → **Nasıl kullanılır:** Tohumu ve parça sayısını dosya adına yaz; aynı anda yalnız birini değiştir.
+- **Senaryo:** Teslim → **Nasıl kullanılır:** Physika eklentisi kapalıyken sahneyi aç ve ilk çarpışma karelerini kontrol et.
 
 ## Alternatifler
-- **Blender Rigid Body** — Basit çarpışmaları yerleşik araçlarla çözmek için.
-- **Houdini RBD** — Kırılma ağını düğümlerle yönetmek için.
+- **Blender Rigid Body** — Birkaç basit çarpışma yerleşik araçla çözülüyorsa.
+- **Houdini** — Büyük yapımda düğüm tabanlı efekt denetimi gerekiyorsa.
+- **Bullet / Rapier** — Oyun içinde gerçek zamanlı katı cisim fiziği istiyorsan.
 
 ## Karar özeti
-- ✅ **Kullan:** Python ile çok sayıda kırılma varyasyonu üreteceksen.
-- ❌ **Kullanma:** Yalnızca birkaç kutunun devrilmesini canlandıracaksan.
+- ✅ **Kullan:** Blender'da karmaşık kırılma veya yumuşak cisim sahnelerini hızlıca denemek, sonuçları gözle doğrulamak istiyorsan.
+- ❌ **Kullanma:** Mühendislik doğruluğu, gerçek zamanlı oyun fiziği veya bütün Blender ayarlarının birebir desteği gerekiyorsa.

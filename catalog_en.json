@@ -1741,8 +1741,8 @@
   },
   "PaperDraw": {
     "subtitle": "An agent workflow for figures and tables in LaTeX papers",
-    "verdict_use": "If you want to plan a paper’s visuals together and choose among drafts.",
-    "verdict_skip": "If you need one plot without model calls."
+    "verdict_use": "If you want visual consistency in a nearly finished LaTeX paper and will choose among drafts yourself.",
+    "verdict_skip": "If you need only one chart, do not want model costs, or have no time to check the numbers."
   },
   "nocamera": {
     "subtitle": "A MacBook light sensor tool that estimates object colors",
@@ -1756,18 +1756,18 @@
   },
   "101-percent-of-astra-6.3": {
     "subtitle": "16 Codex skills and a separate Astra profile",
-    "verdict_use": "If you want a shared checklist for Codex tasks.",
-    "verdict_skip": "If you only need one project rule."
+    "verdict_use": "If you use Codex with Astra and want to make task briefs and result checks routine.",
+    "verdict_skip": "If you use another model, want proven performance gains, or your rules already work well."
   },
   "stardive": {
     "subtitle": "an experimental voice agent for iPhone apps",
-    "verdict_use": "If you can supervise voice control on a test phone.",
-    "verdict_skip": "If screen content must stay off external models."
+    "verdict_use": "If you know Xcode and want to try a mobile agent under supervision on a spare iPhone.",
+    "verdict_skip": "If you would use it on your main phone, expect App Store ease, or screen content cannot leave the device."
   },
   "physika": {
     "subtitle": "fracture and physics simulation for Blender and Python",
-    "verdict_use": "If you need many scripted fracture variations.",
-    "verdict_skip": "If you only need a few boxes to topple."
+    "verdict_use": "If you want to try complex fracture or soft body scenes in Blender quickly and check results by eye.",
+    "verdict_skip": "If you need engineering accuracy, real-time game physics, or exact support for every Blender setting."
   },
   "tastelab": {
     "subtitle": "browser-based UI sketch comparisons with a coding agent",
@@ -1861,8 +1861,8 @@
   },
   "baku": {
     "subtitle": "Headless Blender scene editing for agents",
-    "verdict_use": "If an agent will make many incremental edits to one scene.",
-    "verdict_skip": "If your workflow depends on running Python add-ons directly."
+    "verdict_use": "If you want an agent to make many small, reversible changes in the same Blender scene.",
+    "verdict_skip": "If you depend on Python add-ons, deliver rigged GLTF files, or will build the scene by hand."
   },
   "lumos-ar": {
     "subtitle": "A Quest 3 demo for moving light between lamps with hand gestures",
@@ -1876,13 +1876,13 @@
   },
   "cloud-lab": {
     "subtitle": "real-time volumetric clouds in WebGL 2",
-    "verdict_use": "If you want independent control of cloud lighting and motion in a browser.",
-    "verdict_skip": "If you need weather prediction or support for devices without WebGL 2."
+    "verdict_use": "If you want to build an interactive cloud scene in a browser or learn volumetric rendering.",
+    "verdict_skip": "If weak phones are your main target, you need weather simulation, or want assured maintenance."
   },
   "owlr-ai": {
     "subtitle": "an editor extension that maps coding agent activity",
-    "verdict_use": "If you want to see what the agent read alongside the structural changes it made.",
-    "verdict_skip": "If you cannot install an editor extension or configure agent hooks."
+    "verdict_use": "If you want to watch in your editor how an agent reads code and changes the architecture.",
+    "verdict_skip": "If you cannot install agent hooks, want an editor free of distractions, or will only look at test results."
   },
   "offidia": {
     "subtitle": "a notebook that stores notes and their editor in one HTML file",
@@ -1891,8 +1891,8 @@
   },
   "droidpod": {
     "subtitle": "an app that turns a spare Android phone into a remote MCP server",
-    "verdict_use": "If you have a dedicated Android device for MCP experiments.",
-    "verdict_skip": "If you require read-only access or only have a personal phone."
+    "verdict_use": "If you have a separate Android device and want an agent to work with real mobile apps under supervision.",
+    "verdict_skip": "If your only phone is personal, you need read-only access, or you are building an uninterrupted production service."
   },
   "foil": {
     "subtitle": "a Rust tool that turns triangle meshes into packed UV atlases",
@@ -1946,8 +1946,8 @@
   },
   "getfoss": {
     "subtitle": "a platform-based directory of open-source apps",
-    "verdict_use": "You browse open-source software across multiple platforms.",
-    "verdict_skip": "You need a package manager to automate installation and updates."
+    "verdict_use": "If you want one starting point for discovering open-source apps on different platforms.",
+    "verdict_skip": "If you expect security audits, automatic updates or a company-approved store."
   },
   "pitch-replay": {
     "subtitle": "interactive football replays from tracking data",
@@ -2076,8 +2076,8 @@
   },
   "atlas": {
     "subtitle": "an interactive map of code and changes for Claude Code",
-    "verdict_use": "You review Claude edits in architectural context.",
-    "verdict_skip": "You need runtime traces."
+    "verdict_use": "If you use Claude Code and want to study a large project and its recent changes on a map.",
+    "verdict_skip": "If no part of the code may enter a published page and you cannot enforce the local setting."
   },
   "sketch-svg-match": {
     "subtitle": "SVG icon search by sketch",
@@ -2151,8 +2151,8 @@
   },
   "icon-design": {
     "subtitle": "An agent skill for drawing SVG icons to match an existing interface",
-    "verdict_use": "If you are extending a custom icon family.",
-    "verdict_skip": "If you just need a stock symbol."
+    "verdict_use": "If you want an agent to prepare a few custom icons that fit your product's family.",
+    "verdict_skip": "If a ready set does the job, you want a brand logo, or you will not check the result by eye."
   },
   "leanvidhan": {
     "subtitle": "A Lean model of amendments to India’s Constitution",
@@ -2221,8 +2221,8 @@
   },
   "grad": {
     "subtitle": "Tools to fine-tune, evaluate and deploy task-specific models",
-    "verdict_use": "If you have labeled examples and a metric for a recurring task.",
-    "verdict_skip": "If you only need inference with an existing model."
+    "verdict_use": "If you have a repeated narrow job, clean examples and a measurable success criterion.",
+    "verdict_skip": "If you will only use a ready model, your data is not prepared, or you cannot tolerate beta changes."
   },
   "re-pixel": {
     "subtitle": "Local image upscaling and restoration on the desktop",

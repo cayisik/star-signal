@@ -3,39 +3,45 @@
 **Repo:** https://github.com/xzx34/PaperDraw · **Language:** Python · **License:** Apache-2.0
 
 ## What does it do?
-PaperDraw commissions four independent drafts for the opening figure. The author picks one and directs revisions. The selected design is checked and inserted into the paper.
+PaperDraw is an agent workflow that prepares figures and tables for academic papers written in LaTeX. Four separate artists make independent drafts of the paper's first main figure, and you pick one. The chosen draft is refined, checked once and placed in the paper. The remaining charts and tables follow the same colors and type. It works with Claude Code and Codex.
 
 ## Use cases
-- Explain a method in one diagram.
-- Plot experimental results.
-- Present a few measurements in a table.
-- Organize appendix figures.
+- Prepare the main figure that explains a method.
+- Turn experiment results into charts or tables.
+- Use the same colors and type across a paper.
+- Tidy scattered visuals in an appendix.
+- Compare design ideas from different models.
 
 ## Pros
-- Includes interfaces for Claude Code and Codex.
-- Later charts inherit the first figure’s palette.
-- Drawing and proofreading run in separate calls.
-- Authors can customize visual guidelines.
+- **People make the final choice:** the agent shows four options instead of imposing one.
+- **It sees the paper as a whole:** figures are planned together, not made attractive one by one.
+- **Tasks are separate:** drawing, checking and placement happen in different calls.
+- **Taste can be adjusted:** you can change rules for color, type and density.
+- **Apache 2.0 licensed.**
 
 ## Cons
-- Multiple drafts increase model usage.
-- The method and results need to be largely settled.
-- Requires Python 3.10+, Chrome or Chromium and a LaTeX compiler.
-- A single proofreading pass can miss numerical errors.
+- **Many model calls:** four drafts plus corrections raise quota use or API cost.
+- **One check may not be enough:** a wrong axis, reversed arrow or incorrect number can be missed.
+- **It expects a finished paper:** if method and results are unclear, a figure only decorates the confusion.
+- **It needs setup:** Python 3.10+, Chrome/Chromium and a working LaTeX environment.
+- **Reproduction can be hard:** an agent's drawing may differ on every run, so keep the source code for data charts.
+- **No guarantee of journal rules:** you must check font size, color and AI disclosure terms.
 
 ## Repo health
-- **Data as of 2026-12-28:** Stars: **1,289** · Forks: **71** · Open issues/PRs: **1** · Last commit: [2026-12-23](https://github.com/xzx34/PaperDraw/commit/a35dad39ad33a7f6e1b14fcfeea69d45e2c4a09d) · Latest release: [v1.1](https://github.com/xzx34/PaperDraw/releases/tag/v1.1) (2026-12-23) · Last push: 2026-12-23 · Archived: no · [GitHub](https://github.com/xzx34/PaperDraw)
-- Assessment (2026-12-28): active. Version v1.1 is available.
+- **Data as of 2026-12-30:** Stars: **1,327** · Forks: **72** · Open issues/PRs: **1** · Last commit: [2026-12-23](https://github.com/xzx34/PaperDraw/commit/a35dad39ad33a7f6e1b14fcfeea69d45e2c4a09d) · Latest release: [v1.1](https://github.com/xzx34/PaperDraw/releases/tag/v1.1) (2026-12-23) · Last push: 2026-12-23 · Archived: no · [GitHub](https://github.com/xzx34/PaperDraw)
+- Assessment (2026-12-30): **active, small team** — opened on December 16, 2026, with 1.1 released and the last change on December 23. The README was reviewed; it was not tried on a paper.
 
 ## Best practices
-- **Scenario:** Opening figure → **How to use:** Compare all four drafts at the paper’s actual column width.
-- **Scenario:** Experiment → **How to use:** Check axis units and best results against the source table.
-- **Scenario:** Submission → **How to use:** Verify figure numbers and cross-references in the final PDF.
+- **Scenario:** Main figure → **How to use:** Compare the four drafts at the paper's real width and in black and white.
+- **Scenario:** Experiment chart → **How to use:** Have a second person check every number and axis against the original CSV, and keep the drawing code.
+- **Scenario:** Budget → **How to use:** Try one figure and measure the cost before planning the whole paper.
+- **Scenario:** Submission → **How to use:** Make a clean LaTeX build and check figure references and the journal's AI rule.
 
 ## Alternatives
-- **PGFPlots** — for hand-coded plots within LaTeX.
-- **Matplotlib** — for regenerating a plot as data changes.
+- **Matplotlib** — If you want data charts in code that reproduce exactly.
+- **PGFPlots** — If you want charts to stay inside LaTeX.
+- **Inkscape** — If you will draw the diagram yourself with full control.
 
 ## Verdict summary
-- ✅ **Use:** If you want to plan a paper’s visuals together and choose among drafts.
-- ❌ **Skip:** If you need one plot without model calls.
+- ✅ **Use:** If you want visual consistency in a nearly finished LaTeX paper and will choose among drafts yourself.
+- ❌ **Skip:** If you need only one chart, do not want model costs, or have no time to check the numbers.

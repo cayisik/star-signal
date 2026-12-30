@@ -3,37 +3,45 @@
 **Repo:** https://github.com/HyunSeob/droidpod · **Dil:** Java · **Lisans:** MIT
 
 ## Ne işe yarar?
-DroidPod, uyumlu bir ajanın telefondaki uygulamaları açmasına ve ekranı okumasına olanak verir. Eşleşmiş istemciler bildirimlere yanıt da verebilir.
+DroidPod, yedek Android telefonu yapay zekâ ajanının uzaktan kullanabileceği bir cihaza çevirir. Telefonun içinde MCP sunucusu çalışır; ajan uygulama açar, ekranı okur, bildirimlere yanıt verir ve tarayıcı kullanır. Bilgisayarın sürekli açık olması veya root gerekmez. Bağlantı Tailscale üzerinden özel ağda ya da herkese açık adreste kurulabilir.
 
 ## Kullanım alanları
-- Test cihazında uygulama ekranlarını incelemek.
-- Deneme hesabına gelen bildirimleri takip etmek.
-- Mobil tarayıcıdaki bir akışı kullanıcıya devretmek.
+- Ajanın gerçek telefonda uygulama akışını denemesi.
+- Yedek telefondaki bildirimleri özetletmek.
+- Mobil sitede oturum gereken adımı insana devretmek.
+- Yalnız Android uygulaması olan bir hizmetten bilgi almak.
+- Belirli uygulama bildirimini webhook ile sisteme aktarmak.
 
 ## Avantajlar
-- Root veya sürekli bağlı bir bilgisayar gerekmez.
-- Tailnet Only erişimi özel ağda tutar.
-- Pause yeniden başlatma sonrasında da geçerlidir.
+- **Telefon kendi başına yeter:** USB hata ayıklama ve sürekli açık PC gerekmiyor.
+- **Özel ağ seçeneği:** Tailnet Only adresi internete açmaz.
+- **Korunan uygulamalar seçilebilir** ve Pause yeniden başlatmadan sonra da sürer.
+- **İnsan devri:** giriş gereken tarayıcı adımında denetimi sen alabilirsin.
+- **MIT lisanslı,** kurulum dosyası GitHub'dan geliyor.
 
 ## Dezavantajlar
-- Android 9 veya üzeri ve Tailscale hesabı gerekir.
-- Yönetilen tarayıcı Android 10 veya üzerini gerektirir.
-- Eşleşmiş istemciler açık web oturumları dahil geniş erişim alır.
-- Uygulama koruması tarayıcı içindeki siteleri ayırt edemez.
+- **Çok geniş yetki verir:** eşleşen ajan bildirim, uygulama ve açık web oturumlarına erişebilir. Korunan uygulama listesi ilk kurulumda boş.
+- **Üretici yazılımı bozabilir:** bazı ColorOS ve OxygenOS cihazları erişilebilirlik iznini kapatıyor ([#102](https://github.com/HyunSeob/droidpod/issues/102)).
+- **Uzaktan bağlantı kararsız olabilir:** LTE ve ekran kapalıyken herkese açık bağlantının koptuğu bildirilmiş ([#133](https://github.com/HyunSeob/droidpod/issues/133)).
+- **Tarayıcı içi koruma sınırlı:** uygulama engeli tek tek siteleri ayırmıyor.
+- **Kurulum uzun:** Tailscale, HTTPS, bildirim ve erişilebilirlik izinleri gerekiyor; APK yaklaşık 200 MB.
+- **Banka veya kişisel telefon için uygun değil;** hata gerçek mesaj ya da siparişe dönüşebilir.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **1.086** · Fork: **162** · Açık issue/PR: **12** · Son commit: [2026-12-28](https://github.com/HyunSeob/droidpod/commit/d4113bc6443f7b68408a6ba77d387060a8c2a4f7) · Son sürüm: [v1.2.0](https://github.com/HyunSeob/droidpod/releases/tag/v1.2.0) (2026-12-28) · Son push: 2026-12-28 · Arşiv: hayır · [GitHub](https://github.com/HyunSeob/droidpod)
-- Değerlendirme (2026-12-28): aktif. Güncellemeden önce eski salt okunur istemcileri de gözden geçirin.
+- **Veri tarihi 2026-12-30:** Yıldız: **1.154** · Fork: **176** · Açık issue/PR: **9** · Son commit: [2026-12-30](https://github.com/HyunSeob/droidpod/commit/70ed2aa21664174946183efd518737bc092b8949) · Son sürüm: [v1.3.0](https://github.com/HyunSeob/droidpod/releases/tag/v1.3.0) (2026-12-30) · Son push: 2026-12-30 · Arşiv: hayır · [GitHub](https://github.com/HyunSeob/droidpod)
+- Değerlendirme (2026-12-30): **çok aktif** — 10 Aralık 2026'da açıldı, 1.3.0 yayımlandı. Farklı telefon markalarına ait sorunlar sürüyor. Belgeler incelendi, telefonda denenmedi.
 
 ## Best practices
-- **Senaryo:** Deneme → **Nasıl kullanılır:** Kişisel hesap bulunmayan yedek bir telefon ayırın.
-- **Senaryo:** Denetim → **Nasıl kullanılır:** Recent activity bölümünü beklenen test işlemleriyle karşılaştırın.
-- **Senaryo:** Test sonu → **Nasıl kullanılır:** Pause ile erişimi durdurun ve kullanılmayan istemcilerin yetkisini kaldırın.
+- **Senaryo:** Güvenli başlangıç → **Nasıl kullanılır:** Kişisel hesabı olmayan yedek telefon kullan, Tailnet Only seç ve bağlanmadan önce korunan uygulamaları doldur.
+- **Senaryo:** İlk test → **Nasıl kullanılır:** Yalnız hesap makinesini açtır; Recent activity kaydıyla ajan yanıtını karşılaştır.
+- **Senaryo:** Mesaj ve alışveriş → **Nasıl kullanılır:** Ajan taslakta dursun, son göndermeyi telefonda sen yap.
+- **Senaryo:** Sürekli kullanım → **Nasıl kullanılır:** Pil optimizasyonunu kapat, ekran kapalı ve mobil ağda birkaç saat dene; iş bitince Pause'a bas.
 
 ## Alternatifler
-- **scrcpy** — telefonu bilgisayardan elle yönetmek için.
-- **Appium** — tekrarlanabilir mobil arayüz testleri için.
+- **scrcpy** — Telefonu bilgisayardan kendin yönetmek istiyorsan.
+- **Appium** — Aynı sonucu veren otomatik uygulama testi gerekiyorsa.
+- **OpenUltron** — Telefonda oturan sesli bir asistan arıyorsan.
 
 ## Karar özeti
-- ✅ **Kullan:** Ayrılmış bir Android test cihazında MCP ile çalışacaksan.
-- ❌ **Kullanma:** Salt okunur erişim şartsa veya tek cihazın kişisel telefonunsa.
+- ✅ **Kullan:** Ayrı bir Android cihazın varsa ve ajanın gerçek mobil uygulamalarla gözetimli çalışmasını istiyorsan.
+- ❌ **Kullanma:** Tek telefonun kişisel cihazınsa, salt okunur erişim gerekiyorsa veya kesintisiz üretim hizmeti kuracaksan.
