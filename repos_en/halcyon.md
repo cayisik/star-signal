@@ -3,39 +3,41 @@
 **Repo:** https://github.com/M1ck0/halcyon · **Language:** JavaScript · **License:** MIT
 
 ## What does it do?
-Halcyon groups controls and sensor readings for a selected device in one panel. Its themes, cards and pop-up work independently.
+Halcyon is a card and theme pack that brings Home Assistant screens under one design. A setup wizard builds a dashboard from devices in your home. It includes 11 themes and 30 cards. You need neither card-mod nor long YAML settings.
 
 ## Use cases
-- Wall tablet heating controls
-- Open door alerts on a phone dashboard
-- Room lighting controls
-- EV charging status
+- Make a home panel for a wall tablet.
+- Gather lights, heating and energy.
+- Use a simple home screen on a phone.
+- Move mixed cards to a shared design.
 
 ## Pros
-- Adaptive puts the main control first.
-- Right now filters devices that need attention.
-- Sample phone and tablet layouts are available.
-- No card-mod or YAML edits required.
+- **Ready start:** the wizard builds a dashboard around your devices.
+- **Wide choice:** 11 themes and 30 cards share one look.
+- **Few dependencies:** card-mod and hand-written YAML are not required.
+- **MIT licensed;** you can change and use the source.
 
 ## Cons
-- Requires Home Assistant 2026.6 or newer.
-- Older tablet browsers may struggle.
-- Night has no light mode.
-- Demo dashboards use fictional devices that you must replace.
+- **A recent version is needed:** Home Assistant 2026.6 or later is required.
+- **Old tablets may struggle:** transparency and motion can slow weak devices.
+- **The Night theme is dark only;** it does not switch between light and dark.
+- **The demo is not a real home:** its devices are fictional, and your sensors may leave blanks.
+- **Updates can affect the dashboard:** changing Home Assistant and cards on the same day makes faults harder to find.
 
 ## Repo health
-- **Data as of 2026-12-28:** Stars: **184** · Forks: **10** · Open issues/PRs: **1** · Last commit: [2026-12-24](https://github.com/M1ck0/halcyon/commit/5a72ed47ab34933ad5c39c7223283b11765c8829) · Latest release: [v1.15.0](https://github.com/M1ck0/halcyon/releases/tag/v1.15.0) (2026-12-24) · Last push: 2026-12-28 · Archived: no · [GitHub](https://github.com/M1ck0/halcyon)
-- Assessment (2026-12-28): Active. Beta builds have followed the stable release.
+- **Data as of 2026-12-30:** Stars: **185** · Forks: **10** · Open issues/PRs: **3** · Last commit: [2026-12-29](https://github.com/M1ck0/halcyon/commit/961c90edac31cedf4b092dc1ff33e53cfea7b8a5) · Latest release: [v1.15.2](https://github.com/M1ck0/halcyon/releases/tag/v1.15.2) (2026-12-29) · Last push: 2026-12-30 · Archived: no · [GitHub](https://github.com/M1ck0/halcyon)
+- Assessment (2026-12-30): **active** — v1.15.2 is available. The documentation was reviewed; it was not installed in Home Assistant.
 
 ## Best practices
-- **Scenario:** Hallway → **How to use:** Open and close a door to verify its Right now alert clears.
-- **Scenario:** Thermostat → **How to use:** Compare target and measured temperatures on Adaptive.
-- **Scenario:** Rollout → **How to use:** Try one browser first and keep the old dashboard.
+- **Scenario:** First dashboard → **How to use:** Use the wizard to make a separate one without deleting your current screen.
+- **Scenario:** Wall tablet → **How to use:** Test scrolling and 24-hour use on the actual device.
+- **Scenario:** Update → **How to use:** Back up, update Home Assistant first, then Halcyon if all is well.
 
 ## Alternatives
-- **Mushroom** — for picking individual cards.
-- **Home Assistant Sections** — for layout changes alone.
+- **Mushroom** — If you want to arrange small, common and simple cards yourself.
+- **Bubble Card** — If you want pop-up navigation on a phone.
+- **Built-in Home Assistant cards** — If you want a lasting dashboard with few additions.
 
 ## Verdict summary
-- ✅ **Use:** If you want consistent device panels on phones and tablets.
-- ❌ **Skip:** If you must stay on an older Home Assistant version.
+- ✅ **Use:** If Home Assistant is current and you want a unified panel without YAML.
+- ❌ **Skip:** If you remain before 2026.6 or an old tablet cannot handle animations.

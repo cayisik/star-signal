@@ -3,37 +3,41 @@
 **Repo:** https://github.com/aidenybai/fast-justify · **Dil:** TypeScript · **Lisans:** MIT
 
 ## Ne işe yarar?
-fast-justify, Knuth–Plass algoritmasıyla bir paragrafın satır sonlarını birlikte seçer. Uygulamanız sözcükleri ölçer ve dönen harf ve sözcük aralıklarıyla satırları çizer.
+fast-justify, metnin satırlarını gazete veya kitap gibi iki yana yaslarken satır sonlarını hesaplayan TypeScript kitaplığıdır. Her satırı ayrı doldurmak yerine bütün paragrafa bakar. Metni ekrana çizmez; harf genişliklerini sen verirsin, kitaplık nereden bölüneceğini söyler.
 
 ## Kullanım alanları
-- Dar haber sütunlarında aşırı boşlukları azaltmak.
-- Büyük baş harfin çevresine metin yerleştirmek.
-- E-kitap okuyucusunda sütun genişliğini değiştirmek.
+- Canvas üzerinde düzgün paragraf çizmek.
+- PDF veya dergi aracı yapmak.
+- Uzun metindeki büyük boşlukları azaltmak.
+- Satır bölme yöntemlerini karşılaştırmak.
 
 ## Avantajlar
-- Genişlik değişince hazırlanmış ölçümler yeniden kullanılabilir.
-- Her satır farklı genişlik alabilir.
-- İsteğe bağlı heceleme ve optik kenar hizalama sunar.
+- **Paragrafın tamamına bakar:** Knuth–Plass yöntemi satır aralarını daha dengeli dağıtmayı amaçlar.
+- **Çizim aracından bağımsız:** Canvas, SVG veya başka sistemle kullanılabilir.
+- **Heceleme eklenebilir:** İngilizce için hazır modül var.
+- **MIT lisanslı** ve küçük bir işi hedefliyor.
 
 ## Dezavantajlar
-- Ölçüm ve çizim kodunu uygulama sağlar.
-- Yazı tipi değişince ölçümleri yenilemek gerekir.
-- Satırları ayrı bloklara bölmek metin seçimini zorlaştırabilir.
+- **Türkçe heceleme hazır değil:** kendi heceleme işlevini vermezsen satırlar kaba bölünebilir.
+- **Ölçme ve çizme senin işin:** tek satırlık CSS çözümü değildir.
+- **Yazı yönü sınırlı:** yalnız soldan sağa metin var; Arapça, İbranice ve CJK için uygun değil.
+- **Bitişik harfler kapatılmalı:** `fi` gibi ligatürler ölçü ile çizimi uyuşmaz yapabilir.
+- **Çok erken sürüm:** 0.0.7'de arayüz değişebilir; 11 Aralık'tan beri güncelleme yok.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **170** · Fork: **1** · Açık issue/PR: **0** · Son commit: [2026-12-11](https://github.com/aidenybai/fast-justify/commit/ef16eda0ed3bd560efb8972b6b5d351a301267a9) · Son sürüm: [fast-justify@0.0.7](https://github.com/aidenybai/fast-justify/releases/tag/fast-justify%400.0.7) (2026-12-11) · Son push: 2026-12-11 · Arşiv: hayır · [GitHub](https://github.com/aidenybai/fast-justify)
-- Değerlendirme (2026-12-28): Aktif, erken 0.0.x sürümlerinde.
+- **Veri tarihi 2026-12-30:** Yıldız: **170** · Fork: **1** · Açık issue/PR: **0** · Son commit: [2026-12-11](https://github.com/aidenybai/fast-justify/commit/ef16eda0ed3bd560efb8972b6b5d351a301267a9) · Son sürüm: [fast-justify@0.0.7](https://github.com/aidenybai/fast-justify/releases/tag/fast-justify%400.0.7) (2026-12-11) · Son push: 2026-12-11 · Arşiv: hayır · [GitHub](https://github.com/aidenybai/fast-justify)
+- Değerlendirme (2026-12-30): **durgun** — son değişiklik 11 Aralık 2026'da. Belgeler incelendi, paragraf veya hız testi yapılmadı.
 
 ## Best practices
-- **Senaryo:** Web fontu → **Nasıl kullanılır:** `prepare` çağrısından önce fontun yüklenmesini bekleyin.
-- **Senaryo:** Boyut değişimi → **Nasıl kullanılır:** Yeni genişlikle `breakLines` çağrısını yineleyin.
-- **Senaryo:** Heceleme → **Nasıl kullanılır:** `getLineText` çıktısına ikinci bir tire eklemeyin.
+- **Senaryo:** İlk test → **Nasıl kullanılır:** Aynı yazı tipi ve genişlikte CSS `justify` ile kitaplığın sonucunu yan yana koy.
+- **Senaryo:** Türkçe → **Nasıl kullanılır:** Kendi heceleme işlevini ekleyip uzun ve bileşik sözcükleri dene.
+- **Senaryo:** Canvas → **Nasıl kullanılır:** Ölçerken ve çizerken aynı yazı tipi, ağırlık ve ligatür ayarını kullan.
 
 ## Alternatifler
-- **CSS text-align** — basit paragraflar için.
-- **CSS text-wrap: balance** — kısa başlıkları dengelemek için.
-- **Typst** — baskıya yönelik sayfa düzeni için.
+- **CSS `text-wrap: pretty`** — Normal web sayfasında daha iyi satır sonu yeterliyse.
+- **Pretext** — Metin ölçme ve satır düzeni için daha geniş bir yol istiyorsan.
+- **Typst** — Amacın doğrudan düzgün PDF belgesi hazırlamaksa.
 
 ## Karar özeti
-- ✅ **Kullan:** Web yayınında sözcük aralıklarını ve kırılma noktalarını kendin yönetmek istiyorsan.
-- ❌ **Kullanma:** JavaScript olmadan tarayıcının doğal metin akışı gerekiyorsa.
+- ✅ **Kullan:** Kendi metin çizim sistemini yazıyor ve soldan sağa paragrafı dengeli yaslamak istiyorsan.
+- ❌ **Kullanma:** Hazır web sayfası stili, sağdan sola yazı veya kutudan Türkçe heceleme bekliyorsan.

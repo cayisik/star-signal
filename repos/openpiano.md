@@ -3,39 +3,41 @@
 **Repo:** https://github.com/qiao/openpiano · **Dil:** TypeScript · **Lisans:** MIT
 
 ## Ne işe yarar?
-MIDI notalarından parmak hareketlerini hesaplar ve tuşlarla çekiçleri sesle eşzamanlı gösterir. Performansı tarayıcı içinde videoya dönüştürebilirsiniz.
+OpenPiano, MIDI dosyasındaki notaları 3B piyanoda çalan ellerle gösterir. Tarayıcıda açılır ve içinde 332 eser vardır. Kendi MIDI dosyanı yükleyebilir, sonucu bilgisayarında 4K videoya çevirebilirsin.
 
 ## Kullanım alanları
-- Akor gösterimi
-- Piyano mekaniği dersi
-- Beste önizlemesi
-- Ders videosu üretimi
+- Parçadaki tuş sırasını izlemek.
+- Müzik kanalı için piyano videosu üretmek.
+- Kendi bestesini görsel olarak dinletmek.
+- MIDI ve 3B el hareketi üzerinde çalışmak.
 
 ## Avantajlar
-- Dosya yerel işlenir.
-- 332 hazır eser içerir.
-- Altı kamera açısı sunar.
-- MP4 ve WebM çıktısı destekler.
+- **Hazır arşiv:** 332 eserle dosya aramadan başlanıyor.
+- **Video yerelde hazırlanıyor:** 4K çıktı WebCodecs ile tarayıcıda işleniyor.
+- **Ajan bağlantısı:** sekiz MCP aracı parça ve sahneyi yönetebiliyor.
+- **Açık kod:** MIT lisansıyla değiştirilebilir.
 
 ## Dezavantajlar
-- WebGL 2 gerekir.
-- Video için WebCodecs desteği gerekir.
-- 4K işlem yükü yerel cihaza düşer.
-- Hesaplanan parmaklar gerçek icracının tercihlerinden farklı olabilir.
+- **Parmak numarası öğretmen önerisi değil:** hareketler hesaplanıyor; yanlış veya rahatsız parmak seçebilir (#7).
+- **Bazı el pozları bozuk olabilir:** parmak ucunun geriye gitmesini düzelten istek henüz birleşmemiş ([PR #9](https://github.com/qiao/openpiano/pull/9)).
+- **Canlı piyano desteği eksik:** tuşları anlık gösterme bekliyor (PR #2), MIDI çıkışı da yok (#6).
+- **Güncel tarayıcı ve ekran kartı gerekir;** WebGL 2 ile 4K kayıt eski bilgisayarı zorlar.
+- **Sürüm yayımlanmamış:** geliştirme için Node 22.12+ ve pnpm 10 gerekiyor.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **181** · Fork: **27** · Açık issue/PR: **5** · Son commit: [2026-12-18](https://github.com/qiao/openpiano/commit/e868211014a4e4963b6491fc2f164488f46d2d39) · Son sürüm: yok · Son push: 2026-12-18 · Arşiv: hayır · [GitHub](https://github.com/qiao/openpiano)
-- Değerlendirme (2026-12-28): Aktif, GitHub sürümü yayımlanmamış.
+- **Veri tarihi 2026-12-30:** Yıldız: **184** · Fork: **28** · Açık issue/PR: **5** · Son commit: [2026-12-18](https://github.com/qiao/openpiano/commit/e868211014a4e4963b6491fc2f164488f46d2d39) · Son sürüm: yok · Son push: 2026-12-18 · Arşiv: hayır · [GitHub](https://github.com/qiao/openpiano)
+- Değerlendirme (2026-12-30): **etkin** — son değişiklik 18 Aralık 2026'da, resmî sürüm yok. Belgeler ve kayıtlar incelendi, video dışa aktarılmadı.
 
 ## Best practices
-- **Senaryo:** Ders → **Nasıl kullanılır:** Zor bir ölçüyü üstten inceleyin.
-- **Senaryo:** Video → **Nasıl kullanılır:** Uzun bir 4K kayıttan önce kısa bir 720p örneği alın.
-- **Senaryo:** Mekanik → **Nasıl kullanılır:** Tek notanın çekici nasıl hareket ettirdiğini yakın açıdan gösterin.
+- **Senaryo:** Öğrenme → **Nasıl kullanılır:** Önce yavaş hızda tuşları izle, parmak numarasını nota veya öğretmenle doğrula.
+- **Senaryo:** Video → **Nasıl kullanılır:** Uzun 4K çıktıdan önce 10 saniyelik 1080p örnekte ses ve görüntüyü kontrol et.
+- **Senaryo:** Yayın → **Nasıl kullanılır:** Beste ve MIDI düzenlemesinin kullanım hakkını ayrı ayrı araştır.
 
 ## Alternatifler
-- **MuseScore Studio** — nota düzenlemek için.
-- **Pianoteq** — ayrıntılı piyano ses tasarımı için.
+- **Synthesia** — Bağlı piyanoyla etkileşimli ders istiyorsan.
+- **MuseScore** — Asıl ihtiyacın nota yazmak ve düzenlemekse.
+- **MIDIVisualizer** — Eller yerine düşen notalarla hızlı video yeterliyse.
 
 ## Karar özeti
-- ✅ **Kullan:** MIDI bestenizi görsel bir derse dönüştürmek istiyorsanız.
-- ❌ **Kullanma:** Ses kaydından gerçek parmak hareketlerini çıkarmanız gerekiyorsa.
+- ✅ **Kullan:** MIDI parçasını gerçeğe yakın el görüntüsüyle izlemek veya videoya çevirmek istiyorsan.
+- ❌ **Kullanma:** Doğru parmak eğitimi, canlı piyano veya MIDI çıkışı temel ihtiyacınsa.

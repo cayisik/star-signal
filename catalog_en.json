@@ -1781,8 +1781,8 @@
   },
   "fibmalloc": {
     "subtitle": "C++23 allocator with per-worker memory budgets",
-    "verdict_use": "When you can estimate demand per worker.",
-    "verdict_skip": "If you need an older compiler or primarily target Windows."
+    "verdict_use": "If you use C++23 on Linux or BSD and can compare it with your own workload.",
+    "verdict_skip": "If you need Windows or would put a young allocator into a live system without measuring."
   },
   "visi": {
     "subtitle": "React avatar that shows agent state through facial expressions",
@@ -1796,13 +1796,13 @@
   },
   "openpiano": {
     "subtitle": "Browser player that performs MIDI files on a 3D piano",
-    "verdict_use": "When turning a MIDI composition into a visual lesson.",
-    "verdict_skip": "If you need to recover actual finger movements from audio."
+    "verdict_use": "If you want to watch a MIDI piece with near-real hands or turn it into video.",
+    "verdict_skip": "If correct fingering lessons, a live piano or MIDI output are essential."
   },
   "warehouse-twin": {
     "subtitle": "Simulation framework for 3D replay of warehouse records",
-    "verdict_use": "When visualizing shifts and testing layout assumptions.",
-    "verdict_skip": "If you expect precise location tracking from pick logs alone."
+    "verdict_use": "If you have movement records and want to explain past flow on a 3D plan.",
+    "verdict_skip": "If you need ready live tracking, proven efficiency gains or critical warehouse control."
   },
   "InSpatio-R2S2R": {
     "subtitle": "Testing simulation transfer on a dual-arm robot",
@@ -1911,8 +1911,8 @@
   },
   "freemux": {
     "subtitle": "A Rust terminal interface for coordinating coding agents",
-    "verdict_use": "If you hand work between coding tools.",
-    "verdict_skip": "If one provider’s chat already meets your needs."
+    "verdict_use": "If you have several coding agents installed and want to pass small, supervised tasks between them.",
+    "verdict_skip": "If one agent is enough or code must not go to a second provider."
   },
   "proof-of-humanity": {
     "subtitle": "An experimental Web4 platform for exploring archives and writing activity",
@@ -1921,8 +1921,8 @@
   },
   "fast-justify": {
     "subtitle": "A TypeScript library for paragraph-wide justification on the web",
-    "verdict_use": "If you want to control spacing and line breaks in web publishing.",
-    "verdict_skip": "If you need native browser text flow without JavaScript."
+    "verdict_use": "If you write your own text renderer and want balanced left-to-right paragraphs.",
+    "verdict_skip": "If you expect a ready web style, right-to-left text or hyphenation beyond English."
   },
   "plinth": {
     "subtitle": "estimates whether a local language model fits your PC before download",
@@ -1931,13 +1931,13 @@
   },
   "Tsuki": {
     "subtitle": "trains overnight model updates from SmallTide conversations",
-    "verdict_use": "You want to test continual learning with SmallTide and CUDA.",
-    "verdict_skip": "You need uninterrupted serving on a single GPU."
+    "verdict_use": "If you have a suitable NVIDIA machine and will study continual learning as a backed-up experiment.",
+    "verdict_skip": "If you would risk your only daily model, private chats or an uninterrupted server."
   },
   "git-mq": {
     "subtitle": "tests and merges parallel Git work through a shared queue",
-    "verdict_use": "You want one local test queue across parallel worktrees.",
-    "verdict_skip": "You want your hosting provider to operate the entire queue."
+    "verdict_use": "If you test and merge changes from several trusted agents on your own machine.",
+    "verdict_skip": "If you would run outside code without isolation or need a ready GitHub team queue."
   },
   "watershed": {
     "subtitle": "a 40-second landscape film built with Python and GLSL",
@@ -1971,8 +1971,8 @@
   },
   "sagrada-familia": {
     "subtitle": "a two-minute Blender film about the construction of Sagrada Família",
-    "verdict_use": "You want to compare architectural scenes with finished shots.",
-    "verdict_skip": "You need to recreate the entire film from the repository alone."
+    "verdict_use": "If you want to learn how a large Blender film can be divided in code.",
+    "verdict_skip": "If you want clearly licensed models, a one-click full film or a definitive historical reconstruction."
   },
   "problems-of-life": {
     "subtitle": "A research assistant that separates checked calculations from sourced claims",
@@ -2101,8 +2101,8 @@
   },
   "holodisc": {
     "subtitle": "Burn iridescent artwork onto optical discs",
-    "verdict_use": "If you have a compatible writer and want physical art that changes with light.",
-    "verdict_skip": "If printed colors must look the same from every angle."
+    "verdict_use": "If you have a compatible burner and accept spending several discs on trials.",
+    "verdict_skip": "If you expect a certain result on the first disc, a true 3D hologram or data storage."
   },
   "ontology-anything": {
     "subtitle": "Build traceable knowledge graphs from documents",
@@ -2116,8 +2116,8 @@
   },
   "true-story-video": {
     "subtitle": "An agent skill for editing short documentaries from primary sources",
-    "verdict_use": "If you want editable shorts that keep documentary evidence visible.",
-    "verdict_skip": "If you want a standalone video editor."
+    "verdict_use": "If you want editable short documentaries about real events and will check research and licenses.",
+    "verdict_skip": "If you lack time to check sources or expect every image to arrive licensed."
   },
   "motionscript": {
     "subtitle": "A command-line renderer for JavaScript and TypeScript video scenes",
@@ -2171,8 +2171,8 @@
   },
   "aperture": {
     "subtitle": "Security monitoring for AI agent activity across endpoints",
-    "verdict_use": "If you audit agent activity across devices.",
-    "verdict_skip": "If you cannot operate centralized logging."
+    "verdict_use": "If you will monitor agent use by several developers on your server with gradual rules.",
+    "verdict_skip": "If no team can maintain it or permission to collect device records is missing."
   },
   "NeDO-Web-Sim": {
     "subtitle": "Cloth and soft body simulation with WebGPU",
@@ -2191,8 +2191,8 @@
   },
   "underlay": {
     "subtitle": "Full-screen Linux virtual machines on Apple silicon Macs",
-    "verdict_use": "You want a Linux desktop with quick access to Mac apps.",
-    "verdict_skip": "Linux must boot directly on the hardware."
+    "verdict_use": "If you use macOS 26 on Apple silicon and want quick access to a Linux desktop.",
+    "verdict_skip": "If you need an Intel Mac, hardware video decoding, full USB support or several machines at once."
   },
   "Clan-Radar": {
     "subtitle": "Family location sharing through Home Assistant",
@@ -2311,18 +2311,18 @@
   },
   "nightglass-afterstrike": {
     "subtitle": "11 timed attack effects for Three.js",
-    "verdict_use": "If you want to synchronize effects with gameplay in Three.js.",
-    "verdict_skip": "If you need animated characters."
+    "verdict_use": "If you know Three.js and want to adapt attack timing from real code.",
+    "verdict_skip": "If you want a game pack with sound, characters and lasting maintenance."
   },
   "poseidons-kiss": {
     "subtitle": "A two-dimensional study of toilet splashback",
-    "verdict_use": "If you want to examine how assumptions shape results.",
-    "verdict_skip": "If you need validated real-world product performance."
+    "verdict_use": "If you want to learn design search with a simple simulation and the limits of its result.",
+    "verdict_skip": "If you need proven evidence about health, a product or physical splash."
   },
   "halcyon": {
     "subtitle": "Home Assistant themes and cards that adapt to each device",
-    "verdict_use": "If you want consistent device panels on phones and tablets.",
-    "verdict_skip": "If you must stay on an older Home Assistant version."
+    "verdict_use": "If Home Assistant is current and you want a unified panel without YAML.",
+    "verdict_skip": "If you remain before 2026.6 or an old tablet cannot handle animations."
   },
   "kimodo-qwen-adapter": {
     "subtitle": "a smaller text encoder for generating motion with Kimodo",
@@ -2361,8 +2361,8 @@
   },
   "opendive": {
     "subtitle": "A desktop agent that works across apps by voice or text",
-    "verdict_use": "If you want to guide visual tasks across apps by voice or text.",
-    "verdict_skip": "If you require deterministic unattended runs."
+    "verdict_use": "If you want to try a voice computer assistant, starting with Dry run and low-risk tasks.",
+    "verdict_skip": "If you cannot send your screen to the cloud or watch each click."
   },
   "project-blueprint": {
     "subtitle": "An agent skill for documenting scope and delivery before coding",

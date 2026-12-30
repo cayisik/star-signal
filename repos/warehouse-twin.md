@@ -3,39 +3,41 @@
 **Repo:** https://github.com/crateosai/warehouse-twin · **Dil:** Python · **Lisans:** Apache-2.0
 
 ## Ne işe yarar?
-Zaman damgalı toplama kayıtlarını depo planına yerleştirir. Raflar arasında tahmin edilen rotaları işaretler ve değişiklikleri simülasyonda karşılaştırmanızı sağlar.
+warehouse-twin, depodaki ürün ve araç hareketlerini 3B planda yeniden oynatan web uygulamasıdır. CSV, XLSX veya EPCIS kayıtlarını okur. Geçmişte ne olduğunu göstermeye yarar; canlı takip için ayrıca sürekli veri bağlantısı kurman gerekir.
 
 ## Kullanım alanları
-- Vardiya incelemesi
-- Robot akışı denemesi
-- Raf yerleşimi karşılaştırması
-- Stok hareketi kontrolü
+- Depodaki yoğun geçişleri görmek.
+- Ürünün hangi noktalardan geçtiğini incelemek.
+- Raf düzeni değişikliğini tartışmak.
+- Örnek veriyle dijital ikiz sunumu yapmak.
 
 ## Avantajlar
-- Tahminleri gözlemlerden ayırır.
-- CSV, XLSX ve EPCIS JSON kabul eder.
-- Sentetik örneklerle denenebilir.
-- Tekrarlar ZIP olarak aktarılabilir.
+- **Tanıdık dosyalar:** CSV ve Excel ile başlanabiliyor.
+- **Tahmin gizlenmiyor:** kaydı olmayan güzergâh ayrı etiketleniyor.
+- **EPCIS desteği:** tedarik zincirinde kullanılan olay kayıtları okunuyor.
+- **Açık lisans:** Apache-2.0 ticari uyarlamaya da izin veriyor.
 
 ## Dezavantajlar
-- Geliştirici önizlemesi aşamasında.
-- Toplama kayıtları gerçek yürüyüş yolunu kanıtlamaz.
-- Canlı izleme için veri bağlantısı gerekir.
-- Tarayıcıda saklanan çalışmaların paylaşımı ayrıca yapılır.
+- **Geliştirici ön izlemesi:** canlı depo operasyonuna hazır ürün gibi sunulmuyor.
+- **Bütün demo verisi yapay:** gerçek depoda kazanç gösteren bir örnek yok.
+- **Tahmini yol kanıt değildir:** çalışanın veya aracın gerçekten nereden geçtiğini kanıtlamaz.
+- **Canlı takip bağlantısı hazır değil:** okuyucu, araç veya depo sisteminden akışı sen sağlarsın.
+- **Ekran kartı gerekir:** WebGL 2 bulunmayan eski cihazda çalışmaz.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **159** · Fork: **37** · Açık issue/PR: **1** · Son commit: [2026-12-18](https://github.com/crateosai/warehouse-twin/commit/a1ead1f3d9bf1d86a2775005a76aabee40bd2d85) · Son sürüm: [v0.1.3](https://github.com/crateosai/warehouse-twin/releases/tag/v0.1.3) (2026-12-16) · Son push: 2026-12-18 · Arşiv: hayır · [GitHub](https://github.com/crateosai/warehouse-twin)
-- Değerlendirme (2026-12-28): Aktif, saha doğrulaması kullanıcıya ait.
+- **Veri tarihi 2026-12-30:** Yıldız: **161** · Fork: **37** · Açık issue/PR: **1** · Son commit: [2026-12-18](https://github.com/crateosai/warehouse-twin/commit/a1ead1f3d9bf1d86a2775005a76aabee40bd2d85) · Son sürüm: [v0.1.3](https://github.com/crateosai/warehouse-twin/releases/tag/v0.1.3) (2026-12-16) · Son push: 2026-12-18 · Arşiv: hayır · [GitHub](https://github.com/crateosai/warehouse-twin)
+- Değerlendirme (2026-12-30): **etkin** — v0.1.3 yayımlanmış, son değişiklik 18 Aralık 2026'da. Belgeler incelendi, gerçek veriyle çalıştırılmadı.
 
 ## Best practices
-- **Senaryo:** Pilot → **Nasıl kullanılır:** Bir vardiyanın raf kodlarını planla eşleştirin.
-- **Senaryo:** Stok → **Nasıl kullanılır:** Açılış bakiyelerini yükleyip kapanış sayımıyla karşılaştırın.
-- **Senaryo:** Yerleşim → **Nasıl kullanılır:** Aynı siparişlerle iki raf düzenini sınayın.
+- **Senaryo:** Veri denemesi → **Nasıl kullanılır:** Bir günlük, kişisel bilgisi silinmiş CSV ile saat ve konumları karşılaştır.
+- **Senaryo:** Yoğunluk → **Nasıl kullanılır:** Yalnız kayıtlı geçişleri say; tahmini yolları ayrı tut.
+- **Senaryo:** Düzen kararı → **Nasıl kullanılır:** 3B görüntüyü sahadaki ölçüm ve çalışan görüşüyle doğrula.
 
 ## Alternatifler
-- **SimPy** — Python ile özel olay modelleri için.
-- **AnyLogic** — birden çok simülasyon yöntemini birleştirmek için.
+- **FlexSim** — Gelecekteki yerleşim ve iş yükünü simüle edeceksen.
+- **Grafana** — 3B plan olmadan canlı ölçü ve uyarı yeterliyse.
+- **Excel ısı haritası** — Küçük depoda tek seferlik yoğunluk analizi yapacaksan.
 
 ## Karar özeti
-- ✅ **Kullan:** Vardiya kayıtlarını görselleştirip yerleşim varsayımlarını sınayacaksanız.
-- ❌ **Kullanma:** Yalnızca toplama kayıtlarıyla kesin konum takibi bekliyorsanız.
+- ✅ **Kullan:** Hareket kayıtların var ve geçmiş akışı 3B plan üzerinde açıklamak istiyorsan.
+- ❌ **Kullanma:** Hazır canlı takip, kanıtlanmış verim artışı veya kritik depo kontrolü gerekiyorsa.

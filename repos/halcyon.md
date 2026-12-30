@@ -3,39 +3,41 @@
 **Repo:** https://github.com/M1ck0/halcyon · **Dil:** JavaScript · **Lisans:** MIT
 
 ## Ne işe yarar?
-Halcyon, seçtiğiniz cihazın kontrollerini ve sensörlerini tek panelde toplar. Temaları, kartları ve açılır pencereyi ayrı ayrı kullanabilirsiniz.
+Halcyon, Home Assistant ekranlarını tek tasarım altında toplayan kart ve tema paketidir. Kurulum sihirbazı evdeki aygıtlardan pano hazırlar. 11 tema ve 30 kart içerir. card-mod kurman veya uzun YAML ayarları yazman gerekmez.
 
 ## Kullanım alanları
-- Duvar tabletinde ısıtma kontrolü
-- Telefonda açık kapı takibi
-- Oda bazında aydınlatma
-- Araç şarj durumunu izleme
+- Duvardaki tablet için ev paneli hazırlamak.
+- Işık, ısı ve enerji bilgilerini toplamak.
+- Telefonda sade bir ana ekran kullanmak.
+- Dağınık kartları ortak tasarıma geçirmek.
 
 ## Avantajlar
-- Adaptive kartı ana kontrolü öne çıkarır.
-- Right now kartı o an dikkat isteyen cihazları süzer.
-- Örnek telefon ve tablet düzenleri var.
-- card-mod veya YAML düzenlemesi gerekmez.
+- **Hazır başlangıç:** sihirbaz aygıtlara göre pano kuruyor.
+- **Geniş seçim:** 11 tema ve 30 kart aynı görünümü paylaşıyor.
+- **Az bağımlılık:** card-mod veya elle YAML şart değil.
+- **MIT lisanslı;** kaynak değiştirilip kullanılabilir.
 
 ## Dezavantajlar
-- Home Assistant 2026.6 veya üstü gerekir.
-- Eski tablet tarayıcıları sorun çıkarabilir.
-- Night temasının açık modu yok.
-- Örnek panolardaki cihazlar kurgusal, kendi cihazlarınızı eşleştirmelisiniz.
+- **Yeni sürüm gerekiyor:** Home Assistant 2026.6 veya üstü şart.
+- **Eski tablet zorlanabilir:** saydamlık ve hareket efektleri zayıf cihazı yavaşlatır.
+- **Night teması yalnız koyu;** açık ve koyu arasında otomatik değişmez.
+- **Demo gerçek evi göstermez:** aygıtlar hayali, kendi sensörlerinde boş alan çıkabilir.
+- **Güncelleme panoyu etkileyebilir:** Home Assistant ile kart paketini aynı gün yükseltmek hatayı bulmayı zorlaştırır.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **184** · Fork: **10** · Açık issue/PR: **1** · Son commit: [2026-12-24](https://github.com/M1ck0/halcyon/commit/5a72ed47ab34933ad5c39c7223283b11765c8829) · Son sürüm: [v1.15.0](https://github.com/M1ck0/halcyon/releases/tag/v1.15.0) (2026-12-24) · Son push: 2026-12-28 · Arşiv: hayır · [GitHub](https://github.com/M1ck0/halcyon)
-- Değerlendirme (2026-12-28): Aktif. Kararlı sürümden sonra beta paketleri de yayımlanmış.
+- **Veri tarihi 2026-12-30:** Yıldız: **185** · Fork: **10** · Açık issue/PR: **3** · Son commit: [2026-12-29](https://github.com/M1ck0/halcyon/commit/961c90edac31cedf4b092dc1ff33e53cfea7b8a5) · Son sürüm: [v1.15.2](https://github.com/M1ck0/halcyon/releases/tag/v1.15.2) (2026-12-29) · Son push: 2026-12-30 · Arşiv: hayır · [GitHub](https://github.com/M1ck0/halcyon)
+- Değerlendirme (2026-12-30): **etkin** — v1.15.2 yayımlanmış. Belgeler incelendi, Home Assistant'a kurulmadı.
 
 ## Best practices
-- **Senaryo:** Koridor → **Nasıl kullanılır:** Right now kartında kapıyı açıp kapatarak uyarının kaybolduğunu doğrulayın.
-- **Senaryo:** Termostat → **Nasıl kullanılır:** Adaptive kartında hedef sıcaklık ile ölçümü karşılaştırın.
-- **Senaryo:** Geçiş → **Nasıl kullanılır:** Önce tek tarayıcıda deneyin ve eski panoyu saklayın.
+- **Senaryo:** İlk pano → **Nasıl kullanılır:** Var olan ekranı silmeden sihirbazla ayrı bir pano oluştur.
+- **Senaryo:** Duvar tableti → **Nasıl kullanılır:** Asıl cihazda kaydırma ve 24 saat açık kalma testini yap.
+- **Senaryo:** Güncelleme → **Nasıl kullanılır:** Yedek al, önce Home Assistant'ı, sorun yoksa sonra Halcyon'u yükselt.
 
 ## Alternatifler
-- **Mushroom** — kartları tek tek seçmek için.
-- **Home Assistant Sections** — yalnızca yerleşimi değiştirmek için.
+- **Mushroom** — Küçük, yaygın ve sade kartları kendin dizeceksen.
+- **Bubble Card** — Telefonda açılır pencereli gezinme istiyorsan.
+- **Yerleşik Home Assistant kartları** — En az ek parçayla uzun ömürlü pano gerekiyorsa.
 
 ## Karar özeti
-- ✅ **Kullan:** Telefon ve tablette ortak bir cihaz paneli istiyorsanız.
-- ❌ **Kullanma:** Eski bir Home Assistant sürümünde kalmanız gerekiyorsa.
+- ✅ **Kullan:** Home Assistant'ın güncel ve YAML yazmadan bütünlüklü bir panel istiyorsan.
+- ❌ **Kullanma:** 2026.6 öncesinde kalıyorsan veya eski tabletin animasyonları kaldıramıyorsa.

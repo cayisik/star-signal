@@ -3,39 +3,41 @@
 **Repo:** https://github.com/qiao/openpiano · **Language:** TypeScript · **License:** MIT
 
 ## What does it do?
-The player calculates fingering from MIDI notes and synchronizes keys and hammers with audio. You can render the performance to video in the browser.
+OpenPiano shows hands playing notes from a MIDI file on a 3D piano. It runs in the browser and includes 332 works. You can load your own MIDI file and export the result as 4K video on your computer.
 
 ## Use cases
-- Chord demonstrations
-- Teaching piano mechanics
-- Previewing compositions
-- Producing lesson videos
+- Follow the order of keys in a piece.
+- Make piano videos for a music channel.
+- Present your own composition visually.
+- Study MIDI and 3D hand motion.
 
 ## Pros
-- Files are processed locally.
-- Includes 332 works.
-- Six camera angles are available.
-- Supports MP4 and WebM export.
+- **Ready library:** 332 works let you start without finding files.
+- **Video stays local:** 4K export runs in the browser through WebCodecs.
+- **Agent connection:** eight MCP tools can manage pieces and scenes.
+- **Open code:** the MIT license lets you change it.
 
 ## Cons
-- Requires WebGL 2.
-- Video export depends on WebCodecs.
-- The local device handles 4K rendering.
-- Computed fingering may differ from the pianist’s choices.
+- **Fingering is not teacher advice:** movement is computed and may choose wrong or uncomfortable fingers (#7).
+- **Some hand poses may look wrong:** a fix for fingertips moving backward has not been merged ([PR #9](https://github.com/qiao/openpiano/pull/9)).
+- **Live piano support is incomplete:** showing keys as played is pending (PR #2), and there is no MIDI output (#6).
+- **A recent browser and graphics card are needed;** WebGL 2 and 4K recording strain old computers.
+- **There is no release:** development needs Node 22.12+ and pnpm 10.
 
 ## Repo health
-- **Data as of 2026-12-28:** Stars: **181** · Forks: **27** · Open issues/PRs: **5** · Last commit: [2026-12-18](https://github.com/qiao/openpiano/commit/e868211014a4e4963b6491fc2f164488f46d2d39) · Latest release: none · Last push: 2026-12-18 · Archived: no · [GitHub](https://github.com/qiao/openpiano)
-- Assessment (2026-12-28): Active with no published GitHub release.
+- **Data as of 2026-12-30:** Stars: **184** · Forks: **28** · Open issues/PRs: **5** · Last commit: [2026-12-18](https://github.com/qiao/openpiano/commit/e868211014a4e4963b6491fc2f164488f46d2d39) · Latest release: none · Last push: 2026-12-18 · Archived: no · [GitHub](https://github.com/qiao/openpiano)
+- Assessment (2026-12-30): **active** — last changed on December 18, 2026, with no formal release. The documentation and items were reviewed; no video was exported.
 
 ## Best practices
-- **Scenario:** Lesson → **How to use:** Inspect a difficult bar from above.
-- **Scenario:** Video → **How to use:** Try a short 720p clip before a long 4K export.
-- **Scenario:** Mechanics → **How to use:** Use a close view to show how one note moves a hammer.
+- **Scenario:** Learning → **How to use:** Watch slowly and confirm fingering with sheet music or a teacher.
+- **Scenario:** Video → **How to use:** Check sound and image in a 10-second 1080p sample before long 4K export.
+- **Scenario:** Publishing → **How to use:** Research rights to the composition and MIDI arrangement separately.
 
 ## Alternatives
-- **MuseScore Studio** — for notation editing.
-- **Pianoteq** — for detailed piano sound design.
+- **Synthesia** — If you want interactive lessons with a connected piano.
+- **MuseScore** — If you mainly write and edit sheet music.
+- **MIDIVisualizer** — If quick falling-note video is enough without hands.
 
 ## Verdict summary
-- ✅ **Use:** When turning a MIDI composition into a visual lesson.
-- ❌ **Skip:** If you need to recover actual finger movements from audio.
+- ✅ **Use:** If you want to watch a MIDI piece with near-real hands or turn it into video.
+- ❌ **Skip:** If correct fingering lessons, a live piano or MIDI output are essential.

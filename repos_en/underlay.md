@@ -3,32 +3,41 @@
 **Repo:** https://github.com/seg6/underlay · **Language:** Swift · **License:** GPL-3.0
 
 ## What does it do?
-Run Arch, Fedora, Ubuntu or Debian in a VM. A shortcut switches desktops while macOS keeps running.
+Underlay runs Linux as a virtual machine on an Apple silicon Mac and switches between both desktops with a shortcut. You can try Arch, Fedora, Ubuntu or Debian without removing macOS or repartitioning the disk. The switch key is ⌃⌥⌘H.
 
 ## Use cases
-- Test a high-resolution Wayland desktop.
-- Keep Linux development separate from the Mac environment.
+- Try a Linux desktop on a Mac.
+- Use a Linux-only development tool.
+- Test an app on two operating systems.
+- See how distributions differ.
 
 ## Pros
-- A live Linux console shows installation progress.
-- Camera sharing is opt-in per machine.
+- **Your Mac setup stays in place:** Linux runs on a virtual disk.
+- **Fast switching:** full-screen desktops change with one shortcut.
+- **Four distributions are ready:** choose Arch, Fedora, Ubuntu or Debian.
+- **The code is open:** GPL-3.0 lets you inspect and change it.
 
 ## Cons
-- Requires Apple silicon and macOS 26 or newer.
-- Initial downloads range from 1 to 3 GB depending on desktop.
+- **Newer Macs only:** it needs Apple silicon and macOS 26 or later.
+- **First launch may be blocked:** macOS can require manual approval in security settings.
+- **Video work is weak:** Linux decodes video on the CPU.
+- **USB sharing is experimental;** it does not cover audio or video devices.
+- **Only one machine runs at a time;** using an existing Linux partition is still an open request ([#15](https://github.com/seg6/underlay/issues/15)).
 
 ## Repo health
-- **Data as of 2026-12-28:** Stars: **201** · Forks: **21** · Open issues/PRs: **2** · Last commit: [2026-12-27](https://github.com/seg6/underlay/commit/90ab706a1745c965b14ae6d34f76484a02ab0418) · Latest release: [v0.4.3](https://github.com/seg6/underlay/releases/tag/v0.4.3) (2026-12-27) · Last push: 2026-12-27 · Archived: no · [GitHub](https://github.com/seg6/underlay)
-- Assessment (2026-12-28): The 0.4 series is active. Test peripheral support on your hardware.
+- **Data as of 2026-12-30:** Stars: **204** · Forks: **22** · Open issues/PRs: **2** · Last commit: [2026-12-30](https://github.com/seg6/underlay/commit/e6f57decd61b89494e7c9bdcc4811356a836168f) · Latest release: [v0.5.0](https://github.com/seg6/underlay/releases/tag/v0.5.0) (2026-12-29) · Last push: 2026-12-30 · Archived: no · [GitHub](https://github.com/seg6/underlay)
+- Assessment (2026-12-30): **active** — v0.5.0 is available and still early. The documentation and items were reviewed; no virtual machine was installed.
 
 ## Best practices
-- **Scenario:** Switching → **How to use:** Practice Control–Option–Command–H before full-screen work.
-- **Scenario:** Permissions → **How to use:** Create the VM first and share only required devices.
+- **Scenario:** First setup → **How to use:** Leave space for a 1–3 GB download and the virtual disk, then start with Ubuntu or Debian.
+- **Scenario:** Daily use → **How to use:** Do not keep important files only on the virtual disk; back them up to the Mac or a remote repo.
+- **Scenario:** USB device → **How to use:** Test reading and writing with an empty drive before connecting real data.
 
 ## Alternatives
-- **UTM** — emulating other CPU architectures.
-- **Asahi Linux** — native Linux on compatible Macs.
+- **UTM** — If you want different systems and detailed virtual machine settings.
+- **OrbStack** — If a Linux terminal and containers are enough.
+- **Asahi Linux** — If you want Linux directly on a supported Mac.
 
 ## Verdict summary
-- ✅ **Use:** You want a Linux desktop with quick access to Mac apps.
-- ❌ **Skip:** Linux must boot directly on the hardware.
+- ✅ **Use:** If you use macOS 26 on Apple silicon and want quick access to a Linux desktop.
+- ❌ **Skip:** If you need an Intel Mac, hardware video decoding, full USB support or several machines at once.

@@ -3,32 +3,41 @@
 **Repo:** https://github.com/stefanpenner/git-mq · **Dil:** Rust · **Lisans:** MIT
 
 ## Ne işe yarar?
-Farklı çalışma ağaçlarındaki commit’ler ortak kuyruğa girer. git-mq değişiklikleri sınar, başarısız olanları ayırır ve geçenleri ana dala gönderir.
+git-mq, değişiklikleri ana dala sırayla ve test ederek alan yerel birleştirme kuyruğudur. Bir geliştirici veya ajan işi `git mq submit` ile gönderir. Kuyruk değişikliği güncel ana dalla dener; test geçerse birleştirir. GitHub'daki birleştirme kuyruğunun benzerini kendi bilgisayarında çalıştırır.
 
 ## Kullanım alanları
-- Birden fazla kodlama ajanının işini birleştirmek.
-- Derlemeleri uzak işçilere dağıtmak.
+- Birkaç ajanın değişikliğini sırayla birleştirmek.
+- Ana dala doğrudan göndermeyi engellemek.
+- Testleri birleşmiş sonuç üzerinde çalıştırmak.
+- Yerel Git deposunda kuyruk denemek.
 
 ## Avantajlar
-- Yerel kuyruk için GitHub gerekmez.
-- Paylaşılan derleme önbelleği tekrarları azaltabilir.
+- **Ana dalı korur:** test, değişiklik güncel dalla birleşmişken yapılıyor.
+- **Hızlı deneme:** `git mq init` ve `hook install` ile başlanıyor.
+- **Bekleme seçeneği var:** `submit --wait` sonucu ajana geri veriyor.
+- **Kuyruk görülebilir:** `git mq ui` işleri ekranda gösteriyor.
 
 ## Dezavantajlar
-- Doğrudan gönderimleri engelleyen kanca ekibin iş akışını değiştirir.
-- Uzak işçiler ve Firecracker yalıtımı ayrı altyapı ister.
+- **Testler varsayılan olarak yalıtılmaz:** gönderilen kod bilgisayarında senin yetkilerinle çalışır.
+- **GitHub bağlantısı tamamlanmamış:** ekip deposunda hazır çözüm sayma.
+- **Yerel engel aşılabilir:** hook sunucudaki dal koruması yerine geçmez.
+- **Tek makineye bağlı:** bilgisayar kapanırsa kuyruk da ilerlemez.
+- **İlk sürüm:** v0.1.0'da veri ve komutlar değişebilir.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **159** · Fork: **7** · Açık issue/PR: **1** · Son commit: [2026-12-27](https://github.com/stefanpenner/git-mq/commit/18e878bf480be46053a33203630eda9a5c47fb5c) · Son sürüm: yok · Son push: 2026-12-27 · Arşiv: hayır · [GitHub](https://github.com/stefanpenner/git-mq)
-- Değerlendirme (2026-12-28): Geliştirme sürüyor. Tekrarlanabilir kurulum için commit sabitleyin.
+- **Veri tarihi 2026-12-30:** Yıldız: **163** · Fork: **7** · Açık issue/PR: **1** · Son commit: [2026-12-29](https://github.com/stefanpenner/git-mq/commit/f0096a68a2bc5f470a73af02ed179961ff7fcf5b) · Son sürüm: [v0.1.0](https://github.com/stefanpenner/git-mq/releases/tag/v0.1.0) (2026-12-29) · Son push: 2026-12-29 · Arşiv: hayır · [GitHub](https://github.com/stefanpenner/git-mq)
+- Değerlendirme (2026-12-30): **etkin** — v0.1.0 yayımlanmış, son değişiklik 29 Aralık 2026'da. Belgeler incelendi, depo üzerinde kuyruk çalıştırılmadı.
 
 ## Best practices
-- **Senaryo:** Pilot → **Nasıl kullanılır:** Deneme deposunda bilerek başarısız bir testle kuyruğun davranışını gözleyin.
-- **Senaryo:** Otomasyon → **Nasıl kullanılır:** `git mq submit --wait` ile sonucu bekleyin ve çıkış kodunu denetleyin.
+- **Senaryo:** İlk deneme → **Nasıl kullanılır:** Yedekli küçük bir depoda biri başarılı, biri test bozan iki değişiklik gönder.
+- **Senaryo:** Ajan akışı → **Nasıl kullanılır:** Ajanı ana dala göndermek yerine `submit --wait` kullanacak şekilde yönlendir.
+- **Senaryo:** Yabancı kod → **Nasıl kullanılır:** Firecracker gibi ayrı ortam kurmadan testi çalıştırma.
 
 ## Alternatifler
-- **GitHub Merge Queue** — GitHub içinde yönetilen kuyruk için.
-- **Bors** — inceleme onayına bağlı birleştirme için.
+- **GitHub Merge Queue** — Ekip GitHub kullanıyor ve planı destekliyorsa.
+- **Mergify** — Bulutta kural ve kuyruk yönetimi istiyorsan.
+- **bors-ng** — Kendi sunucunda sınanmış birleştirme yaklaşımını inceleyeceksen.
 
 ## Karar özeti
-- ✅ **Kullan:** Paralel çalışma ağaçlarını yerelde tek sırada sınamak istiyorsanız.
-- ❌ **Kullanma:** Kuyruk altyapısını tamamen barındırma sağlayıcısına bırakacaksanız.
+- ✅ **Kullan:** Kendi makinende birkaç güvenilir ajanın değişikliğini testten geçirerek birleştiriyorsan.
+- ❌ **Kullanma:** Dışarıdan gelen kodu yalıtımsız çalıştıracak veya hazır GitHub ekibi kuyruğu bekleyeceksen.
