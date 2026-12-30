@@ -1,6 +1,6 @@
 # Star Signal kataloğu
 
-> Üretildi: 2026-12-30 21:52 · Kaynak: `repos/*.md` (482 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-30 22:00 · Kaynak: `repos/*.md` (482 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |

@@ -8,8 +8,6 @@ Tarih: 2026-10-15
 - **hyperframes** · **Veri tarihi 2026-12-22:** Yıldız: **111.674** · Fork: **10.484** · Açık issue/PR: **303** · Son commit: **2026-12-22** · Son sürüm: **v0.10.60** (2026-12-22) · Son push: 2026-12-22 · Arşiv: hayır
 - **motionmaxxing** · **Veri tarihi 2026-12-22:** Yıldız: **2.350** · Fork: **249** · Açık issue/PR: **5** · Son commit: **2026-10-06** · Son sürüm: **yok** · Son push: 2026-10-06 · Arşiv: hayır
 
-**Geliştirme geçmişi.** [Ana dalda incelenen 30 kayıt](https://github.com/heygen-com/hyperframes/commits/5f22c7d692a1ab2b87de4f9c2e947c8c8fa002ec/) aynı güne (2026-12-30) ait. Bu kayıtlarda birden çok üst commit içeren bir birleştirme bulunmuyor. İlk yükleme sırasında yapılan düzeltmeler, kullanıcıların daha sonra bildireceği hatalara ne kadar hızlı yanıt verileceğini göstermiyor.
-
 ## Tek cümlede
 - **HyperFrames (HeyGen):** HTML/CSS/JS'i deterministik MP4'e çeviren, şirket destekli, geniş ekosistemli açık kaynak render framework'ü — **altyapı katmanı**.
 - **motionmaxxing:** Aynı render tekniğini kullanan ama asıl değeri "tasarım kararı verilmiş gibi görünen film" üretmek olan, ölçülmüş motion kuralları + QA gate'leri içeren bağımsız bir agent skill'i — **zevk/denetim katmanı**.

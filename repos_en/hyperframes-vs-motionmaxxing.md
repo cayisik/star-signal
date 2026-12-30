@@ -8,8 +8,6 @@ Date: 2026-10-15
 - **hyperframes** · **Data as of 2026-12-22:** Stars: **111,674** · Forks: **10,484** · Open issues/PRs: **303** · Last commit: **2026-12-22** · Latest release: **v0.10.60** (2026-12-22) · Last push: 2026-12-22 · Archived: no
 - **motionmaxxing** · **Data as of 2026-12-22:** Stars: **2,350** · Forks: **249** · Open issues/PRs: **5** · Last commit: **2026-10-06** · Latest release: **none** · Last push: 2026-10-06 · Archived: no
 
-**Development history.** The [30 commits examined on the default branch](https://github.com/heygen-com/hyperframes/commits/5f22c7d692a1ab2b87de4f9c2e947c8c8fa002ec/) fall on a single date, 2026-12-30. Of these, 0 have multiple parents. Initial upload fixes are a weak predictor of future response times.
-
 ## In one sentence
 - **HyperFrames (HeyGen):** A company-backed, open-source rendering framework with a broad ecosystem that turns HTML/CSS/JS into deterministic MP4s — **the infrastructure layer**.
 - **motionmaxxing:** A standalone agent skill with measured motion rules and QA gates that uses the same rendering technique, but whose real value is producing "films that look like design decisions were made" — **the taste/audit layer**.
