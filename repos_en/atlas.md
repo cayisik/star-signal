@@ -62,8 +62,8 @@ The timeline has normal Git commits and Claude turns. The latter show work not c
 - **owlr-ai** — If you want to watch an agent live in the editor and use different agents.
 - **Mermaid** — If a small diagram maintained by hand is enough.
 - **OpenTelemetry** — If you want to measure which calls really happen in production.
-- **SourceTrail** — If you want symbols and calls without tying the map to Claude.
-- **CodeSee** — If the map must connect to team documents and review work.
+- **Sourcegraph** — If you want symbol and call search in a large repo without Claude.
+- **dependency-cruiser** — If you will check JavaScript dependencies automatically with rules and graphs.
 
 ## Verdict summary
 - ✅ **Use:** If you use Claude Code and want to study a large project and its recent changes on a map.

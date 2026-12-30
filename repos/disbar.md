@@ -62,7 +62,7 @@ Disbar'ı bir temizlik aracı olarak düşünmek hatalı olur. Rahatsız eden ek
 - **macOS varsayılanı** — Her kullanımı açıkça görmek önceliğinse.
 - **İzni kaldırmak** — Uyarıyı çıkaran uygulamaya artık ihtiyacın yoksa.
 - **Ice** — Sorun güvenlik işareti değil, genel menü çubuğu kalabalığıysa.
-- **BarBuddy** — Göstergeyi yok etmek değil, bütün menü simgelerinin sırasını düzenlemek istiyorsan.
+- **Hidden Bar** — Göstergeyi yok etmek değil, bütün menü simgelerinin sırasını düzenlemek istiyorsan.
 - **Bartender** — Uygulama yetkisine karışmadan menü çubuğu simgelerini düzenlemek için ücretli araç arıyorsan.
 
 ## Karar özeti

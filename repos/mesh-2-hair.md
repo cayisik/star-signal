@@ -60,7 +60,7 @@ Sonraki adımda büyük saç tutamları ile yüz kılları ayrı yöntemle kurul
 - **Blender Hair Curves** — Saçı baştan ve elle yapacaksan.
 - **Maya XGen** — Maya tabanlı üretim hattın varsa.
 - **Unreal MetaHuman Creator** — Hazır ve denenmiş gerçekçi saç kitaplığından başlamak istiyorsan.
-- **Groom for Maya** — Maya içinde film saçı yapan ekip düzenin hazırsa.
+- **Ornatrix** — Maya içinde film saçı yapan ekip düzenin hazırsa.
 
 ## Karar özeti
 - ✅ **Kullan:** Üretilmiş bir büstten saçı ayırıp elle düzeltmeye zaman ayırabiliyorsan.

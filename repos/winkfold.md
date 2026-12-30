@@ -28,6 +28,7 @@ Fotoğraf adresi verildiğinde önce fotoğraf gösterilir. Adres boşsa veya y�
 - **Tepkiler sınırlandırılabiliyor:** imleç, tıklama veya klavye etkileşimini kapatıp aynı çizimi durağan kullanabilirsin.
 - **Bilgi taşımadan üretilebiliyor:** kalıcı ama anlamsız hesap kimliği kullanınca kullanıcının e-postasını avatar isteğine koymak gerekmiyor.
 - **Birden çok altyapıya uygun:** React yanında Vue, Svelte, Web Components ve düz HTML yolları ayrı anlatılmış.
+- **Fotoğrafa geçiş kademeli olabilir:** kullanıcı daha sonra resim yüklese bile aynı bileşen kalıyor. Fotoğraf silinirse eski, tanıdık çizim kendiliğinden geri gelir.
 
 ## Dezavantajlar
 - **Benzersiz değildir:** 215 çizim ve renkler farklı kullanıcılarda tekrar edebilir; kimlik doğrulamada kullanılamaz.
@@ -54,12 +55,14 @@ Fotoğraf adresi verildiğinde önce fotoğraf gösterilir. Adres boşsa veya y�
 - **Senaryo:** Bozuk fotoğraf → **Nasıl kullanılır:** Boş, yanlış ve yavaş resim adreslerini ayrı dene. Kullanıcı adının ekran okuyucuda yine anlaşıldığını kontrol et.
 - **Senaryo:** Hareket ayarı → **Nasıl kullanılır:** Azaltılmış hareket kullanıcısında karakterin durduğunu gör. Aynı ayarın yalnız ilk sayfada değil, yeni eklenen profil kartında da çalıştığını dene.
 - **Senaryo:** Seçim → **Nasıl kullanılır:** Kullanıcıya avatarı değiştirme veya kendi fotoğrafını yükleme yolu bırak. Rastgele çizimi zorunlu kimlik gibi sunma.
+- **Senaryo:** Tasarım kararı → **Nasıl kullanılır:** Tek pakette kal ve renk paletini markaya göre sınırla. Aynı listede posta pulu, piksel ve çiçek görünce kullanıcı bunların farklı hesap türleri olduğunu sanabilir.
+- **Senaryo:** Güvenlik kuralı → **Nasıl kullanılır:** Sıkı içerik politikası varsa önce dokusuz pakette dene. Yalnız bir gezegen avatarı için bütün sitede `data:` görsellerine izin verme.
 
 ## Alternatifler
 - **DiceBear** — Çok farklı çizim tarzı ve dış servis seçeneği istiyorsan.
 - **boring-avatars** — Daha küçük, soyut şekiller yetiyorsa.
 - **visi** — Kullanıcı değil, yapay zekâ ajanının durumunu göstereceksen.
-- **@dicebear/core** — Farklı görsel tarzları kod içinden tek arayüzle seçmek istiyorsan.
+- **Multiavatar** — Kimlikten üretilen çok sayıda farklı karakter istiyorsan.
 - **Avvvatars** — Daha yalın harf ve biçim avatarı yeterliyse.
 
 ## Karar özeti

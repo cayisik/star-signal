@@ -59,8 +59,8 @@ Mac'te `mac_guide.py`, Windows'ta `guide.py` kullanılır. Ajan çekim listesini
 - **cpp-3d-styles** — Hareketten çok bitmiş görsel stil arıyorsan.
 - **Blender** — Kamerayı elle ve görsel arayüzle düzenlemek istiyorsan.
 - **Unreal Sequencer** — Daha büyük gerçek zamanlı sahne kurgulayacaksan.
-- **PreVizPro** — Kod yerine sahne ve kamera rehberini görsel arayüzle hazırlayacaksan.
-- **Unreal Previs** — Ekibin Unreal kullanıyorsa gerçek zamanlı kamera ve oyuncu düzeni daha tanıdık olur.
+- **FrameForge** — Kod yerine sahne ve kamera rehberini görsel arayüzle hazırlayacaksan.
+- **Storyboarder** — 3B sahneden önce yalnız çizilmiş kareler ve süreler yetiyorsa.
 
 ## Karar özeti
 - ✅ **Kullan:** Ücretli video üretiminden önce kamera, hareket ve kesmeyi kodla netleştirmek istiyorsan.

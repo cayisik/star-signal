@@ -61,8 +61,8 @@ The first AI scan may send code structure and document pieces to confirm technol
 - **atlas** — If you want Claude Code changes on a separate interactive page.
 - **GitLens** — If line ownership and commit history matter more.
 - **The VS Code Git view** — If reading the latest diff is enough.
-- **CodeSee** — If a team wants to study application relations on a map.
-- **SourceTrail** — If you want symbol and call links in a large codebase rather than agent movement.
+- **dependency-cruiser** — If you will check dependency rules and graphs automatically in JavaScript.
+- **Sourcegraph** — If you want symbol and call search in a large codebase rather than agent movement.
 
 ## Verdict summary
 - ✅ **Use:** If you want to watch in your editor how an agent reads code and changes the architecture.

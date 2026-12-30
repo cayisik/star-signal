@@ -28,6 +28,7 @@ Read files on the web or as Markdown. A local browser builds SQLite search from 
 - **Missing links are not invented:** an unclear PR or source stays open, showing a researcher that more work is needed.
 - **Plain text remains:** if the web page stops, you can keep the index in Git and see changes by line.
 - **Failure is useful too:** a rejected experiment explains when not to repeat it or when another condition may be worth trying.
+- **It connects to other tools:** the public API returns JSON, so your source list or research agent can use the same filters.
 
 ## Cons
 - **Results cannot be compared directly:** models, batch sizes and hardware may differ.
@@ -54,6 +55,8 @@ Read files on the web or as Markdown. A local browser builds SQLite search from 
 - **Scenario:** Small trial → **How to use:** Change one setting, repeat 50 requests three times and record both middle and worst times. Keep weight and code version.
 - **Scenario:** Team report → **How to use:** Write why an unsuccessful method was dropped and when. A new person should not repeat the same long trial without knowing.
 - **Scenario:** Local index → **How to use:** Run `npm run catalog` after changing Markdown, then check that search truly shows the new record.
+- **Scenario:** Keeping quality → **How to use:** Compare short, long and multilingual answers blindly. Do not mark a gain successful if equal speed comes with less correct answers.
+- **Scenario:** Old links → **How to use:** Open sources used by your team every three months. Find the original paper version or commit instead of moving to a new page with a similar title.
 
 ## Alternatives
 - **pretrain-index** — If you want pretraining techniques rather than model serving.

@@ -58,7 +58,7 @@ The most common report says measuring succeeds only on the maker's computer. PR 
 - **A phone camera and color card** — If a more common route to an approximate color is enough.
 - **Digital Color Meter** — If you want the color of a pixel on screen.
 - **A spectrophotometer** — If paint or print needs reliable measurement.
-- **ColorMeter Color Picker** — If a rough color from a phone camera is enough.
+- **Adobe Capture** — If a rough color from a phone camera is enough.
 - **Datacolor** — If paint or print needs a certain measuring device and record.
 
 ## Verdict summary

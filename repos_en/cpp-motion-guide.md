@@ -59,8 +59,8 @@ Mac uses `mac_guide.py`, while Windows uses `guide.py`. An agent adapts a shot l
 - **cpp-3d-styles** — If you want finished visual styles rather than motion.
 - **Blender** — If you want to edit the camera by hand in a visual interface.
 - **Unreal Sequencer** — If you will edit a larger real-time scene.
-- **PreVizPro** — If you want a visual tool for scene and camera guides instead of code.
-- **Unreal Previs** — If your team already uses Unreal and wants real-time cameras and actors.
+- **FrameForge** — If you want a visual tool for scene and camera guides instead of code.
+- **Storyboarder** — If drawn frames and timing are enough before a 3D scene.
 
 ## Verdict summary
 - ✅ **Use:** If you want to settle camera, motion and cuts in code before paid video generation.

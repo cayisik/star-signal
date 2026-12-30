@@ -62,8 +62,8 @@ Zaman çizgisinde iki tür kayıt vardır: normal Git commit'leri ve Claude ile 
 - **owlr-ai** — Ajanı editörde canlı izlemek ve farklı ajan kullanmak istiyorsan.
 - **Mermaid** — Küçük ve elle bakımı yapılan bir şema yetiyorsa.
 - **OpenTelemetry** — Üretimde gerçekten hangi çağrıların yapıldığını ölçmek istiyorsan.
-- **SourceTrail** — Claude'a bağlı olmadan sembol ve çağrı yolunu incelemek istiyorsan.
-- **CodeSee** — Haritayı ekip belgelerine ve inceleme akışına bağlamak gerekiyorsa.
+- **Sourcegraph** — Claude'a bağlı olmadan büyük depoda sembol ve çağrı aramak istiyorsan.
+- **dependency-cruiser** — JavaScript bağımlılıklarını kural ve grafikle otomatik denetleyeceksen.
 
 ## Karar özeti
 - ✅ **Kullan:** Claude Code kullanıyor, büyük projeyi ve son değişikliklerini haritada incelemek istiyorsan.

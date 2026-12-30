@@ -58,7 +58,7 @@ En çok bildirilen sorun, ölçümün yalnız geliştiricinin bilgisayarında ba
 - **Telefon kamerası ve renk kartı** — Yaklaşık renk için daha yaygın bir yol yetiyorsa.
 - **Digital Color Meter** — Ekrandaki pikselin rengini öğrenmek istiyorsan.
 - **Spektrofotometre** — Boya veya baskıda güvenilir ölçüm gerekiyorsa.
-- **ColorMeter Color Picker** — Telefon kamerasıyla kaba renk seçmek yeterliyse.
+- **Adobe Capture** — Telefon kamerasıyla kaba renk seçmek yeterliyse.
 - **Datacolor** — Boya veya baskıda belirli ölçüm cihazı ve kayıt gerekiyorsa.
 
 ## Karar özeti

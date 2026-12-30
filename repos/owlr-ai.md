@@ -61,8 +61,8 @@ owlr üç farklı soruya cevap verir: ajan şu an hangi dosyada, hangi parçalar
 - **atlas** — Claude Code değişikliklerini ayrı bir etkileşimli sayfada görmek istiyorsan.
 - **GitLens** — Satır sahibi ve commit geçmişi daha önemliyse.
 - **VS Code Git görünümü** — Yalnız son farkı okumak yetiyorsa.
-- **CodeSee** — Uygulamanın ilişkilerini ekipçe harita üzerinde incelemek istiyorsan.
-- **SourceTrail** — Ajan hareketi değil, büyük kod tabanında sembol ve çağrı bağlantısı arıyorsan.
+- **dependency-cruiser** — JavaScript projesinde bağımlılık kurallarını ve grafiğini otomatik denetleyeceksen.
+- **Sourcegraph** — Ajan hareketi değil, büyük kod tabanında sembol ve çağrı araması istiyorsan.
 
 ## Karar özeti
 - ✅ **Kullan:** Ajanın kodu nasıl okuduğunu ve mimariyi nasıl değiştirdiğini editörde izlemek istiyorsan.

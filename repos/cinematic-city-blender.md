@@ -60,7 +60,7 @@ Film on saniyeden kısa sanılsa da içinde 1.311 insan ve 150 araç var. Hareke
 - **bob** — Blender olmadan daha küçük sahneler üretmek istiyorsan.
 - **BlenderGIS** — Gerçek harita ve yükseklik verisi gerekiyorsa.
 - **Houdini** — Büyük yapımda ayarlanabilir şehir sistemi kuracaksan.
-- **ScatterCity** — Hazır bina varyasyonlarıyla daha görsel bir şehir kurmak istiyorsan.
+- **Buildify** — Hazır bina varyasyonlarıyla daha görsel bir şehir kurmak istiyorsan.
 - **Blosm** — Gerçek açık harita verisinden Blender'da mahalle başlangıcı gerekiyorsa.
 
 ## Karar özeti

@@ -28,6 +28,7 @@ When a photo address exists, the photo appears first. Empty or broken photos fal
 - **Reactions can be limited:** turn off pointer, click or keyboard actions and use the same still drawing.
 - **It need not carry personal facts:** a permanent meaningless account ID avoids sending a user's email in avatar data.
 - **Several sites are supported:** separate paths cover React, Vue, Svelte, Web Components and plain HTML.
+- **Moving to a photo is gradual:** the same component stays if a user uploads one later. If it is removed, the old familiar drawing returns.
 
 ## Cons
 - **Not unique:** 215 drawings and colors can repeat among users, so do not use them for authentication.
@@ -54,12 +55,14 @@ When a photo address exists, the photo appears first. Empty or broken photos fal
 - **Scenario:** Broken photo → **How to use:** Test empty, wrong and slow addresses separately. Check that a screen reader still announces the person's name.
 - **Scenario:** Motion setting → **How to use:** Confirm a character stops for users who prefer less motion, including on profile cards added after the first page.
 - **Scenario:** Choice → **How to use:** Let people choose another avatar or their own photo. Do not present a random drawing as required identity.
+- **Scenario:** Design choice → **How to use:** Keep one pack and limit colors to the brand. Stamps, pixels and flowers in one list may look like different account types.
+- **Scenario:** Security rule → **How to use:** With a strict content policy, first use a pack without textures. Do not allow `data:` images across a site only for one planet avatar.
 
 ## Alternatives
 - **DiceBear** — If you want many drawing styles and a hosted option.
 - **boring-avatars** — If smaller abstract shapes are enough.
 - **visi** — If you will show the state of an AI agent rather than a user.
-- **@dicebear/core** — If you want different visual styles through one code library.
+- **Multiavatar** — If you want many different characters made from an ID.
 - **Avvvatars** — If simple initials and shapes are enough.
 
 ## Verdict summary

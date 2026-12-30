@@ -28,6 +28,7 @@ Dosyaları web sayfasından veya doğrudan Markdown'dan okuyabilirsin. Yerel tar
 - **Eksik ilişki de öğretici:** açıkça bağlanamayan bir PR numarası veya kaynak uydurulmuyor. Araştırmacı boş kalan yeri kendi tamamlaması gerektiğini görüyor.
 - **Düz metin korunuyor:** web sitesi çalışmasa bile dizini Git ile saklamak ve değişikliğini satır satır görmek mümkün.
 - **Yalnız başarılı tarif yok:** işe yaramayan deney, neden yeniden denenmemesi veya başka koşulda denenmesi gerektiğini açıklıyor.
+- **Başka araca bağlanabilir:** herkese açık API JSON döndürdüğü için kendi kaynak listende veya araştırma ajanında aynı süzgeçleri kullanabilirsin.
 
 ## Dezavantajlar
 - **Sonuçlar doğrudan kıyaslanamaz:** model, parti boyutu ve donanım farklı olabilir.
@@ -54,6 +55,8 @@ Dosyaları web sayfasından veya doğrudan Markdown'dan okuyabilirsin. Yerel tar
 - **Senaryo:** Küçük deney → **Nasıl kullanılır:** Tek ayar değiştir, aynı 50 isteği üç kez çalıştır ve ortanca ile en kötü süreyi birlikte yaz. Ağırlık ve kod sürümünü sakla.
 - **Senaryo:** Ekip raporu → **Nasıl kullanılır:** Denediğin fakat bıraktığın yöntemi de neden ve tarihle yaz. Altı ay sonra yeni kişi aynı uzun denemeyi bilmeden yeniden başlatmasın.
 - **Senaryo:** Yerel dizin → **Nasıl kullanılır:** Bir Markdown değiştirince `npm run catalog` çalıştır, sonra arama sonucunun yeni kaydı gerçekten gösterdiğini gör.
+- **Senaryo:** Kaliteyi koruma → **Nasıl kullanılır:** Hızlanan sistemin kısa, uzun ve çok dilli yanıtlarını eskiyle kör karşılaştır. Aynı hız kazancı için cevap doğruluğu düşüyorsa kaydı "başarılı" diye işaretleme.
+- **Senaryo:** Bağlantı eskimesi → **Nasıl kullanılır:** Üç ayda bir kullandığın kayıtların kaynak adresini aç. Sayfa taşınmışsa commit veya makale sürümünü bul, yalnız aynı başlıklı yeni belgeye geçme.
 
 ## Alternatifler
 - **pretrain-index** — Model çalıştırma değil, ön eğitim teknikleri arıyorsan.

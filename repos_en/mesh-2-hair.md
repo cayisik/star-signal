@@ -60,7 +60,7 @@ Later steps treat large locks and facial hair differently. Brushes comb, cut and
 - **Blender Hair Curves** — If you will make hair from scratch by hand.
 - **Maya XGen** — If your production is based on Maya.
 - **Unreal MetaHuman Creator** — If you want to begin with tested realistic hair from a library.
-- **Groom for Maya** — If your team already makes film hair in Maya.
+- **Ornatrix** — If your team already makes film hair in Maya.
 
 ## Verdict summary
 - ✅ **Use:** If you want to separate hair from a generated bust and can spend time correcting it.

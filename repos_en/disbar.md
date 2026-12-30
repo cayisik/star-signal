@@ -62,7 +62,7 @@ Do not think of Disbar as a cleaner. A distracting mark becomes quieter, but the
 - **The macOS default** — If clearly seeing every use is your priority.
 - **Removing the permission** — If you no longer need the app causing the notice.
 - **Ice** — If the problem is general menu bar clutter rather than a security sign.
-- **BarBuddy** — If you want to arrange all menu icons rather than hide this sign.
+- **Hidden Bar** — If you want to arrange all menu icons rather than hide this sign.
 - **Bartender** — If you want a paid menu organizer without changing app access.
 
 ## Verdict summary

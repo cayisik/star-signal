@@ -60,7 +60,7 @@ The ten-second film contains 1,311 people and 150 vehicles. Road rules and strid
 - **bob** — If you want smaller scenes without Blender.
 - **BlenderGIS** — If you need real map and elevation data.
 - **Houdini** — If you will build an adjustable city system for a large production.
-- **ScatterCity** — If you want a more visual city from ready building variations.
+- **Buildify** — If you want a more visual city from ready building variations.
 - **Blosm** — If you need a Blender neighborhood start from real open map data.
 
 ## Verdict summary
