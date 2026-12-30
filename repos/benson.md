@@ -5,6 +5,8 @@
 ## Ne işe yarar?
 Benson, ekranı görüp senin yerine tıklayan, yazan ve kaydıran sesli bir masaüstü asistanıdır. macOS, Windows ve Linux'ta çalışır; OpenAI'nin Skydive ürününe açık kaynak alternatif olarak tanıtılıyor. "Benson" deyip isteğini söylersin, cümlen bitmeden uygulamayı açmaya başlayabilir. Abonelik yerine kendi API anahtarını kullanırsın: OpenRouter, Anthropic veya OpenAI. ChatGPT Plus/Pro hesabıyla giriş de beta olarak var.
 
+Çalışma ücretsiz ve ücretli adımlara ayrılır. Uygulama açma, kaydırma, dikte ve geri alma doğrudan bilgisayarda yapılabilir; ekranı anlaması gereken iş ise seçtiğin modele gider. "Benson" dedikten sonra beş dakika kullanılmayana kadar dinlemeyi sürdürür. Bu süreyi bir dakikaya indirebilir veya klavye kısayoluyla yalnız gerektiğinde konuşabilirsin.
+
 ## Kullanım alanları
 - Takvim, tarayıcı, e-posta ve ayarlarda sesle iş yaptırmak.
 - Ekrandaki bir şeyi gösterip "bu ne?" diye sormak.
@@ -12,6 +14,7 @@ Benson, ekranı görüp senin yerine tıklayan, yazan ve kaydıran sesli bir mas
 - Tekrarlanan işi bir kez gösterip beceri olarak kaydetmek.
 - Hafta içi her sabah aynı uygulamaları açtırmak.
 - Claude Code veya Codex'in bilgisayarı MCP üzerinden kullanmasını sağlamak.
+- Yeni bir programda düğmelerin ne yaptığını ekranda çizerek anlattırmak.
 
 ## Avantajlar
 - **Ses varsayılan olarak bilgisayarda çözülür;** yalnız Hybrid seçeneğinde anlaşılmayan kısım buluta gider.
@@ -20,6 +23,8 @@ Benson, ekranı görüp senin yerine tıklayan, yazan ve kaydıran sesli bir mas
 - **Maliyet kontrolü:** uygulama açma, kaydırma, dikte ve geri alma ücretsiz; günlük sınır aşılmadan önce uyarır.
 - **Üç platform:** macOS 14+, Windows 10/11 ve Linux.
 - **MIT lisanslı** ve imzalı güncelleme kullanıyor.
+- **Arka plan işi ayrılıyor:** "arka planda ara" dediğinde köşede küçük ikinci bir tarayıcı çalışıyor; ana pencerede işine devam edebiliyorsun.
+- **Mini uygulama yalıtılmış:** Mac'te hazırlattığı küçük hesaplayıcı dosyalarına ve internete erişmeden ayrı pencerede açılıyor.
 
 ## Dezavantajlar
 - **Ekran görüntüsü dışarı gider:** anahtarını eklediğin yapay zekâ sağlayıcısı görüntüyü alır. Parola ve kart numarası maskeleniyor ama maskeleme her özel bilgiyi yakalamayabilir.
@@ -29,6 +34,8 @@ Benson, ekranı görüp senin yerine tıklayan, yazan ve kaydıran sesli bir mas
 - **Yeni macOS'ta ses sorunu:** macOS 27.4'te ses girişinin çalışmadığı bildirilmiş ve kayıt açık ([#35](https://github.com/kenveroworks/benson/issues/35)).
 - **DeepSeek anahtarı doğrudan kullanılamıyor:** OpenRouter üzerinden geçmek gerekiyor ([#39](https://github.com/kenveroworks/benson/issues/39)).
 - **Karşılaştırma tablosu üreticinin kendisinden:** hız ve maliyet iddiaları bağımsız ölçülmemiş.
+- **Uzun dinleme odadaki başka sesi alabilir:** ses bilgisayarda çözülse bile misafir veya televizyon komut gibi algılanabilir; varsayılan beş dakikalık süreyi kısalt.
+- **Zamanlanan iş yanlış ekranda başlayabilir:** her sabah çalışan beceri, güncelleme penceresi veya kilitli ekranla karşılaşınca beklediğin adımları izlemeyebilir.
 
 ## Repo sağlığı
 - **Veri tarihi 2026-12-30:** Yıldız: **416** · Fork: **68** · Açık issue/PR: **5** · Son commit: [2026-12-30](https://github.com/kenveroworks/benson/commit/3f585135ae638dbb39ac3dd89c3155b7231148d6) · Son sürüm: [v2.0.0](https://github.com/kenveroworks/benson/releases/tag/v2.0.0) (2026-12-30) · Son push: 2026-12-30 · Arşiv: hayır · [GitHub](https://github.com/kenveroworks/benson)
@@ -40,11 +47,16 @@ Benson, ekranı görüp senin yerine tıklayan, yazan ve kaydıran sesli bir mas
 - **Senaryo:** Gizli ekran → **Nasıl kullanılır:** Banka, sağlık ve müşteri verisi açıkken kullanma; maskelemeye güvenip görüntü gönderme.
 - **Senaryo:** Maliyet → **Nasıl kullanılır:** Günlük sınırı düşük tut, bir hafta kullanıp sağlayıcı panelindeki gerçek harcamayla karşılaştır.
 - **Senaryo:** Tekrarlanan iş → **Nasıl kullanılır:** Önce bir kez kendin göster, beceri olarak kaydet, zamanlamadan önce birkaç kez elle çalıştır.
+- **Senaryo:** İzleme görevi → **Nasıl kullanılır:** İndirmenin bittiğini haber ver demekle pencereyi kapat demeyi ayır. Önce yalnız bildirim iste; doğru anı üç kez yakaladıktan sonra işlem ekle.
+- **Senaryo:** Beceri kaydı → **Nasıl kullanılır:** Kayda başlamadan pencere boyutunu ve hesabı sabitle. Sonra farklı pencere konumunda dene; yalnız aynı yere tıklıyorsa beceriyi yeniden öğret.
+- **Senaryo:** Ajan bağlantısı → **Nasıl kullanılır:** Claude Code veya Codex'i MCP ile bağlarken Benson onaylarını kapatma. Kod ajanına yalnız test uygulaması açık ayrı bir kullanıcı hesabı ver.
 
 ## Alternatifler
 - **OpenHoot** — Yalnız Mac'te dikte gerekiyorsa.
 - **Voice Control** — Mac'te yapay zekâsız, sabit ses komutları yetiyorsa.
 - **Skydive** — Oyun ve 3B gibi hızlı görsel işler ana kullanımınsa ve ChatGPT Pro ya da Business Premium'un varsa.
+- **opensky** — Bütün işlemi yerel modelle yapma seçeneği daha önemliyse.
+- **open-voice-cursor** — Yalnız Mac'te daha küçük bir Swift uygulamasını karşılaştıracaksan.
 
 ## Karar özeti
 - ✅ **Kullan:** Günlük masaüstü işlerini sesle yaptırmak, kendi API anahtarını kullanmak ve kritik adımları onaylamak istiyorsan.

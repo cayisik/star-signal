@@ -5,6 +5,8 @@
 ## What does it do?
 Benson is a voice desktop assistant that sees your screen and clicks, types and scrolls for you. It runs on macOS, Windows and Linux and is presented as an open-source alternative to OpenAI's Skydive. You say "Benson" and what you want, and it can start opening the app before you finish the sentence. Instead of a subscription you use your own API key: OpenRouter, Anthropic or OpenAI. Signing in with a ChatGPT Plus/Pro account is available in beta.
 
+Work is divided into free and paid steps. Opening apps, scrolling, dictation and undo can happen on the computer, while tasks that need screen understanding go to a chosen model. After "Benson" it listens until unused for five minutes. Reduce this to one minute or speak only through a keyboard shortcut.
+
 ## Use cases
 - Get things done by voice in the calendar, browser, email and settings.
 - Point at something on screen and ask "what is this?".
@@ -12,6 +14,7 @@ Benson is a voice desktop assistant that sees your screen and clicks, types and 
 - Show a repeated job once and save it as a skill.
 - Open the same apps every weekday morning.
 - Let Claude Code or Codex use the computer through MCP.
+- Have buttons in a new program explained by drawing on screen.
 
 ## Pros
 - **Speech is recognized on your computer by default;** only the Hybrid option sends unclear parts to the cloud.
@@ -20,6 +23,8 @@ Benson is a voice desktop assistant that sees your screen and clicks, types and 
 - **Cost control:** opening apps, scrolling, dictation and undo are free, and it asks before going over a daily limit.
 - **Three platforms:** macOS 14+, Windows 10/11 and Linux.
 - **MIT licensed,** with signed updates.
+- **Background work is separate:** ask it to search in the background and a small second browser works in a corner while you continue.
+- **Mini apps are isolated:** a small Mac calculator opens in its own window without file or internet access.
 
 ## Cons
 - **Screenshots leave the machine:** the AI provider whose key you add receives them. Passwords and card numbers are masked, but masking may not catch every private detail.
@@ -29,6 +34,8 @@ Benson is a voice desktop assistant that sees your screen and clicks, types and 
 - **Voice problem on new macOS:** voice input is reported not to work on macOS 27.4, and the item is open ([#35](https://github.com/kenveroworks/benson/issues/35)).
 - **A DeepSeek key cannot be used directly:** you have to go through OpenRouter ([#39](https://github.com/kenveroworks/benson/issues/39)).
 - **The comparison table is the maker's own:** speed and cost claims have not been measured independently.
+- **Long listening may catch another voice:** even with local speech, a guest or TV can look like a command. Shorten the five-minute default.
+- **A scheduled job may meet the wrong screen:** updates or a locked display can break the steps a morning skill expects.
 
 ## Repo health
 - **Data as of 2026-12-30:** Stars: **416** · Forks: **68** · Open issues/PRs: **5** · Last commit: [2026-12-30](https://github.com/kenveroworks/benson/commit/3f585135ae638dbb39ac3dd89c3155b7231148d6) · Latest release: [v2.0.0](https://github.com/kenveroworks/benson/releases/tag/v2.0.0) (2026-12-30) · Last push: 2026-12-30 · Archived: no · [GitHub](https://github.com/kenveroworks/benson)
@@ -40,11 +47,16 @@ Benson is a voice desktop assistant that sees your screen and clicks, types and 
 - **Scenario:** Private screens → **How to use:** Do not use it with banking, health or customer data open; do not rely on masking when sending screenshots.
 - **Scenario:** Cost → **How to use:** Keep the daily limit low, use it for a week and compare with the actual spending in the provider's dashboard.
 - **Scenario:** Repeated work → **How to use:** Show it once, save it as a skill, and run it by hand a few times before scheduling it.
+- **Scenario:** Watching task → **How to use:** Separate "tell me when it is done" from "close the window". Ask only for notice until it catches three right moments, then add an action.
+- **Scenario:** Recording a skill → **How to use:** Fix window size and account before recording. Try another position afterward; teach it again if it only clicks one location.
+- **Scenario:** Agent connection → **How to use:** Do not disable Benson approval when joining Claude Code or Codex through MCP. Use another account with only the test app open.
 
 ## Alternatives
 - **OpenHoot** — If you only need dictation on a Mac.
 - **Voice Control** — If fixed voice commands on a Mac without AI are enough.
 - **Skydive** — If fast visual work such as games and 3D is your main use and you have ChatGPT Pro or Business Premium.
+- **opensky** — If a fully local model option matters more.
+- **open-voice-cursor** — If you want to compare a smaller Swift app on Mac only.
 
 ## Verdict summary
 - ✅ **Use:** If you want everyday desktop work done by voice, with your own API key and your approval on critical steps.

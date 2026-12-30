@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30 15:59",
+  "generated": "2026-12-30 16:02",
   "source": "repos/*.md",
   "count": 480,
   "themes": {
@@ -91,7 +91,8 @@
         "Test çıktısını okuyup hatayı araştırmak.",
         "Dosya düzenleyen küçük görevleri terminalden yapmak.",
         "Kaynağı okunabilir bir ajanı kendine uyarlamak.",
-        "Az bellekli sunucuda ajan çalıştırmak."
+        "Az bellekli sunucuda ajan çalıştırmak.",
+        "Ajan döngüsünün nasıl çalıştığını kısa kaynak üzerinden öğretmek."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 388 · Fork: 34 · Açık issue/PR: 0 · Son commit: 2026-12-30 · Son sürüm: v0.21.4 (2026-12-30) · Son push: 2026-12-30 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif — 9 Aralık 2026'da açıldı, 0.21.4'e geldi ve açık kayıt görünmüyor. README incelendi, ajan çalıştırılmadı.",
       "stars": 388,
@@ -3936,7 +3937,8 @@
         "Çok sayıda kısa ajan görevinin gecikmesini ölçmek.",
         "Aynı projeden hızlı çalışma dalları açmak.",
         "Model sunucusunun işlemci kullanımını araştırmak.",
-        "GPU üzerindeki işletim ortamlarını incelemek."
+        "GPU üzerindeki işletim ortamlarını incelemek.",
+        "Aynı hatayı onlarca küçük ajan dalında denemenin gecikmesini görmek."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 376 · Fork: 44 · Açık issue/PR: 3 · Son commit: 2026-12-29 · Son sürüm: python-3.12-sm80-3 (2026-12-18) · Son push: 2026-12-29 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): deneysel ve aktif — 9 Aralık 2026'da açıldı, son değişiklik 29 Aralık. Belgeler ve sınır notları incelendi, donanımda denenmedi.",
       "stars": 376,
@@ -4905,7 +4907,8 @@
         "Simülasyondan gerçeğe geçişi araştırmak.",
         "Tutma ve yerleştirme için sentetik veri üretmek.",
         "Işık veya yeni nesnenin başarıyı nasıl düşürdüğünü görmek.",
-        "MuJoCo'da küçük robot denemesi yapmak."
+        "MuJoCo'da küçük robot denemesi yapmak.",
+        "Az sayıda gerçek örnek varken yapay veri çeşitliliğinin etkisini incelemek."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 378 · Fork: 5 · Açık issue/PR: 0 · Son commit: 2026-12-15 · Son sürüm: yok · Son push: 2026-12-15 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): durgun araştırma sürümü — Belgeler ve sonuç tabloları incelendi. Simülasyon veya fiziksel robot çalıştırılmadı.",
       "stars": 378,
@@ -5122,7 +5125,8 @@
         "Oyun karakterine kısa hareket üretmek.",
         "Metinden yürüme, zıplama veya selamlaşma denemek.",
         "Hareketi farklı insansı iskelete aktarmak.",
-        "Az bellekli ekran kartında Kimodo kullanmak."
+        "Az bellekli ekran kartında Kimodo kullanmak.",
+        "Web sayfasındaki karaktere kısa bir karşılama hareketi eklemek."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 422 · Fork: 43 · Açık issue/PR: 0 · Son commit: 2026-12-18 · Son sürüm: yok · Son push: 2026-12-18 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): durgun — 18 Aralık 2026'da açıldı, aynı gün son kez değişti. Belgeler incelendi, hareket üretilmedi.",
       "stars": 422,
@@ -5446,7 +5450,8 @@
         "macOS ve Linux sistem çağrılarını araştırmak.",
         "Pi 5'te Metal ve Vulkan sınırlarını incelemek.",
         "Uyumluluk katmanının nasıl kurulduğunu öğrenmek.",
-        "Teknik gösterim hazırlamak."
+        "Teknik gösterim hazırlamak.",
+        "Mach sistem çağrılarının Linux'a nasıl eşlendiğini derste göstermek."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 378 · Fork: 43 · Açık issue/PR: 1 · Son commit: 2026-12-16 · Son sürüm: yok · Son push: 2026-12-16 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): durgun deney — 13 Aralık 2026'da açıldı, son değişiklik 16 Aralık. GPL-3.0-or-later beyanı README'de, ayrı lisans dosyası yok. Belgeler incelendi, Pi'ye kurulmadı.",
       "stars": 378,
@@ -8442,7 +8447,8 @@
         "İkon seçiciye çizerek arama eklemek.",
         "Adını bilmediğin simgeyi bulmak.",
         "Farklı ikon paketlerinde benzerleri aramak.",
-        "Bir simgenin çevrilmiş hâlini yakalamak."
+        "Bir simgenin çevrilmiş hâlini yakalamak.",
+        "Bir simgeye tıklayınca aynı ailedeki görsel benzerlerini göstermek."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 415 · Fork: 19 · Açık issue/PR: 1 · Son commit: 2026-12-11 · Son sürüm: v0.1.1 (2026-12-11) · Son push: 2026-12-11 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): durgun, küçük kapsamlı — 9 Aralık 2026'da açıldı, 0.1.1 yayımlandı, son değişiklik 11 Aralık. Belgeler incelendi, başarı oranı ölçülmedi.",
       "stars": 415,
@@ -9914,7 +9920,8 @@
         "Sesli asistanda mikrofonun dinlediğini belli etmek.",
         "Uzun işlemde ajanın çalıştığını göstermek.",
         "Kullanıcının bakmasını istediğin forma dikkat çekmek.",
-        "Kendi karakterine tepki eklemek."
+        "Kendi karakterine tepki eklemek.",
+        "Eğitim uygulamasında doğru cevaptan sonra kısa onay hareketi göstermek."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 419 · Fork: 36 · Açık issue/PR: 3 · Son commit: 2026-12-23 · Son sürüm: v0.3.0 (2026-12-23) · Son push: 2026-12-23 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): genç — 12 Aralık 2026'da açıldı, 0.3.0 yayımlandı, son değişiklik 23 Aralık. Belgeler incelendi, performans ölçülmedi.",
       "stars": 419,
@@ -10455,7 +10462,8 @@
         "Çok hızlı kayan günlük veya veri ekranı yapmak.",
         "Fotoğraf ve video düzenleyicisine özel tuval çizmek.",
         "SwiftUI'da zor olan arayüz hareketini denemek.",
-        "Metal ile uygulama arayüzü öğrenmek."
+        "Metal ile uygulama arayüzü öğrenmek.",
+        "Yüz binlerce satırlı kaydı kaydırırken takılma nedenini denemek."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 382 · Fork: 11 · Açık issue/PR: 0 · Son commit: 2026-12-30 · Son sürüm: v2.0.0 (2026-12-29) · Son push: 2026-12-30 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif, çok genç — 18 Aralık 2026'da açıldı ve 2.0.0'a geldi. Belgeler incelendi, örnek uygulama çalıştırılmadı.",
       "stars": 382,
