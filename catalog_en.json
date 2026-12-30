@@ -2312,7 +2312,7 @@
   "nightglass-afterstrike": {
     "subtitle": "11 timed attack effects for Three.js",
     "verdict_use": "If you know Three.js and want to adapt attack timing from real code.",
-    "verdict_skip": "If you want a game pack with sound, characters and lasting maintenance."
+    "verdict_skip": "If you want a game pack with characters, levels and lasting maintenance."
   },
   "poseidons-kiss": {
     "subtitle": "A two-dimensional study of toilet splashback",
