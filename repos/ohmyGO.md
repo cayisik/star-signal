@@ -3,32 +3,41 @@
 **Repo:** https://github.com/boracomet/ohmyGO · **Dil:** Go · **Lisans:** MIT
 
 ## Ne işe yarar?
-Go geliştirme rehberini bağımsız komut satırı araçlarıyla birleştirir. audit komutu sözdizimi ağacını tarayarak yok sayılan hata değerlerini işaretler.
+ohmyGO, yapay zekâ ajanlarının yazdığı Go kodunda sık çıkan hataları arayan komut satırı aracı ve ajan becerisidir. Yok sayılan hata, durmayan goroutine veya kitaplık içinde `panic` gibi 18 kuralı kontrol eder. `gate` komutu testleri ve diğer denetimleri tek sırada çalıştırır.
 
 ## Kullanım alanları
-- Ajanın yazdığı kodu incele.
-- Go’ya taşınan bir işlevin çıktısını karşılaştır.
+- Ajanın yazdığı Go kodunu denetlemek.
+- CI içinde ortak kalite kapısı kurmak.
+- Eski uygulamayı parça parça Go'ya taşımak.
+- Go önbelleğinin kapladığı yeri ölçmek.
 
 ## Avantajlar
-- Araçlar ajansız çalışır.
-- Taşıma rehberi önce profil çıkarmayı önerir.
+- **Kodun yapısını okur:** kurallar düz metin araması yerine Go sözdizimi ağacını kullanıyor.
+- **Eksik aracı gizlemez:** kurulu olmayan denetim `pass` değil `degraded` diye görünüyor.
+- **Yeni bağımlılığı fark eder:** ajanın eklediği paket önceki `go.mod` ile karşılaştırılıyor.
+- **Ajansız da çalışır:** tek Go programı; GitHub Action ve JSON çıktısı var.
 
 ## Dezavantajlar
-- Katı lint kuralları eski projelerde çok uyarı üretebilir.
-- Statik tarama tüm goroutine sızıntılarını yakalayamaz.
+- **Kanca kurulumu çökebilir:** ayar dosyasının içi yalnız `null` ise `hooks.Install` hata veriyor; düzeltme listesi açık ([#3](https://github.com/boracomet/ohmyGO/issues/3)).
+- **Windows testinde sorun var:** aynı incelemede `hooks.TestStop` başarısız olmuş.
+- **Puan kalite kanıtı değil:** 100 almak iş mantığının doğru olduğunu göstermez.
+- **Eski projede çok uyarı çıkarabilir;** hepsini aynı gün düzeltmek riskli olur.
+- **Bakım kısa:** 8 Aralık'tan beri ana dal değişmemiş.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **144** · Fork: **6** · Açık issue/PR: **0** · Son commit: [2026-12-08](https://github.com/boracomet/ohmyGO/commit/da37be8e19d9a715259c2c26d3ee485f0db5c95f) · Son sürüm: [v0.3.1](https://github.com/boracomet/ohmyGO/releases/tag/v0.3.1) (2026-12-07) · Son push: 2026-12-08 · Arşiv: hayır · [GitHub](https://github.com/boracomet/ohmyGO)
-- Değerlendirme (2026-12-28): 0.3 serisi yayımlanmış. Kuralları önce tek pakette dene.
+- **Veri tarihi 2026-12-30:** Yıldız: **146** · Fork: **6** · Açık issue/PR: **1** · Son commit: [2026-12-08](https://github.com/boracomet/ohmyGO/commit/da37be8e19d9a715259c2c26d3ee485f0db5c95f) · Son sürüm: [v0.3.1](https://github.com/boracomet/ohmyGO/releases/tag/v0.3.1) (2026-12-07) · Son push: 2026-12-08 · Arşiv: hayır · [GitHub](https://github.com/boracomet/ohmyGO)
+- Değerlendirme (2026-12-30): **durgun** — 5 Aralık 2026'da açıldı, son değişiklik 8 Aralık'ta; v0.3.1 yayımlandı. Belgeler ve kayıt incelendi, denetim çalıştırılmadı.
 
 ## Best practices
-- **Senaryo:** Denetim → **Nasıl kullanılır:** BLANK_ERROR_DROP uyarılarında dönüş değerinin türünü incele.
-- **Senaryo:** Taşıma → **Nasıl kullanılır:** Eski uygulamanın örnek çıktılarını test verisi olarak sakla.
+- **Senaryo:** İlk denetim → **Nasıl kullanılır:** `ohmygo audit --cwd` ile yalnız rapor al, otomatik düzeltmeyi sonraya bırak.
+- **Senaryo:** CI → **Nasıl kullanılır:** `gate` çıktısında `degraded` görürsen eksik aracı kur; bunu başarı sayma.
+- **Senaryo:** Taşıma → **Nasıl kullanılır:** Eski programın gerçek çıktılarını sakla ve her Go parçasını bunlarla karşılaştır.
 
 ## Alternatifler
-- **go vet** — standart kontroller.
-- **golangci-lint** — özelleştirilebilir lint.
+- **golangci-lint** — Geniş kural seçimi ve olgun Go denetimi istiyorsan.
+- **go vet** — Go ile gelen temel kontroller yeterliyse.
+- **Staticcheck** — Ajan akışı olmadan güçlü statik inceleme arıyorsan.
 
 ## Karar özeti
-- ✅ **Kullan:** Ajan ve ekip aynı kontrolleri çalıştıracaksa.
-- ❌ **Kullanma:** Yalnızca temel Go kontrolleri yeterliyse.
+- ✅ **Kullan:** Go kodunu ajanlarla yazıyor ve aynı denetimleri her değişiklikte çalıştırmak istiyorsan.
+- ❌ **Kullanma:** golangci-lint, yarış testi ve güvenlik taraması zaten CI'da düzenli çalışıyorsa.

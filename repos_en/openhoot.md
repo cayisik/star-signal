@@ -3,39 +3,41 @@
 **Repo:** https://github.com/etoilee-ai/openhoot · **Language:** Swift · **License:** MIT
 
 ## What does it do?
-Hold Right Option to speak. OpenHoot inserts text into the focused field on release and can remove repetitions locally.
+OpenHoot is a Mac dictation app that types your speech where the cursor is. Press Right Option and speak. Dictation offers English and Chinese. Speech becomes text locally; optional cloud proofreading tries to repair wrong names.
 
 ## Use cases
-- Draft emails.
+- Write email or notes by voice.
 - Use English product names in Chinese speech.
-- Capture both sides of a call with consent.
-- Punctuate spoken notes.
+- Record both sides of a call with permission.
+- Add punctuation to messy spoken notes.
 
 ## Pros
-- Works without an account after model download.
-- Offers Intel and Apple silicon builds.
-- Labels microphone and app audio separately.
-- Lets you undo cloud corrections.
+- **Works where you type:** text goes into the active field.
+- **There is an offline path:** dictate without an account after models download.
+- **Quick undo:** automatic correction offers Undo for five seconds.
+- **Intel is included:** separate packages cover both processor types.
 
 ## Cons
-- Requires macOS 15+.
-- Setup needs three permissions including screen recording.
-- Cloud proofreading needs Apple silicon and compatible Codex access.
-- This feature can send audio and text to OpenAI.
+- **Only two dictation languages:** choices are English and Chinese.
+- **Cloud correction is on by default:** with Codex connected, the full recording and draft may go to OpenAI; turn off `Enable proofreading` to stop it.
+- **Usage sharing is preselected:** clear the box during first setup if you do not want it.
+- **It can paste into the wrong place:** if you change apps or enter a password field, text may go there.
+- **It asks for three broad permissions:** setup includes screen and system audio even for dictation alone.
 
 ## Repo health
-- **Data as of 2026-12-28:** Stars: **113** · Forks: **2** · Open issues/PRs: **3** · Last commit: [2026-12-25](https://github.com/etoilee-ai/openhoot/commit/04af5e188c4abff1af261629d17bf411828c2f65) · Latest release: [v2026.12.99](https://github.com/etoilee-ai/openhoot/releases/tag/v2026.12.99) (2026-12-25) · Last push: 2026-12-25 · Archived: no · [GitHub](https://github.com/etoilee-ai/openhoot)
-- Assessment (2026-12-28): active. Test correction behavior in your editor on the latest build.
+- **Data as of 2026-12-30:** Stars: **115** · Forks: **2** · Open issues/PRs: **8** · Last commit: [2026-12-30](https://github.com/etoilee-ai/openhoot/commit/64399bc7e45fb42248bc7c284e6721f921c2618f) · Latest release: [v2026.12.99](https://github.com/etoilee-ai/openhoot/releases/tag/v2026.12.99) (2026-12-25) · Last push: 2026-12-30 · Archived: no · [GitHub](https://github.com/etoilee-ai/openhoot)
+- Assessment (2026-12-30): **active** — v2026.12.99 is available, last changed on December 30, 2026. The documentation was reviewed; dictation was not tested.
 
 ## Best practices
-- **Scenario:** Offline use → **How to use:** Download models and disable Enable proofreading under Capture.
-- **Scenario:** Wrong name → **How to use:** Click Undo within five seconds before typing again.
-- **Scenario:** Calls → **How to use:** Check You and Them labels on a short sample first.
+- **Scenario:** Private use → **How to use:** Turn off cloud proofreading and usage sharing before the first dictation.
+- **Scenario:** First test → **How to use:** Speak into an empty TextEdit document and leave the cursor in place until text appears.
+- **Scenario:** Call → **How to use:** Get permission from everyone and check `You` and `Them` on a short recording.
 
 ## Alternatives
-- **macOS Dictation** — for built-in input.
-- **MacWhisper** — for prerecorded files.
+- **macOS Dictation** — If you need another language and the built-in feature is enough.
+- **MacWhisper** — If you want to transcribe an existing audio file.
+- **VoiceInk** — If you want to compare another local dictation app on Mac.
 
 ## Verdict summary
-- ✅ **Use:** If you want to dictate English or Chinese directly into Mac apps.
-- ❌ **Skip:** If Turkish support is essential or you cannot grant screen recording access.
+- ✅ **Use:** If you dictate English or Chinese on a Mac and will set privacy options first.
+- ❌ **Skip:** If you need another language or cannot grant screen and audio access.

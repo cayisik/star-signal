@@ -1916,8 +1916,8 @@
   },
   "proof-of-humanity": {
     "subtitle": "An experimental Web4 platform for exploring archives and writing activity",
-    "verdict_use": "If you are experimenting with archives and writing signals.",
-    "verdict_skip": "If you need a definitive identity or authorship decision."
+    "verdict_use": "If you want to browse the old web or study limits of typing-rhythm checks.",
+    "verdict_skip": "If you will make final decisions about identity, exams or authorship."
   },
   "fast-justify": {
     "subtitle": "A TypeScript library for paragraph-wide justification on the web",
@@ -1976,13 +1976,13 @@
   },
   "problems-of-life": {
     "subtitle": "A research assistant that separates checked calculations from sourced claims",
-    "verdict_use": "If you want a record of which research steps were checked.",
-    "verdict_skip": "If you expect automatic experimental validation."
+    "verdict_use": "If you want checked, sourced and unknown parts separated in a scientific answer.",
+    "verdict_skip": "If you seek a medical decision, experimental proof or investment idea."
   },
   "direct-screen-sharing": {
     "subtitle": "Screen sharing between two Macs over Thunderbolt",
-    "verdict_use": "If you operate two adjacent compatible Macs from one display.",
-    "verdict_skip": "If you need internet access to a remote desktop or Intel Mac support."
+    "verdict_use": "If two Apple silicon Macs sit together and you want one display and a direct cable.",
+    "verdict_skip": "If remote access, Intel support or a trouble-free clipboard is essential."
   },
   "cpp-motion-guide": {
     "subtitle": "C++ scenes for rehearsing camera moves before AI video generation",
@@ -2011,8 +2011,8 @@
   },
   "ui-harness": {
     "subtitle": "MCP control of Chrome and native Mac apps",
-    "verdict_use": "If you need to cross between Chrome and desktop apps on a controlled Mac.",
-    "verdict_skip": "If broad desktop permissions are unacceptable."
+    "verdict_use": "If you will supervise work across Chrome and native apps in a separate Mac account.",
+    "verdict_skip": "If an agent must never approach personal accounts or password windows."
   },
   "rustjx": {
     "subtitle": "Server-rendered React with a Rust backend",
@@ -2021,8 +2021,8 @@
   },
   "cohere-asr.c": {
     "subtitle": "Local speech transcription with Cohere Transcribe 2 and Nano",
-    "verdict_use": "If you want local C inference with unconverted Cohere models.",
-    "verdict_skip": "If you need direct compressed audio input or a prebuilt application."
+    "verdict_use": "If you can build it and need fast local transcription of WAV in a supported language.",
+    "verdict_skip": "If your language is missing, you want a ready interface or long recordings must never fail."
   },
   "tear": {
     "subtitle": "Deterministic tests for concurrent operations",
@@ -2086,8 +2086,8 @@
   },
   "ohmyGO": {
     "subtitle": "checks for agent edits in Go projects",
-    "verdict_use": "Agents and people need shared checks.",
-    "verdict_skip": "Basic Go checks suffice."
+    "verdict_use": "If agents write your Go code and you want the same checks on every change.",
+    "verdict_skip": "If golangci-lint, race tests and security scans already run regularly in CI."
   },
   "playbanana3": {
     "subtitle": "browser-based 3D scenes from photos and depth maps",
@@ -2166,8 +2166,8 @@
   },
   "segsmith": {
     "subtitle": "Local photo segmentation from text prompts",
-    "verdict_use": "If you want a local first pass.",
-    "verdict_skip": "If you lack model access or need verified labels immediately."
+    "verdict_use": "If you want first labels without sending photos away and will check them by hand.",
+    "verdict_skip": "If you lack model access or expect definitive training data without human review."
   },
   "aperture": {
     "subtitle": "Security monitoring for AI agent activity across endpoints",
@@ -2291,8 +2291,8 @@
   },
   "DiskShelf": {
     "subtitle": "a Windows tool for comparing disk usage and organizing files",
-    "verdict_use": "If you want to track Windows disk usage and review proposed moves.",
-    "verdict_skip": "If you require signed installers or scans while the app is closed."
+    "verdict_use": "If you want to track disk growth on Windows and approve each move.",
+    "verdict_skip": "If you need a signed installer, one-click permanent cleaning or scans after exit."
   },
   "fcode": {
     "subtitle": "Rust coding agent with shared terminal and desktop sessions",
@@ -2306,8 +2306,8 @@
   },
   "embody": {
     "subtitle": "TestMu tools for giving agents cloud machines and real phones",
-    "verdict_use": "If an agent needs to observe app behavior across devices.",
-    "verdict_skip": "If builds must remain on premises."
+    "verdict_use": "If your agent must test devices you do not own and cloud use is acceptable.",
+    "verdict_skip": "If builds cannot leave your company or you count on free real phones."
   },
   "nightglass-afterstrike": {
     "subtitle": "11 timed attack effects for Three.js",
@@ -2346,8 +2346,8 @@
   },
   "openhoot": {
     "subtitle": "Offline English and Chinese dictation for Mac",
-    "verdict_use": "If you want to dictate English or Chinese directly into Mac apps.",
-    "verdict_skip": "If Turkish support is essential or you cannot grant screen recording access."
+    "verdict_use": "If you dictate English or Chinese on a Mac and will set privacy options first.",
+    "verdict_skip": "If you need another language or cannot grant screen and audio access."
   },
   "benson": {
     "subtitle": "A voice assistant that operates apps on your screen",
@@ -2366,8 +2366,8 @@
   },
   "project-blueprint": {
     "subtitle": "An agent skill for documenting scope and delivery before coding",
-    "verdict_use": "If people and agents need a shared phased plan tied to requirements.",
-    "verdict_skip": "If you have a small fix or nobody to review stages."
+    "verdict_use": "If you want approved documents to guide scope and agent tasks over several weeks.",
+    "verdict_skip": "If you are making a small fix or nobody will read and update the documents."
   },
   "cera": {
     "subtitle": "local-first shared memory for MCP agents with a compact project map, searchable archive and task handoffs",

@@ -3,32 +3,41 @@
 **Repo:** https://github.com/jaytel0/direct-screen-sharing · **Dil:** Swift · **Lisans:** MIT
 
 ## Ne işe yarar?
-İkinci Mac’in masaüstünü ana Mac’te Mission Control içinde 5K bir alan olarak açar. Aynı klavye ve fareyle iki bilgisayar arasında geçiş yapabilirsiniz.
+Direct Screen Sharing, iki Mac'i Thunderbolt kablosuyla bağlayıp ikinci Mac'in masaüstünü birincide 5K alan olarak açar. Ekran, klavye ve fare yalnız ana Mac'e bağlı kalır. Mission Control'de kaydırarak veya Dock simgesine basarak iki bilgisayar arasında geçersin.
 
 ## Kullanım alanları
-- Mac mini’yi dizüstünden yönetmek.
-- İki test makinesinde aynı arayüzü karşılaştırmak.
+- Mac mini'yi MacBook ekranından kullanmak.
+- Uzun derlemeyi ikinci Mac'te yürütmek.
+- Uygulamayı iki Mac'te sınamak.
+- Tek klavye ve ekranla iki Mac yönetmek.
 
 ## Avantajlar
-- Dock simgesiyle de geçiş yapılabilir.
-- Oturum açıldığında yeniden bağlanır.
+- **Ağa bağlı değil:** görüntü doğrudan kabloyla taşınıyor.
+- **Mac'in içine yerleşiyor:** ikinci masaüstü Mission Control'de duruyor.
+- **Yeniden bağlanıyor:** iki Mac oturum açınca eşleşmenin sürmesi hedeflenmiş.
+- **Kurulum kısa:** ana ve ikinci Mac seçilip bir kez onay veriliyor.
 
 ## Dezavantajlar
-- Apple Silicon ve macOS 14 veya üstü gerekir.
-- Kablo doğrudan iki Mac’e takılmalı. Monitör veya hub üzerinden bağlantı desteklenmiyor.
+- **Kopyala ve yapıştır hatası açık:** ikinci Mac'in kendi uygulamaları arasında ana Mac'in panosu yapıştırılabiliyor ([#6](https://github.com/jaytel0/direct-screen-sharing/issues/6)).
+- **Panodaki özel veri karışabilir:** ikinci Mac'te yapıştırmadan önce içeriği kontrol et.
+- **Kablo doğrudan takılmalı:** monitör, hub veya dock üzerinden kurulum önerilmiyor.
+- **Yalnız Apple silicon:** Intel Mac ve macOS 14 öncesi dışarıda.
+- **Geniş izin ister:** ekran kaydı ve giriş denetimi verilen uygulama hassas içeriği görebilir.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **141** · Fork: **8** · Açık issue/PR: **6** · Son commit: [2026-12-14](https://github.com/jaytel0/direct-screen-sharing/commit/c389a715ee5080c5fea7f0ef6640400330823426) · Son sürüm: [v0.7.0](https://github.com/jaytel0/direct-screen-sharing/releases/tag/v0.7.0) (2026-12-14) · Son push: 2026-12-14 · Arşiv: hayır · [GitHub](https://github.com/jaytel0/direct-screen-sharing)
-- Değerlendirme (2026-12-28): Yakın tarihli 0.7 sürümü var. Pano davranışıyla ilgili açık bildirim bulunuyor.
+- **Veri tarihi 2026-12-30:** Yıldız: **143** · Fork: **8** · Açık issue/PR: **1** · Son commit: [2026-12-29](https://github.com/jaytel0/direct-screen-sharing/commit/2944722baf8a5d168a7445d7630ffa150cb4a223) · Son sürüm: [v0.7.0](https://github.com/jaytel0/direct-screen-sharing/releases/tag/v0.7.0) (2026-12-14) · Son push: 2026-12-29 · Arşiv: hayır · [GitHub](https://github.com/jaytel0/direct-screen-sharing)
+- Değerlendirme (2026-12-30): **etkin** — v0.7.0 yayımlanmış, son değişiklik 29 Aralık 2026'da. Belgeler ve kayıt incelendi, iki Mac arasında kurulmadı.
 
 ## Best practices
-- **Senaryo:** Eşleştirme → **Nasıl kullanılır:** Ekranın bağlı olduğu cihazı Main Mac seçin ve diğerinde Pair & Allow ile onaylayın.
-- **Senaryo:** Kabul testi → **Nasıl kullanılır:** Oturumu yeniden açıp bağlantıyı ve iki yönde metin kopyalamayı sınayın.
+- **Senaryo:** Bağlantı → **Nasıl kullanılır:** Thunderbolt kablosunu iki Mac'e doğrudan tak, sonra ana cihazı seç.
+- **Senaryo:** Pano testi → **Nasıl kullanılır:** Her Mac'te farklı bir sözcük kopyala ve iki yönde yapıştırmayı dene.
+- **Senaryo:** Günlük kullanım → **Nasıl kullanılır:** Uzaktan erişim için macOS Ekran Paylaşımı'nı yedek yol olarak açık tut.
 
 ## Alternatifler
-- **macOS Ekran Paylaşımı** — ağ üzerinden erişim.
-- **Universal Control** — ayrı ekranlarda ortak klavye ve fare.
+- **macOS Ekran Paylaşımı** — Aynı ağdan ek uygulama kurmadan bağlanacaksan.
+- **Universal Control** — İki Mac'in de kendi ekranı varsa ve klavye paylaşmak yeterliyse.
+- **Jump Desktop** — İnternet üzerinden veya farklı sistemlerden bağlanacaksan.
 
 ## Karar özeti
-- ✅ **Kullan:** Yan yana duran iki uyumlu Mac’i tek ekrandan yönetiyorsan.
-- ❌ **Kullanma:** İnternet üzerinden erişim veya Intel Mac desteği gerekiyorsa.
+- ✅ **Kullan:** Yan yana duran iki Apple silicon Mac'i tek ekran ve doğrudan kabloyla kullanacaksan.
+- ❌ **Kullanma:** Uzak erişim, Intel desteği veya sorunsuz pano senin için şartsa.
