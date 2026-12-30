@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30 13:14",
+  "generated": "2026-12-30 13:20",
   "source": "repos/*.md",
   "count": 480,
   "themes": {
@@ -1227,7 +1227,7 @@
       "health": "Veri tarihi 2026-12-30: Yıldız: 18 · Fork: 5 · Açık issue: 0 · Açık PR: 8 · Son commit: 2026-12-29 · Son sürüm: v0.1.2 (2026-12-29) · Son push: 2026-12-29 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif ama çok genç — 29 Aralık'ta açıldı, aynı gün üç sürüm (v0.1.2'de 57 yerel test geçtiği yazıyor); CI üç işletim sisteminde Node 22 koşuyor, tek birleştirilmiş katkıcı ve bekleyen 8 PR ile tempo tek kişiye bağlı.",
       "stars": 18,
       "verdict_use": "Tek makinede birden çok MCP ajanını aynı projede dönüşümlü kullanıyor, her oturumda bağlamı yeniden anlatmak token/zaman yiyorsa ve pilotla başlayıp doctor/konsolla izleyeceksen; hafif, yerel, 4 araçlı ortak bellek istiyorsan.",
-      "verdict_skip": "Bir günlük v0.1.2'yi tek geliştiriciyle kritik/çok kullanıcılı işin tek bellek kaynağı yapacaksan; çok cihaz senkronu şartsa (PR #4 açık); düz metin varsayılanı ya da anahtar kaybı riskini kaldıramayacaksan; ya da tek ajanlı küçük projede CLAUDE.md yeterliyse.",
+      "verdict_skip": "Bir günlük v0.1.2'yi tek geliştiriciyle kritik/çok kullanıcılı işin tek bellek kaynağı yapacaksan; çok cihaz senkronu şartsa (PR #4 açık); şifreli depoya bugün güvenmen gerekiyorsa (#2 ve #3 açık); düz metin varsayılanı ya da anahtar kaybı riskini kaldıramayacaksan; ya da tek ajanlı küçük projede CLAUDE.md yeterliyse.",
       "theme": "hafiza",
       "file": "repos/cera.md"
     },
@@ -1613,8 +1613,8 @@
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 1.724 · Fork: 218 · Açık issue: 7 · Açık PR: 11 · Son commit: 2026-10-06 · Son sürüm: v1.4.0 (2026-10-06) · Son push: 2026-10-14 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): bakımda ama yavaşlamış — v1.4.0 sonrası ~12 hafta sessizlik, CI Ubuntu/macOS'ta Node 24/26 koşuyor; tempo tek baskın geliştiriciye (60 katkı) ve ikinci katkıcıya (29) bağlı görünüyor.",
       "stars": 1724,
-      "verdict_use": "Claude Code içinde videoyu gösterip soru sormak istiyorsanız — hata kaydı, tutorial, YouTube özeti — ve maliyet/gizlilik dengesini backend seçimiyle (Gemini ücretsiz katmanı ya da yerel Whisper) kendiniz ayarlayacaksanız.",
-      "verdict_skip": "Hızlı hareket/ince detayda eksiksiz \"izleme\", gerçek zamanlı analiz ya da çok uzun videoda tam kapsama bekliyorsanız; Gemini backend'ini #83 düzelmeden kritik akışta kullanacaksanız; ya da Claude Code dışındaki bir ana akışın bel kemiği olacaksa (plugin/skill Claude'a yazılmış).",
+      "verdict_use": "Claude Code içinde videoyu gösterip soru sormak istiyorsanız — hata kaydı, tutorial, YouTube özeti — ve maliyet/gizlilik dengesini backend seçimiyle kendiniz ayarlayacaksanız; bugün en sorunsuz görünen yol yerel whisper.cpp.",
+      "verdict_skip": "Hızlı hareket/ince detayda eksiksiz \"izleme\", gerçek zamanlı analiz ya da çok uzun videoda tam kapsama bekliyorsanız; Gemini backend'inin kutudan çıktığı gibi çalışmasını bekliyorsanız (#83 açık); ya da Claude Code dışındaki bir ana akışın bel kemiği olacaksa (plugin/skill Claude'a yazılmış).",
       "theme": "video",
       "file": "repos/claude-video-vision.md"
     },
@@ -3260,9 +3260,9 @@
       "url": "https://github.com/Leonxlnx/earshot",
       "language": "Python",
       "license": "MIT (modeller: CLAP Apache-2.0, AST BSD-3-Clause)",
-      "summary": "earshot, kodlama ajanına ses yapar ve yaptığı sesi dinler: ajanın sözle tarifini (\"çakılda üç adım\") 922 tasarımlık katalogdan (384 aile: arayüz sesleri, günlük foley, ambiyans, oyun sesleri, chiptune, davullar, film/hareket efektleri, üç kısa müzik döngüsü) eşleştirip koddan yeni bir çekim renderlar. Katalogda olmayanı earshot build kayıt parçalarından tarif (reçete) kurar — 99 tariflik kitâbı…",
+      "summary": "earshot, kodlama ajanına ses yapar ve yaptığı sesi dinler: ajanın İngilizce tarifini (\"three footsteps on gravel\", çakılda üç adım) 922 tasarımlık katalogdan (384 aile: arayüz sesleri, günlük foley, ambiyans, oyun sesleri, chiptune, davullar, film/hareket efektleri, üç kısa müzik döngüsü) eşleştirip koddan yeni bir çekim renderlar. Katalogda olmayanı earshot build kayıt parçalarından tarif…",
       "use_cases": [
-        "Oyun, uygulama ve film için ses efektini sözle isteme: \"earshot make 'üç adım çakılda'\" tek çağrıda varyasyonlar üretir",
+        "Oyun, uygulama ve film için ses efektini sözle isteme: earshot make \"three footsteps on gravel\" tek çağrıda ses üretir",
         "Katalogda olmayan sesi parçalardan kurma: earshot build kayıt parçalarını bulur, reçeteyle dizer, dinleme modeliyle ayarlar",
         "Ajanın ürettiği arayüz seslerinin kalitesini ölçme: match/rank verdict ve z skoruyla alternatifleri karşılaştırma",
         "Uzun kayıtlarda belirli sesi/anı bulma; podcast/video kurgusuna işaret çıkarma",
@@ -3270,8 +3270,8 @@
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 8.167 · Fork: 697 · Açık issue: 1 · Açık PR: 24 · Son commit: 2026-12-19 · Son sürüm: v1.0.0 (2026-11-20) · Son push: 2026-12-19 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif ama sürüm sonrası yavaşlamış — v1.0.0 20 Kasım'da çıktı, 19 Aralık'tan beri kod değişikliği yok (son commit sponsorluk docs'u); yıldız 22 Aralık'taki 7.624'ten 8.167'ye çıktı, 24 açık PR tek geliştiricide kuyruk oluşturuyor.",
       "stars": 8167,
-      "verdict_use": "Ajan-driven oyun/uygulama/film projende sözle arayüz ve foley sesi üretmek, katalog dışı sesi parçalardan kurmak, CPU-only yerel çalışmak ve senkron/uyum gibi ölçülebilir kontrolleri otomatikleştirmek istiyorsan.",
-      "verdict_skip": "Yaratıcı ses tasarımı kararını (tat, marka tonu, ruh hali) ajanın vermesini bekliyorsan; konuşma/şarkı/melodi üretimi ya da müzikal besteleme istiyorsan (üç kısa döngü dışında müzik yok); 14 kHz üstü kritikse; ya da GUI'li bir ses editörü arıyorsan.",
+      "verdict_use": "Ajanla yürüyen oyun/uygulama/film projende sözle arayüz ve foley sesi üretmek, katalog dışı sesi parçalardan kurmak, CPU-only yerel çalışmak ve senkron/uyum gibi ölçülebilir kontrolleri otomatikleştirmek istiyorsan.",
+      "verdict_skip": "Türkçe isteklerle doğrudan çalışmasını bekliyorsan; Yaratıcı ses tasarımı kararını (tat, marka tonu, ruh hali) ajanın vermesini bekliyorsan; konuşma/şarkı/melodi üretimi ya da müzikal besteleme istiyorsan (üç kısa döngü dışında müzik yok); 14 kHz üstü kritikse; ya da GUI'li bir ses editörü arıyorsan.",
       "theme": "ses",
       "file": "repos/earshot.md"
     },
@@ -3906,7 +3906,7 @@
         "Siteyi gezip kırık link, yönlendirme zinciri ve yinelenen başlıkları çıkarmak.",
         "CI'da puan eşiğin altına düşünce dağıtımı durdurmak."
       ],
-      "health": "Veri tarihi 2026-12-30: Yıldız: 5 · Fork: 0 · Açık issue/PR: 0 · Son commit: 2026-12-29 · Son sürüm: v4.2.0 (2026-12-27; son etiket v4.5.0) · Son push: 2026-12-29 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif — repo 25 Aralık 2026'da açıldı, 44 commit'in 43'ü tek geliştiriciden; son CI çalışması başarılı. Uzun vadeli bakım henüz kanıtlanmadı.",
+      "health": "Veri tarihi 2026-12-30: Yıldız: 5 · Fork: 1 · Açık issue/PR: 1 · Son commit: 2026-12-29 · Son sürüm: v4.2.0 (2026-12-27; son etiket v4.5.0) · Son push: 2026-12-29 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif — repo 25 Aralık 2026'da açıldı, 44 commit'in 43'ü tek geliştiriciden; son CI çalışması başarılı. Uzun vadeli bakım henüz kanıtlanmadı.",
       "stars": 5,
       "verdict_use": "Kurulumsuz, ücretsiz ve Türkçe bir teknik SEO/bot erişimi kontrol listesi istiyorsan ve puanı hedef değil ipucu olarak okuyacaksan.",
       "verdict_skip": "Yapay zekâ yanıtlarında gerçekten ne kadar göründüğünü ölçmek, sıralama garantisi almak veya oturmuş, ekip destekli bir araca bağlanmak istiyorsan.",
@@ -5701,7 +5701,7 @@
       "url": "https://github.com/owoevan-dev/music-skill",
       "language": "Python",
       "license": "MIT (üç plugin hostu GPL-3.0; örnekler CC0)",
-      "summary": "Bir Agent Skill (Claude Code/Codex'te plugin, diğer ajanlarda npx skills): ajana düz sözle istediğiniz müziği söylersiniz, ajan her notu proje dosyasına yazar, sistem partitürü plana ve enstrümanların tuş aralıklarına karşı denetler, örneklenmiş enstrümanlar ve synth'lerle çalıp miks/master yapar, bölümleri ölçüp sürümler arası farkı çıkarır. Ses üreten bir model yoktur — \"üretme, beste ile\".…",
+      "summary": "Bir Agent Skill (Claude Code/Codex'te plugin, diğer ajanlarda npx skills): ajana düz sözle istediğiniz müziği söylersiniz, ajan her notu proje dosyasına yazar, sistem partitürü plana ve enstrümanların tuş aralıklarına karşı denetler, örneklenmiş enstrümanlar ve synth'lerle çalıp miks/master yapar, bölümleri ölçüp sürümler arası farkı çıkarır. Ses üreten bir model yoktur — \"üretme, bestele\".…",
       "use_cases": [
         "Oyun müziği: RPG kasaba teması, korku sahnesi loop'u (Godot/RPG Maker'ın aradığı WAV/Ogg loop noktalarıyla), katmanlı oyun döngüleri",
         "Video açılış/doküman fonu: anime açılış tarzı TV boyu parça, başlık ekranı için 90 saniyelik enstrümantal",
@@ -5712,7 +5712,7 @@
       "health": "Veri tarihi 2026-12-30: Yıldız: 533 · Fork: 57 · Açık issue: 0 · Açık PR: 0 · Son commit: 2026-12-29 · Son sürüm: v0.20.0 (2026-12-29) · Son push: 2026-12-29 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif — 29 Aralık'ta v0.20.0 ve aynı gün README güncellemesi çıktı; tek katkıcı, proje 2 Kasım 2026'da açıldı (~8 hafta) ve hâlâ 0.x bandında.",
       "stars": 533,
       "verdict_use": "Oyun/videoya enstrümantal fon müziği üretip MIDI/stem olarak düzenlemek, loop noktalarını motora gömmek ve lisansı temiz CC0 bankalarla atıfsız kullanmak istiyorsanız; sonucu kulağınızla yargılamaya hazırsanız.",
-      "verdict_skip": "Vokal/şarkı sözü bekliyorsanız (yalnız enstrümantal), ajanın \"dinleyip beğenmesini\" karar sanacaksanız, 10 GB+ kuruluma ya da 10–80 dakikalık üretim turlarına yer/zamanınız yoksa, ya da tel gitar/koro/Doğu Asya enstrümanları şartsa.",
+      "verdict_skip": "Vokal/şarkı sözü bekliyorsanız (yalnız enstrümantal), ajanın \"dinleyip beğenmesini\" karar sanacaksanız, 10 GB+ kuruluma ya da 10–80 dakikalık üretim turlarına yer/zamanınız yoksa, ya da çelik telli akustik gitar, koro veya erhu/đàn tranh dışındaki Doğu Asya enstrümanları şartsa.",
       "theme": "ses",
       "file": "repos/music-skill.md"
     },
@@ -8097,10 +8097,10 @@
         "Hazır iş akışları: /tutorial, /podcast, /product-demo, /vlog, /short (dikey Short), /clips (15–90 sn klipler), renk dönüşümü (S-Log/Apple Log/HLG)",
         "NLE'ye devir: FCPXML (Resolve/FCP), Premiere XML/OTIO handoff klasörü, işlenmiş sesi WAV ayrı dosyalarla"
       ],
-      "health": "Veri tarihi 2026-12-30: Yıldız: 2.237 · Fork: 259 · Açık issue: 4 · Açık PR: 3 · Son commit: 2026-12-29 · Son sürüm: v0.1.1687 (2026-12-29, 8 asset) · Son push: 2026-12-29 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif, çok hızlı ama erken — 13 Kasım'da açıldı, 7 haftada 1.687 build sürümüne ulaştı; 29 Aralık'ta üç sürüm birden çıktı, geliştirme tek baskın geliştiricinin temposuna bağlı.",
+      "health": "Veri tarihi 2026-12-30: Yıldız: 2.237 · Fork: 259 · Açık issue: 4 · Açık PR: 3 · Son commit: 2026-12-29 · Son sürüm: v0.1.1687 (2026-12-29, 8 asset) · Son push: 2026-12-29 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif, çok hızlı ama erken — 13 Kasım'da açıldı, 7 haftada 1.687 build sürümüne ulaştı; 29 Aralık'ta altı sürüm birden çıktı, geliştirme tek baskın geliştiricinin temposuna bağlı.",
       "stars": 2237,
       "verdict_use": "Konuşan kafa/podcast/ders ham görüntülerinizde sohbetle retake-dolgu-ölü hava kesimi yaptırmak, her kesiyi orijinaliyle karşılaştırıp onaylamak ve kendi model planınızı kullanmak istiyorsanız.",
-      "verdict_skip": "Sinematik kurgu/renk ana işinizse (NLE'ye devredin), kendi model/API hesabınız yoksa ya da görüntü/sesinizin bulut modele gitmesini istemiyorsanız, Türkçe ağırlıklı içerikte kelime zamanlamasına güvenecekseniz, ya da erken sürümün günlük değişim hızını kaldıramayacaksanız.",
+      "verdict_skip": "Sinematik kurgu/renk ana işinizse (NLE'ye devredin), model/API hesabınız yoksa ve Ollama/LM Studio ile yerel model kurmayacaksanız (buluta veri göndermemenin yolu da budur), Türkçe ağırlıklı içerikte kelime zamanlamasına güvenecekseniz, ya da erken sürümün günlük değişim hızını kaldıramayacaksanız.",
       "theme": "video",
       "file": "repos/scarlet.md"
     },

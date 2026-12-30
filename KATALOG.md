@@ -1,6 +1,6 @@
 # Star Signal kataloğu
 
-> Üretildi: 2026-12-30 13:14 · Kaynak: `repos/*.md` (480 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-30 13:20 · Kaynak: `repos/*.md` (480 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
@@ -29,7 +29,7 @@ _TTS, STT, dikte, ses analizi ve üretimi_
 - **cohere-asr.c** — C ile yazılan motor özgün BF16 model dosyalarını doğrudan okur. Ses kayıtlarını yerel olarak metne çevirir ve isteğe bağlı sözcük zamanları üretir. · [repo](https://github.com/antirez/cohere-asr.c) · C · MIT · ⭐ 117
 - **crisperwhisper-turkce-kelime-zamani** — Konuşmayı olduğu gibi yazan (verbatim) bir konuşma-metin hattı: dolgu sesleri, yanlış başlangıçlar ve tekrarlar korunuyor. CrisperWhisper 2.0 Turbo… · [repo](https://github.com/alexturkey/crisperwhisper-turkce-kelime-zamani) · Python · Apache-2.0 (kod) / model ağırlıkları ticari kullanıma kapalı · ⭐ 134
 - **dardo** — Dardo, Mac'te konuşarak söylediğiniz işi ekranı okuyup fare ve klavyeyle yapan açık kaynak bir masaüstü ajanıdır (computer use — ekranı görüp… · [repo](https://github.com/manurueda/dardo) · Rust · MIT · ⭐ 202
-- **earshot** — earshot, kodlama ajanına ses yapar ve yaptığı sesi dinler: ajanın sözle tarifini ("çakılda üç adım") 922 tasarımlık katalogdan (384 aile: arayüz… · [repo](https://github.com/Leonxlnx/earshot) · Python · MIT (modeller: CLAP Apache-2.0, AST BSD-3-Clause) · ⭐ 8.167
+- **earshot** — earshot, kodlama ajanına ses yapar ve yaptığı sesi dinler: ajanın İngilizce tarifini ("three footsteps on gravel", çakılda üç adım) 922 tasarımlık… · [repo](https://github.com/Leonxlnx/earshot) · Python · MIT (modeller: CLAP Apache-2.0, AST BSD-3-Clause) · ⭐ 8.167
 - **Echo** — Echo ekranı inceleyip fare ve klavyeyle uygulamalarda işlem yapar. Örneğin bir klasördeki dosyaları düzenleyip sonuçları Excel tablosuna aktarabilir. · [repo](https://github.com/deegolol/echo) · Python · MIT · ⭐ 169
 - **firing-order** — Firing Order, terminalde (en az 80×24) gerçek motoru sürüyormuş gibi gazlayabildiğiniz bir oyuncak/simülatordur; her ses önceden kaydedilmiş örnekler… · [repo](https://github.com/Meenic/firing-order) · C++ · MIT · ⭐ 482
 - **Hover** — Hover komutu seçtiğiniz modele iletir ve ekrandaki hedefi bulur. Rust katmanı eylemi denetler, ardından uygulama neyin değiştiğini gösterir. · [repo](https://github.com/promptadvisers/hover) · Rust · MIT · ⭐ 184
