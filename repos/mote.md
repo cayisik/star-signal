@@ -3,32 +3,41 @@
 **Repo:** https://github.com/3merillon/mote · **Dil:** TypeScript · **Lisans:** MIT
 
 ## Ne işe yarar?
-mote araziyi yoğunluk alanından ürettiği Gauss noktalarıyla çizer. Kamera yörüngeden zemine inerken aynı dünya farklı ölçeklerde görülebilir.
+mote, tarayıcıda Dünya boyutunda bir gezegen çizen deneysel WebGPU motorudur. Uzaydan yere inebilir, kayaların yanından geçebilir ve 138 kilometre yüksekliğindeki taş ağaçta yürüyebilirsin. Arazi hazır fotoğraf veya üçgen modelden değil, hareket ettikçe ekran kartının ürettiği küçük renkli noktalardan oluşur. Kaya türlerini ve ışığı değiştirebilirsin.
 
 ## Kullanım alanları
-- Kayalık çıkıntıların yakından görünümünü incelemek.
-- WGSL ile işlemsel arazi çizimini araştırmak.
+- Büyük ölçekli prosedürel arazi tekniğini incelemek.
+- WebGPU ve WGSL öğrenmek.
+- Tarayıcı ekran kartını gerçek bir yükle sınamak.
+- Bilim kurgu gezegeni için görsel fikir üretmek.
 
 ## Avantajlar
-- Önceden fotoğraf çekmek veya model eğitmek gerekmez.
-- Zemin için üçgen ağ kurmaz ve noktaları sıralamaz.
+- **Yörüngeden çakıla tek dünya:** farklı ölçeklerde kesintisiz gezilebiliyor.
+- **Tutarlı yüzey:** yürüme, gölge ve görünüm aynı alanı kullanıyor.
+- **Değiştirilebilir:** kaya özellikleri tarayıcı konsolundan denenebiliyor.
+- **Ölçüm aracı var:** aynı rota üzerinde kare süresi alınabiliyor; lisans MIT.
 
 ## Dezavantajlar
-- Proje masaüstü Chrome veya Edge 157+ istiyor. Telefonlar, Safari ve Firefox desteklenmiyor.
-- 1080p için yaklaşık 4,2 GB GPU belleği ve çalışma grubu başına 25 KB bellek gerekiyor.
+- **Güçlü masaüstü ister:** yalnız uyumlu Chrome veya Edge 157+; telefon, Safari ve Firefox desteklenmiyor.
+- **Yaklaşık 4,18 GB ekran belleği kullanıyor;** ilk açılışta gölgelendirici derlemesi beklenir.
+- **Hazır oyun motoru değil:** fizik, içerik düzenleme ve dağıtım araçları sınırlı.
+- **Ana sürümde okyanus, orman ve bulut yok;** topluluk dalında deneniyor.
+- **Hız tek örnekten:** RTX 3080'de 6,79 ms ortanca değer başka kartlara genellenemez.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **418** · Fork: **41** · Açık issue/PR: **0** · Son commit: [2026-12-25](https://github.com/3merillon/mote/commit/fedd04126c348c56aa9ec6435c20f9572a2c4c79) · Son sürüm: yok · Son push: 2026-12-25 · Arşiv: hayır · [GitHub](https://github.com/3merillon/mote)
-- Değerlendirme (2026-12-28): Paketlenmiş sürüm yok. Son değişiklik topluluk dalına bağlantı ekliyor.
+- **Veri tarihi 2026-12-30:** Yıldız: **470** · Fork: **52** · Açık issue/PR: **0** · Son commit: [2026-12-29](https://github.com/3merillon/mote/commit/c1b024094695a64382b2f29a1a66534f7f07f42d) · Son sürüm: yok · Son push: 2026-12-29 · Arşiv: hayır · [GitHub](https://github.com/3merillon/mote)
+- Değerlendirme (2026-12-30): **genç** — 19 Aralık 2026'da açıldı, son değişiklik 29 Aralık. Belgeler incelendi, motor bilgisayarda çalıştırılmadı.
 
 ## Best practices
-- **Senaryo:** Uyumluluk → **Nasıl kullanılır:** Önce adaptörün maxComputeWorkgroupStorageSize sınırını kontrol edin.
-- **Senaryo:** Bellek baskısı → **Nasıl kullanılır:** ?room=1 ile araziye ayrılan alanı yarıya indirip aynı rotayı deneyin.
+- **Senaryo:** Uyumluluk → **Nasıl kullanılır:** Önce canlı sayfayı aç; hata olursa çalışma grubu belleğinin 25 KB desteğini kontrol et.
+- **Senaryo:** Hız → **Nasıl kullanılır:** Aynı pencere boyutunda hazır ölçümü üç kez çalıştır, sekmeyi açık tut.
+- **Senaryo:** Bellek azsa → **Nasıl kullanılır:** `?room=1` ile arazi payını düşür ve görüntüde eksik bölge olup olmadığına bak.
 
 ## Alternatifler
-- **CesiumJS** — coğrafi verileri küre üzerinde göstermek için.
-- **Three.js** — genel amaçlı web sahneleri için.
+- **CesiumJS** — Gerçek dünya haritası ve koordinat gerekiyorsa.
+- **Three.js** — Farklı cihazlarda çalışan genel 3B sahne istiyorsan.
+- **terrabanana** — Renkli eskizden arazi fikri çıkarmak yetiyorsa.
 
 ## Karar özeti
-- ✅ **Kullan:** Güçlü bir masaüstü GPU’da işlemsel arazi çizimini araştırıyorsan.
-- ❌ **Kullanma:** Mobil tarayıcılara da ulaşman gerekiyorsa.
+- ✅ **Kullan:** Güçlü masaüstünde yeni nesil arazi çizimini öğrenmek veya göstermek istiyorsan.
+- ❌ **Kullanma:** Mobil ziyaretçiler, gerçek coğrafya veya hazır oyun geliştirme araçları gerekiyorsa.

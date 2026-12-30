@@ -3,37 +3,41 @@
 **Repo:** https://github.com/portable-markdown/pmd-rs · **Dil:** Rust · **Lisans:** MIT
 
 ## Ne işe yarar?
-pmd-rs, Portable Markdown biçiminin referans uygulamasıdır. Sayfa düzenini belgeye kaydedebilir ve PDF ya da SVG üretmeden önce içerikle hâlâ uyumlu olduğunu denetleyebilirsiniz.
+pmd-rs, Portable Markdown (PMD) adlı belge biçiminin Rust ile yazılmış ana aracıdır. PMD, okunabilir metnin yanında sayfaların tam yerleşimini de saklayabilir. Araç Markdown'ı bu biçime çevirir, yerleşimin metinle hâlâ uyuştuğunu denetler ve PDF veya SVG üretir. Form alanı doldurma ve tablo hesaplarını yenileme komutları da var.
 
 ## Kullanım alanları
-- Sürüm notlarını PDF olarak dağıtmak.
-- Form şablonundan kişiye özel belge üretmek.
-- Web önizlemesi için her sayfayı SVG olarak almak.
+- Not veya kılavuzu tekrar üretilebilir PDF'ye çevirmek.
+- Belgenin son değişiklikten sonra kaydığını yakalamak.
+- Form şablonunu komut satırından doldurmak.
+- Tarayıcıda sayfaları SVG olarak göstermek.
 
 ## Avantajlar
-- Ayrıştırıcı harici bağımlılık gerektirmez.
-- WebAssembly modülü aynı kodu tarayıcıya taşır.
-- Yazma yarıda kalırsa eski çıktı korunur.
+- **Uyumsuz yerleşimi engeller:** metin değişmiş ama kayıtlı sayfa eskiyse normal çıktı üretmez.
+- **Tek kaynak:** metin ve sayfa düzeni aynı okunabilir dosyada kalabilir.
+- **Güvenli yazma:** işlem yarım kalırsa önceki dosya korunuyor.
+- **Her yerde kullanılabilir:** komut satırı ve WebAssembly aynı çekirdeği paylaşıyor; lisans MIT.
 
 ## Dezavantajlar
-- PMD daha katı sözdizimi kullanır. Kaynağın biçimlendirmesi değişebilir.
-- Test örnekleri ayrı bir Git alt modülündedir.
-- `--as-recorded` güncelliğini yitirmiş bir düzeni denetlemeden çizebilir.
+- **Markdown'dan daha katı:** HTML ve bazı yazımlar düz metne dönüşür; kaynağın biçimi değişir.
+- **Dil desteği eksik:** yerleşik yazı tipleri `œ` gibi harfler için belgeyi reddedebiliyor ([#7](https://github.com/portable-markdown/pmd-rs/issues/7)); Çince, Japonca ve Korece yazı tipi yok.
+- **Matematik çizimi tamamlanmamış;** katkı PR olarak bekliyor.
+- **`--as-recorded` denetimi atlar:** eski yerleşimi yeni metin sanabilirsin.
+- **Yeni biçim:** alıcının PMD görüntüleyicisi olmayabilir; paylaşımda PDF gerekir. Hazır sürüm yok.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **508** · Fork: **22** · Açık issue/PR: **4** · Son commit: [2026-12-23](https://github.com/portable-markdown/pmd-rs/commit/19c7a36d85b435e87b32398a389c2f27dcedbf6c) · Son sürüm: yok · Son push: 2026-12-23 · Arşiv: hayır · [GitHub](https://github.com/portable-markdown/pmd-rs)
-- Değerlendirme (2026-12-28): Aktif. GitHub sürümü yayımlanmadığından tekrarlanabilir derlemeler için commit sabitleyin.
+- **Veri tarihi 2026-12-30:** Yıldız: **512** · Fork: **23** · Açık issue/PR: **5** · Son commit: [2026-12-30](https://github.com/portable-markdown/pmd-rs/commit/049de689500be2c2b7e80f6e6b7f09ac986185f9) · Son sürüm: yok · Son push: 2026-12-30 · Arşiv: hayır · [GitHub](https://github.com/portable-markdown/pmd-rs)
+- Değerlendirme (2026-12-30): **genç, orta tempoda** — 11 Aralık 2026'da açıldı, son değişiklik 23 Aralık. Belgeler ve kayıtlar incelendi, belge derlenmedi.
 
 ## Best practices
-- **Senaryo:** Dönüşüm → **Nasıl kullanılır:** `pmd compile notes.md notes.pmd` sonrasında dipnotları karşılaştırın.
-- **Senaryo:** Yayın → **Nasıl kullanılır:** PDF üretmeden önce `pmd check notes.pmd` çalıştırın.
-- **Senaryo:** Form → **Nasıl kullanılır:** `fill` çıktısını ayrı dosyaya yazıp şablonu koruyun.
+- **Senaryo:** Türkçe belge → **Nasıl kullanılır:** ğ, ı, İ, ş ve tabloları içeren kısa dosyayı çevir, PDF'yi gözle kontrol et.
+- **Senaryo:** Yayın → **Nasıl kullanılır:** PDF'den hemen önce `pmd check` çalıştır; `--as-recorded` seçeneğini otomasyonda kullanma.
+- **Senaryo:** Form → **Nasıl kullanılır:** Şablonun üstüne yazma, doldurulmuş kopyayı ayrı dosyaya çıkar.
 
 ## Alternatifler
-- **Pandoc** — çok sayıda belge biçimi arasında dönüşüm için.
-- **Typst** — özel dizgi kuralları için.
-- **WeasyPrint** — HTML ve CSS ile PDF üretmek için.
+- **Pandoc** — Word, HTML ve çok sayıda biçim arasında çeviri yapacaksan.
+- **Typst** — Güçlü sayfa tasarımı ve matematik istiyorsan.
+- **WeasyPrint** — Belgen zaten HTML ve CSS ise.
 
 ## Karar özeti
-- ✅ **Kullan:** Belgeyle birlikte kaydedilen sayfa düzenini doğrulamak istiyorsan.
-- ❌ **Kullanma:** Markdown kaynağının birebir korunması gerekiyorsa.
+- ✅ **Kullan:** Metin ile sayfa yerleşiminin birlikte saklanıp denetlenmesi senin için önemliyse.
+- ❌ **Kullanma:** Herkesin tanıdığı düzenlenebilir biçim, olgun matematik veya bütün diller için hazır yazı tipi gerekiyorsa.

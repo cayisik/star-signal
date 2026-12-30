@@ -3,39 +3,41 @@
 **Repo:** https://github.com/ubaada/kimodo-qwen-adapter · **Dil:** Python · **Lisans:** Apache-2.0 (README)
 
 ## Ne işe yarar?
-Adaptör, Qwen3-Embedding-0.6B çıktısını Kimodo’nun beklediği biçime dönüştürür. Böylece hareket modelini yeniden eğitmeden Llama 3 8B kodlayıcısını değiştirebilirsiniz.
+Bu adaptör, NVIDIA'nın metinden insan hareketi üreten Kimodo modelini daha az ekran belleğiyle çalıştırır. Kimodo'nun büyük Llama 3 metin kodlayıcısı yerine küçük Qwen modeli kullanır. "El sallıyor" gibi İngilizce bir tarif verip kendi iskeletli GLB karakterine hareket ekleyebilirsin. Hareket modelini yeniden eğitmeye gerek yoktur.
 
 ## Kullanım alanları
-- Metinden yürüme klibi üretme
-- Hareketi başka iskelete aktarma
-- GLB animasyon arşivi oluşturma
-- Kodlayıcıları karşılaştırma
+- Oyun karakterine kısa hareket üretmek.
+- Metinden yürüme, zıplama veya selamlaşma denemek.
+- Hareketi farklı insansı iskelete aktarmak.
+- Az bellekli ekran kartında Kimodo kullanmak.
 
 ## Avantajlar
-- Adaptör 67 MB.
-- Qwen ile toplam kodlayıcı indirmesi yaklaşık 1,27 GB.
-- Yazarın testinde toplam GPU belleği 17,2 GB’tan 2,43 GB’a düşmüş.
-- Yalnız animasyonu kaydedebilir.
+- **Büyük bellek kazancı:** yazarın ölçümünde toplam kullanım 17,2 GB'tan 2,43 GB'a düşmüş.
+- **Daha küçük kip:** 4 bit seçenekte 1 GB'ın altı bildiriliyor.
+- **Hazır karakter akışı:** GLB verip hareketli GLB alabiliyorsun.
+- **Karşılaştırma var:** 64 örnekte ilk sonuç başarısı Llama ile aynı ölçülmüş.
 
 ## Dezavantajlar
-- Kimodo ağırlıkları ayrıca gerekir.
-- Bellek ölçümü donanıma göre değişebilir.
-- Benzer arama puanları ayak kaymasını ölçmez.
-- GitHub lisans algılamıyor, Apache-2.0 beyanı README’de.
+- **Aynı hareketi vermez:** aynı tohumda Llama sonucundan ortalama 0,232 metre eklem farkı bildirilmiş.
+- **Test küçük:** 64 istem ayak kayması, el teması ve uzun hareket kalitesini kanıtlamaz.
+- **NVIDIA ve CUDA odaklı;** Kimodo ağırlıkları ile lisansı ayrıca gerekir.
+- **İskelet şart:** hareketsiz GLB'yi otomatik iskeletlendirmez.
+- **Tek günlük repo:** sürüm ve ayrı lisans dosyası yok; Apache-2.0 beyanı README'de.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **414** · Fork: **43** · Açık issue/PR: **0** · Son commit: [2026-12-18](https://github.com/ubaada/kimodo-qwen-adapter/commit/9d78389a1478e1e622adf80adf9448e449cb5973) · Son sürüm: yok · Son push: 2026-12-18 · Arşiv: hayır · [GitHub](https://github.com/ubaada/kimodo-qwen-adapter)
-- Değerlendirme (2026-12-28): Yakın zamanda güncellenmiş. Sürüm etiketi yerine commit kaydedin.
+- **Veri tarihi 2026-12-30:** Yıldız: **422** · Fork: **43** · Açık issue/PR: **0** · Son commit: [2026-12-18](https://github.com/ubaada/kimodo-qwen-adapter/commit/9d78389a1478e1e622adf80adf9448e449cb5973) · Son sürüm: yok · Son push: 2026-12-18 · Arşiv: hayır · [GitHub](https://github.com/ubaada/kimodo-qwen-adapter)
+- Değerlendirme (2026-12-30): **durgun** — 18 Aralık 2026'da açıldı, aynı gün son kez değişti. Belgeler incelendi, hareket üretilmedi.
 
 ## Best practices
-- **Senaryo:** Bellek → **Nasıl kullanılır:** Aynı süre ve hassasiyetle tepe belleğini ölçün.
-- **Senaryo:** İskelet → **Nasıl kullanılır:** Kısa bir dönüşte ayak temasını inceleyin.
-- **Senaryo:** Arşiv → **Nasıl kullanılır:** Aynı karakter için ek klipleri --anims-only ile saklayın.
+- **Senaryo:** İlk deneme → **Nasıl kullanılır:** Hazır demodan aynı hareketi seç, sonra kendi karakterinde kısa el sallama üret.
+- **Senaryo:** Kontrol → **Nasıl kullanılır:** Ayakların kaydığını, ellerin gövdeye girdiğini ve başlangıç/bitiş uyumunu izle.
+- **Senaryo:** Çeşitler → **Nasıl kullanılır:** Aynı istemi birkaç tohumla dene, metin kodlayıcısını yalnız bellek yüzünden suçlama.
 
 ## Alternatifler
-- **Kimodo + Llama 3** — özgün kodlayıcıyla karşılaştırma için.
-- **Mixamo** — hazır klip seçmek için.
+- **Mixamo** — Hazır ve denenmiş hareket seçmek yetiyorsa.
+- **mov2rig** — Videodaki gerçek hareketi karaktere aktaracaksan.
+- **Kimodo ile Llama 3** — Bellek yeterliyse ve özgün ayarı istiyorsan.
 
 ## Karar özeti
-- ✅ **Kullan:** Kimodo denemelerinde kodlayıcı belleğe sığmıyorsa.
-- ❌ **Kullanma:** Hedef iskelette kontrol gerektirmeyen klipler arıyorsanız.
+- ✅ **Kullan:** NVIDIA kartında bellek az olduğu için Kimodo kullanamıyor ve kısa hareket denemesi yapıyorsan.
+- ❌ **Kullanma:** Temiz ayak teması, uzun sahne, iskeletsiz model veya bakım garantisi gerekiyorsa.

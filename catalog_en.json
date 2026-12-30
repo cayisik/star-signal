@@ -1786,8 +1786,8 @@
   },
   "visi": {
     "subtitle": "React avatar that shows agent state through facial expressions",
-    "verdict_use": "When a React assistant needs expressive live feedback.",
-    "verdict_skip": "If the avatar must appear in the initial HTML response."
+    "verdict_use": "If you want to show a React agent's state with friendly expressions in addition to text.",
+    "verdict_skip": "If you must support every UI framework, work without WebGL, or keep a serious corporate tone."
   },
   "rustyard": {
     "subtitle": "App store for finding Rust alternatives to familiar programs",
@@ -1906,8 +1906,8 @@
   },
   "pmd-rs": {
     "subtitle": "Rust tools for compiling Markdown into PMD files with verifiable page layouts",
-    "verdict_use": "If you need to verify a page layout stored with its document.",
-    "verdict_skip": "If you require exact Markdown source preservation."
+    "verdict_use": "If keeping and checking text and page layout together matters to you.",
+    "verdict_skip": "If you need a familiar editable format, mature math, or ready fonts for every language."
   },
   "freemux": {
     "subtitle": "A Rust terminal interface for coordinating coding agents",
@@ -1966,8 +1966,8 @@
   },
   "Sweep": {
     "subtitle": "Mac storage monitoring with review before removal",
-    "verdict_use": "You want to review large files in your home folder before removal.",
-    "verdict_skip": "You need to clean every user account in one scan."
+    "verdict_use": "If you want to review development and game files one by one and clean them through the Trash.",
+    "verdict_skip": "If you need a signed company tool, one pass across all users, or deletion without questions."
   },
   "sagrada-familia": {
     "subtitle": "a two-minute Blender film about the construction of Sagrada Família",
@@ -2081,8 +2081,8 @@
   },
   "sketch-svg-match": {
     "subtitle": "SVG icon search by sketch",
-    "verdict_use": "You want sketch input in an icon picker.",
-    "verdict_skip": "You need semantic matches."
+    "verdict_use": "If you want to add a fast, private \"draw to find an icon\" feature in a browser.",
+    "verdict_skip": "If you will search complex drawings, photos or meanings."
   },
   "ohmyGO": {
     "subtitle": "checks for agent edits in Go projects",
@@ -2091,13 +2091,13 @@
   },
   "playbanana3": {
     "subtitle": "browser-based 3D scenes from photos and depth maps",
-    "verdict_use": "You want slight camera moves around one photo.",
-    "verdict_skip": "You need a complete model with verified dimensions."
+    "verdict_use": "If you want interactive light and small camera moves from one photo.",
+    "verdict_skip": "If you expect a full 3D model, real measurements or one-click depth from a photo."
   },
   "tachyon": {
     "subtitle": "a Rust address search engine with a Photon-compatible API",
-    "verdict_use": "You want self-hosted address lookup.",
-    "verdict_skip": "You expect live updates from prebuilt snapshots."
+    "verdict_use": "If you can run address search on your own server with few resources and test it for your country.",
+    "verdict_skip": "If you need proven Turkish house numbers from day one, live map updates or a service guarantee."
   },
   "holodisc": {
     "subtitle": "Burn iridescent artwork onto optical discs",
@@ -2126,8 +2126,8 @@
   },
   "tensorfold-iphone": {
     "subtitle": "offline voice and text chat on iPhone",
-    "verdict_use": "If you can store a model on your phone for offline chats.",
-    "verdict_skip": "If you have little free space or require uniform speed across devices."
+    "verdict_use": "If you have a recent iPhone with plenty of space and want to try offline models.",
+    "verdict_skip": "If your phone is old or full, or you expect flawless long code or a settled App Store app."
   },
   "terrabanana": {
     "subtitle": "3D terrain from painted layouts",
@@ -2186,8 +2186,8 @@
   },
   "claude-exit": {
     "subtitle": "Scripts to archive Claude Code sessions and remove the installation",
-    "verdict_use": "You want to retain local history when uninstalling Claude.",
-    "verdict_skip": "You only need to export one conversation."
+    "verdict_use": "If you will read the scripts, borrow only the backup idea and verify the result separately.",
+    "verdict_skip": "If this is your only copy, you expect a safe preview, or would run deletion without checking it."
   },
   "underlay": {
     "subtitle": "Full-screen Linux virtual machines on Apple silicon Macs",
@@ -2246,8 +2246,8 @@
   },
   "TsubuNova": {
     "subtitle": "Offline browser editor for 3D game effects",
-    "verdict_use": "If you want to try one effect across engines.",
-    "verdict_skip": "If you need engine exports from the web demo alone."
+    "verdict_use": "If you want to carry one effect across engines or generate game effect ideas quickly.",
+    "verdict_skip": "If you want packages from the web demo alone, long scenes, or engine-specific fine tuning."
   },
   "notchling": {
     "subtitle": "Mac desktop assistant that tracks coding sessions above your workspace",
@@ -2261,8 +2261,8 @@
   },
   "mote": {
     "subtitle": "WebGPU terrain engine that renders planets from a density field",
-    "verdict_use": "If you study procedural terrain on a capable desktop GPU.",
-    "verdict_skip": "If you need mobile browser support."
+    "verdict_use": "If you want to learn or show new terrain rendering on a strong desktop.",
+    "verdict_skip": "If you need mobile visitors, real geography or ready game development tools."
   },
   "BarkLM": {
     "subtitle": "Prototype that estimates canine intent from barks and facial images",
@@ -2271,8 +2271,8 @@
   },
   "open-voice-cursor": {
     "subtitle": "voice control for the Mac mouse and keyboard",
-    "verdict_use": "If you want to steer Mac apps by voice and can supervise actions.",
-    "verdict_skip": "If screenshots must stay on the device."
+    "verdict_use": "If you want to try fast voice control of a Mac on harmless tasks while watching it.",
+    "verdict_skip": "If you need mandatory approval for email, payment or deletion, or screenshots cannot leave the device."
   },
   "rustify": {
     "subtitle": "a Mac app for comparing Rust ports with the original program",
@@ -2326,8 +2326,8 @@
   },
   "kimodo-qwen-adapter": {
     "subtitle": "a smaller text encoder for generating motion with Kimodo",
-    "verdict_use": "If the original encoder exceeds your Kimodo memory budget.",
-    "verdict_skip": "If you need clips that require no checks on the target rig."
+    "verdict_use": "If low NVIDIA memory prevents using Kimodo and you are testing short motions.",
+    "verdict_skip": "If you need clean foot contact, long scenes, unrigged models or assured maintenance."
   },
   "animation-engine": {
     "subtitle": "an agent skill for timing 3D camera moves to narration",

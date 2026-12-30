@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30 14:01",
+  "generated": "2026-12-30 14:05",
   "source": "repos/*.md",
   "count": 480,
   "themes": {
@@ -1510,15 +1510,17 @@
       "url": "https://github.com/0xSero/claude-exit",
       "language": "Shell",
       "license": "MIT",
-      "summary": "Bash betikleri yerel konuşmaları ve ayarları arşivler. Kaldırma öncesinde yedeği doğrular ve ayrı bir betikle geri yükleme sunar.",
+      "summary": "claude-exit, Claude Code konuşmalarını ve ayarlarını yedekleyip programı bilgisayardan kaldırmak için yazılmış üç Bash betiğidir. İlki arşiv oluşturur, ikincisi Claude dosyalarını siler, üçüncüsü yedeği geri yükler. Yerel konuşmaların varsayılan 30 günlük süreden sonra silinmesini de ertelemeye çalışır. Şu anki sürümde yedek ve önizleme hataları bulunduğu için körlemesine kullanılmamalı.",
       "use_cases": [
-        "Bilgisayar değiştirirken oturumları taşımak.",
-        "Kaldırılacak dosyaları önceden görmek."
+        "Claude Code geçmişini yeni bilgisayara taşımayı incelemek.",
+        ".claude dışında kalan ayar dosyasını yedeklemek.",
+        "Kaldırılacak dosyaların listesini çıkarmak.",
+        "Kendi yedekleme betiğine örnek almak."
       ],
-      "health": "Veri tarihi 2026-12-28: Yıldız: 445 · Fork: 38 · Açık issue/PR: 5 · Son commit: 2026-12-10 · Son sürüm: yok · Son push: 2026-12-10 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-28): Yakın tarihli commit var, paketlenmiş sürüm yok. Betik kapsamını inceleyin.",
-      "stars": 445,
-      "verdict_use": "Yerel geçmişi koruyarak Claude kurulumunu kaldıracaksan.",
-      "verdict_skip": "Yalnızca bir konuşmayı dışa aktarmak istiyorsan.",
+      "health": "Veri tarihi 2026-12-30: Yıldız: 458 · Fork: 40 · Açık issue/PR: 5 · Son commit: 2026-12-10 · Son sürüm: yok · Son push: 2026-12-10 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): durgun ve riskli — 10 Aralık 2026'da açıldı, aynı gün son kez değişti. Kod ve açık PR'lar incelendi, silme betiği çalıştırılmadı.",
+      "stars": 458,
+      "verdict_use": "Betikleri okuyup yalnız yedekleme mantığını örnek alacak ve sonucu ayrıca doğrulayacaksan.",
+      "verdict_skip": "Tek kopyan buysa, güvenli önizleme bekliyorsan veya silme işlemini denetlemeden çalıştıracaksan.",
       "theme": "ajan",
       "file": "repos/claude-exit.md"
     },
@@ -5080,17 +5082,17 @@
       "url": "https://github.com/ubaada/kimodo-qwen-adapter",
       "language": "Python",
       "license": "Apache-2.0 (README)",
-      "summary": "Adaptör, Qwen3-Embedding-0.6B çıktısını Kimodo’nun beklediği biçime dönüştürür. Böylece hareket modelini yeniden eğitmeden Llama 3 8B kodlayıcısını değiştirebilirsiniz.",
+      "summary": "Bu adaptör, NVIDIA'nın metinden insan hareketi üreten Kimodo modelini daha az ekran belleğiyle çalıştırır. Kimodo'nun büyük Llama 3 metin kodlayıcısı yerine küçük Qwen modeli kullanır. \"El sallıyor\" gibi İngilizce bir tarif verip kendi iskeletli GLB karakterine hareket ekleyebilirsin. Hareket modelini yeniden eğitmeye gerek yoktur.",
       "use_cases": [
-        "Metinden yürüme klibi üretme",
-        "Hareketi başka iskelete aktarma",
-        "GLB animasyon arşivi oluşturma",
-        "Kodlayıcıları karşılaştırma"
+        "Oyun karakterine kısa hareket üretmek.",
+        "Metinden yürüme, zıplama veya selamlaşma denemek.",
+        "Hareketi farklı insansı iskelete aktarmak.",
+        "Az bellekli ekran kartında Kimodo kullanmak."
       ],
-      "health": "Veri tarihi 2026-12-28: Yıldız: 414 · Fork: 43 · Açık issue/PR: 0 · Son commit: 2026-12-18 · Son sürüm: yok · Son push: 2026-12-18 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-28): Yakın zamanda güncellenmiş. Sürüm etiketi yerine commit kaydedin.",
-      "stars": 414,
-      "verdict_use": "Kimodo denemelerinde kodlayıcı belleğe sığmıyorsa.",
-      "verdict_skip": "Hedef iskelette kontrol gerektirmeyen klipler arıyorsanız.",
+      "health": "Veri tarihi 2026-12-30: Yıldız: 422 · Fork: 43 · Açık issue/PR: 0 · Son commit: 2026-12-18 · Son sürüm: yok · Son push: 2026-12-18 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): durgun — 18 Aralık 2026'da açıldı, aynı gün son kez değişti. Belgeler incelendi, hareket üretilmedi.",
+      "stars": 422,
+      "verdict_use": "NVIDIA kartında bellek az olduğu için Kimodo kullanamıyor ve kısa hareket denemesi yapıyorsan.",
+      "verdict_skip": "Temiz ayak teması, uzun sahne, iskeletsiz model veya bakım garantisi gerekiyorsa.",
       "theme": "video",
       "file": "repos/kimodo-qwen-adapter.md"
     },
@@ -5639,15 +5641,17 @@
       "url": "https://github.com/3merillon/mote",
       "language": "TypeScript",
       "license": "MIT",
-      "summary": "mote araziyi yoğunluk alanından ürettiği Gauss noktalarıyla çizer. Kamera yörüngeden zemine inerken aynı dünya farklı ölçeklerde görülebilir.",
+      "summary": "mote, tarayıcıda Dünya boyutunda bir gezegen çizen deneysel WebGPU motorudur. Uzaydan yere inebilir, kayaların yanından geçebilir ve 138 kilometre yüksekliğindeki taş ağaçta yürüyebilirsin. Arazi hazır fotoğraf veya üçgen modelden değil, hareket ettikçe ekran kartının ürettiği küçük renkli noktalardan oluşur. Kaya türlerini ve ışığı değiştirebilirsin.",
       "use_cases": [
-        "Kayalık çıkıntıların yakından görünümünü incelemek.",
-        "WGSL ile işlemsel arazi çizimini araştırmak."
+        "Büyük ölçekli prosedürel arazi tekniğini incelemek.",
+        "WebGPU ve WGSL öğrenmek.",
+        "Tarayıcı ekran kartını gerçek bir yükle sınamak.",
+        "Bilim kurgu gezegeni için görsel fikir üretmek."
       ],
-      "health": "Veri tarihi 2026-12-28: Yıldız: 418 · Fork: 41 · Açık issue/PR: 0 · Son commit: 2026-12-25 · Son sürüm: yok · Son push: 2026-12-25 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-28): Paketlenmiş sürüm yok. Son değişiklik topluluk dalına bağlantı ekliyor.",
-      "stars": 418,
-      "verdict_use": "Güçlü bir masaüstü GPU’da işlemsel arazi çizimini araştırıyorsan.",
-      "verdict_skip": "Mobil tarayıcılara da ulaşman gerekiyorsa.",
+      "health": "Veri tarihi 2026-12-30: Yıldız: 470 · Fork: 52 · Açık issue/PR: 0 · Son commit: 2026-12-29 · Son sürüm: yok · Son push: 2026-12-29 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): genç — 19 Aralık 2026'da açıldı, son değişiklik 29 Aralık. Belgeler incelendi, motor bilgisayarda çalıştırılmadı.",
+      "stars": 470,
+      "verdict_use": "Güçlü masaüstünde yeni nesil arazi çizimini öğrenmek veya göstermek istiyorsan.",
+      "verdict_skip": "Mobil ziyaretçiler, gerçek coğrafya veya hazır oyun geliştirme araçları gerekiyorsa.",
       "theme": "video",
       "file": "repos/mote.md"
     },
@@ -6379,15 +6383,17 @@
       "url": "https://github.com/voice-cursor/open-voice-cursor",
       "language": "Swift",
       "license": "MIT",
-      "summary": "Sağ Command tuşunu basılı tutup istediğiniz işlemi söyleyin. Menü çubuğundaki uygulama ekran görüntüsünden hedefi bulup tıklar, metin yazar veya sayfayı kaydırır.",
+      "summary": "Open Voice Cursor, Mac'ini sesle veya yazıyla kullandıran bir menü çubuğu uygulamasıdır. İsteğini söylerken ekran görüntüsüne bakar; tıklar, yazar, sürükler ve sayfayı kaydırır. Uygulamalara eklenti kurmak gerekmez. Claude Code, Codex ve Orca oturumlarının durumunu sorup onlara yeni iş de verebilirsin. Kendi API anahtarın veya yerel modelinle çalışır.",
       "use_cases": [
-        "TextEdit’te taslak yazmak.",
-        "Uzun bir sayfayı kaydırarak özetletmek."
+        "Bir belgede sesle taslak yazdırmak.",
+        "Uzun sayfayı kaydırıp özetletmek.",
+        "Ellerini kullanmadan uygulamalar arasında gezinmek.",
+        "Kodlama ajanlarının ne yaptığını sesle öğrenmek."
       ],
-      "health": "Veri tarihi 2026-12-28: Yıldız: 519 · Fork: 16 · Açık issue/PR: 6 · Son commit: 2026-12-28 · Son sürüm: v0.2.0 (2026-12-28) · Son push: 2026-12-28 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-28): İlk sürümden sonra geliştirme sürüyor. Hassas pencereleri kapatın.",
-      "stars": 519,
-      "verdict_use": "Mac uygulamalarını sesle yönlendirmek ve adımları izlemek istiyorsan.",
-      "verdict_skip": "Ekran görüntülerinin cihazdan çıkması yasaksa.",
+      "health": "Veri tarihi 2026-12-30: Yıldız: 523 · Fork: 17 · Açık issue/PR: 8 · Son commit: 2026-12-29 · Son sürüm: v0.3.0 (2026-12-29) · Son push: 2026-12-30 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif — 17 Aralık 2026'da açıldı, 0.3.0 yayımlandı. Belgeler ve kayıtlar incelendi, uygulama kurulmadı.",
+      "stars": 523,
+      "verdict_use": "Mac'te hızlı sesli ekran kontrolünü zararsız işlerde, başında durarak denemek istiyorsan.",
+      "verdict_skip": "E-posta, ödeme veya silme gibi işlerde zorunlu onay bekliyorsan ya da ekran görüntüsü dışarı çıkamıyorsa.",
       "theme": "ses",
       "file": "repos/open-voice-cursor.md"
     },
@@ -7268,15 +7274,17 @@
       "url": "https://github.com/xikhar/playbanana3",
       "language": "JavaScript",
       "license": "MIT",
-      "summary": "Bir fotoğrafı aynı açıdan alınmış derinlik haritasıyla eşleştirip yüzey oluşturur. Tarayıcıda kamerayı hareket ettirebilir ve ışığı değiştirebilirsin.",
+      "summary": "playbanana3, tek fotoğrafı derinlik haritasıyla birleştirip tarayıcıda gezilebilen bir 3B sahneye çevirir. Kamerayı oynatabilir, ışığı değiştirebilir, sahneye top veya boya atabilir ve GLB dosyası alabilirsin. Derinliği kendisi üretmez; Nano Banana 3 gibi bir modelden önceden alman gerekir. Görüntüleme sırasında sunucu veya yapay zekâ çağrısı yoktur.",
       "use_cases": [
-        "İç mekân ışığını dene.",
-        "Blender için GLB çıkar."
+        "Oda fotoğrafında ışık yönünü denemek.",
+        "Tek görselden kısa kamera hareketi hazırlamak.",
+        "Blender için kaba bir GLB başlangıcı almak.",
+        "Derinlik ve normal haritalarının işini öğretmek."
       ],
-      "health": "Veri tarihi 2026-12-28: Yıldız: 476 · Fork: 49 · Açık issue/PR: 0 · Son commit: 2026-12-09 · Son sürüm: yok · Son push: 2026-12-09 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-28): GitHub sürümü yok. Tekrarlanabilir denemeler için commit kaydet.",
-      "stars": 476,
-      "verdict_use": "Tek fotoğrafta küçük kamera hareketlerini deneyeceksen.",
-      "verdict_skip": "Ölçüleri doğrulanmış tam bir model gerekiyorsa.",
+      "health": "Veri tarihi 2026-12-30: Yıldız: 478 · Fork: 51 · Açık issue/PR: 0 · Son commit: 2026-12-09 · Son sürüm: yok · Son push: 2026-12-09 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): tamamlanmış küçük deneme — 8 Aralık 2026'da açıldı ve ertesi gün son kez değişti. Belgeler incelendi, kendi fotoğrafımızla denenmedi.",
+      "stars": 478,
+      "verdict_use": "Tek fotoğrafla etkileşimli ışık ve küçük kamera hareketi denemek istiyorsan.",
+      "verdict_skip": "Tam 3B model, gerçek ölçü veya fotoğraftan tek tuşla derinlik bekliyorsan.",
       "theme": "video",
       "file": "repos/playbanana3.md"
     },
@@ -7350,16 +7358,17 @@
       "url": "https://github.com/portable-markdown/pmd-rs",
       "language": "Rust",
       "license": "MIT",
-      "summary": "pmd-rs, Portable Markdown biçiminin referans uygulamasıdır. Sayfa düzenini belgeye kaydedebilir ve PDF ya da SVG üretmeden önce içerikle hâlâ uyumlu olduğunu denetleyebilirsiniz.",
+      "summary": "pmd-rs, Portable Markdown (PMD) adlı belge biçiminin Rust ile yazılmış ana aracıdır. PMD, okunabilir metnin yanında sayfaların tam yerleşimini de saklayabilir. Araç Markdown'ı bu biçime çevirir, yerleşimin metinle hâlâ uyuştuğunu denetler ve PDF veya SVG üretir. Form alanı doldurma ve tablo hesaplarını yenileme komutları da var.",
       "use_cases": [
-        "Sürüm notlarını PDF olarak dağıtmak.",
-        "Form şablonundan kişiye özel belge üretmek.",
-        "Web önizlemesi için her sayfayı SVG olarak almak."
+        "Not veya kılavuzu tekrar üretilebilir PDF'ye çevirmek.",
+        "Belgenin son değişiklikten sonra kaydığını yakalamak.",
+        "Form şablonunu komut satırından doldurmak.",
+        "Tarayıcıda sayfaları SVG olarak göstermek."
       ],
-      "health": "Veri tarihi 2026-12-28: Yıldız: 508 · Fork: 22 · Açık issue/PR: 4 · Son commit: 2026-12-23 · Son sürüm: yok · Son push: 2026-12-23 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-28): Aktif. GitHub sürümü yayımlanmadığından tekrarlanabilir derlemeler için commit sabitleyin.",
-      "stars": 508,
-      "verdict_use": "Belgeyle birlikte kaydedilen sayfa düzenini doğrulamak istiyorsan.",
-      "verdict_skip": "Markdown kaynağının birebir korunması gerekiyorsa.",
+      "health": "Veri tarihi 2026-12-30: Yıldız: 512 · Fork: 23 · Açık issue/PR: 5 · Son commit: 2026-12-30 · Son sürüm: yok · Son push: 2026-12-30 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): genç, orta tempoda — 11 Aralık 2026'da açıldı, son değişiklik 23 Aralık. Belgeler ve kayıtlar incelendi, belge derlenmedi.",
+      "stars": 512,
+      "verdict_use": "Metin ile sayfa yerleşiminin birlikte saklanıp denetlenmesi senin için önemliyse.",
+      "verdict_skip": "Herkesin tanıdığı düzenlenebilir biçim, olgun matematik veya bütün diller için hazır yazı tipi gerekiyorsa.",
       "theme": "ofis",
       "file": "repos/pmd-rs.md"
     },
@@ -8357,15 +8366,17 @@
       "url": "https://github.com/made-in-common/sketch-svg-match",
       "language": "TypeScript",
       "license": "MIT",
-      "summary": "Kaba bir çizimi SVG simgelerinin dış hatlarıyla karşılaştırır. TypeScript ile yazılmış motor şekilleri 32×32 pikselde işler.",
+      "summary": "sketch-svg-match, elle yapılan kaba çizimi SVG simgeleriyle karşılaştıran küçük bir TypeScript kütüphanesidir. Ev çizince ev simgelerini bulabilir veya var olan simgeye benzeyenleri listeleyebilir. Yapay zekâ servisi kullanmaz; çizim ve ikonları 32 × 32 piksellik biçime indirip dış hatlarını karşılaştırır. Tarayıcı, Web Worker ve Node.js içinde çalışır.",
       "use_cases": [
-        "Adını bilmediğin bir simgeyi çizerek bul.",
-        "Farklı paketlerde benzer simgeleri tara."
+        "İkon seçiciye çizerek arama eklemek.",
+        "Adını bilmediğin simgeyi bulmak.",
+        "Farklı ikon paketlerinde benzerleri aramak.",
+        "Bir simgenin çevrilmiş hâlini yakalamak."
       ],
-      "health": "Veri tarihi 2026-12-28: Yıldız: 413 · Fork: 19 · Açık issue/PR: 1 · Son commit: 2026-12-11 · Son sürüm: v0.1.1 (2026-12-11) · Son push: 2026-12-11 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-28): 0.1 serisinde. Güncellemelerde sonuç sırasını kontrol et.",
-      "stars": 413,
-      "verdict_use": "Simge seçicine çizimle arama ekleyeceksen.",
-      "verdict_skip": "Anlama göre eşleşme gerekiyorsa.",
+      "health": "Veri tarihi 2026-12-30: Yıldız: 415 · Fork: 19 · Açık issue/PR: 1 · Son commit: 2026-12-11 · Son sürüm: v0.1.1 (2026-12-11) · Son push: 2026-12-11 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): durgun, küçük kapsamlı — 9 Aralık 2026'da açıldı, 0.1.1 yayımlandı, son değişiklik 11 Aralık. Belgeler incelendi, başarı oranı ölçülmedi.",
+      "stars": 415,
+      "verdict_use": "Tarayıcıda gizliliği koruyan, hızlı bir \"çiz ve ikon bul\" özelliği eklemek istiyorsan.",
+      "verdict_skip": "Karmaşık çizim, fotoğraf veya anlam araması yapacaksan.",
       "theme": "tasarim",
       "file": "repos/sketch-svg-match.md"
     },
@@ -8801,15 +8812,17 @@
       "url": "https://github.com/Lunarion31/Sweep",
       "language": "Swift",
       "license": "GPL-3.0",
-      "summary": "Sweep ana klasörünüzü tarar, derleme klasörlerini ve oyun kurulumlarını tanır. Seçimi basılı tutarak onayladığınızda dosyaları Çöp Sepeti’ne taşır.",
+      "summary": "Sweep, diskte yer kaplayan dosyaları bulup güvenli biçimde temizlemeye yardım eden ücretsiz bir uygulamadır. Önbellek, eski derleme klasörü, büyük veya kopya dosya ve oyun kurulumlarını tanır. Seçilenleri doğrudan silmez, Çöp Sepeti'ne taşır. İlk olarak Mac için hazırlanmış; ayrı Windows ve Linux sürümleri de var.",
       "use_cases": [
-        "Eski projelerin derleme çıktılarını bulmak.",
-        "Menü çubuğundan boş alanı takip etmek."
+        "Eski projelerde kalan node_modules ve derleme klasörlerini bulmak.",
+        "Büyük veya kopya dosyaları incelemek.",
+        "Oyunu kendi başlatıcısından kaldırmak.",
+        "Boş disk alanını menü çubuğundan izlemek."
       ],
-      "health": "Veri tarihi 2026-12-28: Yıldız: 430 · Fork: 22 · Açık issue/PR: 6 · Son commit: 2026-12-25 · Son sürüm: v1.3.2 (2026-12-25) · Son push: 2026-12-25 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-28): Yakın tarihli sürüm hem Intel hem Apple Silicon Mac’leri destekliyor.",
-      "stars": 430,
-      "verdict_use": "Kendi klasöründeki büyük dosyaları inceleyerek temizlemek istiyorsan.",
-      "verdict_skip": "Tüm kullanıcı hesaplarını tek taramada temizlemen gerekiyorsa.",
+      "health": "Veri tarihi 2026-12-30: Yıldız: 432 · Fork: 22 · Açık issue/PR: 6 · Son commit: 2026-12-25 · Son sürüm: v1.3.2 (2026-12-25) · Son push: 2026-12-25 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif — 13 Aralık 2026'da açıldı, 1.3.2 yayımlandı. Son ana dal değişikliği 25 Aralık. Belgeler incelendi, disk taranmadı.",
+      "stars": 432,
+      "verdict_use": "Geliştirme ve oyun dosyalarını tek tek görüp çöpten geri alınabilir biçimde temizlemek istiyorsan.",
+      "verdict_skip": "İmzalı kurumsal araç, bütün kullanıcıların tek seferde temizlenmesi veya sormadan silme gerekiyorsa.",
       "theme": "sistem",
       "file": "repos/Sweep.md"
     },
@@ -8862,15 +8875,17 @@
       "url": "https://github.com/marselnenaj/tachyon",
       "language": "Rust",
       "license": "MIT",
-      "summary": "Tachyon yazarken adres önerir ve koordinattan adres bulur. Seçilen ülkelerin dizinlerini tek bir Rust programıyla sunar.",
+      "summary": "Tachyon, yazılan adresi haritadaki konuma, konumu da adrese çeviren bir arama sunucusudur. Yazarken öneri verir; eksik aksan ve küçük yazım hatalarını anlayabilir. Seçtiğin ülkelerin hazır veri dosyalarını indirip tek Rust programıyla sunarsın. Photon API'siyle uyumlu olduğu için bazı uygulamalarda yalnız sunucu adresini değiştirmek yeterli olabilir.",
       "use_cases": [
-        "Teslimat formunu otomatik tamamla.",
-        "Harita işaretçisinin adresini göster."
+        "Teslimat formunda adres önerisi göstermek.",
+        "Haritaya bırakılan noktanın adresini bulmak.",
+        "Dış adres servisine gönderilen istekleri azaltmak.",
+        "Kendi CSV adres listeni aranabilir yapmak."
       ],
-      "health": "Veri tarihi 2026-12-28: Yıldız: 469 · Fork: 46 · Açık issue/PR: 1 · Son commit: 2026-12-28 · Son sürüm: v0.2.20 (2026-12-28) · Son push: 2026-12-28 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-28): 0.2 serisi güncel. Yayımlanan hız ölçümlerini kendi sorgularınla tekrarla.",
-      "stars": 469,
-      "verdict_use": "Adres aramayı kendi sunucunda çalıştıracaksan.",
-      "verdict_skip": "Hazır paketlerle anlık adres güncellemesi bekliyorsan.",
+      "health": "Veri tarihi 2026-12-30: Yıldız: 471 · Fork: 46 · Açık issue/PR: 9 · Son commit: 2026-12-28 · Son sürüm: v0.2.20 (2026-12-28) · Son push: 2026-12-28 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif — 9 Aralık 2026'da açıldı, 0.2.20'ye geldi. Bölgesel adres düzeltmeleri sürüyor. Belgeler ve kayıtlar incelendi, Türkiye verisi denenmedi.",
+      "stars": 471,
+      "verdict_use": "Adres aramayı kendi sunucunda düşük kaynakla çalıştırıp sonuçları ülken için sınayabiliyorsan.",
+      "verdict_skip": "İlk günden doğrulanmış Türkiye kapı numarası, anlık harita güncellemesi veya hizmet garantisi gerekiyorsa.",
       "theme": "veri",
       "file": "repos/tachyon.md"
     },
@@ -9053,16 +9068,18 @@
       "title": "tensorfold-iphone — iPhone’da çevrimdışı sesli ve yazılı sohbet",
       "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
       "language": "Swift",
-      "license": "AGPL-3.0",
-      "summary": "LocalFrontier, indirilen beş modelden biriyle telefonda yanıt üretir. Büyük Qwen4 modelinde TensorFold, her adımda gereken uzman ağırlıklarını depolamadan belleğe taşır.",
+      "license": "AGPL-3.0 (uygulama); TensorFold motoru Apache-2.0",
+      "summary": "LocalFrontier, yapay zekâ modelini iPhone'un içinde çalıştıran bir sohbet uygulamasıdır. Yazıyla veya sesle kullanılır; beş model arasından seçim yaparsın. Küçük modeller kısa sorular için, 47 GB'lık Qwen4 ise kod, fotoğraf ve araçlar içindir. Model indikten sonra temel sohbet internetsiz çalışır. Takvim, Gmail, Slack ve web araması gibi bağlantılar isteğe bağlıdır.",
       "use_cases": [
-        "Uçakta e-posta taslağı yazmak.",
-        "Aynı soruyu küçük ve büyük modellerle karşılaştırmak."
+        "Uçakta kısa metin veya e-posta taslağı yazmak.",
+        "Fotoğraf hakkında cihazdan çıkmadan soru sormak.",
+        "Telefonda küçük bir web sayfası taslağı hazırlamak.",
+        "Yerel modellerin hız ve kalite farkını görmek."
       ],
-      "health": "Veri tarihi 2026-12-28: Yıldız: 463 · Fork: 62 · Açık issue/PR: 10 · Son commit: 2026-12-27 · Son sürüm: v0.7 (2026-12-22) · Son push: 2026-12-27 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-28): Aktif önizleme. README’deki 0.7.2 özelliklerini v0.7 paketinde varsaymayın.",
-      "stars": 463,
-      "verdict_use": "İnternetsiz sohbet için telefonda model saklayabiliyorsan.",
-      "verdict_skip": "Boş alanın birkaç GB ile sınırlıysa veya tüm cihazlarda aynı hız gerekiyorsa.",
+      "health": "Veri tarihi 2026-12-30: Yıldız: 470 · Fork: 62 · Açık issue/PR: 9 · Son commit: 2026-12-29 · Son sürüm: v0.8 (2026-12-28) · Son push: 2026-12-29 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif beta — 8 Aralık 2026'da açıldı, 0.8 sürümünde. TestFlight yeni sürümden geride kalabilir. Belgeler ve kayıtlar incelendi, telefona kurulmadı.",
+      "stars": 470,
+      "verdict_use": "Güncel iPhone'unda bol yer varsa ve internetsiz modelleri denemek istiyorsan.",
+      "verdict_skip": "Eski veya dolu telefon kullanıyorsan, hatasız uzun kod ya da oturmuş App Store uygulaması bekliyorsan.",
       "theme": "ajan",
       "file": "repos/tensorfold-iphone.md"
     },
@@ -9397,15 +9414,17 @@
       "url": "https://github.com/HarukiExplorer/TsubuNova",
       "language": "JavaScript",
       "license": "MIT",
-      "summary": "TsubuNova parçacıkları ve hareketli gölgelendiricileri birleştirir. Efekti farklı açılardan inceleyip oyun motoruna aktarabilir veya kareleri şeffaf PNG atlasında toplayabilirsiniz.",
+      "summary": "TsubuNova, oyunlar için kıvılcım, duman, ışın ve büyü efekti hazırlayan bir tarayıcı düzenleyicisidir. 256 parçayı birleştirebilir veya 88 hazır efektten başlayabilirsin. Efekti döndürür, ağır çekimde izler ve ses ekleyebilirsin. Sonucu Unreal, Unity, Godot paketi ya da şeffaf PNG kareleri olarak alırsın. İndirilen sürüm internetsiz çalışır.",
       "use_cases": [
-        "Bir büyünün çarpma anını ağır çekimde incelemek.",
-        "2B oyun için duman animasyonu hazırlamak."
+        "2B oyun için duman animasyonu hazırlamak.",
+        "Büyünün hazırlık, atış ve çarpma anını tasarlamak.",
+        "Aynı efekti üç oyun motorunda denemek.",
+        "Ajanla MCP üzerinden efekt çeşitleri üretmek."
       ],
-      "health": "Veri tarihi 2026-12-28: Yıldız: 490 · Fork: 48 · Açık issue/PR: 2 · Son commit: 2026-12-26 · Son sürüm: v5.1.0 (2026-12-26) · Son push: 2026-12-28 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-28): v5.1.0 tekrar ve ses araçlarını genişletiyor.",
-      "stars": 490,
-      "verdict_use": "Aynı efekti birkaç motorda deneyeceksen.",
-      "verdict_skip": "Yalnızca web demosuyla motor paketi üretmen gerekiyorsa.",
+      "health": "Veri tarihi 2026-12-30: Yıldız: 522 · Fork: 56 · Açık issue/PR: 1 · Son commit: 2026-12-30 · Son sürüm: v5.1.0 (2026-12-26) · Son push: 2026-12-30 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): çok aktif — 15 Aralık 2026'da açıldı, 5.1.0 yayımlandı, tek açık PR var. Belgeler incelendi, efekt dışa aktarılmadı.",
+      "stars": 522,
+      "verdict_use": "Tek efekti farklı motorlara taşımak veya hızlıca oyun efekti fikri üretmek istiyorsan.",
+      "verdict_skip": "Yalnız web demosuyla paket almak, uzun sahne hazırlamak veya motora özgü ince ayar yapmak istiyorsan.",
       "theme": "video",
       "file": "repos/TsubuNova.md"
     },
@@ -9802,17 +9821,17 @@
       "url": "https://github.com/joshkim456/visi",
       "language": "TypeScript",
       "license": "MIT",
-      "summary": "Ajanın dinleme veya konuşma gibi durumlarını bir WebGL karakterine aktarır. Uygulama bir duyguyu birkaç saniye gösterebilir ya da bakışı önerilen düğmeye yöneltebilir.",
+      "summary": "visi, yapay zekâ ajanının ne yaptığını gösteren hareketli bir React avatarıdır. Dinleme, düşünme, konuşma ve çalışma durumlarını; sakin, meraklı veya şaşkın gibi duygularla birleştirir. Ajan bir düğmeyi önerince avatar ona bakabilir. Karakter WebGL ile çizilir, uygulaman olayları ona bildirir. Bir sohbet modeli veya sesli asistan değildir.",
       "use_cases": [
-        "Sesli asistanda dinleme işareti",
-        "Formda sonraki alanı gösterme",
-        "Sohbette tereddüt ifadesi",
-        "Eğitim ekranında başla onaylama"
+        "Sesli asistanda mikrofonun dinlediğini belli etmek.",
+        "Uzun işlemde ajanın çalıştığını göstermek.",
+        "Kullanıcının bakmasını istediğin forma dikkat çekmek.",
+        "Kendi karakterine tepki eklemek."
       ],
-      "health": "Veri tarihi 2026-12-28: Yıldız: 400 · Fork: 36 · Açık issue/PR: 3 · Son commit: 2026-12-23 · Son sürüm: v0.3.0 (2026-12-23) · Son push: 2026-12-23 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-28): Aktif, 0.x aşamasında.",
-      "stars": 400,
-      "verdict_use": "React asistanınızın durumunu canlı jestlerle göstermek istiyorsanız.",
-      "verdict_skip": "Avatar ilk HTML yanıtında görünmeliyse.",
+      "health": "Veri tarihi 2026-12-30: Yıldız: 419 · Fork: 36 · Açık issue/PR: 3 · Son commit: 2026-12-23 · Son sürüm: v0.3.0 (2026-12-23) · Son push: 2026-12-23 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): genç — 12 Aralık 2026'da açıldı, 0.3.0 yayımlandı, son değişiklik 23 Aralık. Belgeler incelendi, performans ölçülmedi.",
+      "stars": 419,
+      "verdict_use": "React ajanının durumunu metne ek olarak sevimli mimiklerle göstermek istiyorsan.",
+      "verdict_skip": "Tüm arayüz çatılarını desteklemen, WebGL'siz çalışman veya ciddi kurumsal ton kullanman gerekiyorsa.",
       "theme": "tasarim",
       "file": "repos/visi.md"
     },

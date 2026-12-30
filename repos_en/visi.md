@@ -3,39 +3,41 @@
 **Repo:** https://github.com/joshkim456/visi · **Language:** TypeScript · **License:** MIT
 
 ## What does it do?
-A WebGL character reflects activities such as listening or speaking. Your app can hold an expression for a few seconds or direct the gaze toward a suggested button.
+visi is an animated React avatar that shows what an AI agent is doing. It combines listening, thinking, speaking and working with feelings such as calm, curious or startled. When the agent suggests a button, the avatar can look at it. It is drawn with WebGL and your app reports events to it. It is not a chat model or voice assistant.
 
 ## Use cases
-- Listening cues in voice assistants
-- Guidance to the next form field
-- Uncertainty cues in chat
-- Acknowledgement nods in tutorials
+- Make it clear that a voice assistant is listening.
+- Show that an agent is working during a long task.
+- Draw attention to a form.
+- Add reactions to your own character.
 
 ## Pros
-- Eleven built-in feelings.
-- One-off gestures can accompany ongoing activities.
-- The transparent canvas blends into a page.
-- Custom characters are supported.
+- **Activity and feeling are separate:** the agent can think and look curious together.
+- **You control it:** gaze, duration and expression strength are adjustable.
+- **Custom characters** and a transparent background are supported.
+- **It works with Next.js;** the license is MIT.
 
 ## Cons
-- Requires React 18 or 19.
-- Depends on WebGL.
-- Server rendering produces an empty canvas.
-- The host must supply activity changes.
+- **Only React 18/19 is ready:** Vue and Svelte support waits as a PR.
+- **It needs WebGL:** initial server HTML contains an empty canvas, not an avatar.
+- **It does not know the state itself:** a wrong event gives the wrong expression.
+- **Not accessible by itself:** also state "listening" in text or a screen reader message.
+- **It can distract:** constant gaze and movement tire people, especially beside long text.
 
 ## Repo health
-- **Data as of 2026-12-28:** Stars: **400** · Forks: **36** · Open issues/PRs: **3** · Last commit: [2026-12-23](https://github.com/joshkim456/visi/commit/54a88aab0e689da2245fb28ac2a215922de4ba91) · Latest release: [v0.3.0](https://github.com/joshkim456/visi/releases/tag/v0.3.0) (2026-12-23) · Last push: 2026-12-23 · Archived: no · [GitHub](https://github.com/joshkim456/visi)
-- Assessment (2026-12-28): Active, still on 0.x releases.
+- **Data as of 2026-12-30:** Stars: **419** · Forks: **36** · Open issues/PRs: **3** · Last commit: [2026-12-23](https://github.com/joshkim456/visi/commit/54a88aab0e689da2245fb28ac2a215922de4ba91) · Latest release: [v0.3.0](https://github.com/joshkim456/visi/releases/tag/v0.3.0) (2026-12-23) · Last push: 2026-12-23 · Archived: no · [GitHub](https://github.com/joshkim456/visi)
+- Assessment (2026-12-30): **young** — opened on December 12, 2026, with 0.3.0 released and last changed December 23. The documentation was reviewed; performance was not measured.
 
 ## Best practices
-- **Scenario:** React → **How to use:** Keep one createVisi store for the component lifetime.
-- **Scenario:** Next.js → **How to use:** Mount the avatar in a sized client component.
-- **Scenario:** Accessibility → **How to use:** Show listening status in text as well.
+- **Scenario:** Voice assistant → **How to use:** Call `listen()` only when the microphone is open and show "Listening" beside it.
+- **Scenario:** Error → **How to use:** On failure, give text explaining what to do, not only a sad face.
+- **Scenario:** Motion → **How to use:** Hold still for users who choose reduced motion and stop drawing in hidden tabs.
 
 ## Alternatives
-- **Rive** — for designing custom character motion.
-- **Lottie** — for fixed animation sequences.
+- **Rive** — If you will design characters and transitions in a visual tool.
+- **Lottie** — If a fixed ready animation is enough.
+- **Simple status text** — If you need the clearest, lightest and most accessible answer.
 
 ## Verdict summary
-- ✅ **Use:** When a React assistant needs expressive live feedback.
-- ❌ **Skip:** If the avatar must appear in the initial HTML response.
+- ✅ **Use:** If you want to show a React agent's state with friendly expressions in addition to text.
+- ❌ **Skip:** If you must support every UI framework, work without WebGL, or keep a serious corporate tone.

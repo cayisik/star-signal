@@ -3,37 +3,41 @@
 **Repo:** https://github.com/portable-markdown/pmd-rs · **Language:** Rust · **License:** MIT
 
 ## What does it do?
-pmd-rs is the reference implementation of Portable Markdown. It can store page layout in the document and check that it still matches the content before exporting PDF or SVG.
+pmd-rs is the main Rust tool for a document format called Portable Markdown (PMD). PMD can store exact page layout beside readable text. The tool converts Markdown to this format, checks that the layout still matches the text and produces PDF or SVG. It also fills form fields and refreshes table calculations.
 
 ## Use cases
-- Distribute release notes as PDFs.
-- Personalize documents from a form template.
-- Export each page as SVG for web previews.
+- Turn notes or a manual into a reproducible PDF.
+- Catch a document whose layout shifted after an edit.
+- Fill a form template from the command line.
+- Show pages as SVG in a browser.
 
 ## Pros
-- The parser has no external dependencies.
-- A WebAssembly module brings the same code to browsers.
-- Interrupted writes preserve the previous output.
+- **It blocks mismatched layout:** if text changed but recorded pages are old, normal output is refused.
+- **One source:** text and page layout can stay in the same readable file.
+- **Safe writing:** the previous file remains if a job stops midway.
+- **Usable in many places:** command line and WebAssembly share one core; the license is MIT.
 
 ## Cons
-- PMD uses stricter syntax. Source formatting can change.
-- Test samples live in a separate Git submodule.
-- With `--as-recorded`, an outdated layout can render unchecked.
+- **Stricter than Markdown:** HTML and some syntax become plain text and the source format changes.
+- **Incomplete language support:** built-in fonts can refuse letters such as `œ` ([#7](https://github.com/portable-markdown/pmd-rs/issues/7)); there are no Chinese, Japanese or Korean fonts.
+- **Math rendering is unfinished;** a contribution waits as a PR.
+- **`--as-recorded` skips the check:** you may mistake old layout for new text.
+- **A new format:** recipients may lack a PMD viewer, so share a PDF. There is no ready release.
 
 ## Repo health
-- **Data as of 2026-12-28:** Stars: **508** · Forks: **22** · Open issues/PRs: **4** · Last commit: [2026-12-23](https://github.com/portable-markdown/pmd-rs/commit/19c7a36d85b435e87b32398a389c2f27dcedbf6c) · Latest release: none · Last push: 2026-12-23 · Archived: no · [GitHub](https://github.com/portable-markdown/pmd-rs)
-- Assessment (2026-12-28): Active. Pin a commit for repeatable builds while GitHub releases are unavailable.
+- **Data as of 2026-12-30:** Stars: **512** · Forks: **23** · Open issues/PRs: **5** · Last commit: [2026-12-30](https://github.com/portable-markdown/pmd-rs/commit/049de689500be2c2b7e80f6e6b7f09ac986185f9) · Latest release: none · Last push: 2026-12-30 · Archived: no · [GitHub](https://github.com/portable-markdown/pmd-rs)
+- Assessment (2026-12-30): **young, moderate pace** — opened on December 11, 2026, last changed December 23. The documentation and reports were reviewed; no document was compiled.
 
 ## Best practices
-- **Scenario:** Conversion → **How to use:** Compare footnotes after `pmd compile notes.md notes.pmd`.
-- **Scenario:** Publishing → **How to use:** Run `pmd check notes.pmd` before generating the PDF.
-- **Scenario:** Forms → **How to use:** Write the output of `fill` to a separate file to preserve the template.
+- **Scenario:** Turkish document → **How to use:** Convert a short file with ğ, ı, İ, ş and tables, and check the PDF by eye.
+- **Scenario:** Publishing → **How to use:** Run `pmd check` just before the PDF and do not use `--as-recorded` in automation.
+- **Scenario:** Forms → **How to use:** Do not overwrite the template; write the filled copy to another file.
 
 ## Alternatives
-- **Pandoc** — for converting among many document formats.
-- **Typst** — for custom typesetting rules.
-- **WeasyPrint** — for PDF generation from HTML and CSS.
+- **Pandoc** — If you convert among Word, HTML and many formats.
+- **Typst** — If you want strong page design and math.
+- **WeasyPrint** — If the document is already HTML and CSS.
 
 ## Verdict summary
-- ✅ **Use:** If you need to verify a page layout stored with its document.
-- ❌ **Skip:** If you require exact Markdown source preservation.
+- ✅ **Use:** If keeping and checking text and page layout together matters to you.
+- ❌ **Skip:** If you need a familiar editable format, mature math, or ready fonts for every language.

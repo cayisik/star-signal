@@ -3,32 +3,41 @@
 **Repo:** https://github.com/3merillon/mote · **Language:** TypeScript · **License:** MIT
 
 ## What does it do?
-mote draws terrain using Gaussian splats generated from a density field. The same world can be viewed at different scales as the camera descends from orbit.
+mote is an experimental WebGPU engine that draws an Earth-sized planet in a browser. You can descend from space, pass rocks and walk on a stone tree 138 kilometres high. Terrain is not a photo or triangle model but small colored points produced by the graphics card as you move. Rock types and light can be changed.
 
 ## Use cases
-- Inspect rocky overhangs up close.
-- Study procedural terrain rendering in WGSL.
+- Study techniques for large procedural terrain.
+- Learn WebGPU and WGSL.
+- Test a browser's graphics card with a real load.
+- Create visual ideas for a science-fiction planet.
 
 ## Pros
-- No photo capture or model training is required.
-- The ground renderer avoids triangle meshes and splat sorting.
+- **One world from orbit to pebble:** move across scales without a break.
+- **A consistent surface:** walking, shadows and appearance use the same field.
+- **Changeable:** try rock properties from the browser console.
+- **A measurement tool:** frame time can be taken on a fixed route; the license is MIT.
 
 ## Cons
-- The project requires desktop Chrome or Edge 157+. Phones, Safari and Firefox are unsupported.
-- At 1080p the project estimates 4.2 GB of GPU memory and requires 25 KB of workgroup storage.
+- **It needs a strong desktop:** only compatible Chrome or Edge 157+; phones, Safari and Firefox are unsupported.
+- **It uses about 4.18 GB of graphics memory,** and the first launch waits for shaders.
+- **Not a ready game engine:** physics, content editing and distribution tools are limited.
+- **The main version has no oceans, forests or clouds;** they are tried in a community branch.
+- **Speed comes from one example:** a median 6.79 ms on an RTX 3080 does not generalize.
 
 ## Repo health
-- **Data as of 2026-12-28:** Stars: **418** · Forks: **41** · Open issues/PRs: **0** · Last commit: [2026-12-25](https://github.com/3merillon/mote/commit/fedd04126c348c56aa9ec6435c20f9572a2c4c79) · Latest release: none · Last push: 2026-12-25 · Archived: no · [GitHub](https://github.com/3merillon/mote)
-- Assessment (2026-12-28): No packaged release. The latest change links to a community branch.
+- **Data as of 2026-12-30:** Stars: **470** · Forks: **52** · Open issues/PRs: **0** · Last commit: [2026-12-29](https://github.com/3merillon/mote/commit/c1b024094695a64382b2f29a1a66534f7f07f42d) · Latest release: none · Last push: 2026-12-29 · Archived: no · [GitHub](https://github.com/3merillon/mote)
+- Assessment (2026-12-30): **young** — opened on December 19, 2026, last changed December 29. The documentation was reviewed; the engine was not run.
 
 ## Best practices
-- **Scenario:** Compatibility → **How to use:** Check the adapter’s maxComputeWorkgroupStorageSize limit first.
-- **Scenario:** Memory pressure → **How to use:** Use ?room=1 to halve ground storage and repeat the same route.
+- **Scenario:** Compatibility → **How to use:** Open the live page first; on error, check for 25 KB of workgroup memory.
+- **Scenario:** Speed → **How to use:** Run the built-in test three times at one window size with the tab visible.
+- **Scenario:** Low memory → **How to use:** Reduce terrain storage with `?room=1` and look for missing areas.
 
 ## Alternatives
-- **CesiumJS** — for geographic datasets on a globe.
-- **Three.js** — for general-purpose web scenes.
+- **CesiumJS** — If you need real-world maps and coordinates.
+- **Three.js** — If you want a general 3D scene for different devices.
+- **terrabanana** — If terrain ideas from a colored sketch are enough.
 
 ## Verdict summary
-- ✅ **Use:** If you study procedural terrain on a capable desktop GPU.
-- ❌ **Skip:** If you need mobile browser support.
+- ✅ **Use:** If you want to learn or show new terrain rendering on a strong desktop.
+- ❌ **Skip:** If you need mobile visitors, real geography or ready game development tools.

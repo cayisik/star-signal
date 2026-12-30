@@ -3,33 +3,41 @@
 **Repo:** https://github.com/voice-cursor/open-voice-cursor · **Language:** Swift · **License:** MIT
 
 ## What does it do?
-Hold Right Command and describe a task. The menu bar app uses a screenshot to locate a target, then clicks, types or scrolls.
+Open Voice Cursor is a menu bar app that operates your Mac by voice or text. While you speak, it looks at a screenshot, then clicks, types, drags and scrolls. Apps need no plug-ins. You can also ask what Claude Code, Codex and Orca sessions are doing and give them new work. It uses your own API key or a local model.
 
 ## Use cases
-- Draft text in TextEdit.
-- Have the agent scroll through a long page and summarize it.
+- Dictate a draft into a document.
+- Have a long page scrolled and summarized.
+- Move between apps hands-free.
+- Hear what coding agents are doing.
 
 ## Pros
-- Target apps need no plugins.
-- You can also type instructions.
+- **It tries every app:** it uses the screen, mouse and keyboard directly.
+- **No middle server:** no account or telemetry; requests go to your chosen provider.
+- **A record of actions:** it shows the image, commands and estimated cost.
+- **Easy to stop:** Esc pauses it and you can correct it by voice; the license is MIT.
 
 ## Cons
-- Screen Recording and Accessibility permissions are required. Clicks can miss their target.
-- Screenshots and instructions go to the selected provider. Audio goes to OpenAI even with Claude selected. API charges may apply.
+- **It does not ask before sending or deleting:** approval was deliberately removed; bringing it back as an option is discussed in [#15](https://github.com/voice-cursor/open-voice-cursor/issues/15).
+- **It starts before the sentence ends:** a misunderstood opening could become an irreversible action.
+- **Most models are experimental:** relying on any beyond OpenAI and Anthropic is discouraged, and local models managed only simple jobs.
+- **Screenshots go to the provider;** check your chosen speech service separately.
+- **Apple silicon and macOS 14+ only.** Turkish is not listed among voice languages.
 
 ## Repo health
-- **Data as of 2026-12-28:** Stars: **519** · Forks: **16** · Open issues/PRs: **6** · Last commit: [2026-12-28](https://github.com/voice-cursor/open-voice-cursor/commit/c975de4985af9810ecf1bc59b849c467c4356731) · Latest release: [v0.2.0](https://github.com/voice-cursor/open-voice-cursor/releases/tag/v0.2.0) (2026-12-28) · Last push: 2026-12-28 · Archived: no · [GitHub](https://github.com/voice-cursor/open-voice-cursor)
-- Assessment (2026-12-28): Development continues after the initial release. Close sensitive windows before testing.
+- **Data as of 2026-12-30:** Stars: **523** · Forks: **17** · Open issues/PRs: **8** · Last commit: [2026-12-29](https://github.com/voice-cursor/open-voice-cursor/commit/79c28af33db205e584459e06ebed0f4e22886169) · Latest release: [v0.3.0](https://github.com/voice-cursor/open-voice-cursor/releases/tag/v0.3.0) (2026-12-29) · Last push: 2026-12-30 · Archived: no · [GitHub](https://github.com/voice-cursor/open-voice-cursor)
+- Assessment (2026-12-30): **active** — opened on December 17, 2026, with 0.3.0 released. The documentation and items were reviewed; the app was not installed.
 
 ## Best practices
-- **Scenario:** First run → **How to use:** Dictate a short sentence into a blank document.
-- **Scenario:** Privacy → **How to use:** Prepare a separate desktop with sample data.
-- **Scenario:** Drafts → **How to use:** Send the message yourself after review.
+- **Scenario:** First try → **How to use:** Dictate one sentence into an empty TextEdit document and practice stopping with Esc.
+- **Scenario:** Email → **How to use:** Do not leave the mail app open; have it write in a separate draft and send it yourself.
+- **Scenario:** Cost → **How to use:** Compare the estimate in Tasks with real spending in the provider's dashboard.
 
 ## Alternatives
-- **macOS Voice Control** — for built-in commands.
-- **macOS Dictation** — for text entry alone.
+- **benson** — If you want approval before risky actions.
+- **opensky** — If you want a fully local option and approval for each click.
+- **macOS Voice Control** — If predictable commands without AI are enough.
 
 ## Verdict summary
-- ✅ **Use:** If you want to steer Mac apps by voice and can supervise actions.
-- ❌ **Skip:** If screenshots must stay on the device.
+- ✅ **Use:** If you want to try fast voice control of a Mac on harmless tasks while watching it.
+- ❌ **Skip:** If you need mandatory approval for email, payment or deletion, or screenshots cannot leave the device.

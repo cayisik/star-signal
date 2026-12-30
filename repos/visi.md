@@ -3,39 +3,41 @@
 **Repo:** https://github.com/joshkim456/visi · **Dil:** TypeScript · **Lisans:** MIT
 
 ## Ne işe yarar?
-Ajanın dinleme veya konuşma gibi durumlarını bir WebGL karakterine aktarır. Uygulama bir duyguyu birkaç saniye gösterebilir ya da bakışı önerilen düğmeye yöneltebilir.
+visi, yapay zekâ ajanının ne yaptığını gösteren hareketli bir React avatarıdır. Dinleme, düşünme, konuşma ve çalışma durumlarını; sakin, meraklı veya şaşkın gibi duygularla birleştirir. Ajan bir düğmeyi önerince avatar ona bakabilir. Karakter WebGL ile çizilir, uygulaman olayları ona bildirir. Bir sohbet modeli veya sesli asistan değildir.
 
 ## Kullanım alanları
-- Sesli asistanda dinleme işareti
-- Formda sonraki alanı gösterme
-- Sohbette tereddüt ifadesi
-- Eğitim ekranında başla onaylama
+- Sesli asistanda mikrofonun dinlediğini belli etmek.
+- Uzun işlemde ajanın çalıştığını göstermek.
+- Kullanıcının bakmasını istediğin forma dikkat çekmek.
+- Kendi karakterine tepki eklemek.
 
 ## Avantajlar
-- 11 hazır duygu sunar.
-- Anlık jestleri sürekli durumdan ayırır.
-- Şeffaf tuval arayüze uyum sağlar.
-- Özel karakterleri destekler.
+- **Durum ve duygu ayrı:** ajan aynı anda düşünürken meraklı görünebilir.
+- **Kontrol sende:** bakış, süre ve anlatım gücü ayarlanabiliyor.
+- **Özel karakter desteği** ve şeffaf arka plan var.
+- **Next.js ile kullanılabilir;** lisans MIT.
 
 ## Dezavantajlar
-- React 18 veya 19 gerekir.
-- WebGL gerektirir.
-- Sunucuda yalnızca boş tuval oluşur.
-- Durum değişikliklerini uygulama iletmelidir.
+- **Yalnız React 18/19 hazır:** Vue ve Svelte desteği PR olarak bekliyor.
+- **WebGL ister:** ilk sunucu HTML'inde avatar değil boş tuval gelir.
+- **Durumu kendisi bilmez:** yanlış olay gönderirsen yanlış mimik gösterir.
+- **Tek başına erişilebilir değil:** "dinliyor" bilgisini yazı veya ekran okuyucu mesajıyla da vermelisin.
+- **Dikkat dağıtabilir:** sürekli bakış ve hareket özellikle uzun metinde yorucu olur.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **400** · Fork: **36** · Açık issue/PR: **3** · Son commit: [2026-12-23](https://github.com/joshkim456/visi/commit/54a88aab0e689da2245fb28ac2a215922de4ba91) · Son sürüm: [v0.3.0](https://github.com/joshkim456/visi/releases/tag/v0.3.0) (2026-12-23) · Son push: 2026-12-23 · Arşiv: hayır · [GitHub](https://github.com/joshkim456/visi)
-- Değerlendirme (2026-12-28): Aktif, 0.x aşamasında.
+- **Veri tarihi 2026-12-30:** Yıldız: **419** · Fork: **36** · Açık issue/PR: **3** · Son commit: [2026-12-23](https://github.com/joshkim456/visi/commit/54a88aab0e689da2245fb28ac2a215922de4ba91) · Son sürüm: [v0.3.0](https://github.com/joshkim456/visi/releases/tag/v0.3.0) (2026-12-23) · Son push: 2026-12-23 · Arşiv: hayır · [GitHub](https://github.com/joshkim456/visi)
+- Değerlendirme (2026-12-30): **genç** — 12 Aralık 2026'da açıldı, 0.3.0 yayımlandı, son değişiklik 23 Aralık. Belgeler incelendi, performans ölçülmedi.
 
 ## Best practices
-- **Senaryo:** React → **Nasıl kullanılır:** createVisi sonucunu bileşen ömrü boyunca saklayın.
-- **Senaryo:** Next.js → **Nasıl kullanılır:** Avatarı boyutları belirli bir istemci bileşenine koyun.
-- **Senaryo:** Erişilebilirlik → **Nasıl kullanılır:** Dinleme durumunu metinle de gösterin.
+- **Senaryo:** Sesli asistan → **Nasıl kullanılır:** Mikrofon gerçekten açılınca `listen()` çağır, yanında "Dinliyor" yazısını göster.
+- **Senaryo:** Hata durumu → **Nasıl kullanılır:** Başarısız işlemde yalnız üzgün yüz değil, ne yapılacağını anlatan metin ver.
+- **Senaryo:** Hareket → **Nasıl kullanılır:** Azaltılmış hareket seçen kullanıcıda ifadeyi sabit tut, sekme gizlenince çizimi durdur.
 
 ## Alternatifler
-- **Rive** — kendi karakter hareketlerinizi tasarlamak için.
-- **Lottie** — sabit animasyon dizileri için.
+- **Rive** — Karakter ve geçişleri görsel araçta tasarlayacaksan.
+- **Lottie** — Hazır, sabit bir animasyon yetiyorsa.
+- **Basit durum yazısı** — En açık, hafif ve erişilebilir çözüm gerekiyorsa.
 
 ## Karar özeti
-- ✅ **Kullan:** React asistanınızın durumunu canlı jestlerle göstermek istiyorsanız.
-- ❌ **Kullanma:** Avatar ilk HTML yanıtında görünmeliyse.
+- ✅ **Kullan:** React ajanının durumunu metne ek olarak sevimli mimiklerle göstermek istiyorsan.
+- ❌ **Kullanma:** Tüm arayüz çatılarını desteklemen, WebGL'siz çalışman veya ciddi kurumsal ton kullanman gerekiyorsa.
