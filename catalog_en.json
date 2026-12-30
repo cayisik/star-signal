@@ -2393,5 +2393,10 @@
     "subtitle": "A zero-dependency auditor that scores sites for search engines and AI crawlers",
     "verdict_use": "If you want a free technical SEO and bot access checklist with no installation and Turkish support, and will read the score as a hint rather than a goal.",
     "verdict_skip": "If you want to measure how visible you really are in AI answers, get a ranking guarantee, or rely on an established tool backed by a team."
+  },
+  "concept-app-skill": {
+    "subtitle": "A one-page agent skill that turns an app idea into a playable phone screen and a looping video",
+    "verdict_use": "If you want to make shareable, single-interaction concept screens and a short working order is enough for you, and you will supply the recording tool and visuals yourself.",
+    "verdict_skip": "If you expect ready-made templates and one-command video, a publishable mobile app, or a guarantee of the quality shown in the examples."
   }
 }

@@ -1,13 +1,13 @@
 # Star Signal kataloğu
 
-> Üretildi: 2026-12-30 12:11 · Kaynak: `repos/*.md` (479 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-30 13:05 · Kaynak: `repos/*.md` (480 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
 |---|---|
 | Ses ve konuşma | 26 |
 | Video ve animasyon | 60 |
-| Tasarım ve arayüz | 58 |
+| Tasarım ve arayüz | 59 |
 | Finans ve trading | 12 |
 | Güvenlik ve OSINT | 16 |
 | Web arama ve tarayıcı | 24 |
@@ -113,7 +113,7 @@ _Kodla video, render, motion design_
 - **youtube-agent-skill** — Claude'a (Claude Code veya /plugin pazarı üzerinden) kurulan 11 hazır komut dosyası; bir YouTube videosunun senaryosunu 21 hook formülünden beş aday… · [repo](https://github.com/Jakeschincariol/youtube-agent-skill) · Python · MIT · ⭐ 10.946
 - **yumurta-stili** — Sosyal medyada 10–35 milyon izlenen "yumurta kafa" animasyonlu hikâye Shorts'larının stilini ölçerek yeniden üretmek için yazılmış bir ajan becerisi… · [repo](https://github.com/kodlaciz/yumurta-stili) · JavaScript · MIT · ⭐ 141
 
-## Tasarım ve arayüz (58)
+## Tasarım ve arayüz (59)
 _UI/UX becerileri, tema, görsel kalite_
 
 - **ai-design-skills** — Claude Code, Cursor, Codex, Windsurf gibi ajanların çıktısı olan web sayfaları genelde birbirine benzeyen "AI şablonu" görünümünde olur. Bu repo… · [repo](https://github.com/elayadesign/ai-design-skills) · Python (doğrulama scriptleri; içerik Markdown) · MIT · ⭐ 17.860
@@ -128,6 +128,7 @@ _UI/UX becerileri, tema, görsel kalite_
 - **claude-drawing-skill** — Midjourney/DALL·E gibi görüntü üretim modellerine hiç bulaşmadan, Claude Code'a sahneyi Python koduyla "çizdiren" bir skill ve hazır bir boyama… · [repo](https://github.com/cloveric/claude-drawing-skill) · Python · MIT · ⭐ 723
 - **Codex-Dream-Skin** — Codex / ChatGPT masaüstü uygulamasının arayüzüne duvar kağıdı, renk ve sınırlı Safe CSS ekleyerek görünümü kişiselleştirir. Uygulamanın .app /… · [repo](https://github.com/Fei-Away/Codex-Dream-Skin) · JavaScript · MIT · ⭐ 15.609
 - **Compositor** — Compositor, Adobe Photoshop'a ücret ödemek istemeyen ama GIMP'in arayüzüne alışamayan macOS kullanıcıları için yazılmış native bir fotoğraf/görsel… · [repo](https://github.com/robbietilton/Compositor) · Swift · MIT · ⭐ 19.357
+- **concept-app-skill** — concept-app, Claude Code'a küçük bir uygulama fikrini tek bir gerçek nesne etrafında tasarlatan bir beceridir (skill — ajana eklenen talimat… · [repo](https://github.com/hsynozdamar-byte/concept-app-skill) · Markdown · MIT
 - **design-hillclimb** — Kodlama ajanı tek bir ekranı görüntüler. Farklı sağlayıcıların modelleri tasarım hedefini ve görüntüleri değerlendirir. Ajan geri bildirime göre… · [repo](https://github.com/amElnagdy/design-hillclimb) · JavaScript · MIT · ⭐ 263
 - **fast-justify** — fast-justify, Knuth–Plass algoritmasıyla bir paragrafın satır sonlarını birlikte seçer. Uygulamanız sözcükleri ölçer ve dönen harf ve sözcük… · [repo](https://github.com/aidenybai/fast-justify) · TypeScript · MIT · ⭐ 170
 - **GeoMeshy** — GeoMeshy, geometrik parçaları hacim işlemleriyle birleştirip oyun motoruna aktarılabilir modeller üretir. Bir ajan MCP üzerinden çalışabilir ve… · [repo](https://github.com/LucasLuchetta/GeoMeshy) · Rust · MIT · ⭐ 330

@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-30 12:11",
+  "generated": "2026-12-30 13:05",
   "source": "repos/*.md",
-  "count": 479,
+  "count": 480,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -1942,6 +1942,28 @@
       "verdict_skip": "Beta riskini kaldıramayacaksan, olgun ve geniş şablon kütüphanesi şartsa, imzalı derleme/Windows ARM zorunluysa ya da profesyonel renk derecelendirme iş akışına geçiyorsan.",
       "theme": "video",
       "file": "repos/Concat.md"
+    },
+    {
+      "slug": "concept-app-skill",
+      "name": "concept-app-skill",
+      "title": "concept-app-skill — Uygulama fikrini oynanabilir telefon ekranına ve döngülü videoya çeviren tek sayfalık ajan becerisi",
+      "url": "https://github.com/hsynozdamar-byte/concept-app-skill",
+      "language": "Markdown",
+      "license": "MIT",
+      "summary": "concept-app, Claude Code'a küçük bir uygulama fikrini tek bir gerçek nesne etrafında tasarlatan bir beceridir (skill — ajana eklenen talimat dosyası). Örneğin odak zamanlayıcısı kara deliğe, aylık fotoğraf günlüğü altı pozluk filme dönüşür. Ajan fikri dört satırda yazar, akışı kurar, tarayıcıda oynanabilen 393 × 852'lik bir telefon ekranı yapar ve bunu 25-45 saniyelik döngülü videoya çeker.",
+      "use_cases": [
+        "Sosyal medyada paylaşılacak konsept uygulama ve arayüz videosu hazırlamak.",
+        "Bir uygulama fikrini gerçek geliştirmeye girmeden önce elle denenebilir hâle getirmek.",
+        "Portfolyo için tek etkileşime odaklanan küçük ekranlar üretmek.",
+        "Sıradan bir işi (hatırlatıcı, hava durumu, abonelik iptali) akılda kalan bir nesneyle yeniden düşünmek.",
+        "Kendi tasarım becerini yazarken kısa ve sıralı bir örnek olarak incelemek."
+      ],
+      "health": "Veri tarihi 2026-12-30: Yıldız: 0 · Fork: 0 · Açık issue/PR: 0 · Son commit: 2026-12-29 · Son sürüm: yok · Son push: 2026-12-29 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif, çok yeni — repo 29 Aralık 2026'da açıldı, iki commit de aynı kişiden. Bakım geçmişi henüz yok; tek metin dosyası olduğu için bakım riski düşük. İnceleme dosyalar okunarak yapıldı, beceriyle uygulama üretilip denenmedi.",
+      "stars": 0,
+      "verdict_use": "Tek etkileşimli, paylaşılabilir konsept ekranlar yapmak istiyorsan ve kısa bir çalışma sırası sana yetiyorsa; kayıt aracını ve görselleri kendin tamamlayacaksan.",
+      "verdict_skip": "Hazır şablon ve tek komutla video, yayınlanabilir bir mobil uygulama ya da örneklerdeki kalitenin garantisini bekliyorsan.",
+      "theme": "tasarim",
+      "file": "repos/concept-app-skill.md"
     },
     {
       "slug": "content-skills",
