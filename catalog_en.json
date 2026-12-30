@@ -2388,5 +2388,10 @@
     "subtitle": "an agent skill that writes every note itself and performs editable instrumental music on sampled instruments and synthesizers",
     "verdict_use": "If you want instrumental music for a game or video that stays editable as MIDI/stems, loops at the points your engine expects, and is made with cleanly licensed CC0 banks needing no credit — and you are ready to judge the result by ear yourself.",
     "verdict_skip": "If you expect vocals or lyrics (instrumental only), would take the agent's \"I listened\" at face value, have no room for a 10 GB+ setup or 10–80-minute production rounds, or need steel-string guitar, choir or East Asian instruments beyond the erhu and đàn tranh."
+  },
+  "geo-check": {
+    "subtitle": "A zero-dependency auditor that scores sites for search engines and AI crawlers",
+    "verdict_use": "If you want a free technical SEO and bot access checklist with no installation and Turkish support, and will read the score as a hint rather than a goal.",
+    "verdict_skip": "If you want to measure how visible you really are in AI answers, get a ranking guarantee, or rely on an established tool backed by a team."
   }
 }

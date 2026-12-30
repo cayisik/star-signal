@@ -182,6 +182,7 @@ for _theme, _slugs in {
     "hafiza": "cera",
     "video": "claude-video-vision scarlet",
     "ses": "music-skill",
+    "web": "geo-check",
 }.items():
     for _slug in _slugs.split():
         if _slug in THEME_BY_SLUG and THEME_BY_SLUG[_slug] != _theme:

@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-30 08:07",
+  "generated": "2026-12-30 12:11",
   "source": "repos/*.md",
-  "count": 478,
+  "count": 479,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -3868,6 +3868,28 @@
       "verdict_skip": "Tam Linux uyumluluğu veya farklı GPU markaları gerekiyorsa.",
       "theme": "sistem",
       "file": "repos/GCPU.md"
+    },
+    {
+      "slug": "geo-check",
+      "name": "geo-check",
+      "title": "geo-check — Siteyi arama motorları ve yapay zekâ botları için puanlayan, bağımlılıksız denetim aracı",
+      "url": "https://github.com/DevBruceWayne/geo-check",
+      "language": "JavaScript",
+      "license": "MIT",
+      "summary": "geo-check, bir sitenin Google ve yapay zekâ aramalarınca (ChatGPT, Perplexity, Claude) okunup okunamadığını denetler ve 100 üzerinden puan verir. Bot izinleri, ham HTML, JSON-LD (yapılandırılmış veri), site haritası ve llms.txt gibi dosyalara bakar, eksikleri sıralar ve hazır düzeltme dosyaları üretir. Komut satırı, 19 araçlı MCP sunucusu, yerel web paneli, GitHub Action ve 10 ajan becerisi (9…",
+      "use_cases": [
+        "Yayındaki bir sitede engellenen botları, eksik canonical/description etiketlerini ve boş gelen SPA sayfalarını bulmak.",
+        "Next.js, Astro, Nuxt veya statik bir projeyi yayına almadan önce yerelde taramak.",
+        "Kendi siteni rakiple yan yana ya da toplu listede karşılaştırmak.",
+        "Siteyi gezip kırık link, yönlendirme zinciri ve yinelenen başlıkları çıkarmak.",
+        "CI'da puan eşiğin altına düşünce dağıtımı durdurmak."
+      ],
+      "health": "Veri tarihi 2026-12-30: Yıldız: 5 · Fork: 0 · Açık issue/PR: 0 · Son commit: 2026-12-29 · Son sürüm: v4.2.0 (2026-12-27; son etiket v4.5.0) · Son push: 2026-12-29 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif — repo 25 Aralık 2026'da açıldı, 44 commit'in 43'ü tek geliştiriciden; son CI çalışması başarılı. Uzun vadeli bakım henüz kanıtlanmadı.",
+      "stars": 5,
+      "verdict_use": "Kurulumsuz, ücretsiz ve Türkçe bir teknik SEO/bot erişimi kontrol listesi istiyorsan ve puanı hedef değil ipucu olarak okuyacaksan.",
+      "verdict_skip": "Yapay zekâ yanıtlarında gerçekten ne kadar göründüğünü ölçmek, sıralama garantisi almak veya oturmuş, ekip destekli bir araca bağlanmak istiyorsan.",
+      "theme": "web",
+      "file": "repos/geo-check.md"
     },
     {
       "slug": "GeoMeshy",
