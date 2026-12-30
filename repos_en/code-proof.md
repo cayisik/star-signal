@@ -1,49 +1,43 @@
 # code-proof — Tools for reasoning about program behavior with Lean 4
 
-**Repo:** https://github.com/facebookresearch/code-proof · **Language:** Lean · **License:** Apache-2.0 (proofcert exceptions)
+**Repo:** https://github.com/facebookresearch/code-proof · **Language:** Lean · **License:** Apache-2.0 text + "not intended for developing ML models" notice
 
 ## What does it do?
-
-It checks a mathematical model against expected function behavior. Depending on the method, it replays a counterexample against the implementation or proves a specific property of C code.
+code-proof is an agent skill by a Meta research team for finding code bugs with Lean 4. It has three lanes: `breeze` models a few functions in minutes and looks for bugs, `flight` studies many functions and protocols, and `cert` tries to prove the absence of certain faults in C. A counterexample is replayed on the real code.
 
 ## Use cases
-
-- Check function contracts
-- Model protocol states
-- Prove postconditions for C
-- Document assumptions during code review
+- Check whether a function matches its description.
+- Search for order and bounds errors in a queue or cache.
+- Investigate undefined behavior in a C library.
+- State the limits of evidence in code review.
 
 ## Pros
-
-- Breeze logs simplifications.
-- Counterexamples can be checked against real code.
-- Flight visualizes proof dependencies.
-- Cert uses CompCert’s formal C semantics.
+- **Bug claims are tested:** a counterexample must repeat in the real program.
+- **Three depths:** a check of minutes and a proof of weeks are not presented as equal.
+- **Simplifications are visible:** `LEDGER.md` records which details were left out.
+- **It works with many agents,** with installs for Claude Code, Codex, Pi, Cursor and others.
 
 ## Cons
-
-- A Breeze proof covers its model only.
-- Flight relies on tests for translation fidelity.
-- Cert supports only C on Linux x86_64.
-- Larger studies can take weeks.
+- **"Proven" does not mean all code is safe:** breeze and flight results hold only as far as the model is right.
+- **Cert is very narrow:** only C on Linux x86-64; overflow, endless loops and some concurrency are outside it.
+- **It can take long:** flight and cert need days or weeks.
+- **Language support is incomplete:** the 15 examples are not full definitions and grow as needed.
+- **An unclear license note:** the legal effect of a machine learning restriction at the top is questioned without an answer ([#4](https://github.com/facebookresearch/code-proof/issues/4)).
 
 ## Repo health
-
-- **Data as of 2026-12-28:** Stars: **563** · Forks: **38** · Open issues/PRs: **1** · Last commit: [2026-12-18](https://github.com/facebookresearch/code-proof/commit/a9855841611852b50c570ee90a2f27e60556946c) · Latest release: none · Last push: 2026-12-18 · Archived: no · [GitHub](https://github.com/facebookresearch/code-proof)
-- Assessment (2026-12-28): active.
+- **Data as of 2026-12-30:** Stars: **568** · Forks: **38** · Open issues/PRs: **1** · Last commit: [2026-12-18](https://github.com/facebookresearch/code-proof/commit/a9855841611852b50c570ee90a2f27e60556946c) · Latest release: none · Last push: 2026-12-18 · Archived: no · [GitHub](https://github.com/facebookresearch/code-proof)
+- Assessment (2026-12-30): **research project** — opened on December 9, 2026, last changed December 18. The documentation and license were reviewed; no proof was run.
 
 ## Best practices
-
-- **Scenario:** Small function → **How to use:** Use Breeze to check whether sorting preserves element count.
-- **Scenario:** Protocol → **How to use:** List allowed state transitions before using Flight.
-- **Scenario:** Reporting → **How to use:** List excluded inputs alongside the proven condition.
+- **Scenario:** First try → **How to use:** Choose a small function without side effects for `breeze` and write the expected behavior in one sentence.
+- **Scenario:** When a bug appears → **How to use:** Turn the counterexample into a normal test and see it fail before the fix.
+- **Scenario:** Reporting → **How to use:** Write the lane, assumptions and unchecked cases along with the result.
 
 ## Alternatives
-
-- **Hypothesis** — For testing properties with generated Python examples.
-- **Frama-C** — For ACSL contracts in C source.
+- **anneal** — If you want proofs specifically for Rust and `unsafe` code.
+- **Hypothesis** — If quick random-input tests in Python are enough.
+- **Frama-C** — If you want a mature C verification environment and contract language.
 
 ## Verdict summary
-
-- ✅ **Use:** If you want to examine a precise property and its assumptions.
-- ❌ **Skip:** If you expect an automatic correctness guarantee for an entire application.
+- ✅ **Use:** If you are looking for hidden bugs in clearly defined behavior and can read a proof's limits.
+- ❌ **Skip:** If you need an automatic safety seal for a whole app, quick C proofs, or an undisputed standard license.

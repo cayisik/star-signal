@@ -3,39 +3,41 @@
 **Repo:** https://github.com/os6/nocamera · **Language:** Swift · **License:** MIT
 
 ## What does it do?
-nocamera lights a surface with the display and measures reflected light with the True Tone sensor. A brief black interval lets it subtract ambient light. It copies the resulting sRGB hex code to the clipboard.
+nocamera is a small experiment that tries to measure the color of an object held to a MacBook screen without opening the camera. The screen lights the object in white and the True Tone sensor reads the reflection. A brief black interval measures room light and subtracts it. The color is copied to the clipboard. The idea is creative, but many MacBooks are reported to give no result at all.
 
 ## Use cases
-- Build a palette from fabric.
-- Compare matte paper with a digital design.
-- Sample the shade of a leaf.
-- Demonstrate how glare affects readings.
+- Take an approximate color from fabric, paper or a leaf.
+- Show how a light sensor works.
+- Teach why color calibration is needed.
+- Adapt sensor settings to your own MacBook model.
 
 ## Pros
-- Leaves the camera off.
-- Saves a white reference for the device.
-- Requests another reading if it detects movement.
-- Lists readings in Terminal on exit.
+- **The camera stays off;** the light sensor does the measurement.
+- **It leaves no installation:** the run script uses a temporary folder.
+- **A signed release:** the ready program is notarized by Apple.
+- **Short, MIT-licensed source;** a good example for sensor experiments.
 
 ## Cons
-- Requires a True Tone MacBook, its internal display and macOS 12+.
-- The developer tested one M5 Max model.
-- Glossy packaging can appear washed out.
-- Updates could break the undocumented sensor interface.
+- **It fails on many Macs:** "Nothing came back" is reported on models including M1, M2 Pro and M4 Pro ([#3](https://github.com/os6/nocamera/issues/3), [#9](https://github.com/os6/nocamera/issues/9)).
+- **Calibrated on one model:** the developer tested only an M5 Max MacBook Pro.
+- **A fix is waiting:** PR #10 aims to support most Macs but is not merged.
+- **Not a precise measurement:** shiny, transparent or black objects can mislead it, and it does not suit print approval.
+- **It uses an undocumented Apple interface;** a macOS update could break it.
 
 ## Repo health
-- **Data as of 2026-12-28:** Stars: **609** · Forks: **35** · Open issues/PRs: **16** · Last commit: [2026-12-15](https://github.com/os6/nocamera/commit/8ba735699183468fe8ce8e969a29dd7aa392cb52) · Latest release: [v1.0](https://github.com/os6/nocamera/releases/tag/v1.0) (2026-12-15) · Last push: 2026-12-15 · Archived: no · [GitHub](https://github.com/os6/nocamera)
-- Assessment (2026-12-28): recent v1.0 release. Validation on other models is limited.
+- **Data as of 2026-12-30:** Stars: **617** · Forks: **35** · Open issues/PRs: **16** · Last commit: [2026-12-15](https://github.com/os6/nocamera/commit/8ba735699183468fe8ce8e969a29dd7aa392cb52) · Latest release: [v1.0](https://github.com/os6/nocamera/releases/tag/v1.0) (2026-12-15) · Last push: 2026-12-15 · Archived: no · [GitHub](https://github.com/os6/nocamera)
+- Assessment (2026-12-30): **quiet** — opened on December 15, 2026 and last changed the same day. Most open bugs concern basic measurement not working. The code notes and items were reviewed; no color was measured.
 
 ## Best practices
-- **Scenario:** Calibration → **How to use:** Press w and use plain white paper.
-- **Scenario:** Fabric → **How to use:** Set brightness to at least halfway and hold fabric flush against the glass.
-- **Scenario:** Comparison → **How to use:** Take three readings at the same brightness and compare codes.
+- **Scenario:** Before trying → **How to use:** Look for your Mac model in open items; if you see "Nothing came back", do not assume it is your mistake.
+- **Scenario:** A compatible device → **How to use:** Set brightness to at least half, use `w` with plain white paper and press a matte object to the glass.
+- **Scenario:** Checking → **How to use:** Measure the same object three times and compare with a known color card.
 
 ## Alternatives
-- **Digital Color Meter** — for pixels on screen.
-- **Spectrophotometer** — for verifying print colors.
+- **A phone camera and color card** — If a more common route to an approximate color is enough.
+- **Digital Color Meter** — If you want the color of a pixel on screen.
+- **A spectrophotometer** — If paint or print needs reliable measurement.
 
 ## Verdict summary
-- ✅ **Use:** If you need a quick color estimate from a matte object.
-- ❌ **Skip:** If print approval requires precise, repeatable readings.
+- ✅ **Use:** If the sensor idea interests you and you are ready to adapt the code to your MacBook.
+- ❌ **Skip:** If you expect reliable results on first run or will use them for design, paint or print decisions.

@@ -3,37 +3,41 @@
 **Repo:** https://github.com/lxe/inference-optimization · **Dil:** JavaScript · **Lisans:** CC0-1.0
 
 ## Ne işe yarar?
-Depo, makalelerden ve çıkarım motorlarından derlenen teknikleri deney sonuçlarıyla açıklar. Her kayıtta yöntemin hangi koşullarda işe yaradığını ve nerede başarısız olduğunu araştırabilirsiniz.
+inference-optimization, dil modellerini daha hızlı ve az kaynakla çalıştırma tekniklerini toplayan aranabilir bir kaynaktır. Makale, yazılım ve deneylerden derlenen her kayıtta uygulama, ölçüm, koşul ve ödünler anlatılır. Başarısız denemeler de bulunur. Tarayıcıdan, Markdown dosyalarından veya herkese açık API'den okunabilir; modeli kendi başına hızlandırmaz.
 
 ## Kullanım alanları
-- H200 için çekirdek optimizasyonlarını taramak.
-- Önbellek stratejilerinin bellek maliyetini karşılaştırmak.
-- Bir ajana teknik kaynak buldurmak.
+- Kendi donanımına uygun bir teknik aramak.
+- Önbellek ve niceleme yöntemlerinin ödünlerini öğrenmek.
+- Bir hız iddiasının hangi koşulda ölçüldüğünü bulmak.
+- Araştırma ajanına kaynaklı teknik dizin vermek.
 
 ## Avantajlar
-- Donanım ve model filtreleri ilgisiz deneyleri eler.
-- Olumsuz sonuçlar tekrarlanacak deneyleri seçmeye yardımcı olur.
-- Markdown dosyaları arama sitesinden bağımsız okunabilir.
+- **Olumsuz sonuç da var:** işe yaramayan yolu yeniden denemekten kaçınabilirsin.
+- **Donanım süzgeci:** H200 gibi belirli kartlara göre arama yapılabiliyor.
+- **Dosyalar okunabilir:** site kapansa bile Markdown kopyası kullanılabilir.
+- **CC0 lisansı,** özgün içerik ve kodun yeniden kullanımını serbest bırakıyor.
 
 ## Dezavantajlar
-- Kayıtlar çalışan bir çıkarım motoru sağlamaz.
-- Farklı deneylerdeki hızlanma oranları doğrudan kıyaslanamaz.
-- Yerel arama uygulaması Node.js 22.12 veya üzerini ister.
-- Markdown değişince SQLite dizini yeniden üretilmelidir.
+- **Sonuçlar doğrudan kıyaslanamaz:** model, parti boyutu ve donanım farklı olabilir.
+- **Çalıştırma aracı değildir;** vLLM veya başka motoru ayrıca kurarsın.
+- **Üçüncü taraf hakları sürer:** CC0 alıntılanan makale ve kodu kapsamaz.
+- **README kısa:** kayıt sayısı ve doğrulama yöntemi ana sayfada ayrıntılı değil.
+- **Yerel arama Node.js 22.12+ ister;** Markdown değişince dizin yeniden kurulmalı.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **606** · Fork: **102** · Açık issue/PR: **1** · Son commit: [2026-12-22](https://github.com/lxe/inference-optimization/commit/b1bb9ce37775a35651ed3dbb9c5c7b1ef251afd1) · Son sürüm: yok · Son push: 2026-12-22 · Arşiv: hayır · [GitHub](https://github.com/lxe/inference-optimization)
-- Değerlendirme (2026-12-28): Aktif. GitHub sürümü yok, deney notlarına commit kimliğini ekleyin.
+- **Veri tarihi 2026-12-30:** Yıldız: **608** · Fork: **104** · Açık issue/PR: **1** · Son commit: [2026-12-22](https://github.com/lxe/inference-optimization/commit/b1bb9ce37775a35651ed3dbb9c5c7b1ef251afd1) · Son sürüm: yok · Son push: 2026-12-22 · Arşiv: hayır · [GitHub](https://github.com/lxe/inference-optimization)
+- Değerlendirme (2026-12-30): **aktif olarak kullanılabilir** — 9 Aralık 2026'da açıldı, son değişiklik 22 Aralık. README incelendi, teknik kayıtların doğruluğu tek tek sınanmadı.
 
 ## Best practices
-- **Senaryo:** GPU araştırması → **Nasıl kullanılır:** API'de warp specialization sorgusunu H200 filtresiyle daraltın.
-- **Senaryo:** Gecikme → **Nasıl kullanılır:** Aynı istem kümesinde ilk token süresini ve sonraki token hızını ayrı ölçün.
-- **Senaryo:** Kaynak kontrolü → **Nasıl kullanılır:** Bir hızlanma iddiasını alıntılamadan önce özgün deneyin parti boyutunu bulun.
+- **Senaryo:** Teknik seçmek → **Nasıl kullanılır:** Önce darboğazını ölç; bellek sorunu varsa yalnız hız kazancına bakma.
+- **Senaryo:** Kaynak doğrulamak → **Nasıl kullanılır:** İddianın özgün deneyinde model, donanım, parti ve gecikme türünü kontrol et.
+- **Senaryo:** Deneme → **Nasıl kullanılır:** Tek değişiklik yap, aynı istemlerle kaliteyi ve hızı birlikte karşılaştır.
 
 ## Alternatifler
-- **vLLM** — bir modeli doğrudan sunmak için.
-- **Nsight Systems** — çalışan GPU iş yükünü profillemek için.
+- **pretrain-index** — Model çalıştırma değil, ön eğitim teknikleri arıyorsan.
+- **vLLM belgeleri** — Tek bir motoru kurup ayarlayacaksan.
+- **Nsight Systems** — Kendi iş yükünde zamanın nereye gittiğini ölçeceksen.
 
 ## Karar özeti
-- ✅ **Kullan:** Kendi donanımında sınayacağın teknikleri kanıta göre seçmek istiyorsan.
-- ❌ **Kullanma:** Modeli otomatik hızlandıran bir paket arıyorsan.
+- ✅ **Kullan:** Denemek istediğin hızlandırma tekniğinin kaynağını ve başarısız olduğu koşulları görmek istiyorsan.
+- ❌ **Kullanma:** Modeli otomatik hızlandıran paket veya kendi donanımında garantili hız oranı bekliyorsan.

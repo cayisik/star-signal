@@ -1731,8 +1731,8 @@
   },
   "caramel-2": {
     "subtitle": "An offline English speech model for Apple Silicon",
-    "verdict_use": "You produce short English dialogue on a Mac.",
-    "verdict_skip": "You need Turkish narration or unchecked number reading."
+    "verdict_use": "If you want short, natural English dialogue on an Apple silicon Mac.",
+    "verdict_skip": "If you need Turkish, long audiobooks, voice cloning or tested Windows support."
   },
   "blender-anything": {
     "subtitle": "An agent skill for building Blender scenes to scale from phone footage",
@@ -1746,8 +1746,8 @@
   },
   "nocamera": {
     "subtitle": "A MacBook light sensor tool that estimates object colors",
-    "verdict_use": "If you need a quick color estimate from a matte object.",
-    "verdict_skip": "If print approval requires precise, repeatable readings."
+    "verdict_use": "If the sensor idea interests you and you are ready to adapt the code to your MacBook.",
+    "verdict_skip": "If you expect reliable results on first run or will use them for design, paint or print decisions."
   },
   "openwaka": {
     "subtitle": "A team chat assistant that works with shared files and apps",
@@ -1771,8 +1771,8 @@
   },
   "tastelab": {
     "subtitle": "browser-based UI sketch comparisons with a coding agent",
-    "verdict_use": "If you want to choose a visual direction before the agent codes.",
-    "verdict_skip": "If you need automated visual regression tests on the running app."
+    "verdict_use": "If you want an agent to show concrete interface options before it codes.",
+    "verdict_skip": "If the design is finished, you need automated visual tests, or the job runs without anyone to approve."
   },
   "SakanaCode": {
     "subtitle": "a terminal coding agent with an embeddable Rust core",
@@ -1816,18 +1816,18 @@
   },
   "cinematic-city-blender": {
     "subtitle": "Building a ten-second Manhattan shot with Blender and Python",
-    "verdict_use": "If you want to study a city shot alongside its source code.",
-    "verdict_skip": "If you need street-level character close-ups."
+    "verdict_use": "If you want to learn how a detailed city shot was built with an agent.",
+    "verdict_skip": "If you want a ready game map, real Manhattan data or close-up characters."
   },
   "mesh-2-hair": {
     "subtitle": "Editable hair and beard strands from single-mesh GLB portraits",
-    "verdict_use": "If you need editable hair from a masked GLB bust.",
-    "verdict_skip": "If you need automatic conversion of unprepared portraits."
+    "verdict_use": "If you want to separate hair from a generated bust and can spend time correcting it.",
+    "verdict_skip": "If you need one-click conversion without a mask, flawless production output or low-end hardware support."
   },
   "disbar": {
     "subtitle": "A menu bar utility for macOS protection indicators",
-    "verdict_use": "If you want a smaller visible alert on your personal Mac.",
-    "verdict_skip": "If organizational policy requires all native alerts to remain intact."
+    "verdict_use": "If you want fewer repeated notices from trusted tools on a personal Mac while others stay visible.",
+    "verdict_skip": "If your Mac is managed by a company or you do not want to miss any security indicator."
   },
   "airglide": {
     "subtitle": "A desktop assistant that controls apps by voice or text",
@@ -1841,8 +1841,8 @@
   },
   "code-proof": {
     "subtitle": "Tools for reasoning about program behavior with Lean 4",
-    "verdict_use": "If you want to examine a precise property and its assumptions.",
-    "verdict_skip": "If you expect an automatic correctness guarantee for an entire application."
+    "verdict_use": "If you are looking for hidden bugs in clearly defined behavior and can read a proof's limits.",
+    "verdict_skip": "If you need an automatic safety seal for a whole app, quick C proofs, or an undisputed standard license."
   },
   "NoModem": {
     "subtitle": "Experimental 4G and 5G research on ESP32-S3",
@@ -1886,8 +1886,8 @@
   },
   "offidia": {
     "subtitle": "a notebook that stores notes and their editor in one HTML file",
-    "verdict_use": "If you want to open your notebook on different computers without installation.",
-    "verdict_skip": "If multiple people need to edit the same document simultaneously."
+    "verdict_use": "If you want to carry notes and their app in one file and use them offline.",
+    "verdict_skip": "If you need live teamwork, a Turkish interface, encryption or automatic multi-device sync."
   },
   "droidpod": {
     "subtitle": "an app that turns a spare Android phone into a remote MCP server",
@@ -1951,8 +1951,8 @@
   },
   "pitch-replay": {
     "subtitle": "interactive football replays from tracking data",
-    "verdict_use": "You want to explain team movement from existing coordinates.",
-    "verdict_skip": "You need verified match statistics."
+    "verdict_use": "If you have tracking coordinates and want to show team movement in a clear replay.",
+    "verdict_skip": "If you only have match video or need official pass and possession statistics."
   },
   "mov2rig": {
     "subtitle": "transferring motion from footage to character rigs",
@@ -1986,8 +1986,8 @@
   },
   "cpp-motion-guide": {
     "subtitle": "C++ scenes for rehearsing camera moves before AI video generation",
-    "verdict_use": "If you want repeatable motion references defined in code.",
-    "verdict_skip": "If you need a finished film with audio in one tool."
+    "verdict_use": "If you want to settle camera, motion and cuts in code before paid video generation.",
+    "verdict_skip": "If you expect a finished film with sound from one tool, Linux support or a timeline without code."
   },
   "design-hillclimb": {
     "subtitle": "An agent skill for evaluating UI edits with independent model scores",
@@ -2111,8 +2111,8 @@
   },
   "inference-optimization": {
     "subtitle": "A searchable library of language model inference optimizations",
-    "verdict_use": "If you want evidence to shortlist techniques for your hardware.",
-    "verdict_skip": "If you need a package that automatically accelerates a model."
+    "verdict_use": "If you want to see the source of a speed technique and the conditions where it fails.",
+    "verdict_skip": "If you expect a package that speeds up a model automatically or a guaranteed gain on your hardware."
   },
   "true-story-video": {
     "subtitle": "An agent skill for editing short documentaries from primary sources",
@@ -2161,8 +2161,8 @@
   },
   "winkfold": {
     "subtitle": "Animated SVG avatars derived from stable user IDs",
-    "verdict_use": "If profiles without photos need a consistent look.",
-    "verdict_skip": "If every account must have a unique image."
+    "verdict_use": "If you want friendly, consistent avatars for users without photos.",
+    "verdict_skip": "If every user needs a unique image, a formal corporate tone, or identity for security."
   },
   "segsmith": {
     "subtitle": "Local photo segmentation from text prompts",
