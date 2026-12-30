@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30 16:06",
+  "generated": "2026-12-30 16:09",
   "source": "repos/*.md",
   "count": 480,
   "themes": {
@@ -443,7 +443,8 @@
         "Dikey hikâye veya tarih videosu hazırlamak.",
         "Kamerayı anlatımdaki kelimeye denk getirmek.",
         "Kendi karakterini aynı iskeletle denemek.",
-        "Üretimden önce tek zor çekimi kontrol etmek."
+        "Üretimden önce tek zor çekimi kontrol etmek.",
+        "Aynı olayı farklı karakterlerle üretip hangisinin daha okunur olduğunu görmek."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 328 · Fork: 69 · Açık issue/PR: 1 · Son commit: 2026-12-17 · Son sürüm: yok · Son push: 2026-12-17 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): durgun — 16 Aralık 2026'da açıldı, sürüm yok. Belgeler incelendi, video üretilmedi.",
       "stars": 328,
@@ -3747,7 +3748,8 @@
         "Oyun nesnesinin dokusuna otomatik UV hazırlamak.",
         "Tarayıcıda üretilen modeli kaplamak.",
         "Mevcut UV parçalarını daha düzenli yerleştirmek.",
-        "Gerilen veya üst üste binen yüzeyleri bulmak."
+        "Gerilen veya üst üste binen yüzeyleri bulmak.",
+        "Birkaç küçük oyun nesnesini tek ortak dokuya yerleştirmek."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 338 · Fork: 36 · Açık issue/PR: 1 · Son commit: 2026-12-25 · Son sürüm: v0.2.0 (2026-12-20) · Son push: 2026-12-25 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif — 7 Aralık 2026'da açıldı, 0.2.0 yayımlandı, son değişiklik 25 Aralık. Belgeler incelendi, model açılmadı.",
       "stars": 338,
@@ -4978,7 +4980,8 @@
         "Araştırma tablosundan dağılım grafiği hazırlamak.",
         "Bir makale panelini açık veriyle yeniden çizmek.",
         "Anatomik ölçüyü şema üzerinde göstermek.",
-        "Renk körlüğüne uygun figür hazırlamak."
+        "Renk körlüğüne uygun figür hazırlamak.",
+        "Araştırma ekibinde renk ve etiket kuralını iki makaleye taşımak."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 309 · Fork: 10 · Açık issue/PR: 0 · Son commit: 2026-12-29 · Son sürüm: v2.2.1 (2026-12-29) · Son push: 2026-12-29 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif — 18 Aralık 2026'da açıldı, 2.2.1 yayımlandı ve açık kayıt görünmüyor. Belgeler incelendi, figür üretilmedi.",
       "stars": 309,
@@ -5412,7 +5415,8 @@
         "El hareketiyle ev kontrolü fikri denemek.",
         "Quest 3'te renk seçme etkileşimini incelemek.",
         "Mekâna sabitlenen sanal düğme hazırlamak.",
-        "OpenXR el takibi öğrenmek."
+        "OpenXR el takibi öğrenmek.",
+        "Bir müzede ışığı el ile taşıma deneyimi hazırlamak."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 323 · Fork: 24 · Açık issue/PR: 0 · Son commit: 2026-12-14 · Son sürüm: yok · Son push: 2026-12-14 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): tamamlanmış demo — 14 Aralık 2026'da açılıp aynı gün son kez değişti. Belgeler incelendi, başlıkta çalıştırılmadı.",
       "stars": 323,
@@ -6391,7 +6395,8 @@
         "Bir kıyaslama raporunda eksik denemeyi sorgulamak.",
         "Göreli ve mutlak artış farkını öğretmek.",
         "İki değerlendirmecinin kararını karşılaştırmak.",
-        "Araştırma sonucunu izlenebilir kayıtla yayımlamak."
+        "Araştırma sonucunu izlenebilir kayıtla yayımlamak.",
+        "Şirket sunumundaki \"yüzde artış\" cümlesini gerçek deneme sayısıyla karşılaştırmak."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 323 · Fork: 61 · Açık issue/PR: 7 · Son commit: 2026-12-30 · Son sürüm: yok · Son push: 2026-12-30 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif topluluk projesi — 9 Aralık 2026'da açıldı, sürüm yok; çok sayıda araştırma PR'ı bekliyor. Belgeler incelendi, bütün deneyler doğrulanmadı.",
       "stars": 323,
@@ -6826,7 +6831,8 @@
         "Haftalık gelir ve reklam raporu hazırlatmak.",
         "Destek yanıtını sipariş ve iade kuralıyla karşılaştırmak.",
         "Onaylanmış teklifi görev listesine dönüştürmek.",
-        "Ekip belgelerini sohbetten sorgulamak."
+        "Ekip belgelerini sohbetten sorgulamak.",
+        "Takımın kararlarını belgeden bulup kaynak bağlantısıyla sunmak."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 310 · Fork: 39 · Açık issue/PR: 30 · Son commit: 2026-12-30 · Son sürüm: v2026.12.30-41 (2026-12-30) · Son push: 2026-12-30 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): çok aktif — 14 Aralık 2026'da açıldı, repo openwaka/openwaka adresinden setall-ai/setalle taşındı. Belgeler ve kayıtlar incelendi, sistem kurulmadı.",
       "stars": 310,
@@ -8800,7 +8806,8 @@
         "Kurulumsuz kısa bir sürüş oyunu oynamak.",
         "Web tabanlı oyun kontrolü ve grafiği incelemek.",
         "Aynı rotada süre geliştirmek.",
-        "Oyun içi manzara fotoğrafı çekmek."
+        "Oyun içi manzara fotoğrafı çekmek.",
+        "Oyun kumandası olmayan telefonda dokunmatik direksiyon tasarımını incelemek."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 325 · Fork: 137 · Açık issue/PR: 11 · Son commit: 2026-12-15 · Son sürüm: yok · Son push: 2026-12-15 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): durgun ama oynanabilir — 13 Aralık 2026'da açıldı, son değişiklik 15 Aralık, sürüm yok. Belgeler incelendi, oyun performansı ölçülmedi.",
       "stars": 325,
@@ -8864,7 +8871,8 @@
         "Dönen kameralı piksel oyun hazırlamak.",
         "Orman, araç veya kasaba sahnesi denemek.",
         "Ajanla kazanma ve kaybetme ekranlarını test etmek.",
-        "Oyun içi kısa film ve ses hazırlamak."
+        "Oyun içi kısa film ve ses hazırlamak.",
+        "Yağmur, rüzgâr ve gece ışığını aynı küçük haritada denemek."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 336 · Fork: 30 · Açık issue/PR: 1 · Son commit: 2026-12-29 · Son sürüm: v0.3.1 (2026-12-29) · Son push: 2026-12-29 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif ön örnek — 13 Aralık 2026'da açıldı, 0.3.1 yayımlandı. Belgeler ve açık kayıt incelendi, oyun derlenmedi.",
       "stars": 336,
@@ -10125,7 +10133,8 @@
         "Kodla üretilmiş doğa filmini incelemek.",
         "Kamera geçişini müzik ritmine bağlamayı öğrenmek.",
         "GLSL ile su, kar ve ışık çalışmalarını görmek.",
-        "Ajanla yapılmış uzun üretimin düzenini anlamak."
+        "Ajanla yapılmış uzun üretimin düzenini anlamak.",
+        "Müzik vuruşu ile çekim başlangıcını tablo üzerinden incelemek."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 313 · Fork: 42 · Açık issue/PR: 1 · Son commit: 2026-12-12 · Son sürüm: v1.0.0 (2026-12-12) · Son push: 2026-12-12 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): tamamlanmış örnek — 12 Aralık 2026'da açıldı ve 1.0.0 yayımlandı. Belgeler incelendi, film yeniden üretilmedi.",
       "stars": 313,
