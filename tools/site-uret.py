@@ -15,7 +15,6 @@ import math
 import os
 import re
 import shutil
-import subprocess
 import sys
 import unicodedata
 from datetime import date
@@ -138,7 +137,7 @@ I18N = {
     "tr": {
         "lang": "tr",
         "home_title": "Star Signal — Kodun yıldız haritası",
-        "home_desc": f"Star Signal: {TOTAL_COUNT} açık kaynak depo tek tek okundu. Ne işe yarar, kime yarar, nerede zorlanır? Kullan / Kullanma kararlı Türkçe arşiv.",
+        "home_desc": "Star Signal: Açık kaynak depolar tek tek okundu. Ne işe yarar, kime yarar, nerede zorlanır? Kullan / Kullanma kararlı Türkçe arşiv.",
         "tagline": "Yıldızlamadan önce oku.",
         "nav_vitrin": "Vitrin",
         "nav_katalog": "Katalog",
@@ -214,7 +213,7 @@ I18N = {
     "en": {
         "lang": "en",
         "home_title": "Star Signal — Read before you star",
-        "home_desc": f"Star Signal: {TOTAL_COUNT} open-source repositories reviewed one by one. What it does, who it helps, where it breaks — with clear Ship / Skip verdicts.",
+        "home_desc": "Star Signal: Open-source repositories reviewed one by one. What it does, who it helps, where it breaks — with clear Ship / Skip verdicts.",
         "tagline": "Read before you star.",
         "nav_vitrin": "Featured",
         "nav_katalog": "Catalog",
@@ -338,7 +337,7 @@ MCP_QUICK_PROMPT = {
 MCP_I18N = {
     "tr": {
         "page_title": "Star Signal MCP — arşivi ajanına bağla",
-        "page_desc": f"Star Signal'in {TOTAL_COUNT} el yazımı repo incelemesini Claude Code, Codex, Antigravity, OpenCode, T3 Code ve diğer MCP istemcilerine tek URL ile bağla. Kurulum yok, token yok, salt okunur.",
+        "page_desc": "Star Signal'in el yazımı repo incelemelerini Claude Code, Codex, Antigravity, OpenCode, T3 Code ve diğer MCP istemcilerine tek URL ile bağla. Kurulum yok, token yok, salt okunur.",
         "kicker": "MCP · AJANA BAĞLA",
         "hero_title": "Arşivi kendi ajanına <em>bağla.</em>",
         "hero_lede": f"Claude Code, Codex, Antigravity, OpenCode, T3 Code… tek URL ekle, kurulum yapma. Star Signal'in {TOTAL_COUNT} incelemesi ajanının araçlarına düşsün: arama, tam inceleme, temalar ve öne çıkanlar.",
@@ -431,7 +430,7 @@ MCP_I18N = {
     },
     "en": {
         "page_title": "Star Signal MCP — connect the archive to your agent",
-        "page_desc": f"Connect the {TOTAL_COUNT} hand-written Star Signal repository reviews to Claude Code, Codex, Antigravity, OpenCode, T3 Code and other MCP clients with one URL. No install, no token, read-only.",
+        "page_desc": "Connect the hand-written Star Signal repository reviews to Claude Code, Codex, Antigravity, OpenCode, T3 Code and other MCP clients with one URL. No install, no token, read-only.",
         "kicker": "MCP · CONNECT YOUR AGENT",
         "hero_title": "Connect the archive to <em>your agent.</em>",
         "hero_lede": f"Claude Code, Codex, Antigravity, OpenCode, T3 Code… add one URL, install nothing. Put all {TOTAL_COUNT} Star Signal reviews inside your agent's toolset: search, full review, themes and top picks.",
@@ -2227,7 +2226,8 @@ def build() -> None:
     mcp_en_dir.mkdir(parents=True, exist_ok=True)
     (mcp_en_dir / "index.html").write_text(build_mcp_setup("en", len(ordered)), encoding="utf-8")
 
-    # Open Graph PNG cards are pre-rendered into web/og-card-{tr,en}.png by tools/og-kart-uret.py
+    # Open Graph PNG cards are fixed artwork in web/og-card-{tr,en}.png, without a repo count, so
+    # copies cached by X never go stale. Run tools/og-kart-uret.py only to redraw them.
     # and copied into dist/assets/ above (X/Twitter cards do not render SVG).
 
     # robots.txt (explicit AI search citability bots allowed per claude-seo seo-geo)
@@ -2323,7 +2323,4 @@ def build() -> None:
 
 
 if __name__ == "__main__":
-    # Refresh both social images before hashing them or replacing the last build.
-    if os.environ.get("SKIP_OG_RENDER") != "1":
-        subprocess.run([sys.executable, str(ROOT / "tools" / "og-kart-uret.py")], check=True)
     build()

@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Kartı ve siteyi güncel repo sayısıyla derle, test et, yayınla, canlıda doğrula.
+"""Siteyi derle, test et, yayınla, canlıda repo sayısını ve sosyal kartı doğrula.
 
-X, kartı sayfa adresine göre saklar ve eskisini günlerce gösterebilir. Bu yüzden
-sonda, adresi repo sayısı ve kart özetiyle değişen paylaşım linkleri yazdırılır.
+Kart sabit çizimdir ve repo sayısı içermez; repo eklenince değişmez.
+
+X eski kartı kendi önbelleğinde bir süre gösterebilir; bu komut onu temizleyemez.
 Yalnız derleyip test etmek için: python3 tools/yayinla.py --dry-run
 """
 import hashlib
@@ -32,19 +33,19 @@ def live_error(count):
     for lang, path in (("tr", "/"), ("en", "/en/")):
         card = (ROOT / f"web/og-card-{lang}.png").read_bytes()
         version = hashlib.sha256(card).hexdigest()[:12]
-        html = fetch(f"{SITE}{path}?{share_key(count, lang)}").decode()
+        html = fetch(f"{SITE}{path}?{cache_key(count, lang)}").decode()
         image = re.search(r'property="og:image" content="([^"]+)"', html)
-        text = re.search(r'property="og:description" content="([^"]+)"', html)
+        shown = re.search(r'data-count="(\d+)"', html)
         if not image or not image[1].endswith(f"?v={version}"):
             return f"{lang}: canlı sayfa eski kartı gösteriyor"
-        if not text or not re.search(rf"\b{count}\b", text[1]):
-            return f"{lang}: canlı açıklamada {count} yok"
+        if not shown or int(shown[1]) != count:
+            return f"{lang}: canlı sayfada repo sayısı {count} değil"
         if fetch(image[1]) != card:
             return f"{lang}: canlı kart görseli yerelden farklı"
     return None
 
 
-def share_key(count, lang):
+def cache_key(count, lang):
     card = (ROOT / f"web/og-card-{lang}.png").read_bytes()
     return f"v={count}-{hashlib.sha256(card).hexdigest()[:4]}"
 
@@ -67,8 +68,7 @@ def main():
         time.sleep(5)
     else:
         sys.exit(f"HATA: {error}")
-    print(f"\nCanlı ve kart: {count} repo\nX'te paylaş (TR): {SITE}/?{share_key(count, 'tr')}"
-          f"\nX'te paylaş (EN): {SITE}/en/?{share_key(count, 'en')}")
+    print(f"\nCanlı: {count} repo, kart güncel\n{SITE}")
 
 
 if __name__ == "__main__":

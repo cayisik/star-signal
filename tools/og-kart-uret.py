@@ -1,342 +1,124 @@
 #!/usr/bin/env python3
-"""Render Star Signal Open Graph cards (TR + EN, 1200x630 PNG) into web/.
+"""Sosyal kart (TR + EN, 1200x630 PNG): diski README reklamından oluşan karadelik.
 
-Uses the project's local Fraunces, Manrope, and JetBrains Mono fonts via
-Playwright Chromium so the rendered cards match the site's dark Observatory
-theme with crisp typography and proper Turkish glyphs.
+Işık yolları Schwarzschild geometrisinde izlenir (rs=1). Kart repo sayısı içermez ve
+her derlemede yeniden çizilmez; yalnız tasarım değişince elle çalıştır (numpy, Pillow, Playwright).
 """
-from __future__ import annotations
-
-import json
-import pathlib
+import io
 import tempfile
+from pathlib import Path
+
+import numpy as np
+from PIL import Image, ImageFilter
 from playwright.sync_api import sync_playwright
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
-WEB = ROOT / "web"
-FONTS_DIR = WEB / "fonts"
-CATALOG = ROOT / "catalog.json"
+WEB = Path(__file__).resolve().parents[1] / "web"
+FONTS = (WEB / "fonts.css").read_text().replace("url(fonts/", f"url(file://{WEB}/fonts/")
+W, H, K = 1200, 630, 3
+def trace(cx, cy, elev, roll, D=26., ppu=46., rout=12.5):
+    f = ppu*D; y, x = np.mgrid[0:H*K, 0:W*K].astype(np.float32); x = (x+.5)/K-cx; y = cy-(y+.5)/K
+    c, s = np.cos(roll), np.sin(roll); x, y = x*c+y*s, -x*s+y*c
+    e = np.float32(elev); cam = np.array([0, -D*np.cos(e), D*np.sin(e)], np.float32)
+    fw = -cam/D; rt = np.array([1, 0, 0], np.float32); up = np.cross(rt, fw)
+    v = (x[..., None]*rt + y[..., None]*up + f*fw).reshape(-1, 3).astype(np.float32); v /= np.linalg.norm(v, axis=1, keepdims=True)
+    p = np.repeat(cam[None], len(v), 0); h2 = (np.cross(p, v)**2).sum(1)
+    n = len(v); hr = np.full((3, n), np.nan, np.float32); hp = hr.copy(); cnt = np.zeros(n, int); hole = np.zeros(n, bool); idx = np.arange(n)
+    acc = lambda q, h: -1.5*h[:, None]*q/((q*q).sum(1)**2.5)[:, None]
+    for step in range(900):
+        r = np.linalg.norm(p, axis=1); dt = np.clip(.07*(r-.6), .02, 1.2)[:, None]
+        vh = v+acc(p, h2)*dt/2; q = p+vh*dt; w = vh+acc(q, h2)*dt/2
+        z = (p[:, 2]*q[:, 2] < 0).nonzero()[0]
+        if len(z):
+            t = (p[z, 2]/(p[z, 2]-q[z, 2]))[:, None]; m = p[z]*(1-t)+q[z]*t; rr = np.hypot(m[:, 0], m[:, 1]); g = idx[z]; ok = (rr < rout) & (rr > 2.2) & (cnt[g] < 3)
+            hr[cnt[g[ok]], g[ok]] = rr[ok]; hp[cnt[g[ok]], g[ok]] = np.arctan2(m[ok, 1], m[ok, 0]); cnt[g[ok]] += 1
+        p, v = q, w; r = np.linalg.norm(p, axis=1); dead = r < 1.02; hole[idx[dead]] = True
+        keep = ~dead & ~((r > D+4) | ((r > 14) & ((p*v).sum(1) > 0)))
+        p, v, h2, idx = p[keep], v[keep], h2[keep], idx[keep]
+        if not len(idx): break
+    sh = (H*K, W*K); return hr.reshape(3, *sh), hp.reshape(3, *sh), hole.reshape(sh)
 
+R0, DR, N, HS = 2.8, 1.0, 9, 96          # iç yarıçap, satır kalınlığı, satır sayısı, doku yüksekliği
+ASPECT = .50                               # harf genişliği (perspektif basıklığını dengeler)
+TXT = {"tr": ["Işık hızında. Yeni nesil.", "Yıldızlamadan geçme! Sihirli gibi.", "Okumaya gerek yok! Tek komutla kur. Rakipsiz.", "Devrim niteliğinde. Herkes buna geçiyor. Sıfır ayar.", "Oyunun kuralını değiştirir. Belgeleri okumaya gerek yok! Dünyada ilk.", "Yıldızlamadan geçme! Kurumsal düzeyde. Herkesten önce sen dene!", "Gelecek burada. Tam otomatik. Üretime hazır. Akıl almaz hız.", "Tek komutla kur. Sınırsız ölçek. Devrim niteliğinde. Rakipsiz.", "Yeni nesil. Sihirli gibi. Herkes buna geçiyor. Yıldızlamadan geçme!"],
+       "en": ["Blazing fast. Next-gen.", "Smash that star! Works like magic.", "No need to read the docs! One command.", "Revolutionary. Everyone is switching. Zero config.", "A total game changer. No need to read the docs! World first.", "Smash that star button! Enterprise-grade. Unrivaled speed.", "The future is here. Fully automatic. Production ready.", "One command install. Infinite scale. Revolutionary. Unrivaled.", "Next-gen. Works like magic. Everyone is switching. Smash that star!"]}
+HEAD = {"tr": "Yıldızlamadan<br>önce oku.", "en": "Read before<br>you star."}
+rgb = lambda h: np.array([int(h[i:i+2], 16) for i in (1, 3, 5)], np.float32)
+def ramp(t, *st):
+    xs = np.linspace(0, 1, len(st)); c = np.array([rgb(s) for s in st]); return np.stack([np.interp(t, xs, c[:, i]) for i in range(3)], -1).astype(np.float32)
 
-def _font_css() -> str:
-    return f"""
-@font-face {{
-  font-family: 'Fraunces';
-  font-style: italic;
-  font-weight: 300 900;
-  src: url('file://{FONTS_DIR}/fraunces-italic-300_900-latin-ext.woff2') format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}}
-@font-face {{
-  font-family: 'Fraunces';
-  font-style: italic;
-  font-weight: 300 900;
-  src: url('file://{FONTS_DIR}/fraunces-italic-300_900-latin.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}}
-@font-face {{
-  font-family: 'Fraunces';
-  font-style: normal;
-  font-weight: 300 900;
-  src: url('file://{FONTS_DIR}/fraunces-normal-300_900-latin-ext.woff2') format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}}
-@font-face {{
-  font-family: 'Fraunces';
-  font-style: normal;
-  font-weight: 300 900;
-  src: url('file://{FONTS_DIR}/fraunces-normal-300_900-latin.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}}
-@font-face {{
-  font-family: 'Manrope';
-  font-style: normal;
-  font-weight: 400 800;
-  src: url('file://{FONTS_DIR}/manrope-normal-400_800-latin-ext.woff2') format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}}
-@font-face {{
-  font-family: 'Manrope';
-  font-style: normal;
-  font-weight: 400 800;
-  src: url('file://{FONTS_DIR}/manrope-normal-400_800-latin.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}}
-@font-face {{
-  font-family: 'JetBrains Mono';
-  font-style: normal;
-  font-weight: 400;
-  src: url('file://{FONTS_DIR}/jetbrains-normal-400-latin-ext.woff2') format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}}
-@font-face {{
-  font-family: 'JetBrains Mono';
-  font-style: normal;
-  font-weight: 400;
-  src: url('file://{FONTS_DIR}/jetbrains-normal-400-latin.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}}
-@font-face {{
-  font-family: 'JetBrains Mono';
-  font-style: normal;
-  font-weight: 500;
-  src: url('file://{FONTS_DIR}/jetbrains-normal-400-latin-ext.woff2') format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}}
-@font-face {{
-  font-family: 'JetBrains Mono';
-  font-style: normal;
-  font-weight: 500;
-  src: url('file://{FONTS_DIR}/jetbrains-normal-400-latin.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}}
-"""
+def strips(pg, lang, tmp):
+    out = []
+    for i, line in enumerate(TXT[lang]):
+        L = int(2*np.pi*(R0+(i+.5)*DR)/DR*HS/ASPECT)
+        pg.set_viewport_size({"width": L, "height": HS})
+        f = tmp/"_.html"; f.write_text(f'<!doctype html><html lang="{lang}"><meta charset="utf-8"><style>{FONTS}*{{margin:0}}body{{background:#000;color:#fff;overflow:hidden}}div{{white-space:pre;font:800 {HS*.80:.0f}px/{HS}px Manrope;letter-spacing:-.01em;transform-origin:0 0;width:max-content}}</style><div>{line}</div></html>')
+        pg.goto(f.as_uri(), wait_until="networkidle"); pg.evaluate("document.fonts.ready")
+        # tam sayıda tekrar et, sonra çevreye tam otursun
+        pg.evaluate("([t,L])=>{const d=document.querySelector('div');d.textContent=t+'  ';const n=Math.max(1,Math.round(L/d.offsetWidth));d.textContent=(t+'  ').repeat(n);d.style.transform=`scaleX(${L/d.offsetWidth})`}", [line, L]); pg.wait_for_timeout(80)
+        out.append(np.asarray(Image.open(io.BytesIO(pg.screenshot())).convert("L"), np.float32)/255)
+    return out
 
+def sample(st, r, p):
+    q = (r-R0)/DR; row = np.floor(q).astype(int); ok = (row >= 0) & (row < N); o = np.zeros(r.shape, np.float32)
+    for i in range(N):
+        m = ok & (row == i)
+        if m.any():
+            s = st[i]; o[m] = s[np.clip(((q[m]-i))*HS, 0, HS-1).astype(int), (((p[m]/(2*np.pi)+.25+i*.137) % 1)*s.shape[1]).astype(int) % s.shape[1]]
+    return o
 
-def render_html(lang: str, repo_count: int, theme_count: int, top_stars_k: int) -> str:
-    if lang == "en":
-        badge_top = "STAR MAP OF OPEN SOURCE"
-        kicker = f"{repo_count} OPEN-SOURCE REPOS · {theme_count} THEMES · EN &amp; TR"
-        headline = "Read before<br>you <em>star.</em>"
-        sub = "No hype, no filler. What each repo actually does, where it breaks, and a clear Ship / Skip verdict."
-        pill_use = "✓ SHIP"
-        pill_skip = "× SKIP"
-        pill_mcp = "MCP READY"
-        url = "star-signal.winternai.workers.dev/en/"
-    else:
-        badge_top = "KODUN YILDIZ HARİTASI"
-        kicker = f"{repo_count} AÇIK KAYNAK DEPO · {theme_count} TEMA · TR &amp; EN"
-        headline = "Yıldızlamadan<br><em>önce</em> oku."
-        sub = "Reklam yok, hype yok. Her repo için ne işe yarar, nerede zorlanır ve net Kullan / Kullanma kararı."
-        pill_use = "✓ KULLAN"
-        pill_skip = "× KULLANMA"
-        pill_mcp = "MCP HAZIR"
-        url = "star-signal.winternai.workers.dev"
+def layer(st, r, p):
+    """Alt piksel örneklemeli yazı kapsamı."""
+    gy, gx = np.gradient(np.nan_to_num(r)); u = np.exp(1j*np.nan_to_num(p)); py, px = [np.angle(g) for g in (np.roll(u, -1, 0)*np.conj(u), np.roll(u, -1, 1)*np.conj(u))]
+    o = np.zeros(r.shape, np.float32); S = 4
+    for a in range(S):
+        for b in range(S):
+            dx, dy = (a+.5)/S-.5, (b+.5)/S-.5; o += sample(st, np.nan_to_num(r+gx*dx+gy*dy, nan=0), np.nan_to_num(p)+px*dx+py*dy)
+    return o/S/S
 
-    return f"""<!doctype html>
-<html lang="{lang}">
-<head>
-<meta charset="utf-8">
-<style>
-{_font_css()}
-* {{ box-sizing: border-box; margin: 0; padding: 0; }}
-html, body {{
-  width: 1200px;
-  height: 630px;
-  overflow: hidden;
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-}}
-body {{
-  background: #0a0d12;
-  background-image:
-    radial-gradient(760px 520px at 84% 24%, rgba(232, 182, 104, .16), transparent 64%),
-    radial-gradient(560px 440px at 10% 90%, rgba(127, 212, 168, .08), transparent 62%);
-  font-family: 'Manrope', sans-serif;
-  color: #f2ead8;
-  position: relative;
-}}
-.grid {{
-  position: absolute;
-  inset: 0;
-  background-image:
-    linear-gradient(rgba(242, 234, 216, .04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(242, 234, 216, .04) 1px, transparent 1px);
-  background-size: 60px 60px;
-}}
-.celestial {{
-  position: absolute;
-  right: -30px;
-  top: -15px;
-  width: 600px;
-  height: 660px;
-}}
-.wrap {{
-  position: relative;
-  z-index: 2;
-  width: 100%;
-  height: 100%;
-  padding: 58px 74px 54px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}}
-.top {{
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}}
-.brand {{
-  display: flex;
-  align-items: center;
-  gap: 15px;
-}}
-.brand-name {{
-  font-family: 'Fraunces', serif;
-  font-size: 34px;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  color: #f2ead8;
-}}
-.brand-name .dot {{ color: #e8b668; margin: 0 1px; }}
-.badge-top {{
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 15px;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-  color: #e8b668;
-  border: 1px solid rgba(232, 182, 104, .32);
-  background: rgba(232, 182, 104, .09);
-  padding: 9px 18px;
-  border-radius: 999px;
-  white-space: nowrap;
-}}
-.center {{
-  max-width: 780px;
-}}
-.kicker {{
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 16px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: #e8b668;
-  margin-bottom: 16px;
-}}
-.headline {{
-  font-family: 'Fraunces', serif;
-  font-size: 86px;
-  font-weight: 450;
-  line-height: 1.01;
-  letter-spacing: -0.03em;
-  color: #f2ead8;
-  margin-bottom: 22px;
-}}
-.headline em {{
-  font-style: italic;
-  color: #e8b668;
-}}
-.sub {{
-  font-size: 25px;
-  line-height: 1.44;
-  color: #b7afa0;
-  max-width: 680px;
-}}
-.footer {{
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-}}
-.stats {{
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  flex-shrink: 0;
-}}
-.pill {{
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 18px;
-  font-weight: 500;
-  padding: 10px 20px;
-  border-radius: 10px;
-  white-space: nowrap;
-}}
-.pill-use {{
-  color: #7fd4a8;
-  background: rgba(127, 212, 168, .13);
-  border: 1px solid rgba(127, 212, 168, .35);
-}}
-.pill-skip {{
-  color: #ef8a94;
-  background: rgba(239, 138, 148, .12);
-  border: 1px solid rgba(239, 138, 148, .34);
-}}
-.pill-mcp {{
-  color: #d1c8b6;
-  background: rgba(242, 234, 216, .06);
-  border: 1px solid rgba(242, 234, 216, .16);
-}}
-.url {{
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 17px;
-  color: #8f949e;
-  white-space: nowrap;
-}}
-</style>
-</head>
-<body>
-<div class="grid"></div>
-<svg class="celestial" viewBox="0 0 600 660" fill="none">
-  <circle cx="380" cy="315" r="245" stroke="#e8b668" stroke-opacity="0.18" stroke-width="1.2" stroke-dasharray="5 8"/>
-  <circle cx="380" cy="315" r="172" stroke="#f2ead8" stroke-opacity="0.12" stroke-width="1.2"/>
-  <circle cx="380" cy="315" r="96" stroke="#e8b668" stroke-opacity="0.22" stroke-width="1.2"/>
-  <ellipse cx="380" cy="315" rx="240" ry="78" stroke="#e8b668" stroke-opacity="0.45" stroke-width="1.8" transform="rotate(-26 380 315)"/>
-  <line x1="380" y1="50" x2="380" y2="580" stroke="#f2ead8" stroke-opacity="0.08" stroke-width="1"/>
-  <line x1="115" y1="315" x2="590" y2="315" stroke="#f2ead8" stroke-opacity="0.08" stroke-width="1"/>
-  <circle cx="380" cy="315" r="11" fill="#e8b668"/>
-  <circle cx="380" cy="315" r="24" stroke="#e8b668" stroke-opacity="0.35" stroke-width="1.2"/>
-  <circle cx="505" cy="202" r="5.5" fill="#7fd4a8"/>
-  <circle cx="240" cy="210" r="4.5" fill="#e8b668"/>
-  <circle cx="468" cy="442" r="4.5" fill="#ef8a94"/>
-  <circle cx="290" cy="465" r="3.5" fill="#f2ead8" fill-opacity="0.65"/>
-  <circle cx="535" cy="336" r="3" fill="#f2ead8" fill-opacity="0.5"/>
-  <circle cx="218" cy="378" r="3" fill="#7fd4a8" fill-opacity="0.7"/>
-  <path d="M240 210 L380 315 L505 202 M380 315 L468 442" stroke="#e8b668" stroke-opacity="0.25" stroke-width="1.2"/>
-  <text x="505" y="182" text-anchor="middle" fill="#7fd4a8" font-family="JetBrains Mono, monospace" font-size="13" opacity="0.9">★ {top_stars_k}k</text>
-  <text x="164" y="205" fill="#e8b668" font-family="JetBrains Mono, monospace" font-size="13" opacity="0.85">#{repo_count}</text>
-</svg>
-<div class="wrap">
-  <div class="top">
-    <div class="brand">
-      <svg width="46" height="46" viewBox="0 0 48 48" fill="none">
-        <circle cx="24" cy="24" r="6.5" fill="#e8b668"/>
-        <ellipse cx="24" cy="24" rx="20" ry="8.5" stroke="#e8b668" stroke-width="2.2" transform="rotate(-24 24 24)"/>
-        <circle cx="41" cy="14" r="2.8" fill="#e8b668"/>
-      </svg>
-      <div class="brand-name">Star<span class="dot">·</span>Signal</div>
-    </div>
-    <div class="badge-top">{badge_top}</div>
-  </div>
-  <div class="center">
-    <div class="kicker">{kicker}</div>
-    <h1 class="headline">{headline}</h1>
-    <p class="sub">{sub}</p>
-  </div>
-  <div class="footer">
-    <div class="stats">
-      <span class="pill pill-use">{pill_use}</span>
-      <span class="pill pill-skip">{pill_skip}</span>
-      <span class="pill pill-mcp">{pill_mcp}</span>
-    </div>
-    <div class="url">{url}</div>
-  </div>
-</div>
-</body>
-</html>"""
+def disk(st, geo, th):
+    r3, p3, hole = geo; sh = hole.shape; rng = np.random.default_rng(3); dark = th == "dark"
+    bg = rgb("#07090d" if dark else "#f4efe6"); img = np.ones((*sh, 3), np.float32)*bg; img[hole] = 0 if dark else rgb("#0b0a09")
+    em = np.zeros((*sh, 3), np.float32); void = np.ones((*sh, 1), np.float32)
+    n = rng.normal(size=4000); streak = np.convolve(n, np.ones(9)/3, "same")
+    for k in (2, 1, 0):
+        r, p = r3[k], p3[k]; m = np.isfinite(r) & (r > R0-.25) & (r < R0+N*DR+.1); t = np.clip((np.nan_to_num(r)-R0)/(N*DR), 0, 1)
+        cov = layer(st, r, p); dop = 1/(1-.42*np.cos(np.nan_to_num(p)+np.pi)/np.sqrt(np.maximum(np.nan_to_num(r), 2.5)/2.5))**2   # Doppler: bir taraf daha parlak
+        al = np.where(m, np.clip((r-(R0-.25))/.25, 0, 1)*np.clip((R0+N*DR+.1-r)/2.6, 0, 1), 0)[..., None]; al = np.nan_to_num(al)
+        grain = streak[(np.nan_to_num(r)*260).astype(int) % 4000][..., None]
+        if dark:
+            base = ramp(t, "#4a2a0c", "#24160a", "#0f0d0e", "#07090d")*(1+.10*grain)*np.clip(dop, .5, 1.7)[..., None]
+            ink = ramp(t, "#fff6e0", "#ffd992", "#e8a94e", "#a86a28", "#5c4226")*np.clip(dop, .5, 1.6)[..., None]
+        else:
+            base = ramp(t, "#d9963f", "#e8bf83", "#efdcbd", "#f4efe6")*(1+.018*grain)
+            ink = ramp(t, "#171512", "#2b2015", "#6b431a", "#a66217", "#b98a55")
+        ink = ink*np.minimum(1, 255/ink.max(-1, keepdims=True)); lay = base*(1-cov[..., None])+ink*cov[..., None]; img = img*(1-al)+lay*al; em = em*(1-al)+(lay*al if dark else 0); void *= 1-al
+    im = np.clip(img, 0, 255)
+    if dark:
+        e = Image.fromarray(np.clip(em, 0, 255).astype("uint8"))
+        blk = np.where(hole[..., None], 1-.93*void, 1)
+        for rad, g in ((5, .28), (26, .42), (90, .5)): im = 255-(255-im)*(255-np.asarray(e.resize((W, H)).filter(ImageFilter.GaussianBlur(rad)).resize((W*K, H*K), Image.BICUBIC), np.float32)*g*blk)/255
+    return Image.fromarray(np.clip(im, 0, 255).astype("uint8"))
 
+def stars(geo, th):
+    rng = np.random.default_rng(12); far = np.isnan(geo[0][0]) & ~geo[2]; o = ""
+    c = "#f0d9ae" if th == "dark" else "#a66217"
+    for _ in range(150):
+        x, y, z = rng.uniform(0, W), rng.uniform(0, H), rng.random()**4
+        if far[int(y*K), int(x*K)] and not (x < 700 and 60 < y < 320): o += f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{.6+z*1.5:.1f}" fill="{c}" opacity="{.25+z*.6:.2f}"/>'
+    return o
 
-def main() -> None:
-    catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
-    repos = catalog.get("repos", [])
-    repo_count = len(repos)
-    theme_count = len(set(catalog.get("themes", {}).keys()) | {"diger"})
-    max_stars = max((int(r.get("stars") or 0) for r in repos), default=0)
-    top_stars_k = round(max_stars / 1000)
-
-    with tempfile.TemporaryDirectory() as tmp_dir, sync_playwright() as p:
-        tmp = pathlib.Path(tmp_dir)
-        browser = p.chromium.launch()
-        page = browser.new_page(viewport={"width": 1200, "height": 630}, device_scale_factor=1)
-        for lang in ("tr", "en"):
-            html_path = tmp / f"og-card-{lang}.html"
-            out_path = WEB / f"og-card-{lang}.png"
-            html_path.write_text(render_html(lang, repo_count, theme_count, top_stars_k), encoding="utf-8")
-            page.goto(f"file://{html_path}", wait_until="networkidle")
-            page.evaluate("() => document.fonts.ready")
-            page.screenshot(path=str(out_path), type="png")
-            print(f"OK {out_path.relative_to(ROOT)} ({out_path.stat().st_size} bytes)")
-        browser.close()
-
-
-if __name__ == "__main__":
-    main()
+def main():
+    geo = trace(842, 362, np.radians(15), np.radians(13), rout=12.2)
+    with tempfile.TemporaryDirectory() as t, sync_playwright() as pw:
+        tmp = Path(t); b = pw.chromium.launch(); pg = b.new_page()
+        for lang in TXT:
+            st = strips(pg, lang, tmp)
+            for th in ("dark",):
+                d = tmp/"_d.png"; disk(st, geo, th).save(d); ink, br = ("#f2ead8", "#f0bd6c") if th == "dark" else ("#171512", "#a66217")
+                f = tmp/"_.html"; f.write_text(f'''<!doctype html><html lang="{lang}"><meta charset="utf-8"><style>{FONTS}*{{margin:0}}body{{width:{W}px;height:{H}px;overflow:hidden;position:relative;-webkit-font-smoothing:antialiased}}img,.s{{position:absolute;inset:0;width:{W}px;height:{H}px}}
+h1{{position:absolute;left:62px;top:112px;font:420 98px/1.02 Fraunces;letter-spacing:-.045em;color:{ink};font-variation-settings:"opsz" 144,"SOFT" 45,"WONK" 1;white-space:nowrap}}
+.b{{position:absolute;left:62px;top:50px;display:flex;align-items:center;gap:12px;color:{br};font:600 32px Fraunces;letter-spacing:-.02em}}.b span{{color:{ink}}}.b i{{color:{br};font-style:normal}}</style><img src="{d.as_uri()}"><svg class="s">{stars(geo, th)}</svg>
+<div class="b"><svg width="44" height="44" viewBox="0 0 32 32"><circle cx="16" cy="16" r="4.4" fill="currentColor"/><ellipse cx="16" cy="16" rx="13" ry="5.5" fill="none" stroke="currentColor" stroke-width="1.4" transform="rotate(-24 16 16)"/><circle cx="27.2" cy="9.4" r="1.6" fill="currentColor"/></svg><span>Star<i>·</i>Signal</span></div><h1>{HEAD[lang]}</h1></html>''')
+                pg.set_viewport_size({"width": W, "height": H}); pg.goto(f.as_uri(), wait_until="networkidle"); pg.evaluate("document.fonts.ready"); pg.screenshot(path=str(WEB/f"og-card-{lang}.png"));
+        b.close()
+if __name__ == "__main__": main()
