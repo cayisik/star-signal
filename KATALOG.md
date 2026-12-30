@@ -1,6 +1,6 @@
 # Star Signal kataloğu
 
-> Üretildi: 2026-12-30 16:41 · Kaynak: `repos/*.md` (480 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-30 17:09 · Kaynak: `repos/*.md` (480 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
@@ -24,7 +24,7 @@ _TTS, STT, dikte, ses analizi ve üretimi_
 
 - **ACE-Music-V1-Flash** — ACE Music V1 Flash, kısa bir tarif ve isteğe bağlı sözlerden vokalli veya enstrümantal şarkı üreten, kendi bilgisayarında çalışan bir müzik… · [repo](https://github.com/ACE-Music/ACE-Music-V1-Flash) · JavaScript · Apache-2.0 (kod); model ağırlıkları ayrı topluluk lisansında · ⭐ 8.379
 - **BarkLM** — BarkLM, köpeğin havlaması ve yüz görüntüsünden oyun, ilgi, açlık veya kaygı gibi olası niyetleri tahmin etmeye çalışan prototiptir. Raspberry Pi… · [repo](https://github.com/GudevPatrik/BarkLM) · Jupyter Notebook · MIT · ⭐ 229
-- **betterwispr** — BetterWispr, Mac'te herhangi bir uygulamada kısayola basılı tutup konuşmanızı ve bıraktığınızda yazıya çevrilmiş metnin imlecinizin olduğu yere… · [repo](https://github.com/opennookorg/betterwispr) · Swift · Apache-2.0 · ⭐ 574
+- **betterwispr** — BetterWispr ile Mac’te ⌥ Space tuşlarını basılı tutup konuşursunuz. Tuşları bıraktığınızda metin imlecin bulunduğu alana eklenir. Ses tanıma… · [repo](https://github.com/opennookorg/betterwispr) · Markdown (güncel depo) · 0.2 ticari, kaynak yayımlanmıyor · ⭐ 574
 - **caramel-2** — Caramel-2, yazıyı insan gibi duraksayan, kekeleyen ve gülebilen İngilizce konuşmaya çeviren bir ses modelidir. Apple silicon Mac'te internetsiz… · [repo](https://github.com/naklecha/caramel-2) · Python · Apache-2.0 · ⭐ 903
 - **cohere-asr.c** — cohere-asr.c, ses kaydını kendi bilgisayarında yazıya çeviren C programıdır. Cohere Transcribe 2 ve daha küçük Nano modelini kullanır. İşlemci… · [repo](https://github.com/antirez/cohere-asr.c) · C · MIT · ⭐ 119
 - **crisperwhisper-turkce-kelime-zamani** — Konuşmayı olduğu gibi yazan (verbatim) bir konuşma-metin hattı: dolgu sesleri, yanlış başlangıçlar ve tekrarlar korunuyor. CrisperWhisper 2.0 Turbo… · [repo](https://github.com/alexturkey/crisperwhisper-turkce-kelime-zamani) · Python · Apache-2.0 (kod) / model ağırlıkları ticari kullanıma kapalı · ⭐ 134

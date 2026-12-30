@@ -5,6 +5,10 @@
 ## Ne işe yarar?
 Bir hero görseli veya dokümantasyon süsü olarak kullanılan, ince çizgilerle çizilmiş izometrik figürler. Her figür fare/parmak hareketine göre canlanıyor: kart destesi parmakla açılıyor, 81 sütunluk arazi işaretçinin çevresinde yükseliyor, dört katmanlı uygulama penceresi açılıyor. React bileşenleri (`@lucasmarkes/hairline/react`) veya framework bağımsız fonksiyonlar (`terrain(el, opts)`) olarak kullanılıyor; `intensity`, `play`, tema token'ları ve `label` gibi seçenekler var. Sıfır bağımlılık, ESM, 5:4 oran; shadcn kaydı ve "kendi figürünü çiz" skill'i de pakette.
 
+**Kurulum notu.** [package.json](https://github.com/lucasmarkes/hairline/blob/034f4bf9902c6adcf3cf39d82f85e6010cb4e094/package.json) içinde tanımlanan çalışma koşullarına bakın. Bildirilen sürüm koşulu — `node >=22`. Paketin tanımladığı betikler arasında `build`, `dev`, `typecheck` ve `test` var. Yerel bir değişikliği sınamak için önce bu adların hangi komutlara karşılık geldiğini okuyun.
+
+**Depo yapısı.** [İncelenen sürümde](https://github.com/lucasmarkes/hairline/tree/034f4bf9902c6adcf3cf39d82f85e6010cb4e094) GitHub tarafından listelenen 218 dosyanın 11 tanesi doğrudan kökte. Dosya sayısına göre öne çıkan dizinler `packages/` (93), `apps/` (73) ve `skills/` (14). `packages/` altında en sık görülen uzantıların dağılımı 65 `.ts`, 9 `.svg` ve 8 `.json`. Test adlandırmasına uyan 34 kaynak dosyası arasında [apps/site/test/docs.test.ts](https://github.com/lucasmarkes/hairline/blob/034f4bf9902c6adcf3cf39d82f85e6010cb4e094/apps/site/test/docs.test.ts) ve [apps/site/test/site.spec.ts](https://github.com/lucasmarkes/hairline/blob/034f4bf9902c6adcf3cf39d82f85e6010cb4e094/apps/site/test/site.spec.ts) bulunuyor. Bu sayı test senaryosu adedini veya kapsama oranını vermiyor. GitHub Actions için 3 iş akışı tanımı var. [.github/workflows/ci.yml](https://github.com/lucasmarkes/hairline/blob/034f4bf9902c6adcf3cf39d82f85e6010cb4e094/.github/workflows/ci.yml) ve [.github/workflows/publish.yml](https://github.com/lucasmarkes/hairline/blob/034f4bf9902c6adcf3cf39d82f85e6010cb4e094/.github/workflows/publish.yml) üzerinden hangi olayın otomasyonu başlattığına ve çalıştığı ortama bakabilirsiniz.
+
 ## Kullanım alanları
 - Landing page/hero, ürün lansmanı ve portfolyo için hareketli, hafif görsel.
 - Dokümantasyon ve blog yazılarında başlık görseli.
@@ -40,6 +44,10 @@ Bir hero görseli veya dokümantasyon süsü olarak kullanılan, ince çizgilerl
 - **Senaryo:** Hareket hassasiyeti → **Nasıl kullanılır:** `prefers-reduced-motion` altında otomatik oynatmayı kapat; `play` seçeneğini kullanıcı etkileşimine bağla.
 - **Senaryo:** Performans → **Nasıl kullanılır:** Aynı sayfada 2–3 figürden fazlasını koyma; görünür olduklarında mount et; `destroy()` ile temizle; bundle'da yalnızca kullanılan figürlerin kaldığını doğrula.
 - **Senaryo:** Yeni figür → **Nasıl kullanılır:** `npx skills add lucasmarkes/hairline` sonrası `/hairline-create` ile üret; çıktıyı `hairline-adopt` ile mevcut SVG'den türet; sonucu tarayıcıda ve reduced-motion'da kontrol et.
+
+**Uygulama örneği.** Bir figürü hem dokunmatik ekranda hem fareyle deneyin. İşaretçi hiç hareket etmediğinde anlamı kayboluyorsa statik bir başlangıç görünümü seçin. Aynı bileşeni liste içinde çoğaltıp sekme arka plana geçtiğinde animasyon maliyetini de gözleyin.
+
+İlgili kaynak — [registry/build.mjs](https://github.com/lucasmarkes/hairline/blob/034f4bf9902c6adcf3cf39d82f85e6010cb4e094/registry/build.mjs).
 
 ## Alternatifler
 - **Rive** — interaktif vektör animasyon; tasarımcı dostu, runtime bağımlılığı var.

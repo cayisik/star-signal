@@ -5,6 +5,8 @@
 ## Ne işe yarar?
 Puter ekibinin "dünyanın yazılımını sıfırdan yeniden yazıp açık kaynağa açma" iddiasıyla başlattığı monorepo. Excel, Word, PowerPoint, Photoshop, Slack, AutoCAD, CRM, muhasebe ve hatta satranç gibi onlarca uygulamanın web tabanlı alternatifini `src/<uygulama>` altında ayrı ayrı barındırıyor. Her uygulama Node.js 22.12+ ile `npm install && npm run dev` diyerek çalıştırılabiliyor; çoğunun `*.puter.com` altında canlı demosu var. Vaat büyük, kapsam şimdilik derinlikten çok genişlik.
 
+**Depo yapısı.** [İncelenen sürümde](https://github.com/HeyPuter/everything/tree/29453aee8ca22aa6128d7eb7a5e91353de000631) GitHub tarafından listelenen 38227 dosyanın 8 tanesi doğrudan kökte. Dosya sayısına göre öne çıkan dizinler `src/` (38171), `assets/` (44) ve `.github/` (3). `src/` altında en sık görülen uzantıların dağılımı 16165 `.js`, 3714 `.ts` ve 2870 `.json`. Test adlandırmasına uyan 10950 kaynak dosyası arasında [src/crm/test/ai.test.js](https://github.com/HeyPuter/everything/blob/29453aee8ca22aa6128d7eb7a5e91353de000631/src/crm/test/ai.test.js) ve [src/wiki/tests/setup.js](https://github.com/HeyPuter/everything/blob/29453aee8ca22aa6128d7eb7a5e91353de000631/src/wiki/tests/setup.js) bulunuyor. Bu sayı test senaryosu adedini veya kapsama oranını vermiyor. GitHub Actions için 3 iş akışı tanımı var. [.github/workflows/ci.yml](https://github.com/HeyPuter/everything/blob/29453aee8ca22aa6128d7eb7a5e91353de000631/.github/workflows/ci.yml) ve [.github/workflows/e2e.yml](https://github.com/HeyPuter/everything/blob/29453aee8ca22aa6128d7eb7a5e91353de000631/.github/workflows/e2e.yml) üzerinden hangi olayın otomasyonu başlattığına ve çalıştığı ortama bakabilirsiniz.
+
 ## Kullanım alanları
 - Excel/Sheets, Word/Docs, PowerPoint/Slides, PDF, Notes, Whiteboard gibi ofis işleri için tarayıcıda çalışan MIT lisanslı alternatifler
 - Photo Studio, Video Studio, Vector Studio, Audio/Music Studio, 3D Studio ile medya düzenleme
@@ -40,6 +42,10 @@ Puter ekibinin "dünyanın yazılımını sıfırdan yeniden yazıp açık kayna
 - **Lisans ve katkı kontrolü:** Ticari ürün planlıyorsan MIT olduğunu doğrula ama üçüncü parti kütüphanelerin kendi lisanslarını (`LICENSE` ve uygulama içi notlar) tara.
 - **Sürüm sabitleme:** Release olmadığı için üretimde kullanacaksan belirli bir commit hash'ini sabitle, güncellemeleri kendin test et.
 - **Topluluk beklentisi:** Hata bulursan issue aç, PR gönder; proje genç olduğu için katkı kabulü hızlı olabilir.
+
+**Uygulama örneği.** Önce tek uygulamanın çevrimdışı açılışını, dosya kaydetmesini ve tekrar açmasını deneyin. Ardından aynı dosyayı paketteki ikinci uygulamaya aktarın. Ortak depoda bulunmak veri biçimlerinin veya oturum yönetiminin uyumlu olduğunu göstermez.
+
+İlgili kaynak — [dev/puter-localhost.mjs](https://github.com/HeyPuter/everything/blob/29453aee8ca22aa6128d7eb7a5e91353de000631/dev/puter-localhost.mjs).
 
 ## Alternatifler
 - **HeyPuter/puter** — uygulamaların üzerinde çalıştığı bulut işletim sistemi/platformu; Everything uygulamalarını kendi altyapında barındırmak istiyorsan

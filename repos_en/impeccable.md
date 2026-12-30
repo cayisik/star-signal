@@ -5,6 +5,10 @@
 ## What does it do?
 A command set that gives coding agents a shared design language. Installed at the project root via `npx impeccable install`, then initialized with `/impeccable init` once the agent reloads. From there, `polish` and `bolder` steer implementation, while `critique` and `audit` handle review. The goal is to catch generic "AI slop" before it ships. Works with Claude Code, Cursor, Codex, Copilot, Devin, Replit, Gemini CLI, OpenCode, Kiro, Trae, Qoder, Pi, Hermes Agent, **DeepSeek Harness**, and more.
 
+**Setup.** See [Cargo.toml](https://github.com/pbakaus/impeccable/blob/98b3a9d307d5e2477bac5fba66b557c8728bf3ad/Cargo.toml) for the declared environment. The dependency list includes `impeccable-foundation`, `impeccable-common`, `impeccable-core`, `impeccable-detect` and `impeccable-html`. Package scripts include `build:skills`, `build:skills:release`, `build` and `build:release`. Inspect what these names invoke before testing a local change.
+
+**Repository layout.** Of 5349 files in the [inspected Git tree](https://github.com/pbakaus/impeccable/tree/98b3a9d307d5e2477bac5fba66b557c8728bf3ad), 19 sit at the root. Leading directories by file count include `tests/` (2839), `crates/` (735) and `extension/` (93). The most frequent extensions under `tests/` account for 1766 `.json`, 431 `.html` and 150 `.mjs` files. 407 source files match test naming patterns, including [tests/build.test.js](https://github.com/pbakaus/impeccable/blob/98b3a9d307d5e2477bac5fba66b557c8728bf3ad/tests/build.test.js) and [scripts/run-tests.mjs](https://github.com/pbakaus/impeccable/blob/98b3a9d307d5e2477bac5fba66b557c8728bf3ad/scripts/run-tests.mjs). This counts files, not test cases or coverage. There are 7 GitHub Actions definitions. See [.github/workflows/ci.yml](https://github.com/pbakaus/impeccable/blob/98b3a9d307d5e2477bac5fba66b557c8728bf3ad/.github/workflows/ci.yml) and [.github/workflows/promote.yml](https://github.com/pbakaus/impeccable/blob/98b3a9d307d5e2477bac5fba66b557c8728bf3ad/.github/workflows/promote.yml) for triggers and runner environments.
+
 ## Use cases
 - Guiding an agent to make an existing UI "more professional" (`polish`).
 - Pushing an overly conservative design to be more expressive (`bolder`).
@@ -41,6 +45,10 @@ A command set that gives coding agents a shared design language. Installed at th
 - **Scenario:** Steering → **How to use:** Run `critique` first to list issues, then run `polish` or `bolder` with a single target; asking for both at once muddies the result.
 - **Scenario:** Team standard → **How to use:** Read the rule set in `docs` and select only the items your team agrees with; enabling rules blindly will filter out good design too.
 - **Scenario:** Cost/context → **How to use:** Never load the full repo into agent context; only load the relevant skill files and rule list.
+
+**Worked example.** Review an invalid form and fix one observable issue. Retest labels, error text and keyboard focus. Stacking visual commands can conceal the useful change.
+
+Related source — [ENGINE_VERSION](https://github.com/pbakaus/impeccable/blob/98b3a9d307d5e2477bac5fba66b557c8728bf3ad/ENGINE_VERSION).
 
 ## Alternatives
 - **hallmark** — Browser-linting alternative with 50 themes and Floor/Reflex layers; MIT.

@@ -5,6 +5,8 @@
 ## What does it do?
 Monid is a marketplace that lets AI agents access 2,000+ paid tools (web search, scraping, company/person enrichment, media generation, etc.) through a single balance and key; this repo is its **connector layer**. Each provider and endpoint is defined declaratively with `defineProvider` / `defineEndpoint`: request schemas, timeouts, and the usage (pricing) model are written directly in code. The engine executes this definition and performs billing via the raw response envelope.
 
+**Repository layout.** Of 4206 files in the [inspected Git tree](https://github.com/monid-ai/monid/tree/20cc266742c9d6bf1da43eb99914817670899378), 9 sit at the root. Leading directories by file count include `connectors/` (3757), `openspec/` (267) and `shared/` (115). The most frequent extensions under `connectors/` account for 2286 `.ts`, 1466 `.json` and 5 `.md` files. 448 source files match test naming patterns, including [scripts/test-ci.sh](https://github.com/monid-ai/monid/blob/20cc266742c9d6bf1da43eb99914817670899378/scripts/test-ci.sh) and [scripts/lib.test.ts](https://github.com/monid-ai/monid/blob/20cc266742c9d6bf1da43eb99914817670899378/scripts/lib.test.ts). This counts files, not test cases or coverage. There are 3 GitHub Actions definitions. See [.github/workflows/ci.yml](https://github.com/monid-ai/monid/blob/20cc266742c9d6bf1da43eb99914817670899378/.github/workflows/ci.yml) and [.github/workflows/drift.yml](https://github.com/monid-ai/monid/blob/20cc266742c9d6bf1da43eb99914817670899378/.github/workflows/drift.yml) for triggers and runner environments.
+
 ## Use cases
 - Adding your own API as a connector to the Monid catalog (via PR).
 - Studying the platform's pricing models and request contract to write your own integration.
@@ -33,12 +35,18 @@ Monid is a marketplace that lets AI agents access 2,000+ paid tools (web search,
 - **Data as of 2026-12-22:** Stars: **6,070** · Forks: **831** · Open issues/PRs: **258** · Last commit: **2026-12-21** · Latest release: **catalog-v0.0.5** (2026-11-03) · Last push: 2026-12-21 · Archived: no
 - Assessment (2026-12-22): **active** — Last commit 2026-12-21 and last push 2026-12-21 keep daily development going; 6,070 stars and 258 open issues/PRs show rapid growth (latest release 2026-11-03).
 
+**Development history.** The [30 commits examined on the default branch](https://github.com/monid-ai/monid/commits/20cc266742c9d6bf1da43eb99914817670899378/) span 7 distinct dates from 2026-12-22 through 2026-12-30. Of these, 8 have multiple parents. This window stops at the latest 30 entries. It cannot establish release cadence for older versions.
+
 ## Best practices
 - **Scenario:** Adding your own API to the catalog → **How to use:** Use `connectors/exa` as a template, write `provider.ts` + `endpoints/<name>/endpoint.ts`, record fixtures, and verify offline with `deno task check && deno task test`.
 - **Scenario:** Controlling agent tool selection by price → **How to use:** Sort the price field in `discover` results yourself; don't rely on the ranking, and verify the schema and pricing model with `inspect` first.
 - **Scenario:** Cost protection in production → **How to use:** Per-key budgets aren't guaranteed on the platform side; enforce your own spend cap and endpoint allowlist prior to calling.
 - **Scenario:** Understanding provider error behavior → **How to use:** Read `run` status as `FAILED` (Monid infrastructure) vs. `COMPLETED` (provider returned 4xx/5xx, zero charge); keep in mind that empty or wrong responses returning 200 are not refunded.
 - **Scenario:** Testing locally with your own key → **How to use:** Run `export <PROVIDER>_CREDENTIALS_API_KEY=...` followed by `deno task engine:run '<provider>#<endpoint>'`.
+
+**Worked example.** Compare required fields and responses across connectors. Null and omitted fields can differ. Start with read-only listings.
+
+Related source — [DEVELOPMENT.md](https://github.com/monid-ai/monid/blob/20cc266742c9d6bf1da43eb99914817670899378/DEVELOPMENT.md).
 
 ## Alternatives
 - **Composio** — If the agent needs to perform actions in a user's own apps (Gmail, HubSpot, etc.); Monid handles "buying data that isn't in anyone's account."

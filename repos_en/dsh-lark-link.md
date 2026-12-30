@@ -5,6 +5,10 @@
 ## What does it do?
 A bridge for interacting with DSH sessions via a Feishu/Lark bot. Running `/lark setup` lets you scan a QR code to automatically provision a Feishu app, forwards incoming messages to the DSH agent, and returns responses as cards. Messages are persisted to disk via an Outbox and inbound WAL and retried if the process dies. Model, mode, permission, and goal settings are managed from cards; image/file exchange and a `/doctor` diagnostic bundle are included.
 
+**Setup.** See [package.json](https://github.com/amlyczz/dsh-lark-link/blob/855418ace55073d5ffbd154e1659aa5c44b9c26f/package.json) for the declared environment. Version constraint — `node >=24.0.0`. The dependency list includes `@larksuiteoapi/node-sdk`, `axios`, `fflate`, `qrcode` and `qrcode-terminal`. Package scripts include `dev:link`, `build`, `check` and `test`. Inspect what these names invoke before testing a local change.
+
+**Repository layout.** Of 101 files in the [inspected Git tree](https://github.com/amlyczz/dsh-lark-link/tree/855418ace55073d5ffbd154e1659aa5c44b9c26f), 12 sit at the root. Leading directories by file count include `src/` (42), `test/` (36) and `assets/` (4). The most frequent extensions under `src/` account for 42 `.ts` files. 36 source files match test naming patterns, including [test/integration/smoke.test.ts](https://github.com/amlyczz/dsh-lark-link/blob/855418ace55073d5ffbd154e1659aa5c44b9c26f/test/integration/smoke.test.ts) and [test/integration/replay.test.ts](https://github.com/amlyczz/dsh-lark-link/blob/855418ace55073d5ffbd154e1659aa5c44b9c26f/test/integration/replay.test.ts). This counts files, not test cases or coverage. There are 2 GitHub Actions definitions. See [.github/workflows/ci.yml](https://github.com/amlyczz/dsh-lark-link/blob/855418ace55073d5ffbd154e1659aa5c44b9c26f/.github/workflows/ci.yml) and [.github/workflows/publish.yml](https://github.com/amlyczz/dsh-lark-link/blob/855418ace55073d5ffbd154e1659aa5c44b9c26f/.github/workflows/publish.yml) for triggers and runner environments.
+
 ## Use cases
 - Assign tasks to the DSH agent from your phone via Feishu without being tied to a terminal.
 - Start long-running tasks with `/goal <goal>` and manage them with `/goal pause` and `/goal resume`.
@@ -39,6 +43,10 @@ A bridge for interacting with DSH sessions via a Feishu/Lark bot. Running `/lark
 - **Scenario:** Separate identity → **How to use:** Use a dedicated Feishu app and a separate DSH profile instead of a personal Feishu account; keep the working area tight with `workspaceRoot`.
 - **Scenario:** Diagnostics → **How to use:** Open the `/doctor` ZIP before sharing to check the session log for secrets or customer data; lower `attachments.retentionHours`.
 - **Scenario:** Reliability → **How to use:** Monitor Outbox/WAL counts with `/status`; disable automatic replay (`replay.auto=false`) and run `/lark replay` manually when needed.
+
+**Worked example.** Interrupt connectivity between numbered messages in a test chat. Count lost and duplicate deliveries separately. Check that replaying a reply does not repeat an external action.
+
+Related source — [CHANGELOG.md](https://github.com/amlyczz/dsh-lark-link/blob/855418ace55073d5ffbd154e1659aa5c44b9c26f/CHANGELOG.md).
 
 ## Alternatives
 - **DSH Web GUI + Tailscale/Cloudflare Tunnel** — if you want data to stay on your own infrastructure.

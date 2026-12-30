@@ -5,6 +5,8 @@
 ## What does it do?
 A skill (capability file) built for Claude Code and Claude.ai. Once installed, you ask for something like "Fig 4, a desk synthesizer"; Claude generates a single HTML file: a fine-line (hairline) isometric technical drawing framed in a "Fig N" plate. The difference is that the object's parts actually work — pressing a key prints text to the screen, the calculator computes, and the synth plays notes. No libraries, canvas, or 3D engine; pure SVG.
 
+**Repository layout.** Of 10 files in the [inspected Git tree](https://github.com/MrBongoC/ai-iso-skill/tree/44b4da7714148eef547cc1b102e433472dfe3531), 3 sit at the root. Leading directories by file count include `.claude-plugin/` (2), `docs/` (2) and `examples/` (2). The most frequent extensions under `.claude-plugin/` account for 2 `.json` files.
+
 ## Use cases
 - Interactive hero visuals for blogs, docs, and landing pages
 - Interactive figures and diagrams explaining a product or service
@@ -32,12 +34,18 @@ A skill (capability file) built for Claude Code and Claude.ai. Once installed, y
 - **Data as of 2026-12-22:** Stars: **410** · Forks: **28** · Open issues/PRs: **0** · Last commit: **2026-10-04** · Latest release: **v1.0.0** (2026-10-04) · Last push: 2026-10-04 · Archived: no
 - Assessment (2026-12-22): **maintained** — no commits for 79 days since the one-off v1.0.0 release (2026-10-04); no open issues/PRs.
 
+**Development history.** The [4 commits examined on the default branch](https://github.com/MrBongoC/ai-iso-skill/commits/44b4da7714148eef547cc1b102e433472dfe3531/) fall on a single date, 2026-10-04. Of these, 0 have multiple parents. Initial upload fixes are a weak predictor of future response times.
+
 ## Best practices
 - **Scenario:** Hero visual / demo object → **How to use:** Specify the interaction clearly in the prompt: use the object + part + output pattern like "iso figure of a kitchen timer with minute buttons and a display that counts down".
 - **Scenario:** Brand adaptation → **How to use:** The skill forbids its own logo; ask for your own glyph and colors — the output already supports dark/light themes via CSS custom properties.
 - **Scenario:** Using in Claude.ai → **How to use:** Download `iso-figure.skill` from the latest release and upload it to skill settings; in Claude Code, `/plugin marketplace add MrBongoC/ai-iso-skill` + `/plugin install iso-figure@ai-iso-skill` is enough.
 - **Scenario:** Output verification → **How to use:** Open the file in a browser, press elements with both keyboard and mouse, test with system reduced-motion enabled; don't let the skill skip its "verify in headless browser" step.
 - **Scenario:** Non-Claude tools → **How to use:** Since `skills/iso-figure/SKILL.md` is pure Markdown, it can be copied into Cursor/Codex as a rules file (official support is Claude-only; others are community practice).
+
+**Worked example.** Trace common axes and spacing in the calculator example. Keep new details in the same projection. Check thin lines and grayscale separation in print preview.
+
+Related source — [examples/pocket-calculator.html](https://github.com/MrBongoC/ai-iso-skill/blob/44b4da7714148eef547cc1b102e433472dfe3531/examples/pocket-calculator.html).
 
 ## Alternatives
 - **wheresryan22/anatomy** — the heavy-duty, active version of the same "Fig N hairline" style; if you want WebGL shaders, 3D, documentation explainers, and real maintenance (the most popular in this style; previously analyzed separately: `repos/anatomy.md`)

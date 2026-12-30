@@ -5,6 +5,10 @@
 ## Ne işe yarar?
 Higgsfield AI'nin açık kaynak alternatifi olarak sunulan Next.js 16 tabanlı bir web stüdyosu: tek prompt kutusundan 8 görsel + 30 video modelini (Soul 2, Kling 3, Seedance 2.5, Flux, Wan, Ideogram vb.) seçip üretim yapıyor, her modelin kendi ayarlarını (oran, çözünürlük, süre, ses, batch) katalogdan okuyup arayüzü ona göre kuruyor. Sonuçlar galeride (Görsel/Video/Varlık/Favoriler) toplanıyor, tarayıcıda IndexedDB'de 60 kayıt tutuluyor. Ancak motor repoda değil: üretim, `HF_API_BASE_URL` ile gösterilen harici bir "platform" API'sine kullanıcının kendi `id:secret` anahtarıyla yapılıyor.
 
+**Kurulum notu.** [package.json](https://github.com/wide-trace/open-higgsfield/blob/b16a0efe4d7e2707b56f8ccb02387fd2a9d2eddf/package.json) içinde tanımlanan çalışma koşullarına bakın. Bağımlılık bildiriminde `@tanstack/react-virtual`, `@vercel/blob`, `next`, `react` ve `react-dom` yer alıyor. Paketin tanımladığı betikler arasında `dev` ve `build` var. Yerel bir değişikliği sınamak için önce bu adların hangi komutlara karşılık geldiğini okuyun.
+
+**Depo yapısı.** [İncelenen sürümde](https://github.com/wide-trace/open-higgsfield/tree/b16a0efe4d7e2707b56f8ccb02387fd2a9d2eddf) GitHub tarafından listelenen 105 dosyanın 9 tanesi doğrudan kökte. Dosya sayısına göre öne çıkan dizinler `src/` (78), `public/` (17) ve `scripts/` (1). `src/` altında en sık görülen uzantıların dağılımı 58 `.ts`, 16 `.tsx` ve 2 `.css`.
+
 ## Kullanım alanları
 - Higgsfield benzeri tek ekranda çok modelli görsel/video üretim arayüzü kurmak
 - Kendi anahtarınla üretim yapıp sonuçları favori/arşiv olarak tarayıcıda saklamak
@@ -37,6 +41,10 @@ Higgsfield AI'nin açık kaynak alternatifi olarak sunulan Next.js 16 tabanlı b
 - **Senaryo:** Kendi modelini eklemek → **Nasıl kullanılır:** `src/generation/catalog/` altına yeni girdi ekle; izin listesi, medya rolleri ve ayarlar arayüze otomatik yansır, ayrı liste güncelleme.
 - **Senaryo:** Uzun üretim oturumu → **Nasıl kullanılır:** Sonuç URL'lerinin CDN ömrü sınırlı; önemli çıktıları galeriden hemen indir, 60 kayıtlık IndexedDB geçmişine güvenme.
 - **Senaryo:** Ekip içi paylaşım → **Nasıl kullanılır:** Anahtar cookie'de kişiye özel tutulduğundan her kullanıcı kendi anahtarını girer; ortak anahtarı sunucu tarafında sabitlemek için server action'ları değiştirmen gerekir.
+
+**Uygulama örneği.** İki modelde aynı özgün istemi karşılaştırırken çözünürlüğü, süreyi ve çıktı sayısını eşitleyin. Bir sağlayıcı başarısız işten sonra otomatik tekrar yapıyorsa faturadaki çağrı sayısını ayrıca kontrol edin. Tek arayüz her seçeneğin aynı anlamda kullanıldığını garanti etmez.
+
+İlgili kaynak — [next.config.ts](https://github.com/wide-trace/open-higgsfield/blob/b16a0efe4d7e2707b56f8ccb02387fd2a9d2eddf/next.config.ts).
 
 ## Alternatifler
 - **synvia-corp/Open-Higgsfield** — MIT lisanslı, 240+ model, CLI + MCP ve kendi GPU'nda çalıştırma iddiası olan daha kapsamlı çatal; lisans ve model sayısı öncelikse

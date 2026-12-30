@@ -5,6 +5,8 @@
 ## Ne işe yarar?
 TradingAgents, gerçek bir trading firmasının iş bölümünü taklit eden çok ajanlı bir LLM sistemi kurar: temel analist, teknik analist ve haber/duygu analisti veri toplar; boğa ve ayı araştırmacıları tartışır; trader ve risk yönetimi ekibi kararı verir. Çıktı bir al/sat/tut kararı ve gerekçeli raporlardır. Bir pip paketi, CLI ve Docker imajı olarak çalışır; ayrıca geçmiş tarihler üzerinde backtest yapabilir.
 
+**Kurulum notu.** [package.json](https://github.com/TauricResearch/TradingAgents/blob/d25ed9596a620534371509bad36966af32d732e0/package.json) içinde tanımlanan çalışma koşullarına bakın. Bildirilen sürüm koşulu — `node >=22`. Bağımlılık bildiriminde `@ai-sdk/anthropic`, `@ai-sdk/deepseek`, `@ai-sdk/google`, `@ai-sdk/openai` ve `@ai-sdk/openai-compatible` yer alıyor. Paketin tanımladığı betikler arasında `build`, `typecheck`, `lint` ve `format` var. Yerel bir değişikliği sınamak için önce bu adların hangi komutlara karşılık geldiğini okuyun.
+
 ## Kullanım alanları
 - Tek bir hisse için "çok ajanlı ikinci görüş" üretmek (temel + teknik + haber sentezi).
 - LLM ajan mimarilerini (LangGraph, rol tabanlı tartışma, bellek) incelemek ve kendi sistemine örnek almak.
@@ -40,6 +42,10 @@ TradingAgents, gerçek bir trading firmasının iş bölümünü taklit eden ço
 - **Senaryo:** Fikrin gerçekten işe yarayıp yaramadığını ölçmek → **Nasıl kullanılır:** Backtest'i geniş ticker/tarih ızgarasında çalıştır, sonra sonuçlara kendi komisyon-slippage varsayımını ekle; tek dönemlik iyi sonuca güvenme.
 - **Senaryo:** ABD dışı veya kendi verinle çalışmak → **Nasıl kullanılır:** Yerleşik sağlayıcı yetersizse veri katmanını değiştir; `.env`/`TRADINGAGENTS_*` değişkenleriyle kaynak seçimi yap (issue'larda en çok istenen özellik).
 - **Senaryo:** Uzun koşuların ortasında kesilmesi → **Nasıl kullanılır:** Checkpoint resume'yu açık bırak; aynı koşuyu baştan başlatmak yerine kaldığı yerden devam ettir.
+
+**Uygulama örneği.** Tarihsel bir örnekte tüm girdileri aynı günle sınırlandırın. Daha sonra yayımlanan haberi çıkarınca yorum değişiyorsa geçmiş değerlendirmesi gelecekteki bilgiyle karışmıştır.
+
+İlgili kaynak — [docs/configuration.md](https://github.com/TauricResearch/TradingAgents/blob/d25ed9596a620534371509bad36966af32d732e0/docs/configuration.md).
 
 ## Alternatifler
 - **FinRobot (AI4Finance)** — kurumsal finansal analiz raporu ve geniş veri entegrasyonu istiyorsan.

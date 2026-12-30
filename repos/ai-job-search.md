@@ -7,6 +7,10 @@
 ## Ne işe yarar?
 Claude Code'u tam kapsamlı bir iş başvuru asistanına dönüştüren şablon repo. Profilini bir kez dolduruyorsun; sistem ilanları tarayıp uyum puanlıyor (`/scrape`, `/rank`), seçtiğin ilana özel CV ve ön yazıyı LaTeX ile üretiyor (`/apply`), mülakat hazırlığı yapıyor (`/interview`) ve başvuru sonuçlarını takip ediyor (`/outcome`). Proje sahibi bunu kendi iş aramasında kullanmış: 69 başvuru, 20 ilk mülakat, 1 imzalı kontrat.
 
+**Kurulum notu.** [pyproject.toml](https://github.com/ai-job-search-dev/ai-job-search/blob/6af107c30b3b57598b7fd68990655924734b337f/pyproject.toml) içinde tanımlanan çalışma koşullarına bakın. Bildirilen sürüm koşulu — `Python >=3.10`.
+
+**Depo yapısı.** [İncelenen sürümde](https://github.com/ai-job-search-dev/ai-job-search/tree/6af107c30b3b57598b7fd68990655924734b337f) GitHub tarafından listelenen 193 dosyanın 13 tanesi doğrudan kökte. Dosya sayısına göre öne çıkan dizinler `tests/` (77), `.claude/` (31) ve `cover_letters/` (21). `tests/` altında en sık görülen uzantıların dağılımı 77 `.py`. Test adlandırmasına uyan 77 kaynak dosyası arasında [tests/_bash.py](https://github.com/ai-job-search-dev/ai-job-search/blob/6af107c30b3b57598b7fd68990655924734b337f/tests/_bash.py) ve [tests/__init__.py](https://github.com/ai-job-search-dev/ai-job-search/blob/6af107c30b3b57598b7fd68990655924734b337f/tests/__init__.py) bulunuyor. Bu sayı test senaryosu adedini veya kapsama oranını vermiyor. GitHub Actions için 4 iş akışı tanımı var. [.github/workflows/ci.yml](https://github.com/ai-job-search-dev/ai-job-search/blob/6af107c30b3b57598b7fd68990655924734b337f/.github/workflows/ci.yml) ve [.github/workflows/release.yml](https://github.com/ai-job-search-dev/ai-job-search/blob/6af107c30b3b57598b7fd68990655924734b337f/.github/workflows/release.yml) üzerinden hangi olayın otomasyonu başlattığına ve çalıştığı ortama bakabilirsiniz.
+
 ## Kullanım alanları
 - İş arayan bireyler: ilan tarama, uyum skorlama, ilana özel CV + ön yazı üretimi
 - Kariyer değiştirenler: `/upskill` ile beceri boşluğu analizi ve öğrenme planı
@@ -41,6 +45,10 @@ Claude Code'u tam kapsamlı bir iş başvuru asistanına dönüştüren şablon 
 - **Kendi pazarına uyarlama:** Danimarka dışındaysan `/scrape` için `/add-portal` ile yerel panonu ekle; hızlı başlangıç için ülke bağımsız `linkedin-search` (-l bayrağı) ve `freehire-search` CLI'larını kullan.
 - **Güncel kalma:** Raw `master` çekme; etiketli release'e güncelle → `check_upstream_updates.py` ile hangi kişisel dosyaların değiştiğini, `upstream_triage.py` ile atlanabilir commit'leri önizle.
 - **Güvenlik:** Başka fork'tan portal skill'i kopyalamadan önce tüm kodu oku (bu CLI'lar ön onaylı çalışıyor); testleri ağsız koştur (`bun test`).
+
+**Uygulama örneği.** Bir ilanı seçip her gereksinimi özgeçmişteki kanıtıyla eşleştirin. Önerilen yeni cümlede bulunmayan bir deneyim yılı veya ölçüm varsa metni geri alın. Aynı şirketin iki rolü için başvuru durumlarını ilan kimliğiyle ayırın ve son gönderimi kendiniz inceleyin.
+
+İlgili kaynak — [SETUP.md](https://github.com/ai-job-search-dev/ai-job-search/blob/6af107c30b3b57598b7fd68990655924734b337f/SETUP.md).
 
 ## Alternatifler
 - **Standart AI sohbet + manuel düzenleme** — birkaç başvuru yapacaksan bu kurulum gereksiz

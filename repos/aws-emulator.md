@@ -5,6 +5,8 @@
 ## Ne işe yarar?
 AWS Emulator, 200'den fazla AWS servisinin API'sine yerel olarak cevap veren bir sunucu/programdır; AWS CLI ya da SDK'yı `AWS_ENDPOINT_URL` ile buna yönlendirince uygulamanız gerçek AWS'ye hiç gitmeden çalışır. Hesap, kimlik bilgisi ve ücret gerekmez; durum bellekte tutulur, süreç kapanınca sıfırlanır. Üç modda çalışır: Linux'ta yerel sunucu (`https://127.0.0.1:9297`), macOS/Windows'ta Docker, ve Rust projelerinde her teste ayrı izole kopya veren "embedded" mod. AWS tarafından yayınlanır; kodun tamamına yakını otomatik ajan ekipleri tarafından yazılır ve insan eli değmeden otomatik test kapılarından geçerek merge edilir. PR kabul edilmez, geri bildirim issue iledir.
 
+**Kurulum notu.** [Cargo.toml](https://github.com/aws/aws-emulator/blob/91f0f5360c5cb9ecd578e122f5ae585c0f6ed45e/Cargo.toml) içinde tanımlanan çalışma koşullarına bakın. Bağımlılık bildiriminde `service-com-amazonaws-abusesignal-abusereportapi`, `service-com-amazonaws-accessanalyzer-accessanalyzer`, `service-com-amazonaws-account-account`, `service-com-amazonaws-accountaccess-awsaccountaccess` ve `service-com-amazonaws-accountaccessruntime-awsaccountaccessruntime` yer alıyor.
+
 ## Kullanım alanları
 - Lambda, SQS, DynamoDB, S3 gibi bir serverless/bulut uygulamasını lokalde ve CI'da gerçek AWS faturası ödemeden çalıştırıp uçtan uca test etmek
 - Kodlama ajanlarının (Kiro, Claude Code vb.) gerçek AWS hesabına dokunmadan deneme-yanılma döngüsüyle geliştirme yapması
@@ -32,12 +34,18 @@ AWS Emulator, 200'den fazla AWS servisinin API'sine yerel olarak cevap veren bir
 - **Veri tarihi 2026-12-22:** Yıldız: **11.100** · Fork: **629** · Açık issue/PR: **601** · Son commit: **2026-12-22** · Son sürüm: **v1.0.1355** (2026-12-22) · Son push: 2026-12-22 · Arşiv: hayır
 - Değerlendirme (2026-12-22): **aktif** — son commit, son push ve son sürüm v1.0.1355 2026-12-22 yayınlandı; günde birden çok sürüm akışı sürüyor, 601 açık issue/PR izlenmeli.
 
+**Geliştirme geçmişi.** [Ana dalda incelenen 30 kayıt](https://github.com/aws/aws-emulator/commits/91f0f5360c5cb9ecd578e122f5ae585c0f6ed45e/) aynı güne (2026-12-30) ait. Bu kayıtlarda birden çok üst commit içeren bir birleştirme bulunmuyor. İlk yükleme sırasında yapılan düzeltmeler, kullanıcıların daha sonra bildireceği hatalara ne kadar hızlı yanıt verileceğini göstermiyor.
+
 ## Best practices
 - **Pilot: kullandığın servislerin skoruna bak:** Release sayfasındaki servis başına "k/n" skorlarını ve `issues/things-that-do-not-work/` klasörünü kontrol et; sadece yüksek skorlu servisleri emülatöre taşı, gerisini gerçek AWS sandbox'ta tut.
 - **İzolasyonlu lokalde çalıştırma:** Yerel kabuğunda `AWS_ACCESS_KEY_ID`/`AWS_SECRET_ACCESS_KEY`/`AWS_SESSION_TOKEN`/`AWS_PROFILE` değişkenlerini `unset` edip `AWS_ENDPOINT_URL=https://127.0.0.1:9297` ve emülatörün yazdığı `~/.aws/emulator/9297/` kimlik/CA dosyalarını kullan ki gerçek hesaba kazara istek gitmesin.
 - **CI'da telemetri ve Docker:** `EMULATOR_TELEMETRY=off` ver; macOS/Windows runner'da Docker ile çalıştır; her test öncesi süreci yeniden başlat çünkü state bellekte ve kalıcı değil.
 - **Rust projelerinde embedded mod:** `aws-emulator-embedded`'i dev-dependency yap, tek bir `CARGO_TARGET_DIR` paylaş ve sürüme sabitle; ilk derleme uzun süreceği için CI'da `target/` ya da sccache önbelleği kullan.
 - **Eksik davranışı issue ile bildir:** 501 ya da sapma görünce servis, işlem, SDK sürümü ve beklenen/gerçek cevabı issue'ya yaz; PR göndermeye çalışma, alma kapalı.
+
+**Uygulama örneği.** Örnek kaynağı oluşturup silin. Aynı adı yeniden kullandığınızda önceki durumun temizlendiğini doğrulayın. Yerel başarıdan gerçek hizmetin kota ve izin davranışını çıkarmayın.
+
+İlgili kaynak — [Cargo.toml](https://github.com/aws/aws-emulator/blob/91f0f5360c5cb9ecd578e122f5ae585c0f6ed45e/Cargo.toml).
 
 ## Alternatifler
 - **LocalStack** — daha olgun, geniş topluluklu ve IAM'a daha yakın davranan emülatör (ücretli kademeleri var) istiyorsan

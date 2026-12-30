@@ -7,6 +7,10 @@
 ## What does it do?
 A template repo that turns Claude Code into a full-featured job application assistant. You fill out your profile once; the system scrapes and scores job postings for fit (`/scrape`, `/rank`), generates a tailored CV and cover letter in LaTeX for your chosen listing (`/apply`), runs interview prep (`/interview`), and tracks application outcomes (`/outcome`). The author used it in his own job search: 69 applications, 20 first-round interviews, 1 signed contract.
 
+**Setup.** See [pyproject.toml](https://github.com/ai-job-search-dev/ai-job-search/blob/6af107c30b3b57598b7fd68990655924734b337f/pyproject.toml) for the declared environment. Version constraint — `Python >=3.10`.
+
+**Repository layout.** Of 193 files in the [inspected Git tree](https://github.com/ai-job-search-dev/ai-job-search/tree/6af107c30b3b57598b7fd68990655924734b337f), 13 sit at the root. Leading directories by file count include `tests/` (77), `.claude/` (31) and `cover_letters/` (21). The most frequent extensions under `tests/` account for 77 `.py` files. 77 source files match test naming patterns, including [tests/_bash.py](https://github.com/ai-job-search-dev/ai-job-search/blob/6af107c30b3b57598b7fd68990655924734b337f/tests/_bash.py) and [tests/__init__.py](https://github.com/ai-job-search-dev/ai-job-search/blob/6af107c30b3b57598b7fd68990655924734b337f/tests/__init__.py). This counts files, not test cases or coverage. There are 4 GitHub Actions definitions. See [.github/workflows/ci.yml](https://github.com/ai-job-search-dev/ai-job-search/blob/6af107c30b3b57598b7fd68990655924734b337f/.github/workflows/ci.yml) and [.github/workflows/release.yml](https://github.com/ai-job-search-dev/ai-job-search/blob/6af107c30b3b57598b7fd68990655924734b337f/.github/workflows/release.yml) for triggers and runner environments.
+
 ## Use cases
 - Individual job seekers: job scraping, fit scoring, tailored CV + cover letter generation
 - Career switchers: skill-gap analysis and learning plan via `/upskill`
@@ -41,6 +45,10 @@ A template repo that turns Claude Code into a full-featured job application assi
 - **Adapting to your market:** Outside Denmark, add your local board for `/scrape` using `/add-portal`; for a quick start, use the country-agnostic `linkedin-search` (-l flag) and `freehire-search` CLIs.
 - **Staying up to date:** Don't pull raw `master`; update to tagged releases → preview which personal files changed with `check_upstream_updates.py` and which commits can be skipped with `upstream_triage.py`.
 - **Security:** Read all code before copying a portal skill from another fork (the included CLIs are pre-vetted); run tests offline (`bun test`).
+
+**Worked example.** Map each job requirement to résumé evidence. Remove invented figures and distinguish two roles at one company by posting ID. Review the final submission personally.
+
+Related source — [SETUP.md](https://github.com/ai-job-search-dev/ai-job-search/blob/6af107c30b3b57598b7fd68990655924734b337f/SETUP.md).
 
 ## Alternatives
 - **Standard AI chat + manual editing** — this setup is overkill if you're only submitting a few applications

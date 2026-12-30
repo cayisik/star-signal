@@ -40,6 +40,10 @@ Cindy, Electron masaüstü (macOS/Windows/Linux) ve Expo/React Native mobil (iOS
 - **Senaryo:** Paralel geliştirme → **Nasıl kullanılır:** Lead ajana her yerel worker için ayrı Git worktree açtır; reviewer/tester rollerini karışık harness ve modellerle ata.
 - **Senaryo:** Ekip/katkı kurulumu → **Nasıl kullanılır:** Node 22.13+, pnpm 11.x ve Git LFS sürümlerini sabitle; `CONTRIBUTING.en.md` ve DCO imza kuralını (`git commit -s`) izle; backend'in bu depoda olmadığını hesaba kat.
 
+**Uygulama örneği.** Bir işin planını masaüstünde oluşturun ve aynı işi telefonda açtığınızda hangi dosya yollarının, eklerin ve bekleyen onayların göründüğünü kaydedin. Ardından bağlantıyı kapatıp yerel ajana yalnızca bir dosyanın içeriğini özetletin. İstemcinin açılması, geçmişin eşitlenmesi ve aracın dosyaya erişmesi ayrı yeteneklerdir. Özellikle sunucuyu kendiniz çalıştırmak istiyorsanız hangi aşamanın kapalı hizmete ihtiyaç duyduğunu kurulum kararından önce belirleyin. Önceden yüklenmiş bir konuşma ağ yokken okunabilir. Önbellek ile yeni işlem arasındaki farkı görmek için bağlantı kesildikten sonra oluşturduğunuz bir dosyayı sorun ve yeni bir deneme hesabıyla karşılaştırın.
+
+İlgili kaynak — [NOTICE](https://github.com/makecindy/cindy/blob/8145d37d91926bb35b496f2db4193daf66705d85/NOTICE).
+
 ## Alternatifler
 - **T3 Code** — açık kaynak masaüstü+telefon ajan uygulaması yeterliyse; Cindy'nin model servisi, Office/görsel üretimi, Çin sohbet kanalları ve uzak masaüstü gibi ekstraları istemiyorsan.
 - **Orca (Stably)** — paralel ajan + worktree + PR takibi Çin iş sohbetleri ve uzak masaüstü olmadan yeterliyse (ad benzerliğine dikkat: Cindy'nin kendi çoklu ajan bileşeninin kod adı da "Orca").

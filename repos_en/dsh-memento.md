@@ -5,6 +5,8 @@
 ## What does it do?
 A memory layer that persists facts that need to be remembered across DeepSeek Harness sessions. It provides a typed service named `ctx.memory`, a local database using `node:sqlite` (`$DSH_HOME/dsh-memento/memory.db`, WAL, `0600` file permissions), a `memory` tool, and a snapshot frozen once per session and injected into the system prompt. Memory is partitioned by two tracks (user/agent) × two scopes (user-global/workspace) × agent key; every write path (`add`/`replace`/`remove`/`seed`) passes through an approval waterfall inside the service.
 
+**Setup.** See [package.json](https://github.com/PerryLink/dsh-memento/blob/8d936894fd177e8d85893007e5f72ebc4ff9103f/package.json) for the declared environment. Version constraint — `node >=24.9.0 <25 || >=26.13.1` and `dsh >=0.3.0-rc.4 <0.5.0-0 || >=0.4.0-alpha.1 <0.5.0-0`. Package scripts include `check`, `test`, `lint` and `check:coverage`. Inspect what these names invoke before testing a local change.
+
 ## Use cases
 - Carry persistent facts such as "we made this decision in this project" across sessions.
 - Avoid repeating user preferences (language, tool choices, code style) in every new session.
@@ -39,6 +41,10 @@ A memory layer that persists facts that need to be remembered across DeepSeek Ha
 - **Scenario:** Budget management → **How to use:** Use `replace` for long architectural notes instead of fragmenting them with `add`; if you hit `BUDGET_EXCEEDED`, check `/memory budgets` to see which layer is full.
 - **Scenario:** Migration → **How to use:** `/memory import <path>` (approval-gated `seed`) and the `claude-code-memory-md` adapter for Claude Code; back up first with `/memory export`.
 - **Scenario:** Auditing → **How to use:** Treat the "session-log side not written" line in `/memory audit` as expected behavior; rely on the `approval/asked` + `approval/decided` pair as the source of truth for enterprise audits.
+
+**Worked example.** Decline a temporary memory and check recall in a fresh session. Compare with deletion of a previously approved record.
+
+Related source — [PRIVACY.md](https://github.com/PerryLink/dsh-memento/blob/8d936894fd177e8d85893007e5f72ebc4ff9103f/PRIVACY.md).
 
 ## Alternatives
 - **CLAUDE.md / AGENTS.md** — if human-edited plain text in a single repo is enough; zero dependencies and full transparency.

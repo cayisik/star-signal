@@ -5,6 +5,8 @@
 ## What does it do?
 A desktop app that lets you use yt-dlp's command-line power without touching the command line. Prebuilt installers are available for Windows, macOS (Intel and Apple Silicon), and Linux. It offers video or audio-only downloads, subtitle and metadata saving, resolution/frame rate/format selection, playlist downloading, filename templates, smart queue management, and cookie-based authentication. Both the app and yt-dlp auto-update. v3 migrated from Electron to a Rust + Tauri + Vue 3 architecture.
 
+**Setup.** See [package.json](https://github.com/jely2002/youtube-dl-gui/blob/c402ee39c0eabab68934c48f8b787ff37a1577b0/package.json) for the declared environment. The dependency list includes `@heroicons/vue`, `@sentry/vue`, `@tauri-apps/api`, `@tauri-apps/plugin-autostart` and `@tauri-apps/plugin-clipboard-manager`. Package scripts include `dev`, `build`, `build:app` and `build:isolation`. Inspect what these names invoke before testing a local change.
+
 ## Use cases
 - Downloading video/audio for your own archive (courses, conference talks, authorized content).
 - Archiving playlists or channels.
@@ -41,6 +43,10 @@ A desktop app that lets you use yt-dlp's command-line power without touching the
 - **Scenario:** HTTP 403 → **How to use:** Add browser cookies, check VPN/proxy status, and lower the queue concurrency setting to avoid excessive requests.
 - **Scenario:** Slow muxing → **How to use:** Update your system ffmpeg, use hardware-accelerated encoders if needed, and limit concurrent downloads.
 - **Scenario:** Legal safety → **How to use:** Only download your own content, public/permitted material, or content licensed by your organization; put your archival policy in writing.
+
+**Worked example.** Test two subtitle languages on your own video. Check playback timing and record GUI and downloader versions separately.
+
+Related source — [SECURITY.md](https://github.com/jely2002/youtube-dl-gui/blob/c402ee39c0eabab68934c48f8b787ff37a1577b0/SECURITY.md).
 
 ## Alternatives
 - **yt-dlp (CLI)** — the official, most up-to-date tool; maintenance speed outpaces GUIs. It is the engine behind this GUI anyway.

@@ -5,6 +5,8 @@
 ## What does it do?
 PdfCraft is a desktop PDF reader and editor written in pure Rust, positioned as a free, open-source alternative to Adobe Acrobat. It handles PDF viewing, text search, page organization (merge, split, rotate), annotations, form filling, signing, encryption, redaction, and light text editing in a single app; it runs on macOS, Windows, Linux, FreeBSD, and the web. The same capabilities are exposed to AI agents via `pdfcraft-cli` and an opt-in MCP server, with no account, telemetry, or cloud required.
 
+**Setup.** See [Cargo.toml](https://github.com/storytold/pdfcraft/blob/58b865115e42fe941dddc5390461ee21bd1e87f5/Cargo.toml) for the declared environment. Version constraint — `Rust 1.95`. The dependency list includes `craft`, `craft-markdown`, `edit-session`, `craft-ui` and `craft-quit`.
+
 ## Use cases
 - Everyday PDF reading, note-taking, form filling, and signing on platforms without Acrobat like Linux/FreeBSD
 - Merging, splitting, reordering, and rotating pages in contracts, invoices, and reports
@@ -33,12 +35,18 @@ PdfCraft is a desktop PDF reader and editor written in pure Rust, positioned as 
 - **Data as of 2026-12-22:** Stars: **24,187** · Forks: **8,162** · Open issues/PRs: **4,582** · Last commit: **2026-12-22** · Latest release: **v0.23.2** (2026-12-02) · Last push: 2026-12-22 · Archived: no
 - Assessment (2026-12-22): **active** — Last commit and last push on 2026-12-22, latest release v0.23.2 came out on 2026-12-02; opened on 30 September 2026, the repo reached 24,187 stars and daily commit pace continues.
 
+**Development history.** The [30 commits examined on the default branch](https://github.com/storytold/pdfcraft/commits/58b865115e42fe941dddc5390461ee21bd1e87f5/) span 2 distinct dates from 2026-12-28 through 2026-12-29. Of these, 10 have multiple parents. This window stops at the latest 30 entries. It cannot establish release cadence for older versions.
+
 ## Best practices
 - **Editing risky documents:** Always work on a copy before redacting or doing heavy text edits; verify redactions on scanned (image-based) PDFs with a separate tool.
 - **Validating critical output:** Before delivering encrypted or converted outputs (Word/HTML), open them in Acrobat or another reader to check for layout breakage.
 - **Agent integration:** When starting MCP, lock access to a single directory with `--automation-read-root` and `--automation-write-root` (or `--root`); use only on safe, backed-up folders.
 - **Batch jobs:** Run the CLI with `--script steps.json --root ./work --report` and verify each step's outcome from the JSON report.
 - **Large files:** Watch memory usage on multi-page PDFs over 100 MB; if it freezes or bloats, split into `info`/page-level CLI operations or switch to another reader.
+
+**Worked example.** Annotate a PDF copy and reopen elsewhere. Verify selection, page order and annotation coordinates independently.
+
+Related source — [ACCESSIBILITY.md](https://github.com/storytold/pdfcraft/blob/58b865115e42fe941dddc5390461ee21bd1e87f5/ACCESSIBILITY.md).
 
 ## Alternatives
 - **Okular / Evince** — mature, battle-tested tools if you only need reliable viewing and annotation

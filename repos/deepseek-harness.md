@@ -5,6 +5,8 @@
 ## Ne işe yarar?
 deepseek-harness (`dsh`), DeepSeek AI'ın 13 Ağustos 2026'da yayımladığı, Cordis eklenti çerçevesi üzerine kurulu bir ajan "iskeleti" (harness). İddiası adında gizli: "Everything is a Plugin" — model bağdaştırıcısından araç kayıt defterine, oturum kaydından kum kutusuna (sandbox), arayüzden ajan döngüsünün kendisine kadar her şey değiştirilebilir bir eklenti. Yani hazır bir kodlama ajanı değil, bir kodlama ajanının *üretileceği makine*; bugün `npx @deepseek-ai/dsh web` ile Web UI (varsayılan http://127.0.0.1:3080) açılır, ancak proje hâlâ "developer preview" aşamasında ve uyumluluk kıran değişiklikler açıkça vaat ediliyor.
 
+**Kurulum notu.** [package.json](https://github.com/deepseek-ai/deepseek-harness/blob/c66d0951286d8351e85186dc50d660ae2703ba4c/package.json) içinde tanımlanan çalışma koşullarına bakın. Bildirilen sürüm koşulu — `node ^24.22.3 || >=26.13.1`. Paketin tanımladığı betikler arasında `build`, `build:artifacts`, `build:check` ve `build:bench` var. Yerel bir değişikliği sınamak için önce bu adların hangi komutlara karşılık geldiğini okuyun.
+
 ## Kullanım alanları
 - Ajan altyapısı geliştirmek: döngüyü, araçları veya politikayı değiştirerek kendi ajanını monte etmek
 - Harness araştırması / kontrollü karşılaştırmalar: Minimal mod bir baz çizgi, PTC ("Code Mode") toplu/rutin iş için
@@ -37,6 +39,10 @@ deepseek-harness (`dsh`), DeepSeek AI'ın 13 Ağustos 2026'da yayımladığı, C
 - **Sürüm sabitleme:** Kıran değişiklikler vaat edildiği için sürümü pinle; `dsh --profile web --dump-config` ile gerçekten monte edilen eklenti ağacını incele.
 - **Eklentiye şüpheyle yaklaş:** Eklentiyi shell erişimi eşdeğeri say; bilinmeyen eklenti kurma, her paketi tek tek incele.
 - **Günlük kodlama için:** Acelecilik varsa Claude Code / Codex / Pi kullan; `dsh`'yi harness araştırması ve altyapı deneyi için ayır.
+
+**Uygulama örneği.** Tek eklenti değiştirerek aynı görevi tekrarlayın. Araç çıktısı ve oturum kaydı birlikte değişirse hangi katmanın sonucu etkilediği belirsizleşir. Önce kayıt biçimini sabitleyin.
+
+İlgili kaynak — [BENCHMARK.md](https://github.com/deepseek-ai/deepseek-harness/blob/c66d0951286d8351e85186dc50d660ae2703ba4c/BENCHMARK.md).
 
 ## Alternatifler
 - **Claude Code** — abonelikle çalışan, cilalı, anahtar teslimi günlük kodlama ajanı istiyorsan

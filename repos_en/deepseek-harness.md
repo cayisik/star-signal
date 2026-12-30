@@ -5,6 +5,8 @@
 ## What does it do?
 deepseek-harness (`dsh`) is an agent harness released by DeepSeek AI on August 13, 2026, built on the Cordis plugin framework. Its thesis is in its tagline: "Everything is a Plugin"—from model adapters and tool registries to session logging, the sandbox, UIs, and the agent loop itself, every part is a swappable plugin. In other words, it's not a ready-made coding agent, but a machine for *building* coding agents; today `npx @deepseek-ai/dsh web` launches the Web UI (default http://127.0.0.1:3080), though the project is still in "developer preview" and explicitly promises compatibility-breaking changes.
 
+**Setup.** See [package.json](https://github.com/deepseek-ai/deepseek-harness/blob/c66d0951286d8351e85186dc50d660ae2703ba4c/package.json) for the declared environment. Version constraint — `node ^24.22.3 || >=26.13.1`. Package scripts include `build`, `build:artifacts`, `build:check` and `build:bench`. Inspect what these names invoke before testing a local change.
+
 ## Use cases
 - Building agent infrastructure: assembling your own agent by swapping the loop, tools, or policies
 - Harness research / controlled comparisons: Minimal mode as a baseline, PTC ("Code Mode") for batch/routine work
@@ -37,6 +39,10 @@ deepseek-harness (`dsh`) is an agent harness released by DeepSeek AI on August 1
 - **Pin versions:** Because breaking changes are guaranteed, pin your version; inspect the actually assembled plugin tree with `dsh --profile web --dump-config`.
 - **Treat plugins with suspicion:** Assume a plugin equals shell access; don't install unknown plugins, and audit each package individually.
 - **For daily coding:** If you're on a deadline, use Claude Code / Codex / Pi; reserve `dsh` for harness research and infrastructure experiments.
+
+**Worked example.** Swap one plugin per trial. Keep the session format fixed to distinguish tool behavior from logging changes.
+
+Related source — [BENCHMARK.md](https://github.com/deepseek-ai/deepseek-harness/blob/c66d0951286d8351e85186dc50d660ae2703ba4c/BENCHMARK.md).
 
 ## Alternatives
 - **Claude Code** — if you want a polished, subscription-backed, turnkey daily coding agent

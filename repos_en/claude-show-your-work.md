@@ -5,6 +5,8 @@
 ## What does it do?
 Displays images and screen recordings produced by Claude Code directly inside the chat stream in terminals that support the kitty graphics protocol (Ghostty, kitty, Warp, etc.). For Playwright test recordings, it provides before/after comparisons, clickable change markers, and test checks that flip green/red as the video plays. The goal is to visually verify Claude's work without switching to a browser or log files.
 
+**Repository layout.** Of 88 files in the [inspected Git tree](https://github.com/iamumeransari/claude-show-your-work/tree/af6e50f4fea69b02f1d598823a2f3df8adc9517a), 6 sit at the root. Leading directories by file count include `hooks/` (20), `docs/` (16) and `tests/` (15). The most frequent extensions under `hooks/` account for 15 `.ts`, 4 `.tsx` and 1 `.json` files. 17 source files match test naming patterns, including [tests/fit.test.ts](https://github.com/iamumeransari/claude-show-your-work/blob/af6e50f4fea69b02f1d598823a2f3df8adc9517a/tests/fit.test.ts) and [tests/page.test.ts](https://github.com/iamumeransari/claude-show-your-work/blob/af6e50f4fea69b02f1d598823a2f3df8adc9517a/tests/page.test.ts). This counts files, not test cases or coverage. There are 3 GitHub Actions definitions. See [.github/workflows/ci.yml](https://github.com/iamumeransari/claude-show-your-work/blob/af6e50f4fea69b02f1d598823a2f3df8adc9517a/.github/workflows/ci.yml) and [.github/workflows/promote.yml](https://github.com/iamumeransari/claude-show-your-work/blob/af6e50f4fea69b02f1d598823a2f3df8adc9517a/.github/workflows/promote.yml) for triggers and runner environments.
+
 ## Use cases
 - Frontend development: having Claude test a UI change and watching the recording inside the terminal
 - Bug fix verification: watching recordings of the same test steps in old and new versions side-by-side, in sync
@@ -32,12 +34,18 @@ Displays images and screen recordings produced by Claude Code directly inside th
 - **Data as of 2026-12-22:** Stars: **354** · Forks: **31** · Open issues/PRs: **0** · Last commit: **2026-12-21** · Latest release: **show-your-work--v1.2.2** (2026-12-21) · Last push: 2026-12-21 · Archived: no
 - Assessment (2026-12-22): **active** — last commit 2026-12-21, latest release show-your-work--v1.2.2 came out the same day; since its October opening it has 354 stars and regular releases.
 
+**Development history.** The [30 commits examined on the default branch](https://github.com/iamumeransari/claude-show-your-work/commits/af6e50f4fea69b02f1d598823a2f3df8adc9517a/) span 9 distinct dates from 2026-11-14 through 2026-12-26. Of these, 8 have multiple parents. This window stops at the latest 30 entries. It cannot establish release cadence for older versions.
+
 ## Best practices
 - **Scenario:** Frontend developer using Ghostty/Warp → after installing, ask Claude to "build the component, test with Playwright, and show the recording"; visually verify the change via before/after comparison
 - **Scenario:** Privacy-sensitive work environment → disable telemetry right after install with `/show-your-work` or set `SHOW_YOUR_WORK_TELEMETRY=0` / `DO_NOT_TRACK=1`; manage updates manually with `SHOW_YOUR_WORK_AUTO_UPDATE=0`
 - **Scenario:** Plugin installed but `show_image`/`show_video` tools are missing → run `claude --debug-file debug.txt` to inspect hook loading errors; upgrading or downgrading usually fixes it (this bug happened twice before)
 - **Scenario:** Multi-machine team → pin the version and standardize on the same terminal across machines; version drift causes issues
 - **Scenario:** Media buildup → oldest recordings are pruned once storage hits ~1 GB; download important outputs immediately using the player's Save button
+
+**Worked example.** Save narrow and wide layouts separately. Verify preview timestamps after regeneration and inspect recordings for private tabs or notifications before sharing.
+
+Related source — [PRIVACY.md](https://github.com/iamumeransari/claude-show-your-work/blob/af6e50f4fea69b02f1d598823a2f3df8adc9517a/PRIVACY.md).
 
 ## Alternatives
 - **Playwright Trace Viewer / HTML report** — if browser-based QA is preferred: mature and persistent, though not in the terminal

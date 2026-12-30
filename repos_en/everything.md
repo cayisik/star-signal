@@ -5,6 +5,8 @@
 ## What does it do?
 A monorepo launched by the Puter team aiming to "rewrite the world's software from scratch and open-source it." It hosts dozens of web-based alternatives—including Excel, Word, PowerPoint, Photoshop, Slack, AutoCAD, CRM, accounting, and even chess—separately under `src/<app>`. Each app runs with Node.js 22.12+ via `npm install && npm run dev`, and most have live demos under `*.puter.com`. The promise is huge; for now, scope favors breadth over depth.
 
+**Repository layout.** Of 38227 files in the [inspected Git tree](https://github.com/HeyPuter/everything/tree/29453aee8ca22aa6128d7eb7a5e91353de000631), 8 sit at the root. Leading directories by file count include `src/` (38171), `assets/` (44) and `.github/` (3). The most frequent extensions under `src/` account for 16165 `.js`, 3714 `.ts` and 2870 `.json` files. 10950 source files match test naming patterns, including [src/crm/test/ai.test.js](https://github.com/HeyPuter/everything/blob/29453aee8ca22aa6128d7eb7a5e91353de000631/src/crm/test/ai.test.js) and [src/wiki/tests/setup.js](https://github.com/HeyPuter/everything/blob/29453aee8ca22aa6128d7eb7a5e91353de000631/src/wiki/tests/setup.js). This counts files, not test cases or coverage. There are 3 GitHub Actions definitions. See [.github/workflows/ci.yml](https://github.com/HeyPuter/everything/blob/29453aee8ca22aa6128d7eb7a5e91353de000631/.github/workflows/ci.yml) and [.github/workflows/e2e.yml](https://github.com/HeyPuter/everything/blob/29453aee8ca22aa6128d7eb7a5e91353de000631/.github/workflows/e2e.yml) for triggers and runner environments.
+
 ## Use cases
 - MIT-licensed, browser-based alternatives for office tasks like Excel/Sheets, Word/Docs, PowerPoint/Slides, PDF, Notes, and Whiteboard
 - Media editing with Photo Studio, Video Studio, Vector Studio, Audio/Music Studio, and 3D Studio
@@ -40,6 +42,10 @@ A monorepo launched by the Puter team aiming to "rewrite the world's software fr
 - **License and dependency check:** If building a commercial product, confirm MIT while also scanning third-party libraries for their own licenses (`LICENSE` and in-app notices).
 - **Pin versions:** Since there are no releases, pin a specific commit hash for any production use and test updates yourself.
 - **Community expectations:** Open issues and submit PRs if you hit bugs; since the project is young, contribution acceptance may be fast.
+
+**Worked example.** Check one app's offline launch, save and reopen cycle. Transfer the file to a second app and verify format and session compatibility independently.
+
+Related source — [dev/puter-localhost.mjs](https://github.com/HeyPuter/everything/blob/29453aee8ca22aa6128d7eb7a5e91353de000631/dev/puter-localhost.mjs).
 
 ## Alternatives
 - **HeyPuter/puter** — the cloud OS/platform the apps run on; if you want to self-host Everything apps on your own infrastructure

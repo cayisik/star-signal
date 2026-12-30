@@ -5,6 +5,8 @@
 ## Ne işe yarar?
 Notlarını diskte düz Markdown dosyası olarak tutan bir masaüstü uygulamasıdır (macOS, Windows, Linux). Her vault bir Git deposudur; commit, push ve geçmiş görüntüleme uygulamanın içindedir. Block editör, wikilink, whiteboard ve yerleşik MCP sunucusu sayesinde Claude Code, Codex CLI, Gemini CLI gibi AI ajanlarıyla doğrudan çalışır. Refactoring.fm yazarı Luca Rossi'nin 10.000+ notluk kendi ikinci beynini yönetmek için geliştirdiği, hesap/subscription gerektirmeyen bir araçtır.
 
+**Kurulum notu.** [package.json](https://github.com/refactoringhq/tolaria/blob/20fc80829318955900dab39c5e31248527a433a3/package.json) içinde tanımlanan çalışma koşullarına bakın. Bağımlılık bildiriminde `@anthropic-ai/sdk`, `@blocknote/code-block`, `@blocknote/core`, `@blocknote/mantine` ve `@blocknote/react` yer alıyor. Paketin tanımladığı betikler arasında `dev`, `build`, `build:web` ve `lint` var. Yerel bir değişikliği sınamak için önce bu adların hangi komutlara karşılık geldiğini okuyun.
+
 ## Kullanım alanları
 - Kişisel ikinci beyin / not sistemi (journaling, araştırma notları)
 - Şirket dokümantasyonunu AI bağlamı (context) olarak organize etme
@@ -32,12 +34,18 @@ Notlarını diskte düz Markdown dosyası olarak tutan bir masaüstü uygulamas�
 - **Veri tarihi 2026-12-22:** Yıldız: **20.730** · Fork: **1.437** · Açık issue/PR: **87** · Son commit: **2026-12-19** · Son sürüm: **v2026-12-04** (2026-12-04) · Son push: 2026-12-19 · Arşiv: hayır
 - Değerlendirme (2026-12-22): **aktif** — Son commit ve son push 2026-12-19, son sürüm v2026-12-04; 20.730 yıldıza rağmen geliştirme ve sürüm temposu canlı.
 
+**Geliştirme geçmişi.** [Ana dalda incelenen 30 kayıt](https://github.com/refactoringhq/tolaria/commits/20fc80829318955900dab39c5e31248527a433a3/) 2026-12-29 ile 2026-12-30 arasındaki 2 ayrı güne dağılıyor. Bu kayıtlarda birden çok üst commit içeren bir birleştirme bulunmuyor. Bu pencere en yeni 30 kayıtla sınırlı. Daha eski sürümlerin yayın aralığını bu örneklemden çıkarmak doğru olmaz.
+
 ## Best practices
 - **Senaryo:** Geliştirici ikinci beyni + AI ajan entegrasyonu → **Nasıl kullanılır:** Vault'u kendi Git remote'una bağla (GitHub/GitLab private repo); yerleşik MCP sunucusunu Claude Code/Codex CLI'ya tanıt ve ajanların notları doğrudan okuyup yazmasını sağla.
 - **Senaryo:** Obsidian'dan geçiş → **Nasıl kullanılır:** Obsidian vault'unu taşımadan doğrudan Tolaria ile aç (yapı uyumlu: Markdown + YAML frontmatter + wikilink); iki uygulamayı dönüşümlü kullan.
 - **Senaryo:** Çok sayıda notla performans → **Nasıl kullanılır:** Vault'u 10k notta bölmek için alt vault'lar kullan; sorunlarda GitHub issue açmadan önce güncel sürüme geçtiğinden emin ol (haftalık sürüm notlarında performans düzeltmeleri var).
 - **Senaryo:** AI ajan hafızası → **Nasıl kullanılır:** Vault'un köküne AGENTS.md ekle; "procedures/" ve "memory/" klasör yapısıyla ajanların yazacağı alanları ayır, git commit'leri ekip arkadaşlarınla native Git iş akışıyla paylaş.
 - **Senaryo:** Ekip dokümantasyonu → **Nasıl kullanılır:** Her doküman değişikliği bir Git PR'ı gibi review edilir; "all-or-nothing commit" kısıtı nedeniyle tek seferde ilişkili değişiklikler yapmaya özen göster (granular staging henüz yok).
+
+**Uygulama örneği.** Bağlantı verilen bir notu dosya yöneticisinden yeniden adlandırın. Uygulamaya döndüğünüzde eski bağlantının davranışını ve Git farkını inceleyin. İçerik aynı kaldığı hâlde çok sayıda dosya değişmişse otomatik biçimlendirmeyi taşıma işleminden ayırın.
+
+İlgili kaynak — [REVIEW.md](https://github.com/refactoringhq/tolaria/blob/20fc80829318955900dab39c5e31248527a433a3/REVIEW.md).
 
 ## Alternatifler
 - **Obsidian** — Plugin ekosistemi, mobil uygulama ve olgunluk istiyorsan; Git için eklenti kurmaya razıysan.

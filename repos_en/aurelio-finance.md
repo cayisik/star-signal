@@ -5,6 +5,8 @@
 ## What does it do?
 Aurelio is a wealth management and financial planning app that keeps your records on your own machine (in a single SQLite file). It brings together bank/brokerage assets, your portfolio (cost basis, gains, dividends), true ETF holdings (look-through), liabilities/real estate, and cash flow in one place. An optional AI advisor ("Ask Aurelio") runs using your own OpenRouter key and presents every proposed change as an approval card.
 
+**Repository layout.** Of 451 files in the [inspected Git tree](https://github.com/LosaLosSantos/aurelio-finance/tree/5c4d41bc6106746c5e9075d3c7895abb54391eec), 6 sit at the root. Leading directories by file count include `backend/` (246), `frontend/` (174) and `wiki/` (18). The most frequent extensions under `backend/` account for 239 `.py`, 1 `.example` and 1 `.ini` files. 194 source files match test naming patterns, including [backend/tests/test_fx.py](https://github.com/LosaLosSantos/aurelio-finance/blob/5c4d41bc6106746c5e9075d3c7895abb54391eec/backend/tests/test_fx.py) and [backend/tests/conftest.py](https://github.com/LosaLosSantos/aurelio-finance/blob/5c4d41bc6106746c5e9075d3c7895abb54391eec/backend/tests/conftest.py). This counts files, not test cases or coverage. There are 3 GitHub Actions definitions. See [.github/workflows/ci.yml](https://github.com/LosaLosSantos/aurelio-finance/blob/5c4d41bc6106746c5e9075d3c7895abb54391eec/.github/workflows/ci.yml) and [.github/workflows/publish-wiki.yml](https://github.com/LosaLosSantos/aurelio-finance/blob/5c4d41bc6106746c5e9075d3c7895abb54391eec/.github/workflows/publish-wiki.yml) for triggers and runner environments.
+
 ## Use cases
 - Net worth tracking: consolidating banks, brokerages, cash, and liabilities on a single screen
 - Portfolio tracking: position cost basis, profit/loss, dividends
@@ -42,6 +44,10 @@ Aurelio is a wealth management and financial planning app that keeps your record
 - **Using with your own real data:** Back up `backend/data.db` regularly (do not commit it to git); keep your own backups even though an automatic copy is taken before updates.
 - **ETF investor:** Use the look-through view to check fund overlap; evaluate it as a local alternative to paid tools like Finary.
 - **Early adopter:** Do not make it your sole primary finance tool; run it in parallel first and migrate as releases stabilize.
+
+**Worked example.** Transfer synthetic funds between test accounts. Check opposite balance changes, unchanged total and duplicate handling on reimport.
+
+Related source — [backend/pyproject.toml](https://github.com/LosaLosSantos/aurelio-finance/blob/5c4d41bc6106746c5e9075d3c7895abb54391eec/backend/pyproject.toml).
 
 ## Alternatives
 - **Ghostfolio** — mature, self-hosted portfolio tracking; if you do not want AI chat or expense tracking

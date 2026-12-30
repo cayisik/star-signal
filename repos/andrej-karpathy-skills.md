@@ -5,6 +5,8 @@
 ## Ne işe yarar?
 Tek bir `CLAUDE.md` dosyası. Andrej Karpathy'nin LLM'lerin kod yazarken yaptığı hatalara dair gözlemlerinden türetilmiş kuralları içeriyor: modellerin kullanıcı adına yanlış varsayımlar yapıp kontrol etmeden ilerlemesi, aşırı karmaşık kod/API üretmesi, anlamadığı kodu yan etki olarak değiştirmesi, ölü kodu temizlememesi. Dosyayı projenin köküne koyup ajanın davranışını hizalamak için kullanıyorsun. Bir kod tabanı, araç veya servis yok — sadece metin.
 
+**Depo yapısı.** [İncelenen sürümde](https://github.com/multica-ai/andrej-karpathy-skills/tree/2c606141936f1eeef17fa3043a72095b4765b9c2) GitHub tarafından listelenen 9 dosyanın 5 tanesi doğrudan kökte. Dosya sayısına göre öne çıkan dizinler `.claude-plugin/` (2), `.cursor/` (1) ve `skills/` (1). `.claude-plugin/` altında en sık görülen uzantıların dağılımı 2 `.json`.
+
 ## Kullanım alanları
 - Yeni bir projede ajan davranışını baştan disipline etmek.
 - Ajanın "varsayım yapıp devam etme" eğilimini azaltmak.
@@ -33,11 +35,23 @@ Tek bir `CLAUDE.md` dosyası. Andrej Karpathy'nin LLM'lerin kod yazarken yaptı�
 - **Veri tarihi 2026-12-22:** Yıldız: **242.511** · Fork: **24.146** · Açık issue/PR: **142** · Son commit: **2026-04-20** · Son sürüm: **yok** · Son push: 2026-04-20 · Arşiv: hayır
 - Değerlendirme (2026-12-22): **durgun** — son commit ve son push 20 Nisan 2026'dan (2026-04-20) beri hiç güncelleme yok ve hiç sürüm yayınlanmamış; 242.511 yıldıza karşın bakım sinyali bulunmuyor.
 
+**Geliştirme geçmişi.** [Ana dalda incelenen 28 kayıt](https://github.com/multica-ai/andrej-karpathy-skills/commits/2c606141936f1eeef17fa3043a72095b4765b9c2/) 2026-01-27 ile 2026-04-20 arasındaki 10 ayrı güne dağılıyor. Bunların 8 tanesi birden fazla üst commit içeren birleştirme kaydı. Bu tarihler kodun ana dala girdiği zamanı gösteriyor. Dağıtım paketine hangi değişikliklerin alındığını öğrenmek için kullandığınız sürümün etiketine bakın.
+
+- [2026-04-20 · 2c60614](https://github.com/multica-ai/andrej-karpathy-skills/commit/2c606141936f1eeef17fa3043a72095b4765b9c2) — 1 dosyada 4 satır eklenmiş, 0 satır silinmiş. Değişen dosyalar — `README.zh.md`.
+
+- [2026-04-18 · fb7a22c](https://github.com/multica-ai/andrej-karpathy-skills/commit/fb7a22c8fda2c445197fe300bbc979045e1bca1c) — 3 dosyada 102 satır eklenmiş, 0 satır silinmiş. Satır farkının en yüksek olduğu iki dosya `.cursor/rules/karpathy-guidelines.mdc` ve `CURSOR.md`.
+
+- [2026-04-18 · fcd5d36](https://github.com/multica-ai/andrej-karpathy-skills/commit/fcd5d36cd2d2e31ef3342d95d7ac073525e460e2) — 2 dosyada 169 satır eklenmiş, 0 satır silinmiş. Değişen dosyalar — `README.zh.md` ve `README.md`.
+
 ## Best practices
 - **Senaryo:** Kullanmak → **Nasıl kullanılır:** Dosyayı olduğu gibi kopyalama; ilkeleri al, projenin diline/mimarisine ve ekibin gerçek acı noktalarına göre yeniden yaz. Kaynağı ve tarihi not düş.
 - **Senaryo:** Lisans → **Nasıl kullanılır:** Ticari ürüne gömmeyi düşünüyorsan yazarından açık izin al veya yalnızca ilham alıp kendi metnini yaz.
 - **Senaryo:** Doğrulama → **Nasıl kullanılır:** Kural setini 2 hafta A/B test et: aynı görevlerde "dosya ekleme sayısı", "gereksiz soyutlama", "istenmeyen değişiklik" metriklerine bak.
 - **Senaryo:** Güncelleme → **Nasıl kullanılır:** Yeni modellerle (özellikle reasoning modelleri) eski maddelerin hâlâ gerekli olup olmadığını gözden geçir; bazı kısıtlar artık gereksiz olabilir.
+
+**Uygulama örneği.** Ajandan tek bir boş değer hatasını düzeltmesini isteyin. Önce ve sonra değişen dosyaları, eklenen bağımlılıkları ve hatayı gösteren testi karşılaştırın. Daha küçük fark ancak aynı kabul koşulunu karşılıyorsa anlamlıdır. Eksik gereksinim karşısında hangi varsayımın açıkça yazıldığına da bakın.
+
+İlgili kaynak — [EXAMPLES.md](https://github.com/multica-ai/andrej-karpathy-skills/blob/2c606141936f1eeef17fa3043a72095b4765b9c2/EXAMPLES.md).
 
 ## Alternatifler
 - **Kendi `CLAUDE.md` / `AGENTS.md` dosyan** — projeye özgü, tam kontrol; en yüksek getiri.

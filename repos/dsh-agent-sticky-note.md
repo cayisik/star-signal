@@ -5,6 +5,8 @@
 ## Ne işe yarar?
 Sunucudaki bir Markdown dosyasını (`~/Desktop/DSH-便條紙.md`) DeepSeek Harness Web GUI'nin Ayarlar bölümünde sekme olarak gösteriyor. Notu eklenti yazmıyor: içeriği ajan, arka plan watcher'ları veya headless worker'lar yazıyor, eklenti 30 saniyede bir okuyup çiziyor. Amaç, Tailscale ile uzaktan bağlandığında ajanın onay bekleyen işlerini sunucunun masaüstüne erişmeden görebilmek.
 
+**Kurulum notu.** [package.json](https://github.com/alanpaul1969/dsh-agent-sticky-note/blob/a14269b50751a58c7089ef2438b0d8432950122a/package.json) içinde tanımlanan çalışma koşullarına bakın. Paketin tanımladığı betikler arasında `check` var. Yerel bir değişikliği sınamak için önce bu adların hangi komutlara karşılık geldiğini okuyun.
+
 ## Kullanım alanları
 - Uzaktan (Tailscale) bağlanırken ajanın onay/karar bekleyen maddelerini tek sekmede görmek
 - Arka plan watcher'larının bildirimlerini (ör. yeni npm sürümü çıktı) tek yerde toplamak
@@ -34,6 +36,8 @@ Sunucudaki bir Markdown dosyasını (`~/Desktop/DSH-便條紙.md`) DeepSeek Harn
 - **Veri tarihi 2026-12-22:** Yıldız: **0** · Fork: **0** · Açık issue/PR: **0** · Son commit: **2026-08-23** · Son sürüm: **yok** · Son push: 2026-08-23 · Arşiv: hayır
 - Değerlendirme (2026-12-22): **durgun** — Son commit ve son push 23 Ağustos 2026'da kalmış (2026-08-23), o günden beri yeni commit yok; GitHub release hiç yayınlanmamış ve yıldız 0.
 
+**Geliştirme geçmişi.** [Ana dalda incelenen 8 kayıt](https://github.com/alanpaul1969/dsh-agent-sticky-note/commits/a14269b50751a58c7089ef2438b0d8432950122a/) aynı güne (2026-08-23) ait. Bu kayıtlarda birden çok üst commit içeren bir birleştirme bulunmuyor. İlk yükleme sırasında yapılan düzeltmeler, kullanıcıların daha sonra bildireceği hatalara ne kadar hızlı yanıt verileceğini göstermiyor.
+
 ## Best practices
 - **İlk kurulum:** `STICKY_NOTE_FILE` değişkenini hem servis ortamında hem ajanın yazıcısında aynı yola ayarla; başsız sunucuda Desktop yerine `~/.dsh/sticky.md` gibi ASCII ve UTF-8 güvenli bir yol seç.
 - **Uyum kontrolü:** Her DSH yükseltmesinden sonra Ayarlar → 📌 便條紙 sekmesinin çizildiğini ve `/api/sticky-note`'un `{ok:true,...}` döndürdüğünü doğrula; sekme yoksa `settings.section` sözleşmesi değişmiş demektir.
@@ -41,6 +45,10 @@ Sunucudaki bir Markdown dosyasını (`~/Desktop/DSH-便條紙.md`) DeepSeek Harn
 - **Notu sınırlı tut:** Her 30 sn'de tüm metin çekilip ham olarak çizildiği için çözülen maddeleri `🗄️ 已解決` bölümüne taşı veya sil; notu haftalık temizle.
 - **Gizlilik:** Panoyu yarı-açık bir yüzey say; token, API anahtarı, müşteri verisi yazma.
 - **Tutarlılık:** Aynı bekleyen işleri ajanın `todo_write` panelinde de tutarsan iki yüzey çelişmez (protokolün kendi kuralı).
+
+**Uygulama örneği.** İki oturum aynı anda karar beklerken yalnız birine yanıt verin. Diğer not görünür kalmalı. Eski bir bildirime tıklayınca doğru oturumun ve güncel sorunun açıldığını doğrulayın.
+
+İlgili kaynak — [AGENT-PROTOCOL.md](https://github.com/alanpaul1969/dsh-agent-sticky-note/blob/a14269b50751a58c7089ef2438b0d8432950122a/AGENT-PROTOCOL.md).
 
 ## Alternatifler
 - **Ajanın kendi Todo paneli (`todo_write`)** — sadece bekleyen kararları görmek yeterliyse ve uzaktan erişim zaten DSH GUI'sinden yapılıyorsa, ayrı eklenti ve dosya taşımadan iş görür (ama oturum bazlıdır, global pano değildir).

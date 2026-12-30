@@ -5,6 +5,10 @@
 ## Ne işe yarar?
 Bir videoyu HTML dosyası olarak yazarsın; elementlere `data-start`, `data-duration`, `data-track-index` gibi öznitelikler ekleyip animasyonları (GSAP, Lottie, CSS, Three.js, WAAPI…) bağlarsın. HyperFrames bunu headless Chrome'da kare kare render edip FFmpeg ile MP4'e çevirir — aynı girdi her seferinde aynı videoyu üretir. HeyGen tarafından geliştiriliyor ve özellikle AI kodlama ajanlarının video üretmesi için tasarlanmış (21 hazır ajan skill'i ile).
 
+**Kurulum notu.** [package.json](https://github.com/heygen-com/hyperframes/blob/5f22c7d692a1ab2b87de4f9c2e947c8c8fa002ec/package.json) içinde tanımlanan çalışma koşullarına bakın. Bildirilen sürüm koşulu — `bun 1.4.4`. Bağımlılık bildiriminde `yaml` yer alıyor. Paketin tanımladığı betikler arasında `dev`, `build`, `build:core` ve `build:lambda-handler` var. Yerel bir değişikliği sınamak için önce bu adların hangi komutlara karşılık geldiğini okuyun.
+
+**Depo yapısı.** [İncelenen sürümde](https://github.com/heygen-com/hyperframes/tree/5f22c7d692a1ab2b87de4f9c2e947c8c8fa002ec) GitHub tarafından listelenen 12337 dosyanın 32 tanesi doğrudan kökte. Dosya sayısına göre öne çıkan dizinler `packages/` (7734), `registry/` (1695) ve `docs/` (1443). `packages/` altında en sık görülen uzantıların dağılımı 5864 `.ts`, 637 `.tsx` ve 342 `.html`. Test adlandırmasına uyan 3849 kaynak dosyası arasında [scripts/tsc-build.test.mjs](https://github.com/heygen-com/hyperframes/blob/5f22c7d692a1ab2b87de4f9c2e947c8c8fa002ec/scripts/tsc-build.test.mjs) ve [scripts/cli-options.test.ts](https://github.com/heygen-com/hyperframes/blob/5f22c7d692a1ab2b87de4f9c2e947c8c8fa002ec/scripts/cli-options.test.ts) bulunuyor. Bu sayı test senaryosu adedini veya kapsama oranını vermiyor. GitHub Actions için 33 iş akışı tanımı var. [.github/workflows/ci.yml](https://github.com/heygen-com/hyperframes/blob/5f22c7d692a1ab2b87de4f9c2e947c8c8fa002ec/.github/workflows/ci.yml) ve [.github/workflows/docs.yml](https://github.com/heygen-com/hyperframes/blob/5f22c7d692a1ab2b87de4f9c2e947c8c8fa002ec/.github/workflows/docs.yml) üzerinden hangi olayın otomasyonu başlattığına ve çalıştığı ortama bakabilirsiniz.
+
 ## Kullanım alanları
 - AI ajanlarıyla (Claude Code, Codex, Cursor, Gemini CLI, OpenCode) prompt'tan video üretimi
 - Ürün lansman/tanıtım videoları ve web sitesi turları (sitenin kendi görsellerinden)
@@ -40,6 +44,10 @@ Bir videoyu HTML dosyası olarak yazarsın; elementlere `data-start`, `data-dura
 - **Hazır blok önceliği:** efekt/geçiş için elle kod yazmadan önce `hyperframes add <blok>` / catalog'a bak; ajanın gereksiz Three.js/Lottie over-engineering'ini böyle engellersin
 - **Medya kurallarına uy:** video/audio kontrollerini (play/pause/currentTime) script'ten elle yönetme — framework sahiplenir; videoyu animasyon için wrapper div içine al
 - **Ölçekli üretim:** hacim için AWS Lambda render (`lambda deploy/render`) veya HeyGen cloud render kullan; CI'da deterministik render ile video regression testi kur
+
+**Uygulama örneği.** İlk karede gereken yazı tipini ve görselleri önceden hazır edin. Aynı sahnenin orta karesini doğrudan o zamana atlayarak ve baştan oynatarak karşılaştırın. İki sonuç farklıysa önce zamanı dışarıdan alan animasyonlarla kendi saatini kullanan işlemleri ayırın.
+
+İlgili kaynak — [DESIGN.md](https://github.com/heygen-com/hyperframes/blob/5f22c7d692a1ab2b87de4f9c2e947c8c8fa002ec/DESIGN.md).
 
 ## Alternatifler
 - **Remotion** — React ekibiysen, olgun ekosistem (Remotion Lambda, şablonlar, tutorial'lar) ve JSX tabanlı geliştirme istiyorsan HyperFrames yerine onu seç (not: kaynak-erişimli ticari lisans)

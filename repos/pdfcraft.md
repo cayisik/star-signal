@@ -5,6 +5,8 @@
 ## Ne işe yarar?
 PdfCraft, Adobe Acrobat'ın ücretsiz ve açık kaynak alternatifi olarak konumlanan, saf Rust ile yazılmış bir masaüstü PDF okuyucu/düzenleyicidir. PDF görüntüleme, metin arama, sayfa düzenleme (birleştirme, bölme, döndürme), yorum ekleme, form doldurma, imzalama, şifreleme, redaksiyon (gizleme) ve hafif metin düzenlemeyi tek uygulamada yapar; macOS, Windows, Linux, FreeBSD ve web'de çalışır. Aynı yetenekler `pdfcraft-cli` ve opt-in MCP sunucusu üzerinden AI ajanlarına da açılır; hesap, telemetri veya bulut gerektirmez.
 
+**Kurulum notu.** [Cargo.toml](https://github.com/storytold/pdfcraft/blob/58b865115e42fe941dddc5390461ee21bd1e87f5/Cargo.toml) içinde tanımlanan çalışma koşullarına bakın. Bildirilen sürüm koşulu — `Rust 1.95`. Bağımlılık bildiriminde `craft`, `craft-markdown`, `edit-session`, `craft-ui` ve `craft-quit` yer alıyor.
+
 ## Kullanım alanları
 - Linux/FreeBSD gibi Acrobat'ın olmadığı ortamlarda günlük PDF okuma, not alma, form doldurma ve imzalama
 - Sözleşme, fatura, rapor gibi belgelerde sayfa birleştirme/bölme, yeniden sıralama ve döndürme
@@ -33,12 +35,18 @@ PdfCraft, Adobe Acrobat'ın ücretsiz ve açık kaynak alternatifi olarak konuml
 - **Veri tarihi 2026-12-22:** Yıldız: **24.187** · Fork: **8.162** · Açık issue/PR: **4.582** · Son commit: **2026-12-22** · Son sürüm: **v0.23.2** (2026-12-02) · Son push: 2026-12-22 · Arşiv: hayır
 - Değerlendirme (2026-12-22): **aktif** — Son commit ve son push 2026-12-22'de (2026-12-22), son sürüm v0.23.2 2026-12-02'de çıktı; 30 Eylül 2026'da açılan repo 24.187 yıldıza ulaştı ve günlük commit temposu sürüyor.
 
+**Geliştirme geçmişi.** [Ana dalda incelenen 30 kayıt](https://github.com/storytold/pdfcraft/commits/58b865115e42fe941dddc5390461ee21bd1e87f5/) 2026-12-28 ile 2026-12-29 arasındaki 2 ayrı güne dağılıyor. Bunların 10 tanesi birden fazla üst commit içeren birleştirme kaydı. Bu pencere en yeni 30 kayıtla sınırlı. Daha eski sürümlerin yayın aralığını bu örneklemden çıkarmak doğru olmaz.
+
 ## Best practices
 - **Riskli belge düzenleme:** Redaksiyon veya kapsamlı metin düzenlemeden önce mutlaka dosyanın bir kopyasında çalış; tarayıcı (görüntü tabanlı) PDF'lerde redaksiyonu ayrı bir araçla doğrula.
 - **Kritik çıktı doğrulama:** Şifreli veya dönüştürülmüş çıktıyı (Word/HTML) teslim etmeden önce Acrobat/başka bir okuyucuda açıp düzen bozulmasını kontrol et.
 - **Ajan entegrasyonu:** MCP'yi başlatırken `--automation-read-root` ve `--automation-write-root` (veya `--root`) ile erişimi tek klasöre kilitle; yalnızca güvenli, yedekli klasörlerde kullan.
 - **Toplu işler:** CLI'yi `--script steps.json --root ./work --report` ile çalıştır; her adımın sonucunu JSON raporundan doğrula.
 - **Büyük dosyalar:** 100 MB üstü çok sayfalı PDF'lerde belleği izle; donma/şişme görürsen CLI'de `info`/sayfa bazlı işlemlere böl veya başka bir okuyucuya geç.
+
+**Uygulama örneği.** Bir PDF kopyasına açıklama ekleyip başka okuyucuda açın. Metin seçimi, sayfa sırası ve açıklamanın konumunu doğrulayın. Görsel benzerlik tek başına metin katmanını sınamaz.
+
+İlgili kaynak — [ACCESSIBILITY.md](https://github.com/storytold/pdfcraft/blob/58b865115e42fe941dddc5390461ee21bd1e87f5/ACCESSIBILITY.md).
 
 ## Alternatifler
 - **Okular / Evince** — sadece güvenilir görüntüleme ve not alma yeterliyse, olgun ve oturmuş araçlar

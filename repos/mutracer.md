@@ -5,6 +5,10 @@
 ## Ne işe yarar?
 MuTracer, Three.js sahnesini alıp tarayıcıda WebGPU (yoksa WebGL 2 yedeğiyle) path tracing ile render eden açık kaynaklı bir motordur. Işığı tek yönlü izler, sonraki olay tahmini (next-event estimation) ve MIS ile ışık örnekleri alır; OpenPBR 1.1 malzemeleri, MaterialX düğüm grafları ve Intel OIDN gürültü giderme destekler. `npm install @meimu/mutracer three` ile kurulur; `THREESync` sahneyi bir kez çevirir ve her karede dönüşüm/malzeme/ışık değişikliklerini artırımlı takip eder.
 
+**Kurulum notu.** [package.json](https://github.com/pissang/mutracer/blob/5c8b44ca349bd5b2978eef6d99696a3056f935b3/package.json) içinde tanımlanan çalışma koşullarına bakın. Bağımlılık bildiriminde `@webgpu/types` ve `oidn-webgpu` yer alıyor. Paketin tanımladığı betikler arasında `dev`, `build`, `typecheck` ve `test` var. Yerel bir değişikliği sınamak için önce bu adların hangi komutlara karşılık geldiğini okuyun.
+
+**Depo yapısı.** [İncelenen sürümde](https://github.com/pissang/mutracer/tree/5c8b44ca349bd5b2978eef6d99696a3056f935b3) GitHub tarafından listelenen 1750 dosyanın 18 tanesi doğrudan kökte. Dosya sayısına göre öne çıkan dizinler `native/` (487), `tests/` (375) ve `src/` (362). `native/` altında en sık görülen uzantıların dağılımı 160 `.rs`, 71 `.mjs` ve 56 `.ts`. Test adlandırmasına uyan 441 kaynak dosyası arasında [tests/denoiserTypes.ts](https://github.com/pissang/mutracer/blob/5c8b44ca349bd5b2978eef6d99696a3056f935b3/tests/denoiserTypes.ts) ve [scripts/test-parity.mjs](https://github.com/pissang/mutracer/blob/5c8b44ca349bd5b2978eef6d99696a3056f935b3/scripts/test-parity.mjs) bulunuyor. Bu sayı test senaryosu adedini veya kapsama oranını vermiyor. GitHub Actions için 2 iş akışı tanımı var. [.github/workflows/ci.yml](https://github.com/pissang/mutracer/blob/5c8b44ca349bd5b2978eef6d99696a3056f935b3/.github/workflows/ci.yml) ve [.github/workflows/cli-image.yml](https://github.com/pissang/mutracer/blob/5c8b44ca349bd5b2978eef6d99696a3056f935b3/.github/workflows/cli-image.yml) üzerinden hangi olayın otomasyonu başlattığına ve çalıştığı ortama bakabilirsiniz.
+
 ## Kullanım alanları
 - Three.js/glTF sahnesini tarayıcıda foto-gerçekçi önizleme ve ürün görüntüleyici olarak render etmek
 - Etkileşimli editörlerde progresif (kademeli iyileşen) path tracing önizlemesi
@@ -39,6 +43,10 @@ MuTracer, Three.js sahnesini alıp tarayıcıda WebGPU (yoksa WebGL 2 yedeğiyle
 - **Senaryo:** Çevrimdışı kalitede tek kare → **Nasıl kullanılır:** `converge()` ile sabit örnek bütçesi kullan, uyarlanır örnekleme ve OIDN'i yalnızca WebGPU'da aç; HDR/AOV çıktısını `readPixels` üzerinden al.
 - **Senaryo:** MaterialX hattı → **Nasıl kullanılır:** `@meimu/mutracer/materialx` içinden `parseMaterialX` kullan; prosedürel grafların yalnız WebGPU'da derlendiğini, görüntü graflarının iki backend'de de çalıştığını hesaba kat.
 - **Senaryo:** Büyük sahne → **Nasıl kullanılır:** BVH kurulumunu Worker'lara bırak (varsayılan 4 işçi), TinyBVH WASM seçeneğini ölç; hareketli instance'larda yalnız TLAS refit'i bekle.
+
+**Uygulama örneği.** Sabit kamerada yüzey pürüzlülüğünü değiştirip biriken örneklerin sıfırlandığını kontrol edin. Eski yansımanın hayaleti kalıyorsa önce birikim durumunu inceleyin. İlk görüntünün gelme süresiyle gürültünün kabul edilebilir seviyeye inme süresini ayrı ölçün.
+
+İlgili kaynak — [docs/bvh.md](https://github.com/pissang/mutracer/blob/5c8b44ca349bd5b2978eef6d99696a3056f935b3/docs/bvh.md).
 
 ## Alternatifler
 - three-gpu-pathtracer — three.js/TSL ekosisteminde wavefront (varsayılan) veya megakernel WebGPU tracer istersen; API'si de kararsız ve three-mesh-bvh kilitlemek öneriliyor.

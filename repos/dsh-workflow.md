@@ -5,6 +5,10 @@
 ## Ne işe yarar?
 DSH'nin yerleşik `workflow` aracı "bu seferlik birkaç işi paralel koştur" der; dsh_workflow bunun üstüne isimlendirme, saklama, yeniden çalıştırma, duraklatma, maliyet kaydı ve denetim ekliyor. Ayrı bir ajan motoru değil: DSH'nin `ctx.subagents`, Session, jobs ve onay mekanizmalarını kullanan bir orkestrasyon katmanı. İş akışları manifest + kaynak + girdi + gereksinimlerden oluşan "capsule" olarak tanımlanıyor; üretilen script QuickJS/WASM kum havuzunda, yalnızca JSON yetenekleriyle çalışıyor.
 
+**Kurulum notu.** [package.json](https://github.com/omdsh-dev/dsh_workflow/blob/2c4d263ead8f3931721f46b7f4349cdc06764949/package.json) içinde tanımlanan çalışma koşullarına bakın. Bildirilen sürüm koşulu — `node >=24.9.0`. Bağımlılık bildiriminde `quickjs-emscripten` yer alıyor. Paketin tanımladığı betikler arasında `build`, `check:compatibility`, `check:dsh-load` ve `test` var. Yerel bir değişikliği sınamak için önce bu adların hangi komutlara karşılık geldiğini okuyun.
+
+**Depo yapısı.** [İncelenen sürümde](https://github.com/omdsh-dev/dsh_workflow/tree/2c4d263ead8f3931721f46b7f4349cdc06764949) GitHub tarafından listelenen 83 dosyanın 17 tanesi doğrudan kökte. Dosya sayısına göre öne çıkan dizinler `lib/` (26), `src/` (13) ve `tests/` (13). `lib/` altında en sık görülen uzantıların dağılımı 13 `.ts` ve 13 `.js`. Test adlandırmasına uyan 13 kaynak dosyası arasında [tests/dsh.spec.ts](https://github.com/omdsh-dev/dsh_workflow/blob/2c4d263ead8f3931721f46b7f4349cdc06764949/tests/dsh.spec.ts) ve [tests/store.spec.ts](https://github.com/omdsh-dev/dsh_workflow/blob/2c4d263ead8f3931721f46b7f4349cdc06764949/tests/store.spec.ts) bulunuyor. Bu sayı test senaryosu adedini veya kapsama oranını vermiyor.
+
 ## Kullanım alanları
 - Tekrarlayan paralel araştırma/sentez desenlerini `parallel-investigation` gibi isimli workflow olarak kaydetmek.
 - Kod incelemesini `/workflow review --risk high --test-evidence "pnpm test"` ile packet'li bir akışa bağlamak.
@@ -39,6 +43,10 @@ DSH'nin yerleşik `workflow` aracı "bu seferlik birkaç işi paralel koştur" d
 - **Senaryo:** İlk workflow → **Nasıl kullanılır:** `/workflow list` ve built-in `parallel-investigation` ile başla; kendi capsule'ını `.dsh/workflows/<ad>.workflow.json` olarak git'e ekle.
 - **Senaryo:** Güvenlik → **Nasıl kullanılır:** `approvalMode: always`, düşük `maxAgents`/`maxConcurrency`; trusted-local `.ts` kullanma, yalnızca generated capsule çalıştır.
 - **Senaryo:** Hata ve disk → **Nasıl kullanılır:** `/workflow show --full` ve `events.jsonl` ile run'ı incele; `resume-run` dene; temizlik için önce `prune --dry-run`, sonra `prune --keep 50`.
+
+**Uygulama örneği.** Üç aşamalı bir akışta ikinci adımı kontrollü biçimde durdurun. Yeniden başlattığınızda ilk adımın ürettiği dosyanın korunup korunmadığını ve üçüncü adımın hangi sürümü aldığını kontrol edin. Yeniden deneme sınırını dışarıya etkisi olan işlerden önce belirleyin.
+
+İlgili kaynak — [compatibility.json](https://github.com/omdsh-dev/dsh_workflow/blob/2c4d263ead8f3931721f46b7f4349cdc06764949/compatibility.json).
 
 ## Alternatifler
 - **DSH yerleşik `workflow` aracı** — tek seferlik paralel iş için yeterli; kurulum ve uyum riski yok.

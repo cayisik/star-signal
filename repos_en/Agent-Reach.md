@@ -5,6 +5,10 @@
 ## What does it do?
 Agent Reach brings together web search/reading and search/reading workflows across YouTube, Bilibili, GitHub, V2EX, Reddit, X, Xiaohongshu, and other platforms via a single CLI and agent skill. It installs and configures the tools for each channel and falls back to a backup tool on failure for some channels. It is not a general search engine or an API that guarantees equal, uninterrupted operation across all platforms: capabilities vary by platform, login state, and the underlying tool used.
 
+**Setup.** See [pyproject.toml](https://github.com/Panniantong/Agent-Reach/blob/6b0b283ef90c6078ba1e49d84bfd8b1b24b05722/pyproject.toml) for the declared environment. Version constraint — `Python >=3.10`. The dependency list includes `requests`, `loguru`, `pyyaml` and `yt-dlp[default]`.
+
+**Repository layout.** Of 136 files in the [inspected Git tree](https://github.com/Panniantong/Agent-Reach/tree/6b0b283ef90c6078ba1e49d84bfd8b1b24b05722), 10 sit at the root. Leading directories by file count include `agent_reach/` (57), `tests/` (38) and `docs/` (23). The most frequent extensions under `agent_reach/` account for 51 `.py`, 5 `.md` and 1 `.sh` files. 39 source files match test naming patterns, including [test.sh](https://github.com/Panniantong/Agent-Reach/blob/6b0b283ef90c6078ba1e49d84bfd8b1b24b05722/test.sh) and [tests/conftest.py](https://github.com/Panniantong/Agent-Reach/blob/6b0b283ef90c6078ba1e49d84bfd8b1b24b05722/tests/conftest.py). This counts files, not test cases or coverage. There are 2 GitHub Actions definitions. See [.github/workflows/pytest.yml](https://github.com/Panniantong/Agent-Reach/blob/6b0b283ef90c6078ba1e49d84bfd8b1b24b05722/.github/workflows/pytest.yml) and [.github/workflows/release.yml](https://github.com/Panniantong/Agent-Reach/blob/6b0b283ef90c6078ba1e49d84bfd8b1b24b05722/.github/workflows/release.yml) for triggers and runner environments.
+
 ## Use cases
 - Collecting Bilibili and YouTube video information and available subtitles
 - Reading GitHub repo, README, issue, and PR details
@@ -33,12 +37,18 @@ Agent Reach brings together web search/reading and search/reading workflows acro
 - **Data as of 2026-12-22:** Stars: **122,792** · Forks: **11,157** · Open issues/PRs: **269** · Last commit: **2026-12-22** · Latest release: **v1.6.2** (2026-12-12) · Last push: 2026-12-22 · Archived: no
 - Assessment (2026-12-22): **active** — last commit and push 2026-12-22; the repo reached 122,792 stars and published release v1.6.2 on 2026-12-12.
 
+**Development history.** The [30 commits examined on the default branch](https://github.com/Panniantong/Agent-Reach/commits/6b0b283ef90c6078ba1e49d84bfd8b1b24b05722/) span 3 distinct dates from 2026-12-22 through 2026-12-28. Of these, 22 have multiple parents. This window stops at the latest 30 entries. It cannot establish release cadence for older versions.
+
 ## Best practices
 - **Initial setup:** Use only the official GitHub release/install instructions; do not install the `agent-reach` package on PyPI. After `agent-reach setup`, inspect status with `agent-reach channels` and `agent-reach doctor --text`.
 - **Specific channel:** Actually test the action you will use with `agent-reach check <channel> --text`; seeing a channel listed or setup succeed does not prove data can be fetched.
 - **Sites requiring login:** Use a separate/secondary account if possible; keep session cookies confidential and ask for user login only when `NEED_LOGIN` actually occurs.
 - **Transcription:** If YouTube or Xiaoyuzhou transcription is needed, try the keyless path first; verify pricing and storage location before adding an API key.
 - **Research data:** Do not assume results are complete; verify manually on sample URLs, clearly state missing comments/subtitles, and do not retry repeatedly on rate limits.
+
+**Worked example.** Compare a known public page with its search snippet. Distinguish full retrieval from paraphrasing a snippet. Preserve date and URL.
+
+Related source — [agent_reach/cli.py](https://github.com/Panniantong/Agent-Reach/blob/6b0b283ef90c6078ba1e49d84bfd8b1b24b05722/agent_reach/cli.py).
 
 ## Alternatives
 - **Official platform APIs** — when authorized, stable, high-volume data access is required; some may be paid or access-restricted.

@@ -5,6 +5,8 @@
 ## What does it do?
 This repo doesn't author new content; it compiles and publishes the `eternity4719/HowToLiveBetter` book (in archive: `repos/HowToLiveBetter.md`) into a single `index.html` file. The page opens with zero external dependencies (no CDN, no fonts, no fetch); it renders each item as a card with a title, evidence grade (A/B/C), cost-effectiveness tag, and "plain-language" summary, supporting full-text search, "A-only" and "plain-language only" filters, dark/light themes, mobile layout, and printing. GitHub Actions pulls upstream daily (06:00 TRT), rebuilds via `build.py`, and auto-commits if content changed. Live preview: https://cdyforever.github.io/how-to-live-better/
 
+**Repository layout.** Of 5 files in the [inspected Git tree](https://github.com/cdyforever/how-to-live-better/tree/f847171b100376e7157adcf940df9208353a86e9), 4 sit at the root. Leading directories by file count include `.github/` (1). The most frequent extensions under `.github/` account for 1 `.yml` files. There is one GitHub Actions definition. See [.github/workflows/rebuild.yml](https://github.com/cdyforever/how-to-live-better/blob/f847171b100376e7157adcf940df9208353a86e9/.github/workflows/rebuild.yml) for triggers and runner environments.
+
 ## Use cases
 - Reading the Chinese life/prevention guide in a phone browser without internet (flights, subways)
 - Scanning the book in a single searchable/filterable dashboard instead of a fatiguing long document
@@ -39,6 +41,10 @@ This repo doesn't author new content; it compiles and publishes the `eternity471
 - **Scenario:** You want to build your own up-to-date copy → **How to use:** `git clone --depth 1 eternity4719/HowToLiveBetter` (or use `build.py` in this repo), then run `python build.py all -o index.html --repo <upstream-dizini>`; the `HLTB_REPO` environment variable also works.
 - **Scenario:** You want to adapt it to your own language or format → **How to use:** The repo is only 3 files (+ Actions); copy `build.py`, translate the labels in the `index.html` template, and preserve the single-file HTML rule (zero external requests).
 - **Scenario:** Deciding whether to file a bug here or upstream → **How to use:** Open issues about UI/search bugs in this repo; content or source errors must be reported upstream to `eternity4719/HowToLiveBetter` (this repo does not edit content).
+
+**Worked example.** Match an offline chapter with its source and note local currency, date and city assumptions before interpreting price examples.
+
+Related source — [build.py](https://github.com/cdyforever/how-to-live-better/blob/f847171b100376e7157adcf940df9208353a86e9/build.py).
 
 ## Alternatives
 - **eternity4719/HowToLiveBetter (upstream)** — if you care about source files, up-to-date counts, and full editing; this repo is only a single-file reading frontend

@@ -6,6 +6,8 @@
 
 `/awwwards` adında bir "agent skill" — yani Claude Code, Codex, Cursor, OpenCode gibi ajanlara yüklenen bir talimat paketi. Ajana "portfolyo sitesi yap, adım Julio" gibi tek satırlık bir brief veriyorsunuz; ajan kreatif direktör + tasarımcı + frontend geliştirici rolünü üstlenip konsept belirliyor, tasarım sistemi kuruyor, Next.js/Astro ile siteyi inşa ediyor ve gerçek tarayıcıda test edip 8/10 puan alana kadar düzeltiyor. Repo adı "skills" olsa da içinde tek bir skill var: `awwwards/`.
 
+**Depo yapısı.** [İncelenen sürümde](https://github.com/juliobsz/skills/tree/f8ffba28b94a5ca20c5c75821af1c5fce5557a27) GitHub tarafından listelenen 119 dosyanın 4 tanesi doğrudan kökte. Dosya sayısına göre öne çıkan dizinler `tests/` (79), `awwwards/` (23) ve `jury/` (7). `tests/` altında en sık görülen uzantıların dağılımı 27 `.ts`, 8 `.md` ve 8 `.tsx`. Test adlandırmasına uyan 40 kaynak dosyası arasında [tests/smoke.mjs](https://github.com/juliobsz/skills/blob/f8ffba28b94a5ca20c5c75821af1c5fce5557a27/tests/smoke.mjs) ve [tests/_gen/build.py](https://github.com/juliobsz/skills/blob/f8ffba28b94a5ca20c5c75821af1c5fce5557a27/tests/_gen/build.py) bulunuyor. Bu sayı test senaryosu adedini veya kapsama oranını vermiyor. GitHub Actions için 1 iş akışı tanımı var. [.github/workflows/ci.yml](https://github.com/juliobsz/skills/blob/f8ffba28b94a5ca20c5c75821af1c5fce5557a27/.github/workflows/ci.yml) üzerinden hangi olayın otomasyonu başlattığına ve çalıştığı ortama bakabilirsiniz.
+
 ## Kullanım alanları
 
 - Kişisel portfolyo siteleri (kendi adınız, işiniz ve gerçek projelerinizden konsept üretir)
@@ -44,6 +46,10 @@
 - **Mevcut projede redesign:** Skill'i mevcut proje kökünde çalıştırın — ajan sizin yığınınızı kullanır, yeni framework dayatmaz
 - **Skill'siz QA:** İstediğiniz siteye `node ~/.claude/skills/awwwards/scripts/audit.mjs https://siteniz.com/` çalıştırıp SEO/a11y/ağırlık raporu alın; `/anatomy` skill'iyle birlikte kurunca "nasıl çalışır" bölümü izometrik figürle gelir
 - **Deploy kontrolü:** Skill hiçbir şeyi onayınız olmadan deploy etmez; Vercel/Netlify/Cloudflare hesabı sadece isterseniz gerekir
+
+**Uygulama örneği.** Aynı kısa tanımdan çıkan iki tasarımda gerçek ürün adını ve uzun bir fiyat açıklamasını deneyin. Jüri yorumlarının hangilerini klavye kullanımı, okunabilirlik veya görev tamamlama süresi üzerinden doğrulayabildiğinizi yazın. Öznel beğeniyi ayrı değerlendirin.
+
+İlgili kaynak — [jury/SKILL.md](https://github.com/juliobsz/skills/blob/f8ffba28b94a5ca20c5c75821af1c5fce5557a27/jury/SKILL.md).
 
 ## Alternatifler
 

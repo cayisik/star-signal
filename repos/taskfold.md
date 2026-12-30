@@ -5,6 +5,10 @@
 ## Ne işe yarar?
 Uzun DSH oturumlarında tamamlanan işleri adlandırılmış görevlere bölüp ham konuşmayı kısa bir özete indiriyor. Ajan `task_begin("...")` ile aralığı açar, `task_end("...")` ile kapatır; kapanışta o aralık tek başlıklı bir özete katlanır. Orijinal mesajlar dosyaya yazılır ve `fold_recall({fold: N})` ile aynen geri getirilir. DSH'nin yerleşik todo listesi bir planlama kontrol listesidir; taskfold ise konuşma geçmişini küçültür — bu yüzden ikisi rakip değil.
 
+**Kurulum notu.** [package.json](https://github.com/yindf/taskfold/blob/25288a518194596e7bb3c46f54dd5462f99fd032/package.json) içinde tanımlanan çalışma koşullarına bakın. Bağımlılık bildiriminde `dsh-taskfold-client` yer alıyor. Paketin tanımladığı betikler arasında `test` var. Yerel bir değişikliği sınamak için önce bu adların hangi komutlara karşılık geldiğini okuyun.
+
+**Depo yapısı.** [İncelenen sürümde](https://github.com/yindf/taskfold/tree/25288a518194596e7bb3c46f54dd5462f99fd032) GitHub tarafından listelenen 77 dosyanın 9 tanesi doğrudan kökte. Dosya sayısına göre öne çıkan dizinler `docs/` (19), `test/` (16) ve `plugins/` (15). `docs/` altında en sık görülen uzantıların dağılımı 19 `.md`. Test adlandırmasına uyan 16 kaynak dosyası arasında [test/release.test.mjs](https://github.com/yindf/taskfold/blob/25288a518194596e7bb3c46f54dd5462f99fd032/test/release.test.mjs) ve [test/fold-drain.test.mjs](https://github.com/yindf/taskfold/blob/25288a518194596e7bb3c46f54dd5462f99fd032/test/fold-drain.test.mjs) bulunuyor. Bu sayı test senaryosu adedini veya kapsama oranını vermiyor.
+
 ## Kullanım alanları
 - Saatler süren hata ayıklama oturumunda biten denemeleri ve tool çıktılarını katlamak.
 - Test, refactor ve doküman gibi alt görevleri ayrı adlarla açıp kapatmak.
@@ -33,12 +37,18 @@ Uzun DSH oturumlarında tamamlanan işleri adlandırılmış görevlere bölüp 
 - **Veri tarihi 2026-12-22:** Yıldız: **12** · Fork: **0** · Açık issue/PR: **0** · Son commit: **2026-12-03** · Son sürüm: **v0.40.1** (2026-11-03) · Son push: 2026-12-03 · Arşiv: hayır
 - Değerlendirme (2026-12-22): **aktif** — Son commit 2026-12-03 olduğu için eşiğin içinde; ancak son sürüm v0.40.1 2026-11-03 çıkmış ve 12 yıldız / 0 fork / 0 issue ile görünürlük düşük.
 
+**Geliştirme geçmişi.** [Ana dalda incelenen 30 kayıt](https://github.com/yindf/taskfold/commits/25288a518194596e7bb3c46f54dd5462f99fd032/) 2026-09-30 ile 2026-12-24 arasındaki 12 ayrı güne dağılıyor. Bu kayıtlarda birden çok üst commit içeren bir birleştirme bulunmuyor. Bu pencere en yeni 30 kayıtla sınırlı. Daha eski sürümlerin yayın aralığını bu örneklemden çıkarmak doğru olmaz.
+
 ## Best practices
 - **Senaryo:** Kurulum → **Nasıl kullanılır:** `dsh plugin --profile desktop add dsh-taskfold@0.40.1` (Web için `--profile web`); sürümü pinle, 24 saat kuralını ve bozuk 0.37.7/0.38.0'ı atla; sonra host'u yeniden başlat.
 - **Senaryo:** Ajan disiplini → **Nasıl kullanılır:** her iş bloğunda `task_begin("<kısa ad>")`, bitince `task_end`; iç içe görevleri içten dışa kapat.
 - **Senaryo:** Eşik ayarı → **Nasıl kullanılır:** `minSpanTokens` varsayılan 2000'de kalsın; çok küçük görevleri katlamaya çalışma, sabit özet maliyeti kazancı yiyor.
 - **Senaryo:** Görünürlük → **Nasıl kullanılır:** Plugins sayfasındaki Taskfold kartında `showTaskBar` anahtarını aç; iş bitince kapat, gereksiz dock bırakma.
 - **Senaryo:** DSH yükseltmesi sonrası → **Nasıl kullanılır:** `node scripts/verify-cache.mjs --since-restart` çalıştır; `list_folds` ile özetleri denetle, gerekirse `fold_recall`.
+
+**Uygulama örneği.** Tamamlanan görevdeki tek açık soruyu ve bir dosya yolunu özet öncesinde işaretleyin. Katlama sonrasında ajandan yalnız kalan işi ve ilgili dosyayı söylemesini isteyin. Kısa bir özet açık soruyu çözülmüş gibi sunuyorsa sonraki görev yanlış varsayımla başlar.
+
+İlgili kaynak — [client/taskfold-client.mjs](https://github.com/yindf/taskfold/blob/25288a518194596e7bb3c46f54dd5462f99fd032/client/taskfold-client.mjs).
 
 ## Alternatifler
 - **DSH yerleşik otomatik compaction** — kullanıcı müdahalesi istemiyorsan; baskı odaklı ve otomatik.

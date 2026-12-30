@@ -5,6 +5,8 @@
 ## Ne işe yarar?
 yt-dlp'nin komut satırı gücünü, komut satırına dokunmadan kullanmanı sağlayan bir masaüstü uygulaması. Windows, macOS (Intel ve Apple Silicon) ve Linux için hazır kurulum dosyaları var. Video veya yalnızca ses indirme, altyazı ve metadata kaydetme, çözünürlük/kare hızı/format seçimi, oynatma listesi indirme, dosya adı şablonları, akıllı kuyruk yönetimi ve çerezle kimlik doğrulama sunuyor. Uygulama ve yt-dlp otomatik güncelleniyor. v3'te Electron'dan Rust + Tauri + Vue 3 mimarisine geçilmiş.
 
+**Kurulum notu.** [package.json](https://github.com/jely2002/youtube-dl-gui/blob/c402ee39c0eabab68934c48f8b787ff37a1577b0/package.json) içinde tanımlanan çalışma koşullarına bakın. Bağımlılık bildiriminde `@heroicons/vue`, `@sentry/vue`, `@tauri-apps/api`, `@tauri-apps/plugin-autostart` ve `@tauri-apps/plugin-clipboard-manager` yer alıyor. Paketin tanımladığı betikler arasında `dev`, `build`, `build:app` ve `build:isolation` var. Yerel bir değişikliği sınamak için önce bu adların hangi komutlara karşılık geldiğini okuyun.
+
 ## Kullanım alanları
 - Kendi arşivin için video/ses indirmek (eğitim, konferans kaydı, izinli içerik).
 - Oynatma listesi veya kanal arşivleme.
@@ -41,6 +43,10 @@ yt-dlp'nin komut satırı gücünü, komut satırına dokunmadan kullanmanı sa�
 - **Senaryo:** HTTP 403 → **Nasıl kullanılır:** Tarayıcı çerezini ekle, VPN/proxy durumunu kontrol et; aşırı istek atan kuyruk ayarını düşür.
 - **Senaryo:** Yavaş birleştirme → **Nasıl kullanılır:** Sistemdeki ffmpeg'i güncelle, gerekiyorsa donanım hızlandırmalı kodlayıcı kullan; aynı anda çalışan indirme sayısını sınırla.
 - **Senaryo:** Hukuki güvenlik → **Nasıl kullanılır:** Yalnızca kendi içeriğini, kamuya açık/izinli materyali veya kurumsal olarak lisansı alınmış içeriği indir; arşiv politikasını yazılı hale getir.
+
+**Uygulama örneği.** Kendi videonuzda iki altyazı dili deneyin. İndirme sonrasında oynatıcıda dil seçimini ve zamanlamayı sınayın. Arayüz sürümüyle arka plandaki indirici sürümünü ayrı kaydedin.
+
+İlgili kaynak — [SECURITY.md](https://github.com/jely2002/youtube-dl-gui/blob/c402ee39c0eabab68934c48f8b787ff37a1577b0/SECURITY.md).
 
 ## Alternatifler
 - **yt-dlp (CLI)** — resmî ve en güncel araç; bakım hızı GUI'lerden yüksek. GUI'nin arkasındaki motor zaten bu.

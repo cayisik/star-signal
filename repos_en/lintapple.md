@@ -5,6 +5,8 @@
 ## What does it do?
 A linter that opens your running web app in a headless browser (Playwright), measures every element, and lists violations against the design rules in `ui-policy.json`. Findings include the rule, element, measured value, and suggested fix, and wire into CI via exit codes. The idea is that even when AI-generated features work functionally, they ship with visual bugs like wrong font sizes, tiny touch targets, or overflowing buttons—and lintapple catches these mechanically.
 
+**Setup.** See [package.json](https://github.com/gholtzap/lintapple/blob/51a45863b960376aa54323d021bde0a206566e0d/package.json) for the declared environment. Version constraint — `node >=22`. The dependency list includes `axe-core` and `playwright`. Package scripts include `test`, `check`, `test:playwright` and `build`. Inspect what these names invoke before testing a local change.
+
 ## Use cases
 - UI quality gate in AI/agent-assisted development (`lint:ui` step in CI)
 - Design system compliance: allowed fonts/sizes, minimum control size (15px), minimum spacing (8px), button padding
@@ -33,12 +35,18 @@ A linter that opens your running web app in a headless browser (Playwright), mea
 - **Data as of 2026-12-22:** Stars: **612** · Forks: **12** · Open issues/PRs: **19** · Last commit: **2026-12-22** · Latest release: **v0.1.23** (2026-10-16) · Last push: 2026-12-22 · Archived: no
 - Assessment (2026-12-22): **active** — Last commit and last push 2026-12-22 show active development, but the latest release is still v0.1.23 (2026-10-16).
 
+**Development history.** The [30 commits examined on the default branch](https://github.com/gholtzap/lintapple/commits/51a45863b960376aa54323d021bde0a206566e0d/) span 3 distinct dates from 2026-12-22 through 2026-12-24. Of these, 16 have multiple parents. This window stops at the latest 30 entries. It cannot establish release cadence for older versions.
+
 ## Best practices
 - **Scenario:** Quality gate in agent-assisted frontend development → **How to use:** `npm install -D lintapple && npx lintapple init`; populate the policy for your own design system (fonts, sizes, viewports); add `npm run lint:ui` to CI; instruct the agent to "resolve findings by fixing the UI, never modify the policy"
 - **Scenario:** UI auditing in an existing Playwright test suite → **How to use:** Add `await expectUI(page, testInfo)` once the page is ready; findings fail the test and attach the JSON report; keep both viewports in the policy
 - **Scenario:** Gradual adoption → **How to use:** Start with checks that require no markup (font, contrast, control size, viewport bounds); as you mature, add `data-ui-*` markers to components and enable layout rules (stack, actions, radius, align)
 - **Scenario:** Async/SPA pages → **How to use:** Pass a selector such as `--ready '[data-app-ready]'` to prevent measurement before the page is truly ready; save the JSON report as a CI artifact
 - **Scenario:** Team workflow → **How to use:** Let the designer/design system owner control the policy while agents and developers conform to it; make rule-relaxation PRs visible (policy change = deliberate decision)
+
+**Worked example.** Audit normal, disabled and focused states separately. Confirm keyboard behavior manually before generalizing from screenshots.
+
+Related source — [bin/lintapple.ts](https://github.com/gholtzap/lintapple/blob/51a45863b960376aa54323d021bde0a206566e0d/bin/lintapple.ts).
 
 ## Alternatives
 - **axe-core / Lighthouse CI** — focused on accessibility and performance; start here first if you don't have design system rules

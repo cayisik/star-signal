@@ -5,6 +5,8 @@
 ## What does it do?
 Collects small memory/scheduling patches and run recipes for stable-diffusion.cpp so the MiniMax H3 video model (HyperFlow Flash 13.7B Q4_K_M GGUF; text encoder is a separate 32B Qwen3-VL) can run on a 4 GB GTX 1050 Ti. Up to 209 frames (8.7 s, 640x384, 24 fps) of text-to-video in a single pass, and 192 frames for image-to-video. Model weights are not in the repo; the setup script downloads them from the official source with sha256 verification.
 
+**Repository layout.** Of 221 files in the [inspected Git tree](https://github.com/alexturkey/VideoTurko/tree/4b7bbe4872db8d16bae31d144bf2e3fbac653c5d), 53 sit at the root. Leading directories by file count include `patches/` (60), `scripts/` (40) and `docs/` (28). The most frequent extensions under `patches/` account for 29 `.md`, 29 `.patch` and 1 `.txt` files. 27 source files match test naming patterns, including [tests/test_tani.py](https://github.com/alexturkey/VideoTurko/blob/4b7bbe4872db8d16bae31d144bf2e3fbac653c5d/tests/test_tani.py) and [tests/test_kuyruk.py](https://github.com/alexturkey/VideoTurko/blob/4b7bbe4872db8d16bae31d144bf2e3fbac653c5d/tests/test_kuyruk.py). This counts files, not test cases or coverage. There are 2 GitHub Actions definitions. See [.github/workflows/denetim.yml](https://github.com/alexturkey/VideoTurko/blob/4b7bbe4872db8d16bae31d144bf2e3fbac653c5d/.github/workflows/denetim.yml) and [.github/workflows/karsilama.yml](https://github.com/alexturkey/VideoTurko/blob/4b7bbe4872db8d16bae31d144bf2e3fbac653c5d/.github/workflows/karsilama.yml) for triggers and runner environments.
+
 ## Use cases
 - Local video generation on low-VRAM NVIDIA cards
 - Text-to-video, image-to-video (`-InitImg`), and first-last-frame (FLF) clips
@@ -33,6 +35,8 @@ Collects small memory/scheduling patches and run recipes for stable-diffusion.cp
 - **Data as of 2026-12-22:** Stars: **363** · Forks: **67** · Open issues/PRs: **0** · Last commit: **2026-12-21** · Latest release: **v0.1.4** (2026-11-27) · Last push: 2026-12-21 · Archived: no
 - Assessment (2026-12-22): **active** — Last commit and last push 2026-12-21, latest release v0.1.4 (2026-11-27); stars 345 → 363, no open issues/PRs.
 
+**Development history.** The [30 commits examined on the default branch](https://github.com/alexturkey/VideoTurko/commits/4b7bbe4872db8d16bae31d144bf2e3fbac653c5d/) span 3 distinct dates from 2026-12-02 through 2026-12-21. Of these, 4 have multiple parents. This window stops at the latest 30 entries. It cannot establish release cadence for older versions.
+
 ## Best practices
 - **Scenario:** First trial on 4 GB NVIDIA + Windows → download into a short path (e.g., `C:\vt`), run `kur.cmd`, verify first with the 56-frame sample prompt (`uret.cmd docs\ornek_istem_R0.txt`), then move up to 209 frames.
 - **Scenario:** Card larger than 4 GB → run `scripts\kur.ps1 -Kuru` to see engine selection; on RTX 30/40 series the stock CUDA engine kicks in automatically and is noticeably faster.
@@ -40,6 +44,10 @@ Collects small memory/scheduling patches and run recipes for stable-diffusion.cp
 - **Scenario:** Video longer than 8.7 s → stay in a single pass; if chaining is needed, plan with `zincir.py`, inspect every seam visually, and check with `dikis_denetim.py`.
 - **Scenario:** Speed → speed pack (`-HizPaketi`, `-Profil yuksek832`, etc.), but VRAM headroom is razor-thin; stick to defaults if you want stability.
 - **Scenario:** Publishing → label the video as AI-generated; do not publish in the EU, UK, South Korea, and US.
+
+**Worked example.** Increase only frame count in an original trial. Track graphics memory, system memory and elapsed time together. Note when swapping begins before extrapolating to longer clips.
+
+Related source — [ETHICS.md](https://github.com/alexturkey/VideoTurko/blob/4b7bbe4872db8d16bae31d144bf2e3fbac653c5d/ETHICS.md).
 
 ## Alternatives
 - **stable-diffusion.cpp (upstream, leejet)** — has H3 support and a "running on 4 GB VRAM" wiki; more general with a wider community, but lacks this repo's patches/measurements/recipes.

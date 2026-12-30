@@ -5,6 +5,8 @@
 ## Ne işe yarar?
 Claude Code'un ürettiği görselleri ve ekran kayıtlarını, kitty grafik protokolünü destekleyen terminallerde (Ghostty, kitty, Warp vs.) doğrudan sohbet akışının içinde gösterir. Playwright test kayıtları için "önce/sonra" karşılaştırması, tıklanabilir değişiklik işaretleri ve video ilerledikçe yeşil/kırmızıya dönen test kontrolleri sunar. Amaç: tarayıcıya veya log dosyalarına geçmeden Claude'un yaptığı işi gözle doğrulamak.
 
+**Depo yapısı.** [İncelenen sürümde](https://github.com/iamumeransari/claude-show-your-work/tree/af6e50f4fea69b02f1d598823a2f3df8adc9517a) GitHub tarafından listelenen 88 dosyanın 6 tanesi doğrudan kökte. Dosya sayısına göre öne çıkan dizinler `hooks/` (20), `docs/` (16) ve `tests/` (15). `hooks/` altında en sık görülen uzantıların dağılımı 15 `.ts`, 4 `.tsx` ve 1 `.json`. Test adlandırmasına uyan 17 kaynak dosyası arasında [tests/fit.test.ts](https://github.com/iamumeransari/claude-show-your-work/blob/af6e50f4fea69b02f1d598823a2f3df8adc9517a/tests/fit.test.ts) ve [tests/page.test.ts](https://github.com/iamumeransari/claude-show-your-work/blob/af6e50f4fea69b02f1d598823a2f3df8adc9517a/tests/page.test.ts) bulunuyor. Bu sayı test senaryosu adedini veya kapsama oranını vermiyor. GitHub Actions için 3 iş akışı tanımı var. [.github/workflows/ci.yml](https://github.com/iamumeransari/claude-show-your-work/blob/af6e50f4fea69b02f1d598823a2f3df8adc9517a/.github/workflows/ci.yml) ve [.github/workflows/promote.yml](https://github.com/iamumeransari/claude-show-your-work/blob/af6e50f4fea69b02f1d598823a2f3df8adc9517a/.github/workflows/promote.yml) üzerinden hangi olayın otomasyonu başlattığına ve çalıştığı ortama bakabilirsiniz.
+
 ## Kullanım alanları
 - Frontend geliştirme: Claude'un yaptığı UI değişikliğini test ettirip kaydını terminalde izleme
 - Bug fix doğrulama: aynı test adımlarının eski ve yeni sürümdeki kaydını yan yana, senkron izleme
@@ -32,12 +34,18 @@ Claude Code'un ürettiği görselleri ve ekran kayıtlarını, kitty grafik prot
 - **Veri tarihi 2026-12-22:** Yıldız: **354** · Fork: **31** · Açık issue/PR: **0** · Son commit: **2026-12-21** · Son sürüm: **show-your-work--v1.2.2** (2026-12-21) · Son push: 2026-12-21 · Arşiv: hayır
 - Değerlendirme (2026-12-22): **aktif** — son commit 2026-12-21, son sürüm show-your-work--v1.2.2 aynı gün çıktı; Ekim'deki açılıştan bu yana 354 yıldız ve düzenli sürüm var.
 
+**Geliştirme geçmişi.** [Ana dalda incelenen 30 kayıt](https://github.com/iamumeransari/claude-show-your-work/commits/af6e50f4fea69b02f1d598823a2f3df8adc9517a/) 2026-11-14 ile 2026-12-26 arasındaki 9 ayrı güne dağılıyor. Bunların 8 tanesi birden fazla üst commit içeren birleştirme kaydı. Bu pencere en yeni 30 kayıtla sınırlı. Daha eski sürümlerin yayın aralığını bu örneklemden çıkarmak doğru olmaz.
+
 ## Best practices
 - **Senaryo:** Ghostty/Warp kullanan frontend geliştiricisi → kurduktan sonra Claude'a "bileşeni yap, Playwright ile test et, kaydı göster" diye iste; önce/sonra karşılaştırmasıyla değişikliği gözle doğrula
 - **Senaryo:** Gizlilik gerektiren iş ortamı → kurulumdan hemen sonra `/show-your-work` ile telemetriyi kapat veya `SHOW_YOUR_WORK_TELEMETRY=0` / `DO_NOT_TRACK=1` tanımla; güncellemeyi elle yönetmek için `SHOW_YOUR_WORK_AUTO_UPDATE=0`
 - **Senaryo:** Eklenti kurulu ama `show_image`/`show_video` araçları görünmüyor → `claude --debug-file debug.txt` ile hook yükleme hatasını bul; sürüm yükseltme/düşürme genelde çözer (bu hata daha önce iki kez yaşandı)
 - **Senaryo:** Çok makineli ekip → sürümü sabitle ve her makinede aynı terminali kullan; sürüm farkları sorun çıkarabiliyor
 - **Senaryo:** Medya birikimi → depo ~1 GB'a ulaşınca en eski kayıtlar silinir; önemli çıktıları oynatıcıdaki Save butonuyla hemen indir
+
+**Uygulama örneği.** Bir ekranın dar ve geniş sürümünü ayrı dosya adlarıyla üretin. İkinci üretimden sonra önizlemedeki görselin gerçekten son dosyaya ait olduğunu zaman damgasıyla kontrol edin. Ekip arkadaşına göndermeden önce kayıtta bildirim veya özel sekme görünmediğinden emin olun.
+
+İlgili kaynak — [PRIVACY.md](https://github.com/iamumeransari/claude-show-your-work/blob/af6e50f4fea69b02f1d598823a2f3df8adc9517a/PRIVACY.md).
 
 ## Alternatifler
 - **Playwright Trace Viewer / HTML raporu** — tarayıcı tabanlı QA tercih ediliyorsa: olgun ve kalıcı, ama terminalde değil

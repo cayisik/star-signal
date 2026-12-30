@@ -5,6 +5,8 @@
 ## Ne işe yarar?
 TypeScript 7'nin (Go ile yazılmış `tsgo`) **fonksiyon fonksiyon Rust portu**; `tsc` ve dil sunucusu için bırakıp-çalıştır (drop-in) bir yedek olmayı hedefliyor. Varsayılan modda sabitlenmiş TypeScript derleyicisinin checker davranışını koruyor; `--fast` ile checker sayısını makineye göre uyarlıyor, işleri grupluyor, ek önbellek ve bellek optimizasyonları açıyor. Hedef, TypeScript 7.1'e karşı **%100 uyum**; şu an 0.22.0 ile beta seviyesinde ve npm'de platforma özel ikili paketler + `@tsrs/wasm` (WASI) olarak yayınlanıyor. Cloudflare'in TypeScript Rust portu duyurusunun parçası.
 
+**Kurulum notu.** [Cargo.toml](https://github.com/oxc-project/tsrs/blob/4e307f246f634e98c889986465310f01d170c760/Cargo.toml) içinde tanımlanan çalışma koşullarına bakın. Bildirilen sürüm koşulu — `Rust 1.100`. Bağımlılık bildiriminde `criterion2`, `base64`, `rustc-hash`, `indexmap` ve `hashbrown` yer alıyor. Paketin tanımladığı betikler arasında `build:dev`, `lint`, `lint:source` ve `lint:rust` var. Yerel bir değişikliği sınamak için önce bu adların hangi komutlara karşılık geldiğini okuyun.
+
 ## Kullanım alanları
 - CI'da `tsc --noEmit` yerine daha hızlı/az bellekli tip denetimi.
 - Büyük monorepo'larda tip denetim süresini ve RAM tepe noktasını düşürmek.
@@ -40,6 +42,10 @@ TypeScript 7'nin (Go ile yazılmış `tsgo`) **fonksiyon fonksiyon Rust portu**;
 - **Senaryo:** Monorepo → **Nasıl kullanılır:** `--fast` ve `TSRS_FAST=1`i sabitleyin; incremental cache'i CI'da ayrı tutun (mod değişince geçersiz); bellek limitini gözlemleyin.
 - **Senaryo:** Tarayıcı/WASM → **Nasıl kullanılır:** `@tsrs/wasm` ile `tsc()` API'sini kullanın; tek iş parçacıklı olduğunu ve WASI Preview 1 hedefini hesaba katın.
 - **Senaryo:** Sürüm yönetimi → **Nasıl kullanılır:** `tsrs`yi tam sürüme pinleyin; `COMPATIBILITY.md` ve sürüm notlarını okuyun; TypeScript hedef sürümü değiştiğinde uyum testlerini yeniden çalıştırın.
+
+**Uygulama örneği.** Aynı TypeScript projesinde bilinen bir tür hatasını koruyarak iki derleyiciyi karşılaştırın. Hata kodu, dosya konumu ve çıkış durumunu eşleştirdikten sonra süreyi ölçün. Eksik dosya tarayan bir çalıştırma hızlı görünebilir.
+
+İlgili kaynak — [Cargo.toml](https://github.com/oxc-project/tsrs/blob/4e307f246f634e98c889986465310f01d170c760/Cargo.toml).
 
 ## Alternatifler
 - **TypeScript 7 / tsgo (Go)** — resmî hızlı derleyici; tsrs'in referansı, bugün daha olgun.

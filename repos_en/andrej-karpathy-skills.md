@@ -5,6 +5,8 @@
 ## What does it do?
 A single `CLAUDE.md` file. It contains rules derived from Andrej Karpathy's observations on mistakes LLMs make while coding: models making wrong assumptions on the user's behalf and proceeding without checking, generating overly complex code/APIs, modifying code they don't understand as a side effect, and failing to clean up dead code. You place the file at the root of your project to align the agent's behavior. There is no codebase, tool, or service — just text.
 
+**Repository layout.** Of 9 files in the [inspected Git tree](https://github.com/multica-ai/andrej-karpathy-skills/tree/2c606141936f1eeef17fa3043a72095b4765b9c2), 5 sit at the root. Leading directories by file count include `.claude-plugin/` (2), `.cursor/` (1) and `skills/` (1). The most frequent extensions under `.claude-plugin/` account for 2 `.json` files.
+
 ## Use cases
 - Disciplining agent behavior from the start in a new project.
 - Reducing the agent's tendency to "assume and keep going."
@@ -33,11 +35,23 @@ A single `CLAUDE.md` file. It contains rules derived from Andrej Karpathy's obse
 - **Data as of 2026-12-22:** Stars: **242,511** · Forks: **24,146** · Open issues/PRs: **142** · Last commit: **2026-04-20** · Latest release: **none** · Last push: 2026-04-20 · Archived: no
 - Assessment (2026-12-22): **stagnant** — no updates at all since the last commit and push on 20 April 2026 (2026-04-20) and no release has ever been published; despite 242,511 stars there is no maintenance signal.
 
+**Development history.** The [28 commits examined on the default branch](https://github.com/multica-ai/andrej-karpathy-skills/commits/2c606141936f1eeef17fa3043a72095b4765b9c2/) span 10 distinct dates from 2026-01-27 through 2026-04-20. Of these, 8 have multiple parents. These dates describe Git history. Check your release tag to determine which changes made it into a distributed build.
+
+- [2026-04-20 · 2c60614](https://github.com/multica-ai/andrej-karpathy-skills/commit/2c606141936f1eeef17fa3043a72095b4765b9c2) — 4 additions and 0 deletions across 1 file. Files touched — `README.zh.md`.
+
+- [2026-04-18 · fb7a22c](https://github.com/multica-ai/andrej-karpathy-skills/commit/fb7a22c8fda2c445197fe300bbc979045e1bca1c) — 102 additions and 0 deletions across 3 files. The largest line changes were in `.cursor/rules/karpathy-guidelines.mdc` and `CURSOR.md`.
+
+- [2026-04-18 · fcd5d36](https://github.com/multica-ai/andrej-karpathy-skills/commit/fcd5d36cd2d2e31ef3342d95d7ac073525e460e2) — 169 additions and 0 deletions across 2 files. Files touched — `README.zh.md` and `README.md`.
+
 ## Best practices
 - **Scenario:** Using it → **How to use:** Don't copy the file verbatim; take the principles and rewrite them around your project's language/architecture and your team's real pain points. Note the source and date.
 - **Scenario:** Licensing → **How to use:** If you plan to embed it in a commercial product, get explicit permission from the author, or simply take inspiration and write your own text.
 - **Scenario:** Verification → **How to use:** A/B test the rule set for 2 weeks: track metrics like "number of files added," "unnecessary abstraction," and "unwanted changes" on comparable tasks.
 - **Scenario:** Updating → **How to use:** Review with newer models (especially reasoning models) whether older items are still necessary; some constraints may now be redundant.
+
+**Worked example.** Ask for one null-value fix. Compare touched files, dependencies and the failing test. A smaller diff matters only with equal acceptance coverage. Check which assumptions were documented.
+
+Related source — [EXAMPLES.md](https://github.com/multica-ai/andrej-karpathy-skills/blob/2c606141936f1eeef17fa3043a72095b4765b9c2/EXAMPLES.md).
 
 ## Alternatives
 - **Your own `CLAUDE.md` / `AGENTS.md` file** — project-specific, full control; highest return.

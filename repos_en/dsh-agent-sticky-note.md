@@ -5,6 +5,8 @@
 ## What does it do?
 Displays a Markdown file on the server (`~/Desktop/DSH-便條紙.md`) as a tab in the Settings section of the DeepSeek Harness Web GUI. The plugin does not write the note itself: the agent, background watchers, or headless workers write the content, and the plugin reads and renders it every 30 seconds. The goal is to let you see items awaiting agent approval when connecting remotely via Tailscale without accessing the server's desktop.
 
+**Setup.** See [package.json](https://github.com/alanpaul1969/dsh-agent-sticky-note/blob/a14269b50751a58c7089ef2438b0d8432950122a/package.json) for the declared environment. Package scripts include `check`. Inspect what these names invoke before testing a local change.
+
 ## Use cases
 - Viewing items awaiting agent approval/decision in a single tab when connecting remotely (Tailscale)
 - Collecting notifications from background watchers (e.g., new npm version released) in one place
@@ -34,6 +36,8 @@ Displays a Markdown file on the server (`~/Desktop/DSH-便條紙.md`) as a tab i
 - **Data as of 2026-12-22:** Stars: **0** · Forks: **0** · Open issues/PRs: **0** · Last commit: **2026-08-23** · Latest release: **none** · Last push: 2026-08-23 · Archived: no
 - Assessment (2026-12-22): **stagnant** — Last commit and last push stuck on 23 August 2026 (2026-08-23), no new commits since; no GitHub release ever published and 0 stars.
 
+**Development history.** The [8 commits examined on the default branch](https://github.com/alanpaul1969/dsh-agent-sticky-note/commits/a14269b50751a58c7089ef2438b0d8432950122a/) fall on a single date, 2026-08-23. Of these, 0 have multiple parents. Initial upload fixes are a weak predictor of future response times.
+
 ## Best practices
 - **Initial setup:** Set the `STICKY_NOTE_FILE` variable to the exact same path in both the service environment and the agent's writer; on a headless server, pick an ASCII and UTF-8-safe path like `~/.dsh/sticky.md` instead of Desktop.
 - **Compatibility check:** After every DSH upgrade, verify that the Settings → 📌 便條紙 tab renders and `/api/sticky-note` returns `{ok:true,...}`; if the tab is missing, the `settings.section` contract has changed.
@@ -41,6 +45,10 @@ Displays a Markdown file on the server (`~/Desktop/DSH-便條紙.md`) as a tab i
 - **Keep the note bounded:** Since the full text is fetched and rendered raw every 30s, move resolved items to the `🗄️ 已解決` section or delete them; prune the note weekly.
 - **Privacy:** Treat the board as a semi-public surface; do not write tokens, API keys, or customer data.
 - **Consistency:** Keep the same pending items in the agent's `todo_write` panel so the two surfaces don't diverge (a rule from the protocol itself).
+
+**Worked example.** Answer one of two pending sessions. Verify that the other note persists and older notifications restore the correct question.
+
+Related source — [AGENT-PROTOCOL.md](https://github.com/alanpaul1969/dsh-agent-sticky-note/blob/a14269b50751a58c7089ef2438b0d8432950122a/AGENT-PROTOCOL.md).
 
 ## Alternatives
 - **Agent's built-in Todo panel (`todo_write`)** — If seeing pending decisions is enough and remote access is already through the DSH GUI, it works without a separate plugin or file management (though it is session-scoped, not a global board).

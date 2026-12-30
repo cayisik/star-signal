@@ -5,6 +5,8 @@
 ## Ne işe yarar?
 Botstack, kendi yapay zekâ botunuzu çalıştıran açık kaynak bir uygulamadır: giriş yapan her kişi kendi botunu oluşturur; bot web, Slack, Telegram ve iMessage üzerinden sohbet eder, Composio aracılığıyla binlerce uygulamayı kullanır ve konuşmalar arasında hatırlar (memory — bağlamı akılda tutma). `npx create-botstack` komutu birkaç soru sorup özel GitHub deposu ve Postgres/Redis'li Vercel projesi oluşturur, dağıtır; aynı klasörde tekrar çalıştırınca devam eder ya da kanal ekler. create-t3-app'ten türetilmiştir.
 
+**Kurulum notu.** [package.json](https://github.com/ComposioHQ/botstack/blob/266f90910c7ebfc5b3aed2bf8eb16ba3d71c7a4b/package.json) içinde tanımlanan çalışma koşullarına bakın. Bildirilen sürüm koşulu — `node >=26.15.0`. Bağımlılık bildiriminde `@ai-sdk/react`, `@bettermemory/core`, `@composio/core`, `@composio/vercel` ve `@hookform/resolvers` yer alıyor. Paketin tanımladığı betikler arasında `build`, `check`, `dev` ve `format` var. Yerel bir değişikliği sınamak için önce bu adların hangi komutlara karşılık geldiğini okuyun.
+
 ## Kullanım alanları
 - Kişisel/ekip asistanı: giriş yapan herkese kendi botunu açtığı, konuşma hafızalı çok kanallı asistan
 - Slack/Telegram iş botu: ekip kanallarından görev başlatma, Composio ile takvim/postayla ödevleri yerine getiren bot
@@ -35,6 +37,10 @@ Botstack, kendi yapay zekâ botunuzu çalıştıran açık kaynak bir uygulamad�
 - **Senaryo:** Anahtar güvenliği → **Nasıl kullanılır:** Composio ve model anahtarlarını yalnızca `.env`'e koyun, özel GitHub deposunun herkese açık olmadığından emin olun; halka açık bota binlerce araç yetkisini ilk günden vermeyin
 - **Senaryo:** Maliyet sınırı → **Nasıl kullanılır:** Vercel ve model kullanım uyarılarını kurun; Photon/Composio faturalarını izleyin — kalıcı bot 7/24 çalışır, boşta bile ücretlendirme ve sınır aşımı riski vardır
 - **Senaryo:** Kanal ekleme → **Nasıl kullanılır:** Telegram için önce Telegram'da bot oluşturun, iMessage için her kişiyi kendi numarasıyla ekleyin; kanal sorununu Composio/Photon tarafında mı bot tarafında mı ayırt ederek issue açın
+
+**Uygulama örneği.** Yalnız test kanalında aynı mesajın iki kez iletildiği durumu inceleyin. Yeniden başlatma sonrasında konuşma bağlamının korunduğunu ve tek yanıt üretildiğini denetleyin. Ortak kullanıcı adlarını farklı kanallarda kimlik kanıtı olarak kullanmayın.
+
+İlgili kaynak — [cli/package.json](https://github.com/ComposioHQ/botstack/blob/266f90910c7ebfc5b3aed2bf8eb16ba3d71c7a4b/cli/package.json).
 
 ## Alternatifler
 - **n8n** — bot sohbeti yerine görsel iş akışı otomasyonu yeterliyse; kendi sunucunda koşar, kanal botu deneyimi daha az hazır

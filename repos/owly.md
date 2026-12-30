@@ -5,6 +5,10 @@
 ## Ne işe yarar?
 AirDrop, Apple cihazlarının AWDL adlı Wi-Fi bağlantısı üzerinden konuştuğu kapalı bir protokol. owly, Linux'ta Apple'ın Broadcom dışı Wi-Fi kartlarında AWDL'yi çalıştırıp iPhone'larla **iki yönlü AirDrop** yapıyor. `owlyd` küçük bir sistem servisi olarak kablosuz kartını devralıp `awdl0` arayüzünü uygulamaya veriyor; AirDrop kısmı (`owly receive` / `owly send`, ya da Omdrop bar eklentisi) kullanıcı olarak çalışıp TCP 8771 üzerinden konuşuyor. Kart, sürücü ve çekirdek sürümüne göre "shared", "exclusive" veya "active monitor" modları var.
 
+**Kurulum notu.** [Cargo.toml](https://github.com/t4t5/owly/blob/b611c3024924cf9fa20a048dfeaaafd3ce1e39c2/Cargo.toml) içinde tanımlanan çalışma koşullarına bakın. Bildirilen sürüm koşulu — `Rust 1.88`.
+
+**Depo yapısı.** [İncelenen sürümde](https://github.com/t4t5/owly/tree/b611c3024924cf9fa20a048dfeaaafd3ce1e39c2) GitHub tarafından listelenen 188 dosyanın 9 tanesi doğrudan kökte. Dosya sayısına göre öne çıkan dizinler `crates/` (100), `packaging/` (22) ve `hardware/` (16). `crates/` altında en sık görülen uzantıların dağılımı 80 `.rs`, 7 `.toml` ve 7 `.py`. Test adlandırmasına uyan 19 kaynak dosyası arasında [packaging/arch/aur-test.sh](https://github.com/t4t5/owly/blob/b611c3024924cf9fa20a048dfeaaafd3ce1e39c2/packaging/arch/aur-test.sh) ve [tests/vectors/gen_airdrop_vectors.py](https://github.com/t4t5/owly/blob/b611c3024924cf9fa20a048dfeaaafd3ce1e39c2/tests/vectors/gen_airdrop_vectors.py) bulunuyor. Bu sayı test senaryosu adedini veya kapsama oranını vermiyor. GitHub Actions için 5 iş akışı tanımı var. [.github/workflows/ci.yml](https://github.com/t4t5/owly/blob/b611c3024924cf9fa20a048dfeaaafd3ce1e39c2/.github/workflows/ci.yml) ve [.github/workflows/release.yml](https://github.com/t4t5/owly/blob/b611c3024924cf9fa20a048dfeaaafd3ce1e39c2/.github/workflows/release.yml) üzerinden hangi olayın otomasyonu başlattığına ve çalıştığı ortama bakabilirsiniz.
+
 ## Kullanım alanları
 - iPhone'dan Linux masaüstüne fotoğraf/dosya AirDrop ile almak (ve tersi).
 - Omarchy/Arch bar'ında (Omdrop) tıklayarak dosya göndermek.
@@ -33,12 +37,18 @@ AirDrop, Apple cihazlarının AWDL adlı Wi-Fi bağlantısı üzerinden konuştu
 - **Veri tarihi 2026-12-22:** Yıldız: **3.518** · Fork: **307** · Açık issue/PR: **50** · Son commit: **2026-12-08** · Son sürüm: **v0.5.0** (2026-12-02) · Son push: 2026-12-08 · Arşiv: hayır
 - Değerlendirme (2026-12-22): **aktif** — Son commit 2026-12-08 ve son sürüm v0.5.0 2026-12-02'de çıktı; 8 Ekim 2026'da açılan repo 3.518 yıldıza ulaştı, son iki haftadır yeni commit gelmedi.
 
+**Geliştirme geçmişi.** [Ana dalda incelenen 30 kayıt](https://github.com/t4t5/owly/commits/b611c3024924cf9fa20a048dfeaaafd3ce1e39c2/) 2026-11-03 ile 2026-12-08 arasındaki 8 ayrı güne dağılıyor. Bu kayıtlarda birden çok üst commit içeren bir birleştirme bulunmuyor. Bu pencere en yeni 30 kayıtla sınırlı. Daha eski sürümlerin yayın aralığını bu örneklemden çıkarmak doğru olmaz.
+
 ## Best practices
 - **Senaryo:** Kurulum → **Nasıl kullanılır:** Önce `owly doctor` çalıştır; kartın ve kanalın desteklenip desteklenmediğini gör. Arch/Omarchy'de `yay -S owly` veya Omdrop; Debian/Ubuntu'da .deb.
 - **Senaryo:** iPhone görmüyor → **Nasıl kullanılır:** Erişim noktasının kanal 6/44/149 olduğundan emin ol; `awdl0` için TCP 8771'i aç; iPhone'u yeniden başlat; dosyayı iPhone'dan bu bilgisayara göndermeyi dene.
 - **Senaryo:** Wi-Fi kesilmesin → **Nasıl kullanılır:** Shared modu kullan (kart destekliyorsa); exclusive modda transfer bitince `owlyd`'nin kartı geri verdiğini doğrula.
 - **Senaryo:** Kendi uygulamana gömme → **Nasıl kullanılır:** `owly-awdl`/`owly-airdrop` crate'lerini kullan; `Air` veya `Backend` trait'ini uygula; root gerektiren kısmı ayrı tut.
 - **Senaryo:** Güvenlik → **Nasıl kullanılır:** `owlyd`yi yalnızca gerektiğinde çalıştır, transfer sonrası durdur; güvenilmeyen ağlarda AirDrop alıcısını açık bırakma.
+
+**Uygulama örneği.** Kendi iki cihazınız arasında aynı adlı fakat farklı içerikli küçük dosyalar gönderin. Alıcıda oluşan adı ve dosya boyutunu kaydedin. Keşifte görünmek, aktarımı kabul etmek ve dosyanın gerçekten kaydedilmesi ayrı aşamalardır. Sorunu bildirirken hangi aşamaya kadar ilerlediğinizi belirtin.
+
+İlgili kaynak — [docs/conformance.md](https://github.com/t4t5/owly/blob/b611c3024924cf9fa20a048dfeaaafd3ce1e39c2/docs/conformance.md).
 
 ## Alternatifler
 - **LocalSend** — platformlar arası, uygulama tabanlı paylaşım; AirDrop protokolü değil, iPhone'da uygulama ister.

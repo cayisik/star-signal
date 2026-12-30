@@ -5,6 +5,8 @@
 ## What does it do?
 Botstack is an open-source app for running your own AI bots: everyone who signs in creates their own bots that chat on the web, Slack, Telegram and iMessage, use thousands of apps through Composio, and remember across conversations (memory — retaining context between chats). One command, `npx create-botstack`, asks a few questions (name, model, channels), creates a private GitHub repository and a Vercel project with Postgres and Redis, and deploys; run it again in the same folder to continue or add a channel. It started from create-t3-app.
 
+**Setup.** See [package.json](https://github.com/ComposioHQ/botstack/blob/266f90910c7ebfc5b3aed2bf8eb16ba3d71c7a4b/package.json) for the declared environment. Version constraint — `node >=26.15.0`. The dependency list includes `@ai-sdk/react`, `@bettermemory/core`, `@composio/core`, `@composio/vercel` and `@hookform/resolvers`. Package scripts include `build`, `check`, `dev` and `format`. Inspect what these names invoke before testing a local change.
+
 ## Use cases
 - Personal/team assistant: per-user bots with conversation memory anyone signed in can own
 - Slack/Telegram work bots: starting tasks from team channels, with Composio doing calendar and mail chores
@@ -35,6 +37,10 @@ Botstack is an open-source app for running your own AI bots: everyone who signs 
 - **Scenario:** Key hygiene → **How to use:** Keep Composio and model keys only in `.env`, confirm the generated GitHub repo is private, and do not hand a public bot thousands of tool permissions on day one
 - **Scenario:** Cost limits → **How to use:** Set Vercel and model usage alerts and watch the Photon/Composio bills — an always-on bot runs 24/7, so idle spend and runaway loops are real risks
 - **Scenario:** Adding channels → **How to use:** Create the Telegram bot in Telegram first and add each person for iMessage with their own number; when filing issues, separate Composio/Photon-side problems from bot-side ones
+
+**Worked example.** Check duplicate delivery in a test channel. Verify persistence and single replies after restart. Matching display names do not establish cross-channel identity.
+
+Related source — [cli/package.json](https://github.com/ComposioHQ/botstack/blob/266f90910c7ebfc5b3aed2bf8eb16ba3d71c7a4b/cli/package.json).
 
 ## Alternatives
 - **n8n** — if visual workflow automation is enough instead of a chat bot; self-hostable, but the bot-channel experience is less ready-made

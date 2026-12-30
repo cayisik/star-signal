@@ -5,6 +5,10 @@
 ## What does it do?
 Fine-line isometric figures designed for use as hero visuals or documentation accents. Each figure animates in response to mouse/touch movement: a card deck fans open under the pointer, an 81-column terrain rises around the cursor, and a four-layer application window unfolds. Usable as React components (`@lucasmarkes/hairline/react`) or framework-agnostic functions (`terrain(el, opts)`), with options such as `intensity`, `play`, theme tokens, and `label`. Zero dependencies, ESM, 5:4 aspect ratio; also includes a shadcn registry and a "draw your own figure" skill.
 
+**Setup.** See [package.json](https://github.com/lucasmarkes/hairline/blob/034f4bf9902c6adcf3cf39d82f85e6010cb4e094/package.json) for the declared environment. Version constraint — `node >=22`. Package scripts include `build`, `dev`, `typecheck` and `test`. Inspect what these names invoke before testing a local change.
+
+**Repository layout.** Of 218 files in the [inspected Git tree](https://github.com/lucasmarkes/hairline/tree/034f4bf9902c6adcf3cf39d82f85e6010cb4e094), 11 sit at the root. Leading directories by file count include `packages/` (93), `apps/` (73) and `skills/` (14). The most frequent extensions under `packages/` account for 65 `.ts`, 9 `.svg` and 8 `.json` files. 34 source files match test naming patterns, including [apps/site/test/docs.test.ts](https://github.com/lucasmarkes/hairline/blob/034f4bf9902c6adcf3cf39d82f85e6010cb4e094/apps/site/test/docs.test.ts) and [apps/site/test/site.spec.ts](https://github.com/lucasmarkes/hairline/blob/034f4bf9902c6adcf3cf39d82f85e6010cb4e094/apps/site/test/site.spec.ts). This counts files, not test cases or coverage. There are 3 GitHub Actions definitions. See [.github/workflows/ci.yml](https://github.com/lucasmarkes/hairline/blob/034f4bf9902c6adcf3cf39d82f85e6010cb4e094/.github/workflows/ci.yml) and [.github/workflows/publish.yml](https://github.com/lucasmarkes/hairline/blob/034f4bf9902c6adcf3cf39d82f85e6010cb4e094/.github/workflows/publish.yml) for triggers and runner environments.
+
 ## Use cases
 - Lightweight animated visuals for landing pages/heroes, product launches, and portfolios.
 - Header visuals in documentation and blog posts.
@@ -40,6 +44,10 @@ Fine-line isometric figures designed for use as hero visuals or documentation ac
 - **Scenario:** Motion sensitivity → **How to use:** Disable autoplay under `prefers-reduced-motion`; tie the `play` option to user interaction.
 - **Scenario:** Performance → **How to use:** Avoid placing more than 2–3 figures on the same page; mount them when visible; clean up with `destroy()`; verify that only used figures remain in the bundle.
 - **Scenario:** New figure → **How to use:** After `npx skills add lucasmarkes/hairline`, generate with `/hairline-create`; adapt output from an existing SVG with `hairline-adopt`; verify the result in the browser and under reduced-motion.
+
+**Worked example.** Test touch and mouse input. Choose a meaningful static pose when no pointer moves. Measure animation overhead with multiple instances and a background tab.
+
+Related source — [registry/build.mjs](https://github.com/lucasmarkes/hairline/blob/034f4bf9902c6adcf3cf39d82f85e6010cb4e094/registry/build.mjs).
 
 ## Alternatives
 - **Rive** — interactive vector animation; designer-friendly, requires a runtime dependency.

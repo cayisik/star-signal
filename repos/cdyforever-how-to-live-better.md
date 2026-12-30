@@ -5,6 +5,8 @@
 ## Ne işe yarar?
 Bu repo yeni bir içerik üretmez; `eternity4719/HowToLiveBetter` (arşivde: `repos/HowToLiveBetter.md`) kitabını tek bir `index.html` dosyasına derleyip yayınlar. Sayfa sıfır dış bağımlılıkla (CDN yok, font yok, fetch yok) açılır; her maddeyi başlık, kanıt derecesi (A/B/C), maliyet-etkililik etiketi ve "insan diliyle" özet kartı olarak gösterir; tam metin arama, "sadece A" ve "sadece insan dili" filtreleri, karanlık/aydınlık tema, mobil düzen ve yazdırma destekler. GitHub Actions günlük olarak (TSİ 06:00) upstream'i çekip `build.py` ile yeniden üretir, içerik değiştiyse otomatik commit eder. Çevrimiçi önizleme: https://cdyforever.github.io/how-to-live-better/
 
+**Depo yapısı.** [İncelenen sürümde](https://github.com/cdyforever/how-to-live-better/tree/f847171b100376e7157adcf940df9208353a86e9) GitHub tarafından listelenen 5 dosyanın 4 tanesi doğrudan kökte. Dosya sayısına göre öne çıkan dizinler `.github/` (1). `.github/` altında en sık görülen uzantıların dağılımı 1 `.yml`. GitHub Actions için 1 iş akışı tanımı var. [.github/workflows/rebuild.yml](https://github.com/cdyforever/how-to-live-better/blob/f847171b100376e7157adcf940df9208353a86e9/.github/workflows/rebuild.yml) üzerinden hangi olayın otomasyonu başlattığına ve çalıştığı ortama bakabilirsiniz.
+
 ## Kullanım alanları
 - Çince yaşam/önleme rehberini telefonun tarayıcısında, internet olmadan okumak (uçak, metro)
 - Kitabı yorucu uzun bir doküman yerine aranabilir/filtrelenebilir tek panelde taramak
@@ -39,6 +41,10 @@ Bu repo yeni bir içerik üretmez; `eternity4719/HowToLiveBetter` (arşivde: `re
 - **Senaryo:** Kendi güncel kopyanı üretmek → **Nasıl kullanılır:** `git clone --depth 1 eternity4719/HowToLiveBetter` (veya bu repodaki `build.py`'yi kullan), `python build.py all -o index.html --repo <upstream-dizini>`; `HLTB_REPO` ortam değişkeni de geçer.
 - **Senaryo:** Kendi dile/jenerasyon formatına uyarlamak → **Nasıl kullanılır:** repo sadece 3 dosya (+ Actions); `build.py`'yi kopyala, `index.html` şablonundaki etiketleri çevir, tek dosya HTML kuralını (dış istek yok) koru.
 - **Senaryo:** Hata mı burada mı upstream'de mi karar vermek → **Nasıl kullanılır:** sunum/arama hatası bu repoya issue; içerik/kaynak hatası upstream `eternity4719/HowToLiveBetter`'a bildirilmeli (bu repo içeriği değiştirmez).
+
+**Uygulama örneği.** Çevrimdışı kopyada seçtiğiniz bir bölümün başlığını kaynakla eşleştirin. Yerel para birimi, tarih ve şehir varsayımlarını not alın. Farklı bir ülkede geçerli olmayan fiyat örneklerini kendi bütçenize doğrudan taşımayın.
+
+İlgili kaynak — [build.py](https://github.com/cdyforever/how-to-live-better/blob/f847171b100376e7157adcf940df9208353a86e9/build.py).
 
 ## Alternatifler
 - **eternity4719/HowToLiveBetter (upstream)** — kaynak dosyalar, güncel sayılar ve tam editörlük ilgin varsa; bu repo yalnızca tek dosyalık okuma cephesi

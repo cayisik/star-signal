@@ -5,6 +5,10 @@
 ## Ne işe yarar?
 DSH Web'de bir tur çalışırken görünen "Deep diving…" / "深度求索中…" metnini kendi ifade bankasıyla değiştiriyor. 1533 ifade, 14 tema paketi, daktilo efekti, gündüz/gece gradyanı, danmaku, 5 görünüm teması ve 4 balina kuyruğu animasyonu sunuyor. Host'un geçen süre sayacını ve ekran okuyucu duyurusunu koruyor; yalnızca metni ve görünümü değiştiriyor. Ekranda dönen şey bir durum ifadesi, metrik üretmiyor; işlevsel katkısı yok, tamamen kozmetik.
 
+**Kurulum notu.** [package.json](https://github.com/01Virex/dsh-status-rotator/blob/dd5d1ed86015d5a8cbd1db2f939ec411f65ddf85/package.json) içinde tanımlanan çalışma koşullarına bakın. Paketin tanımladığı betikler arasında `test`, `test:browser`, `test:browser:label` ve `test:browser:settings` var. Yerel bir değişikliği sınamak için önce bu adların hangi komutlara karşılık geldiğini okuyun.
+
+**Depo yapısı.** [İncelenen sürümde](https://github.com/01Virex/dsh-status-rotator/tree/dd5d1ed86015d5a8cbd1db2f939ec411f65ddf85) GitHub tarafından listelenen 91 dosyanın 16 tanesi doğrudan kökte. Dosya sayısına göre öne çıkan dizinler `scripts/` (51), `assets/` (11) ve `.github/` (8). `scripts/` altında en sık görülen uzantıların dağılımı 29 `.cjs`, 14 `.html` ve 3 `.json`. GitHub Actions için 5 iş akışı tanımı var. [.github/workflows/qc.yml](https://github.com/01Virex/dsh-status-rotator/blob/dd5d1ed86015d5a8cbd1db2f939ec411f65ddf85/.github/workflows/qc.yml) ve [.github/workflows/test.yml](https://github.com/01Virex/dsh-status-rotator/blob/dd5d1ed86015d5a8cbd1db2f939ec411f65ddf85/.github/workflows/test.yml) üzerinden hangi olayın otomasyonu başlattığına ve çalıştığı ortama bakabilirsiniz.
+
 ## Kullanım alanları
 - Kişisel DSH Web'de durum satırını mizahi veya edebi ifadelerle değiştirmek.
 - Ekran kaydı/demo için Neon, Terminal, Candy veya Glitch teması seçmek.
@@ -33,12 +37,18 @@ DSH Web'de bir tur çalışırken görünen "Deep diving…" / "深度求索中�
 - **Veri tarihi 2026-12-22:** Yıldız: **244** · Fork: **7** · Açık issue/PR: **0** · Son commit: **2026-12-21** · Son sürüm: **v0.39.0** (2026-12-11) · Son push: 2026-12-21 · Arşiv: hayır
 - Değerlendirme (2026-12-22): **aktif** — Son commit 2026-12-21, son sürüm 2026-12-11'de v0.39.0; açık issue/PR 0'a inmiş, iki haftalık sürüm ritmi sürüyor.
 
+**Geliştirme geçmişi.** [Ana dalda incelenen 30 kayıt](https://github.com/01Virex/dsh-status-rotator/commits/dd5d1ed86015d5a8cbd1db2f939ec411f65ddf85/) 2026-11-09 ile 2026-12-28 arasındaki 15 ayrı güne dağılıyor. Bunların 11 tanesi birden fazla üst commit içeren birleştirme kaydı. Bu pencere en yeni 30 kayıtla sınırlı. Daha eski sürümlerin yayın aralığını bu örneklemden çıkarmak doğru olmaz.
+
 ## Best practices
 - **Senaryo:** Kurulum → **Nasıl kullanılır:** Web'de `dsh plugin --profile web add dsh-status-rotator`, Desktop'ta `--profile desktop`; ilk kurulumdan sonra host'u yeniden başlat.
 - **Senaryo:** Aşamalı geçiş → **Nasıl kullanılır:** önce `config.labelSource: "host"` ile dene, görünüm oturunca `"phrases"`e geç; boş bankta host metnine düşer.
 - **Senaryo:** Kaynak tasarrufu → **Nasıl kullanılır:** Status Texts → Appearance → Danmaku'yu kapat, yalnızca gradyan + daktilo bırak; `whaleTailMotion` kapalı kalsın.
 - **Senaryo:** Kapalı ağ → **Nasıl kullanılır:** `DSH_STATUS_ROTATOR_BANK_URL=off` veya `DSH_STATUS_ROTATOR_BANK_INTERVAL_MS=0`; bank güncellemesini tamamen yerelleştir.
 - **Senaryo:** Yedekleme → **Nasıl kullanılır:** `$DSH_HOME/status-rotator/config.json` dosyasını kopyala; yükseltmeden sonra ayar kaybolursa geri koy ve sürüm notlarını izle.
+
+**Uygulama örneği.** Bir görevi kullanıcı onayında bekletip durum satırını birkaç dönüş boyunca izleyin. Değişen ifade, ajanın yeni bir işlem yaptığı izlenimini verebilir. Gerçek bekleme durumunun görünür kaldığından emin olun. Hareket hassasiyeti olan kullanıcılar için sabit metinle okunabilirliği karşılaştırın.
+
+İlgili kaynak — [CHANGELOG.md](https://github.com/01Virex/dsh-status-rotator/blob/dd5d1ed86015d5a8cbd1db2f939ec411f65ddf85/CHANGELOG.md).
 
 ## Alternatifler
 - **DSH varsayılan durum satırı** — sıfır risk, sıfır bakım; işlevsel olarak hiçbir şey kaybetmezsin.

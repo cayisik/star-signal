@@ -5,6 +5,10 @@
 ## Ne işe yarar?
 Reyk, Noah Burney'in büyük x-yüksekliği sayesinde küçük boyutlarda okunaklı, büyük boyda da karakterli bir yazıtipi (typeface — harf biçimi) ailesidir; İnceden Karaya (Thin–Black) dokuz kalınlıkta gelir. Bu repo, Google Fonts'a gönderilecek iskeletin (scaffold) kaynaklarıdır: tek düzenlenebilir Glyphs kaynağı (`Reyk.glyphs`), derlenmiş TTF/OTF/değişken/WOFF/WOFF2 dosyaları, denetim betikleri ve etkileşimli mini sitesi. README açıkça söyler: bu bir gönderim iskelesidir, gönderime hazır değildir.
 
+**Kurulum notu.** [pyproject.toml](https://github.com/nwah/Reyk/blob/a515c412cb86fc5ba0f924ed69aeec65b7b2f5bd/pyproject.toml) içinde tanımlanan çalışma koşullarına bakın. Bildirilen sürüm koşulu — `Python >=3.10,<3.14`. Bağımlılık bildiriminde `brotli`, `fontmake`, `fonttools`, `fonttools` ve `pyclipper` yer alıyor.
+
+**Depo yapısı.** [İncelenen sürümde](https://github.com/nwah/Reyk/tree/a515c412cb86fc5ba0f924ed69aeec65b7b2f5bd) GitHub tarafından listelenen 112 dosyanın 10 tanesi doğrudan kökte. Dosya sayısına göre öne çıkan dizinler `fonts/` (81), `minisite/` (13) ve `scripts/` (4). `fonts/` altında en sık görülen uzantıların dağılımı 21 `.ttf`, 21 `.woff` ve 21 `.woff2`.
+
 ## Kullanım alanları
 - Küçük metin tipografisi: büyük x-yüksekliğiyle küçük puntoda okunaklı gövde metni
 - Değişken yazıtipi kullanımı: hafiflik (weight) ve eğim (slant) eksenleriyle tek dosyada akıcı kalınlık değişimi
@@ -30,11 +34,17 @@ Reyk, Noah Burney'in büyük x-yüksekliği sayesinde küçük boyutlarda okunak
 - **Veri tarihi 2026-12-27:** Yıldız: **107** · Fork: **1** · Açık issue: **0** · Son commit: [2026-12-20](https://github.com/nwah/Reyk/commit/a515c412cb86fc5ba0f924ed69aeec65b7b2f5bd) · Son sürüm: [v1.000](https://github.com/nwah/Reyk/releases/tag/v1.000) (2026-12-20) · Son push: 2026-12-20 · Arşiv: hayır · [GitHub](https://github.com/nwah/Reyk)
 - Değerlendirme (2026-12-27): **durgun** — 20 Aralık'ta açılıp aynı gün v1.000 yayımlandı; bir haftadır commit yok, 1 katkıcı ve 27 WARN ile iskelet aşamasında.
 
+**Geliştirme geçmişi.** [Ana dalda incelenen 7 kayıt](https://github.com/nwah/Reyk/commits/a515c412cb86fc5ba0f924ed69aeec65b7b2f5bd/) aynı güne (2026-12-20) ait. Bu kayıtlarda birden çok üst commit içeren bir birleştirme bulunmuyor. İlk yükleme sırasında yapılan düzeltmeler, kullanıcıların daha sonra bildireceği hatalara ne kadar hızlı yanıt verileceğini göstermiyor.
+
 ## Best practices
 - **Senaryo:** Yazıtiplerini deneme → **Nasıl kullanılır:** Önce mini sitede (noahburney.xyz/reyk) ve örneklem görselinde küçük/gövde/display boyutlarda her kalınlığı görün; WOFF2 dosyalarını projenize kopyalayıp boyut ve lisans (OFL-1.1) notunu ekleyin
 - **Senaryo:** Kaynağı derleme → **Nasıl kullanılır:** Python 3.12 ve `uv sync --locked` ile sabit bağımlılıkları kurun, `./build.sh` çalıştırın; `./scripts/build_release.sh` sürüm uyuşmazlığında durursa önce `sources/Reyk.glyphs` sürümünü düzeltin
 - **Senaryo:** Kalite denetimi → **Nasıl kullanılır:** `python3 scripts/audit_sources.py` ile envanteri denetleyin, derlenmiş değişken çiftinde `fontspector --profile googlefonts` koşun ve her FAIL/WARN'ı inceleyip raporu `qa/` altına kaydedin
 - **Senaryo:** Mini site güncelleme → **Nasıl kullanılır:** Yazıtipini yeniden derledikten sonra `fonts/woff2/Reyk[slnt,wght].woff2` kopyasını `minisite/` altına da güncelleyin — README bunu özellikle uyarır
+
+**Uygulama örneği.** Türkçe bir tabloda küçük harfler, rakamlar ve para tutarlarını aynı satırda karşılaştırın. Kalınlığı değiştirirken sütun genişliğinin değişip değişmediğini izleyin. Başlıkta iyi görünen ağırlık küçük açıklamalarda harf içlerini kapatabilir.
+
+İlgili kaynak — [OFL.txt](https://github.com/nwah/Reyk/blob/a515c412cb86fc5ba0f924ed69aeec65b7b2f5bd/OFL.txt).
 
 ## Alternatifler
 - **Inter** — olgun, her ekranda denenmiş nötr sans istiyorsan; değişken eksenleri ve Google Fonts'ta yerleşik, ama Reyk'in karakteri daha az

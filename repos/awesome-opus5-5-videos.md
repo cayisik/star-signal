@@ -5,6 +5,8 @@
 ## Ne işe yarar?
 İnsanların Claude Opus 5.5'e kod yazdırarak ürettiği kısa videoların (motion graphic, explainer, 3D sahne, oyun) promptlarını tek yerde topluyor. Her kayıt yaratıcının orijinal X gönderisine, çoğu da Skillry'deki canlı yeniden yapımına (remake) bağlanıyor. Amaç basit: promptu kopyala, kendi ajanında çalıştır, videoyu üret.
 
+**Depo yapısı.** [İncelenen sürümde](https://github.com/yihui-dev/awesome-opus5-5-videos/tree/100c705e2c724a3133ab9ed73326f15c6a2a769b) GitHub tarafından listelenen 712 dosyanın 3 tanesi doğrudan kökte. Dosya sayısına göre öne çıkan dizinler `prompts/` (703), `assets/` (5) ve `data/` (1). `prompts/` altında en sık görülen uzantıların dağılımı 703 `.md`.
+
 ## Kullanım alanları
 - Kod tabanlı motion graphic ve explainer video üretimi için hazır prompt şablonları
 - Three.js, Canvas, SVG, GSAP öğrenmek için gerçek örnekler ve ilham
@@ -32,12 +34,22 @@
 - **Veri tarihi 2026-12-22:** Yıldız: **18.073** · Fork: **1.961** · Açık issue/PR: **14** · Son commit: **2026-12-19** · Son sürüm: **yok** · Son push: 2026-12-19 · Arşiv: hayır
 - Değerlendirme (2026-12-22): **aktif** — 13 Ekim 2026'dan beri sessizdi, 2026-12-19 tarihli commit ile iki aylık aranın ardından yeniden hareket etti; yıldız 17.052'den 18.073'e çıktı, hâlâ release yok.
 
+**Geliştirme geçmişi.** [Ana dalda incelenen 15 kayıt](https://github.com/yihui-dev/awesome-opus5-5-videos/commits/100c705e2c724a3133ab9ed73326f15c6a2a769b/) 2026-09-27 ile 2026-12-28 arasındaki 10 ayrı güne dağılıyor. Bu kayıtlarda birden çok üst commit içeren bir birleştirme bulunmuyor. Bu tarihler kodun ana dala girdiği zamanı gösteriyor. Dağıtım paketine hangi değişikliklerin alındığını öğrenmek için kullandığınız sürümün etiketine bakın.
+
+- [2026-12-28 · 100c705](https://github.com/yihui-dev/awesome-opus5-5-videos/commit/100c705e2c724a3133ab9ed73326f15c6a2a769b) — 5 dosyada 12 satır eklenmiş, 12 satır silinmiş. Satır farkının en yüksek olduğu iki dosya `README.md` ve `assets/cta-free-en.png`.
+
+- [2026-12-22 · e6b86de](https://github.com/yihui-dev/awesome-opus5-5-videos/commit/e6b86de9ec65d39bf8b48c6990d78288797cbbae) — 1 dosyada 2 satır eklenmiş, 0 satır silinmiş. Değişen dosyalar — `README.md`.
+
 ## Best practices
 - **Senaryo:** 30 saniyelik motion graphic prototipi → **Nasıl kullanılır:** Promptu kopyala, sonuna "tek HTML dosyası, 1920×1080, 30 fps, deterministik; MediaRecorder ile kaydet" ekle ve tarayıcıda çalıştır.
 - **Senaryo:** Kendi ajanın için prompt veri seti → **Nasıl kullanılır:** `data/videos.json` dosyasını çek; `prompt_partial: true` olanları ele, `category` ve `tech_tags` ile filtrele, kaynak URL'yi metadata olarak sakla.
 - **Senaryo:** Model karşılaştırması → **Nasıl kullanılır:** Aynı promptu Opus 5.5 ve kendi modelinde çalıştır; Skillry'deki remake ile yan yana koyup sapmayı not et.
 - **Senaryo:** Ekip içi prompt kütüphanesi → **Nasıl kullanılır:** Yalnızca atıf koruyarak al; her dosyaya yaratıcı, X linki ve erişim tarihi ekle; ticari kullanım öncesi yaratıcıdan izin al.
 - **Senaryo:** Trend takibi → **Nasıl kullanılır:** Haftalık "Latest prompts" bölümünü ve son commit'i kontrol et; X gönderilerini yerel arşive al, çünkü linkler kalıcı değil.
+
+**Uygulama örneği.** Aynı istemin iki uyarlamasında yalnız kamera hareketini değiştirin. Sonuçları karşılaştırırken kaynak videoda olup istemde anlatılmayan kurgu, ses ve son işlem kararlarını işaretleyin. Arşivde başarılı örnekleri görmek kaç başarısız denemenin elendiğini söylemez.
+
+İlgili kaynak — [data/videos.json](https://github.com/yihui-dev/awesome-opus5-5-videos/blob/100c705e2c724a3133ab9ed73326f15c6a2a769b/data/videos.json).
 
 ## Alternatifler
 - **athemeroy/awesome-opus-5-5-videos** — 1.000+ videoyu yöntem ve analiz dokümanlarıyla inceliyor; araştırma/rapor istiyorsan bunu seç.

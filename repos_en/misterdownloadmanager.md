@@ -5,6 +5,10 @@
 ## What does it do?
 Mister Download Manager (MDM) is a free download manager written from scratch in Rust and egui for users who like Internet Download Manager's (IDM) window layout. It splits files across multiple connections, resumes after interruptions, and captures downloads via a browser extension. The same app also includes yt-dlp/ffmpeg video and gallery downloading, BitTorrent/magnet, experimental debrid account support, scheduled queues, a CLI, an MCP server, and an Android app.
 
+**Setup.** See [Cargo.toml](https://github.com/anefzaoui/misterdownloadmanager/blob/d891c222688a5488372048307d20342723438534/Cargo.toml) for the declared environment. Version constraint — `Rust 1.98`. The dependency list includes `mdm-adblock`, `mdm-aria2`, `mdm-cli`, `mdm-cnl` and `mdm-crash`.
+
+**Repository layout.** Of 4441 files in the [inspected Git tree](https://github.com/anefzaoui/misterdownloadmanager/tree/d891c222688a5488372048307d20342723438534), 34 sit at the root. Leading directories by file count include `crates/` (1848), `website/` (714) and `docs/` (492). The most frequent extensions under `crates/` account for 737 `.png`, 473 `.rs` and 451 `.svg` files. 144 source files match test naming patterns, including [tools/ffmpeg/test.py](https://github.com/anefzaoui/misterdownloadmanager/blob/d891c222688a5488372048307d20342723438534/tools/ffmpeg/test.py) and [tools/extension/test.mjs](https://github.com/anefzaoui/misterdownloadmanager/blob/d891c222688a5488372048307d20342723438534/tools/extension/test.mjs). This counts files, not test cases or coverage. There are 27 GitHub Actions definitions. See [.github/workflows/ci.yml](https://github.com/anefzaoui/misterdownloadmanager/blob/d891c222688a5488372048307d20342723438534/.github/workflows/ci.yml) and [.github/workflows/docs.yml](https://github.com/anefzaoui/misterdownloadmanager/blob/d891c222688a5488372048307d20342723438534/.github/workflows/docs.yml) for triggers and runner environments.
+
 ## Use cases
 - Looking for an IDM-style free download manager on Windows, Linux, or macOS
 - Downloading large files (ISOs, models, archives) using segmented connections and queues
@@ -39,6 +43,10 @@ Mister Download Manager (MDM) is a free download manager written from scratch in
 - **Enterprise/automation:** Run Docker or `--headless` on a server; connect from scripts using `misterdownloadmanager-cli` or via the aria2 RPC interface without breaking existing aria2 scripts. Register the `misterdownloadmanager-mcp` server for AI agents.
 - **Pilot first:** If you hit window freezes or rendering glitches in new releases, try `View → Draw with → Software`; if stability is critical, read release notes and update with a 1–2 week delay (0.6.1 fixed severe bugs reported in 0.6.0).
 - **Data security:** Enable the extension only in browsers where you genuinely need it; keep in mind the install uses admin privileges and local port/ARP endpoints. On antivirus alerts, verify the file via the signature check on the site's "safety" page.
+
+**Worked example.** Pause a download from your own server and replace its source. Compare resumed output with the current file to detect mixed versions.
+
+Related source — [CONVENTIONS.md](https://github.com/anefzaoui/misterdownloadmanager/blob/d891c222688a5488372048307d20342723438534/CONVENTIONS.md).
 
 ## Alternatives
 - **IDM / Free Download Manager / Motrix** — if you want a mature download manager that has been stable for years without taking risks on experimental releases (IDM is paid; FDM/Motrix are free)

@@ -8,6 +8,8 @@ Tarih: 2026-10-15
 - **hyperframes** · **Veri tarihi 2026-12-22:** Yıldız: **111.674** · Fork: **10.484** · Açık issue/PR: **303** · Son commit: **2026-12-22** · Son sürüm: **v0.10.60** (2026-12-22) · Son push: 2026-12-22 · Arşiv: hayır
 - **motionmaxxing** · **Veri tarihi 2026-12-22:** Yıldız: **2.350** · Fork: **249** · Açık issue/PR: **5** · Son commit: **2026-10-06** · Son sürüm: **yok** · Son push: 2026-10-06 · Arşiv: hayır
 
+**Geliştirme geçmişi.** [Ana dalda incelenen 30 kayıt](https://github.com/heygen-com/hyperframes/commits/5f22c7d692a1ab2b87de4f9c2e947c8c8fa002ec/) aynı güne (2026-12-30) ait. Bu kayıtlarda birden çok üst commit içeren bir birleştirme bulunmuyor. İlk yükleme sırasında yapılan düzeltmeler, kullanıcıların daha sonra bildireceği hatalara ne kadar hızlı yanıt verileceğini göstermiyor.
+
 ## Tek cümlede
 - **HyperFrames (HeyGen):** HTML/CSS/JS'i deterministik MP4'e çeviren, şirket destekli, geniş ekosistemli açık kaynak render framework'ü — **altyapı katmanı**.
 - **motionmaxxing:** Aynı render tekniğini kullanan ama asıl değeri "tasarım kararı verilmiş gibi görünen film" üretmek olan, ölçülmüş motion kuralları + QA gate'leri içeren bağımsız bir agent skill'i — **zevk/denetim katmanı**.
@@ -31,6 +33,8 @@ Tarih: 2026-10-15
 - **HyperFrames:** "HTML videonun formatıdır." Kompozisyon = DOM + `data-` zamanlama öznitelikleri; animasyon adaptörleri (GSAP, Lottie, Three.js, Anime.js, CSS, WAAPI…); headless Chrome'da frame frame seek + FFmpeg encode. Girdiler: web sitesi URL'si, GitHub PR, Figma, brief, mevcut görüntü, müzik. Ekosistem: core/engine/producer/studio/player paketleri, MCP, Claude/Codex eklentileri, Vercel şablonu, HeyGen bulut render. HeyGen'de üretimde; tldraw, TanStack gibi adopter'lar var.
 - **motionmaxxing:** "Video karar verilmiş görünmeli." 53 profesyonel momentin frame-frame ölçümünden ~150 kural ve 12 ölçülmüş ease; slop otopsisi (25 kalıp); 10 adımlı protokol; G0–G5 gate'leri; page-chrome lint; `NOTE.md` dürüstlük raporu. Kendi küçük runtime'ı (motion.js + GSAP, hero3d, native-ui) ve sıfır bağımlılıklı script toolbox'ı var.
 
+**Kurulum notu.** [package.json](https://github.com/heygen-com/hyperframes/blob/5f22c7d692a1ab2b87de4f9c2e947c8c8fa002ec/package.json) içinde tanımlanan çalışma koşullarına bakın. Bildirilen sürüm koşulu — `bun 1.4.4`. Bağımlılık bildiriminde `yaml` yer alıyor. Paketin tanımladığı betikler arasında `dev`, `build`, `build:core` ve `build:lambda-handler` var. Yerel bir değişikliği sınamak için önce bu adların hangi komutlara karşılık geldiğini okuyun.
+
 ## Güçlü / zayıf
 - **HyperFrames güçlü:** Olgunluk ve günlük sürüm; ekosistem ve adaptör çeşitliliği; Studio (görsel editör); bulut render; Docker/CI; preview–render parity; kurumsal destek.
 - **HyperFrames zayıf:** 287 açık issue (büyük yüzey alanı); şirket framework'üne bağımlılık; zevk/denetim katmanı yok — çıktının "decided" görünmesini garanti etmez; GSAP adaptörü kullanılırsa GSAP lisansı ayrı konu.
@@ -43,6 +47,10 @@ Tarih: 2026-10-15
 
 ## Birlikte kullanılabilir mi?
 Kısmen. İkisi de aynı çekirdek tekniği kullanıyor (headless Chrome seek + FFmpeg) ama iki ayrı yığın; bir projede birini render motoru seçmek gerekir. motionmaxxing'in gate script'leri kendi kompozisyon yapısına göre çalıştığı için HyperFrames projesine birebir takılmaz. Gerçekçi kombinasyon: render/ekosistem için HyperFrames + filmi değerlendirirken motionmaxxing'in kural setini (ölü frame, page chrome, end hold) review kriteri olarak ödünç almak. (motionmaxxing zaten "hyperframes" konu etiketiyle ve "aynı lisans" notuyla bu ekosisteme selam veriyor.)
+
+**Uygulama örneği.** Karşılaştırma için aynı altı saniyelik başlık kartını kullanın. İlk turda metin ölçüsü ve hareket eğrisini sabitleyip aynı karenin tekrar üretilebildiğini sınayın. İkinci turda yalnız tasarım yönergesini değiştirin. Böylece zamanlama sapmasını görsel tercih değişikliğinden ayırabilir, iki aracın birlikte kullanımının hangi aşamaya katkı verdiğini görebilirsiniz.
+
+İlgili kaynak — [DESIGN.md](https://github.com/heygen-com/hyperframes/blob/5f22c7d692a1ab2b87de4f9c2e947c8c8fa002ec/DESIGN.md).
 
 ## Özet
 HyperFrames bir **altyapı**, motionmaxxing bir **zevk filtresi**. HyperFrames ölçek, bakım ve entegrasyonda kazanır; motionmaxxing "tasarım kararı verilmiş görünme" iddiasını ölçüm ve gate'lerle savunur. Büyük ekip/iş akışıysa HyperFrames; hızlı, yerel ve "daha iyi görünsün" odaklıysa motionmaxxing.

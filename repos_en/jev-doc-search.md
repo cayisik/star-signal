@@ -6,6 +6,10 @@
 
 Finds which page of a 300-page report answers a question without using a vector database or embeddings (converting text into numerical vectors). PageIndex turns the document into a section → subsection → page tree; at each step, Jev (TypeSafe's selection-only model that generates no free text) makes a multiple-choice decision on "which branch?" and descends the tree. The repo is not a library, but a reference implementation consisting of two runnable scripts.
 
+**Setup.** See [requirements.txt](https://github.com/VectifyAI/jev-doc-search/blob/7b1008c437c8c9a88da8a427a76052fb0454977a/requirements.txt) for the declared environment. The dependency list includes `pageindex`, `typesafe-sdk`, `tiktoken` and `pypdf`.
+
+**Repository layout.** Of 12 files in the [inspected Git tree](https://github.com/VectifyAI/jev-doc-search/tree/7b1008c437c8c9a88da8a427a76052fb0454977a), 7 sit at the root. Leading directories by file count include `assets/` (5). The most frequent extensions under `assets/` account for 3 `.gif` and 2 `.png` files.
+
 ## Use cases
 
 - Finding a specific figure or tax item in annual financial reports (10-K, etc.)
@@ -37,6 +41,8 @@ Finds which page of a 300-page report answers a question without using a vector 
 - **Data as of 2026-12-22:** Stars: **172** · Forks: **10** · Open issues/PRs: **0** · Last commit: **2026-10-02** · Latest release: **none** · Last push: 2026-10-03 · Archived: no
 - Assessment (2026-12-22): **maintained** — Last commit 2026-10-02 and last push 2026-10-03; past the 30-day threshold but within 90 days, no release and 0 open issues.
 
+**Development history.** The [21 commits examined on the default branch](https://github.com/VectifyAI/jev-doc-search/commits/7b1008c437c8c9a88da8a427a76052fb0454977a/) span 3 distinct dates from 2026-09-30 through 2026-10-02. Of these, 2 have multiple parents. These dates describe Git history. Check your release tag to determine which changes made it into a distributed build.
+
 ## Best practices
 
 - **Scenario:** Q&A on a single long PDF → **How to use:** Upload the PDF on the first query and save the returned `doc_id`; pass `doc_id` instead of the PDF on subsequent queries to avoid re-indexing costs
@@ -44,6 +50,10 @@ Finds which page of a 300-page report answers a question without using a vector 
 - **Scenario:** Integrating into your own product → **How to use:** Instead of copying the code verbatim, adopt the patterns: build an index with PageIndex and implement the "small Choice at each level + beam K + Noul verification" flow with your own LLM
 - **Scenario:** High accuracy on sensitive financial documents → **How to use:** Raise the `BEAM` (branch width) and `VERIFY_MIN` (0.5 acceptance threshold) constants in `tree_search.py`; accuracy improves at a slight cost/latency trade-off
 - **Scenario:** Generating final answer text for end users → **How to use:** Search only gives you the page; pass the retrieved page to an LLM (as in the README) to write the answer — build a two-stage flow
+
+**Worked example.** Use a PDF whose printed numbering differs from file order. Search a term in the contents and body. Verify the supporting sentence on the returned page.
+
+Related source — [page_search.py](https://github.com/VectifyAI/jev-doc-search/blob/7b1008c437c8c9a88da8a427a76052fb0454977a/page_search.py).
 
 ## Alternatives
 

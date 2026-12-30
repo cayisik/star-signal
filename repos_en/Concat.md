@@ -5,6 +5,8 @@
 ## What does it do?
 Concat is a local video editor running on macOS, Windows, Linux, and Android with no watermarks, accounts, subscriptions, or uploads. It offers auto-captions, audio separation, text-to-speech and voice cloning, background removal, keyframes, 100+ effects/transitions, and exports up to 4K; once downloaded, AI models run offline and footage never leaves your disk. An embedded MCP server (`concat --mcp`) and JSON-RPC API also let AI agents and scripts edit videos programmatically. It is still in beta (README: "it works, though it still has rough edges"). Building from source requires Rust 1.93+, FFmpeg 7+ dev libraries, cmake, and a C++ compiler.
 
+**Repository layout.** Of 2308 files in the [inspected Git tree](https://github.com/jub0t/Concat/tree/09ec953ff2f3f3659065399c3db1dceb04acd150), 16 sit at the root. Leading directories by file count include `src/` (2061), `assets/` (71) and `android-native/` (64). The most frequent extensions under `src/` account for 588 `.rs`, 357 `.toml` and 211 `.h` files. 66 source files match test naming patterns, including [src/crates/concat-mcp/tests/e2e.rs](https://github.com/jub0t/Concat/blob/09ec953ff2f3f3659065399c3db1dceb04acd150/src/crates/concat-mcp/tests/e2e.rs) and [src/crates/concat-doc/tests/file.rs](https://github.com/jub0t/Concat/blob/09ec953ff2f3f3659065399c3db1dceb04acd150/src/crates/concat-doc/tests/file.rs). This counts files, not test cases or coverage. There are 10 GitHub Actions definitions. See [.github/workflows/ci.yml](https://github.com/jub0t/Concat/blob/09ec953ff2f3f3659065399c3db1dceb04acd150/.github/workflows/ci.yml) and [.github/workflows/nix.yml](https://github.com/jub0t/Concat/blob/09ec953ff2f3f3659065399c3db1dceb04acd150/.github/workflows/nix.yml) for triggers and runner environments.
+
 ## Use cases
 - Cutting short vertical videos for TikTok, Reels, and Shorts without watermarks or accounts
 - Editing YouTube videos, tutorials, and screen recordings on a multi-track timeline
@@ -38,6 +40,10 @@ Concat is a local video editor running on macOS, Windows, Linux, and Android wit
 - **Privacy-sensitive work:** Work offline by default; download models once via Settings and disconnect from the network—your footage stays on disk.
 - **Agent-assisted editing:** Start the MCP server with `concat --mcp` to hand timeline work to an agent, or wire your own scripts to the JSON-RPC API.
 - **Risk mitigation:** Run a short test export first on large projects, turn on proxies, verify you're on the latest release (v0.2.14+), and try changing the output filename if an export stalls.
+
+**Worked example.** Trim half a second through both UI and agent in separate copies. Compare exported frame count and a distinct waveform transient.
+
+Related source — [LICENSING.md](https://github.com/jub0t/Concat/blob/09ec953ff2f3f3659065399c3db1dceb04acd150/LICENSING.md).
 
 ## Alternatives
 - **CapCut** — if you want ready-made templates, stock assets, and cloud workflows without subscription, watermark, or privacy concerns

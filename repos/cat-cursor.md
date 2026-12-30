@@ -5,6 +5,8 @@
 ## Ne işe yarar?
 Cat Cursor, Mac (macOS 14+, Apple Silicon/Intel) ve Windows 10/11'de sistem imlecini fareyi kovalayan animasyonlu bir kediyle değiştirir; tilki, tavşan, 12 hazır karakter ve Mac'e özel 6 süper kahraman da vardır. Tık, kaydırma, mırlama ve baş dönmesi gibi tepkilere yumuşak ses efektleri ekler, boş bırakınca ip yumruğu, kurmalı fare, tüy ya da peluş balıkla oynatır. Kendi karakterinizi renk/göz/kulak/kuyruk/aksesuar, emoji ya da kendi resminizle yapabilirsiniz; uygulama izin istemez, internete çıkmaz ve Ctrl-Alt-Shift-C (Mac: Control-Option-Command-C) ile açılıp kapanır.
 
+**Depo yapısı.** [İncelenen sürümde](https://github.com/brocketdesign/cat-cursor/tree/320436985a25f86e9e4518ab54f4dce4d7f83117) GitHub tarafından listelenen 79 dosyanın 3 tanesi doğrudan kökte. Dosya sayısına göre öne çıkan dizinler `windows/` (21), `Sources/` (18) ve `Sounds/` (11). `windows/` altında en sık görülen uzantıların dağılımı 18 `.cs`, 1 `.csproj` ve 1 `.manifest`. GitHub Actions için 2 iş akışı tanımı var. [.github/workflows/windows.yml](https://github.com/brocketdesign/cat-cursor/blob/320436985a25f86e9e4518ab54f4dce4d7f83117/.github/workflows/windows.yml) ve [.github/workflows/languages.yml](https://github.com/brocketdesign/cat-cursor/blob/320436985a25f86e9e4518ab54f4dce4d7f83117/.github/workflows/languages.yml) üzerinden hangi olayın otomasyonu başlattığına ve çalıştığı ortama bakabilirsiniz.
+
 ## Kullanım alanları
 - Gündelik masaüstüne eğlence: fareyi kovalayan kedi, tık/kaydırma tepkileri ve kapatılabilir sesler
 - Kişisel imleç karakteri: 12 karakter, 6 süper kahraman (şimdilik Mac), pelerin/kostüm/güç ekleme
@@ -38,6 +40,10 @@ Cat Cursor, Mac (macOS 14+, Apple Silicon/Intel) ve Windows 10/11'de sistem imle
 - **Senaryo:** Ofiste rahatsız etmeden kullanma → **Nasıl kullanılır:** Uygulama simgesi menüsünden sesleri kapatın, **Cursor** sekmesinden sesi kısın; oyuncağı "hiçbir şey"e alın, Control-Alt-Shift-C ile anında kapatın
 - **Senaryo:** Kendi karakterini/dilini yapma → **Nasıl kullanılır:** Renk/deseni değiştirin ya da kendi resminizi yükleyin; dil için konuşma balonundan **Create a language…** ile metin dosyasını çevirip **Add a language…** ile ekleyin
 - **Senaryo:** Kaldırma → **Nasıl kullanılır:** Simge menüsünden çıkın, dosyayı silin; başka ayar/iz kalmaz, normal imleç geri gelir
+
+**Uygulama örneği.** İmlecin görünen pati ucuyla gerçek tıklama noktasını küçük hedeflerde karşılaştırın. İkinci monitöre geçerken ölçek değişiyorsa aynı denemeyi yineleyin. Metin seçimi ve pencere kenarını tutma sırasında sistem işaretlerinin okunur kalması önemlidir.
+
+İlgili kaynak — [Languages/check.py](https://github.com/brocketdesign/cat-cursor/blob/320436985a25f86e9e4518ab54f4dce4d7f83117/Languages/check.py).
 
 ## Alternatifler
 - **Cursorful / Cursor Lab gibi imleç özelleştirme uygulamaları** — Yalnızca imleç şekli/rengi değiştirmek ve olgun ürün desteği istiyorsanız; animasyonlu kedi ve oyuncaklar onlarda yok

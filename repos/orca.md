@@ -5,6 +5,8 @@
 ## Ne işe yarar?
 Orca, kendi aboneliklerinle kullandığın CLI kodlama ajanlarını (Claude Code, Codex, OpenCode, Grok, Cursor ve daha fazlası) aynı arayüzden başlatıp yönetmeni sağlayan bir masaüstü uygulaması. Her ajanı ayrı bir git worktree'sinde izole çalıştırır; diff inceleme, tarayıcı, terminal ve görev listesi aynı pencerede durur. Kendi modelini sunmaz: ajanları ve faturalarını sen getirirsin. Desktop (macOS/Windows/Linux), mobil (iOS/Android), uzak SSH/VM runtime ve bir CLI içerir.
 
+**Depo yapısı.** [İncelenen sürümde](https://github.com/stablyai/orca/tree/e8c9a6b6bdaf1ba856ecb6f47db50eb2860d7345) GitHub tarafından listelenen 51424 dosyanın 15 tanesi doğrudan kökte. Dosya sayısına göre öne çıkan dizinler `src/` (43728), `mobile/` (4730) ve `config/` (1104). `src/` altında en sık görülen uzantıların dağılımı 38118 `.ts`, 4779 `.tsx` ve 328 `.json`. Test adlandırmasına uyan 5245 kaynak dosyası arasında [tests/playwright.config.ts](https://github.com/stablyai/orca/blob/e8c9a6b6bdaf1ba856ecb6f47db50eb2860d7345/tests/playwright.config.ts) ve [tests/playwright-is-agent.ts](https://github.com/stablyai/orca/blob/e8c9a6b6bdaf1ba856ecb6f47db50eb2860d7345/tests/playwright-is-agent.ts) bulunuyor. Bu sayı test senaryosu adedini veya kapsama oranını vermiyor. GitHub Actions için 66 iş akışı tanımı var. [.github/workflows/pr.yml](https://github.com/stablyai/orca/blob/e8c9a6b6bdaf1ba856ecb6f47db50eb2860d7345/.github/workflows/pr.yml) ve [.github/workflows/e2e.yml](https://github.com/stablyai/orca/blob/e8c9a6b6bdaf1ba856ecb6f47db50eb2860d7345/.github/workflows/e2e.yml) üzerinden hangi olayın otomasyonu başlattığına ve çalıştığı ortama bakabilirsiniz.
+
 ## Kullanım alanları
 - Aynı repoda birden çok ajanı paralel worktree'lerde çalıştırma
 - Ajan çıktısını diff üzerinde satır satır inceleyip notu doğrudan ajana geri gönderme
@@ -33,12 +35,22 @@ Orca, kendi aboneliklerinle kullandığın CLI kodlama ajanlarını (Claude Code
 - **Veri tarihi 2026-12-22:** Yıldız: **202.953** · Fork: **13.161** · Açık issue/PR: **15.352** · Son commit: **2026-12-22** · Son sürüm: **v1.4.318** (2026-12-22) · Son push: 2026-12-22 · Arşiv: hayır
 - Değerlendirme (2026-12-22): **aktif** — Son commit ve son push 2026-12-22'de (2026-12-22), aynı gün v1.4.318 sürümü yayınlandı; 202.953 yıldızlı repo günde birden çok sürüm çıkarıyor ve 15.352 açık issue/PR birikmiş durumda.
 
+**Geliştirme geçmişi.** [Ana dalda incelenen 30 kayıt](https://github.com/stablyai/orca/commits/e8c9a6b6bdaf1ba856ecb6f47db50eb2860d7345/) aynı güne (2026-12-30) ait. Bu kayıtlarda birden çok üst commit içeren bir birleştirme bulunmuyor. İlk yükleme sırasında yapılan düzeltmeler, kullanıcıların daha sonra bildireceği hatalara ne kadar hızlı yanıt verileceğini göstermiyor.
+
+- [2026-12-30 · e8c9a6b](https://github.com/stablyai/orca/commit/e8c9a6b6bdaf1ba856ecb6f47db50eb2860d7345) — 1 dosyada 1 satır eklenmiş, 0 satır silinmiş. Değişen dosyalar — `config/unused-file-baseline.txt`.
+
+- [2026-12-30 · 377ba76](https://github.com/stablyai/orca/commit/377ba76854f9c45f64dbd0477b160ec6bf1ed328) — 29 dosyada 1291 satır eklenmiş, 204 satır silinmiş. Satır farkının en yüksek olduğu iki dosya `src/renderer/src/components/editor/save/queue/editor-save-wake.test.ts` ve `src/renderer/src/components/editor/save/queue/editor-save-queue.ts`.
+
 ## Best practices
 - **Senaryo:** Tek repoda 3-4 bağımsız görev → her görevi ayrı worktree'ye ver; aynı dosyaya dokunacaklarsa tek koordinatör ajanda topla.
 - **Senaryo:** Büyük ve bölünebilir iş → orchestration ile koordinatör ajana ver; işi işçilere dağıtsın, sonuçları tek yerde toplasın.
 - **Senaryo:** Kod incelemesi → diff'e satır notu bırak ve notu ajana gönder; commit/PR metnini diff'ten ürettir.
 - **Senaryo:** Uzun süren işler → remote SSH/VM'de çalıştır, laptop kapalıyken sürsün; telefondan kontrol et.
 - **Senaryo:** Tekrarlayan bakım → bot schedule/trigger kur (PR açılınca, check fail olunca); botun `SOUL.md` ve `MEMORY.md` dosyalarını düzenle.
+
+**Uygulama örneği.** İki ajana sırasıyla bir arayüzü değiştirme ve o arayüzü kullanan testi inceleme işi verin. İkinci ajanın hangi commit’i gördüğünü kaydedin. İlk iş tamamlandığında eski sürüm için yazılmış incelemeyi yeni sürümün onayı gibi kullanmayın. Mobil bildirimden dönerken doğru çalışma alanını doğrulayın.
+
+İlgili kaynak — [Casks/orca.rb](https://github.com/stablyai/orca/blob/e8c9a6b6bdaf1ba856ecb6f47db50eb2860d7345/Casks/orca.rb).
 
 ## Alternatifler
 - **Conductor** — sadece macOS, kapalı kaynak ve yeni kullanıcıya kapalı; tek Mac'te odaklı bir döngü istiyorsan (artık önerilmez).

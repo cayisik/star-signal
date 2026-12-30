@@ -5,6 +5,10 @@
 ## What does it do?
 Grok Build (`grok`) is SpaceXAI's terminal-based AI coding agent: it understands codebases, edits files, runs shell commands, searches the web, and manages long-running jobs. The same agent runs across three surfaces — an interactive full-screen/mouse-enabled TUI, a headless mode for scripts/CI, and ACP (Agent Client Protocol) for embedding into editors. This repo contains the Rust source for the `grok` CLI/TUI and agent runtime; code is periodically synced here from the company's closed monorepo.
 
+**Setup.** See [Cargo.toml](https://github.com/xai-org/grok-build/blob/2bdd1d6a6369de0e8c68132ea4539e9abd9e14a8/Cargo.toml) for the declared environment. The dependency list includes `agent-client-protocol`, `alacritty_terminal`, `ansi-to-tui`, `ansi-width` and `anstyle`.
+
+**Repository layout.** Of 4487 files in the [inspected Git tree](https://github.com/xai-org/grok-build/tree/2bdd1d6a6369de0e8c68132ea4539e9abd9e14a8), 12 sit at the root. Leading directories by file count include `crates/` (4384), `third_party/` (77) and `prod/` (12). The most frequent extensions under `crates/` account for 3612 `.rs`, 258 `.json` and 247 `.md` files. 1103 source files match test naming patterns, including [crates/common/xai-test-utils/src/env.rs](https://github.com/xai-org/grok-build/blob/2bdd1d6a6369de0e8c68132ea4539e9abd9e14a8/crates/common/xai-test-utils/src/env.rs) and [crates/common/xai-test-utils/src/git.rs](https://github.com/xai-org/grok-build/blob/2bdd1d6a6369de0e8c68132ea4539e9abd9e14a8/crates/common/xai-test-utils/src/git.rs). This counts files, not test cases or coverage.
+
 ## Use cases
 - Working interactively with an agent in a repo: planning, editing code, running commands, rolling back with checkpoints
 - Running one-shot tasks in scripts and CI pipelines in headless mode (`grok -p`)
@@ -38,6 +42,10 @@ Grok Build (`grok`) is SpaceXAI's terminal-based AI coding agent: it understands
 - **Scenario:** Accountless use with your own model → **How to use:** Define a custom model + endpoint in `~/.grok/config.toml` and switch via `/model` inside the session so you don't depend on an xAI subscription or quota pool.
 - **Scenario:** Migrating from Claude Code/Codex → **How to use:** Your `AGENTS.md`, hook, and MCP settings in the same repo are already read; bring over old context using session resume commands (`/import-claude`, `/resume-codex`) and start in plan mode by commenting on steps.
 - **Scenario:** Inspecting or forking the source → **How to use:** Have DotSlash installed and launch the TUI with `cargo run -p xai-grok-pager-bin`; know that since contributions are closed, you will need to maintain changes in your own fork.
+
+**Worked example.** Close a session after one edit. Compare the recalled plan with the on-disk diff before repeating incomplete commands.
+
+Related source — [SOURCE_REV](https://github.com/xai-org/grok-build/blob/2bdd1d6a6369de0e8c68132ea4539e9abd9e14a8/SOURCE_REV).
 
 ## Alternatives
 - **Claude Code** — if the hardest tasks and top benchmark scores are your priority (closed source, starts at $20/month)

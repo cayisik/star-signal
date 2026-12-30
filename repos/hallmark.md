@@ -5,6 +5,8 @@
 ## Ne işe yarar?
 Claude Code, Codex, Cursor ve OpenCode için yazılmış bir tasarım skill'i. Sayfayı kurarken 50 materyallik katalogdan üç tema seçiyor, sayfayı "ziyaretçinin ne için geldiği" etrafında kuruyor ve sonucu **gerçek bir tarayıcıda** lint ediyor. Lint kuralları "makine üretimi gibi okunan" işaretlere karşı: her başlığın üstündeki eyebrow, tracked-caps etiketler, başlıkta tek renkli kelime, boş çerçevelerden oluşan sayfa, ekranı tutmayan hero, her sayfanın sonundaki e-posta kaydı, hiçbir yere göndermeyen "teşekkürler" formu. Son sözü temiz bağlamlı bir gözden geçirici söylüyor. Together AI yapımı.
 
+**Depo yapısı.** [İncelenen sürümde](https://github.com/Nutlope/hallmark/tree/04977e15f3dfd6ee4b74c887dac3eb52665d6c92) GitHub tarafından listelenen 860 dosyanın 9 tanesi doğrudan kökte. Dosya sayısına göre öne çıkan dizinler `site/` (627), `skills/` (187) ve `eval/` (14). `site/` altında en sık görülen uzantıların dağılımı 215 `.css`, 182 `.webp` ve 125 `.jpg`. Test adlandırmasına uyan 4 kaynak dosyası arasında [skills/hallmark/scripts/theme.test.mjs](https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/skills/hallmark/scripts/theme.test.mjs) ve [skills/hallmark/scripts/capture.test.mjs](https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/skills/hallmark/scripts/capture.test.mjs) bulunuyor. Bu sayı test senaryosu adedini veya kapsama oranını vermiyor. GitHub Actions için 1 iş akışı tanımı var. [.github/workflows/verify.yml](https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/.github/workflows/verify.yml) üzerinden hangi olayın otomasyonu başlattığına ve çalıştığı ortama bakabilirsiniz.
+
 ## Kullanım alanları
 - Landing page / pazarlama sayfası üretiminde "AI slop" görünümünü elemek.
 - Mevcut bir sayfayı isimle yeniden tasarlatmak veya audit ettirmek.
@@ -32,12 +34,18 @@ Claude Code, Codex, Cursor ve OpenCode için yazılmış bir tasarım skill'i. S
 - **Veri tarihi 2026-12-23:** Yıldız: **72.184** · Fork: **4.193** · Açık issue/PR: **100** (43 issue + 57 PR) · Son commit: **2026-11-11** · Son sürüm: **yok** · Son push: 2026-11-11 · Arşiv: hayır
 - Değerlendirme (2026-12-23): **bakımda** — son commit ve son push 2026-11-11, sürüm etiketi yok; ekim sonundaki aktif temponun ardından 6 haftadır yeni commit gelmiyor.
 
+**Geliştirme geçmişi.** [Ana dalda incelenen 30 kayıt](https://github.com/Nutlope/hallmark/commits/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/) 2026-10-30 ile 2026-11-11 arasındaki 9 ayrı güne dağılıyor. Bunların 19 tanesi birden fazla üst commit içeren birleştirme kaydı. Bu pencere en yeni 30 kayıtla sınırlı. Daha eski sürümlerin yayın aralığını bu örneklemden çıkarmak doğru olmaz.
+
 ## Best practices
 - **Senaryo:** İlk kurulum → **Nasıl kullanılır:** Repoyu klonlayıp yalnızca skill dosyalarını ve ihtiyacın olan temaları projeye al; 233 MB'ın tamamını ajan bağlamına verme.
 - **Senaryo:** Kalite kapısı → **Nasıl kullanılır:** Floor katmanını CI'da zorunlu adım yap (kontrast/focus/reduced-motion); geçmeyen çıktı merge edilmesin.
 - **Senaryo:** Marka uyumu → **Nasıl kullanılır:** Tema kataloğunu kendi renk/tipografi token'larınla daralt; lint kurallarını ekip standardına göre gevşet, körü körüne kapatma.
 - **Senaryo:** Yeniden tasarım → **Nasıl kullanılır:** "audit" adımını önce çalıştır, bulguları liste olarak al, sonra tek tek düzelt; tek seferde tüm sayfayı yeniden ürettirme.
 - **Senaryo:** Gözden geçirme → **Nasıl kullanılır:** Reviewer'ı temiz bağlamda çalıştır (yeni oturum), aksi halde aynı önyargıyla onaylar.
+
+**Uygulama örneği.** Aynı brief için iki tema seçin ve gerçek uzunlukta başlık, boş durum ve hata metni ekleyin. Tasarım puanı değiştiğinde hangi kuralın sonucu etkilediğini inceleyin. Başlık kesiliyorsa özgün görünen bir tema bile kullanım koşulunu karşılamaz.
+
+İlgili kaynak — [eval/briefs.json](https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/eval/briefs.json).
 
 ## Alternatifler
 - **impeccable** — aynı problem uzayında ama komut sözlüğü (polish/bolder/critique/audit) ve 20+ ajan desteğiyle; Rust tabanlı araçları var.

@@ -5,6 +5,10 @@
 ## Ne işe yarar?
 p5.js ve p5.brush üzerine kurulu; "Clawd" karakterinin 31 hazır duygu pozu, 5 temel görünüm açısı, animasyon kuralları ve headless render altyapısını tek repoda toplayan bir başlangıç kiti. Amaç, Claude Code gibi bir kodlama ajanına `ANIMATION_GUIDE.md`'yi okutup doğal dille ("Clawd kelebek yakalamaya çalışsın") 10–15 saniyelik, el boyaması hissi veren bir çizgi film ürettirmek. Ajan storyboard yazıyor, sahne sahne kodluyor, contact sheet ile kendi işini kontrol ediyor ve Chrome + ffmpeg ile `out/video.mp4` çıkarıyor.
 
+**Kurulum notu.** [package.json](https://github.com/JohnHeibel/ClaudeAnimationBase/blob/0ac8bf2b31942376cb6b8c4074715595d512acd2/package.json) içinde tanımlanan çalışma koşullarına bakın. Bağımlılık bildiriminde `p5`, `p5.brush` ve `puppeteer-core` yer alıyor.
+
+**Depo yapısı.** [İncelenen sürümde](https://github.com/JohnHeibel/ClaudeAnimationBase/tree/0ac8bf2b31942376cb6b8c4074715595d512acd2) GitHub tarafından listelenen 18 dosyanın 9 tanesi doğrudan kökte. Dosya sayısına göre öne çıkan dizinler `src/` (6) ve `docs/` (3). `src/` altında en sık görülen uzantıların dağılımı 6 `.js`.
+
 ## Kullanım alanları
 - Kısa animasyon, müzik videosu ve sosyal medya klipleri için hızlı prototip
 - Storyboard → sahne kodu → MP4 akışını öğrenmek veya öğretmek
@@ -34,12 +38,18 @@ p5.js ve p5.brush üzerine kurulu; "Clawd" karakterinin 31 hazır duygu pozu, 5 
 - **Veri tarihi 2026-12-22:** Yıldız: **3.747** · Fork: **386** · Açık issue/PR: **8** · Son commit: **2026-09-24** · Son sürüm: **yok** · Son push: 2026-09-24 · Arşiv: hayır
 - Değerlendirme (2026-12-22): **bakımda** — son commit 2026-09-24, release yok; lansman sonrası kod durmuş, 8 açık issue/PR birikmiş.
 
+**Geliştirme geçmişi.** [Ana dalda incelenen 15 kayıt](https://github.com/JohnHeibel/ClaudeAnimationBase/commits/0ac8bf2b31942376cb6b8c4074715595d512acd2/) 2026-09-23 ile 2026-09-24 arasındaki 2 ayrı güne dağılıyor. Bunların 2 tanesi birden fazla üst commit içeren birleştirme kaydı. Bu tarihler kodun ana dala girdiği zamanı gösteriyor. Dağıtım paketine hangi değişikliklerin alındığını öğrenmek için kullandığınız sürümün etiketine bakın.
+
 ## Best practices
 - **Senaryo:** 15 saniyelik tek fikirli klip → **Nasıl kullanılır:** önce `STORYBOARD.md` yazdır (logline, dünya, motif, shot listesi ve her shot için "reads"); kod yazdırmadan storyboard'u onayla.
 - **Senaryo:** Görsel hataları erken yakalama → **Nasıl kullanılır:** her shot için `--sheet`, hareket/geçiş için `--strip`, yüzler için `--crop` çalıştır; 24 fps'te 1 saniye = 24 kare hesabıyla her "read"in kaç kare aldığını say.
 - **Senaryo:** Yavaş donanım → **Nasıl kullanılır:** su bazlı `fill`'leri azaltıp `wash` ile değiştirt; `--frames --workers=4` ile resume edilebilir üret, sonra `--encode`; Linux'ta `gpu_probe.mjs` ile doğru GL bayrağını bul.
 - **Senaryo:** Kendi karakterin → **Nasıl kullanılır:** `src/clawd.js`'deki view/emotion sözleşmesini koruyup yeni karakteri aynı `paint()`/`inkLine()` kurallarıyla çiz; model sheet'leri `docs/` altına ekle.
 - **Senaryo:** Uzun veya parçalı üretim → **Nasıl kullanılır:** sahneleri ayrı `src/scenes/*.js` dosyalarında tut, `duration/bpm/offset` değerlerini `src/config.js`'ten yönet; global state, `Math.random()` ve kare kare fizik kullanma.
+
+**Uygulama örneği.** Özgün bir figürün profil ve ön görünümünde omuz, göz ve ayak hizalarını işaretleyin. Pozlar arasında geçerken gövde hacmi değişiyorsa ara kare eklemeden önce ana çizimleri düzeltin. Sabit zeminde ayağın kaymadığını kontrol edin.
+
+İlgili kaynak — [ANIMATION_GUIDE.md](https://github.com/JohnHeibel/ClaudeAnimationBase/blob/0ac8bf2b31942376cb6b8c4074715595d512acd2/ANIMATION_GUIDE.md).
 
 ## Alternatifler
 - **Remotion** — React/TypeScript ile veri odaklı, öngörülebilir video üretimi; el boyaması estetiği yok.

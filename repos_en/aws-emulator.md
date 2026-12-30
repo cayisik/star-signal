@@ -5,6 +5,8 @@
 ## What does it do?
 AWS Emulator is a server/program that responds locally to APIs for over 200 AWS services; point the AWS CLI or SDK to it via `AWS_ENDPOINT_URL` and your application runs without ever reaching real AWS. No account, credentials, or fees are required; state is held in memory and resets when the process exits. It runs in three modes: a local server on Linux (`https://127.0.0.1:9297`), Docker on macOS/Windows, and an "embedded" mode in Rust projects that provides each test with its own isolated copy. Published by AWS; nearly all of the code is written by automated agent teams and merged through automated test gates without human intervention. PRs are not accepted; feedback goes through issues.
 
+**Setup.** See [Cargo.toml](https://github.com/aws/aws-emulator/blob/91f0f5360c5cb9ecd578e122f5ae585c0f6ed45e/Cargo.toml) for the declared environment. The dependency list includes `service-com-amazonaws-abusesignal-abusereportapi`, `service-com-amazonaws-accessanalyzer-accessanalyzer`, `service-com-amazonaws-account-account`, `service-com-amazonaws-accountaccess-awsaccountaccess` and `service-com-amazonaws-accountaccessruntime-awsaccountaccessruntime`.
+
 ## Use cases
 - Running and end-to-end testing a serverless/cloud app (Lambda, SQS, DynamoDB, S3, etc.) locally and in CI without paying real AWS bills
 - Letting coding agents (Kiro, Claude Code, etc.) develop in a trial-and-error loop without touching a real AWS account
@@ -32,12 +34,18 @@ AWS Emulator is a server/program that responds locally to APIs for over 200 AWS 
 - **Data as of 2026-12-22:** Stars: **11,100** · Forks: **629** · Open issues/PRs: **601** · Last commit: **2026-12-22** · Latest release: **v1.0.1355** (2026-12-22) · Last push: 2026-12-22 · Archived: no
 - Assessment (2026-12-22): **active** — last commit, last push and latest release v1.0.1355 were published 2026-12-22; a multi-release-per-day stream continues, 601 open issues/PRs should be watched.
 
+**Development history.** The [30 commits examined on the default branch](https://github.com/aws/aws-emulator/commits/91f0f5360c5cb9ecd578e122f5ae585c0f6ed45e/) fall on a single date, 2026-12-30. Of these, 0 have multiple parents. Initial upload fixes are a weak predictor of future response times.
+
 ## Best practices
 - **Pilot: check scores for the services you use:** Inspect the per-service "k/n" scores on the Releases page and `issues/things-that-do-not-work/`; move only high-scoring services to the emulator and keep the rest on a real AWS sandbox.
 - **Isolated local runs:** `unset` `AWS_ACCESS_KEY_ID`/`AWS_SECRET_ACCESS_KEY`/`AWS_SESSION_TOKEN`/`AWS_PROFILE` in your local shell and use `AWS_ENDPOINT_URL=https://127.0.0.1:9297` along with the credentials/CA files the emulator writes under `~/.aws/emulator/9297/` so requests never accidentally hit a real account.
 - **Telemetry and Docker in CI:** Set `EMULATOR_TELEMETRY=off`; run via Docker on macOS/Windows runners; restart the process before each test run since state is in-memory and non-persistent.
 - **Embedded mode in Rust projects:** Add `aws-emulator-embedded` as a dev-dependency, share a single `CARGO_TARGET_DIR`, and pin the version; cache `target/` or use `sccache` in CI since the first build takes a long time.
 - **Report missing behavior via issues:** When hitting a 501 or discrepancy, include service, operation, SDK version, and expected/actual responses in an issue; don't try sending a PR, as submissions are closed.
+
+**Worked example.** Create, delete and recreate a sample resource. Verify clean state and validate real service quotas separately.
+
+Related source — [Cargo.toml](https://github.com/aws/aws-emulator/blob/91f0f5360c5cb9ecd578e122f5ae585c0f6ed45e/Cargo.toml).
 
 ## Alternatives
 - **LocalStack** — if you want a more mature, broadly community-backed emulator with closer IAM behavior (has paid tiers)

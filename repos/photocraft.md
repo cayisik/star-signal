@@ -5,6 +5,8 @@
 ## Ne işe yarar?
 PhotoCraft, Adobe Photoshop'un "temiz oda" (clean-room) yeniden yazımı: menüler, kısayollar, paneller ve araçlar Photoshop'takine benzer; katmanlar, maskeler, 16 canlı ayar katmanı, katman stilleri, metin, vektör şekiller, fırçalar ve gerçek `.psd` dosyalarını okuma/yazma sunar. Electron değil, tamamen yerel Rust uygulaması; GPU sentezi wgpu (Metal/Vulkan/DX12/WebGPU) üzerinde, çevrimdışı çalışır, abonelik ve hesap gerekmez. macOS, Windows, Linux, FreeBSD ve kendi sunucunda barındırabileceğin WebAssembly (tarayıcı) sürümü var. Her eylem bir komut olduğu için aynı motor GUI, CLI, JSON kontrol kanalı ve MCP sunucusundan sürülebilir.
 
+**Kurulum notu.** [Cargo.toml](https://github.com/storytold/photocraft/blob/6b06462afe9f6871aa33aaf60be83b26f4c0d745/Cargo.toml) içinde tanımlanan çalışma koşullarına bakın. Bildirilen sürüm koşulu — `Rust 1.95`. Bağımlılık bildiriminde `craft`, `craft-font-catalog`, `craft-font-manager`, `craft-tracked` ve `craft-ui-macros` yer alıyor.
+
 ## Kullanım alanları
 - Photoshop düzenine alışkın kullanıcının aboneliksiz, çevrimdışı fotoğraf/grafik düzenleme denemesi (katmanlı PSD açıp düzenleyip dışa aktarma)
 - `.psd` dosyalarını açma, katman/maske/ayar katmanı yapısını koruma ve geri kaydetme (projenin kendi ölçümüne göre 309 test dosyasından 307'si yeniden kaydetmede aynı görünüyor)
@@ -30,12 +32,18 @@ PhotoCraft, Adobe Photoshop'un "temiz oda" (clean-room) yeniden yazımı: menül
 - **Veri tarihi 2026-12-22:** Yıldız: **85.460** · Fork: **14.811** · Açık issue/PR: **6.505** · Son commit: **2026-12-22** · Son sürüm: **v0.24.6** (2026-12-10) · Son push: 2026-12-22 · Arşiv: hayır
 - Değerlendirme (2026-12-22): **aktif** — son commit ve push 2026-12-22, son sürüm 2026-12-10 (v0.24.6, 2026-12-10); 30 Eylül 2026'da açılan proje hâlâ "early alpha" ve 6.505 açık issue/PR taşıyor.
 
+**Geliştirme geçmişi.** [Ana dalda incelenen 30 kayıt](https://github.com/storytold/photocraft/commits/6b06462afe9f6871aa33aaf60be83b26f4c0d745/) 2026-12-29 ile 2026-12-30 arasındaki 2 ayrı güne dağılıyor. Bunların 25 tanesi birden fazla üst commit içeren birleştirme kaydı. Bu pencere en yeni 30 kayıtla sınırlı. Daha eski sürümlerin yayın aralığını bu örneklemden çıkarmak doğru olmaz.
+
 ## Best practices
 - **Senaryo:** PSD teslimini denetleme → **Nasıl kullanılır:** Orijinali yedekle, PhotoCraft'ta aç, katman/maske/ayar yapısını kontrol et, .psd olarak kaydet ve sonucu Photoshop'ta (ya da Photopea'da) geri açıp karşılaştır.
 - **Senaryo:** Toplu temel düzenlemeler → **Nasıl kullanılır:** GUI yerine `photocraft-cli` ile betik çalıştır; önce tek dosyada eğri/levels çıktısını piksel karşılaştırması yap, sonra partiyi başlat.
 - **Senaryo:** Photoshop alışkanlığını taşıma → **Nasıl kullanılır:** Kısayolları yeniden öğrenme; ⌘J/⇧⌘D gibi kas hafızan aynen çalışır, eksik araçları ROADMAP/parity listesinden önceden kontrol et.
 - **Senaryo:** Linux'ta kurulum → **Nasıl kullanılır:** Başlamadan önce `xdg-desktop-portal` + GTK/KDE/GNOME yedeğini kur; Wayland yerine XWayland oturumunu dene, dosya açmayı menüden yap.
 - **Senaryo:** Hassas görseller → **Nasıl kullanılır:** Bulut tabanlı editör yerine yerel sürümü kullan; akıllı seçim ve filtreler cihazda kalır, web sürümünde otomatik kaydetme olmadığını unutma.
+
+**Uygulama örneği.** Katman maskesi ve düzenlenebilir metin içeren bir PSD kopyasını açıp kaydedin. İlk görüntü aynı görünse bile metnin yeniden düzenlenebildiğini ve maskenin bağımsız kaldığını kontrol edin.
+
+İlgili kaynak — [ACCESSIBILITY.md](https://github.com/storytold/photocraft/blob/6b06462afe9f6871aa33aaf60be83b26f4c0d745/ACCESSIBILITY.md).
 
 ## Alternatifler
 - **GIMP / Krita** — olgun, günlük iş için güvenilir açık kaynak düzenleme istiyorsan (özellikle resim/RAW işlerinde)

@@ -5,6 +5,8 @@
 ## Ne işe yarar?
 Aurelio, kayıtlarını senin bilgisayarında (tek bir SQLite dosyasında) tutan bir servet yönetimi ve finansal planlama uygulamasıdır. Banka/broker varlıklarını, portföyünü (maliyet, kazanç, temettü), ETF'lerin gerçek içeriğini (look-through), borç/gayrimenkul ve nakit akışını tek yerde toplar. İsteğe bağlı AI danışman ("Ask Aurelio"), kendi OpenRouter anahtarınla çalışır ve her değişiklik önerisini onay kartı olarak sunar.
 
+**Depo yapısı.** [İncelenen sürümde](https://github.com/LosaLosSantos/aurelio-finance/tree/5c4d41bc6106746c5e9075d3c7895abb54391eec) GitHub tarafından listelenen 451 dosyanın 6 tanesi doğrudan kökte. Dosya sayısına göre öne çıkan dizinler `backend/` (246), `frontend/` (174) ve `wiki/` (18). `backend/` altında en sık görülen uzantıların dağılımı 239 `.py`, 1 `.example` ve 1 `.ini`. Test adlandırmasına uyan 194 kaynak dosyası arasında [backend/tests/test_fx.py](https://github.com/LosaLosSantos/aurelio-finance/blob/5c4d41bc6106746c5e9075d3c7895abb54391eec/backend/tests/test_fx.py) ve [backend/tests/conftest.py](https://github.com/LosaLosSantos/aurelio-finance/blob/5c4d41bc6106746c5e9075d3c7895abb54391eec/backend/tests/conftest.py) bulunuyor. Bu sayı test senaryosu adedini veya kapsama oranını vermiyor. GitHub Actions için 3 iş akışı tanımı var. [.github/workflows/ci.yml](https://github.com/LosaLosSantos/aurelio-finance/blob/5c4d41bc6106746c5e9075d3c7895abb54391eec/.github/workflows/ci.yml) ve [.github/workflows/publish-wiki.yml](https://github.com/LosaLosSantos/aurelio-finance/blob/5c4d41bc6106746c5e9075d3c7895abb54391eec/.github/workflows/publish-wiki.yml) üzerinden hangi olayın otomasyonu başlattığına ve çalıştığı ortama bakabilirsiniz.
+
 ## Kullanım alanları
 - Net değer takibi: bankalar, brokerlar, nakit ve borçların tek ekranda toplanması
 - Portföy takibi: pozisyon maliyeti, kâr/zarar, temettüler
@@ -42,6 +44,10 @@ Aurelio, kayıtlarını senin bilgisayarında (tek bir SQLite dosyasında) tutan
 - **Kendi gerçek verisiyle kullanan:** `backend/data.db`'yi düzenli yedekle (git'e ekleme); otomatik güncelleme öncesi kopya alınsa da yedeği sen de tut.
 - **ETF yatırımcısı:** Look-through ekranıyla fon çakışması kontrolü yap; Finary benzeri ücretli araçların yerel alternatifi olarak değerlendir.
 - **Erken benimseyen:** Tek ve birincil finans aracı yapma; önce paralel kullan, sürüm çıkışlarını takip ederek geçiş yap.
+
+**Uygulama örneği.** İki deneme hesabı arasındaki aktarımı örnek veriyle kaydedin. Toplam varlık değişmeden hesap bakiyelerinin ters yönde hareket etmesini bekleyin. Aynı işlemi tekrar içe aktarıp çift kayıt oluşmadığını doğrulayın.
+
+İlgili kaynak — [backend/pyproject.toml](https://github.com/LosaLosSantos/aurelio-finance/blob/5c4d41bc6106746c5e9075d3c7895abb54391eec/backend/pyproject.toml).
 
 ## Alternatifler
 - **Ghostfolio** — olgun, self-hosted portföy takibi; AI sohbet ve harcama takibi istemiyorsan

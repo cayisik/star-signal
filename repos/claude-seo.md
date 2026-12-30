@@ -5,6 +5,10 @@
 ## Ne işe yarar?
 Claude Code için yazılmış, SEO denetimi yapan bir eklenti/skill paketi. 26 alt beceri ve 19 uzmanlaşmış ajandan oluşuyor; teknik SEO, Core Web Vitals, E-E-A-T, Schema.org, yapay zeka aramaları (GEO/AEO), yerel SEO, e-ticaret ve uluslararası SEO başlıklarını kapsıyor. Agent readiness (Lighthouse) tarafına da bakıyor. Amaç hem Google'da sıralamayı hem de ChatGPT/Perplexity/Gemini gibi arayüzlerde alıntılanmayı iyileştirmek.
 
+**Kurulum notu.** [pyproject.toml](https://github.com/AgriciDaniel/claude-seo/blob/63e1a5905c709e2149f0143d6c29b67892baa140/pyproject.toml) içinde tanımlanan çalışma koşullarına bakın. Bildirilen sürüm koşulu — `Python >=3.11`. Bağımlılık bildiriminde `beautifulsoup4`, `requests`, `idna`, `lxml` ve `lxml_html_clean` yer alıyor.
+
+**Depo yapısı.** [İncelenen sürümde](https://github.com/AgriciDaniel/claude-seo/tree/63e1a5905c709e2149f0143d6c29b67892baa140) GitHub tarafından listelenen 646 dosyanın 20 tanesi doğrudan kökte. Dosya sayısına göre öne çıkan dizinler `tests/` (232), `skills/` (176) ve `scripts/` (73). `tests/` altında en sık görülen uzantıların dağılımı 230 `.py`, 1 `.txt` ve 1 `.json`. Test adlandırmasına uyan 230 kaynak dosyası arasında [tests/conftest.py](https://github.com/AgriciDaniel/claude-seo/blob/63e1a5905c709e2149f0143d6c29b67892baa140/tests/conftest.py) ve [tests/test_agentic.py](https://github.com/AgriciDaniel/claude-seo/blob/63e1a5905c709e2149f0143d6c29b67892baa140/tests/test_agentic.py) bulunuyor. Bu sayı test senaryosu adedini veya kapsama oranını vermiyor. GitHub Actions için 3 iş akışı tanımı var. [.github/workflows/ci.yml](https://github.com/AgriciDaniel/claude-seo/blob/63e1a5905c709e2149f0143d6c29b67892baa140/.github/workflows/ci.yml) ve [.github/workflows/v2.yml](https://github.com/AgriciDaniel/claude-seo/blob/63e1a5905c709e2149f0143d6c29b67892baa140/.github/workflows/v2.yml) üzerinden hangi olayın otomasyonu başlattığına ve çalıştığı ortama bakabilirsiniz.
+
 ## Kullanım alanları
 - Bir sitenin teknik SEO denetimi: crawl, indeksleme, site hızı, canonical, hreflang.
 - Core Web Vitals sorunlarını tespit edip önceliklendirmek.
@@ -35,12 +39,18 @@ Claude Code için yazılmış, SEO denetimi yapan bir eklenti/skill paketi. 26 a
 - **Veri tarihi 2026-12-22:** Yıldız: **36.520** · Fork: **4.779** · Açık issue/PR: **58** · Son commit: **2026-12-16** · Son sürüm: **v3.0.0** (2026-12-14) · Son push: 2026-12-16 · Arşiv: hayır
 - Değerlendirme (2026-12-22): **aktif** — son commit 2026-12-16, son sürüm v3.0.0 2026-12-14'te yayımlandı; 36.520 yıldızla büyüme sürüyor.
 
+**Geliştirme geçmişi.** [Ana dalda incelenen 30 kayıt](https://github.com/AgriciDaniel/claude-seo/commits/63e1a5905c709e2149f0143d6c29b67892baa140/) 2026-12-01 ile 2026-12-24 arasındaki 6 ayrı güne dağılıyor. Bu kayıtlarda birden çok üst commit içeren bir birleştirme bulunmuyor. Bu pencere en yeni 30 kayıtla sınırlı. Daha eski sürümlerin yayın aralığını bu örneklemden çıkarmak doğru olmaz.
+
 ## Best practices
 - **Senaryo:** İlk denetim → **Nasıl kullanılır:** Tek bir alt dizinde (ör. blog) başlat, çıkan bulguları Search Console ve PageSpeed Insights ile çapraz doğrula; raporu olduğu gibi müşteriye gönderme.
 - **Senaryo:** Schema önerileri → **Nasıl kullanılır:** Üretilen JSON-LD'yi Google Rich Results Test ve Schema Markup Validator'da test et; hatalı şema, hiç şema olmamasından kötüdür.
 - **Senaryo:** İçerik değişikliği → **Nasıl kullanılır:** Önce 5–10 URL'de pilot uygula, 2–4 hafta indeksleme ve trafik etkisini izle, sonra yay.
 - **Senaryo:** GEO/AEO → **Nasıl kullanılır:** Önerileri deney olarak ele al; alıntılanma takibi için marka+konu sorgularını düzenli ölç, tek seferlik sonuca güvenme.
 - **Senaryo:** Ekip kullanımı → **Nasıl kullanılır:** Sürümü sabitle, ücretli katmanın kapsamını netleştir, çıktıyı iç kontrol listesine bağla.
+
+**Uygulama örneği.** Bir sayfada görünen ürün adını, yapılandırılmış veriyi ve başlığı ayrı kaydedin. Denetim aynı tutarsızlığı üç bölümde bildiriyorsa tek düzeltmeye bağlayın. Değişiklikten sonra oluşturulmuş HTML’yi tekrar inceleyin. Şablon kaynak dosyasındaki düzenleme canlı sayfaya yansımamış olabilir.
+
+İlgili kaynak — [PRIVACY.md](https://github.com/AgriciDaniel/claude-seo/blob/63e1a5905c709e2149f0143d6c29b67892baa140/PRIVACY.md).
 
 ## Alternatifler
 - **Screaming Frog / Sitebulb** — crawl tabanlı teknik SEO denetimi; deterministik ve olgun.

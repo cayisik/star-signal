@@ -8,6 +8,8 @@ Date: 2026-10-15
 - **hyperframes** · **Data as of 2026-12-22:** Stars: **111,674** · Forks: **10,484** · Open issues/PRs: **303** · Last commit: **2026-12-22** · Latest release: **v0.10.60** (2026-12-22) · Last push: 2026-12-22 · Archived: no
 - **motionmaxxing** · **Data as of 2026-12-22:** Stars: **2,350** · Forks: **249** · Open issues/PRs: **5** · Last commit: **2026-10-06** · Latest release: **none** · Last push: 2026-10-06 · Archived: no
 
+**Development history.** The [30 commits examined on the default branch](https://github.com/heygen-com/hyperframes/commits/5f22c7d692a1ab2b87de4f9c2e947c8c8fa002ec/) fall on a single date, 2026-12-30. Of these, 0 have multiple parents. Initial upload fixes are a weak predictor of future response times.
+
 ## In one sentence
 - **HyperFrames (HeyGen):** A company-backed, open-source rendering framework with a broad ecosystem that turns HTML/CSS/JS into deterministic MP4s — **the infrastructure layer**.
 - **motionmaxxing:** A standalone agent skill with measured motion rules and QA gates that uses the same rendering technique, but whose real value is producing "films that look like design decisions were made" — **the taste/audit layer**.
@@ -31,6 +33,8 @@ Date: 2026-10-15
 - **HyperFrames:** "HTML is the format of video." Composition = DOM + `data-` timing attributes; animation adapters (GSAP, Lottie, Three.js, Anime.js, CSS, WAAPI…); frame-by-frame seek in headless Chrome + FFmpeg encode. Inputs: website URL, GitHub PR, Figma, brief, existing footage, music. Ecosystem: core/engine/producer/studio/player packages, MCP, Claude/Codex plugins, Vercel template, HeyGen cloud render. In production at HeyGen; adopters include tldraw and TanStack.
 - **motionmaxxing:** "Video should look decided." ~150 rules and 12 measured eases derived from frame-by-frame measurements of 53 professional moments; slop autopsy (25 patterns); 10-step protocol; G0–G5 gates; page-chrome lint; `NOTE.md` honesty report. Has its own small runtime (`motion.js` + GSAP, hero3d, native-ui) and a zero-dependency script toolbox.
 
+**Setup.** See [package.json](https://github.com/heygen-com/hyperframes/blob/5f22c7d692a1ab2b87de4f9c2e947c8c8fa002ec/package.json) for the declared environment. Version constraint — `bun 1.4.4`. The dependency list includes `yaml`. Package scripts include `dev`, `build`, `build:core` and `build:lambda-handler`. Inspect what these names invoke before testing a local change.
+
 ## Strengths / weaknesses
 - **HyperFrames strengths:** Maturity and daily releases; ecosystem and adapter diversity; Studio (visual editor); cloud render; Docker/CI; preview–render parity; corporate backing.
 - **HyperFrames weaknesses:** 287 open issues (large surface area); dependency on a corporate framework; no taste/audit layer—does not guarantee output looks "decided"; using the GSAP adapter brings GSAP licensing considerations.
@@ -43,6 +47,10 @@ Date: 2026-10-15
 
 ## Can they be used together?
 Partially. Both use the same core technique (headless Chrome seek + FFmpeg), but they are two separate stacks—you have to pick one as the rendering engine for a given project. Because motionmaxxing's gate scripts expect its own composition structure, they won't plug directly into a HyperFrames project. Realistic combination: use HyperFrames for rendering/ecosystem, and borrow motionmaxxing's rule set (dead frames, page chrome, end hold) as review criteria when evaluating the film. (motionmaxxing already nods to this ecosystem with its "hyperframes" topic tag and "same license" note.)
+
+**Worked example.** Use the same six-second title card. Lock type size and easing to test repeatable rendering. Then change only design guidance. This separates timing drift from visual preference and clarifies each tool's contribution.
+
+Related source — [DESIGN.md](https://github.com/heygen-com/hyperframes/blob/5f22c7d692a1ab2b87de4f9c2e947c8c8fa002ec/DESIGN.md).
 
 ## Summary
 HyperFrames is **infrastructure**; motionmaxxing is a **taste filter**. HyperFrames wins on scale, maintenance, and integration; motionmaxxing backs up its "looks like design decisions were made" claim with measurements and gates. For a larger team or workflow, pick HyperFrames; for fast, local, and "make it look better" work, pick motionmaxxing.

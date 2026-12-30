@@ -5,6 +5,10 @@
 ## What does it do?
 Adds a ⚡ button next to the DSH Web/Desktop input box; clicking it lists installed skills along with their descriptions. The selected skill is inserted into the draft via the official `/skill-name` action; loading and execution are handled by DSH's own `agent/pre-step` mechanism. It discovers skills first via the official host API (`remote.skills.list`), falling back to scanning `<workspace>/.dsh/skills`, `.agents/skills`, `~/.dsh/skills`, and `~/.agents/skills`. It omits skills with `user-invocable: false` and follows symlinks.
 
+**Setup.** See [package.json](https://github.com/a735624258/dsh-skill-picker/blob/8568c0d7311d2c3e35ef964cd7cafaffe25084ed/package.json) for the declared environment. Version constraint — `node >=22`. The dependency list includes `pinyin-pro`. Package scripts include `build` and `test`. Inspect what these names invoke before testing a local change.
+
+**Repository layout.** Of 42 files in the [inspected Git tree](https://github.com/a735624258/dsh-skill-picker/tree/8568c0d7311d2c3e35ef964cd7cafaffe25084ed), 9 sit at the root. Leading directories by file count include `src/` (15), `test/` (12) and `docs/` (2). The most frequent extensions under `src/` account for 14 `.js` and 1 `.jsx` files. 12 source files match test naming patterns, including [test/shortcut.test.mjs](https://github.com/a735624258/dsh-skill-picker/blob/8568c0d7311d2c3e35ef964cd7cafaffe25084ed/test/shortcut.test.mjs) and [test/skill-ops.test.mjs](https://github.com/a735624258/dsh-skill-picker/blob/8568c0d7311d2c3e35ef964cd7cafaffe25084ed/test/skill-ops.test.mjs). This counts files, not test cases or coverage.
+
 ## Use cases
 - Selecting skills without remembering their names when 50+ skills are installed.
 - Searching in Chinese, pinyin (`jiyi`, `ji yi`, `jy`), or English.
@@ -33,12 +37,22 @@ Adds a ⚡ button next to the DSH Web/Desktop input box; clicking it lists insta
 - **Data as of 2026-12-22:** Stars: **46** · Forks: **7** · Open issues/PRs: **11** · Last commit: **2026-12-14** · Latest release: **v0.5.30** (2026-12-06) · Last push: 2026-12-14 · Archived: no
 - Assessment (2026-12-22): **active** — Last commit 2026-12-14, latest release v0.5.30 (2026-12-06); open issues/PRs rose from 6 to 11 but weekly maintenance continues.
 
+**Development history.** The [30 commits examined on the default branch](https://github.com/a735624258/dsh-skill-picker/commits/8568c0d7311d2c3e35ef964cd7cafaffe25084ed/) span 9 distinct dates from 2026-10-01 through 2026-12-26. Of these, 4 have multiple parents. This window stops at the latest 30 entries. It cannot establish release cadence for older versions.
+
+- [2026-12-26 · 8568c0d](https://github.com/a735624258/dsh-skill-picker/commit/8568c0d7311d2c3e35ef964cd7cafaffe25084ed) — 19 additions and 13 deletions across 2 files. Files touched — `README.ru.md` and `README.md`.
+
+- [2026-12-26 · 2f6a760](https://github.com/a735624258/dsh-skill-picker/commit/2f6a76062912d460f7f8feae8592a8a6f48c587c) — 1809 additions and 582 deletions across 19 files. The largest line changes were in `lib/client.js` and `package-lock.json`.
+
 ## Best practices
 - **Scenario:** Installation → **How to use:** `dsh plugin --profile web add dsh-skill-picker@0.5.29`; restart `dsh web`, then press `Ctrl+F5` in the browser. Pin the version instead of using the bare name.
 - **Scenario:** Skill layout → **How to use:** keep project skills under `<workspace>/.dsh/skills` and personal ones under `~/.dsh/skills`; use `.agents/skills` for a shared set.
 - **Scenario:** Visibility → **How to use:** add `user-invocable: false` to internal skills you don't want shown in the panel; re-enable disabled ones from the "已关闭 N" section.
 - **Scenario:** Mobile → **How to use:** install together with `dsh-pocket`; installing only one triggers "focus stealing on session switch" or "cursor not returning" issues.
 - **Scenario:** ⚡ disappeared after update → **How to use:** run `dsh --profile web --dump-config` and check the logs for `skipping profile bundle`; inspect the peer range and build output.
+
+**Worked example.** Give project and user skills with identical names distinct descriptions. Inspect the inserted path and compare results before and after restart to identify stale entries.
+
+Related source — [docs/extensions.md](https://github.com/a735624258/dsh-skill-picker/blob/8568c0d7311d2c3e35ef964cd7cafaffe25084ed/docs/extensions.md).
 
 ## Alternatives
 - **Official `/` completion** — enough if you have only a few skills and remember their names.

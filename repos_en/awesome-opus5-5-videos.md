@@ -5,6 +5,8 @@
 ## What does it do?
 It collects prompts used to generate short videos (motion graphics, explainers, 3D scenes, games) by having Claude Opus 5.5 write code. Each entry links to the creator's original X post, and most also link to a live remake on Skillry. The goal is simple: copy the prompt, run it in your own agent, and generate the video.
 
+**Repository layout.** Of 712 files in the [inspected Git tree](https://github.com/yihui-dev/awesome-opus5-5-videos/tree/100c705e2c724a3133ab9ed73326f15c6a2a769b), 3 sit at the root. Leading directories by file count include `prompts/` (703), `assets/` (5) and `data/` (1). The most frequent extensions under `prompts/` account for 703 `.md` files.
+
 ## Use cases
 - Ready-made prompt templates for code-based motion graphics and explainer video generation
 - Real examples and inspiration for learning Three.js, Canvas, SVG, and GSAP
@@ -32,12 +34,22 @@ It collects prompts used to generate short videos (motion graphics, explainers, 
 - **Data as of 2026-12-22:** Stars: **18,073** · Forks: **1,961** · Open issues/PRs: **14** · Last commit: **2026-12-19** · Latest release: **none** · Last push: 2026-12-19 · Archived: no
 - Assessment (2026-12-22): **active** — it had been quiet since 13 October 2026 and moved again after a two-month break with a commit dated 2026-12-19; stars rose from 17,052 to 18,073, still no release.
 
+**Development history.** The [15 commits examined on the default branch](https://github.com/yihui-dev/awesome-opus5-5-videos/commits/100c705e2c724a3133ab9ed73326f15c6a2a769b/) span 10 distinct dates from 2026-09-27 through 2026-12-28. Of these, 0 have multiple parents. These dates describe Git history. Check your release tag to determine which changes made it into a distributed build.
+
+- [2026-12-28 · 100c705](https://github.com/yihui-dev/awesome-opus5-5-videos/commit/100c705e2c724a3133ab9ed73326f15c6a2a769b) — 12 additions and 12 deletions across 5 files. The largest line changes were in `README.md` and `assets/cta-free-en.png`.
+
+- [2026-12-22 · e6b86de](https://github.com/yihui-dev/awesome-opus5-5-videos/commit/e6b86de9ec65d39bf8b48c6990d78288797cbbae) — 2 additions and 0 deletions across 1 file. Files touched — `README.md`.
+
 ## Best practices
 - **Scenario:** 30-second motion graphic prototype → **How to use:** Copy the prompt, append "single HTML file, 1920×1080, 30 fps, deterministic; record with MediaRecorder", and run it in the browser.
 - **Scenario:** Prompt dataset for your own agent → **How to use:** Pull `data/videos.json`; filter out `prompt_partial: true` entries, filter by `category` and `tech_tags`, and store the source URL as metadata.
 - **Scenario:** Model comparison → **How to use:** Run the same prompt on Opus 5.5 and your own model; compare side-by-side against the Skillry remake and note drift.
 - **Scenario:** Internal team prompt library → **How to use:** Import only with attribution preserved; record the creator, X link, and access date in every file; obtain creator permission before commercial use.
 - **Scenario:** Trend tracking → **How to use:** Check the weekly "Latest prompts" section and latest commit; archive X posts locally, as links are not permanent.
+
+**Worked example.** Change only camera motion in two adaptations. Mark editing, sound and finishing decisions absent from the prompt. Selected successes reveal little about rejected attempts.
+
+Related source — [data/videos.json](https://github.com/yihui-dev/awesome-opus5-5-videos/blob/100c705e2c724a3133ab9ed73326f15c6a2a769b/data/videos.json).
 
 ## Alternatives
 - **athemeroy/awesome-opus-5-5-videos** — analyzes 1,000+ videos with methodology and analysis docs; pick this if you want research/reports.

@@ -5,6 +5,10 @@
 ## Ne işe yarar?
 DSH oturumlarını Feishu/Lark botu üzerinden kullanmayı sağlayan bir köprü. `/lark setup` ile QR okutup Feishu uygulamasını otomatik kuruyor, gelen mesajı DSH ajanına iletiyor ve yanıtı kart olarak geri gönderiyor. Mesajlar Outbox ve inbound WAL ile diske yazılıyor; süreç ölürse yeniden deneniyor. Model, mod, izin ve hedef ayarları kartlardan yönetiliyor; görsel/dosya alışverişi ve `/doctor` teşhis paketi var.
 
+**Kurulum notu.** [package.json](https://github.com/amlyczz/dsh-lark-link/blob/855418ace55073d5ffbd154e1659aa5c44b9c26f/package.json) içinde tanımlanan çalışma koşullarına bakın. Bildirilen sürüm koşulu — `node >=24.0.0`. Bağımlılık bildiriminde `@larksuiteoapi/node-sdk`, `axios`, `fflate`, `qrcode` ve `qrcode-terminal` yer alıyor. Paketin tanımladığı betikler arasında `dev:link`, `build`, `check` ve `test` var. Yerel bir değişikliği sınamak için önce bu adların hangi komutlara karşılık geldiğini okuyun.
+
+**Depo yapısı.** [İncelenen sürümde](https://github.com/amlyczz/dsh-lark-link/tree/855418ace55073d5ffbd154e1659aa5c44b9c26f) GitHub tarafından listelenen 101 dosyanın 12 tanesi doğrudan kökte. Dosya sayısına göre öne çıkan dizinler `src/` (42), `test/` (36) ve `assets/` (4). `src/` altında en sık görülen uzantıların dağılımı 42 `.ts`. Test adlandırmasına uyan 36 kaynak dosyası arasında [test/integration/smoke.test.ts](https://github.com/amlyczz/dsh-lark-link/blob/855418ace55073d5ffbd154e1659aa5c44b9c26f/test/integration/smoke.test.ts) ve [test/integration/replay.test.ts](https://github.com/amlyczz/dsh-lark-link/blob/855418ace55073d5ffbd154e1659aa5c44b9c26f/test/integration/replay.test.ts) bulunuyor. Bu sayı test senaryosu adedini veya kapsama oranını vermiyor. GitHub Actions için 2 iş akışı tanımı var. [.github/workflows/ci.yml](https://github.com/amlyczz/dsh-lark-link/blob/855418ace55073d5ffbd154e1659aa5c44b9c26f/.github/workflows/ci.yml) ve [.github/workflows/publish.yml](https://github.com/amlyczz/dsh-lark-link/blob/855418ace55073d5ffbd154e1659aa5c44b9c26f/.github/workflows/publish.yml) üzerinden hangi olayın otomasyonu başlattığına ve çalıştığı ortama bakabilirsiniz.
+
 ## Kullanım alanları
 - Telefondan Feishu üzerinden DSH ajanına görev vermek; terminale bağlı kalmamak.
 - `/goal <hedef>` ile uzun görev başlatmak, `/goal pause` ve `/goal resume` ile yönetmek.
@@ -39,6 +43,10 @@ DSH oturumlarını Feishu/Lark botu üzerinden kullanmayı sağlayan bir köprü
 - **Senaryo:** Ayrı kimlik → **Nasıl kullanılır:** kişisel Feishu hesabı yerine ayrı Feishu uygulaması ve ayrı DSH profili kullan; `workspaceRoot` ile çalışma alanını dar tut.
 - **Senaryo:** Teşhis → **Nasıl kullanılır:** `/doctor` ZIP'ini paylaşmadan önce aç, session log'unda secret veya müşteri verisi var mı bak; `attachments.retentionHours` değerini düşür.
 - **Senaryo:** Dayanıklılık → **Nasıl kullanılır:** `/status` ile Outbox/WAL sayılarını izle; replay'i kapat (`replay.auto=false`), gerektiğinde elle `/lark replay` çalıştır.
+
+**Uygulama örneği.** Test sohbetinde numaralı iki mesaj arasına kısa bir bağlantı kesintisi koyun. Bağlantı döndüğünde eksik iletiyi ve iki kez geleni ayrı sayın. Bir görevin yanıtı yeniden gönderildiğinde harici işlemin de tekrarlanmadığını kontrol edin.
+
+İlgili kaynak — [CHANGELOG.md](https://github.com/amlyczz/dsh-lark-link/blob/855418ace55073d5ffbd154e1659aa5c44b9c26f/CHANGELOG.md).
 
 ## Alternatifler
 - **DSH Web GUI + Tailscale/Cloudflare Tunnel** — veri kendi altyapında kalsın istiyorsan.

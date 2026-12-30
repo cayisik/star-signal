@@ -5,6 +5,10 @@
 ## Ne işe yarar?
 Kodlama ajanlarına tasarım dili kazandıran bir komut seti. `npx impeccable install` ile projenin köküne kuruluyor, ajan yeniden yüklenince `/impeccable init` çalıştırılıyor. Sonrasında `polish` ve `bolder` ile yönlendirme, `critique` ve `audit` ile gözden geçirme yapılıyor. Amaç, "AI slop" denilen jenerik üretimi ship edilmeden önce yakalamak. Claude Code, Cursor, Codex, Copilot, Devin, Replit, Gemini CLI, OpenCode, Kiro, Trae, Qoder, Pi, Hermes Agent, **DeepSeek Harness** ve daha fazlasıyla çalışıyor.
 
+**Kurulum notu.** [Cargo.toml](https://github.com/pbakaus/impeccable/blob/98b3a9d307d5e2477bac5fba66b557c8728bf3ad/Cargo.toml) içinde tanımlanan çalışma koşullarına bakın. Bağımlılık bildiriminde `impeccable-foundation`, `impeccable-common`, `impeccable-core`, `impeccable-detect` ve `impeccable-html` yer alıyor. Paketin tanımladığı betikler arasında `build:skills`, `build:skills:release`, `build` ve `build:release` var. Yerel bir değişikliği sınamak için önce bu adların hangi komutlara karşılık geldiğini okuyun.
+
+**Depo yapısı.** [İncelenen sürümde](https://github.com/pbakaus/impeccable/tree/98b3a9d307d5e2477bac5fba66b557c8728bf3ad) GitHub tarafından listelenen 5349 dosyanın 19 tanesi doğrudan kökte. Dosya sayısına göre öne çıkan dizinler `tests/` (2839), `crates/` (735) ve `extension/` (93). `tests/` altında en sık görülen uzantıların dağılımı 1766 `.json`, 431 `.html` ve 150 `.mjs`. Test adlandırmasına uyan 407 kaynak dosyası arasında [tests/build.test.js](https://github.com/pbakaus/impeccable/blob/98b3a9d307d5e2477bac5fba66b557c8728bf3ad/tests/build.test.js) ve [scripts/run-tests.mjs](https://github.com/pbakaus/impeccable/blob/98b3a9d307d5e2477bac5fba66b557c8728bf3ad/scripts/run-tests.mjs) bulunuyor. Bu sayı test senaryosu adedini veya kapsama oranını vermiyor. GitHub Actions için 7 iş akışı tanımı var. [.github/workflows/ci.yml](https://github.com/pbakaus/impeccable/blob/98b3a9d307d5e2477bac5fba66b557c8728bf3ad/.github/workflows/ci.yml) ve [.github/workflows/promote.yml](https://github.com/pbakaus/impeccable/blob/98b3a9d307d5e2477bac5fba66b557c8728bf3ad/.github/workflows/promote.yml) üzerinden hangi olayın otomasyonu başlattığına ve çalıştığı ortama bakabilirsiniz.
+
 ## Kullanım alanları
 - Mevcut arayüzü "daha profesyonel" hale getirmek için ajanı yönlendirmek (`polish`).
 - Fazla muhafazakâr bir tasarımı cesaretlendirmek (`bolder`).
@@ -41,6 +45,10 @@ Kodlama ajanlarına tasarım dili kazandıran bir komut seti. `npx impeccable in
 - **Senaryo:** Yönlendirme → **Nasıl kullanılır:** Önce `critique` ile sorunları listele, sonra tek hedefle `polish` veya `bolder` çalıştır; aynı anda ikisini birden istemek sonucu bulanıklaştırır.
 - **Senaryo:** Ekip standardı → **Nasıl kullanılır:** `docs`taki kural setini okuyup ekibin kabul ettiği maddeleri seç; kuralları körü körüne açmak iyi tasarımı da eler.
 - **Senaryo:** Maliyet → **Nasıl kullanılır:** Repoyu ajan bağlamına tamamen verme; sadece ilgili skill dosyalarını ve kural listesini yükle.
+
+**Uygulama örneği.** Bir formun hata durumunu önce inceletin, ardından yalnızca doğrulanabilen bir sorunu düzelttirin. Sonuçta alan etiketi, hata açıklaması ve klavye odağı arasındaki ilişkiyi yeniden sınayın. Birden fazla görsel komutu peş peşe vermek hangi müdahalenin işe yaradığını gizleyebilir.
+
+İlgili kaynak — [ENGINE_VERSION](https://github.com/pbakaus/impeccable/blob/98b3a9d307d5e2477bac5fba66b557c8728bf3ad/ENGINE_VERSION).
 
 ## Alternatifler
 - **hallmark** — 50 temalı, tarayıcıda lint eden, Floor/Reflex katmanlı alternatif; MIT.

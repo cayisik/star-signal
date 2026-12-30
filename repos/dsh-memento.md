@@ -5,6 +5,8 @@
 ## Ne işe yarar?
 DeepSeek Harness oturumları arasında hatırlanması gereken olguları tutan bir hafıza katmanı. `ctx.memory` adında tipli bir servis, `node:sqlite` ile yerel veritabanı (`$DSH_HOME/dsh-memento/memory.db`, WAL, dosya izni `0600`), `memory` aracı ve oturum başına bir kez dondurulup sistem promptuna enjekte edilen bir snapshot sunuyor. Hafıza iki iz (user/agent) × iki katman (user-global/workspace) × ajan anahtarı olarak bölünmüş; her yazma yolu (`add`/`replace`/`remove`/`seed`) servis içindeki onay waterfall'ından geçiyor.
 
+**Kurulum notu.** [package.json](https://github.com/PerryLink/dsh-memento/blob/8d936894fd177e8d85893007e5f72ebc4ff9103f/package.json) içinde tanımlanan çalışma koşullarına bakın. Bildirilen sürüm koşulu — `node >=24.9.0 <25 || >=26.13.1` ve `dsh >=0.3.0-rc.4 <0.5.0-0 || >=0.4.0-alpha.1 <0.5.0-0`. Paketin tanımladığı betikler arasında `check`, `test`, `lint` ve `check:coverage` var. Yerel bir değişikliği sınamak için önce bu adların hangi komutlara karşılık geldiğini okuyun.
+
 ## Kullanım alanları
 - "Bu projede şu kararı aldık" türü kalıcı olguları oturumlar arasında taşımak.
 - Kullanıcı tercihlerini (dil, araç seçimi, kod stili) her yeni oturumda yeniden anlatmamak.
@@ -39,6 +41,10 @@ DeepSeek Harness oturumları arasında hatırlanması gereken olguları tutan bi
 - **Senaryo:** Bütçe yönetimi → **Nasıl kullanılır:** Uzun mimari notları `add` ile parçalamak yerine `replace` kullan; `BUDGET_EXCEEDED` alırsan `/memory budgets` ile hangi katmanın dolduğunu gör.
 - **Senaryo:** Göç → **Nasıl kullanılır:** `/memory import <path>` (onaylı `seed`) ve Claude Code için `claude-code-memory-md` adaptörü; öncesinde `/memory export` ile yedek al.
 - **Senaryo:** Denetim → **Nasıl kullanılır:** `/memory audit` çıktısındaki "session-log side not written" satırını beklenen davranış bil; kurumsal denetimde `approval/asked` + `approval/decided` çiftini kaynak al.
+
+**Uygulama örneği.** Geçici bir bilgiyi kaydetme isteğini reddedin. Yeni oturumda aynı ayrıntının geri çağrılmadığını kontrol edin. Ardından onaylanmış başka bir kaydı silip etkisini karşılaştırın.
+
+İlgili kaynak — [PRIVACY.md](https://github.com/PerryLink/dsh-memento/blob/8d936894fd177e8d85893007e5f72ebc4ff9103f/PRIVACY.md).
 
 ## Alternatifler
 - **CLAUDE.md / AGENTS.md** — tek repoda insan eliyle düzenlenen düz metin yeterliyse; sıfır bağımlılık ve tam şeffaflık.

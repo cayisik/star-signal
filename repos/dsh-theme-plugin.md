@@ -5,6 +5,8 @@
 ## Ne işe yarar?
 DSH'nin servis ettiği her `index.html` dosyasına bir `<style>` bloğu enjekte ederek renk paletini ve fontlarını değiştiriyor; ayrıca **Ayarlar → Theme Studio** altına canlı bir düzenleyici ekliyor. Arka plan, ön plan ve vurgu rengiyle bir kontrast değerinden 70'ten fazla anlamsal token (kenarlıklar, katmanlar, kaydırma çubuğu, kod blokları, baloncuklar, kenar çubuğu durumları) türetiyor. Beş hazır palet var: `stock`, `codex-warm`, `nord`, `solarized`, `graphite`; `custom` ile sıfırdan palet kurulabiliyor.
 
+**Kurulum notu.** [package.json](https://github.com/BeiZi6/dsh-theme-plugin/blob/b3e7e143532c4b6df71da753d2336bb018949d2a/package.json) içinde tanımlanan çalışma koşullarına bakın. Bildirilen sürüm koşulu — `node >=22.19.0`. Bağımlılık bildiriminde `@deepseek-ai/schemastery` yer alıyor.
+
 ## Kullanım alanları
 - Nord / Solarized / Graphite gibi tanıdık paletleri tek tıkla denemek
 - Kurumsal marka rengini `accent` olarak verip açık/koyu iki palet üretmek
@@ -29,11 +31,32 @@ DSH'nin servis ettiği her `index.html` dosyasına bir `<style>` bloğu enjekte 
 - **Veri tarihi 2026-12-22:** Yıldız: **4** · Fork: **1** · Açık issue/PR: **0** · Son commit: **2026-08-14** · Son sürüm: **yok** · Son push: 2026-08-14 · Arşiv: hayır
 - Değerlendirme (2026-12-22): **durgun** — Son commit ve son push 2026-08-14, sürüm yayınlanmamış (package.json 0.1.0); 4 yıldız/1 fork ile küçük deneysel proje ve dört aydır hiç dokunulmamış.
 
+**Geliştirme geçmişi.** [Ana dalda incelenen 6 kayıt](https://github.com/BeiZi6/dsh-theme-plugin/commits/b3e7e143532c4b6df71da753d2336bb018949d2a/) aynı güne (2026-08-14) ait. Bu kayıtlarda birden çok üst commit içeren bir birleştirme bulunmuyor. İlk yükleme sırasında yapılan düzeltmeler, kullanıcıların daha sonra bildireceği hatalara ne kadar hızlı yanıt verileceğini göstermiyor.
+
+- [2026-08-14 · b3e7e14](https://github.com/BeiZi6/dsh-theme-plugin/commit/b3e7e143532c4b6df71da753d2336bb018949d2a) — 2 dosyada 126 satır eklenmiş, 0 satır silinmiş. Değişen dosyalar — `README.zh-CN.md` ve `README.md`.
+
+- [2026-08-14 · 7ac323f](https://github.com/BeiZi6/dsh-theme-plugin/commit/7ac323f6b5651282c2120702636b9a5779101d08) — 1 dosyada 81 satır eklenmiş, 50 satır silinmiş. Değişen dosyalar — `README.md`.
+
+- [2026-08-14 · 50526cd](https://github.com/BeiZi6/dsh-theme-plugin/commit/50526cd4521c5ff35eed769382869ee601155aaa) — 1 dosyada 4 satır eklenmiş, 20 satır silinmiş. Değişen dosyalar — `README.md`.
+
 ## Best practices
+
+**Arayüzü farklı koşullarda sınama**
+
+Theme Studio içinde denediğiniz paletin başlangıç değerlerini saklayarak türetilen renkleri aynı temelle karşılaştırın. Önce sistemin varsayılan yazı ve ekran ölçeğiyle küçük bir örnek kaydedin. Ardından yalnızca bir ayarı değiştirin. Yakınlaştırma, pencere genişliği ve giriş yöntemi aynı anda değişirse hatanın hangi koşulda ortaya çıktığını anlamak güçleşir. Bir ikinci ekrana geçerken işletim sisteminin kendiliğinden değiştirdiği ölçek değerlerini de not alın. Ekran görüntüsünü paylaşırken fiziksel piksel sayısıyla uygulamanın kullandığı mantıksal genişliği ayırın.
+
+Önce hazır paleti uygulayıp sayfayı yenileyin. Ardından aynı tercihi dosyada ve grafik arayüzünde farklı değerlere ayarladığınız bir deneme profili oluşturun. Başlangıçta hangi rengin seçildiğini not edin. Profil taşırken yalnız yapılandırma dosyasını kopyalamak beklediğiniz görünümü vermeyebilir. Ana arayüz güncellendiğinde en çok kullanılan üç öğeyi kontrol etmek için kısa bir liste tutun. Özellikle seçili sekme, bağlam menüsü ve hata iletisi aynı renk değişkeninden türeyebilir.
+
 - **Yedekle:** Kurmadan önce `cp ~/.dsh/profiles/web/cordis.patch.yml ~/.dsh/profiles/web/cordis.patch.yml.bak`.
 - **Kurulum:** `dsh plugin --profile web add github:BeiZi6/dsh-theme-plugin` → `dsh web` ile yeniden başlat → Ayarlar → Theme Studio.
 - **Ayar yeri:** Değişiklikleri GUI'den yapın; GUI seçimleri `cordis.patch.yml` değerlerini ezer, ikisini aynı anda kurcalamak kafa karıştırır.
 - **Kontrast:** 60-80 aralığında tutun; 40'ın altında kenarlıklar ve ipucu kutuları kaybolur.
+
+**Uygulama örneği.** Vurgu rengini değiştirince seçili sekme, devre dışı düğme ve hata uyarısını aynı ekranda karşılaştırın. Türetilmiş tonlar açık zeminde ayrışırken koyu zeminde birleşebilir. Paleti paylaşmadan önce klavyeyle gezinip odak çizgisinin her panelde görünür kaldığını doğrulayın.
+
+İlgili kaynak — [client.js](https://github.com/BeiZi6/dsh-theme-plugin/blob/b3e7e143532c4b6df71da753d2336bb018949d2a/client.js).
+
+**İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/BeiZi6/dsh-theme-plugin/blob/b3e7e143532c4b6df71da753d2336bb018949d2a/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık.
 
 ## Alternatifler
 - DSH'nin yerleşik teması (sistem / açık / koyu) — sıfır risk, sadece üç seçenek.

@@ -5,6 +5,8 @@
 ## Ne işe yarar?
 Klasik Git, saatlerce çalışıp tek push yapan insanlar için tasarlandı; binlerce kısa ömürlü ajan aynı dala yazınca clone, merge kuyruğu ve istemci tarafı geçmiş yürüyüşleri darboğaz oluyor. git-ai, Anthropic'in yayımladığı **Scion** tasarımının açık kaynak bir uygulaması: istemciler yalnızca ihtiyaç duyduklarını çekiyor (`graft clone`/`graft sparse`), geçmiş/blame/arama sunucuda çalışıyor, değişiklikler merge kuyruğu yerine **compare-and-swap** ile "land" ediliyor, her kabul edilen güncelleme değişiklik günlüğüne yazılıyor. Depo durumu SQLite (tek düğüm) veya PostgreSQL + nesne depolamada; sunucu düğümleri önbellek. Çakışmalar seçtiğiniz bir LLM, deterministik araç veya hiçbiriyle çözülebiliyor; model çözümü ancak `verify.command` geçerse kendiliğinden land oluyor.
 
+**Depo yapısı.** [İncelenen sürümde](https://github.com/feder-cr/git-ai/tree/a17ad0f7f489ddcfd08c0ecde7e4bd975cb2c2b6) GitHub tarafından listelenen 3180 dosyanın 18 tanesi doğrudan kökte. Dosya sayısına göre öne çıkan dizinler `internal/` (2319), `tools/` (263) ve `doc/` (156). `internal/` altında en sık görülen uzantıların dağılımı 2216 `.go`, 18 `.txt` ve 6 `.sig`. Test adlandırmasına uyan 1394 kaynak dosyası arasında [testhelper_test.go](https://github.com/feder-cr/git-ai/blob/a17ad0f7f489ddcfd08c0ecde7e4bd975cb2c2b6/testhelper_test.go) ve [packed_binaries_test.go](https://github.com/feder-cr/git-ai/blob/a17ad0f7f489ddcfd08c0ecde7e4bd975cb2c2b6/packed_binaries_test.go) bulunuyor. Bu sayı test senaryosu adedini veya kapsama oranını vermiyor. GitHub Actions için 1 iş akışı tanımı var. [.github/workflows/ci.yml](https://github.com/feder-cr/git-ai/blob/a17ad0f7f489ddcfd08c0ecde7e4bd975cb2c2b6/.github/workflows/ci.yml) üzerinden hangi olayın otomasyonu başlattığına ve çalıştığı ortama bakabilirsiniz.
+
 ## Kullanım alanları
 - Aynı dalda onlarca ajanın paralel çalıştığı kod üretim/CI platformları.
 - Ajan başına token ve RPC allowlist ile "kim ne yapabilir" politikası.
@@ -40,6 +42,10 @@ Klasik Git, saatlerce çalışıp tek push yapan insanlar için tasarlandı; bin
 - **Senaryo:** Çakışma çözümü → **Nasıl kullanılır:** `resolve.toml` ile deterministik kuralları tanımla; LLM çözümünü yalnızca `verify.command` ile birlikte kullan; model önerisini otomatik birleştirme.
 - **Senaryo:** Ajan güvenliği → **Nasıl kullanılır:** Ajan başına token, RPC allowlist ve dal politikası ver; superfan/Slack entegrasyonunu ayrı kimlikle çalıştır.
 - **Senaryo:** Ölçek → **Nasıl kullanılır:** Kendi benchmark'ınızı (`doc/graft/BENCH.md`) kendi donanımınızda tekrarlayın; çok düğümlü kurulumu ayrı test edin; GC'yi açık tutun.
+
+**Uygulama örneği.** İki ajan aynı başlangıç sürümünden değişiklik önersin. İlk değişiklik kabul edilince ikincisinin güncel tabanı yeniden değerlendirdiğini doğrulayın. Günlükte teklif sahibiyle son kabul kararını veren kimliği ayrı izleyebilmek çakışma incelemesini kolaylaştırır.
+
+İlgili kaynak — [Makefile](https://github.com/feder-cr/git-ai/blob/a17ad0f7f489ddcfd08c0ecde7e4bd975cb2c2b6/Makefile).
 
 ## Alternatifler
 - **Klasik Git + merge queue (GitHub/GitLab)** — olgun, tanıdık; yüksek eşzamanlı ajan yükünde darboğaz.

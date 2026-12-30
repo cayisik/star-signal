@@ -5,6 +5,8 @@
 ## What does it do?
 A **function-by-function Rust port** of TypeScript 7 (`tsgo`, written in Go), aiming to be a drop-in replacement for `tsc` and the language server. In default mode it preserves the checker behavior of the pinned TypeScript compiler; with `--fast` it scales the number of checkers to the machine, batches work, and enables extra caching and memory optimizations. The goal is **100% compatibility** against TypeScript 7.1; currently at beta level with 0.22.0 and published on npm as platform-specific binaries plus `@tsrs/wasm` (WASI). Part of Cloudflare's Rust port of TypeScript announcement.
 
+**Setup.** See [Cargo.toml](https://github.com/oxc-project/tsrs/blob/4e307f246f634e98c889986465310f01d170c760/Cargo.toml) for the declared environment. Version constraint — `Rust 1.100`. The dependency list includes `criterion2`, `base64`, `rustc-hash`, `indexmap` and `hashbrown`. Package scripts include `build:dev`, `lint`, `lint:source` and `lint:rust`. Inspect what these names invoke before testing a local change.
+
 ## Use cases
 - Faster, lower-memory type checking in CI instead of `tsc --noEmit`.
 - Cutting type-checking duration and peak RAM in large monorepos.
@@ -40,6 +42,10 @@ A **function-by-function Rust port** of TypeScript 7 (`tsgo`, written in Go), ai
 - **Scenario:** Monorepo → **How to use:** Pin `--fast` and `TSRS_FAST=1`; keep incremental caches separate in CI (invalidated when switching modes); monitor memory limits.
 - **Scenario:** Browser/WASM → **How to use:** Use the `tsc()` API via `@tsrs/wasm`; account for single-threaded execution and the WASI Preview 1 target.
 - **Scenario:** Version management → **How to use:** Pin `tsrs` to an exact version; read `COMPATIBILITY.md` and release notes; re-run compatibility checks whenever the target TypeScript version changes.
+
+**Worked example.** Keep a known type error. Match error code, location and exit status before timing both compilers. Skipped files can create misleading speedups.
+
+Related source — [Cargo.toml](https://github.com/oxc-project/tsrs/blob/4e307f246f634e98c889986465310f01d170c760/Cargo.toml).
 
 ## Alternatives
 - **TypeScript 7 / tsgo (Go)** — official fast compiler; serves as tsrs's reference and is more mature today.

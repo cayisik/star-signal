@@ -5,6 +5,8 @@
 ## Ne işe yarar?
 Filee, internete yüklemeden bilgisayarında dosya dönüştüren açık kaynaklı (C#/.NET + Avalonia) bir masaüstü aracı. Bir tuşa basılı tutup dosyayı sürüklediğinde imlecin yanında bir "donut" (halka) menü açılır; dosyayı hedef formatın üzerine bırakırsın, dönüşüm biter. Görüntü, PDF, Word/Excel/PowerPoint, Korece HWP/HWPX belgeleri, video, ses, e-kitap, arşiv, font, CAD/3D dahil yüzlerce formatı Microsoft Office, Hancom Office veya LibreOffice kurmadan çevirebildiğini söylüyor. Windows ve Linux'ta kararlı, macOS'ta önizleme aşamasında.
 
+**Depo yapısı.** [İncelenen sürümde](https://github.com/KnifeLemon/Filee/tree/671d5198494758aca3a8f6aef5afd86541afb247) GitHub tarafından listelenen 2085 dosyanın 15 tanesi doğrudan kökte. Dosya sayısına göre öne çıkan dizinler `src/` (1124), `tests/` (808) ve `docs/` (54). `src/` altında en sık görülen uzantıların dağılımı 995 `.cs`, 72 `.axaml` ve 29 `.json`. Test adlandırmasına uyan 777 kaynak dosyası arasında [tests/gnome/session-smoke.py](https://github.com/KnifeLemon/Filee/blob/671d5198494758aca3a8f6aef5afd86541afb247/tests/gnome/session-smoke.py) ve [tests/gnome/extension-smoke.js](https://github.com/KnifeLemon/Filee/blob/671d5198494758aca3a8f6aef5afd86541afb247/tests/gnome/extension-smoke.js) bulunuyor. Bu sayı test senaryosu adedini veya kapsama oranını vermiyor. GitHub Actions için 9 iş akışı tanımı var. [.github/workflows/ci.yml](https://github.com/KnifeLemon/Filee/blob/671d5198494758aca3a8f6aef5afd86541afb247/.github/workflows/ci.yml) ve [.github/workflows/build.yml](https://github.com/KnifeLemon/Filee/blob/671d5198494758aca3a8f6aef5afd86541afb247/.github/workflows/build.yml) üzerinden hangi olayın otomasyonu başlattığına ve çalıştığı ortama bakabilirsiniz.
+
 ## Kullanım alanları
 - Gizlilik hassas dosyaları bulut dönüştürücülerine göndermeden çevirme (müşteri PDF'i, fotoğraf, belge); sonuç orijinalin yanına kaydedilir, her şey çevrimdışı
 - Tarayıcıdan sürükleme: Chrome/Edge/Firefox/Safari'den görseli, dosya bağlantısını veya indirilen dosyayı donut'a bırakıp anında dönüştürme
@@ -39,6 +41,10 @@ Filee, internete yüklemeden bilgisayarında dosya dönüştüren açık kaynakl
 - **Senaryo:** macOS'ta ilk kurulum → **Nasıl kullanılır:** `osx-arm64`/`osx-x64` paketindeki `install.sh`'i çalıştır; derleme notarize olmadığı için ilk açılışta "Yine de Aç" onayı ver, sonra `filee` komutu hazır olur.
 - **Senaryo:** Linux (Wayland) kullanımı → **Nasıl kullanılır:** Sürükle-gesture yerine drop zone veya dosya yöneticisi sağ-tık menüsünü kullan; X11 oturumunda tam donut deneyimi çalışıyor.
 - **Senaryo:** Paylaştığın fotoğraftan kişisel veri temizleme → **Nasıl kullanılır:** "Clean" aracıyla e-posta/telefon/kart bilgisini karart ve metadata'yı kaldır; metin okuma cihaz üstünde yapılıyor.
+
+**Uygulama örneği.** Bir saydam görseli dönüştürüp koyu ve açık zeminlerde açın. Boyutun küçülmesi kenarların korunduğunu göstermez. Özgün dosyayı saklayıp renk profili, yön bilgisi ve saydamlığı ayrı karşılaştırın.
+
+İlgili kaynak — [Directory.Build.props](https://github.com/KnifeLemon/Filee/blob/671d5198494758aca3a8f6aef5afd86541afb247/Directory.Build.props).
 
 ## Alternatifler
 - **HandBrake** — yalnızca video kalite/sıkıştırma optimizasyonu öncelikliyse (daha dar, olgun)

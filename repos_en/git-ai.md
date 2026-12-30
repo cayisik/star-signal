@@ -5,6 +5,8 @@
 ## What does it do?
 Classic Git was designed for humans who work for hours and make a single push; when thousands of short-lived agents write to the same branch, clones, merge queues, and client-side history walks become bottlenecks. git-ai is an open-source implementation of Anthropic's published **Scion** design: clients fetch only what they need (`graft clone`/`graft sparse`), history/blame/search run on the server, changes are "landed" via **compare-and-swap** instead of a merge queue, and every accepted update is written to a changeset log. Repository state lives in SQLite (single-node) or PostgreSQL + object storage; server nodes act as caches. Conflicts can be resolved by an LLM of your choice, a deterministic tool, or neither; a model's resolution only lands automatically if `verify.command` passes.
 
+**Repository layout.** Of 3180 files in the [inspected Git tree](https://github.com/feder-cr/git-ai/tree/a17ad0f7f489ddcfd08c0ecde7e4bd975cb2c2b6), 18 sit at the root. Leading directories by file count include `internal/` (2319), `tools/` (263) and `doc/` (156). The most frequent extensions under `internal/` account for 2216 `.go`, 18 `.txt` and 6 `.sig` files. 1394 source files match test naming patterns, including [testhelper_test.go](https://github.com/feder-cr/git-ai/blob/a17ad0f7f489ddcfd08c0ecde7e4bd975cb2c2b6/testhelper_test.go) and [packed_binaries_test.go](https://github.com/feder-cr/git-ai/blob/a17ad0f7f489ddcfd08c0ecde7e4bd975cb2c2b6/packed_binaries_test.go). This counts files, not test cases or coverage. There is one GitHub Actions definition. See [.github/workflows/ci.yml](https://github.com/feder-cr/git-ai/blob/a17ad0f7f489ddcfd08c0ecde7e4bd975cb2c2b6/.github/workflows/ci.yml) for triggers and runner environments.
+
 ## Use cases
 - Code generation/CI platforms where dozens of agents work in parallel on the same branch.
 - "Who can do what" policies via per-agent tokens and RPC allowlists.
@@ -40,6 +42,10 @@ Classic Git was designed for humans who work for hours and make a single push; w
 - **Scenario:** Conflict resolution → **How to use:** Define deterministic rules in `resolve.toml`; use LLM resolution only alongside `verify.command`; never auto-merge raw model suggestions.
 - **Scenario:** Agent security → **How to use:** Assign per-agent tokens, RPC allowlists, and branch policies; run superfan/Slack integrations under a separate identity.
 - **Scenario:** Scale → **How to use:** Reproduce the benchmark (`doc/graft/BENCH.md`) on your own hardware; test multi-node setups separately; keep GC enabled.
+
+**Worked example.** Submit two changes from one base. Verify revalidation after the first lands. Distinguish proposer and final approver in history.
+
+Related source — [Makefile](https://github.com/feder-cr/git-ai/blob/a17ad0f7f489ddcfd08c0ecde7e4bd975cb2c2b6/Makefile).
 
 ## Alternatives
 - **Classic Git + merge queue (GitHub/GitLab)** — mature and familiar; bottlenecks under high concurrent agent load.

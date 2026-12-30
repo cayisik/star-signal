@@ -5,6 +5,10 @@
 ## What does it do?
 DSH's built-in `workflow` tool essentially says "run a few tasks in parallel this once"; `dsh_workflow` adds naming, persistence, reruns, pausing, cost tracking, and auditing on top of it. It is not a separate agent engine, but an orchestration layer using DSH's `ctx.subagents`, Session, jobs, and approval mechanisms. Workflows are defined as "capsules" consisting of manifest + source + inputs + requirements; generated scripts run in a QuickJS/WASM sandbox with JSON-only capabilities.
 
+**Setup.** See [package.json](https://github.com/omdsh-dev/dsh_workflow/blob/2c4d263ead8f3931721f46b7f4349cdc06764949/package.json) for the declared environment. Version constraint — `node >=24.9.0`. The dependency list includes `quickjs-emscripten`. Package scripts include `build`, `check:compatibility`, `check:dsh-load` and `test`. Inspect what these names invoke before testing a local change.
+
+**Repository layout.** Of 83 files in the [inspected Git tree](https://github.com/omdsh-dev/dsh_workflow/tree/2c4d263ead8f3931721f46b7f4349cdc06764949), 17 sit at the root. Leading directories by file count include `lib/` (26), `src/` (13) and `tests/` (13). The most frequent extensions under `lib/` account for 13 `.ts` and 13 `.js` files. 13 source files match test naming patterns, including [tests/dsh.spec.ts](https://github.com/omdsh-dev/dsh_workflow/blob/2c4d263ead8f3931721f46b7f4349cdc06764949/tests/dsh.spec.ts) and [tests/store.spec.ts](https://github.com/omdsh-dev/dsh_workflow/blob/2c4d263ead8f3931721f46b7f4349cdc06764949/tests/store.spec.ts). This counts files, not test cases or coverage.
+
 ## Use cases
 - Saving recurring parallel research/synthesis patterns as named workflows such as `parallel-investigation`.
 - Wiring code review into a packeted flow with `/workflow review --risk high --test-evidence "pnpm test"`.
@@ -39,6 +43,10 @@ DSH's built-in `workflow` tool essentially says "run a few tasks in parallel thi
 - **Scenario:** First workflow → **How to use:** Start with `/workflow list` and the built-in `parallel-investigation`; commit your own capsule to git as `.dsh/workflows/<name>.workflow.json`.
 - **Scenario:** Security → **How to use:** Set `approvalMode: always` with low `maxAgents`/`maxConcurrency`; avoid trusted-local `.ts` and run generated capsules only.
 - **Scenario:** Debugging and disk cleanup → **How to use:** Inspect runs with `/workflow show --full` and `events.jsonl`; try `resume-run`; for cleanup, run `prune --dry-run` first, then `prune --keep 50`.
+
+**Worked example.** Interrupt stage two of three. Check whether stage one persists and which version stage three consumes. Define retry limits before actions with external effects.
+
+Related source — [compatibility.json](https://github.com/omdsh-dev/dsh_workflow/blob/2c4d263ead8f3931721f46b7f4349cdc06764949/compatibility.json).
 
 ## Alternatives
 - **DSH's built-in `workflow` tool** — sufficient for one-off parallel tasks, with no setup or compatibility risk.

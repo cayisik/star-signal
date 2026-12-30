@@ -5,6 +5,8 @@
 ## What does it do?
 Orca is a desktop application that lets you launch and manage CLI coding agents powered by your own subscriptions (Claude Code, Codex, OpenCode, Grok, Cursor, and more) from a single interface. It runs each agent isolated in its own git worktree, keeping diff review, browser, terminal, and task list in the same window. It does not provide its own models: you bring your own agents and billing. Includes desktop (macOS/Windows/Linux), mobile (iOS/Android), remote SSH/VM runtime, and a CLI.
 
+**Repository layout.** Of 51424 files in the [inspected Git tree](https://github.com/stablyai/orca/tree/e8c9a6b6bdaf1ba856ecb6f47db50eb2860d7345), 15 sit at the root. Leading directories by file count include `src/` (43728), `mobile/` (4730) and `config/` (1104). The most frequent extensions under `src/` account for 38118 `.ts`, 4779 `.tsx` and 328 `.json` files. 5245 source files match test naming patterns, including [tests/playwright.config.ts](https://github.com/stablyai/orca/blob/e8c9a6b6bdaf1ba856ecb6f47db50eb2860d7345/tests/playwright.config.ts) and [tests/playwright-is-agent.ts](https://github.com/stablyai/orca/blob/e8c9a6b6bdaf1ba856ecb6f47db50eb2860d7345/tests/playwright-is-agent.ts). This counts files, not test cases or coverage. There are 66 GitHub Actions definitions. See [.github/workflows/pr.yml](https://github.com/stablyai/orca/blob/e8c9a6b6bdaf1ba856ecb6f47db50eb2860d7345/.github/workflows/pr.yml) and [.github/workflows/e2e.yml](https://github.com/stablyai/orca/blob/e8c9a6b6bdaf1ba856ecb6f47db50eb2860d7345/.github/workflows/e2e.yml) for triggers and runner environments.
+
 ## Use cases
 - Running multiple agents in parallel worktrees on the same repository
 - Reviewing agent output line-by-line on diffs and sending comments directly back to the agent
@@ -33,12 +35,22 @@ Orca is a desktop application that lets you launch and manage CLI coding agents 
 - **Data as of 2026-12-22:** Stars: **202,953** · Forks: **13,161** · Open issues/PRs: **15,352** · Last commit: **2026-12-22** · Latest release: **v1.4.318** (2026-12-22) · Last push: 2026-12-22 · Archived: no
 - Assessment (2026-12-22): **active** — Last commit and last push on 2026-12-22, v1.4.318 released the same day; the 202,953-star repo ships multiple releases a day and 15,352 open issues/PRs accumulated.
 
+**Development history.** The [30 commits examined on the default branch](https://github.com/stablyai/orca/commits/e8c9a6b6bdaf1ba856ecb6f47db50eb2860d7345/) fall on a single date, 2026-12-30. Of these, 0 have multiple parents. Initial upload fixes are a weak predictor of future response times.
+
+- [2026-12-30 · e8c9a6b](https://github.com/stablyai/orca/commit/e8c9a6b6bdaf1ba856ecb6f47db50eb2860d7345) — 1 additions and 0 deletions across 1 file. Files touched — `config/unused-file-baseline.txt`.
+
+- [2026-12-30 · 377ba76](https://github.com/stablyai/orca/commit/377ba76854f9c45f64dbd0477b160ec6bf1ed328) — 1291 additions and 204 deletions across 29 files. The largest line changes were in `src/renderer/src/components/editor/save/queue/editor-save-wake.test.ts` and `src/renderer/src/components/editor/save/queue/editor-save-queue.ts`.
+
 ## Best practices
 - **Scenario:** 3–4 independent tasks in one repo → assign each task to a separate worktree; if they touch the same file, consolidate under a single coordinator agent.
 - **Scenario:** Large, splittable task → assign to a coordinator agent with orchestration; let it distribute work to workers and aggregate results in one place.
 - **Scenario:** Code review → leave inline comments on the diff and send them to the agent; have commit/PR descriptions generated from the diff.
 - **Scenario:** Long-running tasks → run on remote SSH/VM so they continue while your laptop is closed; monitor from your phone.
 - **Scenario:** Recurring maintenance → set up bot schedules/triggers (on PR open, on check failure); customize the bot's `SOUL.md` and `MEMORY.md` files.
+
+**Worked example.** Assign an interface edit and a dependent test review separately. Record the revision seen by the reviewer. Revisit reviews after the edit lands and verify the workspace when returning from mobile.
+
+Related source — [Casks/orca.rb](https://github.com/stablyai/orca/blob/e8c9a6b6bdaf1ba856ecb6f47db50eb2860d7345/Casks/orca.rb).
 
 ## Alternatives
 - **Conductor** — macOS-only, closed-source, and closed to new users; if you want a focused loop on a single Mac (no longer recommended).

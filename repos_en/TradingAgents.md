@@ -5,6 +5,8 @@
 ## What does it do?
 TradingAgents builds a multi-agent LLM system that mirrors the division of labor in a real trading firm: fundamental, technical, and news/sentiment analysts gather data; bull and bear researchers debate; and a trader plus risk management team make the call. The output is a buy/sell/hold decision backed by reasoned reports. It runs as a pip package, CLI, and Docker image, and also supports backtesting across historical dates.
 
+**Setup.** See [package.json](https://github.com/TauricResearch/TradingAgents/blob/d25ed9596a620534371509bad36966af32d732e0/package.json) for the declared environment. Version constraint — `node >=22`. The dependency list includes `@ai-sdk/anthropic`, `@ai-sdk/deepseek`, `@ai-sdk/google`, `@ai-sdk/openai` and `@ai-sdk/openai-compatible`. Package scripts include `build`, `typecheck`, `lint` and `format`. Inspect what these names invoke before testing a local change.
+
 ## Use cases
 - Generating a "multi-agent second opinion" for a single stock (synthesizing fundamentals + technicals + news).
 - Studying LLM agent architectures (LangGraph, role-based debate, memory) as a reference for your own system.
@@ -40,6 +42,10 @@ TradingAgents builds a multi-agent LLM system that mirrors the division of labor
 - **Scenario:** Testing whether an idea actually works → **How to use:** Run backtests across a wide ticker/date grid, then layer in your own commission and slippage assumptions; never trust a strong result from a single period.
 - **Scenario:** Non-US markets or custom data → **How to use:** Swap out the data layer if built-in providers fall short; configure sources via `.env` / `TRADINGAGENTS_*` variables (the most-requested feature in issues).
 - **Scenario:** Long runs getting interrupted mid-way → **How to use:** Keep checkpoint resume enabled so you can continue from where it stopped instead of restarting from scratch.
+
+**Worked example.** Cut off all inputs on one date. Remove later news to check for hindsight in historical evaluation.
+
+Related source — [docs/configuration.md](https://github.com/TauricResearch/TradingAgents/blob/d25ed9596a620534371509bad36966af32d732e0/docs/configuration.md).
 
 ## Alternatives
 - **FinRobot (AI4Finance)** — if you want institutional-style financial analysis reports and broader data integrations.

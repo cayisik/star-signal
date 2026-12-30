@@ -5,6 +5,8 @@
 ## Ne işe yarar?
 stable-diffusion.cpp için küçük bellek/zamanlama yamaları ve çalıştırma tarifleri topluyor; böylece MiniMax H3 video modeli (HyperFlow Flash 13.7B Q4_K_M GGUF; metin kodlayıcı ayrı bir 32B Qwen3-VL) 4 GB'lık bir GTX 1050 Ti'de çalışabiliyor. Tek geçişte 209 kareye (8.7 sn, 640x384, 24 fps) kadar metinden video, görüntüden video için 192 kare. Model ağırlıkları repoda yok; kurulum betiği onları resmi kaynaktan sha256 doğrulamasıyla indiriyor.
 
+**Depo yapısı.** [İncelenen sürümde](https://github.com/alexturkey/VideoTurko/tree/4b7bbe4872db8d16bae31d144bf2e3fbac653c5d) GitHub tarafından listelenen 221 dosyanın 53 tanesi doğrudan kökte. Dosya sayısına göre öne çıkan dizinler `patches/` (60), `scripts/` (40) ve `docs/` (28). `patches/` altında en sık görülen uzantıların dağılımı 29 `.md`, 29 `.patch` ve 1 `.txt`. Test adlandırmasına uyan 27 kaynak dosyası arasında [tests/test_tani.py](https://github.com/alexturkey/VideoTurko/blob/4b7bbe4872db8d16bae31d144bf2e3fbac653c5d/tests/test_tani.py) ve [tests/test_kuyruk.py](https://github.com/alexturkey/VideoTurko/blob/4b7bbe4872db8d16bae31d144bf2e3fbac653c5d/tests/test_kuyruk.py) bulunuyor. Bu sayı test senaryosu adedini veya kapsama oranını vermiyor. GitHub Actions için 2 iş akışı tanımı var. [.github/workflows/denetim.yml](https://github.com/alexturkey/VideoTurko/blob/4b7bbe4872db8d16bae31d144bf2e3fbac653c5d/.github/workflows/denetim.yml) ve [.github/workflows/karsilama.yml](https://github.com/alexturkey/VideoTurko/blob/4b7bbe4872db8d16bae31d144bf2e3fbac653c5d/.github/workflows/karsilama.yml) üzerinden hangi olayın otomasyonu başlattığına ve çalıştığı ortama bakabilirsiniz.
+
 ## Kullanım alanları
 - Düşük VRAM'li NVIDIA kartlarda yerel video üretimi
 - Metinden videoya, görüntüden videoya (`-InitImg`) ve ilk-son kare (FLF) klipleri
@@ -33,6 +35,8 @@ stable-diffusion.cpp için küçük bellek/zamanlama yamaları ve çalıştırma
 - **Veri tarihi 2026-12-22:** Yıldız: **363** · Fork: **67** · Açık issue/PR: **0** · Son commit: **2026-12-21** · Son sürüm: **v0.1.4** (2026-11-27) · Son push: 2026-12-21 · Arşiv: hayır
 - Değerlendirme (2026-12-22): **aktif** — Son commit ve son push 2026-12-21, son sürüm v0.1.4 (2026-11-27); yıldız 345 → 363, açık issue/PR yok.
 
+**Geliştirme geçmişi.** [Ana dalda incelenen 30 kayıt](https://github.com/alexturkey/VideoTurko/commits/4b7bbe4872db8d16bae31d144bf2e3fbac653c5d/) 2026-12-02 ile 2026-12-21 arasındaki 3 ayrı güne dağılıyor. Bunların 4 tanesi birden fazla üst commit içeren birleştirme kaydı. Bu pencere en yeni 30 kayıtla sınırlı. Daha eski sürümlerin yayın aralığını bu örneklemden çıkarmak doğru olmaz.
+
 ## Best practices
 - **Senaryo:** 4 GB NVIDIA + Windows'ta ilk deneme → kısa bir klasöre (ör. `C:\vt`) indir, `kur.cmd` çalıştır, önce 56 karelik örnek istemle (`uret.cmd docs\ornek_istem_R0.txt`) doğrula, sonra 209 kareye çık.
 - **Senaryo:** 4 GB'den büyük kart → `scripts\kur.ps1 -Kuru` ile motor seçimini gör; RTX 30/40 serisinde stok CUDA motoru otomatik devreye girer ve belirgin şekilde hızlıdır.
@@ -40,6 +44,10 @@ stable-diffusion.cpp için küçük bellek/zamanlama yamaları ve çalıştırma
 - **Senaryo:** 8.7 sn'den uzun video → tek geçişte kal; zincir gerekiyorsa `zincir.py` ile planla, her dikişi gözle ve `dikis_denetim.py` ile kontrol et.
 - **Senaryo:** hız → hız paketi (`-HizPaketi`, `-Profil yuksek832` vb.) ama VRAM payı çok ince; kararlılık istiyorsan varsayılanda kal.
 - **Senaryo:** yayın → videoyu AI üretimi olarak etiketle; AB, UK, Güney Kore ve ABD'de yayınlama.
+
+**Uygulama örneği.** Kısa ve özgün bir denemede yalnız kare sayısını artırın. Ekran kartı belleği, sistem belleği ve toplam süreyi birlikte kaydedin. İşin tamamlanması kullanılan ayarların daha uzun videoya taşınabileceğini göstermez. Özellikle belleğin diske taşındığı noktayı not edin.
+
+İlgili kaynak — [ETHICS.md](https://github.com/alexturkey/VideoTurko/blob/4b7bbe4872db8d16bae31d144bf2e3fbac653c5d/ETHICS.md).
 
 ## Alternatifler
 - **stable-diffusion.cpp (upstream, leejet)** — H3 desteği ve "4 GB VRAM'de çalıştırma" wiki'si var; daha genel ve geniş topluluklu, ama bu repodaki yamalar/ölçümler/tarifler yok.

@@ -60,9 +60,9 @@
     "verdict_skip": "If you need a production-verified, clearly licensed, long-term, independent archive; a solo-maintained list tied to a commercial funnel does not meet that bar."
   },
   "betterwispr": {
-    "subtitle": "Free, open-source, fully local (offline) voice dictation app for macOS",
-    "verdict_use": "You want free, privacy-focused dictation + meeting notes on a Mac (Apple Silicon) and don't mind following a weekly-updated project with occasional rough edges.",
-    "verdict_skip": "You require Windows/Linux or mobile support, enterprise support/SLA, or a \"set-and-forget\" level of stability — in that case, look at Handy, VoiceInk, or superwhisper."
+    "subtitle": "Local dictation and meeting notes for macOS, paid since 0.2",
+    "verdict_use": "You want local dictation and meeting notes on a Mac and accept a one-time fee per device.",
+    "verdict_skip": "You need current source code, a supported free version, or Windows or Linux support."
   },
   "CCBaga": {
     "subtitle": "Desktop toolkit for managing Claude identities, browser fingerprints, and region settings (high ToS risk)",
@@ -75,7 +75,7 @@
     "verdict_skip": "You need a customer-facing or production product (key sits on the client, no tests, single-maintainer), a provider-agnostic client, multi-user enterprise auth/permissions, or an SLA, security audit, or accessibility statement."
   },
   "cindy": {
-    "subtitle": "Client unifying Claude Code, Codex, and models into a single local AI agent",
+    "subtitle": "Open-source desktop and mobile client for Claude Code, Codex and Pi",
     "verdict_use": "You want to unify different agent backends and models in a single desktop/mobile workspace and are comfortable with its cloud and telemetry defaults.",
     "verdict_skip": "Full self-hosting, zero telemetry/external services, or a mature, low-churn enterprise platform is a hard requirement."
   },
@@ -1675,7 +1675,7 @@
     "verdict_skip": "If you need mature Linux support or automation with identical results on every run."
   },
   "Rustyrar": {
-    "subtitle": "an archive manager with previews for Windows and Linux",
+    "subtitle": "an archive manager with previews for Windows, Linux and macOS",
     "verdict_use": "If you want visual archive inspection and scripted processing.",
     "verdict_skip": "If you need RAR creation or a prebuilt Linux installer."
   },

@@ -5,6 +5,10 @@
 ## What does it do?
 Replaces the "Deep diving…" / "深度求索中…" text displayed while a turn runs in DSH Web with its own phrase bank. Offers 1533 phrases, 14 theme packs, typewriter effect, day/night gradients, danmaku, 5 appearance themes, and 4 whale tail animations. Preserves the host's elapsed timer and screen-reader announcement, changing only the text and visuals. What rotates on screen is just a status phrase—it produces no metrics, adds no functional value, and is purely cosmetic.
 
+**Setup.** See [package.json](https://github.com/01Virex/dsh-status-rotator/blob/dd5d1ed86015d5a8cbd1db2f939ec411f65ddf85/package.json) for the declared environment. Package scripts include `test`, `test:browser`, `test:browser:label` and `test:browser:settings`. Inspect what these names invoke before testing a local change.
+
+**Repository layout.** Of 91 files in the [inspected Git tree](https://github.com/01Virex/dsh-status-rotator/tree/dd5d1ed86015d5a8cbd1db2f939ec411f65ddf85), 16 sit at the root. Leading directories by file count include `scripts/` (51), `assets/` (11) and `.github/` (8). The most frequent extensions under `scripts/` account for 29 `.cjs`, 14 `.html` and 3 `.json` files. There are 5 GitHub Actions definitions. See [.github/workflows/qc.yml](https://github.com/01Virex/dsh-status-rotator/blob/dd5d1ed86015d5a8cbd1db2f939ec411f65ddf85/.github/workflows/qc.yml) and [.github/workflows/test.yml](https://github.com/01Virex/dsh-status-rotator/blob/dd5d1ed86015d5a8cbd1db2f939ec411f65ddf85/.github/workflows/test.yml) for triggers and runner environments.
+
 ## Use cases
 - Replacing the status line in personal DSH Web with humorous or literary phrases.
 - Selecting Neon, Terminal, Candy, or Glitch themes for screen recordings and demos.
@@ -33,12 +37,18 @@ Replaces the "Deep diving…" / "深度求索中…" text displayed while a turn
 - **Data as of 2026-12-22:** Stars: **244** · Forks: **7** · Open issues/PRs: **0** · Last commit: **2026-12-21** · Latest release: **v0.39.0** (2026-12-11) · Last push: 2026-12-21 · Archived: no
 - Assessment (2026-12-22): **active** — Last commit 2026-12-21, latest release v0.39.0 on 2026-12-11; open issues/PRs dropped to 0, a two-week release rhythm continues.
 
+**Development history.** The [30 commits examined on the default branch](https://github.com/01Virex/dsh-status-rotator/commits/dd5d1ed86015d5a8cbd1db2f939ec411f65ddf85/) span 15 distinct dates from 2026-11-09 through 2026-12-28. Of these, 11 have multiple parents. This window stops at the latest 30 entries. It cannot establish release cadence for older versions.
+
 ## Best practices
 - **Scenario:** Installation → **How to use:** `dsh plugin --profile web add dsh-status-rotator` on Web, `--profile desktop` on Desktop; restart the host after first install.
 - **Scenario:** Gradual rollout → **How to use:** try `config.labelSource: "host"` first, then switch to `"phrases"` once the look settles; falls back to host text if the bank is empty.
 - **Scenario:** Resource savings → **How to use:** turn off Danmaku under Status Texts → Appearance, keeping only gradient + typewriter; leave `whaleTailMotion` off.
 - **Scenario:** Air-gapped network → **How to use:** set `DSH_STATUS_ROTATOR_BANK_URL=off` or `DSH_STATUS_ROTATOR_BANK_INTERVAL_MS=0` to keep bank updates completely local.
 - **Scenario:** Backup → **How to use:** copy `$DSH_HOME/status-rotator/config.json`; if settings disappear after an upgrade, restore it and follow the release notes.
+
+**Worked example.** Pause at an approval request and watch several rotations. Changing phrases can suggest progress while nothing runs. Check pending status visibility and compare readability with static text.
+
+Related source — [CHANGELOG.md](https://github.com/01Virex/dsh-status-rotator/blob/dd5d1ed86015d5a8cbd1db2f939ec411f65ddf85/CHANGELOG.md).
 
 ## Alternatives
 - **DSH default status line** — zero risk, zero maintenance; you lose nothing functional.

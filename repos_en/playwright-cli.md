@@ -5,6 +5,10 @@
 ## What does it do?
 Playwright CLI lets an agent launch a real browser via terminal commands, inspect pages, click and type, and capture snapshots and screenshots. Its recording feature can convert user actions into Playwright code; traces, console output, network requests, video, and multiple browser sessions can also be managed. It is not the Playwright test runner itself, but a separate CLI for interactive browser control with an agent.
 
+**Setup.** See [package.json](https://github.com/microsoft/playwright-cli/blob/030f1f2d2e9462631507ec8a4957d79d5f9ae5c5/package.json) for the declared environment. Version constraint — `node >=20`. The dependency list includes `playwright` and `playwright-core`. Package scripts include `test`. Inspect what these names invoke before testing a local change.
+
+**Repository layout.** Of 36 files in the [inspected Git tree](https://github.com/microsoft/playwright-cli/tree/030f1f2d2e9462631507ec8a4957d79d5f9ae5c5), 12 sit at the root. Leading directories by file count include `skills/` (11), `.github/` (8) and `.claude/` (3). The most frequent extensions under `skills/` account for 11 `.md` files. 1 source file matches test naming patterns, including [tests/integration.spec.ts](https://github.com/microsoft/playwright-cli/blob/030f1f2d2e9462631507ec8a4957d79d5f9ae5c5/tests/integration.spec.ts). This counts files, not test cases or coverage. There are 7 GitHub Actions definitions. See [.github/workflows/ci.yml](https://github.com/microsoft/playwright-cli/blob/030f1f2d2e9462631507ec8a4957d79d5f9ae5c5/.github/workflows/ci.yml) and [.github/workflows/publish.yml](https://github.com/microsoft/playwright-cli/blob/030f1f2d2e9462631507ec8a4957d79d5f9ae5c5/.github/workflows/publish.yml) for triggers and runner environments.
+
 ## Use cases
 - Quickly testing web app user flows interactively with a coding agent
 - Investigating bugs with screenshots, console logs, network requests, and traces
@@ -31,12 +35,22 @@ Playwright CLI lets an agent launch a real browser via terminal commands, inspec
 - **Data as of 2026-12-22:** Stars: **16,143** · Forks: **1,022** · Open issues/PRs: **0** · Last commit: **2026-12-21** · Latest release: **v0.1.27** (2026-12-17) · Last push: 2026-12-21 · Archived: no
 - Assessment (2026-12-22): **active** — last commit 2026-12-21, latest release 2026-12-17 (v0.1.27, 2026-12-17) and 0 open issues/PRs; regular release pace continues.
 
+**Development history.** The [30 commits examined on the default branch](https://github.com/microsoft/playwright-cli/commits/030f1f2d2e9462631507ec8a4957d79d5f9ae5c5/) span 15 distinct dates from 2026-11-10 through 2026-12-29. Of these, 0 have multiple parents. This window stops at the latest 30 entries. It cannot establish release cadence for older versions.
+
+- [2026-12-29 · 030f1f2](https://github.com/microsoft/playwright-cli/commit/030f1f2d2e9462631507ec8a4957d79d5f9ae5c5) — 26 additions and 18 deletions across 3 files. The largest line changes were in `package-lock.json` and `README.md`.
+
+- [2026-12-28 · 4a46fe9](https://github.com/microsoft/playwright-cli/commit/4a46fe96b342ef79565c8c78d6cff89e819c0684) — 5 additions and 5 deletions across 5 files. The largest line changes were in `.github/workflows/agent-release.yml` and `.github/workflows/agent-review.yml`.
+
 ## Best practices
 - **Quick smoke test:** Open a named session, take a snapshot of the page, run the critical flow, and save screenshots of passing/failing states.
 - **Repeatable test:** Explore/record the flow with the CLI; review the generated code, convert it into a Playwright Test file, and run it in CI.
 - **Debugging:** Collect console, request, and trace output first; if the snapshot is too large, narrow down the relevant region with `--depth` or `find`.
 - **Sensitive accounts:** Use a separate session/profile for each project; stay in an ephemeral profile if possible, enable `--persistent` only when necessary, and run `delete-data` afterward.
 - **Production rollout:** Test agent actions in staging first; require explicit human approval for irreversible steps such as submitting forms, deleting, or purchasing.
+
+**Worked example.** Add an item to a local cart and refresh in separate calls. If the cart empties, check session continuity. Restart in a clean profile to rule out cookies masking a failure.
+
+Related source — [playwright.config.ts](https://github.com/microsoft/playwright-cli/blob/030f1f2d2e9462631507ec8a4957d79d5f9ae5c5/playwright.config.ts).
 
 ## Alternatives
 - **Playwright Test** — for writing deterministic, version-controlled e2e tests that run in CI.

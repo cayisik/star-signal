@@ -5,6 +5,8 @@
 ## What does it do?
 Cat Cursor replaces the system pointer on Mac (macOS 14+, Apple Silicon/Intel) and Windows 10/11 with an animated cat that runs after your mouse; there are also a fox, a bunny, 12 built-in characters and 6 Mac-only superheroes. Clicks, scrolling, purring and dizzy falls get soft sound effects, and when left alone the animal plays with a ball of yarn, a wind-up mouse, a feather or a plush fish. You can make your own character with colors, patterns, eyes, ears, tail, accessories, an emoji or your own picture; the app asks for no permissions, never goes online, and toggles with Control-Alt-Shift-C (Control-Option-Command-C on Mac).
 
+**Repository layout.** Of 79 files in the [inspected Git tree](https://github.com/brocketdesign/cat-cursor/tree/320436985a25f86e9e4518ab54f4dce4d7f83117), 3 sit at the root. Leading directories by file count include `windows/` (21), `Sources/` (18) and `Sounds/` (11). The most frequent extensions under `windows/` account for 18 `.cs`, 1 `.csproj` and 1 `.manifest` files. There are 2 GitHub Actions definitions. See [.github/workflows/windows.yml](https://github.com/brocketdesign/cat-cursor/blob/320436985a25f86e9e4518ab54f4dce4d7f83117/.github/workflows/windows.yml) and [.github/workflows/languages.yml](https://github.com/brocketdesign/cat-cursor/blob/320436985a25f86e9e4518ab54f4dce4d7f83117/.github/workflows/languages.yml) for triggers and runner environments.
+
 ## Use cases
 - Lightening up your everyday desktop: a cat chasing the mouse, click/scroll reactions and switchable sounds
 - A personal cursor character: 12 characters, 6 superheroes (Mac for now), capes, suits and powers
@@ -38,6 +40,10 @@ Cat Cursor replaces the system pointer on Mac (macOS 14+, Apple Silicon/Intel) a
 - **Scenario:** Using it at work without bothering anyone → **How to use:** Turn sounds off in the app-icon menu, lower the volume in the **Cursor** tab, set the toy to "nothing," and turn it off instantly with Control-Alt-Shift-C
 - **Scenario:** Making your own character or language → **How to use:** Change colors/patterns or upload your own picture; for language, use **Create a language…** from the speech bubble, translate the small text file and add it with **Add a language…**
 - **Scenario:** Removing it → **How to use:** Quit from the tray icon and delete the file; nothing else remains and your normal pointer returns
+
+**Worked example.** Compare the paw tip with actual clicks on small targets. Repeat across display scales and check text selection and resize cues.
+
+Related source — [Languages/check.py](https://github.com/brocketdesign/cat-cursor/blob/320436985a25f86e9e4518ab54f4dce4d7f83117/Languages/check.py).
 
 ## Alternatives
 - **Cursor-customization apps such as Cursorful/Cursor Lab** — if you only want pointer shape/color changes with a mature product behind them; animated cats and toys are not part of those

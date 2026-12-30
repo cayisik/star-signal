@@ -5,6 +5,10 @@
 ## What does it do?
 You author a video as an HTML file, adding attributes such as `data-start`, `data-duration`, and `data-track-index` to elements and hooking up animations (GSAP, Lottie, CSS, Three.js, WAAPI…). HyperFrames renders this frame-by-frame in headless Chrome and encodes it into an MP4 with FFmpeg—producing the exact same video from the same input every time. Developed by HeyGen, it is specifically designed for AI coding agents to generate videos (with 21 built-in agent skills).
 
+**Setup.** See [package.json](https://github.com/heygen-com/hyperframes/blob/5f22c7d692a1ab2b87de4f9c2e947c8c8fa002ec/package.json) for the declared environment. Version constraint — `bun 1.4.4`. The dependency list includes `yaml`. Package scripts include `dev`, `build`, `build:core` and `build:lambda-handler`. Inspect what these names invoke before testing a local change.
+
+**Repository layout.** Of 12337 files in the [inspected Git tree](https://github.com/heygen-com/hyperframes/tree/5f22c7d692a1ab2b87de4f9c2e947c8c8fa002ec), 32 sit at the root. Leading directories by file count include `packages/` (7734), `registry/` (1695) and `docs/` (1443). The most frequent extensions under `packages/` account for 5864 `.ts`, 637 `.tsx` and 342 `.html` files. 3849 source files match test naming patterns, including [scripts/tsc-build.test.mjs](https://github.com/heygen-com/hyperframes/blob/5f22c7d692a1ab2b87de4f9c2e947c8c8fa002ec/scripts/tsc-build.test.mjs) and [scripts/cli-options.test.ts](https://github.com/heygen-com/hyperframes/blob/5f22c7d692a1ab2b87de4f9c2e947c8c8fa002ec/scripts/cli-options.test.ts). This counts files, not test cases or coverage. There are 33 GitHub Actions definitions. See [.github/workflows/ci.yml](https://github.com/heygen-com/hyperframes/blob/5f22c7d692a1ab2b87de4f9c2e947c8c8fa002ec/.github/workflows/ci.yml) and [.github/workflows/docs.yml](https://github.com/heygen-com/hyperframes/blob/5f22c7d692a1ab2b87de4f9c2e947c8c8fa002ec/.github/workflows/docs.yml) for triggers and runner environments.
+
 ## Use cases
 - Generating videos from prompts using AI agents (Claude Code, Codex, Cursor, Gemini CLI, OpenCode)
 - Product launch/promo videos and website walkthroughs (using the site's own visuals)
@@ -40,6 +44,10 @@ You author a video as an HTML file, adding attributes such as `data-start`, `dat
 - **Prefer ready-made blocks:** Before hand-coding effects or transitions, check `hyperframes add <block>` / catalog—this prevents the agent from over-engineering with Three.js/Lottie
 - **Follow media rules:** Never manually control video/audio (`play`/`pause`/`currentTime`) from scripts—the framework owns playback; wrap video elements in a wrapper `div` for animations
 - **Production at scale:** Use AWS Lambda rendering (`lambda deploy/render`) or HeyGen cloud rendering for volume; set up deterministic video regression tests in CI
+
+**Worked example.** Preload fonts and images. Compare a direct seek to the middle frame against continuous playback. Isolate animations using independent clocks if they diverge.
+
+Related source — [DESIGN.md](https://github.com/heygen-com/hyperframes/blob/5f22c7d692a1ab2b87de4f9c2e947c8c8fa002ec/DESIGN.md).
 
 ## Alternatives
 - **Remotion** — Choose this over HyperFrames if you are a React team wanting a mature ecosystem (Remotion Lambda, templates, tutorials) and JSX-based authoring (note: source-available commercial license)

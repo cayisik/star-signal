@@ -5,6 +5,10 @@
 ## What does it do?
 A terminal-based AI coding agent (harness): provides the TUI, session management, tools, memory, and multi-agent coordination while you bring the model (30+ providers including Claude, GPT, Gemini, Ollama, etc.). What sets it apart is speed and memory efficiency: ~10MB extra RAM per session and a 14ms startup—making it practical to run many agents (swarm) in parallel on a single machine. A solo-developer project (Jeremy Huang), backed by YC S26.
 
+**Setup.** See [Cargo.toml](https://github.com/1jehuang/jcode/blob/029c31f849dd07aad9d371d80acfcb09d1ba1b7d/Cargo.toml) for the declared environment. The dependency list includes `jcode-env`, `jcode-sys`, `tikv-jemallocator`, `tokio` and `futures`.
+
+**Repository layout.** Of 4384 files in the [inspected Git tree](https://github.com/1jehuang/jcode/tree/029c31f849dd07aad9d371d80acfcb09d1ba1b7d), 20 sit at the root. Leading directories by file count include `crates/` (2995), `scripts/` (319) and `changelog/` (225). The most frequent extensions under `crates/` account for 2864 `.rs`, 97 `.toml` and 11 `.md` files. 1303 source files match test naming patterns, including [scripts/test_e2e.sh](https://github.com/1jehuang/jcode/blob/029c31f849dd07aad9d371d80acfcb09d1ba1b7d/scripts/test_e2e.sh) and [scripts/test_fast.sh](https://github.com/1jehuang/jcode/blob/029c31f849dd07aad9d371d80acfcb09d1ba1b7d/scripts/test_fast.sh). This counts files, not test cases or coverage. There are 26 GitHub Actions definitions. See [.github/workflows/ci.yml](https://github.com/1jehuang/jcode/blob/029c31f849dd07aad9d371d80acfcb09d1ba1b7d/.github/workflows/ci.yml) and [.github/workflows/preview.yml](https://github.com/1jehuang/jcode/blob/029c31f849dd07aad9d371d80acfcb09d1ba1b7d/.github/workflows/preview.yml) for triggers and runner environments.
+
 ## Use cases
 - Parallel/multi-agent development: multiple agents on the same repo with file-conflict notifications
 - Resource-constrained environments: running agents on low-RAM machines, CI, servers, and Termux
@@ -39,6 +43,10 @@ A terminal-based AI coding agent (harness): provides the TUI, session management
 - **Scenario:** Enterprise/secure pilot → **How to use:** Pin the version, keep self-dev mode off initially, inspect TELEMETRY.md, verify release checksums; test in a separate branch and upgrade the binary only with human approval
 - **Scenario:** Resource-constrained environment (CI/low RAM/server) → **How to use:** Disable embeddings (Cargo feature) → drops to 27.8MB; run 20+ concurrent sessions in ~90MB using headless `jcode run`
 - **Scenario:** Account safety → **How to use:** Prefer supported paths like API keys/OpenRouter over Claude OAuth (unofficial OAuth usage carries ToS/ban risk); review telemetry and permissions
+
+**Worked example.** Measure idle memory, first reply and end-of-session usage on one small project. Hold provider and task fixed to isolate client overhead.
+
+Related source — [TELEMETRY.md](https://github.com/1jehuang/jcode/blob/029c31f849dd07aad9d371d80acfcb09d1ba1b7d/TELEMETRY.md).
 
 ## Alternatives
 - **Claude Code** — official, mature, enterprise controls; if you want single/few-session work and a fully supported experience (jcode can use the same Claude model, making it an ideal fallback)

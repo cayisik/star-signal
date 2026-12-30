@@ -5,6 +5,8 @@
 ## What does it do?
 PhotoCraft is a "clean-room" rewrite of Adobe Photoshop: menus, shortcuts, panels, and tools mirror Photoshop, offering layers, masks, 16 live adjustment layers, layer styles, text, vector shapes, brushes, and real `.psd` read/write support. It is a fully native Rust app (not Electron) with GPU compositing on wgpu (Metal/Vulkan/DX12/WebGPU), runs offline, and requires no subscription or account. Native builds exist for macOS, Windows, Linux, FreeBSD, plus a self-hostable WebAssembly (browser) version. Because every action is a command, the same engine can be driven from the GUI, CLI, JSON control channel, and MCP server.
 
+**Setup.** See [Cargo.toml](https://github.com/storytold/photocraft/blob/6b06462afe9f6871aa33aaf60be83b26f4c0d745/Cargo.toml) for the declared environment. Version constraint — `Rust 1.95`. The dependency list includes `craft`, `craft-font-catalog`, `craft-font-manager`, `craft-tracked` and `craft-ui-macros`.
+
 ## Use cases
 - Trying subscription-free, offline photo/graphic editing for users accustomed to Photoshop's layout (opening, editing, and exporting layered PSDs)
 - Opening `.psd` files, preserving layer/mask/adjustment-layer structure, and saving back (by the project's own benchmark, 307 of 309 test files look identical on round-trip save)
@@ -30,12 +32,18 @@ PhotoCraft is a "clean-room" rewrite of Adobe Photoshop: menus, shortcuts, panel
 - **Data as of 2026-12-22:** Stars: **85,460** · Forks: **14,811** · Open issues/PRs: **6,505** · Last commit: **2026-12-22** · Latest release: **v0.24.6** (2026-12-10) · Last push: 2026-12-22 · Archived: no
 - Assessment (2026-12-22): **active** — last commit and push 2026-12-22, latest release 2026-12-10 (v0.24.6, 2026-12-10); opened on 30 September 2026, the project is still "early alpha" and carries 6,505 open issues/PRs.
 
+**Development history.** The [30 commits examined on the default branch](https://github.com/storytold/photocraft/commits/6b06462afe9f6871aa33aaf60be83b26f4c0d745/) span 2 distinct dates from 2026-12-29 through 2026-12-30. Of these, 25 have multiple parents. This window stops at the latest 30 entries. It cannot establish release cadence for older versions.
+
 ## Best practices
 - **Scenario:** Verifying a PSD deliverable → **How to use:** Back up the original, open in PhotoCraft, inspect layers/masks/adjustments, save as `.psd`, and reopen in Photoshop (or Photopea) to compare.
 - **Scenario:** Batch basic edits → **How to use:** Script via `photocraft-cli` instead of the GUI; run a pixel comparison on curves/levels output for one file before starting the batch.
 - **Scenario:** Carrying over Photoshop habits → **How to use:** Don't relearn shortcuts; muscle memory like ⌘J/⇧⌘D works as-is, just check the ROADMAP/parity list upfront for missing tools.
 - **Scenario:** Installing on Linux → **How to use:** Install `xdg-desktop-portal` + a GTK/KDE/GNOME backend first; try an XWayland session instead of native Wayland and open files from the menu.
 - **Scenario:** Sensitive imagery → **How to use:** Use the local build instead of cloud editors; smart selection and filters stay on-device, and keep in mind the web version has no autosave.
+
+**Worked example.** Round-trip a masked PSD with editable text. Check editability and independent masks alongside visual fidelity.
+
+Related source — [ACCESSIBILITY.md](https://github.com/storytold/photocraft/blob/6b06462afe9f6871aa33aaf60be83b26f4c0d745/ACCESSIBILITY.md).
 
 ## Alternatives
 - **GIMP / Krita** — if you want mature, reliable open-source editing for daily work (especially painting/RAW)

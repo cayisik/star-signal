@@ -5,6 +5,10 @@
 ## Ne işe yarar?
 Terminalde çalışan bir AI kodlama agent'ı (harness): TUI arayüzü, oturum yönetimi, araçlar, hafıza ve çoklu-agent koordinasyonunu sağlar; modeli sen getirirsin (Claude, GPT, Gemini, Ollama vb. 30+ sağlayıcı). Farkı hız ve bellek verimliliği: oturum başına ~10MB ek RAM ve 14ms açılış — böylece aynı makinede çok sayıda agent'ı (swarm) paralel çalıştırmak pratik hale gelir. YC S26 destekli, tek geliştiricinin (Jeremy Huang) projesi.
 
+**Kurulum notu.** [Cargo.toml](https://github.com/1jehuang/jcode/blob/029c31f849dd07aad9d371d80acfcb09d1ba1b7d/Cargo.toml) içinde tanımlanan çalışma koşullarına bakın. Bağımlılık bildiriminde `jcode-env`, `jcode-sys`, `tikv-jemallocator`, `tokio` ve `futures` yer alıyor.
+
+**Depo yapısı.** [İncelenen sürümde](https://github.com/1jehuang/jcode/tree/029c31f849dd07aad9d371d80acfcb09d1ba1b7d) GitHub tarafından listelenen 4384 dosyanın 20 tanesi doğrudan kökte. Dosya sayısına göre öne çıkan dizinler `crates/` (2995), `scripts/` (319) ve `changelog/` (225). `crates/` altında en sık görülen uzantıların dağılımı 2864 `.rs`, 97 `.toml` ve 11 `.md`. Test adlandırmasına uyan 1303 kaynak dosyası arasında [scripts/test_e2e.sh](https://github.com/1jehuang/jcode/blob/029c31f849dd07aad9d371d80acfcb09d1ba1b7d/scripts/test_e2e.sh) ve [scripts/test_fast.sh](https://github.com/1jehuang/jcode/blob/029c31f849dd07aad9d371d80acfcb09d1ba1b7d/scripts/test_fast.sh) bulunuyor. Bu sayı test senaryosu adedini veya kapsama oranını vermiyor. GitHub Actions için 26 iş akışı tanımı var. [.github/workflows/ci.yml](https://github.com/1jehuang/jcode/blob/029c31f849dd07aad9d371d80acfcb09d1ba1b7d/.github/workflows/ci.yml) ve [.github/workflows/preview.yml](https://github.com/1jehuang/jcode/blob/029c31f849dd07aad9d371d80acfcb09d1ba1b7d/.github/workflows/preview.yml) üzerinden hangi olayın otomasyonu başlattığına ve çalıştığı ortama bakabilirsiniz.
+
 ## Kullanım alanları
 - Paralel/multi-agent geliştirme: aynı repoda birden çok agent, dosya çakışma bildirimleriyle
 - Kaynak kısıtlı ortamlar: düşük RAM'li makine, CI, sunucu, Termux'ta agent çalıştırma
@@ -39,6 +43,10 @@ Terminalde çalışan bir AI kodlama agent'ı (harness): TUI arayüzü, oturum y
 - **Senaryo:** Kurumsal/güvenli pilot → **Nasıl kullanılır:** Sürümü pinle, self-dev modunu başlangıçta kapalı tut, TELEMETRY.md'yi incele, release checksum'larını doğrula; ayrı branch'te test et, binary'yi insan onayıyla yükselt
 - **Senaryo:** Kaynak kısıtlı ortam (CI/düşük RAM/sunucu) → **Nasıl kullanılır:** Embedding'leri kapat (Cargo feature) → 27,8MB'a iner; headless `jcode run` ile 20+ eşzamanlı oturumu ~90MB'da çalıştır
 - **Senaryo:** Hesap güvenliği → **Nasıl kullanılır:** Claude OAuth yerine API key/OpenRouter gibi desteklenen yolları tercih et (resmi olmayan OAuth kullanımı ToS/ban riski taşıyor); telemetri ve izinleri gözden geçir
+
+**Uygulama örneği.** Sabit bir küçük proje üzerinde boşta bellek, ilk yanıt ve uzun oturum sonundaki kullanım değerlerini ayrı ölçün. Farklı model sürelerini terminal istemcisinin kaynak tüketimiyle karıştırmamak için aynı sağlayıcıyı ve görev tanımını koruyun.
+
+İlgili kaynak — [TELEMETRY.md](https://github.com/1jehuang/jcode/blob/029c31f849dd07aad9d371d80acfcb09d1ba1b7d/TELEMETRY.md).
 
 ## Alternatifler
 - **Claude Code** — resmi, olgun, kurumsal kontroller; tek/az oturum ve desteklenmiş deneyim istiyorsan (jcode aynı Claude modelini kullanabilir, fallback olarak ideal)

@@ -5,6 +5,10 @@
 ## Ne işe yarar?
 Grok Build (`grok`), SpaceXAI'nin terminal tabanlı yapay zekâ kodlama ajanıdır: kod tabanını anlar, dosya düzenler, shell komutu çalıştırır, web'de arar ve uzun süren işleri yönetir. Aynı ajan üç yüzeyde çalışır — etkileşimli tam ekran/mouse destekli TUI, script/CI için headless mod ve editörlere gömülmek için ACP (Agent Client Protocol). Bu repo, `grok` CLI/TUI'sinin ve ajan çalışma zamanının Rust kaynağını içerir; kod, şirketin kapalı monorepo'sundan dönemsel olarak buraya senkronlanır.
 
+**Kurulum notu.** [Cargo.toml](https://github.com/xai-org/grok-build/blob/2bdd1d6a6369de0e8c68132ea4539e9abd9e14a8/Cargo.toml) içinde tanımlanan çalışma koşullarına bakın. Bağımlılık bildiriminde `agent-client-protocol`, `alacritty_terminal`, `ansi-to-tui`, `ansi-width` ve `anstyle` yer alıyor.
+
+**Depo yapısı.** [İncelenen sürümde](https://github.com/xai-org/grok-build/tree/2bdd1d6a6369de0e8c68132ea4539e9abd9e14a8) GitHub tarafından listelenen 4487 dosyanın 12 tanesi doğrudan kökte. Dosya sayısına göre öne çıkan dizinler `crates/` (4384), `third_party/` (77) ve `prod/` (12). `crates/` altında en sık görülen uzantıların dağılımı 3612 `.rs`, 258 `.json` ve 247 `.md`. Test adlandırmasına uyan 1103 kaynak dosyası arasında [crates/common/xai-test-utils/src/env.rs](https://github.com/xai-org/grok-build/blob/2bdd1d6a6369de0e8c68132ea4539e9abd9e14a8/crates/common/xai-test-utils/src/env.rs) ve [crates/common/xai-test-utils/src/git.rs](https://github.com/xai-org/grok-build/blob/2bdd1d6a6369de0e8c68132ea4539e9abd9e14a8/crates/common/xai-test-utils/src/git.rs) bulunuyor. Bu sayı test senaryosu adedini veya kapsama oranını vermiyor.
+
 ## Kullanım alanları
 - Repoda etkileşimli ajanla çalışmak: plan çıkarma, kod düzenleme, komut çalıştırma, checkpoint'lerle geri alma
 - Headless modda (`grok -p`) script ve CI pipeline'larında tek seferlik görevler çalıştırmak
@@ -38,6 +42,10 @@ Grok Build (`grok`), SpaceXAI'nin terminal tabanlı yapay zekâ kodlama ajanıd�
 - **Senaryo:** Kendi modelinle hesabısız kullanmak → **Nasıl kullanılır:** `~/.grok/config.toml` içine özel model + endpoint tanımla, oturum içinde `/model` ile geçiş yap; böylece xAI aboneliğine ve kota havuzuna bağımlı kalmazsın.
 - **Senaryo:** Claude Code/Codex'ten geçiş → **Nasıl kullanılır:** Aynı repoda `AGENTS.md`, hook ve MCP ayarların zaten okunur; oturumu sürdürme komutlarıyla (`/import-claude`, `/resume-codex`) eski bağlamı taşı, plan modunda adımları yorumlayarak başlat.
 - **Senaryo:** Kaynağı incelemek / fork'lamak → **Nasıl kullanılır:** DotSlash kurulu olsun, `cargo run -p xai-grok-pager-bin` ile TUI'yı başlat; katkı yolu kapalı olduğu için değişikliklerini kendi fork'unda tutman gerektiğini bil.
+
+**Uygulama örneği.** Bir oturumu küçük bir dosya değişikliğinden sonra kapatın. Yeniden açıldığında ajanın hatırladığı planla diskteki gerçek farkı karşılaştırın. Yarım kalmış komutları tekrar çalıştırmadan önce son başarılı işlemi belirleyin.
+
+İlgili kaynak — [SOURCE_REV](https://github.com/xai-org/grok-build/blob/2bdd1d6a6369de0e8c68132ea4539e9abd9e14a8/SOURCE_REV).
 
 ## Alternatifler
 - **Claude Code** — en zor işler ve en yüksek benchmark puanları önceliğinse (kapalı kaynak, $20/ay'dan başlar)

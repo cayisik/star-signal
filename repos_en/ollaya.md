@@ -5,6 +5,10 @@
 ## What does it do?
 Ollaya runs non-text-generating decision models (models that perform classification, scoring, and option selection) on your computer or your own server. It provides an Ollama-like CLI/daemon and also aims to connect open models to applications via a `/v1/systemone` endpoint compatible with TypeSafe's Jev API format. The goal is not to write long responses in place of an LLM, but to make fast, structured decisions such as agent routing, triage, guardrails, and tool approval.
 
+**Setup.** See [Cargo.toml](https://github.com/ollaya-dev/ollaya/blob/1fe5027dd5e01855527b75f73b44c499f6e998dc/Cargo.toml) for the declared environment. Version constraint — `Rust 1.90`. The dependency list includes `ollaya-api`, `ollaya-decision`, `ollaya-lang`, `ollaya-mlx` and `ollaya-mlx-sys`.
+
+**Repository layout.** Of 1264 files in the [inspected Git tree](https://github.com/ollaya-dev/ollaya/tree/1fe5027dd5e01855527b75f73b44c499f6e998dc), 11 sit at the root. Leading directories by file count include `registry/` (261), `convert/` (204) and `crates/` (196). The most frequent extensions under `registry/` account for 3 `.8b`, 1 `.6b` and 1 `.1` files. 20 source files match test naming patterns, including [convert/tests/test_fork.py](https://github.com/ollaya-dev/ollaya/blob/1fe5027dd5e01855527b75f73b44c499f6e998dc/convert/tests/test_fork.py) and [convert/tests/test_fp16.py](https://github.com/ollaya-dev/ollaya/blob/1fe5027dd5e01855527b75f73b44c499f6e998dc/convert/tests/test_fp16.py). This counts files, not test cases or coverage. There are 3 GitHub Actions definitions. See [.github/workflows/ci.yml](https://github.com/ollaya-dev/ollaya/blob/1fe5027dd5e01855527b75f73b44c499f6e998dc/.github/workflows/ci.yml) and [.github/workflows/desktop.yml](https://github.com/ollaya-dev/ollaya/blob/1fe5027dd5e01855527b75f73b44c499f6e998dc/.github/workflows/desktop.yml) for triggers and runner environments.
+
 ## Use cases
 - Sorting incoming emails/tickets by category and priority
 - Routing an agent request to the appropriate model or tool
@@ -31,12 +35,22 @@ Ollaya runs non-text-generating decision models (models that perform classificat
 - **Data as of 2026-12-22:** Stars: **1,532** · Forks: **98** · Open issues/PRs: **9** · Last commit: **2026-12-18** · Latest release: **v0.18.0** (2026-10-25) · Last push: 2026-12-18 · Archived: no
 - Assessment (2026-12-22): **active** — Last commit and last push 2026-12-18; although latest release v0.18.0 dates from 2026-10-25, weekly development flow continues, growing fast early on with 1,532 stars and 98 forks.
 
+**Development history.** The [30 commits examined on the default branch](https://github.com/ollaya-dev/ollaya/commits/1fe5027dd5e01855527b75f73b44c499f6e998dc/) span 11 distinct dates from 2026-10-25 through 2026-12-18. Of these, 0 have multiple parents. This window stops at the latest 30 entries. It cannot establish release cadence for older versions.
+
+- [2026-12-18 · 1fe5027](https://github.com/ollaya-dev/ollaya/commit/1fe5027dd5e01855527b75f73b44c499f6e998dc) — 5114 additions and 137 deletions across 30 files. The largest line changes were in `crates/ollaya-server/src/scheduler.rs` and `crates/ollaya-server/tests/http.rs`.
+
+- [2026-12-05 · cd1022e](https://github.com/ollaya-dev/ollaya/commit/cd1022e9580770cfd18f34ab4703510130d08250) — 97 additions and 23 deletions across 3 files. The largest line changes were in `convert/tests/test_fork.py` and `convert/ollaya_convert/families/kev/export.py`.
+
 ## Best practices
 - **Ticket routing:** Set aside a test set from real labeled examples; measure the model's probability calibration and the cost of misrouting.
 - **Agent guardrails:** Do not treat a model decision as a standalone security boundary; protect high-risk operations with allowlists and human approval.
 - **Migrating a Jev client:** Swap the URL and model name; alongside API compatibility, compare accuracy and latency on your own queries.
 - **Local deployment:** Start with a small CPU model; measure RAM/VRAM, cold load, and concurrent requests before scaling up model size.
 - **License compliance:** Read the license of the chosen model weights separately; pin the model tag and version.
+
+**Worked example.** Prepare three labelled decision categories. Measure accuracy, response parsing and latency independently. Valid JSON can contain the wrong class. Revisit prior mistakes when switching models.
+
+Related source — [Dockerfile](https://github.com/ollaya-dev/ollaya/blob/1fe5027dd5e01855527b75f73b44c499f6e998dc/Dockerfile).
 
 ## Alternatives
 - **Ollama** — for serving general-purpose text-generating LLMs locally when you do not need dedicated decision-model benchmarks/labels.

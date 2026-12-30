@@ -5,6 +5,10 @@
 ## What does it do?
 Aims to solve cross-session context loss for agents. It captures what an agent does while working, compresses and stores it with an AI, and injects the relevant parts into context when a new session starts. Instead of starting from scratch every time, you get an agent that remembers previous decisions, file changes, and preferences. Licensed under Apache-2.0 and backed by the Vercel OSS program and sponsors.
 
+**Setup.** See [package.json](https://github.com/thedotmack/claude-mem/blob/ebc64221d3ad6179044cc97aecfdda150b4bd7c3/package.json) for the declared environment. Version constraint — `node ^20.19.0 || >=22.12.0` and `bun >=1.2.16`. The dependency list includes `@better-auth/api-key`, `better-auth` and `sharp`. Package scripts include `dev`, `build`, `build-and-sync` and `build:binaries`. Inspect what these names invoke before testing a local change.
+
+**Repository layout.** Of 5775 files in the [inspected Git tree](https://github.com/thedotmack/claude-mem/tree/ebc64221d3ad6179044cc97aecfdda150b4bd7c3), 16 sit at the root. Leading directories by file count include `tests/` (2681), `src/` (1612) and `plugin/` (398). The most frequent extensions under `tests/` account for 2419 `.ts`, 72 `.json` and 57 `.mjs` files. 2582 source files match test naming patterns, including [tests/preload.ts](https://github.com/thedotmack/claude-mem/blob/ebc64221d3ad6179044cc97aecfdda150b4bd7c3/tests/preload.ts) and [tests/fake-stdin.ts](https://github.com/thedotmack/claude-mem/blob/ebc64221d3ad6179044cc97aecfdda150b4bd7c3/tests/fake-stdin.ts). This counts files, not test cases or coverage. There are 16 GitHub Actions definitions. See [.github/workflows/ci.yml](https://github.com/thedotmack/claude-mem/blob/ebc64221d3ad6179044cc97aecfdda150b4bd7c3/.github/workflows/ci.yml) and [.github/workflows/claude.yml](https://github.com/thedotmack/claude-mem/blob/ebc64221d3ad6179044cc97aecfdda150b4bd7c3/.github/workflows/claude.yml) for triggers and runner environments.
+
 ## Use cases
 - Remembering prior session decisions in long-running projects.
 - Sharing common context across multi-agent/multi-tool setups.
@@ -35,12 +39,18 @@ Aims to solve cross-session context loss for agents. It captures what an agent d
 - **Data as of 2026-12-22:** Stars: **123,768** · Forks: **10,909** · Open issues/PRs: **108** · Last commit: **2026-12-22** · Latest release: **v17.18.1** (2026-12-21) · Last push: 2026-12-22 · Archived: no
 - Assessment (2026-12-22): **active** — last commit 2026-12-22, latest release v17.18.1 came out on 2026-12-21; daily release and commit pace continues.
 
+**Development history.** The [30 commits examined on the default branch](https://github.com/thedotmack/claude-mem/commits/ebc64221d3ad6179044cc97aecfdda150b4bd7c3/) fall on a single date, 2026-12-30. Of these, 0 have multiple parents. Initial upload fixes are a weak predictor of future response times.
+
 ## Best practices
 - **Scenario:** Initial trial → **How to use:** Start on a personal/test project, inspect the files and directory it records, and verify whether it captures sensitive data before moving to a team project.
 - **Scenario:** Privacy → **How to use:** Exclude `.env`, credentials, and directories containing customer data; define retention and deletion policies.
 - **Scenario:** Reliability → **How to use:** Visually inspect injected context at the start of a session; fix or clear memory whenever you spot an inaccurate summary.
 - **Scenario:** Cost → **How to use:** Limit compression frequency and retained history depth; enable only for relevant projects.
 - **Scenario:** Exit plan → **How to use:** Configure the memory layer so it can be disabled with a single command; back up data and pin the version.
+
+**Worked example.** Make a temporary decision, revoke it in another session and ask for the current rationale in a third. Inspect dates and source links when conflicting summaries resurface.
+
+Related source — [bunfig.toml](https://github.com/thedotmack/claude-mem/blob/ebc64221d3ad6179044cc97aecfdda150b4bd7c3/bunfig.toml).
 
 ## Alternatives
 - **CLAUDE.md / AGENTS.md** — manually maintained context at the project root; zero dependencies, full control, not automatic.

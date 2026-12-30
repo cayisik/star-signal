@@ -5,6 +5,8 @@
 ## What does it do?
 Dekko turns the old iPhone, iPad or Android phone in your drawer into a touch panel beside your keyboard; it runs as an add-on for the PhoneBox connection app. Its screen shows app shortcuts, waiting AI agent sessions, song lyrics, tasks, a volume slider, a microphone/camera light, a standby clock and buttons that run your own commands. There is no account and no server, and you can try it without installing anything on the phone.
 
+**Setup.** See [package.json](https://github.com/Aryan-Techie/phonebox-dekko/blob/fbc3f0df92e64ea13c8704063e3d6dbdba9a12eb/package.json) for the declared environment. Package scripts include `test`, `test:part` and `test:safari`. Inspect what these names invoke before testing a local change.
+
 ## Use cases
 - Desk panel: one-tap app launching, hold-to-quit, and a standby clock when the computer locks
 - Agent watch: AI sessions listed with the one awaiting an answer on top — tap to bring up its window and see limit rings
@@ -31,12 +33,18 @@ Dekko turns the old iPhone, iPad or Android phone in your drawer into a touch pa
 - **Data as of 2026-12-27:** Stars: **206** · Forks: **9** · Open issues: **2** · Last commit: [2026-12-27](https://github.com/Aryan-Techie/phonebox-dekko/commit/78f4e921490787b37c911c4a54f8ac78499731f4) · Latest release: [v1.17.0](https://github.com/Aryan-Techie/phonebox-dekko/releases/tag/v1.17.0) (2026-12-27) · Last push: 2026-12-27 · Archived: no · [GitHub](https://github.com/Aryan-Techie/phonebox-dekko)
 - Assessment (2026-12-27): **active but very young** — created December 23, v1.17.0 released on December 27 with a fresh commit; a single contributor plus the PhoneBox version lock is the tempo risk.
 
+**Development history.** The [30 commits examined on the default branch](https://github.com/Aryan-Techie/phonebox-dekko/commits/fbc3f0df92e64ea13c8704063e3d6dbdba9a12eb/) fall on a single date, 2026-12-29. Of these, 0 have multiple parents. Initial upload fixes are a weak predictor of future response times.
+
 ## Best practices
 - **Scenario:** Trying it without installing → **How to use:** Open dekko.aroice.in/try on the old phone; if you do not like it, the browser demo is enough — install only once you are convinced
 - **Scenario:** Install order → **How to use:** Install PhoneBox 0.13 first (the version lock), then run the curl script or Homebrew on Mac/Linux, or the PowerShell path on Windows; read the script (install.sh is documented) before running it
 - **Scenario:** Personalizing the panel → **How to use:** Pick app/command buttons on the browser settings page and press Apply; for iPhone/iPad scan and type the code, then verify your colours and edge-light settings in the preview
 - **Scenario:** Updating and removing → **How to use:** `dekko update` shows what is new and waits for your yes; if needed, `dekko uninstall` keeps your settings and restores PhoneBox — do not expect self-updates
 - **Scenario:** Privacy check → **How to use:** Review the request list in docs/PRIVACY.md and confirm nothing leaves home except the lyrics lookup, while your commands stay on the computer
+
+**Worked example.** Rotate the phone and test all four corners. Check held-button state after reconnecting. Vary network conditions separately from touch sensitivity.
+
+Related source — [config.example.json](https://github.com/Aryan-Techie/phonebox-dekko/blob/fbc3f0df92e64ea13c8704063e3d6dbdba9a12eb/config.example.json).
 
 ## Alternatives
 - **PhoneBox on its own** — if phone-to-computer connection and screen sharing are enough; it lacks Dekko's panel pages and agent-list layer

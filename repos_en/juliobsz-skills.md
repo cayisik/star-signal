@@ -6,6 +6,8 @@
 
 An "agent skill" named `/awwwards`—an instruction package loaded into agents like Claude Code, Codex, Cursor, and OpenCode. You give the agent a one-line brief such as "build a portfolio site, my name is Julio"; the agent takes on the roles of creative director, designer, and frontend developer to define a concept, build a design system, implement the site with Next.js/Astro, and test it in a real browser, iterating until it scores 8/10. Although the repo is named "skills," it contains a single skill: `awwwards/`.
 
+**Repository layout.** Of 119 files in the [inspected Git tree](https://github.com/juliobsz/skills/tree/f8ffba28b94a5ca20c5c75821af1c5fce5557a27), 4 sit at the root. Leading directories by file count include `tests/` (79), `awwwards/` (23) and `jury/` (7). The most frequent extensions under `tests/` account for 27 `.ts`, 8 `.md` and 8 `.tsx` files. 40 source files match test naming patterns, including [tests/smoke.mjs](https://github.com/juliobsz/skills/blob/f8ffba28b94a5ca20c5c75821af1c5fce5557a27/tests/smoke.mjs) and [tests/_gen/build.py](https://github.com/juliobsz/skills/blob/f8ffba28b94a5ca20c5c75821af1c5fce5557a27/tests/_gen/build.py). This counts files, not test cases or coverage. There is one GitHub Actions definition. See [.github/workflows/ci.yml](https://github.com/juliobsz/skills/blob/f8ffba28b94a5ca20c5c75821af1c5fce5557a27/.github/workflows/ci.yml) for triggers and runner environments.
+
 ## Use cases
 
 - Personal portfolio sites (derives a concept from your own name, work, and real projects)
@@ -44,6 +46,10 @@ An "agent skill" named `/awwwards`—an instruction package loaded into agents l
 - **Redesigning an existing project:** Run the skill in the existing project root—the agent uses your stack rather than forcing a new framework
 - **Skill-less QA:** Run `node ~/.claude/skills/awwwards/scripts/audit.mjs https://siteniz.com/` on any site to get an SEO/a11y/weight report; installing it alongside the `/anatomy` skill adds an isometric figure to the "how it works" section
 - **Deploy control:** The skill deploys nothing without your approval; a Vercel/Netlify/Cloudflare account is only needed if you choose to deploy
+
+**Worked example.** Test real product names and long pricing copy in two designs. Distinguish subjective jury preferences from keyboard, readability and task completion findings.
+
+Related source — [jury/SKILL.md](https://github.com/juliobsz/skills/blob/f8ffba28b94a5ca20c5c75821af1c5fce5557a27/jury/SKILL.md).
 
 ## Alternatives
 

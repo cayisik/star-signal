@@ -1,9 +1,9 @@
-# Cindy — Client unifying Claude Code, Codex, and models into a single local AI agent
+# Cindy — Open-source desktop and mobile client for Claude Code, Codex and Pi
 
 **Repo:** https://github.com/makecindy/cindy · **Language:** TypeScript · **License:** Apache-2.0 (client repository; server code is not in this repo)
 
 ## What does it do?
-Cindy is an open-source project comprising Electron desktop and Expo/React Native mobile clients, designed to unify agent backends like Claude Code and Codex alongside models and tools in a single workspace. It offers mid-task model or agent backend switching, parallel agent execution, and interaction with local files. This repo holds only the client code; the backend is separate and closed-source. There is a "Skip Sign-In" option for local agents, though server-based features are unavailable in that mode.
+Cindy is an open-source project comprising Electron desktop and Expo/React Native mobile clients, designed to unify agent backends like Claude Code and Codex alongside models and tools in a single workspace. The current README also lists Pi. A switch passes a summary of work so far to the next agent. Confirm that unresolved questions and relevant file paths survive that handoff. It offers mid-task model or agent backend switching, parallel agent execution, and interaction with local files. This repo holds only the client code; the backend is separate and closed-source. There is a "Skip Sign-In" option for local agents, though server-based features are unavailable in that mode.
 
 ## Use cases
 - Using Claude Code and Codex inside the same desktop/mobile client
@@ -36,6 +36,10 @@ Cindy is an open-source project comprising Electron desktop and Expo/React Nativ
 - **Scenario:** Sensitive codebase → **How to use:** Inspect official endpoints and model providers; restrict tool permissions and never accept changes without reviewing them.
 - **Scenario:** Telemetry-free usage → **How to use:** Consider building from source; follow the README steps to disable TapDB and verify the build output.
 - **Scenario:** Team setup → **How to use:** Pin Node/pnpm/Git LFS versions, follow the DCO contribution rule, and account for the fact that this repo alone does not provide a self-hosted backend.
+
+**Worked example.** Create a task plan on desktop, then open the same task on a phone. Record which file paths, attachments and pending approvals appear. Disconnect and ask the local agent to summarize a single file. Client startup, history synchronization and file access are separate capabilities. If self-hosting matters, identify where the proprietary service enters the workflow before choosing a deployment. Repeat with a disposable project and a fresh account. Check whether a previously cached conversation remains readable without a live server. A cached reply provides weak evidence of offline execution. Ask a fresh question about a newly created file to distinguish the two conditions.
+
+Related source — [NOTICE](https://github.com/makecindy/cindy/blob/8145d37d91926bb35b496f2db4193daf66705d85/NOTICE).
 
 ## Alternatives
 - Continue — when you want to manage model and provider selection inside your IDE.

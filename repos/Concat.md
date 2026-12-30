@@ -5,6 +5,8 @@
 ## Ne işe yarar?
 Concat; macOS, Windows, Linux ve Android'de çalışan, filigran/üyelik/abonelik/yükleme gerektirmeyen yerel bir video editörüdür. Otomatik altyazı, ses ayırma, metinden konuşmaya ve ses klonlama, arka plan kaldırma, keyframe'ler, 100'den fazla efekt/geçiş ve 4K'a kadar dışa aktarma sunar; yapay zekâ modelleri ilk indirmeden sonra çevrimdışı çalışır, görüntü diskinizden çıkmaz. Ayrıca gömülü bir MCP sunucusu (`concat --mcp`) ve JSON-RPC API'si sayesinde yapay zekâ ajanları ve betikler de videoları onunla kesebilir. Henüz beta sürümündedir (README: "çalışıyor ama hâlâ keskin kenarları var"). Kaynaktan derlemek için Rust 1.93+, FFmpeg 7+ geliştirme kütüphaneleri, cmake ve C++ derleyicisi gerekir.
 
+**Depo yapısı.** [İncelenen sürümde](https://github.com/jub0t/Concat/tree/09ec953ff2f3f3659065399c3db1dceb04acd150) GitHub tarafından listelenen 2308 dosyanın 16 tanesi doğrudan kökte. Dosya sayısına göre öne çıkan dizinler `src/` (2061), `assets/` (71) ve `android-native/` (64). `src/` altında en sık görülen uzantıların dağılımı 588 `.rs`, 357 `.toml` ve 211 `.h`. Test adlandırmasına uyan 66 kaynak dosyası arasında [src/crates/concat-mcp/tests/e2e.rs](https://github.com/jub0t/Concat/blob/09ec953ff2f3f3659065399c3db1dceb04acd150/src/crates/concat-mcp/tests/e2e.rs) ve [src/crates/concat-doc/tests/file.rs](https://github.com/jub0t/Concat/blob/09ec953ff2f3f3659065399c3db1dceb04acd150/src/crates/concat-doc/tests/file.rs) bulunuyor. Bu sayı test senaryosu adedini veya kapsama oranını vermiyor. GitHub Actions için 10 iş akışı tanımı var. [.github/workflows/ci.yml](https://github.com/jub0t/Concat/blob/09ec953ff2f3f3659065399c3db1dceb04acd150/.github/workflows/ci.yml) ve [.github/workflows/nix.yml](https://github.com/jub0t/Concat/blob/09ec953ff2f3f3659065399c3db1dceb04acd150/.github/workflows/nix.yml) üzerinden hangi olayın otomasyonu başlattığına ve çalıştığı ortama bakabilirsiniz.
+
 ## Kullanım alanları
 - TikTok, Reels ve Shorts için kısa dikey videoları filigran ve hesap derdi olmadan kesmek
 - YouTube videoları, eğitim kayıtları ve ekran görüntülerini çok kanallı zaman çizelgesinde düzenlemek
@@ -38,6 +40,10 @@ Concat; macOS, Windows, Linux ve Android'de çalışan, filigran/üyelik/aboneli
 - **Gizlilik duyarlı işler:** Ağırlıklı olarak çevrimdışı çalışın; modelleri bir kez Settings üzerinden indirip sonra ağ bağlantısını kesin, görüntüleriniz diskinizden çıkmaz.
 - **Ajanla kurgu:** `concat --mcp` ile MCP sunucusunu başlatıp ajana zaman çizelgesi işini devredin; JSON-RPC API ile kendi betiklerinize bağlayın.
 - **Risk azaltma:** Büyük projelerde önce kısa bir deneme dışa aktarması yapın, proxy'leri açın, güncel sürümde (v0.2.14+) olduğunuzu doğrulayın; takılan dışa aktarmada çıktı dosya adını değiştirmeyi deneyin.
+
+**Uygulama örneği.** Bir videonun başından yarım saniye kesin ve bağlı sesi dalga biçimindeki belirgin bir noktadan izleyin. Aynı işlemi arayüz ve ajan üzerinden ayrı proje kopyalarında yapın. Dışa aktarılan kare sayısı ve ses başlangıcı uyuşmalı.
+
+İlgili kaynak — [LICENSING.md](https://github.com/jub0t/Concat/blob/09ec953ff2f3f3659065399c3db1dceb04acd150/LICENSING.md).
 
 ## Alternatifler
 - **CapCut** — hazır şablonlar, stok içerik ve bulut akışı istiyorsan ve abonelik/filigran/gizlilik kaygısı taşımıyorsan

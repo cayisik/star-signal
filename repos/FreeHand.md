@@ -5,6 +5,8 @@
 ## Ne işe yarar?
 Freehand, kodlama ajanlarına (Codex, Claude Code, OpenCode vb.) alıştığımız "çok araç + uzun kural prompt'u + otomatik sıkıştırma" yaklaşımının tersini dener: modele ~200 kelimelik betimleyici bir çalışma ortamı tarifi, tek bir `bash` aracı ve kendi bağlamını (transcript) düzenleme özgürlüğü verir. Model komut zaman aşımını, neyi hatırlayacağını ve işi nasıl çözeceğini kendisi seçer; her turda bağlam boyutu, token (cache payı), maliyet ve süre göstergesi görür. Terminal (`freehand`), tarayıcı (`freehand web`), beta masaüstü uygulaması ve editörler için ACP arayüzü vardır. Microsoft Research'ün AgentOpt serisinden, arXiv:2612.02442 makalesiyle birlikte yayınlandı.
 
+**Kurulum notu.** [pyproject.toml](https://github.com/microsoft/FreeHand/blob/0a88f41e7122cc23be9a9f427f999850f8e4ae7f/pyproject.toml) içinde tanımlanan çalışma koşullarına bakın. Bildirilen sürüm koşulu — `Python >=3.10`. Bağımlılık bildiriminde `prompt_toolkit`, `rich`, `anthropic` ve `pillow` yer alıyor.
+
 ## Kullanım alanları
 - Frontier modellerle (GPT-6-astra, Claude Opus 5.5, Gemini 4 Carbon) uzun, açık uçlu kodlama görevlerinde token maliyetini düşürmek
 - Uzun süren komutlarda sabit timeout/polling yerine modelin kendi zaman aşımını belirlemesini istemek (ör. 150 sn süren simülasyon)
@@ -31,12 +33,18 @@ Freehand, kodlama ajanlarına (Codex, Claude Code, OpenCode vb.) alıştığım�
 - **Veri tarihi 2026-12-22:** Yıldız: **14.102** · Fork: **1.185** · Açık issue/PR: **596** · Son commit: **2026-12-21** · Son sürüm: **yok** · Son push: 2026-12-22 · Arşiv: hayır
 - Değerlendirme (2026-12-22): **aktif** — son commit 2026-12-21, son push 2026-12-22; GitHub Release yayımlanmasa da neredeyse günlük commit akışı sürüyor.
 
+**Geliştirme geçmişi.** [Ana dalda incelenen 30 kayıt](https://github.com/microsoft/FreeHand/commits/0a88f41e7122cc23be9a9f427f999850f8e4ae7f/) 2026-12-29 ile 2026-12-30 arasındaki 2 ayrı güne dağılıyor. Bu kayıtlarda birden çok üst commit içeren bir birleştirme bulunmuyor. Bu pencere en yeni 30 kayıtla sınırlı. Daha eski sürümlerin yayın aralığını bu örneklemden çıkarmak doğru olmaz.
+
 ## Best practices
 - **İlk deneme (güvenli ortam):** Projeyi container veya ayrı bir kullanıcı hesabında aç → `freehand login` (ChatGPT planı veya API key) → `freehand -p "testleri düzelt"` ile headless dene, çıktı ve maliyet metresini gör. Kendi makinenizde doğrudan çalıştırmayın.
 - **Maliyet karşılaştırması:** Aynı görevi önce mevcut ajanınızla, sonra Freehand ile bir kez çalıştırın; metre satırındaki token ve `$` değerini karşılaştırın. Ucuz/zayıf model kullanıyorsanız sonucun tersine dönebileceğini baştan kabul edin.
 - **Bağlam denetimi:** Oturum sonunda `transcript.json`'a bakın; model geçmişi gerçekten temizledi mi? Uzun işlerde otomatik sıkıştırmayı (Settings → Context) açmayı deneyip farkı ölçün.
 - **Ekip kullanımı:** Git hook'ları ve kimlik bilgilerini içeren repolarda container mount'unu sadece çalışma dizinine sınırlayın; oturum loglarının komut çıktılarını sakladığını unutmayın.
 - **Headless CI:** `freehand -p "..." --json` çıktısını ayrıştırın; fork/resume davranışını sürüm yükseltmeden önce kendi senaryonuzla test edin (0.1.3'te bilinen bir hata vardı).
+
+**Uygulama örneği.** Boş bir deneme klasöründe yalnız dosya sayımı isteyin. Komut geçmişinden hangi ek işlemlerin seçildiğini inceleyin. Tek araç sunulması o aracın yetkilerini kendiliğinden daraltmaz.
+
+İlgili kaynak — [SUPPORT.md](https://github.com/microsoft/FreeHand/blob/0a88f41e7122cc23be9a9f427f999850f8e4ae7f/SUPPORT.md).
 
 ## Alternatifler
 - **Claude Code / Codex / Gemini CLI** — zayıf veya orta modellerle çalışıyorsanız, onay adımları ve olgun araç seti istiyorsanız

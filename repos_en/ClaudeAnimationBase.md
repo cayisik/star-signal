@@ -5,6 +5,10 @@
 ## What does it do?
 Built on p5.js and p5.brush, this starter kit bundles 31 preset emotion poses for the "Clawd" character, 5 base viewing angles, animation rules, and a headless rendering pipeline in a single repo. The goal is to have a coding agent like Claude Code read `ANIMATION_GUIDE.md` and generate a 10–15 second hand-painted-style cartoon from a natural-language prompt ("have Clawd try to catch a butterfly"). The agent writes the storyboard, codes each scene, inspects its own work via contact sheets, and outputs `out/video.mp4` using Chrome + ffmpeg.
 
+**Setup.** See [package.json](https://github.com/JohnHeibel/ClaudeAnimationBase/blob/0ac8bf2b31942376cb6b8c4074715595d512acd2/package.json) for the declared environment. The dependency list includes `p5`, `p5.brush` and `puppeteer-core`.
+
+**Repository layout.** Of 18 files in the [inspected Git tree](https://github.com/JohnHeibel/ClaudeAnimationBase/tree/0ac8bf2b31942376cb6b8c4074715595d512acd2), 9 sit at the root. Leading directories by file count include `src/` (6) and `docs/` (3). The most frequent extensions under `src/` account for 6 `.js` files.
+
 ## Use cases
 - Rapid prototyping for short animations, music videos, and social media clips
 - Learning or teaching the storyboard → scene code → MP4 workflow
@@ -34,12 +38,18 @@ Built on p5.js and p5.brush, this starter kit bundles 31 preset emotion poses fo
 - **Data as of 2026-12-22:** Stars: **3,747** · Forks: **386** · Open issues/PRs: **8** · Last commit: **2026-09-24** · Latest release: **none** · Last push: 2026-09-24 · Archived: no
 - Assessment (2026-12-22): **maintained** — last commit 2026-09-24, no releases; code has stopped since launch, 8 open issues/PRs accumulated.
 
+**Development history.** The [15 commits examined on the default branch](https://github.com/JohnHeibel/ClaudeAnimationBase/commits/0ac8bf2b31942376cb6b8c4074715595d512acd2/) span 2 distinct dates from 2026-09-23 through 2026-09-24. Of these, 2 have multiple parents. These dates describe Git history. Check your release tag to determine which changes made it into a distributed build.
+
 ## Best practices
 - **Scenario:** 15-second single-idea clip → **How to use:** have the agent write `STORYBOARD.md` first (logline, world, motif, shot list, and "reads" for each shot); approve the storyboard before letting it write code.
 - **Scenario:** Catching visual bugs early → **How to use:** run `--sheet` for each shot, `--strip` for motion/transitions, and `--crop` for faces; count how many frames each "read" gets based on 1 second = 24 frames at 24 fps.
 - **Scenario:** Slow hardware → **How to use:** reduce water-based `fill` calls and replace them with `wash`; generate resumable frames with `--frames --workers=4`, then run `--encode`; on Linux, use `gpu_probe.mjs` to find the right GL flag.
 - **Scenario:** Your own character → **How to use:** preserve the view/emotion contract in `src/clawd.js` and draw your new character using the same `paint()`/`inkLine()` rules; add model sheets under `docs/`.
 - **Scenario:** Long or modular production → **How to use:** keep scenes in separate `src/scenes/*.js` files and manage `duration/bpm/offset` values from `src/config.js`; avoid global state, `Math.random()`, and frame-by-frame physics.
+
+**Worked example.** Mark shoulders, eyes and feet in original front and profile views. Correct inconsistent volume in key poses before adding in-betweens. Check planted feet for sliding.
+
+Related source — [ANIMATION_GUIDE.md](https://github.com/JohnHeibel/ClaudeAnimationBase/blob/0ac8bf2b31942376cb6b8c4074715595d512acd2/ANIMATION_GUIDE.md).
 
 ## Alternatives
 - **Remotion** — data-driven, deterministic video generation with React/TypeScript; lacks the hand-painted aesthetic.

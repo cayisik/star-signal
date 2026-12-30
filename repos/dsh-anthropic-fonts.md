@@ -5,6 +5,10 @@
 ## Ne işe yarar?
 `document.head` içine tek bir `<style>` etiketi enjekte ederek DSH'nin tipografi token'larını değiştiriyor: arayüz (kenar çubuğu, başlıklar, düğmeler) Anthropic Sans, Markdown gövdesi Anthropic Serif, kod blokları Anthropic Mono oluyor. Çince metinler Noto/Source Han'a, o da yoksa sistem fontuna düşüyor. Tek işlevi görünüm; host tarafı boş bir `apply()`.
 
+**Kurulum notu.** [package.json](https://github.com/Isilsolme/dsh-anthropic-fonts/blob/5968f0f78eaa49689f111ec734a1ccad987f293d/package.json) içinde tanımlanan çalışma koşullarına bakın. Bildirilen sürüm koşulu — `node >=22` ve `dsh >=0.1.0-rc.7 <0.4.0`.
+
+**Depo yapısı.** [İncelenen sürümde](https://github.com/Isilsolme/dsh-anthropic-fonts/tree/5968f0f78eaa49689f111ec734a1ccad987f293d) GitHub tarafından listelenen 19 dosyanın 6 tanesi doğrudan kökte. Dosya sayısına göre öne çıkan dizinler `fonts/` (11) ve `lib/` (2). `fonts/` altında en sık görülen uzantıların dağılımı 10 `.ttf` ve 1 `.md`.
+
 ## Kullanım alanları
 - Claude arayüzünün tipografisine alışkın gözler için tanıdık bir okuma deneyimi
 - Uzun Markdown yanıtlarını serif gövdeyle okumak
@@ -28,11 +32,23 @@
 - **Veri tarihi 2026-12-22:** Yıldız: **43** · Fork: **4** · Açık issue/PR: **0** · Son commit: **2026-12-15** · Son sürüm: **yok** · Son push: 2026-12-15 · Arşiv: hayır
 - Değerlendirme (2026-12-22): **aktif** — Son commit 15 Aralık 2026 (2026-12-15), yıldız 3 Aralık'taki 37'den 43'e çıkmış; GitHub release yok, 0 açık issue/PR ile küçük ama canlı bir eklenti.
 
+**Geliştirme geçmişi.** [Ana dalda incelenen 17 kayıt](https://github.com/Isilsolme/dsh-anthropic-fonts/commits/5968f0f78eaa49689f111ec734a1ccad987f293d/) 2026-08-15 ile 2026-12-23 arasındaki 7 ayrı güne dağılıyor. Bu kayıtlarda birden çok üst commit içeren bir birleştirme bulunmuyor. Bu tarihler kodun ana dala girdiği zamanı gösteriyor. Dağıtım paketine hangi değişikliklerin alındığını öğrenmek için kullandığınız sürümün etiketine bakın.
+
+- [2026-12-23 · 5968f0f](https://github.com/Isilsolme/dsh-anthropic-fonts/commit/5968f0f78eaa49689f111ec734a1ccad987f293d) — 1 dosyada 6 satır eklenmiş, 44 satır silinmiş. Değişen dosyalar — `README.en.md`.
+
+- [2026-12-23 · c8cdd84](https://github.com/Isilsolme/dsh-anthropic-fonts/commit/c8cdd84a40c3c23d5fcddc707d0f5786602bbe26) — 2 dosyada 10 satır eklenmiş, 5 satır silinmiş. Değişen dosyalar — `package.json` ve `README.md`.
+
+- [2026-12-23 · 601013f](https://github.com/Isilsolme/dsh-anthropic-fonts/commit/601013fc8734637e63571d9bbdff35fec083dcd1) — 1 dosyada 1 satır eklenmiş, 29 satır silinmiş. Değişen dosyalar — `README.md`.
+
 ## Best practices
 - **Kurulum:** `dsh plugin --profile web add dsh-anthropic-fonts` (npm sürümü font içermez) → fontları ayrıca kur → `dsh web` ile yeniden başlat.
 - **Lisans kontrolü:** Kurumsal makinede repo kökündeki `fonts/` dizinini kopyalamayın; fontu yalnızca Anthropic'in kendi ürününden yasal olarak edindiyseniz kurun. Kodun MIT kısmı ayrıdır.
 - **Ayarlar:** "Ayarlar → Görünüm" içindeki metin/kod yazı tipi alanlarını **boş** bırakın; doldurursanız DSH'nin satır içi değişkeni eklentinin stilini ezer.
 - **Kaldırma:** `dsh plugin --profile web remove dsh-anthropic-fonts`; fontlar sistemde kalır.
+
+**Uygulama örneği.** Kod bloğunda sıfır, büyük O, küçük l ve bir rakamını yan yana yazın. Türkçe arayüzde ğ ve İ harflerinin başka bir yazı tipinden geldiği durumlarda satır yüksekliği değişebilir. Yakınlaştırma sonrasında hizayı ve kopyalanan metni birlikte kontrol edin.
+
+İlgili kaynak — [cordis.patch.yml](https://github.com/Isilsolme/dsh-anthropic-fonts/blob/5968f0f78eaa49689f111ec734a1ccad987f293d/cordis.patch.yml).
 
 ## Alternatifler
 - DSH 0.2'nin yerleşik "Ayarlar → Görünüm" font alanları — kendi lisanslı fontunuzu yazmak yeterliyse eklentiye gerek yok.

@@ -5,6 +5,8 @@
 ## What does it do?
 Tinycast is a single-shortcut command palette for macOS: it launches apps, searches files, manages windows, and provides clipboard history, snippets, notes, quick links, and a calculator; it can also run Raycast extensions (`.rayconfig`). Written in SwiftUI + AppKit with zero dependencies, no Electron, no telemetry, and no account required, it serves as a local alternative to Raycast/Alfred. Install via `brew install --cask tinycast` (or `tinycast@beta`); macOS 26+ and Apple silicon are required, with v0.19.1 as the last supported release for Intel.
 
+**Repository layout.** Of 1641 files in the [inspected Git tree](https://github.com/abue-ammar/tinycast/tree/13909294168d6b45c63fd1c87a3b911052e7b95b), 12 sit at the root. Leading directories by file count include `Tinycast/` (1021), `Tests/` (246) and `website/` (177). The most frequent extensions under `Tinycast/` account for 958 `.swift`, 25 `.json` and 22 `.svg` files. 253 source files match test naming patterns, including [Tests/TinycastTests/App/AppSuite.swift](https://github.com/abue-ammar/tinycast/blob/13909294168d6b45c63fd1c87a3b911052e7b95b/Tests/TinycastTests/App/AppSuite.swift) and [Tests/TinycastTests/Support/Fixture.swift](https://github.com/abue-ammar/tinycast/blob/13909294168d6b45c63fd1c87a3b911052e7b95b/Tests/TinycastTests/Support/Fixture.swift). This counts files, not test cases or coverage. There are 6 GitHub Actions definitions. See [.github/workflows/triage.yml](https://github.com/abue-ammar/tinycast/blob/13909294168d6b45c63fd1c87a3b911052e7b95b/.github/workflows/triage.yml) and [.github/workflows/release.yml](https://github.com/abue-ammar/tinycast/blob/13909294168d6b45c63fd1c87a3b911052e7b95b/.github/workflows/release.yml) for triggers and runner environments.
+
 ## Use cases
 - macOS users looking for a free, open-source, completely local alternative to Raycast/Alfred
 - Handling app launching + file search + calculator + window tiling from a single palette
@@ -39,6 +41,10 @@ Tinycast is a single-shortcut command palette for macOS: it launches apps, searc
 - **Managed/restricted corporate Macs:** If the in-app updater can't write to the Applications folder, install and update via Homebrew; test betas via the separate cask (`tinycast@beta`).
 - **Non-US QWERTY keyboard layouts:** Test snippet, paste, and emoji shortcuts; remap custom shortcuts if issues occur, or check forks like `tinycast-cn`.
 - **Contributing/development:** The codebase is SwiftUI + AppKit, Swift 6.4; read `docs/not-planned.md` and `AGENTS.md`/`CONTRIBUTING.md` before proposing changes, as out-of-scope requests are rejected.
+
+**Worked example.** Check paths for duplicate app names. Move a copy and observe indexing latency. Confirm the shortcut still opens the intended version.
+
+Related source — [Package.swift](https://github.com/abue-ammar/tinycast/blob/13909294168d6b45c63fd1c87a3b911052e7b95b/Package.swift).
 
 ## Alternatives
 - **Raycast** — if you need a mature ecosystem, complete extension support, and team features (assuming account/telemetry and cloud dependency are acceptable)

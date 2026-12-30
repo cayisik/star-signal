@@ -5,6 +5,10 @@
 ## What does it do?
 Adds a status indicator button to the composer toolbar; clicking it opens a tab in the official right sidebar, or a floating panel on older hosts. The panel shows the git branch, ahead/behind counts, modified/staged/untracked files, per-file `+N/-N` summaries, the last 10 commits, and diffs; alongside connected MCP servers (derived from `mcp__<server>__<tool>` names), enabled skills, model and reasoning effort, session stats (turns, steps, duration, decode tok/s, context usage), and a per-model token breakdown. The button also displays a badge with the count of unread changes.
 
+**Setup.** See [package.json](https://github.com/a903067276-rgb/dsh-hud/blob/4e059e7cc798c9f9ee3437f56f59106c72e1893b/package.json) for the declared environment. Version constraint — `dsh >=0.0.1` and `node >=22.19`. Package scripts include `test`. Inspect what these names invoke before testing a local change.
+
+**Repository layout.** Of 30 files in the [inspected Git tree](https://github.com/a903067276-rgb/dsh-hud/tree/4e059e7cc798c9f9ee3437f56f59106c72e1893b), 7 sit at the root. Leading directories by file count include `lib/` (6), `test/` (6) and `assets/` (5). The most frequent extensions under `lib/` account for 6 `.js` files. 6 source files match test naming patterns, including [test/parse.test.js](https://github.com/a903067276-rgb/dsh-hud/blob/4e059e7cc798c9f9ee3437f56f59106c72e1893b/test/parse.test.js) and [test/host-compat.test.js](https://github.com/a903067276-rgb/dsh-hud/blob/4e059e7cc798c9f9ee3437f56f59106c72e1893b/test/host-compat.test.js). This counts files, not test cases or coverage.
+
 ## Use cases
 - Seeing which files changed at a glance before committing.
 - Tracking clean vs. dirty repo state in a multi-sub-repo workspace.
@@ -32,11 +36,25 @@ Adds a status indicator button to the composer toolbar; clicking it opens a tab 
 - **Data as of 2026-12-22:** Stars: **10** · Forks: **2** · Open issues/PRs: **5** · Last commit: **2026-12-15** · Latest release: **v1.9.15** (2026-12-15) · Last push: 2026-12-15 · Archived: no
 - Assessment (2026-12-22): **active** — last commit and v1.9.15 release came out on 15 December 2026 (2026-12-15); release pace continues, 5 open issues/PRs.
 
+**Development history.** The [30 commits examined on the default branch](https://github.com/a903067276-rgb/dsh-hud/commits/4e059e7cc798c9f9ee3437f56f59106c72e1893b/) span 9 distinct dates from 2026-09-26 through 2026-12-15. Of these, 0 have multiple parents. This window stops at the latest 30 entries. It cannot establish release cadence for older versions.
+
+- [2026-12-15 · 4e059e7](https://github.com/a903067276-rgb/dsh-hud/commit/4e059e7cc798c9f9ee3437f56f59106c72e1893b) — 28 additions and 19 deletions across 7 files. The largest line changes were in `lib/client.js` and `README.md`.
+
+- [2026-12-15 · 4dd9b45](https://github.com/a903067276-rgb/dsh-hud/commit/4dd9b45b918460c025b066669d66ff48d0259c1e) — 0 additions and 0 deletions across 1 file. Files touched — `assets/hud-window.png`.
+
+- [2026-12-15 · 50a15b2](https://github.com/a903067276-rgb/dsh-hud/commit/50a15b2425140efb6e587e07c9677755a7c4067e) — 75 additions and 57 deletions across 7 files. The largest line changes were in `lib/client.js` and `README.md`.
+
 ## Best practices
 - **Scenario:** Local-only status → **How to use:** Set `DSH_HUD_BALANCE=off` (or `balanceMode: off` in panel settings); no outbound requests will be made.
 - **Scenario:** Slowdowns in massive repos → **How to use:** Disable file watching with `DSH_HUD_NO_WATCH=1` and rely on 30-second polling.
 - **Scenario:** Worktree/submodule → **How to use:** Install `v1.9.3` or later; verify that the panel refreshes after switching branches.
 - **Scenario:** Version compatibility → **How to use:** Pin the tag via `dsh plugin --profile web add "github:a903067276-rgb/dsh-hud#v1.9.3"`; fall back to `v1.4.1` on DSH 0.1.5 and below.
+
+**Worked example.** Switch branches and compare Git refresh with model usage refresh. Context percentage does not measure cumulative spending. A listed MCP server also says little about the outcome of the latest request.
+
+Related source — [docs/architecture.md](https://github.com/a903067276-rgb/dsh-hud/blob/4e059e7cc798c9f9ee3437f56f59106c72e1893b/docs/architecture.md).
+
+**Scope.** We inspected [README.md](https://github.com/a903067276-rgb/dsh-hud/blob/4e059e7cc798c9f9ee3437f56f59106c72e1893b/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [docs/install.md](https://github.com/a903067276-rgb/dsh-hud/blob/4e059e7cc798c9f9ee3437f56f59106c72e1893b/docs/install.md).
 
 ## Alternatives
 - **`git status` / `lazygit`** — lighter and full-featured in the terminal if you only need git status.

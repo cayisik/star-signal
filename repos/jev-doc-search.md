@@ -1,10 +1,14 @@
-# jev-doc-search — Uzun PDF'lerde sorunun cevabını bulunduğu sayfayı bulan, vektör veritabanı kullanmayan açık kaynak örnek proje
+# jev-doc-search — Uzun PDF'lerde sorunun cevabının bulunduğu sayfayı bulan, vektör veritabanı kullanmayan açık kaynak örnek proje
 
 **Repo:** https://github.com/VectifyAI/jev-doc-search · **Dil:** Python · **Lisans:** Apache-2.0
 
 ## Ne işe yarar?
 
 300 sayfalık bir raporun hangi sayfasının bir soruyu yanıtladığını bulur; vektör veritabanı veya embedding (metni sayısal vektöre çevirme) kullanmaz. PageIndex belgeyi bölüm → alt bölüm → sayfa şeklinde ağaca dönüştürür; Jev (TypeSafe'in çıktı üretmeyen, sadece seçim yapan modeli) her adımda "hangi dal?" diye çoktan seçmeli karar verir ve ağaçta aşağı iner. Repo bir kütüphane değil, iki çalıştırılabilir script'lik bir referans uygulamasıdır.
+
+**Kurulum notu.** [requirements.txt](https://github.com/VectifyAI/jev-doc-search/blob/7b1008c437c8c9a88da8a427a76052fb0454977a/requirements.txt) içinde tanımlanan çalışma koşullarına bakın. Bağımlılık bildiriminde `pageindex`, `typesafe-sdk`, `tiktoken` ve `pypdf` yer alıyor.
+
+**Depo yapısı.** [İncelenen sürümde](https://github.com/VectifyAI/jev-doc-search/tree/7b1008c437c8c9a88da8a427a76052fb0454977a) GitHub tarafından listelenen 12 dosyanın 7 tanesi doğrudan kökte. Dosya sayısına göre öne çıkan dizinler `assets/` (5). `assets/` altında en sık görülen uzantıların dağılımı 3 `.gif` ve 2 `.png`.
 
 ## Kullanım alanları
 
@@ -37,6 +41,8 @@
 - **Veri tarihi 2026-12-22:** Yıldız: **172** · Fork: **10** · Açık issue/PR: **0** · Son commit: **2026-10-02** · Son sürüm: **yok** · Son push: 2026-10-03 · Arşiv: hayır
 - Değerlendirme (2026-12-22): **bakımda** — Son commit 2026-10-02 ve son push 2026-10-03; 30 gün eşiği aşılmış ama 90 gün içinde, release yok ve açık issue 0.
 
+**Geliştirme geçmişi.** [Ana dalda incelenen 21 kayıt](https://github.com/VectifyAI/jev-doc-search/commits/7b1008c437c8c9a88da8a427a76052fb0454977a/) 2026-09-30 ile 2026-10-02 arasındaki 3 ayrı güne dağılıyor. Bunların 2 tanesi birden fazla üst commit içeren birleştirme kaydı. Bu tarihler kodun ana dala girdiği zamanı gösteriyor. Dağıtım paketine hangi değişikliklerin alındığını öğrenmek için kullandığınız sürümün etiketine bakın.
+
 ## Best practices
 
 - **Senaryo:** Uzun tek PDF'de soru-cevap → **Nasıl kullanılır:** İlk soruda PDF'i yükle, dönen `doc_id`'yi sakla; sonraki sorularda PDF yerine `doc_id` ver — yeniden indeksleme maliyetinden kaçınırsın
@@ -44,6 +50,10 @@
 - **Senaryo:** Kendi ürününe entegrasyon → **Nasıl kullanılır:** Kodu kopyalamak yerine desenleri al: PageIndex ile indeks kur, "her seviyede küçük Choice + beam K + Noul doğrulaması" akışını kendi LLM'inle uygula
 - **Senaryo:** Hassas finansal dokümanda yüksek isabet → **Nasıl kullanılır:** `tree_search.py` içindeki `BEAM` (dal genişliği) ve `VERIFY_MIN` (0.5 kabul eşiği) sabitlerini yükselt; isabet artar, maliyet/gecikme biraz oynar
 - **Senaryo:** Nihai kullanıcıya cevap metni → **Nasıl kullanılır:** Arama sonucu sana sayfa verir; bulunan sayfayı (README'deki gibi) bir LLM'e verip cevabı ondan yazdır — iki aşamalı akış kur
+
+**Uygulama örneği.** Önsöz yüzünden basılı sayfa numarasıyla PDF sırası farklı bir belge seçin. Aynı terimi hem içindekilerde hem ilgili bölümde aratın. Doğru sayfaya ulaşmak için yalnız başlık eşleşmesiyle yetinmeyip yanıtı destekleyen cümleyi açın.
+
+İlgili kaynak — [page_search.py](https://github.com/VectifyAI/jev-doc-search/blob/7b1008c437c8c9a88da8a427a76052fb0454977a/page_search.py).
 
 ## Alternatifler
 

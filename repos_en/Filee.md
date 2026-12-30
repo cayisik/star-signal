@@ -5,6 +5,8 @@
 ## What does it do?
 Filee is an open-source (C#/.NET + Avalonia) desktop utility that converts files locally on your machine without uploading them. Hold a key and drag a file, and a "donut" (radial) menu pops up right beside your cursor; drop the file onto the target format and the conversion finishes. It claims to convert hundreds of formats—including images, PDFs, Word/Excel/PowerPoint, Korean HWP/HWPX documents, video, audio, e-books, archives, fonts, and CAD/3D—without installing Microsoft Office, Hancom Office, or LibreOffice. Stable on Windows and Linux, and in preview on macOS.
 
+**Repository layout.** Of 2085 files in the [inspected Git tree](https://github.com/KnifeLemon/Filee/tree/671d5198494758aca3a8f6aef5afd86541afb247), 15 sit at the root. Leading directories by file count include `src/` (1124), `tests/` (808) and `docs/` (54). The most frequent extensions under `src/` account for 995 `.cs`, 72 `.axaml` and 29 `.json` files. 777 source files match test naming patterns, including [tests/gnome/session-smoke.py](https://github.com/KnifeLemon/Filee/blob/671d5198494758aca3a8f6aef5afd86541afb247/tests/gnome/session-smoke.py) and [tests/gnome/extension-smoke.js](https://github.com/KnifeLemon/Filee/blob/671d5198494758aca3a8f6aef5afd86541afb247/tests/gnome/extension-smoke.js). This counts files, not test cases or coverage. There are 9 GitHub Actions definitions. See [.github/workflows/ci.yml](https://github.com/KnifeLemon/Filee/blob/671d5198494758aca3a8f6aef5afd86541afb247/.github/workflows/ci.yml) and [.github/workflows/build.yml](https://github.com/KnifeLemon/Filee/blob/671d5198494758aca3a8f6aef5afd86541afb247/.github/workflows/build.yml) for triggers and runner environments.
+
 ## Use cases
 - Converting privacy-sensitive files without uploading to cloud converters (client PDFs, photos, documents); outputs are saved next to the original, 100% offline
 - Dragging from the browser: drop an image, file link, or downloaded file from Chrome/Edge/Firefox/Safari onto the donut for instant conversion
@@ -39,6 +41,10 @@ Filee is an open-source (C#/.NET + Avalonia) desktop utility that converts files
 - **Scenario:** First setup on macOS → **How to use:** Run `install.sh` from the `osx-arm64`/`osx-x64` package; since the build isn't notarized, grant "Open Anyway" on first launch, after which the `filee` command is ready.
 - **Scenario:** Using on Linux (Wayland) → **How to use:** Use the drop zone or file-manager right-click menu instead of the drag gesture; the full donut experience works in an X11 session.
 - **Scenario:** Scrubbing personal data from a photo before sharing → **How to use:** Use the "Clean" tool to redact email/phone/card details and strip metadata; OCR runs on-device.
+
+**Worked example.** Inspect converted transparency on light and dark backgrounds. Preserve originals and compare color profile, orientation and edges.
+
+Related source — [Directory.Build.props](https://github.com/KnifeLemon/Filee/blob/671d5198494758aca3a8f6aef5afd86541afb247/Directory.Build.props).
 
 ## Alternatives
 - **HandBrake** — if video quality/compression optimization alone is the priority (narrower, mature)

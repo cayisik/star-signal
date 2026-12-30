@@ -5,6 +5,10 @@
 ## What does it do?
 MuTracer is an open-source engine that takes a Three.js scene and renders it in the browser using path tracing via WebGPU (with a WebGL 2 fallback when unavailable). It traces light unidirectionally, samples lights with next-event estimation and MIS, and supports OpenPBR 1.1 materials, MaterialX node graphs, and Intel OIDN denoising. Installed with `npm install @meimu/mutracer three`; `THREESync` translates the scene once and incrementally tracks transform, material, and light changes on every frame.
 
+**Setup.** See [package.json](https://github.com/pissang/mutracer/blob/5c8b44ca349bd5b2978eef6d99696a3056f935b3/package.json) for the declared environment. The dependency list includes `@webgpu/types` and `oidn-webgpu`. Package scripts include `dev`, `build`, `typecheck` and `test`. Inspect what these names invoke before testing a local change.
+
+**Repository layout.** Of 1750 files in the [inspected Git tree](https://github.com/pissang/mutracer/tree/5c8b44ca349bd5b2978eef6d99696a3056f935b3), 18 sit at the root. Leading directories by file count include `native/` (487), `tests/` (375) and `src/` (362). The most frequent extensions under `native/` account for 160 `.rs`, 71 `.mjs` and 56 `.ts` files. 441 source files match test naming patterns, including [tests/denoiserTypes.ts](https://github.com/pissang/mutracer/blob/5c8b44ca349bd5b2978eef6d99696a3056f935b3/tests/denoiserTypes.ts) and [scripts/test-parity.mjs](https://github.com/pissang/mutracer/blob/5c8b44ca349bd5b2978eef6d99696a3056f935b3/scripts/test-parity.mjs). This counts files, not test cases or coverage. There are 2 GitHub Actions definitions. See [.github/workflows/ci.yml](https://github.com/pissang/mutracer/blob/5c8b44ca349bd5b2978eef6d99696a3056f935b3/.github/workflows/ci.yml) and [.github/workflows/cli-image.yml](https://github.com/pissang/mutracer/blob/5c8b44ca349bd5b2978eef6d99696a3056f935b3/.github/workflows/cli-image.yml) for triggers and runner environments.
+
 ## Use cases
 - Rendering a Three.js/glTF scene as a photorealistic preview and product viewer in the browser
 - Progressive (gradually refining) path tracing preview in interactive editors
@@ -39,6 +43,10 @@ MuTracer is an open-source engine that takes a Three.js scene and renders it in 
 - **Scenario:** Offline-quality single frame → **How to use:** Use `converge()` with a fixed sample budget, enable adaptive sampling and OIDN only on WebGPU, and get HDR/AOV output via `readPixels`.
 - **Scenario:** MaterialX pipeline → **How to use:** Use `parseMaterialX` from `@meimu/mutracer/materialx`; account for the fact that procedural graphs compile only on WebGPU while image graphs run on both backends.
 - **Scenario:** Large scene → **How to use:** Leave BVH construction to Workers (4 workers by default), benchmark the TinyBVH WASM option, and expect TLAS-only refits for moving instances.
+
+**Worked example.** Change roughness under a fixed camera. Check whether accumulation resets. Time first image separately from acceptable noise convergence.
+
+Related source — [docs/bvh.md](https://github.com/pissang/mutracer/blob/5c8b44ca349bd5b2978eef6d99696a3056f935b3/docs/bvh.md).
 
 ## Alternatives
 - three-gpu-pathtracer — if you want a wavefront (default) or megakernel WebGPU tracer in the three.js/TSL ecosystem; its API is also unstable and pinning three-mesh-bvh is recommended.

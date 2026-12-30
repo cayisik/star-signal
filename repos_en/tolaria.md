@@ -5,6 +5,8 @@
 ## What does it do?
 A desktop application (macOS, Windows, Linux) that stores your notes as plain Markdown files on disk. Every vault is a Git repository; commits, pushes, and history viewing are built into the app. With a block editor, wikilinks, a whiteboard, and a built-in MCP server, it works directly with AI agents such as Claude Code, Codex CLI, and Gemini CLI. Built by Refactoring.fm author Luca Rossi to manage his own 10,000+ note second brain, it requires no account or subscription.
 
+**Setup.** See [package.json](https://github.com/refactoringhq/tolaria/blob/20fc80829318955900dab39c5e31248527a433a3/package.json) for the declared environment. The dependency list includes `@anthropic-ai/sdk`, `@blocknote/code-block`, `@blocknote/core`, `@blocknote/mantine` and `@blocknote/react`. Package scripts include `dev`, `build`, `build:web` and `lint`. Inspect what these names invoke before testing a local change.
+
 ## Use cases
 - Personal second brain / note-taking system (journaling, research notes)
 - Organizing company documentation as AI context
@@ -32,12 +34,18 @@ A desktop application (macOS, Windows, Linux) that stores your notes as plain Ma
 - **Data as of 2026-12-22:** Stars: **20,730** · Forks: **1,437** · Open issues/PRs: **87** · Last commit: **2026-12-19** · Latest release: **v2026-12-04** (2026-12-04) · Last push: 2026-12-19 · Archived: no
 - Assessment (2026-12-22): **active** — Last commit and last push 2026-12-19, latest release v2026-12-04; despite 20,730 stars, development and release pace is live.
 
+**Development history.** The [30 commits examined on the default branch](https://github.com/refactoringhq/tolaria/commits/20fc80829318955900dab39c5e31248527a433a3/) span 2 distinct dates from 2026-12-29 through 2026-12-30. Of these, 0 have multiple parents. This window stops at the latest 30 entries. It cannot establish release cadence for older versions.
+
 ## Best practices
 - **Scenario:** Developer second brain + AI agent integration → **How to use:** Connect the vault to your own Git remote (GitHub/GitLab private repo); register the built-in MCP server with Claude Code/Codex CLI so agents can read and write notes directly.
 - **Scenario:** Migrating from Obsidian → **How to use:** Open your Obsidian vault directly in Tolaria without moving it (compatible structure: Markdown + YAML frontmatter + wikilinks); alternate between both apps.
 - **Scenario:** Performance with large note counts → **How to use:** Use sub-vaults to split vaults around 10k notes; before opening a GitHub issue, make sure you've upgraded to the latest release (weekly release notes include performance fixes).
 - **Scenario:** AI agent memory → **How to use:** Add an `AGENTS.md` at the root of the vault; separate areas agents write to with a `"procedures/"` and `"memory/"` folder structure, and share git commits with teammates through native Git workflows.
 - **Scenario:** Team documentation → **How to use:** Every doc change is reviewed like a Git PR; due to the "all-or-nothing commit" limitation, try to make related changes in a single batch (granular staging is not yet available).
+
+**Worked example.** Rename a linked note externally. Inspect backlinks and Git changes. Separate formatting churn from the move.
+
+Related source — [REVIEW.md](https://github.com/refactoringhq/tolaria/blob/20fc80829318955900dab39c5e31248527a433a3/REVIEW.md).
 
 ## Alternatives
 - **Obsidian** — If you want a plugin ecosystem, mobile apps, and maturity, and don't mind installing a plugin for Git.

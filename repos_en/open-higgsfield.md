@@ -5,6 +5,10 @@
 ## What does it do?
 A Next.js 16-based web studio pitched as an open-source alternative to Higgsfield AI: from a single prompt box, it lets you pick from 8 image + 30 video models (Soul 2, Kling 3, Seedance 2.5, Flux, Wan, Ideogram, etc.) and generate media, reading each model's settings (aspect ratio, resolution, duration, audio, batch) from a catalog and adapting the UI accordingly. Results are collected in a gallery (Image/Video/Assets/Favorites) with 60 entries persisted in browser IndexedDB. However, the engine isn't in the repo: generation calls an external "platform" API pointed to by `HF_API_BASE_URL` using the user's own `id:secret` key.
 
+**Setup.** See [package.json](https://github.com/wide-trace/open-higgsfield/blob/b16a0efe4d7e2707b56f8ccb02387fd2a9d2eddf/package.json) for the declared environment. The dependency list includes `@tanstack/react-virtual`, `@vercel/blob`, `next`, `react` and `react-dom`. Package scripts include `dev` and `build`. Inspect what these names invoke before testing a local change.
+
+**Repository layout.** Of 105 files in the [inspected Git tree](https://github.com/wide-trace/open-higgsfield/tree/b16a0efe4d7e2707b56f8ccb02387fd2a9d2eddf), 9 sit at the root. Leading directories by file count include `src/` (78), `public/` (17) and `scripts/` (1). The most frequent extensions under `src/` account for 58 `.ts`, 16 `.tsx` and 2 `.css` files.
+
 ## Use cases
 - Standing up a Higgsfield-style multi-model image/video generation UI on a single screen
 - Generating with your own API key and storing favorite/archived outputs in the browser
@@ -37,6 +41,10 @@ A Next.js 16-based web studio pitched as an open-source alternative to Higgsfiel
 - **Scenario:** Adding your own model → **How to use:** Add a new entry under `src/generation/catalog/`; allowlists, media roles, and settings propagate to the UI automatically without updating a separate list.
 - **Scenario:** Long generation sessions → **How to use:** Result URLs have limited CDN lifetimes; download important outputs from the gallery immediately rather than relying on the 60-item IndexedDB history.
 - **Scenario:** Team sharing → **How to use:** Since keys are stored per user in a cookie, each user enters their own key; to pin a shared key server-side, you'll need to modify the server actions.
+
+**Worked example.** Match resolution, duration and count across models. Check billed calls after retries. Identical interface labels can hide different provider semantics.
+
+Related source — [next.config.ts](https://github.com/wide-trace/open-higgsfield/blob/b16a0efe4d7e2707b56f8ccb02387fd2a9d2eddf/next.config.ts).
 
 ## Alternatives
 - **synvia-corp/Open-Higgsfield** — a more comprehensive MIT-licensed fork claiming 240+ models, CLI + MCP, and local GPU execution if licensing and model count are priorities
