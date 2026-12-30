@@ -1,34 +1,43 @@
 # Watershed — Python ve GLSL ile üretilmiş 40 saniyelik doğa filmi
 
-**Repo:** https://github.com/Leonxlnx/watershed · **Dil:** Python · **Lisans:** Belirtilmemiş
+**Repo:** https://github.com/Leonxlnx/watershed · **Dil:** Python · **Lisans:** Yok — kod için kullanım izni belirtilmemiş; müzik ayrı Mixkit lisansında
 
 ## Ne işe yarar?
-Sekiz planda karlı bir nehirden gün batımındaki adalara uçuyorsunuz. ModernGL, her kareyi üç boyutlu sahnede hareket eden kameradan hesaplıyor. Film 4K ve 60 fps olarak yayımlanmış.
+Watershed, karlı nehirden gün batımındaki adalara uzanan 40 saniyelik doğa filminin kaynak projesidir. Dağ, su, ağaç ve kuşların bütün kareleri Python, ModernGL ve GLSL ile hesaplanmış. Sekiz çekimli film 4K ve 60 fps indirilebiliyor. Kamera, müzik ritmi, su yüzeyi ve kuş hareketinin nasıl yapıldığını incelemek için ayrıntılı bir örnek.
 
 ## Kullanım alanları
-- Su yüzeyindeki ışığı farklı kamera açılarında incelemek.
-- Kesme noktalarını müzikle eşleştirmeyi öğrenmek.
+- Kodla üretilmiş doğa filmini incelemek.
+- Kamera geçişini müzik ritmine bağlamayı öğrenmek.
+- GLSL ile su, kar ve ışık çalışmalarını görmek.
+- Ajanla yapılmış uzun üretimin düzenini anlamak.
 
 ## Avantajlar
-- Kamera rotası, ritim çizelgesi ve gölgelendiriciler ayrı dosyalarda.
-- Tamamlanan bölümler önbellekten yeniden kullanılabiliyor.
+- **Bütün geometri kodla:** hazır görüntü, stok video veya doku paketi kullanılmadığı belirtiliyor.
+- **Süreç açık:** kamera, ritim ve gölgelendirici ayrı dosyalarda.
+- **Kaldığı yerden sürebiliyor:** tamamlanan bölümler önbellekten okunuyor.
+- **Bitmiş film karşılaştırma sağlıyor;** Full HD ve 4K indirilebiliyor.
 
 ## Dezavantajlar
-- Tam çıktı saatler ve onlarca GB çalışma alanı gerektiriyor.
-- Kod lisansı belirtilmemiş. Müzik ayrı Mixkit koşullarına tabi.
+- **Lisans dosyası yok:** kaynağın herkese açık olması kopyalama veya değiştirme izni vermez; talep açık ([#1](https://github.com/Leonxlnx/watershed/issues/1)).
+- **Müzik ayrı koşullara bağlı:** oyun, televizyon ve fiziksel dağıtım Mixkit izninin dışında olabilir.
+- **Uzun ve büyük üretim:** 4K çıktı saatler ve onlarca GB çalışma alanı isteyebilir.
+- **Kurulum teknik:** Python 3.13, OpenGL 4.5 ve özel ffmpeg özellikleri gerekir.
+- **Tek günlük yayın:** 12 Aralık'tan beri değişiklik yok.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **311** · Fork: **41** · Açık issue/PR: **1** · Son commit: [2026-12-12](https://github.com/Leonxlnx/watershed/commit/f1afc12a1aacd85200a0aad4ea0c6aa70ed668bb) · Son sürüm: [v1.0.0](https://github.com/Leonxlnx/watershed/releases/tag/v1.0.0) (2026-12-12) · Son push: 2026-12-12 · Arşiv: hayır · [GitHub](https://github.com/Leonxlnx/watershed)
-- Değerlendirme (2026-12-28): Film ve üretim dosyaları birlikte yayımlanmış. Yeniden kullanım öncesi izinleri netleştirin.
+- **Veri tarihi 2026-12-30:** Yıldız: **313** · Fork: **42** · Açık issue/PR: **1** · Son commit: [2026-12-12](https://github.com/Leonxlnx/watershed/commit/f1afc12a1aacd85200a0aad4ea0c6aa70ed668bb) · Son sürüm: [v1.0.0](https://github.com/Leonxlnx/watershed/releases/tag/v1.0.0) (2026-12-12) · Son push: 2026-12-12 · Arşiv: hayır · [GitHub](https://github.com/Leonxlnx/watershed)
+- Değerlendirme (2026-12-30): **tamamlanmış örnek** — 12 Aralık 2026'da açıldı ve 1.0.0 yayımlandı. Belgeler incelendi, film yeniden üretilmedi.
 
 ## Best practices
-- **Senaryo:** Önizleme → **Nasıl kullanılır:** Önce stills ile birkaç kareyi, sonra pilot ile kurguyu kontrol edin.
-- **Senaryo:** Kamera değişikliği → **Nasıl kullanılır:** shots.py düzenlemelerini tam çıktıya taşımak için --live ve yeni bir önbellek klasörü kullanın.
+- **Senaryo:** İzlemek → **Nasıl kullanılır:** Filmi önce Full HD aç, kamera hareketini proje dosyasındaki çekim listesiyle eşleştir.
+- **Senaryo:** Teknik öğrenmek → **Nasıl kullanılır:** Kod kopyalamak yerine tek su fikrini kendi başına yeniden yaz ve kaynağı belirt.
+- **Senaryo:** Yeniden kullanım → **Nasıl kullanılır:** Kodu ürüne koymadan önce yazardan açık izin al, müziği kendi lisanslı kaydınla değiştir.
 
 ## Alternatifler
-- **Blender** — görsel kamera düzenleme için.
-- **Shadertoy** — tek bir su efektini tarayıcıda denemek için.
+- **mote** — MIT lisanslı arazi kodunu etkileşimli incelemek istiyorsan.
+- **cpp-3d-styles** — Yeniden kullanıma açık kısa film örnekleri arıyorsan.
+- **Blender** — Benzer sahneyi elle ve kendi varlıklarınla kuracaksan.
 
 ## Karar özeti
-- ✅ **Kullan:** Koddan bitmiş filme giden süreci incelemek istiyorsanız.
-- ❌ **Kullanma:** Hazır ve lisansı açık bir ticari sahne paketi arıyorsanız.
+- ✅ **Kullan:** Bitmiş filmi izlemek ve üretim fikirlerini öğrenmek istiyorsan.
+- ❌ **Kullanma:** Kaynağı izinsiz kopyalayıp ticari projede kullanacaksan veya hızlı, küçük bir şablon arıyorsan.

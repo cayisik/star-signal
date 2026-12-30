@@ -1751,8 +1751,8 @@
   },
   "openwaka": {
     "subtitle": "A team chat assistant that works with shared files and apps",
-    "verdict_use": "If one team needs a chat assistant that works with shared documents.",
-    "verdict_skip": "If production must run entirely on your own Docker host."
+    "verdict_use": "If one team wants a helper for shared documents and accepts production based on Vercel.",
+    "verdict_skip": "If you must use only your own server, sell a multi-customer service or have strict trace limits."
   },
   "101-percent-of-astra-6.3": {
     "subtitle": "16 Codex skills and a separate Astra profile",
@@ -1866,13 +1866,13 @@
   },
   "lumos-ar": {
     "subtitle": "A Quest 3 demo for moving light between lamps with hand gestures",
-    "verdict_use": "If you design spatial interactions on Quest 3.",
-    "verdict_skip": "If you expect immediate control of your home lighting."
+    "verdict_use": "If you are designing original gestures on Quest 3 and can change C++ code.",
+    "verdict_skip": "If you want a ready smart home app, another headset or an easy package."
   },
   "VoxAuth": {
     "subtitle": "Login and transaction approvals on a paired device",
-    "verdict_use": "If you are piloting transaction review on a second device.",
-    "verdict_skip": "If you need sign-in using only standard browser capabilities."
+    "verdict_use": "If your security team can assess a pilot that shows action details on a second device.",
+    "verdict_skip": "If you need bank-level protection, standards compliance, or a ready recovery and support process today."
   },
   "cloud-lab": {
     "subtitle": "real-time volumetric clouds in WebGL 2",
@@ -1896,8 +1896,8 @@
   },
   "foil": {
     "subtitle": "a Rust tool that turns triangle meshes into packed UV atlases",
-    "verdict_use": "If you need automated cutting and packing in Rust or the browser.",
-    "verdict_skip": "If you expect packing alone to remove overlaps within islands."
+    "verdict_use": "If you will add automatic but correctable UV preparation to Blender, Rust or a browser workflow.",
+    "verdict_skip": "If you will never check character seams or expect packing alone to repair broken UVs."
   },
   "RustXNG": {
     "subtitle": "Self-hosted Rust server for metasearch and web page extraction",
@@ -1941,8 +1941,8 @@
   },
   "watershed": {
     "subtitle": "a 40-second landscape film built with Python and GLSL",
-    "verdict_use": "You want to trace a finished film back to its code.",
-    "verdict_skip": "You need a scene pack with clear commercial reuse terms."
+    "verdict_use": "If you want to watch the finished film and learn production ideas.",
+    "verdict_skip": "If you would copy source into a commercial project without permission, or want a quick small template."
   },
   "getfoss": {
     "subtitle": "a platform-based directory of open-source apps",
@@ -2071,8 +2071,8 @@
   },
   "lumo-code": {
     "subtitle": "Terminal coding agent with data masking and change review",
-    "verdict_use": "If you want line-by-line review of agent edits in the terminal.",
-    "verdict_skip": "If you expect fully offline processing while using Lumo cloud."
+    "verdict_use": "If you use a Proton account and value masking and detailed change review.",
+    "verdict_skip": "If you need full offline use, verification from source, or trouble-free Claude API support."
   },
   "atlas": {
     "subtitle": "an interactive map of code and changes for Claude Code",
@@ -2136,13 +2136,13 @@
   },
   "open-scenes": {
     "subtitle": "interactive WebGPU scenes from a single image",
-    "verdict_use": "If you want to animate a landscape inside the browser.",
-    "verdict_skip": "If you need a dimensionally accurate model from every angle."
+    "verdict_use": "If you have time for a careful single-image demo with WebGPU and Blender.",
+    "verdict_skip": "If you want to upload a photo and immediately receive a real walkable 3D place."
   },
   "open-recursion": {
     "subtitle": "auditing improvement claims in experiments",
-    "verdict_use": "If you want to show how scoring choices change a claim.",
-    "verdict_skip": "If you need a turnkey training platform."
+    "verdict_use": "If you want to teach or study how missing trials and scoring affect research claims.",
+    "verdict_skip": "If you want working superintelligence, ready model training or a binding audit certificate."
   },
   "GeoMeshy": {
     "subtitle": "building 3D game assets in code",
@@ -2241,8 +2241,8 @@
   },
   "susuki": {
     "subtitle": "A Rust game engine for stacked pixel art",
-    "verdict_use": "You want to build and test a pixel world in code.",
-    "verdict_skip": "Your team needs a drag-and-drop editor."
+    "verdict_use": "If a code-focused team wants an original rotating pixel world and automated game tests.",
+    "verdict_skip": "If you need assured mobile support, a drag-and-drop editor or a mature production engine."
   },
   "TsubuNova": {
     "subtitle": "Offline browser editor for 3D game effects",
@@ -2281,8 +2281,8 @@
   },
   "html-canvas": {
     "subtitle": "a local board for comparing and annotating interactive HTML prototypes",
-    "verdict_use": "If you want to select interactions from working HTML variants.",
-    "verdict_skip": "If you expect automatic implementation of the selected changes."
+    "verdict_use": "If you want to compare several working HTML options locally and give an agent clear comments.",
+    "verdict_skip": "If a Chinese interface is a problem, a real app session is needed, or you want live joint editing."
   },
   "swash": {
     "subtitle": "a real-time WebGPU beach simulation in the browser",
@@ -2301,8 +2301,8 @@
   },
   "iris": {
     "subtitle": "17 agent skills for scientific plots and illustrations",
-    "verdict_use": "If you want scientific figures with editable sources.",
-    "verdict_skip": "If you need a standalone one-click charting app."
+    "verdict_use": "If you want scientific figures with sources and checking steps.",
+    "verdict_skip": "If you want a statistics adviser, one-click publication approval or anatomical drawings without an expert."
   },
   "embody": {
     "subtitle": "TestMu tools for giving agents cloud machines and real phones",
@@ -2331,8 +2331,8 @@
   },
   "animation-engine": {
     "subtitle": "an agent skill for timing 3D camera moves to narration",
-    "verdict_use": "If you want to code short 3D scenes around narration.",
-    "verdict_skip": "If you need manual editing on a visual timeline."
+    "verdict_use": "If you want to make short narrated 3D videos in code on Windows and check each shot.",
+    "verdict_skip": "If you need a long film, trouble-free Mac support, free voice or a visual timeline."
   },
   "mazat": {
     "subtitle": "a rigged VRM character editor for games",
@@ -2341,8 +2341,8 @@
   },
   "Strada": {
     "subtitle": "a browser driving game on a 24 km mountain road",
-    "verdict_use": "If you want to master a mountain route and improve your time in a browser.",
-    "verdict_skip": "If you want public multiplayer races."
+    "verdict_use": "If you want calm, single-route browser driving and open game source.",
+    "verdict_skip": "If you want multiplayer races, many tracks or guaranteed smoothness on weak devices."
   },
   "openhoot": {
     "subtitle": "Offline English and Chinese dictation for Mac",

@@ -3,39 +3,41 @@
 **Repo:** https://github.com/ProtonLumo/lumo-code · **Language:** Rust · **License:** GPL-3.0
 
 ## What does it do?
-Lumo Code reads and edits files and runs commands. It requests approval for risky actions and groups session changes in one view.
+Lumo Code is Proton's privacy-focused coding agent for the terminal. It reads and edits files, runs commands and asks before risky work. With Lumo it reports encrypting requests to the inference server and keeping no server logs. It can mask personal data, review changes line by line and sign session records.
 
 ## Use cases
-- Investigate bugs
-- Edit code
-- Give line-level feedback
-- Verify session records
+- Make code changes in the terminal with review.
+- Mask email addresses and keys before requests.
+- Check that a session record was not changed.
+- Use an OpenAI-compatible or local model.
 
 ## Pros
-- Masks custom terms.
-- Ctrl+R displays diffs.
-- Keeps a signed trace.
-- Supports alternative providers such as Ollama.
+- **Privacy is considered:** the Lumo route is encrypted and masking can be added.
+- **Clear changes:** Ctrl+R shows the full session diff.
+- **A folder boundary:** the agent is limited to the project where it starts.
+- **Three operating systems** have packages, with GPL-3.0 source.
 
 ## Cons
-- Lumo processes requests on remote servers.
-- Masking may miss secrets.
-- Other providers have different data policies.
-- MCP connections may require additional permissions.
+- **It cannot yet be built from source:** private Proton packages prevent full independent verification.
+- **A signature problem is reported:** missing signed manifests make some installs fall back to a checksum ([#16](https://github.com/ProtonLumo/lumo-code/issues/16)).
+- **An install failure is open:** Windows returned 404 ([#20](https://github.com/ProtonLumo/lumo-code/issues/20)); today only the installer script address responded, and we did not download the package.
+- **Claude keys may fail:** an API error remains open (#21).
+- **Masking does not catch every secret;** another model does not use Proton's server terms.
 
 ## Repo health
-- **Data as of 2026-12-28:** Stars: **305** · Forks: **23** · Open issues/PRs: **13** · Last commit: [2026-12-15](https://github.com/ProtonLumo/lumo-code/commit/ad85b8c867f985b957845558e43a86e49087967b) · Latest release: none · Last push: 2026-12-15 · Archived: no · [GitHub](https://github.com/ProtonLumo/lumo-code)
-- Assessment (2026-12-28): Recent commit, no published GitHub release.
+- **Data as of 2026-12-30:** Stars: **309** · Forks: **23** · Open issues/PRs: **13** · Last commit: [2026-12-15](https://github.com/ProtonLumo/lumo-code/commit/ad85b8c867f985b957845558e43a86e49087967b) · Latest release: none · Last push: 2026-12-15 · Archived: no · [GitHub](https://github.com/ProtonLumo/lumo-code)
+- Assessment (2026-12-30): **main is quiet** — opened on December 10, 2026, last changed December 15. There are no GitHub releases; packages come from Proton. The documentation and items were reviewed; the agent was not installed.
 
 ## Best practices
-- **Scenario:** Privacy → **How to use:** Test `/privacy on` with sample data.
-- **Scenario:** Review → **How to use:** Check for unexpected files with Ctrl+R.
-- **Scenario:** Audit → **How to use:** Check the trace with `lumo verify` and test the code separately.
+- **Scenario:** Privacy → **How to use:** Test `/privacy on` with fake personal data and add special terms it misses.
+- **Scenario:** Installation → **How to use:** Compare package and version with Proton's security page; if a signature is missing, wait on important systems.
+- **Scenario:** Code review → **How to use:** Read Ctrl+R changes and run tests; signed logs verify the record, not the code.
 
 ## Alternatives
-- Aider — for Git-oriented edits
-- Continue — for in-IDE assistance
+- **fcode** — If you want a local-model tool whose source can be built.
+- **Aider** — If you want an established, Git-focused agent.
+- **Continue** — If you want help inside a code editor.
 
 ## Verdict summary
-- ✅ **Use:** If you want line-by-line review of agent edits in the terminal.
-- ❌ **Skip:** If you expect fully offline processing while using Lumo cloud.
+- ✅ **Use:** If you use a Proton account and value masking and detailed change review.
+- ❌ **Skip:** If you need full offline use, verification from source, or trouble-free Claude API support.

@@ -3,39 +3,41 @@
 **Repo:** https://github.com/nocodehack/animation-engine · **Dil:** Python · **Lisans:** Apache-2.0
 
 ## Ne işe yarar?
-Claude Code veya Codex, hikâyeyi sekiz bölüme ayırıp kamera hareketlerini konuşmaya göre planlar. Python ve ModernGL ile önce en zor çekimi üretir.
+animation-engine, anlatımlı kısa 3B videonun kamera ve sahnesini konuşmanın kelimelerine göre hazırlayan ajan becerisidir. Claude Code veya Codex önce sekiz bölümlük hikâye yazar, sesi hazırlar, sonra en zor çekimi taslak olarak gösterir. Görüntüyü Python ve ModernGL üretir; Blender gerekmez. Ses için ElevenLabs veya kelime zamanları olan kendi kaydını kullanırsın.
 
 ## Kullanım alanları
-- Dikey kısa video
-- Sesli olay canlandırması
-- Kesintisiz takip çekimi
-- Kamera zamanlama deneyi
+- Dikey hikâye veya tarih videosu hazırlamak.
+- Kamerayı anlatımdaki kelimeye denk getirmek.
+- Kendi karakterini aynı iskeletle denemek.
+- Üretimden önce tek zor çekimi kontrol etmek.
 
 ## Avantajlar
-- Kelime zamanlarını kullanır.
-- Kendi kaydınızı kabul eder.
-- Blender gerektirmez.
-- Kurulum kontrolü ile deneme çekimi ayrıdır.
+- **Önce ses kilitlenir:** görüntü konuşmaya göre planlandığı için sonradan kayma azalır.
+- **Taslakta durur:** bütün videodan önce tek çekimi onaylarsın.
+- **Ölçülebilir kontrol:** ayak kayması, yüz oranı ve kamera sıçraması denetleniyor.
+- **Hazır örnek ve istemler** ile Apache 2.0 lisansı.
 
 ## Dezavantajlar
-- Python 3.10+ gerekir.
-- GPU OpenGL 3.3 desteklemeli.
-- Ekip yalnızca Windows’ta test etmiş.
-- Kendi kaydınız için kelime zamanlarını sağlamalısınız.
+- **Ekip yalnız Windows'ta denemiş;** Mac ve Linux kurulum betiği var ama aynı güvence yok.
+- **Ses ücretli olabilir:** ElevenLabs API'si gerekir; kendi kaydında kelime zamanlarını sen sağlamalısın.
+- **Sabit anlatı kalıbı:** sekiz bölümlü, sürprizli kısa video dışına uyarlama ister.
+- **OpenGL 3.3 ekran kartı gerekir;** CPU ile rahat çalışacağı söylenmiyor.
+- **Bakım durmuş:** 17 Aralık'tan beri değişmemiş.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **305** · Fork: **62** · Açık issue/PR: **1** · Son commit: [2026-12-17](https://github.com/nocodehack/animation-engine/commit/6f317821e63c1afcaac873d3973aebe5cab3b87d) · Son sürüm: yok · Son push: 2026-12-17 · Arşiv: hayır · [GitHub](https://github.com/nocodehack/animation-engine)
-- Değerlendirme (2026-12-28): Yakın zamanda güncellenmiş. Paketlenmiş sürüm bulunmuyor.
+- **Veri tarihi 2026-12-30:** Yıldız: **328** · Fork: **69** · Açık issue/PR: **1** · Son commit: [2026-12-17](https://github.com/nocodehack/animation-engine/commit/6f317821e63c1afcaac873d3973aebe5cab3b87d) · Son sürüm: yok · Son push: 2026-12-17 · Arşiv: hayır · [GitHub](https://github.com/nocodehack/animation-engine)
+- Değerlendirme (2026-12-30): **durgun** — 16 Aralık 2026'da açıldı, sürüm yok. Belgeler incelendi, video üretilmedi.
 
 ## Best practices
-- **Senaryo:** Takip çekimi → **Nasıl kullanılır:** En hızlı dönüşte öznenin kadrajda kaldığını kontrol edin.
-- **Senaryo:** Anlatım → **Nasıl kullanılır:** Kamera planından önce ses kaydını kesinleştirin.
-- **Senaryo:** Yeni bilgisayar → **Nasıl kullanılır:** Tam videodan önce doctor ve kısa testi ayrı ayrı çalıştırın.
+- **Senaryo:** Kurulum → **Nasıl kullanılır:** `doctor` sonrasında altı saniyelik `quick-test` örneğini gerçekten render et.
+- **Senaryo:** Seslendirme → **Nasıl kullanılır:** Metni ve kaydı kesinleştir, sonra kamera yolunu yazdır; tek kelime değişirse zamanları yeniden al.
+- **Senaryo:** Kendi karakterin → **Nasıl kullanılır:** Önce ayak kayması ve yüz ölçüsü denetiminden geçir, sonra hikâyeye koy.
 
 ## Alternatifler
-- **Blender** — elle poz ve kamera düzenlemek için.
-- **Remotion** — React tabanlı grafikler için.
+- **cinecode** — Reklamdan filme daha geniş ve aşamalı üretim istiyorsan.
+- **stickman-video-director** — Çubuk adamla sade anlatım yetiyorsa.
+- **Blender** — Karakter ve kamerayı elle denetleyeceksen.
 
 ## Karar özeti
-- ✅ **Kullan:** Anlatıma bağlı kısa 3B sahneleri kodla üretmek istiyorsanız.
-- ❌ **Kullanma:** Görsel zaman çizelgesinde elle kurgu gerekiyorsa.
+- ✅ **Kullan:** Windows'ta kodla kısa anlatımlı 3B video yapmak ve her çekimi kontrol etmek istiyorsan.
+- ❌ **Kullanma:** Uzun film, sorunsuz Mac desteği, ücretsiz ses veya görsel zaman çizelgesi gerekiyorsa.

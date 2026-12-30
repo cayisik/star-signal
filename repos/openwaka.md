@@ -1,41 +1,43 @@
 # openwaka — Ekip sohbetlerinden ortak dosya ve uygulamalarla çalışan yapay zekâ asistanı
 
-**Repo:** https://github.com/setall-ai/setall · **Dil:** TypeScript · **Lisans:** OpenWaka License
+**Repo:** https://github.com/setall-ai/setall · **Dil:** TypeScript · **Lisans:** OpenWaka License (tek ekip için ücretsiz; çok ekipli barındırma ticari lisans ister)
 
 ## Ne işe yarar?
-OpenWaka ekip üyelerinin aynı araçları ve belgeleri sohbet üzerinden kullanmasını sağlar. Slack konuşmasında bir üyenin başlattığı işi bir başkası sürdürebilir. Özel konuşmalar ayrı tutulur.
+OpenWaka, ekibin ortak kullanabileceği yapay zekâ çalışanıdır. Slack, Teams, WhatsApp, Telegram, iMessage veya web sohbetinden iş alır; bağlı uygulama ve belgelerle rapor, destek yanıtı veya görev planı hazırlar. Özel sohbetler ayrı kalır, Slack'teki ortak konuşmaya ekip arkadaşları devam edebilir. Dış mesaj, ödeme ve kalıcı silme varsayılan olarak onay ister.
 
 ## Kullanım alanları
-- Haftalık gelir ve gider özeti hazırlamak.
-- Siparişi iade koşullarıyla karşılaştırmak.
-- Satış adaylarını önceliklendirmek.
-- Tekliften görev planı çıkarmak.
+- Haftalık gelir ve reklam raporu hazırlatmak.
+- Destek yanıtını sipariş ve iade kuralıyla karşılaştırmak.
+- Onaylanmış teklifi görev listesine dönüştürmek.
+- Ekip belgelerini sohbetten sorgulamak.
 
 ## Avantajlar
-- Bağlantılar ekip için bir kez kurulur.
-- Harici mesajlar varsayılan olarak onay bekler.
-- Özel MCP sunucuları bağlanabilir.
-- Word ve Excel dosyaları için hazır beceriler bulunur.
+- **Ekip bilgisi tek yerde:** bağlantı ve beceriler bir kez kuruluyor.
+- **Onay düzeni belirgin:** dış etkili işler istek sahibine soruluyor.
+- **Geniş bağlantı:** 1.700'den fazla uygulama ve MCP sunucusu bildiriliyor.
+- **Kaynak incelenebilir;** tek ekip için lisans ücreti yok.
 
 ## Dezavantajlar
-- Üretim kurulumu Vercel hizmetlerine bağlıdır.
-- Docker denemesinde S3 dosya bağları yoktur.
-- Model erişimi ayrıca yapılandırılmalıdır.
-- Tek kurulumda birden fazla ekip barındırmak ticari lisans gerektirir.
+- **Üretimde Vercel gerekir:** Docker yalnız deneme ve değerlendirme için öneriliyor.
+- **Ek hizmet maliyeti var:** Vercel, depolama, model ve bağlı uygulamalar ayrıca ücretlenebilir.
+- **Lisans sınırlı:** Waka markasını koruman gerekir; birden çok ekip barındırmak ticari izin ister.
+- **Tam izleme hassas veri taşıyabilir:** seçili hizmetleri günlükten çıkarma özelliği henüz açık istek ([#705](https://github.com/setall-ai/setall/issues/705)).
+- **Çok fazla yetki toplanır:** yanlış Slack üyeliği veya geniş bağlantı izni ekip verisini açabilir.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **302** · Fork: **38** · Açık issue/PR: **28** · Son commit: [2026-12-28](https://github.com/setall-ai/setall/commit/4b2248be748dbbbff00e932c9e724b5b93a192f3) · Son sürüm: [v2026.12.28-23](https://github.com/setall-ai/setall/releases/tag/v2026.12.28-23) (2026-12-28) · Son push: 2026-12-28 · Arşiv: hayır · [GitHub](https://github.com/setall-ai/setall)
-- Değerlendirme (2026-12-28): aktif. Docker ile üretim ortamı arasında özellik farkları var.
+- **Veri tarihi 2026-12-30:** Yıldız: **310** · Fork: **39** · Açık issue/PR: **30** · Son commit: [2026-12-30](https://github.com/setall-ai/setall/commit/33528451c65ceeac2ec4683f2fee5ab2af262d13) · Son sürüm: [v2026.12.30-41](https://github.com/setall-ai/setall/releases/tag/v2026.12.30-41) (2026-12-30) · Son push: 2026-12-30 · Arşiv: hayır · [GitHub](https://github.com/setall-ai/setall)
+- Değerlendirme (2026-12-30): **çok aktif** — 14 Aralık 2026'da açıldı, repo `openwaka/openwaka` adresinden `setall-ai/setall`e taşındı. Belgeler ve kayıtlar incelendi, sistem kurulmadı.
 
 ## Best practices
-- **Senaryo:** Destek → **Nasıl kullanılır:** Örnek siparişlerle iade taslağını sınayın ve gönderimi onaya bırakın.
-- **Senaryo:** Finans → **Nasıl kullanılır:** Haftalık toplamları muhasebe çıktısıyla karşılaştırın.
-- **Senaryo:** Pilot → **Nasıl kullanılır:** İki test hesabıyla özel sohbet ve ortak kanal görünürlüğünü doğrulayın.
+- **Senaryo:** Pilot → **Nasıl kullanılır:** İki test üyesiyle özel sohbet, ortak kanal ve ayrılan üyenin erişimini ayrı dene.
+- **Senaryo:** Destek → **Nasıl kullanılır:** Yalnız okuma izniyle başla, yanıtı taslak yap ve göndermeyi insana bırak.
+- **Senaryo:** Finans → **Nasıl kullanılır:** Tam günlük kaydını kapalı tut, rapor toplamını muhasebe kaynağıyla karşılaştır.
 
 ## Alternatifler
-- **n8n** — adımları önceden belirlenmiş otomasyonlar için.
-- **Slack Workflow Builder** — Slack içindeki basit talep formları için.
+- **n8n** — Adımları belli, daha kolay denetlenen otomasyon istiyorsan.
+- **Slack Workflow Builder** — Slack içinde basit form ve hatırlatma yetiyorsa.
+- **omega** — Kendi ajan ekibini TypeScript ile geliştireceksen.
 
 ## Karar özeti
-- ✅ **Kullan:** Tek ekip için ortak belgelerle çalışan bir sohbet asistanı istiyorsan.
-- ❌ **Kullanma:** Üretimde yalnızca kendi Docker sunucunu kullanman gerekiyorsa.
+- ✅ **Kullan:** Tek ekip için ortak belgelerle çalışan yardımcı istiyor ve Vercel tabanlı üretimi kabul ediyorsan.
+- ❌ **Kullanma:** Yalnız kendi sunucunda çalışacaksan, çok müşterili hizmet satacaksan veya sıkı veri kaydı sınırın varsa.

@@ -3,35 +3,41 @@
 **Repo:** https://github.com/Falknat/VoxAuth · **Dil:** Go · **Lisans:** MIT
 
 ## Ne işe yarar?
-VoxAuth sitenizden gelen işlem ayrıntılarını telefonda veya masaüstünde gösterir. Kullanıcı isteği kabul eder ya da reddeder. Uygulama yanıtı cihaz anahtarıyla imzalar.
+VoxAuth, sitendeki önemli işlemi kullanıcının telefonunda veya bilgisayarında onaylatır. Kod yazdırmak yerine başlık, IP, ülke veya ödeme tutarını gösterir; kullanıcı izin verir ya da reddeder. Yanıt cihazın anahtarıyla imzalanır. Giriş, ödeme, ayar değişikliği, SSH ve proxy erişimi için kullanılabilir. Sunucuyu kendin çalıştırırsın.
 
 ## Kullanım alanları
-- Yeni bir tarayıcıdan girişi onaylatmak.
-- Ödeme tutarını kullanıcıya tekrar göstermek.
-- Hesap ayarlarında önemli bir değişikliği doğrulatmak.
+- Yeni cihazdan girişte ikinci onay istemek.
+- Ödeme alıcısını ve tutarını yeniden göstermek.
+- Yönetici ayarını telefondan doğrulatmak.
+- SSH girişini kullanıcı onayına bağlamak.
 
 ## Avantajlar
-- QR koduyla birden fazla proje eşleştirilebilir.
-- Her proje yanıt öncesi biyometrik doğrulama isteyebilir.
-- Basit modda sitenizdeki tek uç nokta ayrı VoxAuth sunucusu ihtiyacını kaldırır.
+- **Ne onaylandığı görünür:** kullanıcı yalnız altı haneli kod görmez.
+- **İmzalı yanıt:** hangi eşleşmiş cihazın karar verdiği sonradan kontrol edilebilir.
+- **Çok platform:** Android, iOS, Windows, macOS ve Linux uygulaması var.
+- **Dış SMS hizmeti yok;** kendi sunucun kullanılıyor, lisans MIT.
 
 ## Dezavantajlar
-- Basit modda kayıtların saklanması size aittir.
-- Cihaz kaybı için bağımsız bir kurtarma süreci planlamanız gerekir.
-- Ayrıntılı API referansı Rusça.
+- **Çok yeni güvenlik yazılımı:** 0.1 sürümünde; README'de bağımsız güvenlik denetimi görülmedi.
+- **Standart geçiş anahtarı değildir:** tarayıcının site adresini doğrulayan WebAuthn korumasını kendiliğinden vermez.
+- **Yanlış onay hâlâ mümkün:** kullanıcı gelen isteği okumadan kabul edebilir; tekrarlanan istekleri sınırlamalısın.
+- **Kurtarma planı sende:** telefon kaybı, yedek ve yönetici erişimi önceden çözülmeli.
+- **Ayrıntılı API belgesi Rusça;** örnek komuttaki sertifika denetimini kapatan `-k` seçeneğini üretimde kullanma.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **344** · Fork: **8** · Açık issue/PR: **0** · Son commit: [2026-12-17](https://github.com/Falknat/VoxAuth/commit/f33a7fee3a3bede3ce05a864877b6eecaeec5716) · Son sürüm: [v0.1](https://github.com/Falknat/VoxAuth/releases/tag/v0.1) (2026-12-11) · Son push: 2026-12-17 · Arşiv: hayır · [GitHub](https://github.com/Falknat/VoxAuth)
-- Değerlendirme (2026-12-28): İlk sürüm v0.1 aşamasında. Açık kayıt bulunmaması güvenlik denetimi anlamına gelmez.
+- **Veri tarihi 2026-12-30:** Yıldız: **343** · Fork: **8** · Açık issue/PR: **0** · Son commit: [2026-12-17](https://github.com/Falknat/VoxAuth/commit/f33a7fee3a3bede3ce05a864877b6eecaeec5716) · Son sürüm: [v0.1](https://github.com/Falknat/VoxAuth/releases/tag/v0.1) (2026-12-11) · Son push: 2026-12-17 · Arşiv: hayır · [GitHub](https://github.com/Falknat/VoxAuth)
+- Değerlendirme (2026-12-30): **erken aşama** — 11 Aralık 2026'da açıldı, son değişiklik 17 Aralık. Belgeler incelendi, güvenlik testi yapılmadı.
 
 ## Best practices
-- **Senaryo:** Pilot → **Nasıl kullanılır:** Yerleşik test projesinde hem kabul hem ret yanıtını deneyin.
-- **Senaryo:** Ödeme → **Nasıl kullanılır:** Onay ekranında tutar, para birimi ve alıcıyı birlikte gösterin.
+- **Senaryo:** Pilot → **Nasıl kullanılır:** Düşük riskli bir işlemde kabul, ret, zaman aşımı ve kayıp cihaz yollarını dene.
+- **Senaryo:** Ödeme → **Nasıl kullanılır:** Tutar, para birimi, alıcı ve benzersiz işlem numarasını imzalanan isteğe bağla.
+- **Senaryo:** Giriş → **Nasıl kullanılır:** Hesap başına istek sınırı koy, yedek kod ver ve kullanıcıya beklenmeyen isteği bildir.
 
 ## Alternatifler
-- **WebAuthn** — tarayıcı üzerinden geçiş anahtarıyla oturum açmak için.
-- **TOTP** — çevrimdışı tek kullanımlık kod üretmek için.
+- **WebAuthn / passkey** — Web girişinde oltalamaya dirençli standart çözüm istiyorsan.
+- **TOTP** — Çevrimdışı ve yaygın ikinci adım yetiyorsa.
+- **Duo** — Kurumsal destek, yönetim ve denetim gerekiyorsa.
 
 ## Karar özeti
-- ✅ **Kullan:** İşlem ayrıntılarını ikinci cihazda gösteren bir pilot hazırlıyorsan.
-- ❌ **Kullanma:** Yalnızca standart tarayıcı desteğiyle çalışan bir giriş yöntemi arıyorsan.
+- ✅ **Kullan:** İşlem ayrıntısını ikinci cihazda gösteren bir pilotu güvenlik ekibinle değerlendirebiliyorsan.
+- ❌ **Kullanma:** Bugün banka düzeyinde koruma, standart uyumluluk veya hazır kurtarma ve destek süreci gerekiyorsa.

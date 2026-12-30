@@ -3,37 +3,41 @@
 **Repo:** https://github.com/codepawl/foil · **Language:** Rust · **License:** MIT
 
 ## What does it do?
-foil chooses where to cut a 3D mesh and flattens the pieces. By default it packs the resulting UV islands into one square texture.
+foil is a UV tool that opens a 3D model's surface into flat pieces for texturing. It chooses seams, flattens pieces and places them in a square texture. It comes as a Blender add-on, command line, Rust library and Three.js/WebAssembly package. You can mark seams yourself or only repack existing UVs.
 
 ## Use cases
-- Prepare UVs for game props in Blender.
-- Prepare generated Three.js geometry for texturing.
-- Repack existing UV islands.
+- Prepare automatic UVs for a game object.
+- Texture a model generated in a browser.
+- Arrange existing UV pieces more neatly.
+- Find stretched or overlapping faces.
 
 ## Pros
-- Favors creases and less visible surfaces for cuts.
-- Respects manually specified seams.
-- The WebAssembly core has no JavaScript dependencies.
+- **It tries to hide seams:** it prefers creases and rarely seen surfaces.
+- **Manual control remains:** supply forced seams and protected edges.
+- **Inspection tools:** it can show flipped, overlapping and stretched faces.
+- **One core in different environments;** the license is MIT.
 
 ## Cons
-- Packing cannot fix overlaps within one island.
-- Packing stops if the tiles cannot accommodate a fixed texel density.
-- Preserving quads requires polygon IDs per triangle.
-- Fast mode skips the final area optimization.
+- **Packing does not fix everything:** overlaps within one piece can remain.
+- **Fewer pieces trade against less stretch;** one setting will not suit every model.
+- **Keeping quads needs extra data:** triangles must share a polygon ID.
+- **Fixed texture density may not fit:** the job stops if space runs out.
+- **A 12-model test is limited:** inspect a complex character's face by eye.
 
 ## Repo health
-- **Data as of 2026-12-28:** Stars: **335** · Forks: **34** · Open issues/PRs: **0** · Last commit: [2026-12-25](https://github.com/codepawl/foil/commit/c4185b1353ae920685c4a483a28529b784417b46) · Latest release: [v0.2.0](https://github.com/codepawl/foil/releases/tag/v0.2.0) (2026-12-20) · Last push: 2026-12-25 · Archived: no · [GitHub](https://github.com/codepawl/foil)
-- Assessment (2026-12-28): active on the 0.2 series. Compare the published 12-mesh test results with your own assets.
+- **Data as of 2026-12-30:** Stars: **338** · Forks: **36** · Open issues/PRs: **1** · Last commit: [2026-12-25](https://github.com/codepawl/foil/commit/c4185b1353ae920685c4a483a28529b784417b46) · Latest release: [v0.2.0](https://github.com/codepawl/foil/releases/tag/v0.2.0) (2026-12-20) · Last push: 2026-12-25 · Archived: no · [GitHub](https://github.com/codepawl/foil)
+- Assessment (2026-12-30): **active** — opened on December 7, 2026, with 0.2.0 released and last changed December 25. The documentation was reviewed; no model was unwrapped.
 
 ## Best practices
-- **Scenario:** Character face → **How to use:** Mark critical seams manually and check stretch with a checker texture.
-- **Scenario:** Existing UVs → **How to use:** Use Rust’s `pack_uvs` to rearrange islands without recutting them.
-- **Scenario:** Area distortion → **How to use:** Compare checker proportions inside each island before and after `optimize_uvs`.
+- **Scenario:** First model → **How to use:** Use `balanced`, apply a checker texture and inspect close areas such as face and hands.
+- **Scenario:** Painting → **How to use:** Choose `fewer-islands` for fewer seams, then compare the stretch map.
+- **Scenario:** Existing UVs → **How to use:** If shapes must stay, do not unwrap again; use only `pack`.
 
 ## Alternatives
-- **xatlas** — for atlas generation in native C++ projects.
-- **Blender UV Editor** — for manual island editing.
+- **xatlas** — If you want a common atlas library in a C++ project.
+- **Blender UV Editor** — If you will manage important character seams by hand.
+- **RizomUV** — If you want a detailed, paid production tool.
 
 ## Verdict summary
-- ✅ **Use:** If you need automated cutting and packing in Rust or the browser.
-- ❌ **Skip:** If you expect packing alone to remove overlaps within islands.
+- ✅ **Use:** If you will add automatic but correctable UV preparation to Blender, Rust or a browser workflow.
+- ❌ **Skip:** If you will never check character seams or expect packing alone to repair broken UVs.
