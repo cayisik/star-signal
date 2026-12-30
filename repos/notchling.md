@@ -59,7 +59,7 @@ Sesle konuşma yerelde yazıya döner. Sonraki yanıt için Claude, Gemini, Olla
 - **herdr** — Ajanları terminal bölmelerinde yönetmek istiyorsan.
 - **benson** — Asıl amacın sesle bilgisayar kontrolüyse.
 - **macOS Dikte** — Yalnız konuşmayı yazıya çevireceksen.
-- **agent-viewer** — Bilgisayar yönetimi olmadan kod ajanı durumunu tarayıcıda izlemek istiyorsan.
+- **claude-squad** — Birkaç kod ajanı oturumunu yalnız terminalden yönetmek istiyorsan.
 - **Slack** — Ajan sorularını tek kişinin çentiği yerine ekip kanalına taşıman gerekiyorsa.
 
 ## Karar özeti

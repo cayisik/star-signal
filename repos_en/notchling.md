@@ -59,7 +59,7 @@ Speech becomes text locally. Claude, Gemini, Ollama or LM Studio then answer. Ev
 - **herdr** — If you want to manage agents in terminal panes.
 - **benson** — If controlling a computer by voice is the main goal.
 - **macOS Dictation** — If you will only turn speech into text.
-- **agent-viewer** — If you want coding agent status in a browser without computer control.
+- **claude-squad** — If you want to manage several coding agent sessions only in the terminal.
 - **Slack** — If agent questions should go to a team channel rather than one person's notch.
 
 ## Verdict summary

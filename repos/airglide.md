@@ -59,7 +59,7 @@ Mac'te arayüz izinleri erişilebilirlikten gelir. Windows'ta benzer pencere bil
 - **opensky** — İmzalı paket ve daha sık bakım istiyorsan.
 - **Raycast** — Mac'te klavyeyle hızlı komut yetiyorsa.
 - **Power Automate Desktop** — Windows'ta aynı adımları güvenilir biçimde tekrarlayacaksan.
-- **uipilot** — Windows arayüzünü kodla yazılmış bir deneyle otomatik kontrol edeceksen.
+- **FlaUI** — Windows arayüzünü kodla yazılmış bir deneyle otomatik kontrol edeceksen.
 - **AutoHotkey** — Windows'ta her seferinde aynı metin veya kısayolu çalıştırman yeterliyse.
 
 ## Karar özeti
