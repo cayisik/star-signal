@@ -3,33 +3,41 @@
 **Repo:** https://github.com/Zicore/swash · **Language:** TypeScript · **License:** MIT
 
 ## What does it do?
-Swash uses three.js and WebGPU to simulate waves washing up a beach. Receding water leaves wet streaks in the sand. The simulation also drives live surf audio.
+Swash is a live beach simulation you can walk through in a browser. Waves run ashore, leave foam and wet the sand. Dig, throw stones, carry water in a bucket or fly above the coast. three.js and WebGPU draw it, while surf sound is generated live from the simulation.
 
 ## Use cases
-- Dig a channel and observe the flow.
-- Study how sound follows an interactive scene.
+- Study interactive water and sand.
+- Offer a short beach experience on the web.
+- Dig a channel and watch water flow.
+- Learn to produce sound and picture from one source of data.
 
 ## Pros
-- You can dig and throw stones in the same scene.
-- Controls cover touch and mouse input.
+- **Rich interaction:** shovel, bucket, stones, stick and ball share a scene.
+- **Sound is not a separate loop:** it follows motion on the shore.
+- **Touch and mouse support** with photo mode.
+- **MIT-licensed source** and a ready live demo.
 
 ## Cons
-- The browser needs WebGPU support.
-- Local development requires Node.js 22 and Git LFS for assets.
+- **It does not work everywhere:** one user reports being unable to interact with sand (#2).
+- **Sand or water may disappear on some cards:** a fix for a 16-texture limit waits in PR #1.
+- **WebGPU is required;** older browsers have no fallback picture.
+- **A local copy needs Git LFS;** without it, stones and textures are missing.
+- **Not a physical coast tool:** do not use it for real erosion or wave safety.
 
 ## Repo health
-- **Data as of 2026-12-28:** Stars: **238** · Forks: **43** · Open issues/PRs: **3** · Last commit: [2026-12-18](https://github.com/Zicore/swash/commit/339d120f44c268ef43c3d9b30b94b7cc63fcadc8) · Latest release: none · Last push: 2026-12-18 · Archived: no · [GitHub](https://github.com/Zicore/swash)
-- Assessment (2026-12-28): No GitHub release. Check hardware compatibility in the [live demo](https://zicore.github.io/swash/) first.
+- **Data as of 2026-12-30:** Stars: **245** · Forks: **44** · Open issues/PRs: **3** · Last commit: [2026-12-18](https://github.com/Zicore/swash/commit/339d120f44c268ef43c3d9b30b94b7cc63fcadc8) · Latest release: none · Last push: 2026-12-18 · Archived: no · [GitHub](https://github.com/Zicore/swash)
+- Assessment (2026-12-30): **quiet demo** — opened on December 18, 2026 and last changed the same day. The documentation and reports were reviewed; live speed was not measured.
 
 ## Best practices
-- **Scenario:** Observation → **How to use:** Press F to fly above the shoreline.
-- **Scenario:** Experiment → **How to use:** Select the shovel with 2 and dig across the waterline.
-- **Scenario:** Setup → **How to use:** Enable Git LFS before cloning.
+- **Scenario:** First try → **How to use:** Dig a channel across the waterline; if nothing moves, check WebGPU support.
+- **Scenario:** Development → **How to use:** Run `git lfs install` before cloning, then verify textures are real files.
+- **Scenario:** Your project → **How to use:** Give old devices a video or image fallback and start sound on request.
 
 ## Alternatives
-- **three.js Water** — for a simple water surface.
-- **Blender Mantaflow** — for offline fluid animation.
+- **Three.js Water** — If you only need a moving water surface.
+- **watershed** — If you want a noninteractive nature film.
+- **Blender Mantaflow** — If you will prepare a controlled offline fluid scene.
 
 ## Verdict summary
-- ✅ **Use:** If you want to study interactive surf and sand effects together.
-- ❌ **Skip:** If your target devices lack WebGPU.
+- ✅ **Use:** If you want to study sand, water and sound together on a WebGPU device.
+- ❌ **Skip:** If you must support every browser or need scientific coastal simulation.

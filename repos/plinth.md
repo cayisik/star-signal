@@ -3,32 +3,41 @@
 **Repo:** https://github.com/sc117-labs/plinth · **Dil:** Rust · **Lisans:** Apache-2.0
 
 ## Ne işe yarar?
-Plinth model dosyasının başlığını okur, gereksinimleri ekran kartı belleği, RAM ve boş disk alanıyla karşılaştırır. Seçtiğiniz modeli indirip yerel bir API üzerinden sunar.
+Plinth, yerel yapay zekâ modelinin bilgisayarında çalışıp çalışmayacağını büyük dosyayı indirmeden tahmin eder. Model başlığını okuyup ekran kartı belleği, RAM ve boş disk alanıyla karşılaştırır. Sonra uygun sürümü indirir, başlatır ve OpenAI ya da Anthropic biçimli tek yerel adres verir. Windows ve Linux için masaüstü uygulamasıdır.
 
 ## Kullanım alanları
-- Aynı modelin farklı sıkıştırma düzeylerini karşılaştırmak.
-- Cline ve Open WebUI ile aynı yerel modeli kullanmak.
+- 40 GB indirmeden önce modeli elemek.
+- Farklı uygulamaları aynı yerel modele bağlamak.
+- İki model motorunu aynı bilgisayarda karşılaştırmak.
+- İndirilmiş GGUF klasörünü içe aktarmak.
 
 ## Avantajlar
-- Model değişince istemci adresi sabit kalır. OpenAI ve Anthropic biçimlerini destekler.
-- Motor güncellemesini önce sınar ve eski sürüme dönüş sağlar.
+- **Ön karar açık:** hangi model sürümünün sığacağını indirmeden gösteriyor.
+- **Adres değişmez:** modeli değiştirince Cline veya sohbet uygulamasını yeniden ayarlamazsın.
+- **Dört motor seçeneği** ve güncellemeden önce deneme bulunuyor.
+- **Hesap ve telemetri yok;** Apache 2.0 lisanslı.
 
 ## Dezavantajlar
-- Windows ve Linux ile sınırlı.
-- Bellek ve hız tahminleri iş yükünüze göre değişebilir. Motor dönüşümü için ek disk gerekebilir.
+- **Tahmin kesin değildir:** uzun belge ve paralel kullanım ek bellek ister.
+- **macOS desteklenmiyor;** Windows kurulumu da imzasız.
+- **Motor desteği kafa karıştırabilir:** RTX 4070 SUPER kaydında Basalt reddedilirken farklı motor öneriliyor ([#763](https://github.com/sc117-labs/plinth/issues/763)).
+- **Bazı motorlar model dönüşümü ister;** ek disk alanı ayır.
+- **Varsayılan indirme sırası `hf-mirror.com` ile başlayabiliyor;** kurum kuralın varsa Settings'ten değiştir.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **248** · Fork: **9** · Açık issue/PR: **38** · Son commit: [2026-12-28](https://github.com/sc117-labs/plinth/commit/d7a4ae62e2d790112cb0335de1fe8f6d01325206) · Son sürüm: [v0.2.4](https://github.com/sc117-labs/plinth/releases/tag/v0.2.4) (2026-12-28) · Son push: 2026-12-28 · Arşiv: hayır · [GitHub](https://github.com/sc117-labs/plinth)
-- Değerlendirme (2026-12-28): Aktif bir 0.2 serisi. Motor uyumunu kendi kartınızda sınayın.
+- **Veri tarihi 2026-12-30:** Yıldız: **269** · Fork: **13** · Açık issue/PR: **41** · Son commit: [2026-12-30](https://github.com/sc117-labs/plinth/commit/25932f3dccc19e20b9b997f251f925a3c5baf14b) · Son sürüm: [v0.2.6](https://github.com/sc117-labs/plinth/releases/tag/v0.2.6) (2026-12-29) · Son push: 2026-12-30 · Arşiv: hayır · [GitHub](https://github.com/sc117-labs/plinth)
+- Değerlendirme (2026-12-30): **çok aktif** — 7 Aralık 2026'da açıldı, 0.2.6 yayımlandı. Açık kayıtların büyük bölümü Çince ve motor uyumluluğu üzerine. Belgeler incelendi, model çalıştırılmadı.
 
 ## Best practices
-- **Senaryo:** Model seçimi → **Nasıl kullanılır:** En uzun belgenizle bellek tüketimini ölçün.
-- **Senaryo:** Motor değişimi → **Nasıl kullanılır:** Aynı istemi iki motorda deneyip ilk yanıt süresini karşılaştırın.
+- **Senaryo:** İlk model → **Nasıl kullanılır:** İstediğin bağlam uzunluğunu gir, tahminin üstüne en az birkaç GB pay bırak ve küçük sürümle başla.
+- **Senaryo:** Güvenli indirme → **Nasıl kullanılır:** Kaynak sırasını seç, SHA-256 sonucunu ve model lisansını kontrol et.
+- **Senaryo:** Uygulama bağlama → **Nasıl kullanılır:** `127.0.0.1:17870/v1` adresini kullan; ağ paylaşımını gerekmedikçe açma.
 
 ## Alternatifler
-- **LM Studio** — masaüstünde model denemek için.
-- **llama.cpp** — sunucu ayarlarını doğrudan yönetmek için.
+- **LM Studio** — macOS veya daha olgun masaüstü model aracı istiyorsan.
+- **Ollama** — Basit komut ve yaygın yerel API yetiyorsa.
+- **llama.cpp** — Bütün ayarları kendin yöneteceksen.
 
 ## Karar özeti
-- ✅ **Kullan:** Büyük bir indirmeden önce seçenekleri daraltmak istiyorsanız.
-- ❌ **Kullanma:** macOS desteği veya kesin hız garantisi gerekiyorsa.
+- ✅ **Kullan:** Windows veya Linux'ta büyük model indirmeden önce seçenekleri daraltmak istiyorsan.
+- ❌ **Kullanma:** Mac kullanıyorsan, imzalı kurulum şartsa veya tahmini hızın garanti olmasını bekliyorsan.

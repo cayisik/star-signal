@@ -3,39 +3,41 @@
 **Repo:** https://github.com/maravillalabs/mazat · **Language:** JavaScript · **License:** MIT
 
 ## What does it do?
-Mazat builds Chibi, Anime or PS2-style characters. It saves editable projects as JSON and exports rigged VRM models for game engines.
+Mazat is an editor for rigged game characters in Chibi, Anime or PS2 styles. Choose hair, face, clothes and colors in a browser and export VRM. The editable project stays in JSON. Use the desktop package offline or have an agent make variations of a saved character.
 
 ## Use cases
-- Creating NPC variants
-- Comparing costume colors
-- Testing silhouettes from gameplay cameras
-- Preparing characters for animation
+- Prepare variations of game NPCs.
+- Compare costume colors on one character.
+- Move VRM to Three.js, Unity or Godot.
+- Change small clothing details with an agent.
 
 ## Pros
-- Runs in a browser.
-- Includes hair and outfit choices.
-- Agents can edit saved projects.
-- Generated characters allow royalty-free commercial use.
+- **Quick start:** ready bodies, hair and clothes.
+- **Edit later:** `.avatar.json` preserves layers.
+- **Try a game camera:** see the model from a distance in a ready scene.
+- **MIT source and commercial character use** are stated.
 
 ## Cons
-- Local package requires Python 3.10+.
-- Target engine needs VRM support.
-- Imported assets retain separate licenses.
-- Preset styles are limited for realistic portraits.
+- **Focused on three styles:** limited for realistic people or custom creatures.
+- **Reopened VRM does not restore every layer;** keep `.avatar.json`.
+- **Outside hair and clothes have separate licenses;** record sources in commercial work.
+- **An engine may need VRM support:** hair and shading vary between engines.
+- **The desktop package needs Python and agent tools need Node.js;** shared JSON may embed your model.
 
 ## Repo health
-- **Data as of 2026-12-28:** Stars: **219** · Forks: **52** · Open issues/PRs: **0** · Last commit: [2026-12-26](https://github.com/maravillalabs/mazat/commit/91e679805854b8dcedc979b9d135e12edffd2e92) · Latest release: [studio-91e679805854](https://github.com/maravillalabs/mazat/releases/tag/studio-91e679805854) (2026-12-26) · Last push: 2026-12-26 · Archived: no · [GitHub](https://github.com/maravillalabs/mazat)
-- Assessment (2026-12-28): Active with frequent Studio builds.
+- **Data as of 2026-12-30:** Stars: **229** · Forks: **56** · Open issues/PRs: **0** · Last commit: [2026-12-30](https://github.com/maravillalabs/mazat/commit/9b1d42a93d1ac96f98878bb40704cdbf3b2e0862) · Latest release: [studio-9b1d42a93d1a](https://github.com/maravillalabs/mazat/releases/tag/studio-9b1d42a93d1a) (2026-12-30) · Last push: 2026-12-30 · Archived: no · [GitHub](https://github.com/maravillalabs/mazat)
+- Assessment (2026-12-30): **active** — opened on December 17, 2026 with frequent desktop packages and no visible open items. The documentation was reviewed; no character was exported.
 
 ## Best practices
-- **Scenario:** Costume → **How to use:** Compare two palettes in identical lighting.
-- **Scenario:** Delivery → **How to use:** Keep .avatar.json alongside the VRM.
-- **Scenario:** Gameplay → **How to use:** Check hair and shoulder outlines at a distance in Canopy Walk.
+- **Scenario:** First character → **How to use:** Choose simple clothing and check hair and shoulder motion in the target engine.
+- **Scenario:** Variations → **How to use:** Ask an agent to change only fabric color and keep the old project separate.
+- **Scenario:** Sharing → **How to use:** Check JSON for private models or licensed textures.
 
 ## Alternatives
-- **VRoid Studio** — for detailed anime hair styling.
-- **Blender** — for custom geometry.
+- **VRoid Studio** — If you will draw anime hair and faces in more detail.
+- **humanoit** — If you want realistic bodies, clothing patterns and broader output.
+- **Blender** — If you will build original character geometry by hand.
 
 ## Verdict summary
-- ✅ **Use:** If you want to iterate quickly on one character’s appearance.
-- ❌ **Skip:** If you need to sculpt custom facial topology.
+- ✅ **Use:** If you want a quick, editable VRM character in one of three ready game styles.
+- ❌ **Skip:** If you need realistic portraits, fully original geometry or identical looks in every engine.

@@ -3,32 +3,41 @@
 **Repo:** https://github.com/scottstts/NeDO-Web-Sim · **Dil:** TypeScript · **Lisans:** Apache-2.0
 
 ## Ne işe yarar?
-Önceden eğitilmiş NeDO modelleriyle nesnelerin temas altında nasıl şekil değiştirdiğini hesaplar. Three.js bağlantısı sonucu görünür modele aktarır.
+NeDO Web Sim, kumaş, yumuşak cisim ve katı cisim hareketini tarayıcıda WebGPU ile hesaplar. Pelerin karakterin omzuna oturabilir, yumuşak nesne sıkışınca biçim değiştirebilir. Çekirdek belirli bir 3B motora bağlı değildir; Three.js ve düz WebGPU örnekleri bulunur. Hesaplarda önceden eğitilmiş NeDO modeli kullanılır.
 
 ## Kullanım alanları
-- Bir karakterin omzuna pelerin oturtmak.
-- Sürüklenen bir yüzeyin gerilmesini göstermek.
+- Web sahnesinde etkileşimli kumaş kullanmak.
+- Karakterin kıyafetine temas hareketi eklemek.
+- Yumuşak oyuncak veya yastık benzetimi yapmak.
+- WebGPU fizik yöntemlerini araştırmak.
 
 ## Avantajlar
-- Çekirdek Three.js gerektirmez.
-- Ara adımlarda karakter hareketini hesaplayarak hızlı poz değişimlerini yumuşatabilir.
+- **Kumaş ve yumuşak cisim birlikte;** hareketli karakter de çarpışmaya katılabiliyor.
+- **Bağımsız çekirdek:** Three.js veya makine öğrenmesi kitaplığı şart değil.
+- **Yaygın WebGPU sınırına göre yazılmış:** özel yüksek depolama yuvası istemiyor.
+- **Apache 2.0 lisansı** ve doğrudan kullanılabilir örnekler var.
 
 ## Dezavantajlar
-- Hedef cihazda WebGPU gerekir.
-- Hacimsel esneme için dört yüzlü elemanlardan oluşan bir ağ hazırlamak gerekir.
+- **Quest 3'te ciddi hata açık:** varsayılan fp32 kipinde kumaş kontrolden çıkabiliyor; bildirime göre f16 yolu çalışıyor ([#27](https://github.com/scottstts/NeDO-Web-Sim/issues/27)).
+- **WebGPU gerekir;** WebGL yalnız çizim tarafında kullanılabiliyor, fizik motorunun yerine geçmiyor.
+- **Hacimli cisim özel ağ ister:** tetrahedral model hazırlamak gerekir.
+- **Belge çok teknik ve uzun:** küçük efekt için fazla ayar içeriyor.
+- **Gerçekçi görünüm üretim ölçüsü değildir;** kumaş dayanımı veya mühendislik kararı vermez.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **254** · Fork: **28** · Açık issue/PR: **1** · Son commit: [2026-12-22](https://github.com/scottstts/NeDO-Web-Sim/commit/c212dd2e7b111f5761053e7db6a81b5aaef56c4c) · Son sürüm: yok · Son push: 2026-12-22 · Arşiv: hayır · [GitHub](https://github.com/scottstts/NeDO-Web-Sim)
-- Değerlendirme (2026-12-28): Yakın zamanda güncellendi. GitHub sürümü olmadığı için denediğiniz commit’i kaydedin.
+- **Veri tarihi 2026-12-30:** Yıldız: **260** · Fork: **28** · Açık issue/PR: **1** · Son commit: [2026-12-22](https://github.com/scottstts/NeDO-Web-Sim/commit/c212dd2e7b111f5761053e7db6a81b5aaef56c4c) · Son sürüm: yok · Son push: 2026-12-22 · Arşiv: hayır · [GitHub](https://github.com/scottstts/NeDO-Web-Sim)
+- Değerlendirme (2026-12-30): **aktif araştırma kitaplığı** — 7 Aralık 2026'da açıldı, son değişiklik 22 Aralık, sürüm yok. Belgeler ve kayıt incelendi, benzetim çalıştırılmadı.
 
 ## Best practices
-- **Senaryo:** Performans → **Nasıl kullanılır:** Önce düşük çözünürlüklü kumaşla kare süresini ölçün.
-- **Senaryo:** Temas → **Nasıl kullanılır:** Hızlı kol hareketinde kumaşın modelin içine girip girmediğini kare kare inceleyin.
+- **Senaryo:** İlk sahne → **Nasıl kullanılır:** Düşük noktalı tek kumaşla başla, sabit zaman adımı ve basit küre çarpışması kullan.
+- **Senaryo:** Kıyafet → **Nasıl kullanılır:** Kolu hızlı oynat, kumaşın gövdeye girdiği kareleri ve zemin temasını kontrol et.
+- **Senaryo:** Quest 3 → **Nasıl kullanılır:** fp32'yi yayına alma; f16 ile aynı sahneyi cihazda uzun süre dene.
 
 ## Alternatifler
-- **Rapier** — katı cisimler için.
-- **Blender** — önceden hesaplanan kumaş animasyonu için.
+- **Rapier** — Yalnız kutu, araç ve katı cisim fiziği gerekiyorsa.
+- **Physika** — Hareketi Blender'da önceden hesaplayacaksan.
+- **Önceden hazırlanmış animasyon** — Kumaş kullanıcıya tepki vermeyecekse.
 
 ## Karar özeti
-- ✅ **Kullan:** WebGPU destekli bir sahnede kumaşın kullanıcıya anında tepki vermesi gerekiyorsa.
-- ❌ **Kullanma:** WebGPU olmayan cihazlarda aynı simülasyon zorunluysa.
+- ✅ **Kullan:** Masaüstü WebGPU sahnesinde gerçek zamanlı kumaş veya yumuşak cisim araştırıyorsan.
+- ❌ **Kullanma:** Quest'te kararlı fp32, WebGPU'suz cihaz veya mühendislik doğruluğu gerekiyorsa.

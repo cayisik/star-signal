@@ -1,34 +1,43 @@
 # canvi — Tailscale ağında ajanlarla birlikte düzenlenebilen belgeler
 
-**Repo:** https://github.com/sybil-solutions/canvi · **Dil:** JavaScript · **Lisans:** Belirtilmemiş
+**Repo:** https://github.com/sybil-solutions/canvi · **Dil:** JavaScript · **Lisans:** Yok — depoda lisans dosyası bulunmuyor
 
 ## Ne işe yarar?
-Ajan bir HTML raporu yayımlar, ekip tarayıcıda yorum bırakır. Yorumlar raporu yayımlayan ajan oturumuna döner.
+Canvi, ajanların hazırladığı rapor, sunum, tablo, belge ve tasarımları Tailscale ağında ekiple paylaşır. Ajan `canvi publish` ile sayfa yayımlar; insanlar yorum bırakır veya elle düzenler. Yorum, sayfayı hazırlayan ajan oturumuna geri gönderilebilir. Ayrı üyelik yerine Tailscale kimliği kullanılır ve eski sürümler saklanır.
 
 ## Kullanım alanları
-- Haftalık raporda bir grafiği tartışmak.
-- Sunum metnini ekipçe düzeltmek.
+- Ajanın hazırladığı raporu ekipçe düzeltmek.
+- Sunum ve tabloya noktası belli yorum bırakmak.
+- Özel ağda ortak beyaz tahta kullanmak.
+- Eski rapor sürümünü geri açmak.
 
 ## Avantajlar
-- Eski yayınlar geri yüklenebilir.
-- Tailscale kimliğiyle kişi bazında yorum yetkisi verilebilir.
+- **Yorumdan ajana dönüş:** ekran resmi ve mesaj taşımak gerekmiyor.
+- **Özel başlangıç:** yayımlanan içerik paylaşmadan başkasına açılmıyor.
+- **Birden çok tür:** HTML, belge, tablo, slayt, tasarım ve beyaz tahta destekli.
+- **Yedek ve sürüm:** başka makineye doğrulanmış arşiv ve geçmişe dönüş var.
 
 ## Dezavantajlar
-- MagicDNS ve HTTPS sertifikaları gerekir.
-- Sayfa yalıtımı dış API çağrılarına dayanan raporları kısıtlar.
+- **Lisans dosyası yok:** kodu görebilmen yeniden kullanma veya dağıtma izni vermez.
+- **Tailscale ve MagicDNS gerekir;** ağ dışındaki müşteriye doğal paylaşım yolu değildir.
+- **Sunucu için Linux ve systemd** bekleniyor.
+- **Yayımlanan HTML güvenilmez koddur:** yalıtım var, yine de dış CDN erişimi izinli; gizli veri gömme.
+- **Bağlantı kesilince geçmiş yeniden oynatılabilir:** yeniden bağlanma hatası açık ([#10](https://github.com/sybil-solutions/canvi/issues/10)).
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **267** · Fork: **25** · Açık issue/PR: **17** · Son commit: [2026-12-11](https://github.com/sybil-solutions/canvi/commit/d60390e5ec738a1cc60ec40be32b0fd74fb921e4) · Son sürüm: [latest](https://github.com/sybil-solutions/canvi/releases/tag/latest) (2026-12-11) · Son push: 2026-12-11 · Arşiv: hayır · [GitHub](https://github.com/sybil-solutions/canvi)
-- Değerlendirme (2026-12-28): Son yayın etiketi latest. Kurduğunuz derlemeyi ayrıca kaydedin.
+- **Veri tarihi 2026-12-30:** Yıldız: **272** · Fork: **25** · Açık issue/PR: **16** · Son commit: [2026-12-29](https://github.com/sybil-solutions/canvi/commit/69c23f2a60b9320861bee909de64b6a666a9458d) · Son sürüm: [latest](https://github.com/sybil-solutions/canvi/releases/tag/latest) (2026-12-29) · Son push: 2026-12-29 · Arşiv: hayır · [GitHub](https://github.com/sybil-solutions/canvi)
+- Değerlendirme (2026-12-30): **aktif** — 4 Aralık 2026'da açıldı, "latest" etiketiyle dağıtılıyor; performans ve veri alanı PR'ları bekliyor. Belgeler incelendi, sunucu kurulmadı.
 
 ## Best practices
-- **Senaryo:** İnceleme → **Nasıl kullanılır:** Tek kişiye yorum yetkisi verip geri bildirimin oturuma ulaştığını doğrulayın.
-- **Senaryo:** Grafik → **Nasıl kullanılır:** Örnek veriyi HTML içine gömerek dış bağlantısız deneyin.
+- **Senaryo:** Ekip raporu → **Nasıl kullanılır:** Önce bir kişiye yorum yetkisi ver, mesajın doğru ajan oturumuna döndüğünü doğrula.
+- **Senaryo:** Güvenlik → **Nasıl kullanılır:** Tailscale grup yetkisini daralt, ayrılan üyenin erişimini ve eski paylaşımı test et.
+- **Senaryo:** Yedek → **Nasıl kullanılır:** `canvi backup` çıktısını yeni klasöre geri yükle; yalnız dosyanın oluşmasına güvenme.
 
 ## Alternatifler
-- **HedgeDoc** — ortak Markdown yazımı için.
-- **Excalidraw** — hızlı çizimler için.
+- **HedgeDoc** — Ortak Markdown belgesi yetiyorsa.
+- **Excalidraw** — Hızlı ortak çizim istiyorsan.
+- **html-canvas** — Yalnız HTML taslaklarına yerel yorum bırakacaksan.
 
 ## Karar özeti
-- ✅ **Kullan:** Ekip zaten Tailscale kullanıyor ve ajanla aynı rapor üzerinde çalışıyorsa.
-- ❌ **Kullanma:** Ağ dışındaki müşterilere herkese açık bağlantı gerekiyorsa.
+- ✅ **Kullan:** Ekip Tailscale kullanıyor, ajan çıktısını kişisel ağda birlikte düzeltmek istiyor ve lisans durumunu netleştirebiliyorsa.
+- ❌ **Kullanma:** Açık lisanslı ürün bileşeni, herkese açık müşteri bağlantısı veya Windows sunucusu gerekiyorsa.

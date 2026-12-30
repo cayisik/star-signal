@@ -3,32 +3,41 @@
 **Repo:** https://github.com/amElnagdy/design-hillclimb · **Dil:** JavaScript · **Lisans:** MIT
 
 ## Ne işe yarar?
-Kodlama ajanı tek bir ekranı görüntüler. Farklı sağlayıcıların modelleri tasarım hedefini ve görüntüleri değerlendirir. Ajan geri bildirime göre düzenleme yapar ve puan kaybeden değişikliği geri alır.
+design-hillclimb, tek arayüz ekranını farklı yapay zekâ modellerine puanlatıp adım adım iyileştiren ajan becerisidir. Kodlayan ajan kendi işini puanlayamaz. Üç hakem yalnız ekran görüntüsünü ve tasarım hedefini görür; yeni sürüm kaybederse değişiklik geri alınır. İstersen dosya değiştirmeden yalnız eleştiri raporu alabilirsin.
 
 ## Kullanım alanları
-- Fiyat tablosundaki görsel hiyerarşiyi incelemek.
-- Ayarlar ekranında iki yerleşimi karşılaştırmak.
+- Fiyat sayfasındaki dikkat sırasını düzeltmek.
+- Ayarlar ekranı için bağımsız görüş almak.
+- Yeni ve eski tasarımı kör karşılaştırmak.
+- Kod değiştirmeden arayüz denetimi yapmak.
 
 ## Avantajlar
-- Hakemler birbirinin puanlarını görmez.
-- Council review dosyalara dokunmadan bulgu sunar.
+- **Çıkar çatışmasını azaltır:** kodu yazan model hakem olamıyor.
+- **Puan oynaklığını ölçer:** ilk ekran iki kez değerlendiriliyor.
+- **Yalnız iyi görünmek yetmez:** çoğunluk yeni sürümü seçmeli ve puan anlamlı düşmemeli.
+- **Geri alınabilir** ve MIT lisanslı.
 
 ## Dezavantajlar
-- Üç hakemle başlangıç ölçümü ve dört tur toplam 30 çağrı tutar. Ek kontroller bu sayıyı artırır.
-- Görüntüler klavye kullanımını ölçemez ve dış modellere hassas veri taşıyabilir.
+- **Çok çağrı harcar:** üç hakemle başlangıç ve dört tur 30 değerlendirme demek.
+- **Model beğenisi kullanıcı sonucu değildir:** satış, hata oranı veya öğrenme kolaylığını kanıtlamaz.
+- **Ekran görüntüsü dış modellere gider;** müşteri verisini gizlemelisin.
+- **Resimdeki metin hakemi yönlendirebilir:** istem enjeksiyonuna karşı uyarı PR #1'de bekliyor.
+- **Klavye ve hareket sonradan ayrıca denenmeli;** bakım 12 Aralık'ta durmuş.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **263** · Fork: **22** · Açık issue/PR: **1** · Son commit: [2026-12-12](https://github.com/amElnagdy/design-hillclimb/commit/b339976333ea47fb85fc8483bb823443a765912c) · Son sürüm: yok · Son push: 2026-12-12 · Arşiv: hayır · [GitHub](https://github.com/amElnagdy/design-hillclimb)
-- Değerlendirme (2026-12-28): Yakın tarihli commit var. Ekrandaki metinlerin hakemleri yönlendirme riski açık kayıtlarda ele alınıyor.
+- **Veri tarihi 2026-12-30:** Yıldız: **267** · Fork: **22** · Açık issue/PR: **1** · Son commit: [2026-12-12](https://github.com/amElnagdy/design-hillclimb/commit/b339976333ea47fb85fc8483bb823443a765912c) · Son sürüm: yok · Son push: 2026-12-12 · Arşiv: hayır · [GitHub](https://github.com/amElnagdy/design-hillclimb)
+- Değerlendirme (2026-12-30): **durgun** — 12 Aralık 2026'da açıldı ve aynı gün son kez değişti. Belgeler incelendi, hakem turu çalıştırılmadı.
 
 ## Best practices
-- **Senaryo:** Karşılaştırma → **Nasıl kullanılır:** Her turda aynı sahte veriyi ve pencere boyutunu kullanın.
-- **Senaryo:** Son kontrol → **Nasıl kullanılır:** Kazanan formu yalnızca klavyeyle doldurun ve hata mesajlarını sınayın.
+- **Senaryo:** Düşük bütçe → **Nasıl kullanılır:** Önce "report only" iste, üç hakemin ortak bulduğu tek sorunu elle düzelt.
+- **Senaryo:** Adil karşılaştırma → **Nasıl kullanılır:** Her turda aynı sahte veri, dil, pencere ve hata durumunu kullan.
+- **Senaryo:** Son karar → **Nasıl kullanılır:** Kazanan ekranı en az beş gerçek kullanıcıyla ve yalnız klavyeyle dene.
 
 ## Alternatifler
-- **Chromatic** — görsel farkları inceleme.
-- **axe-core** — otomatik erişilebilirlik kontrolleri.
+- **impeccable** — Ajanın bilinen tasarım hatalarını daha az çağrıyla bulmasını istiyorsan.
+- **axe-core** — Erişilebilirlik için tekrarlanabilir denetim arıyorsan.
+- **Kullanıcı testi** — Tasarımın gerçekten işe yarayıp yaramadığını öğreneceksen.
 
 ## Karar özeti
-- ✅ **Kullan:** Tek ekranı birden çok modelin geri bildirimiyle iyileştirmek istiyorsan.
-- ❌ **Kullanma:** Ekran görüntüleri dışarı çıkamıyorsa veya gerçek kullanıcı ölçümleri gerekiyorsa.
+- ✅ **Kullan:** Tek önemli ekranı bütçeli biçimde farklı modellerin eleştirisiyle geliştireceksen.
+- ❌ **Kullanma:** Ekran gizliyse, gerçek kullanıcı kanıtı gerekiyorsa veya otuz model çağrısı pahalıysa.

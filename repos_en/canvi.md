@@ -1,34 +1,43 @@
 # canvi — Shared documents for agents and people on Tailscale
 
-**Repo:** https://github.com/sybil-solutions/canvi · **Language:** JavaScript · **License:** Unspecified
+**Repo:** https://github.com/sybil-solutions/canvi · **Language:** JavaScript · **License:** None — the repo has no license file
 
 ## What does it do?
-An agent publishes an HTML report and teammates comment in a browser. Feedback returns to the publishing session.
+Canvi shares agent-made reports, slides, sheets, documents and designs across a Tailscale network. An agent publishes with `canvi publish`; people comment or edit. A comment can return to the agent session that made the page. It uses Tailscale identity instead of accounts and keeps old versions.
 
 ## Use cases
-- Discuss a chart in a weekly report.
-- Edit slide copy together.
+- Correct an agent's report as a team.
+- Leave exact comments on slides and tables.
+- Use a shared whiteboard on a private network.
+- Reopen an old report version.
 
 ## Pros
-- Earlier versions can be restored.
-- Tailscale identities support individual commenting permissions.
+- **Comments return to the agent:** no moving screenshots and messages.
+- **Private by default:** published content is not open until shared.
+- **Several types:** HTML, documents, sheets, slides, designs and whiteboards.
+- **Backup and versions:** verified archives can go to another machine and history can return.
 
 ## Cons
-- Requires MagicDNS and HTTPS certificates.
-- Page isolation limits reports that fetch external data.
+- **There is no license file:** visible code does not grant reuse or distribution rights.
+- **Tailscale and MagicDNS are required;** it is not a natural route for outside customers.
+- **The server expects Linux and systemd.**
+- **Published HTML is untrusted code:** it is sandboxed but some CDNs are allowed, so do not embed secrets.
+- **History may replay after disconnection:** a reconnect bug is open ([#10](https://github.com/sybil-solutions/canvi/issues/10)).
 
 ## Repo health
-- **Data as of 2026-12-28:** Stars: **267** · Forks: **25** · Open issues/PRs: **17** · Last commit: [2026-12-11](https://github.com/sybil-solutions/canvi/commit/d60390e5ec738a1cc60ec40be32b0fd74fb921e4) · Latest release: [latest](https://github.com/sybil-solutions/canvi/releases/tag/latest) (2026-12-11) · Last push: 2026-12-11 · Archived: no · [GitHub](https://github.com/sybil-solutions/canvi)
-- Assessment (2026-12-28): The release uses the latest tag. Record the build you install.
+- **Data as of 2026-12-30:** Stars: **272** · Forks: **25** · Open issues/PRs: **16** · Last commit: [2026-12-29](https://github.com/sybil-solutions/canvi/commit/69c23f2a60b9320861bee909de64b6a666a9458d) · Latest release: [latest](https://github.com/sybil-solutions/canvi/releases/tag/latest) (2026-12-29) · Last push: 2026-12-29 · Archived: no · [GitHub](https://github.com/sybil-solutions/canvi)
+- Assessment (2026-12-30): **active** — opened on December 4, 2026 and distributed under a "latest" tag; performance and data PRs are waiting. The documentation was reviewed; no server was installed.
 
 ## Best practices
-- **Scenario:** Review → **How to use:** Invite one commenter and verify the session receives feedback.
-- **Scenario:** Charts → **How to use:** Embed sample data in HTML and test without external requests.
+- **Scenario:** Team report → **How to use:** Give one person comment access and confirm messages return to the correct agent session.
+- **Scenario:** Security → **How to use:** Narrow Tailscale groups and test a departed member and old sharing.
+- **Scenario:** Backup → **How to use:** Restore `canvi backup` to a new folder; do not trust file creation alone.
 
 ## Alternatives
-- **HedgeDoc** — collaborative Markdown.
-- **Excalidraw** — quick sketches.
+- **HedgeDoc** — If shared Markdown is enough.
+- **Excalidraw** — If you want quick shared drawings.
+- **html-canvas** — If you only leave local comments on HTML drafts.
 
 ## Verdict summary
-- ✅ **Use:** Your team uses Tailscale and edits reports with an agent.
-- ❌ **Skip:** Clients outside the network need public links.
+- ✅ **Use:** If a team uses Tailscale, wants to correct agent output privately and can clarify license terms.
+- ❌ **Skip:** If you need an openly licensed component, public customer links or a Windows server.

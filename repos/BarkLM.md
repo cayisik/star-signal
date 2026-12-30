@@ -3,32 +3,41 @@
 **Repo:** https://github.com/GudevPatrik/BarkLM · **Dil:** Jupyter Notebook · **Lisans:** MIT
 
 ## Ne işe yarar?
-BarkLM Raspberry Pi üzerinde havlamayı algılar. Ses ve yüz görüntüsünden oyun veya uyarı gibi sekiz niyete olasılık atar. Ekrandaki cümle tahminin insan dilinde özetidir.
+BarkLM, köpeğin havlaması ve yüz görüntüsünden oyun, ilgi, açlık veya kaygı gibi olası niyetleri tahmin etmeye çalışan prototiptir. Raspberry Pi havlamayı bulur ve küçük yerel modelle ilk tahmini yapar. API anahtarı varsa ses ve isteğe bağlı yüz görüntüsü OpenAI modeline gider. Ekrandaki cümle köpeğin gerçek sözlü çevirisi değildir; tahminin insan dilindeki özetidir.
 
 ## Kullanım alanları
-- Ses ve görüntüyü birlikte işleyen bir sistemi incelemek.
-- Birden fazla cihazın olaylarını örnek panelde izlemek.
+- Ses ve görüntüyü birlikte işleyen cihaz mimarisini incelemek.
+- Raspberry Pi üzerinde havlama algılamayı denemek.
+- Sahte olaylarla çok cihazlı panel çalıştırmak.
+- Köpek sesi araştırması için veri düzeni tasarlamak.
 
 ## Avantajlar
-- BarkNet-Edge bağlantı kesildiğinde yerel tahmin sağlayabilir.
-- Demo altı cihaz ve 400 olayla paneli donanım olmadan denemeyi sağlar.
+- **Belirsizlik gösteriyor:** emin değilse zorla cümle üretmek yerine bunu söyleyebiliyor.
+- **Yerel yedek:** bağlantı yokken küçük model tahmini kalıyor.
+- **Donanımsız demo:** altı sahte cihaz ve 400 olayla panel denenebiliyor.
+- **Parçalar değiştirilebilir** ve kaynak MIT lisanslı.
 
 ## Dezavantajlar
-- Yayımlanan deney yalnızca yerel modeli 800 sentetik klipte değerlendiriyor. Gerçek köpeklerde doğruluk bilinmiyor.
-- Bulut yolunda ses ve görüntü OpenAI’a gider. Ağrı etiketi veteriner değerlendirmesi yerine geçmez.
+- **Gerçek köpek doğruluğu kanıtlanmamış:** yayımlanan yüksek sonuç yalnız 800 yapay ses klibindeki yerel modele ait.
+- **OpenAI yolu ölçülmemiş:** GPT-6.3 Astra başarımı deney tablosunda yok.
+- **Ağrı veya hastalık aracı değildir:** veteriner kararını bu etikete göre geciktirme.
+- **Ses ve evdeki yüz görüntüsü buluta gidebilir;** API anahtarı eklemeden önce rıza ve saklama koşuluna bak.
+- **Köpeğe takılan düzen rahatsız edebilir;** kablo, ısı ve ağırlık gözetim ister.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **221** · Fork: **14** · Açık issue/PR: **0** · Son commit: [2026-12-15](https://github.com/GudevPatrik/BarkLM/commit/2b1b0fd655a0493cfc540cdc66c43a4d8f29985f) · Son sürüm: yok · Son push: 2026-12-19 · Arşiv: hayır · [GitHub](https://github.com/GudevPatrik/BarkLM)
-- Değerlendirme (2026-12-28): Sürüm yayımlanmamış. Sentetik testler sistemin işleyişini gösteriyor.
+- **Veri tarihi 2026-12-30:** Yıldız: **229** · Fork: **15** · Açık issue/PR: **0** · Son commit: [2026-12-15](https://github.com/GudevPatrik/BarkLM/commit/2b1b0fd655a0493cfc540cdc66c43a4d8f29985f) · Son sürüm: yok · Son push: 2026-12-19 · Arşiv: hayır · [GitHub](https://github.com/GudevPatrik/BarkLM)
+- Değerlendirme (2026-12-30): **durgun prototip** — GitHub deposu 19 Aralık 2026'da oluşturulmuş, son commit 15 Aralık tarihli; sürüm yok. Belgeler incelendi, köpek üzerinde denenmedi.
 
 ## Best practices
-- **Senaryo:** Panel denemesi → **Nasıl kullanılır:** Demo olaylarını cihaz kimliğine göre ayırıp zamanlarını karşılaştırın.
-- **Senaryo:** Model değerlendirmesi → **Nasıl kullanılır:** Aynı köpeğin kayıtlarını eğitim ve test kümelerine dağıtmayın.
+- **Senaryo:** Kod denemesi → **Nasıl kullanılır:** API anahtarı vermeden demo olaylarını ve yapay sesleri kullan.
+- **Senaryo:** Gerçek araştırma → **Nasıl kullanılır:** Aynı köpeği yalnız eğitim ya da test kümesine koy; niyet etiketini birden çok uzman gözlemlesin.
+- **Senaryo:** Köpek güvenliği → **Nasıl kullanılır:** Cihazı zorla takma, kısa tut ve rahatsızlık görünce çıkar.
 
 ## Alternatifler
-- **YAMNet** — genel ses olaylarını sınıflandırmak için.
-- **ELAN** — davranışları videoda elle etiketlemek için.
+- **YAMNet** — Genel ses olayı sınıflandırması yetiyorsa.
+- **ELAN** — Uzmanların köpek davranışını videoda etiketlemesi gerekiyorsa.
+- **Veteriner / davranış uzmanı** — Ağrı, korku veya ani davranış değişikliği varsa.
 
 ## Karar özeti
-- ✅ **Kullan:** Çok kipli bir araştırma prototipini incelemek istiyorsan.
-- ❌ **Kullanma:** Güvenilir bir havlama çevirisi veya sağlık kararı bekliyorsan.
+- ✅ **Kullan:** Çok kipli tahmin prototipini eğitim veya araştırma için eleştirel biçimde inceleyeceksen.
+- ❌ **Kullanma:** Köpeğinin ne dediğini güvenilir çevirmek veya sağlık kararı vermek istiyorsan.

@@ -3,32 +3,41 @@
 **Repo:** https://github.com/grahamhelton/atel · **Dil:** Go · **Lisans:** MIT
 
 ## Ne işe yarar?
-Pi, omp ve Codex’in bildirdiği olayları .atel/events.sqlite içine yazar. Oturum kapandıktan sonra bir aracın hangi girdiyi aldığını ve ne döndürdüğünü inceleyebilirsiniz.
+atel, kodlama ajanının ne yaptığını proje klasöründeki SQLite dosyasına kaydeder. Pi, omp ve Codex'in bildirdiği istem, araç çağrısı, sonuç ve model kullanımını saklar. Oturum kapandıktan sonra zaman çizelgesine bakabilir, başarısız komutu bulabilir veya tekrarlanan işi betiğe dönüştürebilirsin. Bulut hesabı gerekmez.
 
 ## Kullanım alanları
-- Başarısız bir derlemeden önceki adımları bulmak.
-- Tekrarlanan komutları betiğe dönüştürmek.
+- Derlemeden hemen önce yapılan değişikliği bulmak.
+- Ajanın kullandığı araç parametrelerini incelemek.
+- Sürekli aynı hatayı yapan talimatı düzeltmek.
+- Güvenlik deneyinin yerel kaydını tutmak.
 
 ## Avantajlar
-- Kayıtlar proje dizininde kalır.
-- Zaman çizelgesi için ajanın ayrıca günlük yazması gerekmez.
+- **Yerel dosya:** veri proje içinde `.atel` klasöründe.
+- **Olaylar eşleşir:** araç girdisi ve sonucu birlikte okunabilir.
+- **Git'e karışmaz:** kurulum klasörü `.gitignore` listesine ekliyor.
+- **İnceleme kapsamı sabitlenebilir;** lisans MIT.
 
 ## Dezavantajlar
-- Sırları maskelemez ve eski kayıtları silmez.
-- Kapsam, ajanın bildirdiği olaylarla sınırlıdır.
+- **Sırları olduğu gibi kaydedebilir:** istem, kaynak ve parola maskelenmiyor.
+- **Eski kayıt silinmiyor:** disk ve gizlilik için takvimi sen belirlemelisin.
+- **Tam bilgisayar kaydı değildir:** ajan bildirmediği eylemi atel de göremez.
+- **Windows doğrudan desteklenmiyor** (#8); Go 1.25.8+ gerekir.
+- **Birden çok omp oturumu iyi ayrılmayabilir** (#7); bakım 15 Aralık'ta durmuş.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **254** · Fork: **29** · Açık issue/PR: **6** · Son commit: [2026-12-15](https://github.com/grahamhelton/atel/commit/ea29a4fff812169c3843ebdc605c0f29469c4d1e) · Son sürüm: yok · Son push: 2026-12-15 · Arşiv: hayır · [GitHub](https://github.com/grahamhelton/atel)
-- Değerlendirme (2026-12-28): Yakın tarihli commit var. Kurulum macOS ve Linux için belgelenmiş.
+- **Veri tarihi 2026-12-30:** Yıldız: **254** · Fork: **29** · Açık issue/PR: **6** · Son commit: [2026-12-15](https://github.com/grahamhelton/atel/commit/ea29a4fff812169c3843ebdc605c0f29469c4d1e) · Son sürüm: yok · Son push: 2026-12-15 · Arşiv: hayır · [GitHub](https://github.com/grahamhelton/atel)
+- Değerlendirme (2026-12-30): **durgun** — 12 Aralık 2026'da açıldı, sürüm yok. Belgeler ve kayıtlar incelendi, ajan kaydı alınmadı.
 
 ## Best practices
-- **Senaryo:** İlk kayıt → **Nasıl kullanılır:** atel sessions ile oturumu bulun ve atel timeline --session SESSION_ID içinde gerçek bir araç çağrısı arayın.
-- **Senaryo:** Gizlilik → **Nasıl kullanılır:** .atel dizinini yedeklerden hariç tutun ve silme takvimi belirleyin.
+- **Senaryo:** İlk kurulum → **Nasıl kullanılır:** Sahte proje ve sırla dene, `atel timeline` içinde gerçek araç olayını gör.
+- **Senaryo:** Hata inceleme → **Nasıl kullanılır:** Başarısız komuttan önceki üç aracı bul; aynı işi küçük betikle tekrarla.
+- **Senaryo:** Saklama → **Nasıl kullanılır:** `.atel` klasörünü bulut yedeğinden çıkar, veritabanını haftalık sil veya şifreli arşivle.
 
 ## Alternatifler
-- **Langfuse** — ekip çapında izleme.
-- **sqlite3** — ham kayıtları SQL ile sorgulama.
+- **claude-show-your-work** — Claude oturumunu insanların okuyacağı kayda çevireceksen.
+- **Langfuse** — Ekip için panel ve uygulama izleme istiyorsan.
+- **Git geçmişi** — Yalnız kaydedilmiş dosya farkı yetiyorsa.
 
 ## Karar özeti
-- ✅ **Kullan:** Yerel ajan oturumlarını sonradan incelemek istiyorsan.
-- ❌ **Kullanma:** Otomatik maskeleme veya eksiksiz sistem denetimi gerekiyorsa.
+- ✅ **Kullan:** Pi, omp veya Codex oturumlarını yerelde inceleyip gizli veri saklamayı kendin yöneteceksen.
+- ❌ **Kullanma:** Otomatik maskeleme, tam denetim kaydı veya Windows desteği gerekiyorsa.

@@ -1,34 +1,43 @@
 # supergif — Sıkıştırma maliyetine göre renk seçen Rust GIF kodlayıcısı
 
-**Repo:** https://github.com/jordanful/supergif · **Dil:** HTML · **Lisans:** MIT
+**Repo:** https://github.com/jordanful/supergif · **Dil:** Rust, Python · **Lisans:** MIT
 
 ## Ne işe yarar?
-Supergif her sahne için bir palet oluşturur ve önceki karenin değişmeyen bölgelerini yeniden kullanır. Çıktı standart GIF89a biçimindedir.
+Supergif, videodan daha küçük GIF hazırlamaya çalışan komut satırı aracıdır. Renkleri yalnız görünüşe göre değil, dosyada ne kadar yer kaplayacağına göre seçer. Önceki kareden değişmeyen bölgeleri tekrar kullanır. Boyut ile ayrıntı dengesini `--rate` ayarıyla değiştirirsin. Çıktı normal GIF olduğu için yaygın uygulamalarda açılır.
 
 ## Kullanım alanları
-- README için kısa ekran kayıtlarını küçültmek.
-- Aynı klibin farklı boyutlardaki sürümlerini karşılaştırmak.
+- README'ye küçük ekran kaydı koymak.
+- E-postada GIF zorunluysa boyutu azaltmak.
+- Aynı klibin üç kalite sürümünü karşılaştırmak.
+- GIF sıkıştırma yöntemini incelemek.
 
 ## Avantajlar
-- Projenin 11 kliplik testinde benzer ölçülen kalitede yüzde 26–32 daha az bayt kullanılmış.
-- Tek bir --rate ayarıyla ayrıntı ve boyut dengesi değişir.
+- **Belirgin yayımlanmış kazanç:** 11 klipte rakiplerden ortalama %26-32 küçük dosya bildiriliyor.
+- **Tek ana ayar:** düşük `rate` ayrıntıyı, yüksek `rate` boyutu öne çıkarır.
+- **Ham sonuç ve tekrar yolu açık;** rapor yalnız başlık sayısı vermiyor.
+- **Homebrew kurulumu** ve MIT lisansı var.
 
 ## Dezavantajlar
-- Kazanç içeriğe bağlıdır. Küçük yazılardaki bozulmalar genel kalite puanında kaybolabilir.
-- Elle kurulum Python 3.11+ ve FFmpeg gerektirir. GitHub’ın HTML etiketi kodlayıcının dilini yansıtmaz.
+- **Her videoda aynı kazanç yok:** renkli çekim ve ekran kaydı farklı davranır.
+- **Küçük yazı bozulabilir:** genel kalite puanı ince harfi yakalamayabilir.
+- **Geçici alan ister:** 854 × 480 ve 20 FPS'de dakika başına yaklaşık 1,5 GB kullanıyor.
+- **Windows paketi belirtilmiyor;** elle kurulum Python 3.11+ ve ffmpeg gerektirir.
+- **Değişken kare hızlı video desteği PR'da;** telefon kaydında zamanlamayı kontrol et.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **231** · Fork: **7** · Açık issue/PR: **2** · Son commit: [2026-12-25](https://github.com/jordanful/supergif/commit/0ef2ad85e8d61cf0df1fc37758349c32ef53e5e6) · Son sürüm: [v0.1.2](https://github.com/jordanful/supergif/releases/tag/v0.1.2) (2026-12-25) · Son push: 2026-12-25 · Arşiv: hayır · [GitHub](https://github.com/jordanful/supergif)
-- Değerlendirme (2026-12-28): v0.1.2 paketleri mevcut. Kendi klibinizle kıyaslayın.
+- **Veri tarihi 2026-12-30:** Yıldız: **244** · Fork: **7** · Açık issue/PR: **2** · Son commit: [2026-12-25](https://github.com/jordanful/supergif/commit/0ef2ad85e8d61cf0df1fc37758349c32ef53e5e6) · Son sürüm: [v0.1.2](https://github.com/jordanful/supergif/releases/tag/v0.1.2) (2026-12-25) · Son push: 2026-12-25 · Arşiv: hayır · [GitHub](https://github.com/jordanful/supergif)
+- Değerlendirme (2026-12-30): **aktif, erken sürüm** — 18 Aralık 2026'da açıldı, 0.1.2 yayımlandı, son değişiklik 25 Aralık. Belgeler incelendi, kendi GIF testimiz yapılmadı.
 
 ## Best practices
-- **Senaryo:** Boyut sınırı → **Nasıl kullanılır:** Genişliği ve kare hızını sabitleyip --rate 1 ile 2.5 sonuçlarını karşılaştırın.
-- **Senaryo:** Arayüz kaydı → **Nasıl kullanılır:** --rate 0.5 ile ince çizgileri ve yazıyı gerçek boyutta kontrol edin.
+- **Senaryo:** Ekran kaydı → **Nasıl kullanılır:** 5 saniyeyi geçme, 640 piksel ve `--rate 0.5` ile başlayıp küçük yazıyı oku.
+- **Senaryo:** Dosya sınırı → **Nasıl kullanılır:** Aynı genişlikte `rate` 1 ve 2,5 sonuçlarını yan yana izle.
+- **Senaryo:** Telefon videosu → **Nasıl kullanılır:** Önce sabit FPS'li MP4'e çevir, sonra GIF süresini özgünle karşılaştır.
 
 ## Alternatifler
-- **gifski** — kalite odaklı bir karşılaştırma için.
-- **FFmpeg** — farklı video biçimleri de gerekiyorsa.
+- **gifski** — Daha yerleşik ve kalite odaklı araç istiyorsan.
+- **WebP / AVIF** — Hedef site hareketli modern biçimleri kabul ediyorsa.
+- **MP4** — Ses, küçük dosya veya uzun video gerekiyorsa.
 
 ## Karar özeti
-- ✅ **Kullan:** GIF zorunluysa ve dosya boyutu önemliyse.
-- ❌ **Kullanma:** Her klipte sabit bir tasarruf oranı gerekiyorsa.
+- ✅ **Kullan:** GIF kullanmak zorundaysan ve kısa klipte dosya boyutunu gerçek örnekle düşürmek istiyorsan.
+- ❌ **Kullanma:** Video biçimi serbestse, uzun kayıt yapacaksan veya Windows'ta hazır kurulum gerekiyorsa.

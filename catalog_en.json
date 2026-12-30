@@ -1811,8 +1811,8 @@
   },
   "headerphant": {
     "subtitle": "C data structure exercises with predefined interfaces and memory tests",
-    "verdict_use": "If you want to learn C memory ownership by implementing data structures.",
-    "verdict_skip": "If you need a library ready for production."
+    "verdict_use": "If you want to learn C memory and data structures through mistakes and tests.",
+    "verdict_skip": "If you want a safe library for production today or a very basic programming course."
   },
   "cinematic-city-blender": {
     "subtitle": "Building a ten-second Manhattan shot with Blender and Python",
@@ -1926,8 +1926,8 @@
   },
   "plinth": {
     "subtitle": "estimates whether a local language model fits your PC before download",
-    "verdict_use": "You want to narrow your choices before a large download.",
-    "verdict_skip": "You need macOS support or guaranteed throughput."
+    "verdict_use": "If you want to narrow choices before a large model download on Windows or Linux.",
+    "verdict_skip": "If you use a Mac, require a signed installer or expect estimated speed to be guaranteed."
   },
   "Tsuki": {
     "subtitle": "trains overnight model updates from SmallTide conversations",
@@ -1956,8 +1956,8 @@
   },
   "mov2rig": {
     "subtitle": "transferring motion from footage to character rigs",
-    "verdict_use": "You want a quick character preview of a short performance.",
-    "verdict_skip": "You require unattended tracking through occlusions."
+    "verdict_use": "If you want to transfer a short clear performance and correct problem frames by eye.",
+    "verdict_skip": "If you need flawless tracking in crowds, health measurements or automatic production approval."
   },
   "MacOS-on-Raspberry-Pi": {
     "subtitle": "a macOS user-space experiment on Raspberry Pi 5",
@@ -1991,13 +1991,13 @@
   },
   "design-hillclimb": {
     "subtitle": "An agent skill for evaluating UI edits with independent model scores",
-    "verdict_use": "If you want several models to critique and refine one screen.",
-    "verdict_skip": "If screenshots must stay private or you need real user measurements."
+    "verdict_use": "If you will improve one important screen with model critiques and a fixed budget.",
+    "verdict_skip": "If the screen is private, real user evidence is needed, or thirty model calls cost too much."
   },
   "atel": {
     "subtitle": "Project-local SQLite logs for coding agents",
-    "verdict_use": "If you need to reconstruct local agent sessions.",
-    "verdict_skip": "If you require automatic redaction or a complete system audit."
+    "verdict_use": "If you will inspect Pi, omp or Codex sessions locally and manage sensitive data yourself.",
+    "verdict_skip": "If you need automatic masking, a complete audit log or Windows support."
   },
   "a0lite": {
     "subtitle": "A terminal agent built on the Python standard library",
@@ -2121,8 +2121,8 @@
   },
   "motionscript": {
     "subtitle": "A command-line renderer for JavaScript and TypeScript video scenes",
-    "verdict_use": "If you want code-driven video with native preview and no browser installation.",
-    "verdict_skip": "If scenes depend on browser APIs or you need explicit redistribution rights."
+    "verdict_use": "If you want to privately try browserless code video and study its structure.",
+    "verdict_skip": "If you need commercial permission, continuing maintenance or complete browser compatibility."
   },
   "tensorfold-iphone": {
     "subtitle": "offline voice and text chat on iPhone",
@@ -2131,8 +2131,8 @@
   },
   "terrabanana": {
     "subtitle": "3D terrain from painted layouts",
-    "verdict_use": "If you want a rough game environment from a color sketch.",
-    "verdict_skip": "If you need real elevations or fully local generation."
+    "verdict_use": "If you want to try a game terrain from a colored sketch and will clarify the source license.",
+    "verdict_skip": "If you need real elevation, local generation, unlimited free trials or a clear commercial license."
   },
   "open-scenes": {
     "subtitle": "interactive WebGPU scenes from a single image",
@@ -2156,8 +2156,8 @@
   },
   "leanvidhan": {
     "subtitle": "A Lean model of amendments to India’s Constitution",
-    "verdict_use": "If you need reproducible text history.",
-    "verdict_skip": "If you need an authoritative legal interpretation."
+    "verdict_use": "If you are researching the text history of India's Constitution and formal checking.",
+    "verdict_skip": "If you need binding legal advice, fully current law or another country's law."
   },
   "winkfold": {
     "subtitle": "Animated SVG avatars derived from stable user IDs",
@@ -2176,13 +2176,13 @@
   },
   "NeDO-Web-Sim": {
     "subtitle": "Cloth and soft body simulation with WebGPU",
-    "verdict_use": "You need interactive cloth in a WebGPU scene.",
-    "verdict_skip": "The same simulation must run without WebGPU."
+    "verdict_use": "If you are researching real-time cloth or soft bodies in a desktop WebGPU scene.",
+    "verdict_skip": "If you need stable fp32 on Quest, devices without WebGPU, or engineering accuracy."
   },
   "canvi": {
     "subtitle": "Shared documents for agents and people on Tailscale",
-    "verdict_use": "Your team uses Tailscale and edits reports with an agent.",
-    "verdict_skip": "Clients outside the network need public links."
+    "verdict_use": "If a team uses Tailscale, wants to correct agent output privately and can clarify license terms.",
+    "verdict_skip": "If you need an openly licensed component, public customer links or a Windows server."
   },
   "claude-exit": {
     "subtitle": "Scripts to archive Claude Code sessions and remove the installation",
@@ -2196,8 +2196,8 @@
   },
   "Clan-Radar": {
     "subtitle": "Family location sharing through Home Assistant",
-    "verdict_use": "Your household agrees to share locations on its own Home Assistant server.",
-    "verdict_skip": "You need guaranteed emergency response."
+    "verdict_use": "If the family clearly agrees, backs up Home Assistant and wants to manage its location history.",
+    "verdict_skip": "If you want secret tracking, certain crash alerts or a service without upkeep."
   },
   "tern": {
     "subtitle": "A persistent terminal workspace with built-in file viewers",
@@ -2256,8 +2256,8 @@
   },
   "supergif": {
     "subtitle": "Rust GIF encoder that weighs compression cost when choosing colors",
-    "verdict_use": "If GIF is required and file size matters.",
-    "verdict_skip": "If you require a guaranteed reduction on every clip."
+    "verdict_use": "If GIF is required and you want to reduce a short clip through real comparisons.",
+    "verdict_skip": "If video formats are allowed, recordings are long, or you need a ready Windows install."
   },
   "mote": {
     "subtitle": "WebGPU terrain engine that renders planets from a density field",
@@ -2266,8 +2266,8 @@
   },
   "BarkLM": {
     "subtitle": "Prototype that estimates canine intent from barks and facial images",
-    "verdict_use": "If you want to explore a multimodal research prototype.",
-    "verdict_skip": "If you need a reliable translation or a health decision."
+    "verdict_use": "If you will critically study a multimodal prediction prototype for teaching or research.",
+    "verdict_skip": "If you want a reliable translation of your dog or a health decision."
   },
   "open-voice-cursor": {
     "subtitle": "voice control for the Mac mouse and keyboard",
@@ -2276,8 +2276,8 @@
   },
   "rustify": {
     "subtitle": "a Mac app for comparing Rust ports with the original program",
-    "verdict_use": "If you have repeatable cases for evaluating a Rust port.",
-    "verdict_skip": "If you need proof of equivalence across all inputs."
+    "verdict_use": "If you want to measure and then test moving a small program with clear behavior to Rust.",
+    "verdict_skip": "If you would run untrusted code or treat passing tests as proof of all behavior."
   },
   "html-canvas": {
     "subtitle": "a local board for comparing and annotating interactive HTML prototypes",
@@ -2286,8 +2286,8 @@
   },
   "swash": {
     "subtitle": "a real-time WebGPU beach simulation in the browser",
-    "verdict_use": "If you want to study interactive surf and sand effects together.",
-    "verdict_skip": "If your target devices lack WebGPU."
+    "verdict_use": "If you want to study sand, water and sound together on a WebGPU device.",
+    "verdict_skip": "If you must support every browser or need scientific coastal simulation."
   },
   "DiskShelf": {
     "subtitle": "a Windows tool for comparing disk usage and organizing files",
@@ -2336,8 +2336,8 @@
   },
   "mazat": {
     "subtitle": "a rigged VRM character editor for games",
-    "verdict_use": "If you want to iterate quickly on one character’s appearance.",
-    "verdict_skip": "If you need to sculpt custom facial topology."
+    "verdict_use": "If you want a quick, editable VRM character in one of three ready game styles.",
+    "verdict_skip": "If you need realistic portraits, fully original geometry or identical looks in every engine."
   },
   "Strada": {
     "subtitle": "a browser driving game on a 24 km mountain road",

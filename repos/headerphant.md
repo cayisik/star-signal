@@ -3,39 +3,41 @@
 **Repo:** https://github.com/hoff-dot-world/headerphant · **Dil:** C · **Lisans:** MIT
 
 ## Ne işe yarar?
-Başlık dosyaları işlevlerin nasıl çağrılacağını belirler. Gövdeyi siz yazarsınız ve testler hem sonucu hem bellek kullanımını denetler.
+headerphant, C öğrenirken kendi veri yapılarını yazdıran alıştırma setidir. Hazır başlık dosyaları işlevlerin ne yapacağını söyler; içini sen doldurursun. Dizi, kuyruk, bağlı liste, bellek ayırıcı ve CSV gibi modüller vardır. Testler sonucu ve bellek hatasını kontrol eder. Yeterince ilerlersen parçalarla terminalde çalışan mayın benzeri oyunu derleyebilirsin.
 
 ## Kullanım alanları
-- Arena tipi bellek ayırıcı yazmak.
-- Dairesel kuyruk geliştirmek.
-- Dinamik dizi büyütmeyi öğrenmek.
-- Yardımcı işlevleri potholez terminal oyununda sınamak.
+- C'de bellek sahipliğini öğrenmek.
+- Dizi, kuyruk ve liste yazarak mülakata çalışmak.
+- Valgrind ile bellek sızıntısı bulmak.
+- Kendi küçük C yardımcı kitaplığını kurmak.
 
 ## Avantajlar
-- Zorluk tablosu başlangıç seçimini kolaylaştırıyor.
-- Her modül ayrı sınanabiliyor.
-- Bellek sızıntıları testi başarısız kılıyor.
-- Karşılaştırma için ortak iş yükleri var.
+- **Zorluk tablosu:** kolay `arena.h` dosyasından ileri konulara geçiliyor.
+- **Bitmiş iş testle ölçülür:** yalnız derlenmesi yeterli sayılmıyor.
+- **Parçalar birbirini besler:** önce yazdığın yapı sonrakinde kullanılabiliyor.
+- **Oyun hedefi** ve MIT lisansı var.
 
 ## Dezavantajlar
-- İşlev gövdelerini tamamlamak zaman alıyor.
-- Testler Make, C derleyicisi ve Valgrind gerektiriyor.
-- Dinamik bellek zorunluluğu bazı gömülü sistemlere uymuyor.
-- Yeni işlem önceki hata durumunu değiştirebiliyor.
+- **Hazır kütüphane değildir:** boş işlevleri kullanmadan önce sen yazmalısın.
+- **Yeni başlayana sert gelebilir:** işaretçi, Make ve Valgrind bilgisi gerekiyor.
+- **Mac'te Valgrind kurulumu zor olabilir;** Linux veya kapsayıcı daha rahat.
+- **Hata durumu üzerine yazılır:** her işlemden hemen sonra kontrol etmezsen kaybolur.
+- **Gömülü sistem dersi değildir:** testler dinamik bellek kullanmanı istiyor; yazdığın ilk kodu üretime koyma.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **265** · Fork: **73** · Açık issue/PR: **2** · Son commit: [2026-12-22](https://github.com/hoff-dot-world/headerphant/commit/da15d8b716b7f7da81851699154eceb7301ac58b) · Son sürüm: yok · Son push: 2026-12-22 · Arşiv: hayır · [GitHub](https://github.com/hoff-dot-world/headerphant)
-- Değerlendirme (2026-12-28): aktif, son değişiklik testlerin belirli bir çözüme bağımlılığını azaltıyor.
+- **Veri tarihi 2026-12-30:** Yıldız: **278** · Fork: **76** · Açık issue/PR: **2** · Son commit: [2026-12-22](https://github.com/hoff-dot-world/headerphant/commit/da15d8b716b7f7da81851699154eceb7301ac58b) · Son sürüm: yok · Son push: 2026-12-22 · Arşiv: hayır · [GitHub](https://github.com/hoff-dot-world/headerphant)
+- Değerlendirme (2026-12-30): **eğitim projesi** — 15 Aralık 2026'da açıldı, son değişiklik 22 Aralık. İş parçacığı ve Stack önerileri bekliyor. Belgeler incelendi, alıştırmalar çözülmedi.
 
 ## Best practices
-- **Senaryo:** İlk modül → **Nasıl kullanılır:** arena.h ile başlayıp `./test.sh arena` ile sınayın.
-- **Senaryo:** Hata ayıklama → **Nasıl kullanılır:** Her işlemden hemen sonra err alanını okuyun.
-- **Senaryo:** Bellek sahipliği → **Nasıl kullanılır:** Çağıranın sağladığı nesnede free_self değerini false tutun.
+- **Senaryo:** Başlangıç → **Nasıl kullanılır:** `arena.h` işlevlerini yaz, `./test.sh arena` geçmeden sonraki modüle geçme.
+- **Senaryo:** Bellek hatası → **Nasıl kullanılır:** Valgrind'in ilk gerçek hatasını düzelt; ardından gelenler aynı nedenden olabilir.
+- **Senaryo:** Sahiplik → **Nasıl kullanılır:** Nesneyi kimin oluşturduğunu yaz, yalnız o durumda `free_self` değerini doğru seç.
 
 ## Alternatifler
-- **Exercism C** — kısa ve bağımsız alıştırmalar için.
-- **GLib** — uygulamada hazır koleksiyonlar kullanmak için.
+- **Exercism C** — Daha kısa alıştırma ve mentor istiyorsan.
+- **GLib** — Öğrenmek değil, hazır veri yapısı kullanmak istiyorsan.
+- **CS50** — C'ye ders videolarıyla sıfırdan başlayacaksan.
 
 ## Karar özeti
-- ✅ **Kullan:** C’de bellek sahipliğini kendi veri yapılarını yazarak öğrenmek istiyorsan.
-- ❌ **Kullanma:** Doğrudan üretime ekleyebileceğin bir kütüphane gerekiyorsa.
+- ✅ **Kullan:** C'nin bellek ve veri yapılarını hata yaparak, testlerle öğrenmek istiyorsan.
+- ❌ **Kullanma:** Hemen üretime ekleyeceğin güvenli kütüphane veya çok temel programlama dersi arıyorsan.

@@ -3,33 +3,41 @@
 **Repo:** https://github.com/erkamyaman/rustify · **Language:** Rust · **License:** MIT
 
 ## What does it do?
-Rustify delegates a function, CLI or HTTP server port to your coding tool. For whole apps it records the original behavior and replays the same cases against a standalone Rust binary.
+Rustify is a desktop app that helps move an existing function, command line program or HTTP server to Rust. It can first measure where the program spends time. Then it gives the job to your chosen AI tool, runs old and new versions on the same inputs and compares results. Work stays in a separate checkout.
 
 ## Use cases
-- Estimate whether a slow function merits a port.
-- Compare sample API responses.
+- Measure whether moving to Rust could really help speed.
+- Rewrite a small command line tool.
+- Compare old and new API replies.
+- Study a migration task without starting an agent.
 
 ## Pros
-- Assess shows where execution time goes.
-- JSON comparison can ignore object key order while preserving array order.
+- **It starts with measurement:** it can advise keeping code when the slow part is small.
+- **Same-input replay:** output and HTTP status differences are found.
+- **Original code is separate:** an agent writes in another checkout.
+- **It can prepare a task without AI;** the license is MIT.
 
 ## Cons
-- The packaged Mac build targets Apple silicon.
-- The agent and workload run with your permissions. Passing replay covers only tested inputs.
+- **A match is not full proof:** only supplied inputs are tested.
+- **Programs run with your permissions:** do not start commands from an untrusted repo.
+- **Cancellation is incomplete:** stopping a workload and its children remains open ([#15](https://github.com/erkamyaman/rustify/issues/15)).
+- **The ready Mac package targets Apple silicon;** signing and Linux desktop tests are unfinished.
+- **Pro scoring sends measurements outside;** use it only if needed. A coding agent may also charge.
 
 ## Repo health
-- **Data as of 2026-12-28:** Stars: **254** · Forks: **29** · Open issues/PRs: **5** · Last commit: [2026-12-27](https://github.com/erkamyaman/rustify/commit/c4d28a24c9056ce149c654444708aeb6792036c5) · Latest release: [v0.4.1](https://github.com/erkamyaman/rustify/releases/tag/v0.4.1) (2026-12-23) · Last push: 2026-12-27 · Archived: no · [GitHub](https://github.com/erkamyaman/rustify)
-- Assessment (2026-12-28): Active since the release. Review generated Rust code separately.
+- **Data as of 2026-12-30:** Stars: **258** · Forks: **29** · Open issues/PRs: **5** · Last commit: [2026-12-27](https://github.com/erkamyaman/rustify/commit/c4d28a24c9056ce149c654444708aeb6792036c5) · Latest release: [v0.4.1](https://github.com/erkamyaman/rustify/releases/tag/v0.4.1) (2026-12-23) · Last push: 2026-12-27 · Archived: no · [GitHub](https://github.com/erkamyaman/rustify)
+- Assessment (2026-12-30): **active, early stage** — opened on December 17, 2026, with 0.4.1 released and last changed December 27. The documentation and items were reviewed; no port was made.
 
 ## Best practices
-- **Scenario:** Profiling → **How to use:** Measure a representative workload in Assess.
-- **Scenario:** CLI → **How to use:** Record empty and malformed inputs too.
-- **Scenario:** Formatting → **How to use:** Disable JSON comparison by value when whitespace matters.
+- **Scenario:** Decision → **How to use:** Measure a real workload in Assess; a function using 10% of total time cannot double the whole program's speed.
+- **Scenario:** Command line → **How to use:** Record empty, broken, large and non-English input, and compare errors too.
+- **Scenario:** Safety → **How to use:** Run untrusted repos in a container without network or secrets.
 
 ## Alternatives
-- **Criterion.rs** — benchmark Rust functions.
-- **hyperfine** — compare command runtimes.
+- **hyperfine** — If you only compare two command speeds before porting.
+- **Criterion.rs** — If you will measure existing Rust functions in detail.
+- **A small manual move** — If one slow function is easier with your own tests.
 
 ## Verdict summary
-- ✅ **Use:** If you have repeatable cases for evaluating a Rust port.
-- ❌ **Skip:** If you need proof of equivalence across all inputs.
+- ✅ **Use:** If you want to measure and then test moving a small program with clear behavior to Rust.
+- ❌ **Skip:** If you would run untrusted code or treat passing tests as proof of all behavior.

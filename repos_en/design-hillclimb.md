@@ -3,32 +3,41 @@
 **Repo:** https://github.com/amElnagdy/design-hillclimb · **Language:** JavaScript · **License:** MIT
 
 ## What does it do?
-A coding agent captures one screen. Models from other providers review the brief and screenshots. The agent edits the interface from their feedback and reverts changes that lose points.
+design-hillclimb is an agent skill that improves one interface screen step by step through scores from different AI models. The coding agent cannot score its own work. Three judges see only screenshots and a brief; losing changes are reverted. You can also request a critique without editing files.
 
 ## Use cases
-- Review visual hierarchy in a pricing table.
-- Compare layouts on a settings screen.
+- Fix attention order on a pricing page.
+- Get independent opinions on settings.
+- Compare old and new design blindly.
+- Audit an interface without changing code.
 
 ## Pros
-- Judges cannot see one another’s scores.
-- Council review reports findings without editing files.
+- **It reduces conflict of interest:** the coding model cannot judge.
+- **It measures unstable scores:** the first screen is assessed twice.
+- **Looking good is not enough:** most judges must pick the new version without a meaningful score drop.
+- **Reversible** and MIT licensed.
 
 ## Cons
-- Three judges use 30 calls for the baseline and four rounds before extra checks.
-- Screenshots cannot measure keyboard usability and can expose sensitive data to external models.
+- **Many calls:** three judges with a baseline and four rounds require 30 assessments.
+- **Model taste is not user evidence:** it does not prove sales, errors or ease of learning.
+- **Screenshots go to outside models;** hide customer data.
+- **Text in an image may influence a judge:** a prompt injection warning waits in PR #1.
+- **Keyboard and motion need separate tests;** maintenance stopped December 12.
 
 ## Repo health
-- **Data as of 2026-12-28:** Stars: **263** · Forks: **22** · Open issues/PRs: **1** · Last commit: [2026-12-12](https://github.com/amElnagdy/design-hillclimb/commit/b339976333ea47fb85fc8483bb823443a765912c) · Latest release: none · Last push: 2026-12-12 · Archived: no · [GitHub](https://github.com/amElnagdy/design-hillclimb)
-- Assessment (2026-12-28): Recent commits. An open discussion covers the risk of screenshot text influencing judges.
+- **Data as of 2026-12-30:** Stars: **267** · Forks: **22** · Open issues/PRs: **1** · Last commit: [2026-12-12](https://github.com/amElnagdy/design-hillclimb/commit/b339976333ea47fb85fc8483bb823443a765912c) · Latest release: none · Last push: 2026-12-12 · Archived: no · [GitHub](https://github.com/amElnagdy/design-hillclimb)
+- Assessment (2026-12-30): **quiet** — opened on December 12, 2026 and last changed the same day. The documentation was reviewed; no judge round was run.
 
 ## Best practices
-- **Scenario:** Comparison → **How to use:** Keep fixture data and viewport size fixed across rounds.
-- **Scenario:** Final check → **How to use:** Complete the winning form using only the keyboard and test error messages.
+- **Scenario:** Low budget → **How to use:** Ask for "report only" first and fix one problem all three judges found.
+- **Scenario:** Fair comparison → **How to use:** Use the same fake data, language, window and error state each round.
+- **Scenario:** Final decision → **How to use:** Try the winning screen with at least five real users and only a keyboard.
 
 ## Alternatives
-- **Chromatic** — visual diff review.
-- **axe-core** — automated accessibility checks.
+- **impeccable** — If you want an agent to find known design faults with fewer calls.
+- **axe-core** — If you want repeatable accessibility checks.
+- **User testing** — If you need to learn whether the design really works.
 
 ## Verdict summary
-- ✅ **Use:** If you want several models to critique and refine one screen.
-- ❌ **Skip:** If screenshots must stay private or you need real user measurements.
+- ✅ **Use:** If you will improve one important screen with model critiques and a fixed budget.
+- ❌ **Skip:** If the screen is private, real user evidence is needed, or thirty model calls cost too much.

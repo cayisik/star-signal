@@ -1,34 +1,43 @@
 # mov2rig — Videodaki hareketleri karakter iskeletine aktarma
 
-**Repo:** https://github.com/dextune/mov2rig · **Dil:** Python · **Lisans:** MIT
+**Repo:** https://github.com/dextune/mov2rig · **Dil:** Python · **Lisans:** MIT (çekirdek); Blender bağdaştırıcısı GPL-3.0-or-later
 
 ## Ne işe yarar?
-MOV2RIG kişi başına 33 noktayı izler ve seçilen kişinin hareketini bir robota veya özel karaktere aktarır. Kaynak görüntüyle animasyonu eşzamanlı izleyebilirsiniz.
+MOV2RIG, videodaki insan hareketini 3B karakterin iskeletine aktaran araçtır. Kişi başına 33 vücut noktasını izler, seçilen hareketi robota veya insansı modele uygular ve sonucu asıl videoyla yan yana gösterir. Ajan şüpheli bölümleri işaretleyebilir. Çıktı MP4 veya internetsiz açılan HTML oynatıcı olarak alınabilir.
 
 ## Kullanım alanları
-- Bir dans adımını farklı karakterlerde denemek.
-- İki dansçının yolları kesiştiğinde takibi kontrol etmek.
+- Dans videosunu oyun karakterinde denemek.
+- İki kişinin hareketini ayrı izlemek.
+- Elle canlandırmadan önce referans hazırlamak.
+- Robot hareketi için insan videosunu incelemek.
 
 ## Avantajlar
-- Çevrimdışı HTML oynatıcıda sahneyi döndürebilirsiniz.
-- Yedi örnek klip zor çekimleri de kapsar.
+- **Hata bölümünü ayırır:** belirsiz takip bütün klibi baştan yaptırmadan yeniden denenebiliyor.
+- **Ayak ve gövde kontrolü:** kayma, ani dönüş ve kolun gövdeye girmesi ölçülüyor.
+- **Başarısız örnekler de var:** kolay klipler yanında zor geçişler gösteriliyor.
+- **Karakter ve kaynak yan yana** çevrimdışı oynatılabiliyor.
 
 ## Dezavantajlar
-- Takip kişi değiştirdiğinde elle düzeltme gerekebilir.
-- Blender adaptörü GPL-3.0-or-later kapsamındadır. Modellerin ve medyanın koşulları ayrıdır.
+- **Kişiler karışabilir:** örtüşen dansçılarda takip numarasını gözle düzeltmelisin.
+- **Tek kamera derinliği tahmindir;** gerçek ölçü veya yaralanma analizi yapmaz.
+- **El ve parmak ayrıntısı sınırlı:** 33 noktayla ince hareketi tamamen yakalamaz.
+- **Lisanslar parçalı:** Blender bölümü GPL; örnek müzik, model ve videonun koşulları ayrı.
+- **Sürüm yok ve bakım durmuş:** son değişiklik 21 Aralık; Python kurulumunu sabitlemelisin.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **225** · Fork: **26** · Açık issue/PR: **1** · Son commit: [2026-12-21](https://github.com/dextune/mov2rig/commit/281a6af68d2d57ccc6634e59f1d495ce6e43113b) · Son sürüm: yok · Son push: 2026-12-21 · Arşiv: hayır · [GitHub](https://github.com/dextune/mov2rig)
-- Değerlendirme (2026-12-28): Sürüm yayımlanmamış. Belgelenmiş başarısız örnekler değerlendirmeyi kolaylaştırıyor.
+- **Veri tarihi 2026-12-30:** Yıldız: **227** · Fork: **26** · Açık issue/PR: **1** · Son commit: [2026-12-21](https://github.com/dextune/mov2rig/commit/281a6af68d2d57ccc6634e59f1d495ce6e43113b) · Son sürüm: yok · Son push: 2026-12-21 · Arşiv: hayır · [GitHub](https://github.com/dextune/mov2rig)
+- Değerlendirme (2026-12-30): **durgun, kullanılabilir** — 13 Aralık 2026'da açıldı. Lisans isteği kaydı açık olsa da depoda MIT bilgisi bulunuyor. Belgeler incelendi, hareket aktarılmadı.
 
 ## Best practices
-- **Senaryo:** Takip → **Nasıl kullanılır:** Geçiş anındaki kimlikleri ve `take/qa.json` kararlarını inceleyin.
-- **Senaryo:** Render → **Nasıl kullanılır:** Önce işaretlenen aralıkta el hareketlerinin ritmini karşılaştırın.
+- **Senaryo:** İlk video → **Nasıl kullanılır:** Tek kişi, bütün vücut, sabit kamera ve düz arka planla 5 saniyelik klip kullan.
+- **Senaryo:** Kontrol → **Nasıl kullanılır:** `take/qa.json` işaretlerini, ayak temasını ve geçiş anındaki kişi numarasını izle.
+- **Senaryo:** Yayın → **Nasıl kullanılır:** Videodaki kişiden izin al, model ve müziğin ayrı lisansını proje klasörüne ekle.
 
 ## Alternatifler
-- **MediaPipe Pose** — ham vücut noktaları için.
-- **Blender** — elle animasyon düzeltmek için.
+- **MediaPipe Pose** — Yalnız vücut noktalarını alıp kendi aracını yazacaksan.
+- **Mixamo** — Videoya gerek olmadan hazır hareket yetiyorsa.
+- **Blender** — Son düzeltmeyi elle yapacaksan.
 
 ## Karar özeti
-- ✅ **Kullan:** Kısa bir performansı karakter üzerinde önizlemek istiyorsan.
-- ❌ **Kullanma:** Örtüşen oyuncularda kesintisiz ve denetimsiz takip gerekiyorsa.
+- ✅ **Kullan:** Kısa ve net performansı karaktere aktarıp sorunlu kareleri gözle düzeltmek istiyorsan.
+- ❌ **Kullanma:** Kalabalık sahnede hatasız takip, sağlık ölçümü veya otomatik üretim onayı gerekiyorsa.
