@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-30 06:26",
+  "generated": "2026-12-30 08:05",
   "source": "repos/*.md",
-  "count": 475,
+  "count": 477,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -1595,6 +1595,28 @@
       "verdict_skip": "Üretimde sürümlü ve güncel bir beceri kaynağı arıyorsan; 59'unu birden kuracaksan; MIT telif metninin eksiksiz taşınması gereken ticari bir dağıtım yapıyorsan; impeccable gibi betikli becerileri okumadan çalıştıracaksan.",
       "theme": "ajan",
       "file": "repos/claude-skills-edited.md"
+    },
+    {
+      "slug": "claude-video-vision",
+      "name": "claude-video-vision",
+      "title": "claude-video-vision — Claude Code'a ffmpeg kareleri ve zaman damgalı ses dökümüyle video izleme yeteneği veren algı katmanı",
+      "url": "https://github.com/jordanrendric/claude-video-vision",
+      "language": "TypeScript",
+      "license": "MIT",
+      "summary": "Claude Code plugin'i ve MCP sunucusu: /watch-video dosya.mp4 \"soru\" dediğinizde veya bir video/YouTube URL'si andığınızda ffmpeg ile kareler çıkarıp sesi paralel işler; Claude kareleri görüntü olarak görür, zaman damgalı dökümü okur, yorum ve cevabı kendisi üretir — plugin bir \"algı katmanı\", yorum katmanı değildir. Ses üç backend'den biriyle işlenir: Gemini API (konuşma + konuşma dışı olaylar)…",
+      "use_cases": [
+        "Hata raporu ekran kaydını Claude içinde inceleme: \"ilk saniye\", \"ekrandaki yazı 1:30'da ne\" gibi dar aralık + yüksek çözünürlük soruları",
+        "YouTube ve uzun ders özetleme: düşük fps ile tüm video, önemli dakikaya video_detail ile yakınlaştırma",
+        "Eğitim videosunda dil, ortam ve adım doğrulama: \"bu tutorial hangi dili kullanıyor, hangi adımda patlıyor\"",
+        "Ekrandaki metni/UI durumunu zaman damgasıyla okuma: PNG formatı ekran yazısında kayıpsız kenar verir",
+        "Gizli videoda sesi çevrimdışı işleme: yerel Whisper backend'i (ancak kareler yine Claude modeline gider)"
+      ],
+      "health": "Veri tarihi 2026-12-30: Yıldız: 1.724 · Fork: 218 · Açık issue: 7 · Açık PR: 11 · Son commit: 2026-10-06 · Son sürüm: v1.4.0 (2026-10-06) · Son push: 2026-10-14 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): bakımda ama yavaşlamış — v1.4.0 sonrası ~12 hafta sessizlik, CI Ubuntu/macOS'ta Node 24/26 koşuyor; tempo tek baskın geliştiriciye (60 katkı) ve ikinci katkıcıya (29) bağlı görünüyor.",
+      "stars": 1724,
+      "verdict_use": "Claude Code içinde videoyu gösterip soru sormak istiyorsanız — hata kaydı, tutorial, YouTube özeti — ve maliyet/gizlilik dengesini backend seçimiyle (Gemini ücretsiz katmanı ya da yerel Whisper) kendiniz ayarlayacaksanız.",
+      "verdict_skip": "Hızlı hareket/ince detayda eksiksiz \"izleme\", gerçek zamanlı analiz ya da çok uzun videoda tam kapsama bekliyorsanız; Gemini backend'ini #83 düzelmeden kritik akışta kullanacaksanız; ya da Claude Code dışındaki bir ana akışın bel kemiği olacaksa (plugin/skill Claude'a yazılmış).",
+      "theme": "video",
+      "file": "repos/claude-video-vision.md"
     },
     {
       "slug": "claude-youtube",
@@ -7993,6 +8015,28 @@
       "verdict_skip": "Doğrulanabilir tarihsel alıntılar veya yatırım tavsiyesi arıyorsan.",
       "theme": "ajan",
       "file": "repos/satoshi-portal.md"
+    },
+    {
+      "slug": "scarlet",
+      "name": "scarlet",
+      "title": "scarlet — sohbetle kurgu yapıp her değişikliği orijinaliyle karşılaştırmanı sağlayan açık kaynak AI video editörü",
+      "url": "https://github.com/Forward-Future/scarlet",
+      "language": "TypeScript",
+      "license": "MIT",
+      "summary": "Scarlet, macOS/Windows/Ubuntu için Tauri 2 tabanlı (Rust kabuk + Node/SQLite motoru + FFmpeg) bir AI video editörüdür: ham görüntüyü bırakır, istediğiniz kesimi yazıyla/dikteyle anlatırsınız (veya / ile bir kurgu becerisi seçersiniz), ajan yanlış başlangıçları, tekrar çekimleri, dolgu sesleri ve ölü sessizlikleri keser. Her değişikliği kırmızı \"review bar\"da orijinaliyle karşılaştırıp…",
+      "use_cases": [
+        "Konuşan kafa, podcast ve ders kurgusu: /dialogue-pass ile tekrar çekim, yanlış başlangıç, dolgu ve ölü hava kesimi",
+        "Transkriptte arama ve tek kelimeye müdahale: cümleyi arayıp çekimleri karşılaştırma, pasajı işaretleyip sadece o sözlere değişiklik isteme",
+        "PiP/B-roll ve grafik otomatik yerleştirme: konuşmacıyı köşeden yukarı taşıma, logo çakışmasını review'a işaretleme, başlık/motion graphic üretimi",
+        "Hazır iş akışları: /tutorial, /podcast, /product-demo, /vlog, /short (dikey Short), /clips (15–90 sn klipler), renk dönüşümü (S-Log/Apple Log/HLG)",
+        "NLE'ye devir: FCPXML (Resolve/FCP), Premiere XML/OTIO handoff klasörü, işlenmiş sesi WAV ayrı dosyalarla"
+      ],
+      "health": "Veri tarihi 2026-12-30: Yıldız: 2.237 · Fork: 259 · Açık issue: 4 · Açık PR: 3 · Son commit: 2026-12-29 · Son sürüm: v0.1.1687 (2026-12-29, 8 asset) · Son push: 2026-12-29 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif, çok hızlı ama erken — 13 Kasım'da açıldı, 7 haftada 1.687 build sürümüne ulaştı; 29 Aralık'ta üç sürüm birden çıktı, geliştirme tek baskın geliştiricinin temposuna bağlı.",
+      "stars": 2237,
+      "verdict_use": "Konuşan kafa/podcast/ders ham görüntülerinizde sohbetle retake-dolgu-ölü hava kesimi yaptırmak, her kesiyi orijinaliyle karşılaştırıp onaylamak ve kendi model planınızı kullanmak istiyorsanız.",
+      "verdict_skip": "Sinematik kurgu/renk ana işinizse (NLE'ye devredin), kendi model/API hesabınız yoksa ya da görüntü/sesinizin bulut modele gitmesini istemiyorsanız, Türkçe ağırlıklı içerikte kelime zamanlamasına güvenecekseniz, ya da erken sürümün günlük değişim hızını kaldıramayacaksanız.",
+      "theme": "video",
+      "file": "repos/scarlet.md"
     },
     {
       "slug": "scrapling",

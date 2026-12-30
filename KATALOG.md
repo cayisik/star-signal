@@ -1,12 +1,12 @@
 # Star Signal kataloğu
 
-> Üretildi: 2026-12-30 06:26 · Kaynak: `repos/*.md` (475 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-30 08:05 · Kaynak: `repos/*.md` (477 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
 |---|---|
 | Ses ve konuşma | 25 |
-| Video ve animasyon | 58 |
+| Video ve animasyon | 60 |
 | Tasarım ve arayüz | 58 |
 | Finans ve trading | 12 |
 | Güvenlik ve OSINT | 16 |
@@ -48,7 +48,7 @@ _TTS, STT, dikte, ses analizi ve üretimi_
 - **voxcpm2-turkce-ses-tasarimi** — VoxCPM2 (2B parametreli TTS modeli) üzerine kurulu, Türkçe odaklı bir ses tasarım aracı. İngilizce bir tarifle ("kalın sesli, sıcak tonlu bir… · [repo](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi) · Python (+ Swift) · Apache-2.0 · ⭐ 523
 - **Wingsuit** — Wingsuit sesli isteğinizi uygulama içindeki adımlara çevirir. Wilco adlı asistan macOS Erişilebilirlik arayüzünden düğmeleri ve alanları okuyarak… · [repo](https://github.com/loperdev/wingsuit) · Swift · MIT · ⭐ 585
 
-## Video ve animasyon (58)
+## Video ve animasyon (60)
 _Kodla video, render, motion design_
 
 - **animation-engine** — Claude Code veya Codex, hikâyeyi sekiz bölüme ayırıp kamera hareketlerini konuşmaya göre planlar. Python ve ModernGL ile önce en zor çekimi üretir. · [repo](https://github.com/nocodehack/animation-engine) · Python · Apache-2.0 · ⭐ 305
@@ -61,6 +61,7 @@ _Kodla video, render, motion design_
 - **cinecode** — Claude Code, Cursor ya da Codex gibi bir kodlama ajanına kurulan bir beceri (skill) kiti. "Kısa film yap" dediğinizde ajan sizinle konuşup planı… · [repo](https://github.com/sarpstar/cinecode) · Python (%82) + HTML/JavaScript · MIT · ⭐ 3.571
 - **cinematic-city-blender** — Proje, havadan görülen bir mahalleyi Python ile kuruyor. Bitmiş Blender sahnesi ve 15 bölümlük rehber, kamera hareketinden son karedeki sise kadar… · [repo](https://github.com/Prithvi-Web/cinematic-city-blender) · Python · MIT · ⭐ 632
 - **cinetic** — Kodlama ajanınızın (Claude Code, Codex) içine kurulan bir motion design (hareketli grafik/tasarım) becerisi. Kısa bir brief yazıyorsunuz: ürün… · [repo](https://github.com/Leonxlnx/cinetic) · TypeScript + JavaScript + Python · MIT (kod; ses kayıtları kendi şartlarında) · ⭐ 9.333
+- **claude-video-vision** — Claude Code plugin'i ve MCP sunucusu: /watch-video dosya.mp4 "soru" dediğinizde veya bir video/YouTube URL'si andığınızda ffmpeg ile kareler çıkarıp… · [repo](https://github.com/jordanrendric/claude-video-vision) · TypeScript · MIT · ⭐ 1.724
 - **claude-youtube** — Claude Code'a kurulan, tek SKILL.md orkestratörü 14 alt beceriyi /youtube audit, /youtube seo, /youtube script gibi komutlara yönlendiren bir YouTube… · [repo](https://github.com/AgriciDaniel/claude-youtube) · Python · MIT · ⭐ 1.198
 - **ClaudeAnimationBase** — p5.js ve p5.brush üzerine kurulu; "Clawd" karakterinin 31 hazır duygu pozu, 5 temel görünüm açısı, animasyon kuralları ve headless render altyapısını… · [repo](https://github.com/JohnHeibel/ClaudeAnimationBase) · JavaScript (p5.js + p5.brush, Node.js) · MIT · ⭐ 3.747
 - **Cloud Lab** — Cloud Lab bir başlangıç sayısından üç boyutlu bir bulut üretir. Kamerayı bulutun içine taşıyabilir veya şekli sabit tutup ışığı değiştirebilirsiniz. · [repo](https://github.com/lovisdotio/cloud-lab) · JavaScript · MIT · ⭐ 1.026
@@ -96,6 +97,7 @@ _Kodla video, render, motion design_
 - **Prisma Engine** — Prisma Engine ile bir ürünü ölçüler, parçalar ve malzemeler üzerinden tanımlarsınız. Aynı sahnede kaplamayı veya kamera açısını değiştirerek yeni… · [repo](https://github.com/Mdx2025/prisma-render) · C++ · Apache-2.0 · ⭐ 471
 - **rea-video** — rea-video bir video üretici değil, bir "video otopsisi" aracı. Videoyu sahnelere böler, her sahne için "çekilmiş mi, AI ile mi üretilmiş, 3D mi… · [repo](https://github.com/JuneYaooo/rea-video) · Python · Apache-2.0 · ⭐ 20.949
 - **sagrada-familia** — Casa de Llum, 144 yıllık inşaat sürecini 17 sekansa sığdırıyor. Kamera eşleştirmeleri sayesinde bitmiş filmdeki kadrajı düzenlenebilir Blender… · [repo](https://github.com/krishnerkar/sagrada-familia) · Python · Genel lisans belirtilmemiş · ⭐ 204
+- **scarlet** — Scarlet, macOS/Windows/Ubuntu için Tauri 2 tabanlı (Rust kabuk + Node/SQLite motoru + FFmpeg) bir AI video editörüdür: ham görüntüyü bırakır… · [repo](https://github.com/Forward-Future/scarlet) · TypeScript · MIT · ⭐ 2.237
 - **stickman-video-director** — Claude Code, Codex gibi dosya okuyup komut çalıştırabilen AI ajanlarına kurulan bir "beceri" (skill) paketi: konu, makale, link veya senaryo… · [repo](https://github.com/doorlessai/stickman-video-director) · Python · MIT · ⭐ 13.076
 - **supergif** — Supergif her sahne için bir palet oluşturur ve önceki karenin değişmeyen bölgelerini yeniden kullanır. Çıktı standart GIF89a biçimindedir. · [repo](https://github.com/jordanful/supergif) · HTML · MIT · ⭐ 231
 - **susuki** — Susuki düz çizimleri yüksekliklerine göre üst üste koyar. Kamera döndüğünde nesnenin farklı yüzleri görünür. Aynı oyun masaüstünde ve WebGPU destekli… · [repo](https://github.com/Baylel-Games/susuki) · Rust · MIT · ⭐ 312

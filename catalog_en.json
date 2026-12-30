@@ -2373,5 +2373,15 @@
     "subtitle": "local-first shared memory for MCP agents with a compact project map, searchable archive and task handoffs",
     "verdict_use": "If you rotate several MCP agents on one machine over the same project, re-explaining context each session costs real tokens/time, and you will start with a pilot watched via doctor/console — wanting lightweight, local, four-tool shared memory.",
     "verdict_skip": "If a one-day-old v0.1.2 with a single maintainer would become the only memory source for critical or multi-user work; if multi-device sync is a hard requirement (PR #4 open); if plaintext-by-default or key-loss risk is unacceptable; or if CLAUDE.md already suffices for a single-agent small project."
+  },
+  "claude-video-vision": {
+    "subtitle": "a perception layer that lets Claude Code watch video through ffmpeg frames and timestamped transcripts",
+    "verdict_use": "If you want to show a video to Claude Code and ask questions about it — bug recordings, tutorials, YouTube summaries — and will set the cost/privacy balance yourself via backend choice (Gemini free tier or local Whisper).",
+    "verdict_skip": "If you need complete \"watching\" of fast motion/fine detail, real-time analysis, or full coverage of very long videos; if you would run the Gemini backend in a critical flow before #83 is fixed; or if it would become the backbone of a non–Claude Code workflow (the plugin/skill flow is written for Claude)."
+  },
+  "scarlet": {
+    "subtitle": "an open-source AI video editor that cuts by conversation and lets you review every change against the original",
+    "verdict_use": "If you want conversational retake/filler/dead-air cuts on talking-head, podcast or lecture footage, with every change reviewed against the original before it sticks, on your own model plan.",
+    "verdict_skip": "If cinematic editing and color are your main job (hand off to an NLE), if you have no model/API account of your own or your footage must never reach a cloud model, if Turkish-heavy content makes word timing critical, or if you cannot absorb an early release changing several times a day."
   }
 }
