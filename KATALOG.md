@@ -1,6 +1,6 @@
 # Star Signal kataloğu
 
-> Üretildi: 2026-12-30 16:16 · Kaynak: `repos/*.md` (480 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-30 16:19 · Kaynak: `repos/*.md` (480 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
@@ -414,7 +414,7 @@ _İndirme, dönüştürme, transfer_
 - **Filee** — Filee, internete yüklemeden bilgisayarında dosya dönüştüren açık kaynaklı (C#/.NET + Avalonia) bir masaüstü aracı. Bir tuşa basılı tutup dosyayı… · [repo](https://github.com/KnifeLemon/Filee) · C# · MIT · ⭐ 38.329
 - **HatchZip** — HatchZip; ZIP, 7z, RAR, tar ve bölünmüş arşivleri Windows, macOS ve Linux’ta açan masaüstü uygulaması ve CLI’dır. Dosyaları çıkardıkça arşivden… · [repo](https://github.com/xevrion/hatchzip) · Rust · MIT veya Apache-2.0 (UnRAR bileşeninin ayrı lisansı var) · ⭐ 3.939
 - **HGhub** — HGhub, içerik barındırmayan genel amaçlı bir video oynatıcıdır: uygulama boş gelir, izlenecek kaynakları kullanıcı JavaScript eklentisi (HPP… · [repo](https://github.com/Minireel/HGhub) · Rust · PolyForm Noncommercial 1.0.0 (GitHub API'de NOASSERTION) · ⭐ 15.199
-- **holodisc** — HoloDisc, boş optik diskin yüzeyine ışıkta görünen desen yazmayı deneyen bir Mac uygulamasıdır. Seçtiğin görseli diskteki veri izlerine çevirir ve… · [repo](https://github.com/blosmo/holodisc) · Swift · Apache-2.0 · ⭐ 195
+- **holodisc** — HoloDisc, boş optik diskin yüzeyine ışıkta görünen desen yazmayı deneyen masaüstü uygulamasıdır; macOS, Windows ve Linux paketleri var. Seçtiğin… · [repo](https://github.com/blosmo/holodisc) · Swift · Apache-2.0 · ⭐ 195
 - **mesh-2-hair** — mesh-2-hair, saçı yüzeye yapışık gelen tek parça 3B portreden düzenlenebilir saç ve sakal telleri üretir. Önce ten ve giysiyi yeşil maskeyle… · [repo](https://github.com/vibegameengine/mesh-2-hair) · TypeScript · MIT (ana kod); 3B düzenleyici alt modülü GPL-3.0-only · ⭐ 655
 - **misterdownloadmanager** — Mister Download Manager (MDM), Internet Download Manager'ın (IDM) pencere düzenini seven kullanıcılar için sıfırdan Rust ve egui ile yazılmış… · [repo](https://github.com/anefzaoui/misterdownloadmanager) · Rust · GPL-3.0 · ⭐ 26.403
 - **open-scenes** — Open Scenes, tek görselden tarayıcıda hareket eden ve etkileşim kuran sahne hazırlayan bir projedir. Fotoğrafın değişmeyen bölümlerini korur; tahmini… · [repo](https://github.com/egeozin/open-scenes) · Python · MIT · ⭐ 301

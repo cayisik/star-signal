@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30 16:16",
+  "generated": "2026-12-30 16:19",
   "source": "repos/*.md",
   "count": 480,
   "themes": {
@@ -552,7 +552,8 @@
         "Kullanılan ajan ve MCP sunucularını listelemek.",
         "Riskli komutları güvenlik ekibine bildirmek.",
         "Engelleme kurallarını önce izleme modunda sınamak.",
-        "Ajan hareketlerini olay incelemesinde kullanmak."
+        "Ajan hareketlerini olay incelemesinde kullanmak.",
+        "Yeni kurulan MCP aracının hangi ekiplerde yayıldığını görmek."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 191 · Fork: 15 · Açık issue/PR: 1 · Son commit: 2026-12-28 · Son sürüm: v0.36.0 (2026-12-28) · Son push: 2026-12-30 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): etkin — v0.36.0 yayımlanmış; açıkta yalnız bir birleştirme isteği var. Belgeler incelendi, algılayıcı kurulmadı.",
       "stars": 191,
@@ -3622,7 +3623,8 @@
         "Sunucu programında bellek ayırma süresini ölçmek.",
         "Oyun veya simülasyonda farklı ayırıcıları kıyaslamak.",
         "C++23 projesine başlık dosyası olarak katmak.",
-        "Bellek ayırıcı tasarımını kaynak üzerinden öğrenmek."
+        "Bellek ayırıcı tasarımını kaynak üzerinden öğrenmek.",
+        "Oyun motorunda kare süresindeki ani sıçramanın bellek kaynaklı olup olmadığını aramak."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 207 · Fork: 4 · Açık issue/PR: 4 · Son commit: 2026-12-27 · Son sürüm: v1.1.1 (2026-12-26) · Son push: 2026-12-27 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): etkin — 15 Aralık 2026'da açıldı, son değişiklik 27 Aralık'ta. Belgeler ve kayıtlar incelendi, derleme veya hız testi yapılmadı.",
       "stars": 207,
@@ -3882,7 +3884,8 @@
         "Kodu ikinci ajana inceletmek.",
         "Zor soruda birkaç modelin görüşünü almak.",
         "Ayrı çalışma klasöründe değişiklik yaptırmak.",
-        "Terminaldeki işi başka ajana devretmek."
+        "Terminaldeki işi başka ajana devretmek.",
+        "Pahalı modelin kotası dolunca basit incelemeyi başka sağlayıcıya aktarmak."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 198 · Fork: 24 · Açık issue/PR: 2 · Son commit: 2026-12-22 · Son sürüm: v0.5.3 (2026-12-22) · Son push: 2026-12-28 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): etkin — son değişiklik 22 Aralık 2026'da. Açık kayıtlar yalnız bağımlılık güncellemesi. Belgeler incelendi, ajan devri yapılmadı.",
       "stars": 198,
@@ -4295,7 +4298,8 @@
         "Duvardaki tablet için ev paneli hazırlamak.",
         "Işık, ısı ve enerji bilgilerini toplamak.",
         "Telefonda sade bir ana ekran kullanmak.",
-        "Dağınık kartları ortak tasarıma geçirmek."
+        "Dağınık kartları ortak tasarıma geçirmek.",
+        "Her aile üyesinin aynı pano için ayrı tema seçmesini sağlamak."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 185 · Fork: 10 · Açık issue/PR: 3 · Son commit: 2026-12-29 · Son sürüm: v1.15.2 (2026-12-29) · Son push: 2026-12-30 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): etkin — v1.15.2 yayımlanmış. Belgeler incelendi, Home Assistant'a kurulmadı.",
       "stars": 185,
@@ -4486,12 +4490,13 @@
       "url": "https://github.com/blosmo/holodisc",
       "language": "Swift",
       "license": "Apache-2.0",
-      "summary": "HoloDisc, boş optik diskin yüzeyine ışıkta görünen desen yazmayı deneyen bir Mac uygulamasıdır. Seçtiğin görseli diskteki veri izlerine çevirir ve USB yazıcıyla yazar. Çıkan şey havada duran gerçek hologram değildir; ışığın açısına göre beliren kırınım desenidir.",
+      "summary": "HoloDisc, boş optik diskin yüzeyine ışıkta görünen desen yazmayı deneyen masaüstü uygulamasıdır; macOS, Windows ve Linux paketleri var. Seçtiğin görseli diskteki veri izlerine çevirir ve USB yazıcıyla yazar. Çıkan şey havada duran gerçek hologram değildir; ışığın açısına göre beliren kırınım desenidir.",
       "use_cases": [
         "Diske logo veya basit çizim yazmak.",
         "Işık kırınımını derste göstermek.",
         "Sergi için optik nesne denemek.",
-        "Yazıcı ve disk türlerini karşılaştırmak."
+        "Yazıcı ve disk türlerini karşılaştırmak.",
+        "Etkinlik misafirlerine kısa seri ışıklı disk hazırlamak."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 195 · Fork: 15 · Açık issue/PR: 10 · Son commit: 2026-12-28 · Son sürüm: v2.3.7 (2026-12-28) · Son push: 2026-12-28 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): etkin — v2.3.7 yayımlanmış. Belgeler ve kullanıcı bildirimleri incelendi, disk yazılmadı.",
       "stars": 195,
@@ -6561,7 +6566,8 @@
         "Bir programın kullanımını ekranda öğrenmek.",
         "Sesle klasör veya uygulama açmak.",
         "Tekrarlı bilgisayar işini ajana vermek.",
-        "Erişilebilirlik için ekrandaki öğeleri etiketletmek."
+        "Erişilebilirlik için ekrandaki öğeleri etiketletmek.",
+        "Yaşlı bir kullanıcıya menüyü yalnız işaret ederek anlatmak."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 200 · Fork: 34 · Açık issue/PR: 10 · Son commit: 2026-12-27 · Son sürüm: v1.11.24 (2026-12-27) · Son push: 2026-12-27 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): etkin — v1.11.24 yayımlanmış ve hızlı değişiyor. Belgeler ve kayıtlar incelendi, bilgisayar yönettirilmedi.",
       "stars": 200,
@@ -8213,9 +8219,10 @@
       "summary": "Bu depo, Sagrada Família'nın yapımını anlatan iki dakikalık 4K Blender filminin kaynaklarını paylaşır. Python betikleri yapıyı ve kamera hareketlerini kurar. Hazır bir uygulama değildir; daha çok kodla hazırlanmış büyük bir sahnenin nasıl düzenlendiğini gösterir. Filmin 01:43:16 sonrasındaki bölümü tahmini bir geleceği canlandırır.",
       "use_cases": [
         "Kodla mimari sahne kurmayı öğrenmek.",
-        "Tek bir film karesini yeniden üretmek.",
+        "Filmdeki bir anın hangi sahne karesine denk geldiğini bulmak.",
         "Uzun Blender filminde kamera planını incelemek.",
-        "Yapım aşamalarını gösteren bir canlandırma tasarlamak."
+        "Yapım aşamalarını gösteren bir canlandırma tasarlamak.",
+        "Mimarlık dersinde LiDAR ölçümü ile çizilmiş modeli karşılaştırmak."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 206 · Fork: 17 · Açık issue/PR: 1 · Son commit: 2026-12-13 · Son sürüm: v1.0.0 (2026-12-13) · Son push: 2026-12-13 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): durgun — 13 Aralık 2026'da açıldı ve aynı gün son kez değişti; v1.0.0 yayımlandı. Belgeler incelendi, film yeniden işlenmedi.",
       "stars": 206,
@@ -9476,7 +9483,8 @@
         "Tarihî olaydan kısa belgesel hazırlamak.",
         "Kişi veya şirket hikâyesi anlatmak.",
         "Kaynakları belli video taslağı çıkarmak.",
-        "Hazır kurguyu video programında sürdürmek."
+        "Hazır kurguyu video programında sürdürmek.",
+        "Müze arşivindeki bir belgeyi 40 saniyelik bulmacaya dönüştürmek."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 202 · Fork: 13 · Açık issue/PR: 0 · Son commit: 2026-12-11 · Son sürüm: v1.2.1 (2026-12-08) · Son push: 2026-12-11 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): durgun — v1.2.1 yayımlanmış, son değişiklik 11 Aralık 2026'da. Belgeler incelendi, video üretilmedi.",
       "stars": 202,
@@ -9713,7 +9721,8 @@
         "Mac'te Linux masaüstünü denemek.",
         "Linux'a özgü geliştirme aracı kullanmak.",
         "Uygulamayı iki işletim sisteminde sınamak.",
-        "Dağıtımlar arasındaki farkı görmek."
+        "Dağıtımlar arasındaki farkı görmek.",
+        "Bir ekranda Mac tarayıcısı, diğerinde Linux düzenleyicisi tutmak."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 204 · Fork: 22 · Açık issue/PR: 2 · Son commit: 2026-12-30 · Son sürüm: v0.5.0 (2026-12-29) · Son push: 2026-12-30 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): etkin — v0.5.0 yayımlanmış, erken aşamada. Belgeler ve kayıtlar incelendi, sanal makine kurulmadı.",
       "stars": 204,
