@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30 16:02",
+  "generated": "2026-12-30 16:06",
   "source": "repos/*.md",
   "count": 480,
   "themes": {
@@ -333,7 +333,8 @@
         "Tarayıcıda sesle sekme açmak ve kaydırmak.",
         "Bir ayarın yerini ekranda göstermek.",
         "Basit hesap ve grafik hazırlamak.",
-        "Yerel modelle masaüstü komutu denemek."
+        "Yerel modelle masaüstü komutu denemek.",
+        "Açık sayfadaki belirli düğmenin yerini yazıyla sormak."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 350 · Fork: 34 · Açık issue/PR: 2 · Son commit: 2026-12-21 · Son sürüm: v0.2.3 (2026-12-17) · Son push: 2026-12-21 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif değil, kullanılabilir — 15 Aralık 2026'da açıldı, 0.2.3 yayımlandı, son değişiklik 21 Aralık. Belgeler incelendi, uygulama kurulmadı.",
       "stars": 350,
@@ -3571,7 +3572,8 @@
         "Terminalde başlayan işi masaüstünde incelemek.",
         "Yerel modelle kod sorusu sormak.",
         "Riskli değişikliği ayrı çalışma ağacında denemek.",
-        "Büyük işi birkaç ajana paylaştırmak."
+        "Büyük işi birkaç ajana paylaştırmak.",
+        "Yerel LM Studio modelinin gerçek depodaki sınırını görmek."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 362 · Fork: 12 · Açık issue/PR: 36 · Son commit: 2026-12-30 · Son sürüm: v1.0.10 (2026-12-28) · Son push: 2026-12-30 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): çok aktif — 17 Aralık 2026'da açıldı, 1.0.10 yayımlandı ve 1.1 hazırlanıyor. Belgeler ve kayıtlar incelendi, araç kurulmadı.",
       "stars": 362,
@@ -3635,7 +3637,8 @@
         "Masa üstü kumanda veya akıllı düğme yapmak.",
         "Yuvarlak ekranda saat, hava durumu ve zamanlayıcı göstermek.",
         "Termostat arayüzü denemek.",
-        "Ajanla küçük cihaz uygulaması geliştirmek."
+        "Ajanla küçük cihaz uygulaması geliştirmek.",
+        "Pomodoro süresini dönen düğmeyle ayarlayan masa aygıtı yapmak."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 372 · Fork: 39 · Açık issue/PR: 17 · Son commit: 2026-12-18 · Son sürüm: yok · Son push: 2026-12-18 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): erken aşama — 15 Aralık 2026'da açıldı. Yeni kart katkıları sürüyor, ama kararlı sürüm yok. Belgeler ve kayıtlar incelendi, karta yazılmadı.",
       "stars": 372,
@@ -3981,7 +3984,8 @@
         "Aynı binanın farklı çatı ve pencere düzenlerini üretmek.",
         "Kapısı veya tekerleği ayrı dönen oyun nesnesi yapmak.",
         "Ajanın ürettiği modeli kod farkıyla incelemek.",
-        "Basit karakter ve animasyon taslağı hazırlamak."
+        "Basit karakter ve animasyon taslağı hazırlamak.",
+        "Bir köydeki evleri aynı üsluptan farklı tohumlarla çıkarmak."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 358 · Fork: 39 · Açık issue/PR: 2 · Son commit: 2026-12-27 · Son sürüm: v0.2.1 (2026-12-27) · Son push: 2026-12-27 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif — 6 Aralık 2026'da açıldı, 0.2.1 yayımlandı, son değişiklik 27 Aralık. Belgeler incelendi, model üretilmedi.",
       "stars": 358,
@@ -4542,7 +4546,8 @@
         "Üç farklı arama kutusu veya menü taslağını karşılaştırmak.",
         "Ekipten nokta atışı arayüz yorumu toplamak.",
         "Bir taslağın kısayolunu, diğerinin rengini seçtirmek.",
-        "Ajanla sürüm sürüm prototip geliştirmek."
+        "Ajanla sürüm sürüm prototip geliştirmek.",
+        "Üç farklı araç çubuğunun gerçek kısayolunu aynı sayfada denemek."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 347 · Fork: 21 · Açık issue/PR: 1 · Son commit: 2026-12-19 · Son sürüm: yok · Son push: 2026-12-19 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): durgun — 19 Aralık 2026'da açıldı ve aynı gün son kez değişti. Belgeler incelendi, pano çalıştırılmadı.",
       "stars": 347,
@@ -6082,7 +6087,8 @@
         "Bir ajanın senden yanıt beklediğini fark etmek.",
         "E-postaya sesle taslak yazmak.",
         "Açık PR ve başarısız test uyarısını görmek.",
-        "Müzik, odak sayacı ve toplantıyı üst köşeden izlemek."
+        "Müzik, odak sayacı ve toplantıyı üst köşeden izlemek.",
+        "Uzakta çalışan bir Claude oturumunun soru sorduğunu fark etmek."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 350 · Fork: 49 · Açık issue/PR: 14 · Son commit: 2026-12-28 · Son sürüm: v0.0.5 (2026-12-23) · Son push: 2026-12-28 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif — 16 Aralık 2026'da açıldı, 0.0.5 yayımlandı, son değişiklik 28 Aralık. Belgeler ve kayıtlar incelendi, uygulama kurulmadı.",
       "stars": 350,
@@ -8101,7 +8107,8 @@
         "Var olan Rust servisine web paneli eklemek.",
         "Arama motoruna açık ürün veya belge sitesi hazırlamak.",
         "Küçük sunucuda tek dosyayla uygulama yayımlamak.",
-        "React arayüzünü Rust veri koduyla birleştirmek."
+        "React arayüzünü Rust veri koduyla birleştirmek.",
+        "Belge sitesinin sayfalarını yayın öncesinde statik HTML yapmak."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 374 · Fork: 30 · Açık issue/PR: 23 · Son commit: 2026-12-26 · Son sürüm: v0.3.2 (2026-12-22) · Son push: 2026-12-26 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif, erken sürüm — 6 Aralık 2026'da açıldı, 0.3.2 yayımlandı, son değişiklik 26 Aralık. Belgeler ve kayıtlar incelendi, uygulama kurulmadı.",
       "stars": 374,
@@ -8208,7 +8215,8 @@
         "Terminalde test hatasını araştırmak.",
         "Etkileşimsiz kod inceleme işi çalıştırmak.",
         "Rust veya TypeScript arayüzüne ajan eklemek.",
-        "Ekibe özel araç modülü geliştirmek."
+        "Ekibe özel araç modülü geliştirmek.",
+        "Bir derleme hatasını yazılı komuttan tek çıktıyla açıklatmak."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 358 · Fork: 49 · Açık issue/PR: 94 · Son commit: 2026-12-29 · Son sürüm: yok · Son push: 2026-12-30 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif ama güvenlik düzeltmeleri bekliyor — 10 Aralık 2026'da açıldı, son değişiklik 29 Aralık. Belgeler ve açık kayıtlar incelendi; açıklar bizde yeniden üretilmedi.",
       "stars": 358,
@@ -10030,7 +10038,8 @@
         "Yeni cihazdan girişte ikinci onay istemek.",
         "Ödeme alıcısını ve tutarını yeniden göstermek.",
         "Yönetici ayarını telefondan doğrulatmak.",
-        "SSH girişini kullanıcı onayına bağlamak."
+        "SSH girişini kullanıcı onayına bağlamak.",
+        "Yeni IP adresinden SSH kapısını açmadan önce kullanıcıyı uyarmak."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 343 · Fork: 8 · Açık issue/PR: 0 · Son commit: 2026-12-17 · Son sürüm: v0.1 (2026-12-11) · Son push: 2026-12-17 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): erken aşama — 11 Aralık 2026'da açıldı, son değişiklik 17 Aralık. Belgeler incelendi, güvenlik testi yapılmadı.",
       "stars": 343,
