@@ -3,39 +3,45 @@
 **Repo:** https://github.com/rustyardorg/rustyard · **Dil:** Rust · **Lisans:** MIT
 
 ## Ne işe yarar?
-grep araması ripgrep gibi seçenekleri ve geçişte kaybedebileceğiniz özellikleri gösterir. Mağaza ayrıca uygulamaları kurar ve günceller.
+Rustyard, kullandığın programların Rust ile yazılmış alternatiflerini bulan ve kuran ücretsiz bir uygulama mağazasıdır. "grep" veya "vscode" yazınca ripgrep ya da Zed gibi seçenekleri, ne kadar benzediğini ve neyi yapamadığını gösterir. Pencereli uygulama ve komut satırı olarak Windows, macOS ve Linux'ta çalışır. MCP ile ajanın da kataloğu sorgulayabilir.
 
 ## Kullanım alanları
-- Editör karşılaştırma
-- Komut satırı aracı keşfi
-- Kullanıcı hesabına kurulum
-- MCP ile katalog sorgulama
+- Bildiğin bir aracın Rust karşılığını aramak.
+- İki uygulamayı özellik özellik karşılaştırmak.
+- Yönetici izni istemeden kullanıcı hesabına kurmak.
+- Kurulu Rust uygulamalarını toplu güncellemek.
+- Ajanına yazılım kataloğu ve onaylı kurulum vermek.
 
 ## Avantajlar
-- Mevcut araç adıyla arama yapılabilir.
-- İndirilen dosyanın sağlama toplamını kontrol eder.
-- Windows, macOS ve Linux desteği sunar.
-- REST API ile envanterlere bağlanabilir.
+- **Eksikleri de gösteriyor:** birebir değişim ile yalnız benzer aracı ayırıyor.
+- **İndirmeyi doğrular:** yayımlanan sağlama toplamı denetleniyor, sürümler üç sistemde test kurulumundan geçiyor.
+- **Gizli:** hesap, telemetri ve arka plan hizmeti yok.
+- **Hafif arayüz:** Electron veya tarayıcı motoru kullanmıyor.
+- **Türkçe README** ve MIT lisansı var.
 
 ## Dezavantajlar
-- Katalog Rust uygulamalarıyla sınırlı.
-- Her uygulama her platformda bulunmayabilir.
-- Sağlama toplamı kod kalitesini göstermez.
-- Benzer araçların bayrakları farklı olabilir.
+- **Yalnız Rust uygulamaları:** Homebrew veya WinGet'in yerini tek başına almaz.
+- **Sağlama toplamı güven demek değildir:** dosyanın değişmediğini gösterir, uygulamanın zararsız olduğunu kanıtlamaz.
+- **Topluluk kaydı:** uygulama eklemek dört satırlık PR ile yapılabiliyor; kaynağı yine kontrol etmelisin.
+- **Komut değiştirme şaşırtabilir:** `ls` yerine `eza` gelince betiklerin farklı çıktı alabilir.
+- **Bazı kanallar hazır değil:** WinGet ve AUR paketleri README'ye göre henüz kabul bekliyor.
+- **Çok genç:** iki haftada 0.57'ye gelmiş, 1.0 değil.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **1.891** · Fork: **180** · Açık issue/PR: **52** · Son commit: [2026-12-28](https://github.com/rustyardorg/rustyard/commit/ec4561f0c1c10d22baaecbd4c3e85935fadb3403) · Son sürüm: [v0.55.0](https://github.com/rustyardorg/rustyard/releases/tag/v0.55.0) (2026-12-27) · Son push: 2026-12-28 · Arşiv: hayır · [GitHub](https://github.com/rustyardorg/rustyard)
-- Değerlendirme (2026-12-28): Aktif, sürümler hızla değişiyor.
+- **Veri tarihi 2026-12-30:** Yıldız: **2.028** · Fork: **196** · Açık issue/PR: **62** · Son commit: [2026-12-30](https://github.com/rustyardorg/rustyard/commit/2b68c1e3ce86a6f7d1e92e117e4f5c9e40ad2ac6) · Son sürüm: [v0.57.0](https://github.com/rustyardorg/rustyard/releases/tag/v0.57.0) (2026-12-29) · Son push: 2026-12-30 · Arşiv: hayır · [GitHub](https://github.com/rustyardorg/rustyard)
+- Değerlendirme (2026-12-30): **çok aktif** — 14 Aralık 2026'da açıldı; açık PR'ların çoğu kataloğa uygulama ekliyor. Belgeler incelendi, kurulum yapılmadı.
 
 ## Best practices
-- **Senaryo:** Arama → **Nasıl kullanılır:** grep ve ripgrep sonuçlarını gizli dosyalar içeren bir dizinde karşılaştırın.
-- **Senaryo:** Editör → **Nasıl kullanılır:** Zed'e geçmeden önce gerekli eklentileri listeleyin.
-- **Senaryo:** Dağıtım → **Nasıl kullanılır:** Güncellemeyi önce tek kullanıcı hesabında sınayın.
+- **Senaryo:** Araç değiştirmek → **Nasıl kullanılır:** Önce `rustyard compare` ile eksiklere bak, eski aracı silmeden iki hafta yan yana kullan.
+- **Senaryo:** Betik güvenliği → **Nasıl kullanılır:** `rustyard replace` kullanmadan önce otomasyonlarını dene; sorun olursa `restore` ile dön.
+- **Senaryo:** Ajanla kurulum → **Nasıl kullanılır:** Ajanın seçimini uygulamanın GitHub sayfası ve yayıncısıyla karşılaştırmadan onay verme.
+- **Senaryo:** Ekip → **Nasıl kullanılır:** Uygulama sürümlerini yaz ve toplu güncellemeyi önce tek bilgisayarda dene.
 
 ## Alternatifler
-- **Homebrew** — farklı dillerde yazılmış paketler için.
-- **Cargo** — Rust araçlarını kaynaktan derlemek için.
+- **Homebrew** — Rust dışındaki araçları da yöneteceksen.
+- **WinGet / Scoop** — Windows'ta geniş ve yerleşik paket kaynağı istiyorsan.
+- **Cargo** — Rust aracını kaynağından kendin derleyeceksen.
 
 ## Karar özeti
-- ✅ **Kullan:** Bildik araçların Rust karşılıklarını deneyerek seçmek istiyorsanız.
-- ❌ **Kullanma:** Tüm sistem paketlerini tek yerden yönetmeniz gerekiyorsa.
+- ✅ **Kullan:** Bildiğin araçlara Rust alternatifi arıyor ve eksiklerini görerek denemek istiyorsan.
+- ❌ **Kullanma:** Bütün sistem paketlerini tek yerden yönetecek veya kurumsal onaylı bir mağaza arıyorsan.

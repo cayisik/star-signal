@@ -3,39 +3,45 @@
 **Repo:** https://github.com/wespreadjam/openaeo · **Dil:** Python · **Lisans:** MIT
 
 ## Ne işe yarar?
-OpenAEO, alıcıların sorabileceği 20–30 soruyla ürününüzün hangi yanıtlarda önerildiğini inceler. Hatalı fiyatları ve rakiplerin kaynak gösterilen sayfalarını araştırıp düzeltmeleri kanıtlarıyla sıralar.
+OpenAEO, alıcılar yapay zekâya "hangi ürünü kullanmalıyım?" diye sorduğunda ürününün önerilip önerilmediğini inceleyen bir ajan becerisidir. 20-30 gerçekçi soru hazırlar, yanıtları puanlar, yanlış fiyat ve özellikleri siteyle karşılaştırır. Rakiplerin neden önerildiğini araştırıp kanıtlı bir düzeltme listesi verir. Beceriden ayrı okunabilecek yöntem ve örnek olay belgeleri de var.
 
 ## Kullanım alanları
-- Ülkeye göre önerileri karşılaştırmak.
-- Eski fiyat bilgisinin kaynağını bulmak.
-- Rakiplerin geçtiği listeleri belirlemek.
-- Kurulum belgelerini bir ajanla sınamak.
+- Ürününün hangi alıcı sorularında önerildiğini görmek.
+- Yapay zekânın yanlış fiyat bilgisini nereden aldığını bulmak.
+- Rakibin geçtiği liste ve tartışmaları belirlemek.
+- Site içi eksikleri ve metin taslaklarını çıkarmak.
+- Düzeltmeden sonra aynı soruları yeniden ölçmek.
 
 ## Avantajlar
-- Markalı soruları puandan çıkarır.
-- Adın geçmesini, kaynak gösterilmesini ve öneriyi ayırır.
-- Önemli soruları üç kez örnekler.
-- Aynı soru kümesini saklar.
+- **Doğru şeyi ayırıyor:** adın geçmesi, kaynak gösterilmesi ve gerçekten önerilmesi ayrı sayılıyor.
+- **Markalı soru puanı şişirmiyor:** ürün adını zaten içeren sorular hesaba katılmıyor.
+- **Değişkenliği gösteriyor:** önemli sorular üç kez örnekleniyor.
+- **Ücretli panel gerekmez:** Python 3 ve ajan yeterli; yöntem belgeleri becerisiz de kullanılabilir.
+- **MIT lisanslı.**
 
 ## Dezavantajlar
-- Claude dışındaki hizmetlerde elle kopyalama gerekir.
-- Sürekli izleme paneli yoktur.
-- Küçük örneklem tüm pazarı temsil etmez.
-- Yanıtlar oturumlar arasında değişebilir.
+- **"Temiz" Claude testi temiz olmayabilir:** kişisel talimat dosyanda markanın adı varsa yanıtlara sızıyor; kayıt açık ([#11](https://github.com/wespreadjam/openaeo/issues/11)).
+- **Elle iş çok:** ChatGPT, Gemini, Perplexity ve Google yanıtlarını kendin kopyalarsın.
+- **Küçük örnek:** 20-30 soru ve üç tekrar, bütün pazarın eğilimini kanıtlamaz.
+- **Geçmiş ve grafik yok:** otomatik, sürekli izleme Jam'in ayrı hizmetinde.
+- **Raporda reklam var:** sonunda beceriyi Jam'in yaptığını söyleyen, reklam olarak etiketlenmiş not çıkıyor.
+- **Bakım yavaş:** ana dal 1 Aralık'tan beri değişmemiş, düzeltmeler PR olarak bekliyor.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **1.950** · Fork: **188** · Açık issue/PR: **9** · Son commit: [2026-12-01](https://github.com/wespreadjam/openaeo/commit/c2ceed6613c58da37aea4b5e1e4df97f8fb3d659) · Son sürüm: yok · Son push: 2026-12-01 · Arşiv: hayır · [GitHub](https://github.com/wespreadjam/openaeo)
-- Değerlendirme (2026-12-28): aktif
+- **Veri tarihi 2026-12-30:** Yıldız: **1.962** · Fork: **190** · Açık issue/PR: **10** · Son commit: [2026-12-01](https://github.com/wespreadjam/openaeo/commit/c2ceed6613c58da37aea4b5e1e4df97f8fb3d659) · Son sürüm: yok · Son push: 2026-12-01 · Arşiv: hayır · [GitHub](https://github.com/wespreadjam/openaeo)
+- Değerlendirme (2026-12-30): **durgun** — 29 Kasım 2026'da açıldı. Yöntem değerli, ama toplama betiğindeki sorunlar henüz kapanmamış. Belgeler incelendi, denetim yapılmadı.
 
 ## Best practices
-- **Senaryo:** Fiyat hatası → **Nasıl kullanılır:** Alıntılanan sayfayı güncel planla karşılaştırın.
-- **Senaryo:** Yeni pazar → **Nasıl kullanılır:** Aynı bütçeyi koruyup ülkeyi değiştirin.
-- **Senaryo:** Yayın sonrası → **Nasıl kullanılır:** Kaydedilen soruları tekrarlayıp öneri sırasını karşılaştırın.
+- **Senaryo:** Güvenilir ölçüm → **Nasıl kullanılır:** Claude testinden önce kullanıcı talimat dosyanda marka adını ara; mümkünse ayrı bir temiz hesap kullan.
+- **Senaryo:** Fiyat hatası → **Nasıl kullanılır:** Yanlış yanıtın kaynağını bul, önce kendi fiyat sayfanı düz metin ve güncel hâle getir.
+- **Senaryo:** Ülke karşılaştırması → **Nasıl kullanılır:** Soruları aynı tut, yalnız ülkeyi değiştir ve yanıt tarihlerini yaz.
+- **Senaryo:** Düzeltme sonrası → **Nasıl kullanılır:** Tek değişiklik yap, aynı soruları birkaç hafta arayla yinele; bir sıra artışını başarı sayma.
 
 ## Alternatifler
-- GA4 — Yönlendirmeden gelen ziyaretleri ölçmek için.
-- Search Console — Google arama görünürlüğünü izlemek için.
+- **geo-check** — Sitenin botlarca okunup okunmadığını hızlı ve otomatik denetlemek istiyorsan.
+- **claude-seo** — Genel arama optimizasyonu için geniş beceri paketi arıyorsan.
+- **Google Search Console** — Google'daki gerçek sorgu ve tıklamaları ölçeceksen.
 
 ## Karar özeti
-- ✅ **Kullan:** Ürün sayfaları için kanıta dayalı bir düzeltme listesi istiyorsanız.
-- ❌ **Kullanma:** Tüm motorları otomatik ve sürekli izlemek istiyorsanız.
+- ✅ **Kullan:** Yapay zekâ yanıtlarında neden önerilmediğini kanıtlarıyla incelemek için birkaç saat ayırabiliyorsan.
+- ❌ **Kullanma:** Her motoru otomatik izlemek, kesin pazar payı görmek veya elle kopyalama yapmamak istiyorsan.

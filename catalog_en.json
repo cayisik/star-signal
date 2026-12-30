@@ -1701,8 +1701,8 @@
   },
   "infinitary-apps": {
     "subtitle": "A desktop app for coordinating multiple AI agents",
-    "verdict_use": "If you want to review multiple agents’ work in one place.",
-    "verdict_skip": "If you need stable Windows support."
+    "verdict_use": "If you want to gather many agent tasks in one place and step in only at decision points.",
+    "verdict_skip": "If your quota is limited, you want to see every line as it happens, or you need stable Windows support."
   },
   "omega": {
     "subtitle": "A TypeScript framework for long-running agent teams",
@@ -1726,8 +1726,8 @@
   },
   "openaeo": {
     "subtitle": "An agent skill for auditing product recommendations and citations in AI answers",
-    "verdict_use": "You want evidence-backed fixes for product pages.",
-    "verdict_skip": "You need continuous automated monitoring across engines."
+    "verdict_use": "If you can spend a few hours studying, with evidence, why AI answers do not recommend you.",
+    "verdict_skip": "If you want every engine tracked automatically, exact market share, or no manual copying."
   },
   "caramel-2": {
     "subtitle": "An offline English speech model for Apple Silicon",
@@ -1791,8 +1791,8 @@
   },
   "rustyard": {
     "subtitle": "App store for finding Rust alternatives to familiar programs",
-    "verdict_use": "When evaluating Rust replacements for familiar tools.",
-    "verdict_skip": "If you need to manage all system packages in one place."
+    "verdict_use": "If you are looking for Rust alternatives to familiar tools and want to see their gaps before trying them.",
+    "verdict_skip": "If you need one place for all system packages or a company-approved store."
   },
   "openpiano": {
     "subtitle": "Browser player that performs MIDI files on a 3D piano",
@@ -1856,8 +1856,8 @@
   },
   "ProcThreeTree": {
     "subtitle": "TreeGen Studio for editable trees and forest scenes in the browser",
-    "verdict_use": "If you need quick variations of one species.",
-    "verdict_skip": "If you lack WebGL2 or need a scientific growth simulation."
+    "verdict_use": "If you want editable, free and very varied plants for a game or web scene.",
+    "verdict_skip": "If you need botanical accuracy, a Turkish interface, or devices without WebGL2."
   },
   "baku": {
     "subtitle": "Headless Blender scene editing for agents",
@@ -1901,8 +1901,8 @@
   },
   "RustXNG": {
     "subtitle": "Self-hosted Rust server for metasearch and web page extraction",
-    "verdict_use": "If you want search and page reading on one server you control.",
-    "verdict_skip": "If you need hundreds of results from one MCP query."
+    "verdict_use": "If you want to give an agent or app a search and page reading service you run yourself.",
+    "verdict_skip": "If you want to search the whole web without any outside query, or need a complete copy of a page."
   },
   "pmd-rs": {
     "subtitle": "Rust tools for compiling Markdown into PMD files with verifiable page layouts",
@@ -2026,8 +2026,8 @@
   },
   "tear": {
     "subtitle": "Deterministic tests for concurrent operations",
-    "verdict_use": "You need to reproduce intermittent failures in the same order.",
-    "verdict_skip": "You only need latency measurements under load."
+    "verdict_use": "If you want to reproduce \"it happens sometimes\" bugs in the same order and fix them.",
+    "verdict_skip": "If Windows is your main environment, you only need load tests, or have no time to write the system's rules."
   },
   "liquid-glass": {
     "subtitle": "Refractive glass controls for React",
@@ -2051,13 +2051,13 @@
   },
   "universal-brain": {
     "subtitle": "Feature extraction from five kinds of brain recordings with one model",
-    "verdict_use": "If you study feature transfer across recording types.",
-    "verdict_skip": "If you need commercially licensed pretrained weights."
+    "verdict_use": "If you study feature transfer across brain recordings and can validate data carefully.",
+    "verdict_skip": "If you want a commercial product, medical diagnosis, or a ready system that reads a person's thoughts."
   },
   "freedns": {
     "subtitle": "Moderated subdomain registration under your own domain",
-    "verdict_use": "If you review community requests before assigning names.",
-    "verdict_skip": "If record changes must publish immediately."
+    "verdict_use": "If you hand out subdomains to a community and want a person to review every request.",
+    "verdict_skip": "If you need instant registration, NS delegation, a Turkish interface, or a service that needs no upkeep."
   },
   "cpp-3d-styles": {
     "subtitle": "Explore 630 short animations alongside their C++ source",
@@ -2106,8 +2106,8 @@
   },
   "ontology-anything": {
     "subtitle": "Build traceable knowledge graphs from documents",
-    "verdict_use": "If you need a shared schema across documents and traceable links.",
-    "verdict_skip": "If you expect exhaustive relationship extraction without review."
+    "verdict_use": "If you want to gather different documents in one graph and see the source of every fact.",
+    "verdict_skip": "If you expect complete relations without human checks, proven Turkish performance, or a ready knowledge portal."
   },
   "inference-optimization": {
     "subtitle": "A searchable library of language model inference optimizations",
@@ -2226,18 +2226,18 @@
   },
   "re-pixel": {
     "subtitle": "Local image upscaling and restoration on the desktop",
-    "verdict_use": "You want to restore a collection locally.",
-    "verdict_skip": "Missing details must be historically accurate."
+    "verdict_use": "If you want to enlarge photos without the cloud and try different restoration models.",
+    "verdict_skip": "If historical or legal accuracy matters, disk space is short, or you do not want to deal with model licenses."
   },
   "pretrain-index": {
     "subtitle": "A source-linked index of model pretraining techniques",
-    "verdict_use": "You need a sourced shortlist for a pretraining experiment.",
-    "verdict_skip": "You expect a ready-to-run training system."
+    "verdict_use": "If you want to survey pretraining techniques with their sources and evidence levels.",
+    "verdict_skip": "If you want working training code, guaranteed settings, or answers that need no source checks."
   },
   "opentick": {
     "subtitle": "Charting and paper trading terminal",
-    "verdict_use": "You want offline chart practice.",
-    "verdict_skip": "You need native live feeds out of the box or real order routing."
+    "verdict_use": "If you want to learn crypto charts and order types for free with virtual money.",
+    "verdict_skip": "If you need real trading, a reliable backtest, or easy local live data."
   },
   "susuki": {
     "subtitle": "A Rust game engine for stacked pixel art",

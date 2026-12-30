@@ -3,35 +3,45 @@
 **Repo:** https://github.com/infinitary-labs/infinitary-apps · **Language:** TypeScript · **License:** MIT
 
 ## What does it do?
-Tell a coordinator what you need by voice or text. Infinitary delegates tasks to agents and presents decisions alongside supporting evidence on cards.
+Infinitary is a desktop app for managing many AI agents through a single "first mate". You describe the work by typing or speaking; the coordinator plans it and gives each task to an agent in its own working copy. Results return as decision cards instead of long chats. It uses your own Claude, Codex, Grok or Copilot subscription, or an API key.
 
 ## Use cases
-- Prepare tests while investigating a bug.
-- Schedule recurring research.
-- Compare architecture options.
+- Have several bugs in one project solved in parallel.
+- Split research, code and testing among separate agents.
+- See changes that need a decision together with their evidence.
+- Schedule regular work and collect results on cards.
+- Manage a powerful home computer from an iPhone.
 
 ## Pros
-- Mix model providers.
-- Agents can run the project’s own tests.
-- Decision cards summarize risks and changes.
+- **One entry point:** no need to watch every agent session separately.
+- **Separate working copies:** tasks do not directly overwrite each other's files.
+- **It asks before merging:** the default setting waits for your approval.
+- **Open choice of provider:** work goes straight to the provider under your account.
+- **Desktop and phone support,** with MIT-licensed code.
 
 ## Cons
-- Windows support is experimental.
-- Requests go to your provider and may consume quota.
-- Summaries can omit details of code changes.
+- **Parallel agents can be costly:** each task uses your subscription quota or API balance.
+- **A card does not replace code review:** the "no diffs" approach can leave subtle errors behind a summary.
+- **Windows is experimental:** only x64 Windows 11, with an unsigned installer that shows two warnings.
+- **The computer must stay on:** the coordinator stops when the machine sleeps.
+- **Usage data is sent by default:** turn it off under Settings → General → Sharing; the first daily update check is still counted without an ID.
+- **No Turkish README or interface is listed.**
 
 ## Repo health
-- **Data as of 2026-12-28:** Stars: **2,005** · Forks: **448** · Open issues/PRs: **1,618** · Last commit: [2026-12-28](https://github.com/infinitary-labs/infinitary-apps/commit/5b566f66fbe828d16b479db6ffff3478a766a79e) · Latest release: [v0.8.22](https://github.com/infinitary-labs/infinitary-apps/releases/tag/v0.8.22) (2026-12-26) · Last push: 2026-12-28 · Archived: no · [GitHub](https://github.com/infinitary-labs/infinitary-apps)
-- Assessment (2026-12-28): Active. Alpha builds of v0.8.23 are also available.
+- **Data as of 2026-12-30:** Stars: **2,124** · Forks: **482** · Open issues/PRs: **1732** · Last commit: [2026-12-30](https://github.com/infinitary-labs/infinitary-apps/commit/80fc388efecb3701b57df46b35603885c48a28dc) · Latest release: [v0.8.23](https://github.com/infinitary-labs/infinitary-apps/releases/tag/v0.8.23) (2026-12-28) · Last push: 2026-12-30 · Archived: no · [GitHub](https://github.com/infinitary-labs/infinitary-apps)
+- Assessment (2026-12-30): **very active** — opened on November 19, 2026, with many items opened each day. The pace is high, but bugs in card and task states are also frequent. The documentation was reviewed; the app was not installed.
 
 ## Best practices
-- **Scenario:** Bug → **How to use:** Ask for a failing test and rerun it after the fix.
-- **Scenario:** Review → **How to use:** Compare the risks on the card with the file changes.
+- **Scenario:** First job → **How to use:** Give two small tasks in a harmless repo and check spending and the branch differences produced.
+- **Scenario:** Fixing a bug → **How to use:** Ask for a test that shows the bug first. Before approving the card, look at the same test and the real file diff yourself.
+- **Scenario:** Cost → **How to use:** Limit parallel tasks and assign cheaper models to simple work.
+- **Scenario:** Privacy → **How to use:** Turn off Sharing at first launch and note which project goes to which provider.
 
 ## Alternatives
-- **Codex CLI** — for a single terminal task.
-- **LangGraph** — for programming custom workflows.
+- **orca** — If you want to manage agents in separate worktrees more directly.
+- **herdr** — If watching several agents in terminal panes is enough.
+- **Codex CLI / Claude Code** — If you work with one agent on one task.
 
 ## Verdict summary
-- ✅ **Use:** If you want to review multiple agents’ work in one place.
-- ❌ **Skip:** If you need stable Windows support.
+- ✅ **Use:** If you want to gather many agent tasks in one place and step in only at decision points.
+- ❌ **Skip:** If your quota is limited, you want to see every line as it happens, or you need stable Windows support.

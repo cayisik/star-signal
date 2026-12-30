@@ -3,37 +3,45 @@
 **Repo:** https://github.com/RustXNG/RustXNG · **Dil:** Rust · **Lisans:** AGPL-3.0
 
 ## Ne işe yarar?
-RustXNG birden fazla kaynaktan sonuçları sıralar. Seçtiğiniz sayfanın metnini, bağlantılarını ve üst verilerini aynı sunucudan alabilirsiniz.
+RustXNG, birden çok arama kaynağını tek sonuç listesinde birleştiren ve sayfaları okunabilir metne çeviren bir sunucudur. Kendi bilgisayarında çalışır; web arayüzü, HTTP API ve ajanlar için MCP aynı programda bulunur. API anahtarı olmadan başlar, Exa veya Tavily gibi hizmetlerin anahtarını sonradan ekleyebilirsin. Daha derin araştırma için çok sorgulu bir kip de var.
 
 ## Kullanım alanları
-- Teknik belgelerde örnek aramak.
-- Bir okuma listesi için Markdown üretmek.
-- Bir asistana MCP üzerinden kaynak okutmak.
+- Kendi ajanına web araması eklemek.
+- Teknik belgelerden Markdown metin çıkarmak.
+- Aynı soruyu birkaç arama kaynağında karşılaştırmak.
+- Yerel belge dizininde dışarı istek göndermeden aramak.
+- Python veya TypeScript uygulamasından arama yapmak.
 
 ## Avantajlar
-- Web arayüzü, HTTP API ve MCP tek çalıştırılabilir dosyada gelir.
-- Başlangıç için API anahtarı gerekmez.
-- MCP aramasında puanın bileşenlerini görebilirsiniz.
+- **Tek program:** arama, okuma, web arayüzü, API ve MCP birlikte.
+- **Güvenli varsayılan:** yalnız yerel adreste açılır; sayfa çekerken özel ağ adreslerini reddeder.
+- **Sıralama açıklanabilir:** `explain: true` puanın nereden geldiğini gösterir.
+- **Yerel seçenek:** `clean` profili yalnız kendi dizinini kullanır.
+- **Çok platform:** Linux, macOS, Windows ve Docker paketleri var.
 
 ## Dezavantajlar
-- Dış kaynaklar sorgularınızı görebilir.
-- MCP araması en fazla on sonuç verir.
-- MCP’de `read_page` aynı oturumdaki arama sonuçlarıyla sınırlıdır.
+- **Yerel sunucu gizli arama demek değildir:** varsayılan profilde sorgun dış arama kaynaklarına gider.
+- **Sayfa bölümü kaybolabilir:** "cookie" veya "ad" ile başlayan başlıklar yanlışlıkla atılabiliyor ([#281](https://github.com/RustXNG/RustXNG/issues/281)).
+- **Bazı dillerde kodlama sorunu:** Japonca eski kodlamalı sayfalar dizine bozuk yazılabiliyor (#283).
+- **İstek sınırı hatası:** uzun sorgu yazarken öneriler arama hakkını tüketip 429 verebiliyor (#279).
+- **MCP sınırlı:** en çok 10 sonuç döner; sayfa okuma aynı oturumda bulunan adreslerle sınırlı.
+- **AGPL-3.0:** değiştirilmiş sürümü ağdan sunarsan kaynak paylaşma koşullarını incelemelisin.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **1.758** · Fork: **138** · Açık issue/PR: **2** · Son commit: [2026-12-28](https://github.com/RustXNG/RustXNG/commit/3f9d24b80c979967372dc741515a6e62b41b082e) · Son sürüm: [v1.7.0](https://github.com/RustXNG/RustXNG/releases/tag/v1.7.0) (2026-12-28) · Son push: 2026-12-28 · Arşiv: hayır · [GitHub](https://github.com/RustXNG/RustXNG)
-- Değerlendirme (2026-12-28): Aktif. [Eski depo](https://github.com/sahenjp/RustXNG-old) arşivlendi ve geliştirme buraya taşındı.
+- **Veri tarihi 2026-12-30:** Yıldız: **1.781** · Fork: **143** · Açık issue/PR: **11** · Son commit: [2026-12-30](https://github.com/RustXNG/RustXNG/commit/6d5d422a2e829cc3a1f51e1cfbe6d6f8352667e3) · Son sürüm: [v1.9.1](https://github.com/RustXNG/RustXNG/releases/tag/v1.9.1) (2026-12-30) · Son push: 2026-12-30 · Arşiv: hayır · [GitHub](https://github.com/RustXNG/RustXNG)
+- Değerlendirme (2026-12-30): **aktif** — 18 Ekim 2026'da açıldı, sürümler ve düzeltmeler düzenli. Belgeler ve açık kayıtlar incelendi, arama kalitesi ölçülmedi.
 
 ## Best practices
-- **Senaryo:** Sıralama → **Nasıl kullanılır:** Aynı sorguda `explain: true` ile ilk üç sonucu karşılaştırın.
-- **Senaryo:** Uzun belge → **Nasıl kullanılır:** İlgili bölümleri seçmek için `read_page` çağrısına bir sorgu ekleyin.
-- **Senaryo:** Kaynak kontrolü → **Nasıl kullanılır:** Markdown ile bağlantıları birlikte alın ve alıntıyı özgün sayfada doğrulayın.
+- **Senaryo:** Ajan bağlantısı → **Nasıl kullanılır:** `rustxng setup` çalıştır, MCP'yi stdio ile bağla ve sonuçtaki kaynak adresini zorunlu tut.
+- **Senaryo:** Belge okuma → **Nasıl kullanılır:** Önemli teknik sayfada çıkan Markdown'ı asıl sayfanın başlıklarıyla karşılaştır; eksik bölüm olabilir.
+- **Senaryo:** Gizlilik → **Nasıl kullanılır:** Hassas arama için `--profile clean` ve kendi dizinini kullan.
+- **Senaryo:** Ağa açma → **Nasıl kullanılır:** Erişim anahtarı koy, izinli host listesini sınırla ve sürümü sabitle.
 
 ## Alternatifler
-- **SearXNG** — tarayıcıda çok kaynaklı arama için.
-- **Trafilatura** — bilinen adreslerden makale metni çıkarmak için.
-- **Meilisearch** — kendi belge dizininizi sorgulamak için.
+- **SearXNG** — Daha uzun geçmişli, tarayıcı odaklı bir meta arama istiyorsan.
+- **Trafilatura** — Adresini bildiğin sayfadan yalnız metin çıkaracaksan.
+- **Meilisearch** — Web'i değil kendi içeriğini aratacaksan.
 
 ## Karar özeti
-- ✅ **Kullan:** Aramayı ve sayfa okumayı kendi sunucunda birleştirmek istiyorsan.
-- ❌ **Kullanma:** MCP üzerinden tek sorguda yüzlerce sonuç gerekiyorsa.
+- ✅ **Kullan:** Ajanına veya uygulamana kendi yönettiğin arama ve sayfa okuma hizmeti vermek istiyorsan.
+- ❌ **Kullanma:** Dış kaynağa hiç sorgu göndermeden tüm web'i aramak veya sayfanın eksiksiz kopyasını almak istiyorsan.
