@@ -3,35 +3,45 @@
 **Repo:** https://github.com/Rover1218/PixelPerch · **Language:** Rust · **License:** MIT
 
 ## What does it do?
-A panel at the top of the screen provides music controls, notes and clipboard history. A glass dock can be enabled separately.
+PixelPerch adds a small panel with the time to the top of a Windows screen. Point at it to open music, search, clipboard history, notes, calendar, a file shelf and quick settings. You can also enable a glass-look dock in place of the taskbar, plus its own Start, Search and Alt+Tab screens. These extra parts are off at first.
 
 ## Use cases
-- Move files between windows.
-- Pin frequently used text.
-- Review time spent in apps.
+- Manage music, volume and brightness in one place.
+- Drop a file on the panel and pick it up in another window.
+- Pin frequently used text in the clipboard.
+- See how long you use each app.
+- Simplify the Windows interface step by step.
 
 ## Pros
-- Keeps the Windows taskbar by default.
-- Supports x64 and ARM64.
-- Lets you choose tray icons.
+- **Small:** the file is about 3 MB, with 50-70 MB of memory reported when every part is on.
+- **Reversible:** every feature has a switch, and turning it off restores Windows' own interface.
+- **A Turkish interface and video guide** are available.
+- **No account or tracking:** data stays in one folder on the PC.
+- **A portable version** and x64 and ARM64 packages exist.
 
 ## Cons
-- Windows 10 and ARM64 support are recent additions.
-- Clipboard history can retain sensitive text.
-- The Microsoft Store edition costs money.
+- **Do not use an old version:** releases before 1.4.1 had two security problems, fixed in the current one.
+- **The GitHub installer is unsigned:** SmartScreen warns, and Smart App Control may block it entirely. The Store version costs $1.99.
+- **Notifications need a trust permission:** an administrator approval adds a special certificate to the PC; uninstalling removes it.
+- **The clipboard may hold secrets:** copied passwords and personal text can stay in history.
+- **Trouble with virtual desktops:** the dock may miss a window on another desktop and open a new process ([#497](https://github.com/Rover1218/PixelPerch/issues/497)).
+- **Graphics lag:** stutter is reported on systems with two graphics cards ([#506](https://github.com/Rover1218/PixelPerch/issues/506)).
 
 ## Repo health
-- **Data as of 2026-12-28:** Stars: **2,364** · Forks: **238** · Open issues/PRs: **15** · Last commit: [2026-12-28](https://github.com/Rover1218/PixelPerch/commit/d593700863bc7b14939ebeab5210da4be3ade865) · Latest release: [v1.4.1](https://github.com/Rover1218/PixelPerch/releases/tag/v1.4.1) (2026-12-27) · Last push: 2026-12-28 · Archived: no · [GitHub](https://github.com/Rover1218/PixelPerch)
-- Assessment (2026-12-28): Active. The developer recommends 1.4.1 for two security fixes.
+- **Data as of 2026-12-30:** Stars: **3,055** · Forks: **275** · Open issues/PRs: **74** · Last commit: [2026-12-29](https://github.com/Rover1218/PixelPerch/commit/b5407edbb6a10d535ee1f5accb7b3f9725551793) · Latest release: [v1.4.2](https://github.com/Rover1218/PixelPerch/releases/tag/v1.4.2) (2026-12-28) · Last push: 2026-12-29 · Archived: no · [GitHub](https://github.com/Rover1218/PixelPerch)
+- Assessment (2026-12-30): **very active** — opened on December 7, 2026, aiming for weekly updates. The README and open items were reviewed; it was not installed on Windows.
 
 ## Best practices
-- **Scenario:** First run → **How to use:** Try the panel alone before enabling the dock in Settings → Taskbar.
-- **Scenario:** Presentation → **How to use:** Review clipboard history before sharing your screen.
+- **Scenario:** First setup → **How to use:** Use only the panel first. Enable the dock, Start and Alt+Tab a day apart so the source of any problem is clear.
+- **Scenario:** Safe download → **How to use:** Take it only from GitHub or the Microsoft Store and update anything older than 1.4.1 at once.
+- **Scenario:** Screen sharing → **How to use:** Clear or turn off the clipboard and notification tabs before a meeting.
+- **Scenario:** Gaming PC → **How to use:** Test fullscreen and dual graphics card behavior in one game first.
 
 ## Alternatives
-- **Flow Launcher** — keyboard launching.
-- **Rainmeter** — customizable desktop widgets.
+- **Flow Launcher** — If you only want to find apps and files by keyboard.
+- **Rainmeter** — If you will place customizable meters on the desktop.
+- **PowerToys** — If leaner tools maintained by Microsoft are enough.
 
 ## Verdict summary
-- ✅ **Use:** You want music and file tools in one Windows panel.
-- ❌ **Skip:** You only need app search.
+- ✅ **Use:** If you want music, clipboard, notes and quick settings together in one small panel on Windows.
+- ❌ **Skip:** If you use a managed work PC, unsigned apps are forbidden, or you only need search.

@@ -1706,18 +1706,18 @@
   },
   "omega": {
     "subtitle": "A TypeScript framework for long-running agent teams",
-    "verdict_use": "If you build event-driven agents with a shared budget.",
-    "verdict_skip": "If a single model call completes the job."
+    "verdict_use": "If you are building TypeScript agents that run for days, wake on events and share a budget.",
+    "verdict_skip": "If a single model call is enough, Windows is your main environment, or you want an API that stays unchanged for months."
   },
   "opensky": {
     "subtitle": "A voice and text assistant for controlling desktop apps",
-    "verdict_use": "If you want voice guidance across applications.",
-    "verdict_skip": "If you need full desktop control on Sway."
+    "verdict_use": "If you want to direct your desktop by voice and choose between local and cloud models yourself.",
+    "verdict_skip": "If you need full control on Sway/niri, a Turkish interface, or long unattended jobs."
   },
   "nanolize": {
     "subtitle": "Agent tools for simplifying codebases and producing Blender scenes",
-    "verdict_use": "You can compare rendered output as you simplify code.",
-    "verdict_skip": "You want to run the full film example on CPU alone."
+    "verdict_use": "If you want to shrink a well-tested project in a measured way or teach an agent leaner habits.",
+    "verdict_skip": "If you have no tests, plan to run the film setup on one laptop, or cannot limit agent spending."
   },
   "popost": {
     "subtitle": "An agent skill that turns social links into editable video and image projects",
@@ -1736,8 +1736,8 @@
   },
   "blender-anything": {
     "subtitle": "An agent skill for building Blender scenes to scale from phone footage",
-    "verdict_use": "If you want an editable draft from footage and a reference length.",
-    "verdict_skip": "If fabrication requires verified precision measurements."
+    "verdict_use": "If you want to turn a room or facade into an editable Blender model and see the measurement error.",
+    "verdict_skip": "If you need manufacturing dimensions, one-click results, or places full of trees and reflections."
   },
   "PaperDraw": {
     "subtitle": "An agent workflow for figures and tables in LaTeX papers",
@@ -2036,18 +2036,18 @@
   },
   "anneal": {
     "subtitle": "Verifying Rust behavior with Lean 4",
-    "verdict_use": "You have Lean experience and a critical Rust function to study.",
-    "verdict_skip": "You need automatic production sign-off."
+    "verdict_use": "If your team knows Lean and is studying a small, critical Rust function in depth.",
+    "verdict_skip": "If you want automatic security approval, quick setup, or a mature tool covering all of Rust."
   },
   "quant-trading-math": {
     "subtitle": "A Python guide to quantitative trading mathematics",
-    "verdict_use": "You want to learn risk metrics through code.",
-    "verdict_skip": "You need a ready-made execution bot."
+    "verdict_use": "If you want to learn risk and strategy math through code and are willing to question its results.",
+    "verdict_skip": "If you would base a real-money decision on one command or want a ready trading bot."
   },
   "PixelPerch": {
     "subtitle": "A pop-out Windows panel and optional taskbar replacement",
-    "verdict_use": "You want music and file tools in one Windows panel.",
-    "verdict_skip": "You only need app search."
+    "verdict_use": "If you want music, clipboard, notes and quick settings together in one small panel on Windows.",
+    "verdict_skip": "If you use a managed work PC, unsigned apps are forbidden, or you only need search."
   },
   "universal-brain": {
     "subtitle": "Feature extraction from five kinds of brain recordings with one model",
@@ -2061,8 +2061,8 @@
   },
   "cpp-3d-styles": {
     "subtitle": "Explore 630 short animations alongside their C++ source",
-    "verdict_use": "If you want to adapt a visual reference in C++.",
-    "verdict_skip": "If you need a drag-and-drop timeline."
+    "verdict_use": "If you will make a C++ short film with an agent and want to start from code for a finished look.",
+    "verdict_skip": "If you use only Windows, do not want to compile code, or need a long-form editor."
   },
   "ACE-Music-V1-Flash": {
     "subtitle": "Local music generation from descriptions and lyrics",
@@ -2201,23 +2201,23 @@
   },
   "tern": {
     "subtitle": "A persistent terminal workspace with built-in file viewers",
-    "verdict_use": "If you review code and logs together in persistent panes.",
-    "verdict_skip": "If you only need a server-side text interface."
+    "verdict_use": "If you want terminal, files and agents in one persistent workspace you can open from different devices.",
+    "verdict_skip": "If you want a plain terminal, a tool that runs only over SSH, or a guarantee of no relay."
   },
   "bob": {
     "subtitle": "A scriptable 3D engine with feedback for coding agents",
-    "verdict_use": "If an agent will generate model variants from scripts.",
-    "verdict_skip": "If you want to sculpt geometry directly with a mouse."
+    "verdict_use": "If you want an agent to produce parts you describe in conversation and correct its own geometry mistakes.",
+    "verdict_skip": "If you need mouse-based modeling or production-approved engineering calculations."
   },
   "OpenUltron": {
     "subtitle": "Voice assistance and screen control for Windows and Android",
-    "verdict_use": "If you can supervise voice-driven actions on screen.",
-    "verdict_skip": "If critical actions must run unattended."
+    "verdict_use": "If you want to try the same free voice assistant on Windows and Android and use screen control under supervision.",
+    "verdict_skip": "If you need Turkish commands, Mac/iPhone support, or a setup that takes no technical knowledge."
   },
   "frame-rust": {
     "subtitle": "Live wallpapers from video and Live2D models on Windows",
-    "verdict_use": "If you mix videos and Live2D assets on Windows.",
-    "verdict_skip": "If you need proven support across Linux desktops."
+    "verdict_use": "If you want videos, Live2D and existing scenes in one free Windows app.",
+    "verdict_skip": "If every Workshop scene must match exactly or you need trouble-free Linux support."
   },
   "grad": {
     "subtitle": "Tools to fine-tune, evaluate and deploy task-specific models",

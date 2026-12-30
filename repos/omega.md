@@ -3,35 +3,45 @@
 **Repo:** https://github.com/future-agi/omega · **Dil:** TypeScript · **Lisans:** Apache-2.0
 
 ## Ne işe yarar?
-Omega bir hedefi uzman ajanlara paylaştırır ve ilerlemeyi oturumlar arasında saklar. Bir zamanlama veya webhook geldiğinde ekip kaldığı yerden çalışabilir.
+Omega, saatler veya günler süren işler için yapay zekâ ajan ekipleri kurmaya yarayan bir TypeScript çatısıdır. Bir hedef, bütçe ve sınır verirsin; işi uzman ajanlara böler, ilerlemeyi saklar, zamanlama veya webhook geldiğinde uyanır ve çökmeden sonra kaldığı yerden sürer. Komut satırı, sunucu ve görsel Studio birlikte gelir. Python'dan yalnız çalışan bir Omega sunucusuna istemciyle bağlanılır.
 
 ## Kullanım alanları
-- Haftalık rapor derlemek.
-- Yeni talepleri sınıflandırmak.
-- Uzun araştırmaları alt konulara bölmek.
+- Her hafta veri toplayıp rapor hazırlayan bir ekip çalıştırmak.
+- Gelen talepleri webhook ile alıp sınıflandırmak.
+- Uzun bir araştırmayı alt konulara ayırıp paralel yürütmek.
+- Birden çok ajanın harcamasını tek bütçeye bağlamak.
+- Slack veya WhatsApp olayına tepki veren sürekli bir ajan kurmak.
 
 ## Avantajlar
-- Ekip ortak harcama sınırı kullanabilir.
-- Bellek depoları değiştirilebilir.
-- Kesintiden sonra görev sürdürülebilir.
+- **Uzun işe göre tasarlanmış:** dayanıklı iş akışı ve oturumlar arası bellek çekirdekte.
+- **Anahtarsız denenir:** `echo` modeli kurulumu ve Studio'yu ücret ödemeden sınatır.
+- **Sağlayıcıya bağlı değil:** README 33 model sağlayıcısı, 30 bellek deposu ve 400 bağlayıcı sayıyor.
+- **Geri dönüş kolay:** sürümler SHA-256 ile doğrulanıyor, `omega update rollback` eskiye döndürüyor.
+- **Docker yığını** yalnız yerel adrese bağlanır ve ayrı erişim anahtarları kullanır.
 
 ## Dezavantajlar
-- npm kurulumu Node.js 22.18+ ister.
-- Linux kabuk yalıtımı kullanıcı ad alanlarına bağlıdır.
-- CI Linux x64 üzerinde çalışıyor, macOS kapsamı eksik.
+- **Öğrenmesi ağır:** 44 TypeScript paketi, topluluk, sürü, Studio ve iş akışı kavramları var; küçük bir ajan için fazla.
+- **Platform eşitsiz:** CI Linux x64'te çalışıyor; macOS için CI yok, Windows desteği kısmi.
+- **Beklenmedik fatura:** ortamda Google Cloud hizmet anahtarı varsa ve model seçilmemişse sohbet o projeyi ücretlendirir.
+- **Yeniden deneme kusuru:** bağlantıda reddedilen model isteğinin tekrar gönderilmediği bildirilmiş ([#1013](https://github.com/future-agi/omega/issues/1013)).
+- **Başarı sayıları kendisinden:** token tasarrufu ve değerlendirme sonuçları projenin iç ölçümü.
+- **Çok hızlı değişiyor:** iki günde birden fazla küçük sürüm atlayabiliyor.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **7.048** · Fork: **155** · Açık issue/PR: **127** · Son commit: [2026-12-27](https://github.com/future-agi/omega/commit/5b82a030ed72fd9f5fc92b6a71b95264686d288e) · Son sürüm: [v1.15.3](https://github.com/future-agi/omega/releases/tag/v1.15.3) (2026-12-27) · Son push: 2026-12-28 · Arşiv: hayır · [GitHub](https://github.com/future-agi/omega)
-- Değerlendirme (2026-12-28): Aktif. Hedef sistemde kabuk yalıtımını doğrulayın.
+- **Veri tarihi 2026-12-30:** Yıldız: **7.902** · Fork: **174** · Açık issue/PR: **136** · Son commit: [2026-12-30](https://github.com/future-agi/omega/commit/31f064b6658ba5e624ab6ae83791b8068f557ff0) · Son sürüm: [v1.17.1](https://github.com/future-agi/omega/releases/tag/v1.17.1) (2026-12-30) · Son push: 2026-12-30 · Arşiv: hayır · [GitHub](https://github.com/future-agi/omega)
+- Değerlendirme (2026-12-30): **çok aktif** — 10 Aralık 2026'da açıldı, 1.17 sürümüne üç haftada geldi. Hız iyi, ama sürüm sabitlemeden kullanmak riskli. README incelendi, çalıştırılmadı.
 
 ## Best practices
-- **Senaryo:** Bütçe → **Nasıl kullanılır:** Tek rapor için harcama sınırı koyup ajan başına tüketimi izleyin.
-- **Senaryo:** Kurtarma → **Nasıl kullanılır:** Deneme işini yarıda durdurup yeniden başlatın ve yinelenen çıktıları kontrol edin.
+- **Senaryo:** İlk kurulum → **Nasıl kullanılır:** `omega chat --backend echo "hello there"` ile başla, sonra `omega init app` örneğini Studio'da aç.
+- **Senaryo:** Maliyet → **Nasıl kullanılır:** Modeli açıkça belirt, tek işe küçük bütçe koy ve ajan başına harcamayı izle.
+- **Senaryo:** Kurtarma testi → **Nasıl kullanılır:** Zararsız bir işi yarıda öldürüp yeniden başlat; aynı e-postayı veya kaydı iki kez üretip üretmediğine bak.
+- **Senaryo:** Üretim → **Nasıl kullanılır:** Sürümü sabitle, gizli bilgileri ajan görevlerinden ayır ve dış etkili adımlara insan onayı koy.
 
 ## Alternatifler
-- **LangGraph** — açıkça tanımlı durum geçişleri için.
-- **Temporal** — dayanıklı iş akışları için.
+- **LangGraph** — Durum geçişlerini açıkça çizdiğin, daha yaygın bir çatı istiyorsan.
+- **Temporal** — Yapay zekâdan bağımsız, olgun dayanıklı iş akışı gerekiyorsa.
+- **Doğrudan model SDK'sı** — Tek istek ve birkaç araç işi çözüyorsa.
 
 ## Karar özeti
-- ✅ **Kullan:** Olaylarla uyanan ve ortak bütçe kullanan ajanlar geliştiriyorsan.
-- ❌ **Kullanma:** Tek bir model çağrısı işi bitiriyorsa.
+- ✅ **Kullan:** TypeScript ile günlerce süren, olaylarla uyanan ve ortak bütçeli ajanlar geliştiriyorsan.
+- ❌ **Kullanma:** Tek model çağrısı yetiyorsa, Windows ana ortamınsa veya aylarca değişmeyen bir API arıyorsan.

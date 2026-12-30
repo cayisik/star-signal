@@ -3,39 +3,45 @@
 **Repo:** https://github.com/NVlabs/nanolize · **Language:** Python · **License:** Apache-2.0
 
 ## What does it do?
-Nanolize rewrites a project with less code and compares its output with the original. Nano Code2Video coordinates agents that turn a scene brief into Blender code, review the result and render it.
+nanolize is a three-part agent toolkit published by an NVIDIA research team. The main tool rewrites a codebase with less code and compares the behavior you want to keep with the original. The `nano-coding` skill helps an agent write lean code from the start. Nano Code2Video manages agents that turn a scene brief into Blender code and a film.
 
 ## Use cases
-- Trim a sample project for a class.
-- Reduce duplication in video generation code.
-- Compare output across resolutions.
-- Generate a short product shot from a brief.
+- Simplify a bloated project in a separate worktree.
+- Reduce needless layers written by an agent in a new project.
+- Shrink the script behind a code-generated video without breaking the picture.
+- Bring a sample project down to a readable size for teaching.
+- Produce a Blender film on a Slurm cluster.
 
 ## Pros
-- The simplification skills work independently.
-- Checks support visual similarity and exact matching.
-- The default video check compares audio bit for bit.
-- A CPU trial uses no model credits.
+- **It leaves your files alone:** the rewrite happens in an isolated worktree.
+- **It compares behavior:** you choose the capabilities to keep; for video, picture and sound are checked.
+- **Skills can be used separately:** copy them without a cluster or background service.
+- **Strong published results:** an average 45.3% fewer tokens is reported across 9 Python repos and 58.8% across 14 multi-language ones.
+- **It does not hide the cost:** model and GPU use for the sample films is given in a table.
 
 ## Cons
-- The full film example requires Linux and Slurm.
-- The example uses four CUDA GPUs on one node.
-- Agent sessions incur charges.
-- The single-size default can miss errors at other aspect ratios.
+- **Take care on macOS:** a user reports that a job opened hundreds of processes and crashed the system three times in a day; the item is open ([#114](https://github.com/NVlabs/nanolize/issues/114)).
+- **Film production can be very expensive:** a 30-second example shows about $704 in model cost and a 422-second film $15,585, excluding GPU charges.
+- **A heavy film setup:** it needs Linux, Slurm and four CUDA GPUs on one node.
+- **Only the behavior you choose is preserved:** a feature you did not test can disappear silently.
+- **Late failure on large repos:** past a 32 MiB record limit a job may fail after 20-34 minutes ([#116](https://github.com/NVlabs/nanolize/issues/116)).
+- **No releases are published,** and agent sessions are billed separately.
 
 ## Repo health
-- **Data as of 2026-12-28:** Stars: **4,288** · Forks: **341** · Open issues/PRs: **17** · Last commit: [2026-12-28](https://github.com/NVlabs/nanolize/commit/b4292d07a5d67f74cca8da7407df8e01201b9c31) · Latest release: none · Last push: 2026-12-28 · Archived: no · [GitHub](https://github.com/NVlabs/nanolize)
-- Assessment (2026-12-28): active
+- **Data as of 2026-12-30:** Stars: **4,563** · Forks: **373** · Open issues/PRs: **30** · Last commit: [2026-12-30](https://github.com/NVlabs/nanolize/commit/8e7d3a89d32c5876847bc0dd93efb474f0e287f9) · Latest release: none · Last push: 2026-12-30 · Archived: no · [GitHub](https://github.com/NVlabs/nanolize)
+- Assessment (2026-12-30): **active** — opened on December 4, 2026, with fixes continuing. The savings come from the team's own examples. The documentation and reports were read; the tool was not run.
 
 ## Best practices
-- **Scenario:** First run → **How to use:** Check dependencies with nanolize doctor.
-- **Scenario:** Multiple formats → **How to use:** Select sizes=all for portrait and landscape delivery.
-- **Scenario:** Archiving → **How to use:** Use accept=exact when output must match exactly.
+- **Scenario:** Cheapest start → **How to use:** Install only the `nano-coding` skill and look at the before/after difference on a small task.
+- **Scenario:** Existing repo → **How to use:** Run `nanolize doctor`, supply a clean Git copy and select one by one the behaviors that must not be lost.
+- **Scenario:** macOS → **How to use:** Until the item is closed, keep parallelism low, close other heavy work or run it on a Linux machine.
+- **Scenario:** Video project → **How to use:** Do not settle for one size; use `sizes=all` for vertical and horizontal delivery and `accept=exact` for identical output.
 
 ## Alternatives
-- Blender Python API — For programming scenes by hand.
-- Remotion — For templated video in React.
+- **ponytail** — If you only want a light skill that makes an agent write less code.
+- **cinecode** — If you want to make a short film in code without a cluster.
+- **Manual refactoring** — If you want to see every step in a critical project with weak tests.
 
 ## Verdict summary
-- ✅ **Use:** You can compare rendered output as you simplify code.
-- ❌ **Skip:** You want to run the full film example on CPU alone.
+- ✅ **Use:** If you want to shrink a well-tested project in a measured way or teach an agent leaner habits.
+- ❌ **Skip:** If you have no tests, plan to run the film setup on one laptop, or cannot limit agent spending.
