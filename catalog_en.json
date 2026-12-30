@@ -2403,5 +2403,10 @@
     "subtitle": "A local video dubbing editor for translation, narration and on-screen text",
     "verdict_use": "If you have suitable hardware and want to adapt your own videos into Turkish locally, editing voices and captions together.",
     "verdict_skip": "If you need a Turkish interface, Intel Mac support or one commercial license covering every model."
+  },
+  "CorridorKey2.0": {
+    "subtitle": "A local video tool that extracts foreground color and opacity separately from green and blue screen footage",
+    "verdict_use": "If you have a compatible NVIDIA GPU and want to process alpha and foreground color separately on difficult screen shots while checking the results frame by frame.",
+    "verdict_skip": "If you need to run the main branch on Apple Silicon alone or plan to offer paid inference without a separate agreement."
   }
 }

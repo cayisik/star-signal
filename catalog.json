@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-30 17:22",
+  "generated": "2026-12-30 21:52",
   "source": "repos/*.md",
-  "count": 481,
+  "count": 482,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -2048,6 +2048,27 @@
       "verdict_skip": "Ham çıktıların yerelde saklanması yasaksa.",
       "theme": "ajan",
       "file": "repos/context-mode.md"
+    },
+    {
+      "slug": "CorridorKey2.0",
+      "name": "CorridorKey2.0",
+      "title": "CorridorKey2.0 — Yeşil ve mavi perde çekimlerinden ön plan rengini ve saydamlık maskesini ayrı çıkaran yerel video aracı",
+      "url": "https://github.com/nikopueringer/CorridorKey2.0",
+      "language": "Python",
+      "license": "Corridor Key Licence 2.0 (ek koşullu CC BY-NC-SA 4.0)",
+      "summary": "Bir oyuncunun yeşil perde önünde hızla başını çevirdiğini düşünün. Saçların arasından fon görünür, hareket eden teller bulanıklaşır ve omuzlara yeşil ışık yansır. Oyuncunun çevresini keskin bir çizgiyle keserseniz ince teller kaybolur. Çizgiyi biraz genişletirseniz bu kez yeni arka planın üzerinde yeşil bir hale kalır. CorridorKey 2.0 her pikselde ön planın ne kadar görünür olduğunu ve o bölgenin…",
+      "use_cases": [
+        "Reklam çekimi. Rüzgârda uçuşan saçların ve hareket bulanıklığının yeni fon üzerinde nasıl göründüğünü müşteri onayından önce kısa bir bölümde sınayın.",
+        "Sanal stüdyo. Aynı sunucuyu farklı dekorlara yerleştirirken ön planı ve alfayı bir kez üretip her dekor için yeniden kullanın.",
+        "Görsel efekt ekibi. Sanatçının kare kare çizdiği kaba maskeyi rehber olarak verip elle düzeltilecek sorunlu kareleri belirleyin.",
+        "Toplu işleme. Bir çekim günündeki klipleri klasörden işleyin. İlk kare maskelerini başlatıcının tanıdığı <klip>FrameHint.png adıyla görüntülerin yanına koyun."
+      ],
+      "health": "Son commit: 2026-10-15 · Yıldız: 2436 · Açık issue: 0 · Son sürüm: GitHub Release yok · Değerlendirme: Durgun. 30 Aralık 2026 tarihli kontrolde GitHub’ın gösterdiği 20 açık kaydın tamamı birleştirme isteğiydi. Son değişiklik iletişim bilgilerini güncelliyor. Apple Silicon desteği ve otomatik bellek hesabı düzeltmesi henüz ana dalda yok. İkinci kayıtta 32 GB RTX 5090 üzerinde ilk çalıştırmada bellek hatası bildirilmiş. Bu inceleme 485f5e9 koduna ve belgelere dayanıyor. Model çalıştırılmadı, hız ve görüntü kalitesi bağımsız ölçülmedi.",
+      "stars": null,
+      "verdict_use": "Uyumlu NVIDIA kartınız varsa ve zor perde çekimlerinde alfa ile ön plan rengini ayrı işleyip sonucu kare kare denetlemek istiyorsanız.",
+      "verdict_skip": "Yalnızca Apple Silicon üzerinde ana dalı çalıştırmanız gerekiyorsa veya modeli ayrı bir anlaşma olmadan ücretli servise dönüştürmeyi planlıyorsanız.",
+      "theme": "video",
+      "file": "repos/CorridorKey2.0.md"
     },
     {
       "slug": "cpp-3d-styles",
