@@ -3,47 +3,47 @@
 **Repo:** https://github.com/jonathanmuller/NoModem · **Language:** C · **License:** AGPL-3.0
 
 ## What does it do?
-
-The project explores cellular signal processing without a separate modem chip. Its receiver displays public cell broadcasts. Connection results come from controlled lab experiments.
+NoModem turns the Wi-Fi radio of the roughly $5 ESP32-S3 chip into a software-defined radio and processes 3G, 4G and 5G signals without a separate modem chip. The chip can act both as a phone joining a network and as a small cell that phones join. SIM data is supplied as a file instead of a physical card (SoftSIM). The easiest part to use is the scanner that lists nearby 4G and 5G cells: it only listens and needs no SIM. The parts that transmit are meant only for a shielded lab, over cable.
 
 ## Use cases
-
-- Introduce cellular broadcasts in class
-- Evaluate low data rates
-- Study embedded signal processing
-- Compare the maturity of 4G and 5G experiments
+- Learn which 4G and 5G cells are nearby, with their frequencies and signal strength.
+- Show in class how mobile networks work, using a cheap board.
+- Study embedded signal processing through a real example.
+- Try protocols with a test SIM and test phone in an authorized lab.
+- Explore whether low-rate sensor links could become possible later.
 
 ## Pros
-
-- The receiver example needs no SIM.
-- Transmission is off by default.
-- A standard S3 development board suffices.
-- The progress table distinguishes partial results.
+- **No extra hardware:** an ordinary ESP32-S3 board and a USB cable are enough for the scanner, and it can be flashed from Chrome or Edge.
+- **Safe default:** transmitting is off in every build, and the scanner has no transmit code at all.
+- **Honest about its state:** the table separates features confirmed with other makers' equipment, partly working ones and missing ones.
+- **The 4G side is surprisingly far along:** in a lab it kept its address in 9 of 9 ten-minute runs on a 20 MHz base station.
+- **Familiar interface:** once connected it is a normal ESP-IDF network interface, and sockets work as on Wi-Fi.
 
 ## Cons
-
-- It lacks radio certification.
-- Other ESP32 models are unsupported.
-- Throughput is a few kilobytes per second.
-- Coverage is limited to roughly 1840–2780 MHz.
+- **Using it on real networks is not legal:** unauthorized transmission is an offense almost everywhere and can disturb real phones. The project supports only a shielded, cabled lab.
+- **Not ready for products:** there is no radio certification; the README says to use a certified modem in anything you sell.
+- **Very slow:** the measured 4G cell speed is about 6 kB/s down and 4 kB/s up. Fine for sensors and messages, not for video.
+- **No phone calls:** they do not work at all on 4G and 5G, and only partly on its own 3G cell with a program on a PC. Emergency calls are impossible.
+- **The 5G phone side is early:** 2 of 14 features are confirmed, and a lab network refused the card on two tries.
+- **Narrow coverage:** only the ESP32-S3 and about 1840–2780 MHz. Bands below that range stay invisible.
+- **AGPL-3.0:** you must share the source of anything built on it, even when it is only used over a network.
 
 ## Repo health
-
-- **Data as of 2026-12-28:** Stars: **12,171** · Forks: **1,664** · Open issues/PRs: **6** · Last commit: [2026-12-28](https://github.com/jonathanmuller/NoModem/commit/a140ce155fbf24f758f333d22f143d9d42302f5e) · Latest release: none · Last push: 2026-12-28 · Archived: no · [GitHub](https://github.com/jonathanmuller/NoModem)
-- Assessment (2026-12-28): active.
+- **Data as of 2026-12-30:** Stars: **12,391** · Forks: **1,691** · Open issues/PRs: **11** · Last commit: [2026-12-30](https://github.com/jonathanmuller/NoModem/commit/3e602a32e8dd66a1a2e1490d56e4fc08376ab8ea) · Latest release: none · Last push: 2026-12-30 · Archived: no · [GitHub](https://github.com/jonathanmuller/NoModem)
+- Assessment (2026-12-30): **active and experimental** — opened on December 17, 2026, changing daily, with no releases. The developer writes that lab access is only occasional. This review is based on the documentation; it was not tried on hardware.
 
 ## Best practices
-
-- **Scenario:** Teaching → **How to use:** Stick to the passive receiver example.
-- **Scenario:** Sensor planning → **How to use:** Compare daily data volume with reported throughput.
-- **Scenario:** Results review → **How to use:** Distinguish the 12-minute 5G trial from long-term stability testing.
+- **Scenario:** Classroom demo → **How to use:** Flash only the cell scanner and compare `scan 1`, `scan 3` and `scan 7`. If nothing appears, try near a window and run `selftest`.
+- **Scenario:** Sharing results → **How to use:** Hide the cell identity and area code in scan output; they reveal where you are.
+- **Scenario:** Lab experiment → **How to use:** Do not enable transmission without a shielded setup, cables, permitted frequencies and a test SIM. Protect the SoftSIM file like a password and never publish the `private/` folder.
+- **Scenario:** Planning a sensor project → **How to use:** Compare your daily data volume with a few kilobytes per second; go into the field today with a certified modem.
+- **Scenario:** Reproducibility → **How to use:** There are no releases, so note the commit you used; measurements can change between builds.
 
 ## Alternatives
-
-- **TinyGSM** — For sending sensor data through a supported external modem.
-- **ESP-IDF Wi-Fi** — For sensors on a local network.
+- **TinyGSM** — If you want a sensor link that works today with an external certified modem.
+- **ESP-IDF Wi-Fi** — If your devices are within reach of a local network.
+- **srsRAN** — If you will build a full 4G/5G lab with a computer and real software-defined radio hardware.
 
 ## Verdict summary
-
-- ✅ **Use:** If you are studying passive cellular reception on ESP32-S3.
-- ❌ **Skip:** If you need a certified product or high throughput.
+- ✅ **Use:** If you want to learn about mobile networks, passively scan nearby cells, or do research in an authorized lab.
+- ❌ **Skip:** If you need a product that works in the field, cheap internet, phone calls or a fast connection.

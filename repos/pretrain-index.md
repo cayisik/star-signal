@@ -1,6 +1,6 @@
 # pretrain-index — Model ön eğitimi için kaynak bağlantılı yöntem dizini
 
-**Repo:** https://github.com/Sudhendra/pretrain-index · **Dil:** TypeScript · **Lisans:** CC0-1.0
+**Repo:** https://github.com/Sudhendra/pretrain-index · **Dil:** TypeScript · **Lisans:** CC0-1.0 (bilgi tabanı ve eski kod); yeni kod katkıları MIT
 
 ## Ne işe yarar?
 Her Markdown kaydı bir tekniğin ayarlarını, uygulama ayrıntılarını ve kısa deneme önerilerini toplar. İlişki grafiği benzer yöntemlere geçiş sağlar.

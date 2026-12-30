@@ -1,6 +1,6 @@
 # openwaka — Ekip sohbetlerinden ortak dosya ve uygulamalarla çalışan yapay zekâ asistanı
 
-**Repo:** https://github.com/openwaka/openwaka · **Dil:** TypeScript · **Lisans:** OpenWaka License
+**Repo:** https://github.com/setall-ai/setall · **Dil:** TypeScript · **Lisans:** OpenWaka License
 
 ## Ne işe yarar?
 OpenWaka ekip üyelerinin aynı araçları ve belgeleri sohbet üzerinden kullanmasını sağlar. Slack konuşmasında bir üyenin başlattığı işi bir başkası sürdürebilir. Özel konuşmalar ayrı tutulur.
@@ -24,7 +24,7 @@ OpenWaka ekip üyelerinin aynı araçları ve belgeleri sohbet üzerinden kullan
 - Tek kurulumda birden fazla ekip barındırmak ticari lisans gerektirir.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-28:** Yıldız: **302** · Fork: **38** · Açık issue/PR: **28** · Son commit: [2026-12-28](https://github.com/openwaka/openwaka/commit/4b2248be748dbbbff00e932c9e724b5b93a192f3) · Son sürüm: [v2026.12.28-23](https://github.com/openwaka/openwaka/releases/tag/v2026.12.28-23) (2026-12-28) · Son push: 2026-12-28 · Arşiv: hayır · [GitHub](https://github.com/openwaka/openwaka)
+- **Veri tarihi 2026-12-28:** Yıldız: **302** · Fork: **38** · Açık issue/PR: **28** · Son commit: [2026-12-28](https://github.com/setall-ai/setall/commit/4b2248be748dbbbff00e932c9e724b5b93a192f3) · Son sürüm: [v2026.12.28-23](https://github.com/setall-ai/setall/releases/tag/v2026.12.28-23) (2026-12-28) · Son push: 2026-12-28 · Arşiv: hayır · [GitHub](https://github.com/setall-ai/setall)
 - Değerlendirme (2026-12-28): aktif. Docker ile üretim ortamı arasında özellik farkları var.
 
 ## Best practices

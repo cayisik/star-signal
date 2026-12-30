@@ -1,6 +1,6 @@
 # pretrain-index — A source-linked index of model pretraining techniques
 
-**Repo:** https://github.com/Sudhendra/pretrain-index · **Language:** TypeScript · **License:** CC0-1.0
+**Repo:** https://github.com/Sudhendra/pretrain-index · **Language:** TypeScript · **License:** CC0-1.0 (knowledge base and earlier code); new code contributions MIT
 
 ## What does it do?
 Each Markdown entry collects settings, implementation notes and short trial suggestions for a technique. A graph connects related methods.

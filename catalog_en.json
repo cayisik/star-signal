@@ -1696,8 +1696,8 @@
   },
   "humanoit": {
     "subtitle": "3D character creation, hair grooming and garment design in a browser",
-    "verdict_use": "If you iterate on bodies and clothing together.",
-    "verdict_skip": "If you need cloth simulation entirely in a browser."
+    "verdict_use": "If you want to try a character's face, hair and clothing together and accept frequent changes in a young tool.",
+    "verdict_skip": "If you need cloth simulation without installing anything, a settled production pipeline, or character files whose license is clear in one line."
   },
   "infinitary-apps": {
     "subtitle": "A desktop app for coordinating multiple AI agents",
@@ -1721,8 +1721,8 @@
   },
   "popost": {
     "subtitle": "An agent skill that turns social links into editable video and image projects",
-    "verdict_use": "You build reusable campaigns from your own assets.",
-    "verdict_skip": "You plan to offer multi-tenant SaaS without written permission."
+    "verdict_use": "If you want to adapt a post format you like to your own content quickly and keep editing the result as code and layers.",
+    "verdict_skip": "If you will offer Popost to customers as a service, do not want to pay for models, or are looking for a fully original visual language."
   },
   "openaeo": {
     "subtitle": "An agent skill for auditing product recommendations and citations in AI answers",
@@ -1846,8 +1846,8 @@
   },
   "NoModem": {
     "subtitle": "Experimental 4G and 5G research on ESP32-S3",
-    "verdict_use": "If you are studying passive cellular reception on ESP32-S3.",
-    "verdict_skip": "If you need a certified product or high throughput."
+    "verdict_use": "If you want to learn about mobile networks, passively scan nearby cells, or do research in an authorized lab.",
+    "verdict_skip": "If you need a product that works in the field, cheap internet, phone calls or a fast connection."
   },
   "figOS": {
     "subtitle": "An operating system for round touchscreen ESP32-S3 boards",
@@ -2031,8 +2031,8 @@
   },
   "liquid-glass": {
     "subtitle": "Refractive glass controls for React",
-    "verdict_use": "You want glass effects for selected React interactions.",
-    "verdict_skip": "You need Vue support or CSS-only rendering."
+    "verdict_use": "If you want to highlight a few interactions with a real glass effect in an interface built on React 19 and Tailwind v4.",
+    "verdict_skip": "If you use Vue/Svelte, need low GPU use on weak devices, or plan to cover the whole interface in glass."
   },
   "anneal": {
     "subtitle": "Verifying Rust behavior with Lean 4",
@@ -2066,8 +2066,8 @@
   },
   "ACE-Music-V1-Flash": {
     "subtitle": "Local music generation from descriptions and lyrics",
-    "verdict_use": "If you want vocal demos on your own hardware.",
-    "verdict_skip": "If you lack both disk space for local setup and an API key for online use."
+    "verdict_use": "If you have a suitable graphics card or an Apple silicon Mac and want to generate vocal drafts locally and fix them section by section.",
+    "verdict_skip": "If you will build a music generation service, use it without a license in a company above USD 500,000 in revenue, or expect a flawless recording on the first try."
   },
   "lumo-code": {
     "subtitle": "Terminal coding agent with data masking and change review",
@@ -2351,8 +2351,8 @@
   },
   "benson": {
     "subtitle": "A voice assistant that operates apps on your screen",
-    "verdict_use": "If you want voice control with visual walkthroughs.",
-    "verdict_skip": "If every action must wait until you finish speaking."
+    "verdict_use": "If you want everyday desktop work done by voice, with your own API key and your approval on critical steps.",
+    "verdict_skip": "If screenshots must never reach any provider, you use an Intel Mac, or every action must wait until the command is finished."
   },
   "ZeroKit": {
     "subtitle": "A Swift library for drawing macOS and iOS interfaces directly with Metal",

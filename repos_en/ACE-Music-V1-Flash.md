@@ -1,41 +1,51 @@
 # ACE-Music-V1-Flash — Local music generation from descriptions and lyrics
 
-**Repo:** https://github.com/ACE-Music/ACE-Music-V1-Flash · **Language:** JavaScript · **License:** Apache-2.0
+**Repo:** https://github.com/ACE-Music/ACE-Music-V1-Flash · **Language:** JavaScript · **License:** Apache-2.0 (code); model weights under a separate community license
 
 ## What does it do?
-It generates vocal or instrumental tracks from a description and optional lyrics. Playback can start while the model generates the music.
+ACE Music V1 Flash is a music model that runs on your own computer and creates vocal or instrumental songs from a short description and optional lyrics. It produces 48 kHz stereo tracks up to 10 minutes long, and you can start listening while the song is still being written. It comes as a desktop app, web page, command line, HTTP API and agent skill. You can have a section rewritten, edit the melody as a score, split the audio into stems or prepare a video.
 
 ## Use cases
-- Song demos
-- Podcast intros
-- Game score sketches
-- Testing different vocal languages
+- Turn a song idea into a demo with vocals.
+- Draft original music for a podcast, game or video.
+- Regenerate only a few seconds of a song (`acemusic replace`).
+- Try the same song in another genre or tempo (`acemusic remix`).
+- Separate vocals, drums and bass and edit them in your own music software.
+- Let an agent or your own app generate music through the local API.
 
 ## Pros
-- 48 kHz stereo output.
-- Up to ten minutes per track.
-- The project reports vocals in 30 languages.
-- MLX, PyTorch and C++ options.
+- **Local and fast:** the project reports a 3 min 40 s song finishing in 55 seconds, with first audio after 4.4 seconds on an RTX 5090 and 10.7 on an M5 Max.
+- **Broad hardware support:** there are Apple silicon, NVIDIA, AMD, Vulkan and CPU paths, plus a separate low-memory mode for 8 GB graphics cards.
+- **An editable process:** you can replace sections and adjust melody and chords in ABC notation without starting over.
+- **Multilingual:** vocals are reported in 30 languages.
+- **Strong in its own tests:** at 83.28 on WildSongBench it leads the open models compared; only Mureka 9 (83.94) is higher. This is the developer's own measurement.
+- **No claim on generated songs:** the license leaves the use of and responsibility for outputs to you.
 
 ## Cons
-- Needs about 13 GB of disk.
-- GPU configurations start at 8 GB of VRAM.
-- Speed varies by hardware.
-- Apache-2.0 covers code, weights have a separate community license.
+- **The weights are not fully free:** an organization with annual revenue above USD 500,000 needs a separate written license. Offering a service whose main purpose is music generation needs permission whatever the revenue.
+- **Required link:** a product that makes the model available to others must show "ACE Music" linked to acemusic.ai on its music screen. You do not have to add it to individual audio files.
+- **No training on outputs:** the license forbids using the songs to train another AI model.
+- **Needs space and memory:** the model files take about 13 GB; an 8 GB card works only in staged mode, and out-of-memory reports are open.
+- **Rough edges on Windows:** a warm-up failure ([#336](https://github.com/ACE-Music/ACE-Music-V1-Flash/issues/336)) and a crash in the lyric-writing model ([#350](https://github.com/ACE-Music/ACE-Music-V1-Flash/issues/350)) have been reported.
+- **Results are not stable:** there are open items about buzzing in quiet parts, sections ending early and inconsistent generation.
+- **No copyright guarantee:** you have to check the rights for voice imitation, covers and lyrics.
 
 ## Repo health
-- **Data as of 2026-12-28:** Stars: **8,462** · Forks: **458** · Open issues/PRs: **60** · Last commit: [2026-12-28](https://github.com/ACE-Music/ACE-Music-V1-Flash/commit/d97b8501184b23875ed4c2020cc124cb450aef24) · Latest release: [v0.4.3](https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/tag/v0.4.3) (2026-12-28) · Last push: 2026-12-28 · Archived: no · [GitHub](https://github.com/ACE-Music/ACE-Music-V1-Flash)
-- Assessment (2026-12-28): Active, still on 0.x releases.
+- **Data as of 2026-12-30:** Stars: **8,379** · Forks: **483** · Open issues/PRs: **69** · Last commit: [2026-12-30](https://github.com/ACE-Music/ACE-Music-V1-Flash/commit/340bf2c0946e80950cea51f3fda30b63469ddf6a) · Latest release: [v0.4.3](https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/tag/v0.4.3) (2026-12-28) · Last push: 2026-12-30 · Archived: no · [GitHub](https://github.com/ACE-Music/ACE-Music-V1-Flash)
+- Assessment (2026-12-30): **very active, early release** — opened on December 11, 2026, still 0.x, with fixes arriving quickly. The high number of open items reflects both interest and installation problems. The documentation and license were read; the model was not run, and the speed and quality figures are the project's own.
 
 ## Best practices
-- **Scenario:** Demo → **How to use:** Start with a short chorus.
-- **Scenario:** Capacity → **How to use:** Measure time to first audio separately from total generation time.
-- **Scenario:** Publication → **How to use:** Check the weight license and rights to the lyrics.
+- **Scenario:** First try → **How to use:** Listen to the online version before installing. Locally, start with a built-in example (`acemusic run --example 009 -o duet.flac`), then move to your own description.
+- **Scenario:** Weak graphics card → **How to use:** Use staged mode on an 8 GB card, generate a short chorus first and measure your own machine with `acemusic profile`.
+- **Scenario:** Fixing a section → **How to use:** Do not regenerate the whole song; use `acemusic replace SONG --from 28 --to 33` to redo only the problem part.
+- **Scenario:** Commercial product → **How to use:** Before launch, check the revenue threshold, service type and link requirement in the license text, and get legal advice for a company.
+- **Scenario:** A song you will publish → **How to use:** Keep the description, seed and version as JSON, document the rights for lyrics and reference audio, and listen to the whole result on headphones.
 
 ## Alternatives
-- MusicGen — for short musical ideas
-- Suno — for hosted song generation
+- **music-skill** — If you do not need vocals and want instrumental music whose every note you can edit as MIDI.
+- **Suno** — If you want to generate songs in the cloud without installing anything.
+- **MusicGen** — If a small, well-known open model is enough for research.
 
 ## Verdict summary
-- ✅ **Use:** If you want vocal demos on your own hardware.
-- ❌ **Skip:** If you lack both disk space for local setup and an API key for online use.
+- ✅ **Use:** If you have a suitable graphics card or an Apple silicon Mac and want to generate vocal drafts locally and fix them section by section.
+- ❌ **Skip:** If you will build a music generation service, use it without a license in a company above USD 500,000 in revenue, or expect a flawless recording on the first try.

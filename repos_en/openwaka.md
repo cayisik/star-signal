@@ -1,6 +1,6 @@
 # openwaka — A team chat assistant that works with shared files and apps
 
-**Repo:** https://github.com/openwaka/openwaka · **Language:** TypeScript · **License:** OpenWaka License
+**Repo:** https://github.com/setall-ai/setall · **Language:** TypeScript · **License:** OpenWaka License
 
 ## What does it do?
 OpenWaka gives team members access to common tools and documents through chat. A colleague can continue work started by another member in a Slack thread. Direct conversations stay separate.
@@ -24,7 +24,7 @@ OpenWaka gives team members access to common tools and documents through chat. A
 - Hosting multiple teams in one deployment requires a commercial license.
 
 ## Repo health
-- **Data as of 2026-12-28:** Stars: **302** · Forks: **38** · Open issues/PRs: **28** · Last commit: [2026-12-28](https://github.com/openwaka/openwaka/commit/4b2248be748dbbbff00e932c9e724b5b93a192f3) · Latest release: [v2026.12.28-23](https://github.com/openwaka/openwaka/releases/tag/v2026.12.28-23) (2026-12-28) · Last push: 2026-12-28 · Archived: no · [GitHub](https://github.com/openwaka/openwaka)
+- **Data as of 2026-12-28:** Stars: **302** · Forks: **38** · Open issues/PRs: **28** · Last commit: [2026-12-28](https://github.com/setall-ai/setall/commit/4b2248be748dbbbff00e932c9e724b5b93a192f3) · Latest release: [v2026.12.28-23](https://github.com/setall-ai/setall/releases/tag/v2026.12.28-23) (2026-12-28) · Last push: 2026-12-28 · Archived: no · [GitHub](https://github.com/setall-ai/setall)
 - Assessment (2026-12-28): active. Docker and production differ in capabilities.
 
 ## Best practices
