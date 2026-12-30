@@ -1,6 +1,6 @@
 # Star Signal kataloğu
 
-> Üretildi: 2026-12-28 17:07 · Kaynak: `repos/*.md` (474 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-30 06:26 · Kaynak: `repos/*.md` (475 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
@@ -11,7 +11,7 @@
 | Finans ve trading | 12 |
 | Güvenlik ve OSINT | 16 |
 | Web arama ve tarayıcı | 23 |
-| Hafıza ve bilgi tabanı | 17 |
+| Hafıza ve bilgi tabanı | 18 |
 | Model ve veri | 40 |
 | Ajan becerileri ve harness | 98 |
 | Medya ve dosya | 13 |
@@ -235,12 +235,13 @@ _Arama, scraping, tarayıcı otomasyonu_
 - **Turnitout-Humanizer** — Turnitout, "AI kullanmadan" (100% kural tabanlı) metinleri yeniden yazarak AI dedektörlerinde (Turnitin, GPTZero, CopyLeaks, ZeroGPT) ve benzerlik… · [repo](https://github.com/AhmadHassan-BTed/Turnitout-Humanizer) · HTML · yok (özel/proprietary lisans) · ⭐ 13.223
 - **Webxtract** — Webxtract verdiğiniz HTML içinde başlığı, yazarı, tarihi ve ana metni yerel olarak belirler. Metni doğrudan kullanabilir veya Markdown olarak… · [repo](https://github.com/taehnkim/webxtract) · JavaScript · MIT · ⭐ 990
 
-## Hafıza ve bilgi tabanı (17)
+## Hafıza ve bilgi tabanı (18)
 _Ajan hafızası, RAG, doküman arama, ikinci beyin_
 
 - **agentmemory** — Kodlama ajanları (Claude Code, Cursor, Codex, Gemini CLI, OpenCode, Copilot CLI vb.) her oturumda her şeyi unutur. agentmemory arka planda çalışan… · [repo](https://github.com/rohitg00/agentmemory) · TypeScript · Apache-2.0 · ⭐ 31.050
 - **avenoxbeyin** — Notlarınız Markdown dosyası olarak Obsidian kasasında kalır; ajan (Claude Code, Codex, Antigravity, Kiro, OpenCode, OMP, Pi, Hermes) her oturumda… · [repo](https://github.com/avenoxai/avenoxbeyin) · Python (~%97, 53 modül / ~33 bin satır) + Shell/PowerShell kurulum · MIT · ⭐ 1.505
 - **cdyforever-how-to-live-better** — Bu repo yeni bir içerik üretmez; eternity4719/HowToLiveBetter (arşivde: repos/HowToLiveBetter.md) kitabını tek bir index.html dosyasına derleyip… · [repo](https://github.com/cdyforever/how-to-live-better) · HTML · yok (README: Unlicense / kamu malı) · ⭐ 15.646
+- **cera** — Cera, her proje için bir "tablet" tutar (~/.cera/tablets/*.md): kısa aktif bölüm + aranabilir arşiv. Claude Code, Claude Desktop, Codex, Cursor… · [repo](https://github.com/lingobuilds/cera) · TypeScript · MIT · ⭐ 18
 - **claude-mem** — Ajanların oturumlar arası bağlam kaybını çözmeyi hedefliyor. Ajan çalışırken yaptığı işleri yakalıyor, bir AI ile sıkıştırıp saklıyor ve yeni oturum… · [repo](https://github.com/thedotmack/claude-mem) · TypeScript · Apache-2.0 · ⭐ 123.768
 - **DigUp** — Bilgisayarındaki fotoğraf, PDF, belge, ses, video ve kodu ne gösterdiklerine/ne söylediklerine göre arıyor. Google DeepMind'ın EmbeddingGemma 2… · [repo](https://github.com/ARahim3/DigUp) · Swift (+ Rust, Tauri, JavaScript) · MIT · ⭐ 7.121
 - **dsh-auto-memory** — DSH için "proaktif çağrışımsal hafıza" iddiasındaki bir eklenti. Modelin araç çağırmasını beklemeden konuşmayı host tarafında izliyor, ilgili anıyı… · [repo](https://github.com/Aik358/dsh-auto-memory) · JavaScript · BSD-3-Clause · ⭐ 217

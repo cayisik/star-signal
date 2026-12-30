@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-28 17:07",
+  "generated": "2026-12-30 06:26",
   "source": "repos/*.md",
-  "count": 474,
+  "count": 475,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -1208,6 +1208,28 @@
       "verdict_skip": "Sana kaynak kod/editörlük, garanti lisans netliği, sürüme bağlı sürüm/API veya Türkçe/İngilizce içerik gerekiyorsa; sorunların hızlı kapatıldığı olgun bir topluluk repoyu bekliyorsan (bu bir ayna/sunum katmanı; asıl iş upstream'de).",
       "theme": "hafiza",
       "file": "repos/cdyforever-how-to-live-better.md"
+    },
+    {
+      "slug": "cera",
+      "name": "cera",
+      "title": "cera — MCP ajanlarına kısa proje haritası, arşiv araması ve görev devri sunan yerel ortak bellek katmanı",
+      "url": "https://github.com/lingobuilds/cera",
+      "language": "TypeScript",
+      "license": "MIT",
+      "summary": "Cera, her proje için bir \"tablet\" tutar (~/.cera/tablets/*.md): kısa aktif bölüm + aranabilir arşiv. Claude Code, Claude Desktop, Codex, Cursor, Antigravity, Gemini CLI, Windsurf ve MCP uyumlu her ajan bu ortak yerel belleği paylaşır; ajan tam tableti her seferinde açmak yerine kısa bir harita/özet (brief) okur, değişenleri kontrol eder, eski notlar arşive taşar ve görevler ajanlar arasında…",
+      "use_cases": [
+        "Birden çok ajan arasında proje devamlılığı: Codex'in yazdığı kararı Claude Code sonraki oturumda ham döküm yerine brief ile devralır (\"son karar\", \"tercihler\", kendisine adresli görev)",
+        "Tekrarlı açılış maliyetini düşürme: her oturumda tam bellek dökümü yerine lite/standart brief + since revizyonuyla sadece değişeni alma",
+        "Ajanlar arası iş devri: cera_handoff ile görev atama, received/working ile sahiplenme, doneId ile tamamlama; tablet başına kilit eşzamanlı yazmayı serileştirir",
+        "Uzun projede eski kararı bulma: taşan notlar arşive gider, anahtar kelime indeksi + [[proje]] referansları + tablet#id ile tam kayıt; opsiyonel çok dilli MiniLM ile ~anlam araması",
+        "Görsel denetim ve ölçüm: cera ui konsolunda tabletler ve bağlı ajanlar, cera doctor ile bağlantı durumu ve yerel token tasarruf tahmini"
+      ],
+      "health": "Veri tarihi 2026-12-30: Yıldız: 18 · Fork: 5 · Açık issue: 0 · Açık PR: 8 · Son commit: 2026-12-29 · Son sürüm: v0.1.2 (2026-12-29) · Son push: 2026-12-29 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif ama çok genç — 29 Aralık'ta açıldı, aynı gün üç sürüm (v0.1.2'de 57 yerel test geçtiği yazıyor); CI üç işletim sisteminde Node 22 koşuyor, tek birleştirilmiş katkıcı ve bekleyen 8 PR ile tempo tek kişiye bağlı.",
+      "stars": 18,
+      "verdict_use": "Tek makinede birden çok MCP ajanını aynı projede dönüşümlü kullanıyor, her oturumda bağlamı yeniden anlatmak token/zaman yiyorsa ve pilotla başlayıp doctor/konsolla izleyeceksen; hafif, yerel, 4 araçlı ortak bellek istiyorsan.",
+      "verdict_skip": "Bir günlük v0.1.2'yi tek geliştiriciyle kritik/çok kullanıcılı işin tek bellek kaynağı yapacaksan; çok cihaz senkronu şartsa (PR #4 açık); düz metin varsayılanı ya da anahtar kaybı riskini kaldıramayacaksan; ya da tek ajanlı küçük projede CLAUDE.md yeterliyse.",
+      "theme": "hafiza",
+      "file": "repos/cera.md"
     },
     {
       "slug": "chat-demo",

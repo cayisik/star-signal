@@ -2368,5 +2368,10 @@
     "subtitle": "An agent skill for documenting scope and delivery before coding",
     "verdict_use": "If people and agents need a shared phased plan tied to requirements.",
     "verdict_skip": "If you have a small fix or nobody to review stages."
+  },
+  "cera": {
+    "subtitle": "local-first shared memory for MCP agents with a compact project map, searchable archive and task handoffs",
+    "verdict_use": "If you rotate several MCP agents on one machine over the same project, re-explaining context each session costs real tokens/time, and you will start with a pilot watched via doctor/console — wanting lightweight, local, four-tool shared memory.",
+    "verdict_skip": "If a one-day-old v0.1.2 with a single maintainer would become the only memory source for critical or multi-user work; if multi-device sync is a hard requirement (PR #4 open); if plaintext-by-default or key-loss risk is unacceptable; or if CLAUDE.md already suffices for a single-agent small project."
   }
 }
