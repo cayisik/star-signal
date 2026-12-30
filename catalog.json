@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30 16:09",
+  "generated": "2026-12-30 16:12",
   "source": "repos/*.md",
   "count": 480,
   "themes": {
@@ -1138,7 +1138,8 @@
         "Ajanın hazırladığı raporu ekipçe düzeltmek.",
         "Sunum ve tabloya noktası belli yorum bırakmak.",
         "Özel ağda ortak beyaz tahta kullanmak.",
-        "Eski rapor sürümünü geri açmak."
+        "Eski rapor sürümünü geri açmak.",
+        "Ürün ekibinin üç tasarım yönünü aynı tuvalde tartışması."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 272 · Fork: 25 · Açık issue/PR: 16 · Son commit: 2026-12-29 · Son sürüm: latest (2026-12-29) · Son push: 2026-12-29 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif — 4 Aralık 2026'da açıldı, \"latest\" etiketiyle dağıtılıyor; performans ve veri alanı PR'ları bekliyor. Belgeler incelendi, sunucu kurulmadı.",
       "stars": 272,
@@ -1421,7 +1422,8 @@
         "Eve varış bildirimi almak.",
         "Birlikte yapılan yolculuğu geçmişte görmek.",
         "Telefonun kapandığı veya sinyal kaybettiği anı ayırmak.",
-        "Farklı telefon markalarını aynı aile haritasında toplamak."
+        "Farklı telefon markalarını aynı aile haritasında toplamak.",
+        "Okul gezisinde ortak buluşma noktasına varışı görmek."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 262 · Fork: 35 · Açık issue/PR: 6 · Son commit: 2026-12-30 · Son sürüm: v0.9.8.22 (2026-12-28) · Son push: 2026-12-30 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): çok aktif — 10 Aralık 2026'da açıldı, 0.9.8.22 yayımlandı. Belgeler ve kayıtlar incelendi, konum sistemi kurulmadı.",
       "stars": 262,
@@ -2297,7 +2299,8 @@
         "Fiyat sayfasındaki dikkat sırasını düzeltmek.",
         "Ayarlar ekranı için bağımsız görüş almak.",
         "Yeni ve eski tasarımı kör karşılaştırmak.",
-        "Kod değiştirmeden arayüz denetimi yapmak."
+        "Kod değiştirmeden arayüz denetimi yapmak.",
+        "Tasarımcının bulunmadığı küçük ekipte ilk eleştiri listesini çıkarmak."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 267 · Fork: 22 · Açık issue/PR: 1 · Son commit: 2026-12-12 · Son sürüm: yok · Son push: 2026-12-12 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): durgun — 12 Aralık 2026'da açıldı ve aynı gün son kez değişti. Belgeler incelendi, hakem turu çalıştırılmadı.",
       "stars": 267,
@@ -4420,7 +4423,8 @@
         "C'de bellek sahipliğini öğrenmek.",
         "Dizi, kuyruk ve liste yazarak mülakata çalışmak.",
         "Valgrind ile bellek sızıntısı bulmak.",
-        "Kendi küçük C yardımcı kitaplığını kurmak."
+        "Kendi küçük C yardımcı kitaplığını kurmak.",
+        "Üniversitede veri yapıları dersinin yanında haftalık ödev yapmak."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 278 · Fork: 76 · Açık issue/PR: 2 · Son commit: 2026-12-22 · Son sürüm: yok · Son push: 2026-12-22 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): eğitim projesi — 15 Aralık 2026'da açıldı, son değişiklik 22 Aralık. İş parçacığı ve Stack önerileri bekliyor. Belgeler incelendi, alıştırmalar çözülmedi.",
       "stars": 278,
@@ -5394,7 +5398,8 @@
         "Kod değişikliğini terminalde inceleyerek yaptırmak.",
         "E-posta ve anahtarları istekten önce maskelemek.",
         "Oturum kaydının değişmediğini kontrol etmek.",
-        "OpenAI uyumlu veya yerel modelle çalışmak."
+        "OpenAI uyumlu veya yerel modelle çalışmak.",
+        "CI içinde API anahtarıyla tek seferlik klasör özeti almak."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 309 · Fork: 23 · Açık issue/PR: 13 · Son commit: 2026-12-15 · Son sürüm: yok · Son push: 2026-12-15 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): ana dal durgun — 10 Aralık 2026'da açıldı, son değişiklik 15 Aralık. GitHub sürümü yok, paketler Proton'dan geliyor. Belgeler ve kayıtlar incelendi, ajan kurulmadı.",
       "stars": 309,
@@ -5766,7 +5771,8 @@
         "Veriden hareketli grafik üretmek.",
         "Kod ile kısa başlık animasyonu yapmak.",
         "Videodan kapak karesi almak.",
-        "Ajana TSX ile video taslağı hazırlatmak."
+        "Ajana TSX ile video taslağı hazırlatmak.",
+        "Haftalık JSON verisinden aynı biçimde kısa grafik klip çıkarmak."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 293 · Fork: 13 · Açık issue/PR: 4 · Son commit: 2026-12-09 · Son sürüm: v0.1.2 (2026-12-09) · Son push: 2026-12-09 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): durgun — 9 Aralık 2026'da açıldı ve aynı gün son kez değişti. Belgeler ve kayıtlar incelendi, video üretilmedi.",
       "stars": 293,
@@ -5940,7 +5946,8 @@
         "Web sahnesinde etkileşimli kumaş kullanmak.",
         "Karakterin kıyafetine temas hareketi eklemek.",
         "Yumuşak oyuncak veya yastık benzetimi yapmak.",
-        "WebGPU fizik yöntemlerini araştırmak."
+        "WebGPU fizik yöntemlerini araştırmak.",
+        "Çevrimiçi mağazada giysinin kısa hareketini etkileşimli göstermek."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 260 · Fork: 28 · Açık issue/PR: 1 · Son commit: 2026-12-22 · Son sürüm: yok · Son push: 2026-12-22 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif araştırma kitaplığı — 7 Aralık 2026'da açıldı, son değişiklik 22 Aralık, sürüm yok. Belgeler ve kayıt incelendi, benzetim çalıştırılmadı.",
       "stars": 260,
@@ -6417,7 +6424,8 @@
         "Etkileşimli sergi veya portfolyo sahnesi yapmak.",
         "Fotoğraftaki lamba ve hava durumunu değiştirmek.",
         "WebGPU ışık ve bitki hareketini öğrenmek.",
-        "Tek görsel üzerine drone veya araç eklemek."
+        "Tek görsel üzerine drone veya araç eklemek.",
+        "Mağaza vitrininin gece ve yağmurdaki görünümünü ziyaretçiye değiştirtmek."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 301 · Fork: 38 · Açık issue/PR: 1 · Son commit: 2026-12-09 · Son sürüm: yok · Son push: 2026-12-09 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): durgun, güçlü demo — 7 Aralık 2026'da açıldı. Belgeler incelendi, kendi görselimiz dönüştürülmedi.",
       "stars": 301,
@@ -7420,7 +7428,8 @@
         "40 GB indirmeden önce modeli elemek.",
         "Farklı uygulamaları aynı yerel modele bağlamak.",
         "İki model motorunu aynı bilgisayarda karşılaştırmak.",
-        "İndirilmiş GGUF klasörünü içe aktarmak."
+        "İndirilmiş GGUF klasörünü içe aktarmak.",
+        "Eski ekran kartı için anlamlı en büyük sürümü seçmek."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 269 · Fork: 13 · Açık issue/PR: 41 · Son commit: 2026-12-30 · Son sürüm: v0.2.6 (2026-12-29) · Son push: 2026-12-30 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): çok aktif — 7 Aralık 2026'da açıldı, 0.2.6 yayımlandı. Açık kayıtların büyük bölümü Çince ve motor uyumluluğu üzerine. Belgeler incelendi, model çalıştırılmadı.",
       "stars": 269,
