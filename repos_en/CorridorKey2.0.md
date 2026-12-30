@@ -36,7 +36,7 @@ For a first test, run `python infer.py --input shot.mp4 --output_dir test --num_
 
 ## Repo health
 
-- Last commit: 2026-10-15 · Stars: 2436 · Open issues: 0 · Latest release: No GitHub Release
+- **Data as of 2026-12-30:** Stars: **2436** · Forks: **278** · Open issues/PRs: **20** · Last commit: [2026-10-15](https://github.com/nikopueringer/CorridorKey2.0/commit/485f5e9ab759ead6138cc990776184b59d6ea971) · Latest release: No GitHub Release
 - Assessment: Stale. All 20 open items on GitHub on December 30, 2026 were pull requests. The latest commit updated contact details. Proposed changes for [Apple Silicon support](https://github.com/nikopueringer/CorridorKey2.0/pull/23) and [automatic memory estimation](https://github.com/nikopueringer/CorridorKey2.0/pull/11) remain unmerged. The latter reports an out-of-memory error on the first run with a 32 GB RTX 5090. This review covers the code at `485f5e9` and its documentation. We did not run the model or independently measure speed or image quality.
 
 ## Best practices

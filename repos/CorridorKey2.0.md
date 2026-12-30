@@ -36,7 +36,7 @@ Kurulum için Git, FFmpeg ve CUDA destekli PyTorch gerekiyor. Proje ekibi PyTorc
 
 ## Repo sağlığı
 
-- Son commit: 2026-10-15 · Yıldız: 2436 · Açık issue: 0 · Son sürüm: GitHub Release yok
+- **Veri tarihi 2026-12-30:** Yıldız: **2436** · Fork: **278** · Açık issue/PR: **20** · Son commit: [2026-10-15](https://github.com/nikopueringer/CorridorKey2.0/commit/485f5e9ab759ead6138cc990776184b59d6ea971) · Son sürüm: GitHub Release yok
 - Değerlendirme: Durgun. 30 Aralık 2026 tarihli kontrolde GitHub’ın gösterdiği 20 açık kaydın tamamı birleştirme isteğiydi. Son değişiklik iletişim bilgilerini güncelliyor. [Apple Silicon desteği](https://github.com/nikopueringer/CorridorKey2.0/pull/23) ve [otomatik bellek hesabı düzeltmesi](https://github.com/nikopueringer/CorridorKey2.0/pull/11) henüz ana dalda yok. İkinci kayıtta 32 GB RTX 5090 üzerinde ilk çalıştırmada bellek hatası bildirilmiş. Bu inceleme `485f5e9` koduna ve belgelere dayanıyor. Model çalıştırılmadı, hız ve görüntü kalitesi bağımsız ölçülmedi.
 
 ## Best practices
