@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30 16:12",
+  "generated": "2026-12-30 16:16",
   "source": "repos/*.md",
   "count": 480,
   "themes": {
@@ -727,7 +727,8 @@
         "Derlemeden hemen önce yapılan değişikliği bulmak.",
         "Ajanın kullandığı araç parametrelerini incelemek.",
         "Sürekli aynı hatayı yapan talimatı düzeltmek.",
-        "Güvenlik deneyinin yerel kaydını tutmak."
+        "Güvenlik deneyinin yerel kaydını tutmak.",
+        "Güvenlik denemesinde hangi komutun hangi sırayla çalıştığını göstermek."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 254 · Fork: 29 · Açık issue/PR: 6 · Son commit: 2026-12-15 · Son sürüm: yok · Son push: 2026-12-15 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): durgun — 12 Aralık 2026'da açıldı, sürüm yok. Belgeler ve kayıtlar incelendi, ajan kaydı alınmadı.",
       "stars": 254,
@@ -902,7 +903,8 @@
         "Ses ve görüntüyü birlikte işleyen cihaz mimarisini incelemek.",
         "Raspberry Pi üzerinde havlama algılamayı denemek.",
         "Sahte olaylarla çok cihazlı panel çalıştırmak.",
-        "Köpek sesi araştırması için veri düzeni tasarlamak."
+        "Köpek sesi araştırması için veri düzeni tasarlamak.",
+        "Yapay ses ile gerçek kayıt arasındaki doğruluk farkını tez konusu yapmak."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 229 · Fork: 15 · Açık issue/PR: 0 · Son commit: 2026-12-15 · Son sürüm: yok · Son push: 2026-12-19 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): durgun prototip — GitHub deposu 19 Aralık 2026'da oluşturulmuş, son commit 15 Aralık tarihli; sürüm yok. Belgeler incelendi, köpek üzerinde denenmedi.",
       "stars": 229,
@@ -5267,7 +5269,8 @@
         "Bir anayasa ifadesinin geçmişini izlemek.",
         "Eski madde veya kaldırılmış kanun atıflarını araştırmak.",
         "Hukuk metninde makineyle doğrulanabilen kısmı görmek.",
-        "Eğitim için bir değişikliğin metin etkisini denemek."
+        "Eğitim için bir değişikliğin metin etkisini denemek.",
+        "Gazeteci için hangi maddenin olağanüstü dönemde değiştiğini zaman üzerinde bulmak."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 253 · Fork: 42 · Açık issue/PR: 7 · Son commit: 2026-12-14 · Son sürüm: yok · Son push: 2026-12-14 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): durgun araştırma — 8 Aralık 2026'da açıldı, son değişiklik 14 Aralık. Belgeler ve düzeltme kayıtları incelendi, hukuki sonuçlar doğrulanmadı.",
       "stars": 253,
@@ -5574,7 +5577,8 @@
         "Oyundaki yan karakter çeşitlerini hazırlamak.",
         "Kostüm renklerini aynı karakterde karşılaştırmak.",
         "VRM modelini Three.js, Unity veya Godot'a taşımak.",
-        "Ajanla küçük kıyafet değişikliği yapmak."
+        "Ajanla küçük kıyafet değişikliği yapmak.",
+        "Oyun prototipinde aynı iskeleti kullanan köylü ekibi çıkarmak."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 229 · Fork: 56 · Açık issue/PR: 0 · Son commit: 2026-12-30 · Son sürüm: studio-9b1d42a93d1a (2026-12-30) · Son push: 2026-12-30 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif — 17 Aralık 2026'da açıldı ve sık masaüstü paketi yayımlıyor; açık kayıt görünmüyor. Belgeler incelendi, karakter dışa aktarılmadı.",
       "stars": 229,
@@ -5793,7 +5797,8 @@
         "Dans videosunu oyun karakterinde denemek.",
         "İki kişinin hareketini ayrı izlemek.",
         "Elle canlandırmadan önce referans hazırlamak.",
-        "Robot hareketi için insan videosunu incelemek."
+        "Robot hareketi için insan videosunu incelemek.",
+        "Sahne oyuncusundan alınan selamı oyundaki karaktere aktarmak."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 227 · Fork: 26 · Açık issue/PR: 1 · Son commit: 2026-12-21 · Son sürüm: yok · Son push: 2026-12-21 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): durgun, kullanılabilir — 13 Aralık 2026'da açıldı. Lisans isteği kaydı açık olsa da depoda MIT bilgisi bulunuyor. Belgeler incelendi, hareket aktarılmadı.",
       "stars": 227,
@@ -8101,7 +8106,8 @@
         "Rust'a taşımanın gerçekten hız kazandırıp kazandırmayacağını ölçmek.",
         "Küçük komut satırı aracını yeniden yazmak.",
         "Eski ve yeni API yanıtlarını karşılaştırmak.",
-        "Taşıma görevini ajansız, yalnız planla incelemek."
+        "Taşıma görevini ajansız, yalnız planla incelemek.",
+        "Python betiğinin açılış süresi ile hesap süresini ayırmak."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 258 · Fork: 29 · Açık issue/PR: 5 · Son commit: 2026-12-27 · Son sürüm: v0.4.1 (2026-12-23) · Son push: 2026-12-27 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif, erken aşama — 17 Aralık 2026'da açıldı, 0.4.1 yayımlandı, son değişiklik 27 Aralık. Belgeler ve kayıtlar incelendi, taşıma yapılmadı.",
       "stars": 258,
@@ -8837,7 +8843,8 @@
         "README'ye küçük ekran kaydı koymak.",
         "E-postada GIF zorunluysa boyutu azaltmak.",
         "Aynı klibin üç kalite sürümünü karşılaştırmak.",
-        "GIF sıkıştırma yöntemini incelemek."
+        "GIF sıkıştırma yöntemini incelemek.",
+        "Hata bildirimine kısa tekrar eden ekran kaydı eklemek."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 244 · Fork: 7 · Açık issue/PR: 2 · Son commit: 2026-12-25 · Son sürüm: v0.1.2 (2026-12-25) · Son push: 2026-12-25 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif, erken sürüm — 18 Aralık 2026'da açıldı, 0.1.2 yayımlandı, son değişiklik 25 Aralık. Belgeler incelendi, kendi GIF testimiz yapılmadı.",
       "stars": 244,
@@ -8902,7 +8909,8 @@
         "Etkileşimli su ve kum tekniğini incelemek.",
         "Tarayıcıda kısa bir sahil deneyimi sunmak.",
         "Kanal açıp suyun yolunu görmek.",
-        "Ses ile görüntüyü aynı veriden üretmeyi öğrenmek."
+        "Ses ile görüntüyü aynı veriden üretmeyi öğrenmek.",
+        "Sergi ziyaretçisine küçük bir kanal açtırıp dalgayı bekletmek."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 245 · Fork: 44 · Açık issue/PR: 3 · Son commit: 2026-12-18 · Son sürüm: yok · Son push: 2026-12-18 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): durgun demo — 18 Aralık 2026'da açıldı ve aynı gün son kez değişti. Belgeler ve kayıtlar incelendi, canlı sayfanın hızı ölçülmedi.",
       "stars": 245,
@@ -9248,7 +9256,8 @@
         "Oyun adası veya bölüm fikri hazırlamak.",
         "Farklı dağ ve kıyı düzenlerini denemek.",
         "Yükseklik haritasını oyun motoruna taşımak.",
-        "Erozyonun taslakta etkisini görmek."
+        "Erozyonun taslakta etkisini görmek.",
+        "Çocuğun çizdiği adayı üç boyutlu maketle anlatmak."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 208 · Fork: 20 · Açık issue/PR: 1 · Son commit: 2026-12-10 · Son sürüm: yok · Son push: 2026-12-10 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): durgun demo — 10 Aralık 2026'da açıldı ve aynı gün son kez değişti. Belgeler incelendi, yeni arazi üretilmedi.",
       "stars": 208,
