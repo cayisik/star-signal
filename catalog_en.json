@@ -340,9 +340,9 @@
     "verdict_skip": "You are running current DSH 0.2.x in production; expect issue responses or releases; or plan to run untrusted trusted-local workflows."
   },
   "earshot": {
-    "subtitle": "CPU-only audio analysis and sound synthesis toolkit that gives coding agents \"ears\"",
-    "verdict_use": "You have an agent-assisted audio/SFX workflow; local, CPU-only execution is required; you want to automate measurable checks like sync, loudness, and matching; or you want to build a code-based sound bank with forge.",
-    "verdict_skip": "You expect the agent to make creative sound design decisions; speech/music analysis or content above 14 kHz is critical; you need an actively maintained project (no commits in 14 days); or you want a GUI audio editor."
+    "subtitle": "a CPU toolkit that turns a coding agent's plain-words sound request into code-rendered effects, and listens back",
+    "verdict_use": "If an agent-driven game, app or film workflow needs interface and foley sounds from plain words, sounds the catalogue lacks built from recorded parts, CPU-only local running, and measurable sync/fit checks automated.",
+    "verdict_skip": "If you expect the agent to make creative sound-design decisions (taste, brand tone, mood), need speech/singing/melodies or music composition (only three short loops), critical content above 14 kHz, or a GUI sound editor."
   },
   "ECC": {
     "subtitle": "A package combining skills, instincts, memory, and security layers under the claim of an \"agent harness operating system\"",
@@ -2383,5 +2383,10 @@
     "subtitle": "an open-source AI video editor that cuts by conversation and lets you review every change against the original",
     "verdict_use": "If you want conversational retake/filler/dead-air cuts on talking-head, podcast or lecture footage, with every change reviewed against the original before it sticks, on your own model plan.",
     "verdict_skip": "If cinematic editing and color are your main job (hand off to an NLE), if you have no model/API account of your own or your footage must never reach a cloud model, if Turkish-heavy content makes word timing critical, or if you cannot absorb an early release changing several times a day."
+  },
+  "music-skill": {
+    "subtitle": "an agent skill that writes every note itself and performs editable instrumental music on sampled instruments and synthesizers",
+    "verdict_use": "If you want instrumental music for a game or video that stays editable as MIDI/stems, loops at the points your engine expects, and is made with cleanly licensed CC0 banks needing no credit — and you are ready to judge the result by ear yourself.",
+    "verdict_skip": "If you expect vocals or lyrics (instrumental only), would take the agent's \"I listened\" at face value, have no room for a 10 GB+ setup or 10–80-minute production rounds, or need steel-string guitar, choir or East Asian instruments beyond the erhu and đàn tranh."
   }
 }

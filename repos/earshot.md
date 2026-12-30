@@ -1,53 +1,53 @@
-# earshot — Kodlama ajanlarına "kulak" veren, CPU üstünde çalışan ses analizi ve ses üretme araç seti
+# earshot — kodlama ajanına sözle tarif edileni koddan ses efektine çeviren CPU'lu üretim ve dinleme araç seti
 
 **Repo:** https://github.com/Leonxlnx/earshot · **Dil:** Python · **Lisans:** MIT (modeller: CLAP Apache-2.0, AST BSD-3-Clause)
 
 ## Ne işe yarar?
-AI ajanları görüntüyü ve kodu üretebiliyor ama ürettikleri sesi "duyamıyor". earshot, bir ses dosyasını sözcüklerle tarif ediyor (`describe`), bir açıklamaya ne kadar uyduğunu ölçüyor (`match`/`rank`), uzun kayıtta en iyi anı buluyor (`find`), gerçek kayıt mı kod sentezi mi ayırıyor (`realness`), bir film müziğinin dinleme transkriptini ve görüntüyle senkronunu çıkarıyor (`timeline`/`critique`). Ayrıca kodla kendi ses efektlerini üretip (`forge`) ve bir kaydı yeniden üretilebilir koda çeviriyor (`fit`). CLI, Python API ve MCP sunucusu olarak, tamamen CPU'da çalışıyor.
+earshot, kodlama ajanına ses yapar ve yaptığı sesi dinler: ajanın sözle tarifini ("çakılda üç adım") 922 tasarımlık katalogdan (384 aile: arayüz sesleri, günlük foley, ambiyans, oyun sesleri, chiptune, davullar, film/hareket efektleri, üç kısa müzik döngüsü) eşleştirip koddan yeni bir çekim renderlar. Katalogda olmayanı `earshot build` kayıt parçalarından tarif (reçete) kurar — 99 tariflik kitâbı gelir; sonra dinleme modeliyle sonucu ölçüp neyin tutmadığını söyler. Dinleme ekstrası dosya tarif eder (`describe`), uyumu ölçer (`match`/`rank`), uzun kayıtta en iyi anı bulur (`find`), gerçek kayıt mı kod sentezi mi ayırır (`realness`), film müziğinin saniye saniye analizini ve senkron eleştirisini çıkarır (`timeline`/`critique`). Repoda ses dosyası yoktur; her ses kodla üretilir. CLI, Python paketi, 20 araçlı MCP sunucusu ve Claude Code plugin'i olarak tamamen CPU'da çalışır.
 
 ## Kullanım alanları
-- Oyun/ürün tanıtım filmlerinde ses efekti seçimi, eşleştirme ve senkron denetimi.
-- Ajanın ürettiği arayüz seslerinin (tuş, tık, bildirim) kalitesini ölçmek.
-- Uzun kayıtlarda belirli bir sesin geçtiği anları bulmak; podcast/video kurgusuna işaret çıkarmak.
-- Kodla sentezlenmiş sesi gerçek kayıttan ayırmak (lisans/provenans triyajı).
-- Ses efektlerini kod olarak saklayıp deterministik üretmek (ses kütüphanesi yerine).
-- Claude Code/Codex benzeri ajanlara MCP üzerinden "kulak" yeteneği eklemek.
+- Oyun, uygulama ve film için ses efektini sözle isteme: "earshot make 'üç adım çakılda'" tek çağrıda varyasyonlar üretir
+- Katalogda olmayan sesi parçalardan kurma: `earshot build` kayıt parçalarını bulur, reçeteyle dizer, dinleme modeliyle ayarlar
+- Ajanın ürettiği arayüz seslerinin kalitesini ölçme: `match`/`rank` verdict ve z skoruyla alternatifleri karşılaştırma
+- Uzun kayıtlarda belirli sesi/anı bulma; podcast/video kurgusuna işaret çıkarma
+- Ses efektlerini kod olarak saklayıp sürüm kontrolünde deterministik üretme (ses kütüphanesi ikili dosyası yerine)
+- Lisans/provenans triyajı: gerçek kayıt mı kod sentezi mi ayırma (`realness`)
+- Film sesine senkron/son kontrol: `timeline` cut/cue eşleşmeleri, `critique` "FIX FIRST" maddeleri
 
 ## Avantajlar
-- **Ölçülebilir doğruluk:** README'deki doğrulama sayıları komutlarıyla birlikte (held-out 125 kayıt: "strong" verdict %98 doğru tür, %61 tam varyant; realness ROC-AUC 0.92; filmde efekt tespiti %93).
-- **Tamamen yerel ve CPU-only:** GPU yok; iki açık model (~1,1 GB) bir kez indirilip önbellekten yükleniyor; tarama sırasında Hub'a çıkmıyor, `EARSHOT_OFFLINE=1` ile tamamen çevrimdışı.
-- **Ajan entegrasyonu:** MCP sunucusu, Python API, CLI ve `skills/` klasörü; ajan ses hakkında "kanıt" okuyabiliyor.
-- **Ses üretme tarafı:** `forge` ile DSP bloklarından 252 seslik bank ve kit presetleri; `fit` ile kayıt→kod; tümü sürüm kontrollü, ikili dosya yok.
-- **Dürüst sınırlar:** tat/duygu, telif/provenans, konuşma içeriği ve 14 kHz üstü değerlendirilemiyor; bunlar açıkça yazılı.
-- **MIT kod, atıflı modeller:** CLAP ve AST'nin lisansları ayrıca belirtilmiş; testler ve eval betikleri repo içinde.
+- Üretim temel kurulumda modelsiz: `make` ~350 MB kurulum (numpy/scipy/soundfile/soxr/numba) getirir, ses yaparken hiçbir şey indirilmez; dinleme ekstrası iki açık modeli (~1,1 GB indirme, ~2,2 GB disk) sabit revizyonla alır, `EARSHOT_OFFLINE=1` ile tamamen çevrimdışı çalışır
+- Katalog gerçek kayıtların kodu: 922 tasarımın 309'u 692 kamu malı kayıttan öğrenilmiş, yeni çekimler koddan renderlanır; repoda ses dosyası yok, tüm 922 sesi tarayıcıda dinleyebilirsiniz — sesler "sizin"dir (README)
+- Dürüst doğrulama sayıları yöntemleriyle: 125 tutulan kayıtta `match` "strong" kararı %98 doğru tür, %61 tam varyant; gerçek/kod ayrımında ROC-AUC 0,92; 60 sn film miksinde efekt bulma %93; yöntem `docs/VALIDATION.md`'de
+- Dinleme modeli kendini de sınar: üretilen seslerde kendi modellerinin insan beğenisini öngöremediğini, formülden icat edilmiş gerçekçi seslerin (adım, yumruk, patlama) başarısız olup öğrencilmiş çekimlerin kayıtlar kadar iyi bulunduğunu açıkça yazıyor
+- Ajan entegrasyonu olgun: 20 MCP aracı, Claude Code plugin'i (iki komut), iki skill; eksik extra'da tek cümlelik `pip install` yönergesi, `doctor` kurulu durumu listeler
+- MIT kod, atıflı modeller (CLAP Apache-2.0, AST BSD-3-Clause); film tarafında 252 efektlik kod bankası, kitler, `forge` ve `fit` aynı pakette
 
 ## Dezavantajlar
-- **Tek geliştirici ve bakım molası:** 40 commit, 1 katkıcı; son commit **22 Ekim 2026**, 14 gündür güncelleme yok. 10 açık PR birikmiş.
-- **Ses kalitesi özneldir:** araç "tür" ve "varyant" ayrımını ölçebiliyor ama iyi/kötü, marka tonu veya yaratıcı uygunluk kararı veremiyor; launch scorecard yalnızca 7 referans filmi tarif ediyor.
-- **Model sınırları:** 14 kHz üstü, konuşma içeriği ve yoğun miks içindeki olay etiketleri güvenilir değil; ilk kullanımda ~1,1 GB model indirmesi ve CPU'da görece yavaş analiz.
-- **Kurulum sürtünmesi:** Python 3.10+, ffmpeg/ffprobe, torch CPU wheel; Windows'ta venv yolu farklı; MCP için istemci zaman aşımı ayarı gerekebiliyor.
-- **Üretim sesi değil:** `forge` sinyal üretimi yapıyor; gerçek enstrüman/kayıt yerine geçmez, müzikal üretim beklentisi için uygun değil.
-- **GUI yok:** Çıktı terminal/JSON; tasarım ekibi için görsel bir dinleme arayüzü yok (gallery statik sayfa).
+- Tek geliştirici baskınlığı ve PR kuyruğu: katkıların ezici kısmı Leonxlnx'te (174; diğerleri ≤6), 24 açık PR birikmiş (1 açık issue) — inceleme kapasitesi tek kişide; v1.0.0 (20 Kasım) sonrası son commit 19 Aralık'ta sponsorluk docs'u, yani sürüm sonrası tempo yavaşlamış
+- Ses kalitesi kararı araçta yok: README'nin kendisi, insan beğenisini hiçbir dinleme modelinin öngöremediğini ve seslerin bakımcı tarafından kör olmayan dinlemeyle yargılandığını söyler; en yeni arayüz/film/reçete/`build` sesleri "ölçüldü ama henüz kimse yargılamadı" durumda
+- Katalog sabit ve ruh hali tarifi zayıf: `make` 384 aileden seçer; gerçekçi ses yalnızca birilerinin kamu malına bırakıp kaydettiği şeylerde var — duygusal/mood tarifi, tutulan 220 istekte ilk tercihin %69–76'sına düşüyor (geliştirme setlerinde %92–97); konuşma/şarkı/melodi üretmez, enstrümanlar tek nota/kısa figürle sınırlı
+- `build` her sese yol değil: dokular ve nabız atan şeyler (arı uğultusu, kamp ateşi, mırıldanma) iyi, alkış "henüz taslak" çıkıyor; yeni yüzeyde yağmur/dolu ve başka motordan araç geçişi kurulamamış; uyum dinleme modelinden, insan kulağından değil
+- Dinleme sınırları ve maliyet: iki model ~1,1 GB indirme ve 2,2 GB disk ister, 60–90 sn film CPU'da ~1,5 dk sürer; yoğun miks içi etiketler, tür ve ruh hali ipucudur; tat, duygu, lisans, konuşma içeriği ve 14 kHz üstü yargılanamaz
+- Kurulum sürtünmesi: PyPI'daki `earshot` adı başka bir projeye ait olduğundan `pip install "earshot @ git+https://..."` gerekir; Linux'ta varsayılan torch indeksi CUDA'lı büyük tekerlek getirir (CPU indeksi önerilir); GUI yok, çıktı terminal/JSON (statik dinleme sayfası hariç)
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-22:** Yıldız: **7.624** · Fork: **624** · Açık issue/PR: **8** · Son commit: **2026-12-19** · Son sürüm: **v1.0.0** (2026-11-20) · Son push: 2026-12-19 · Arşiv: hayır
-- Değerlendirme (2026-12-22): **aktif** — Son commit ve son push 2026-12-19, son sürüm 2026-11-20'de v1.0.0; 6,3 binden 7.624 yıldız ve 624 fork'a çıkmış, 8 açık issue/PR ile yeniden hareketlenmiş.
+- **Veri tarihi 2026-12-30:** Yıldız: **8.167** · Fork: **697** · Açık issue: **1** · Açık PR: **24** · Son commit: [2026-12-19](https://github.com/Leonxlnx/earshot/commit/613c86743cc912c1dbbbf7a8c54ac472184b5b05) · Son sürüm: [v1.0.0](https://github.com/Leonxlnx/earshot/releases/tag/v1.0.0) (2026-11-20) · Son push: 2026-12-19 · Arşiv: hayır · [GitHub](https://github.com/Leonxlnx/earshot)
+- Değerlendirme (2026-12-30): **aktif ama sürüm sonrası yavaşlamış** — v1.0.0 20 Kasım'da çıktı, 19 Aralık'tan beri kod değişikliği yok (son commit sponsorluk docs'u); yıldız 22 Aralık'taki 7.624'ten 8.167'ye çıktı, 24 açık PR tek geliştiricide kuyruk oluşturuyor.
 
 ## Best practices
-- **Senaryo:** Ajanın ses seçimini doğrulamak → **Nasıl kullanılır:** `earshot match dosya.ogg "derin tok mekanik tuş sesi" --alts "..."` ile verdict ve z'yi oku; "strong" sonucu tek başına yeterli sayma, alternatifleri de karşılaştır.
-- **Senaryo:** Filmde senkron → **Nasıl kullanılır:** `timeline` çıktısındaki cut/cue eşleşmelerini ve `critique` "FIX FIRST" maddelerini kullan; launch scorecard'ı kendi türüne uyarlamadan genelleme yapma.
-- **Senaryo:** Çevrimdışı/veri gizliliği → **Nasıl kullanılır:** `earshot doctor --fetch` ile modelleri önceden indir, sonra `EARSHOT_OFFLINE=1`; önbellek bozulursa hata verir, sessizce yeniden indirmez.
-- **Senaryo:** Ajan entegrasyonu → **Nasıl kullanılır:** MCP'yi `EARSHOT_THREADS=3` ile kaydet, ilk çağrıda model yüklemesi için `MCP_TIMEOUT` artır; `llm_critique` için API anahtarını ortam değişkeninden ver.
-- **Senaryo:** Ses bankası → **Nasıl kullanılır:** `earshot sfx`/`kit` ile efektleri id ile üret; çıktıyı repoda kod olarak tut, ikili ses dosyası commit etme.
+- **Senaryo:** Sözle ses üretme → **Nasıl kullanılır:** Temel kurulumla `earshot make "üç adım çakılda" -o step.ogg` deyin; çıktıyı dinleyin, `also:` satırındaki alternatiflere bakın — ilk çağrıda numba derlemesi yavaş olabilir, sonrakiler anında başlar
+- **Senaryo:** Katalogda yoksa kurma → **Nasıl kullanılır:** `earshot build` ile parçaları sözle adlandırın; reçete JSON'u repoda tutun, dinleme modelinin "hâlâ ne eksik" raporunu okuyup bir tur daha ayarlayın (alkış gibi taslaklarda yetinmeyin)
+- **Senaryo:** Ajanın ses seçimini doğrulamak → **Nasıl kullanılır:** `earshot match dosya.ogg "derin tok mekanik tuş sesi" --alts "..."` ile verdict ve z'yi okuyun; "strong"u tek başına yeterli saymayın, alternatifleri de karşılaştırın
+- **Senaryo:** Çevrimdışı/gizlilik → **Nasıl kullanılır:** `earshot doctor --fetch` ile modelleri önceden indirin, sonra `EARSHOT_OFFLINE=1` kullanın; önbellek bozulursa araç sessizce yeniden indirmez, hatayı görürsünüz
+- **Senaryo:** Ajan entegrasyonu → **Nasıl kullanılır:** MCP'yi `EARSHOT_THREADS=3` ile kaydedin ve ilk çağrıda model yüklemesi için istemci zaman aşımını artırın; `llm` eleştirisi için API anahtarını ortam değişkeninden verin
 
 ## Alternatifler
-- **CLAP/AST doğrudan** — daha düşük seviye; ölçüm/verdict katmanını kendin kurarsın.
-- **AudioSeek / ses arama modelleri** — büyük kütüphanede semantik arama; ajan entegrasyonu ve üretim tarafı yok.
-- **iZotope RX / Izotope** — profesyonel ses onarımı ve analizi; ücretli, GUI, ajan dostu değil.
-- **FFmpeg + loudness araçları (ebur128)** — ölçüm için yeterli; anlamsal eşleştirme yok.
-- **Sonic Pi / SuperCollider** — kodla ses üretimi; analiz/değerlendirme katmanı yok.
-- **Freesound + kulak** — insan seçimi; ölçeklenmez.
+- **music-skill** — ses efekti değil enstrümantal müzik (MIDI/stem/loop) istiyorsanız; bu turda analiz edildi
+- **Freesound + kulak** — insan seçimi ve hazır kayıt kütüphanesi istiyorsanız; ajan entegrasyonu ve deterministic kod çıktısı karşılığında
+- **CLAP/AST doğrudan** — daha düşük seviye; ölçüm/verdict ve katalog katmanını kendiniz kurarsınız
+- **iZotope RX** — profesyonel ses onarımı ve GUI istiyorsanız; ücretli, ajan dostu değil, kod çıktısı yok
+- **Sonic Pi / SuperCollider** — kodla ses üretimi istiyorsanız; hazır katalog, dinleme modeli ve ajan ölçüm katmanı yok
 
 ## Karar özeti
-- ✅ **Kullan:** Ajan destekli ses/sFX iş akışın varsa; CPU-only ve yerel çalışma şartsa; senkron/loudness/eşleştirme gibi ölçülebilir kontrolleri otomatikleştirmek istiyorsan; `forge` ile kod tabanlı ses bankası kurmak istiyorsan.
-- ❌ **Kullanma:** Yaratıcı ses tasarımı kararını ajanın vermesini bekliyorsan; konuşma/müzik analizi veya 14 kHz üstü içerik kritikse; bakımı süren bir proje arıyorsan (14 gündür commit yok); GUI'li bir ses editörü istiyorsan.
+- ✅ **Kullan:** Ajan-driven oyun/uygulama/film projende sözle arayüz ve foley sesi üretmek, katalog dışı sesi parçalardan kurmak, CPU-only yerel çalışmak ve senkron/uyum gibi ölçülebilir kontrolleri otomatikleştirmek istiyorsan.
+- ❌ **Kullanma:** Yaratıcı ses tasarımı kararını (tat, marka tonu, ruh hali) ajanın vermesini bekliyorsan; konuşma/şarkı/melodi üretimi ya da müzikal besteleme istiyorsan (üç kısa döngü dışında müzik yok); 14 kHz üstü kritikse; ya da GUI'li bir ses editörü arıyorsan.

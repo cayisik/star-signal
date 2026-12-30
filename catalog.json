@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-30 08:05",
+  "generated": "2026-12-30 08:07",
   "source": "repos/*.md",
-  "count": 477,
+  "count": 478,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -3234,22 +3234,22 @@
     {
       "slug": "earshot",
       "name": "earshot",
-      "title": "earshot — Kodlama ajanlarına \"kulak\" veren, CPU üstünde çalışan ses analizi ve ses üretme araç seti",
+      "title": "earshot — kodlama ajanına sözle tarif edileni koddan ses efektine çeviren CPU'lu üretim ve dinleme araç seti",
       "url": "https://github.com/Leonxlnx/earshot",
       "language": "Python",
       "license": "MIT (modeller: CLAP Apache-2.0, AST BSD-3-Clause)",
-      "summary": "AI ajanları görüntüyü ve kodu üretebiliyor ama ürettikleri sesi \"duyamıyor\". earshot, bir ses dosyasını sözcüklerle tarif ediyor (describe), bir açıklamaya ne kadar uyduğunu ölçüyor (match/rank), uzun kayıtta en iyi anı buluyor (find), gerçek kayıt mı kod sentezi mi ayırıyor (realness), bir film müziğinin dinleme transkriptini ve görüntüyle senkronunu çıkarıyor (timeline/critique). Ayrıca kodla…",
+      "summary": "earshot, kodlama ajanına ses yapar ve yaptığı sesi dinler: ajanın sözle tarifini (\"çakılda üç adım\") 922 tasarımlık katalogdan (384 aile: arayüz sesleri, günlük foley, ambiyans, oyun sesleri, chiptune, davullar, film/hareket efektleri, üç kısa müzik döngüsü) eşleştirip koddan yeni bir çekim renderlar. Katalogda olmayanı earshot build kayıt parçalarından tarif (reçete) kurar — 99 tariflik kitâbı…",
       "use_cases": [
-        "Oyun/ürün tanıtım filmlerinde ses efekti seçimi, eşleştirme ve senkron denetimi.",
-        "Ajanın ürettiği arayüz seslerinin (tuş, tık, bildirim) kalitesini ölçmek.",
-        "Uzun kayıtlarda belirli bir sesin geçtiği anları bulmak; podcast/video kurgusuna işaret çıkarmak.",
-        "Kodla sentezlenmiş sesi gerçek kayıttan ayırmak (lisans/provenans triyajı).",
-        "Ses efektlerini kod olarak saklayıp deterministik üretmek (ses kütüphanesi yerine)."
+        "Oyun, uygulama ve film için ses efektini sözle isteme: \"earshot make 'üç adım çakılda'\" tek çağrıda varyasyonlar üretir",
+        "Katalogda olmayan sesi parçalardan kurma: earshot build kayıt parçalarını bulur, reçeteyle dizer, dinleme modeliyle ayarlar",
+        "Ajanın ürettiği arayüz seslerinin kalitesini ölçme: match/rank verdict ve z skoruyla alternatifleri karşılaştırma",
+        "Uzun kayıtlarda belirli sesi/anı bulma; podcast/video kurgusuna işaret çıkarma",
+        "Ses efektlerini kod olarak saklayıp sürüm kontrolünde deterministik üretme (ses kütüphanesi ikili dosyası yerine)"
       ],
-      "health": "Veri tarihi 2026-12-22: Yıldız: 7.624 · Fork: 624 · Açık issue/PR: 8 · Son commit: 2026-12-19 · Son sürüm: v1.0.0 (2026-11-20) · Son push: 2026-12-19 · Arşiv: hayır · Değerlendirme (2026-12-22): aktif — Son commit ve son push 2026-12-19, son sürüm 2026-11-20'de v1.0.0; 6,3 binden 7.624 yıldız ve 624 fork'a çıkmış, 8 açık issue/PR ile yeniden hareketlenmiş.",
-      "stars": 7624,
-      "verdict_use": "Ajan destekli ses/sFX iş akışın varsa; CPU-only ve yerel çalışma şartsa; senkron/loudness/eşleştirme gibi ölçülebilir kontrolleri otomatikleştirmek istiyorsan; forge ile kod tabanlı ses bankası kurmak istiyorsan.",
-      "verdict_skip": "Yaratıcı ses tasarımı kararını ajanın vermesini bekliyorsan; konuşma/müzik analizi veya 14 kHz üstü içerik kritikse; bakımı süren bir proje arıyorsan (14 gündür commit yok); GUI'li bir ses editörü istiyorsan.",
+      "health": "Veri tarihi 2026-12-30: Yıldız: 8.167 · Fork: 697 · Açık issue: 1 · Açık PR: 24 · Son commit: 2026-12-19 · Son sürüm: v1.0.0 (2026-11-20) · Son push: 2026-12-19 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif ama sürüm sonrası yavaşlamış — v1.0.0 20 Kasım'da çıktı, 19 Aralık'tan beri kod değişikliği yok (son commit sponsorluk docs'u); yıldız 22 Aralık'taki 7.624'ten 8.167'ye çıktı, 24 açık PR tek geliştiricide kuyruk oluşturuyor.",
+      "stars": 8167,
+      "verdict_use": "Ajan-driven oyun/uygulama/film projende sözle arayüz ve foley sesi üretmek, katalog dışı sesi parçalardan kurmak, CPU-only yerel çalışmak ve senkron/uyum gibi ölçülebilir kontrolleri otomatikleştirmek istiyorsan.",
+      "verdict_skip": "Yaratıcı ses tasarımı kararını (tat, marka tonu, ruh hali) ajanın vermesini bekliyorsan; konuşma/şarkı/melodi üretimi ya da müzikal besteleme istiyorsan (üç kısa döngü dışında müzik yok); 14 kHz üstü kritikse; ya da GUI'li bir ses editörü arıyorsan.",
       "theme": "ses",
       "file": "repos/earshot.md"
     },
@@ -5649,6 +5649,28 @@
       "verdict_skip": "Örtüşen oyuncularda kesintisiz ve denetimsiz takip gerekiyorsa.",
       "theme": "video",
       "file": "repos/mov2rig.md"
+    },
+    {
+      "slug": "music-skill",
+      "name": "music-skill",
+      "title": "music-skill — ajanın her notu yazıp örneklenmiş enstrümanlar ve synth'lerle çaldığı, düzenlenebilir enstrümantal müzik üretim becerisi",
+      "url": "https://github.com/owoevan-dev/music-skill",
+      "language": "Python",
+      "license": "MIT (üç plugin hostu GPL-3.0; örnekler CC0)",
+      "summary": "Bir Agent Skill (Claude Code/Codex'te plugin, diğer ajanlarda npx skills): ajana düz sözle istediğiniz müziği söylersiniz, ajan her notu proje dosyasına yazar, sistem partitürü plana ve enstrümanların tuş aralıklarına karşı denetler, örneklenmiş enstrümanlar ve synth'lerle çalıp miks/master yapar, bölümleri ölçüp sürümler arası farkı çıkarır. Ses üreten bir model yoktur — \"üretme, beste ile\".…",
+      "use_cases": [
+        "Oyun müziği: RPG kasaba teması, korku sahnesi loop'u (Godot/RPG Maker'ın aradığı WAV/Ogg loop noktalarıyla), katmanlı oyun döngüleri",
+        "Video açılış/doküman fonu: anime açılış tarzı TV boyu parça, başlık ekranı için 90 saniyelik enstrümantal",
+        "Tür rehberleri: piyano, orkestra, rock, jazz, elektronik, lo-fi, oyun ve anime için yazım kılavuzlarıyla parça üretme",
+        "Remix ve düzenleme: \"33. ölçüde nakarat çok yoğun, sadeleştir ve yeniden çal\", \"son sürümden beri ne değişti\"",
+        "Dışa aktarım: MIDI + stem'lerle kendi DAW'ınızda son dokunuş, piano-roll videosu"
+      ],
+      "health": "Veri tarihi 2026-12-30: Yıldız: 533 · Fork: 57 · Açık issue: 0 · Açık PR: 0 · Son commit: 2026-12-29 · Son sürüm: v0.20.0 (2026-12-29) · Son push: 2026-12-29 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif — 29 Aralık'ta v0.20.0 ve aynı gün README güncellemesi çıktı; tek katkıcı, proje 2 Kasım 2026'da açıldı (~8 hafta) ve hâlâ 0.x bandında.",
+      "stars": 533,
+      "verdict_use": "Oyun/videoya enstrümantal fon müziği üretip MIDI/stem olarak düzenlemek, loop noktalarını motora gömmek ve lisansı temiz CC0 bankalarla atıfsız kullanmak istiyorsanız; sonucu kulağınızla yargılamaya hazırsanız.",
+      "verdict_skip": "Vokal/şarkı sözü bekliyorsanız (yalnız enstrümantal), ajanın \"dinleyip beğenmesini\" karar sanacaksanız, 10 GB+ kuruluma ya da 10–80 dakikalık üretim turlarına yer/zamanınız yoksa, ya da tel gitar/koro/Doğu Asya enstrümanları şartsa.",
+      "theme": "ses",
+      "file": "repos/music-skill.md"
     },
     {
       "slug": "mutracer",

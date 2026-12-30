@@ -1,53 +1,53 @@
-# earshot — CPU-only audio analysis and sound synthesis toolkit that gives coding agents "ears"
+# earshot — a CPU toolkit that turns a coding agent's plain-words sound request into code-rendered effects, and listens back
 
 **Repo:** https://github.com/Leonxlnx/earshot · **Language:** Python · **License:** MIT (models: CLAP Apache-2.0, AST BSD-3-Clause)
 
 ## What does it do?
-AI agents can generate images and code, but they cannot "hear" the audio they produce. earshot describes an audio file in words (`describe`), measures how well it matches a description (`match`/`rank`), finds the best moment in a long recording (`find`), distinguishes real recordings from code-synthesized audio (`realness`), and produces a listening transcript and video-sync check for a film soundtrack (`timeline`/`critique`). It also generates custom sound effects from code (`forge`) and converts a recording back into reproducible code (`fit`). It runs entirely on CPU as a CLI, Python API, and MCP server.
+earshot makes sounds for a coding agent and listens to what it made: the agent's plain-words request ("three footsteps on gravel") is matched against a catalogue of 922 designs in 384 families (interface sounds, everyday foley, ambience beds, game sounds, chip sound, drums, film and motion effects, three short music loops) and rendered as a new take in code. When the catalogue has no such thing, `earshot build` assembles it from recorded parts as a small JSON recipe (99 recipes ship in a cookbook) and tunes it by listening with its own model. The listening extra describes any file (`describe`), measures fit to a description (`match`/`rank`), finds the best moment in a long recording (`find`), separates real recordings from code synthesis (`realness`), and produces a second-by-second film-soundtrack timeline and critique (`timeline`/`critique`). No audio file lives in the repository; every sound is code. It runs as a CLI, a Python package, a 20-tool MCP server and a Claude Code plugin, entirely on CPU.
 
 ## Use cases
-- Selecting, matching, and checking sync for sound effects in game or product launch videos.
-- Measuring the quality of agent-generated UI sounds (keystrokes, clicks, notifications).
-- Finding timestamps where a specific sound occurs in long recordings; marking cues for podcast/video editing.
-- Distinguishing code-synthesized audio from real recordings (licensing/provenance triage).
-- Storing sound effects as code and generating them deterministically (instead of a binary audio library).
-- Adding "ears" to agents like Claude Code or Codex over MCP.
+- Asking for a game, app or film sound effect in words: `earshot make "three footsteps on gravel"` renders variations in one call
+- Building a sound the catalogue lacks: `earshot build` finds a recording for each named part, lays out a recipe and measures the fit
+- Verifying agent-produced UI sounds: `match`/`rank` verdicts and z-scores against alternatives
+- Finding a specific sound or moment in a long recording; marking a podcast or video edit
+- Keeping sound effects as code in version control and rendering them deterministically instead of committing audio binaries
+- License/provenance triage: separating real recordings from code synthesis (`realness`)
+- Film-sound sync checks: `timeline` cut/cue matches and `critique` "FIX FIRST" items
 
 ## Pros
-- **Measurable accuracy:** Validation metrics are documented in the README alongside their commands (125 held-out recordings: "strong" verdict yields 98% correct category, 61% exact variant; realness ROC-AUC 0.92; 93% SFX detection in video).
-- **Fully local and CPU-only:** No GPU required; two open models (~1.1 GB) are downloaded once and loaded from cache; no Hub calls during scanning, and `EARSHOT_OFFLINE=1` enforces full offline mode.
-- **Agent integration:** MCP server, Python API, CLI, and a `skills/` directory; agents can read structured "evidence" about audio.
-- **Sound synthesis side:** `forge` offers a 252-sound bank and kit presets built from DSP blocks; `fit` converts recordings to code; everything is version-controlled with no binary files.
-- **Honest boundaries:** Taste/emotion, copyright/provenance, speech content, and frequencies above 14 kHz cannot be evaluated, and these limits are explicitly stated.
-- **MIT code, attributed models:** Licenses for CLAP and AST are stated separately; tests and eval scripts are included in the repo.
+- Making needs no model: the base install (~350 MB: numpy, scipy, soundfile, soxr, numba) downloads nothing while making sounds; the listening extra downloads two open models (~1.1 GB download, ~2.2 GB on disk) at pinned revisions and runs fully offline with `EARSHOT_OFFLINE=1`
+- The catalogue is real recordings rebuilt in code: 309 of the 922 designs are learned from 692 public-domain recordings, each file a new take rendered from them; no audio ships in the repo, all 922 sounds play in the browser on the project site, and every sound made is yours to use
+- Honest validation numbers with methods: on 125 held-out real recordings a "strong" match verdict is the right kind 98% of the time and the exact variant 61%; real-vs-synthesized ROC-AUC 0.92; 93% of sound effects found in a 60-second film mix; methods in `docs/VALIDATION.md`
+- The listening model is honestly bounded too: the README states its own models did not predict how a person rated made sounds, that formula-invented realistic sounds (footsteps, punches, explosions) failed while learned takes judged as good as the recordings — which is why realistic sounds are learned now
+- Agent integration is mature: a 20-tool MCP server, a Claude Code plugin (two commands) and two agent skills; a missing extra stops with one sentence naming the `pip install` command, and `doctor` lists what is installed
+- MIT code with attributed models (CLAP Apache-2.0, AST BSD-3-Clause); the film side ships a 252-effect code bank, kits, `forge` and `fit` in the same package
 
 ## Cons
-- **Solo developer and maintenance pause:** 40 commits, 1 contributor; last commit on **October 22, 2026**, with no updates for 14 days. 10 open PRs have piled up.
-- **Audio quality is subjective:** The tool can measure "category" and "variant" distinctions, but cannot judge good vs. bad, brand tone, or creative fit; the launch scorecard only describes 7 reference films.
-- **Model limitations:** Frequencies above 14 kHz, speech content, and event tags inside dense mixes are unreliable; first run requires a ~1.1 GB model download and CPU analysis is relatively slow.
-- **Setup friction:** Requires Python 3.10+, ffmpeg/ffprobe, and torch CPU wheels; venv paths differ on Windows; MCP may require adjusting client timeouts.
-- **Not production audio:** `forge` performs signal synthesis; it cannot replace real instruments or recordings and is unsuitable for musical production.
-- **No GUI:** Output is terminal/JSON; there is no visual listening interface for design teams (the gallery is a static page).
+- One dominant maintainer and a PR queue: Leonxlnx holds the overwhelming share of contributions (174; others ≤6) with 24 open PRs queued (1 open issue) — review capacity is one person; after v1.0.0 (November 20) the latest commit (December 19) is sponsorship docs, so the post-release tempo has slowed
+- No tool decides sound quality: the README itself says no listening model predicted human ratings of made sounds and the sounds were judged by the maintainer on non-blind listening pages; the newest interface/film/learned/recipe/build sounds are measured but "not yet judged by anyone"
+- Fixed catalogue, weak mood requests: `make` only chooses from 384 families and realistic sounds exist only for things someone recorded into the public domain; mood descriptions land the top pick only 69–76% on 220 held-out requests (vs 91.8–96.8% on development sets); it makes no speech, singing or melodies, and instruments only as single notes and short figures
+- `build` is not a path to any sound: textures of many similar events and pulsing things (a swarm, a campfire, a purr) build well, applause stays "a sketch: not clearly it yet", and rain/hail on a new surface or a vehicle built from another motor failed; fit is judged by the listening model, not a person's ear, and the second ear objects to some real recordings too
+- Listening limits and cost: two models at ~1.1 GB download / ~2.2 GB disk; a 60–90-second film takes ~1.5 minutes on a laptop CPU; tags inside a busy mix, genre and mood are hints; taste, emotion, licences, speech content and anything above 14 kHz cannot be judged
+- Install friction: the name `earshot` on PyPI belongs to another project, so install is `pip install "earshot @ git+https://github.com/Leonxlnx/earshot"`; on Linux the default torch index pulls a large CUDA wheel (the CPU index is smaller); no GUI — output is terminal/JSON apart from the static listening site
 
 ## Repo health
-- **Data as of 2026-12-22:** Stars: **7,624** · Forks: **624** · Open issues/PRs: **8** · Last commit: **2026-12-19** · Latest release: **v1.0.0** (2026-11-20) · Last push: 2026-12-19 · Archived: no
-- Assessment (2026-12-22): **active** — Last commit and last push 2026-12-19, latest release v1.0.0 on 2026-11-20; it rose from 6.3k to 7,624 stars and 624 forks, and picked up again with 8 open issues/PRs.
+- **Data as of 2026-12-30:** Stars: **8,167** · Forks: **697** · Open issues: **1** · Open PRs: **24** · Last commit: [2026-12-19](https://github.com/Leonxlnx/earshot/commit/613c86743cc912c1dbbbf7a8c54ac472184b5b05) · Latest release: [v1.0.0](https://github.com/Leonxlnx/earshot/releases/tag/v1.0.0) (2026-11-20) · Last push: 2026-12-19 · Archived: no · [GitHub](https://github.com/Leonxlnx/earshot)
+- Assessment (2026-12-30): **active but slower after the release** — v1.0.0 shipped November 20 and the last commit (December 19) is sponsorship docs; stars grew from 7,624 (December 22) to 8,167, with 24 open PRs queued on one maintainer.
 
 ## Best practices
-- **Scenario:** Verifying an agent's sound selection → **How to use:** Run `earshot match file.ogg "deep thocky mechanical key sound" --alts "..."` to inspect the verdict and z-score; don't rely on a "strong" verdict alone—compare against alternatives.
-- **Scenario:** Video sync → **How to use:** Use cut/cue matches in `timeline` output and the "FIX FIRST" items in `critique`; don't generalize the launch scorecard without adapting it to your genre.
-- **Scenario:** Offline/data privacy → **How to use:** Pre-fetch models with `earshot doctor --fetch`, then set `EARSHOT_OFFLINE=1`; if the cache is corrupted it errors out instead of silently re-downloading.
-- **Scenario:** Agent integration → **How to use:** Register MCP with `EARSHOT_THREADS=3` and increase `MCP_TIMEOUT` for first-call model loading; pass your API key via an environment variable for `llm_critique`.
-- **Scenario:** Sound bank → **How to use:** Generate effects by ID with `earshot sfx`/`kit`; keep the output in your repo as code and don't commit binary audio files.
+- **Scenario:** Making a sound from words → **How to use:** With the base install, run `earshot make "three footsteps on gravel" -o step.ogg`; listen to the takes and check the `also:` alternatives — the first call on a fresh install compiles numba loops once, later calls start at once
+- **Scenario:** Building what the catalogue lacks → **How to use:** Name the parts in words for `earshot build`, keep the JSON recipe in your repo, and iterate on the listening model's "what is still off" report — do not settle for sketch-grade results like its applause build
+- **Scenario:** Verifying an agent's sound pick → **How to use:** Run `earshot match file.ogg "deep, solid mechanical key sound" --alts "..."` and read the verdict and z; never treat "strong" alone as sufficient — compare the alternatives too
+- **Scenario:** Offline/privacy → **How to use:** Pre-download models with `earshot doctor --fetch`, then run with `EARSHOT_OFFLINE=1`; if the cache corrupts the tool errors instead of silently re-downloading
+- **Scenario:** Agent integration → **How to use:** Register the MCP server with `EARSHOT_THREADS=3` and raise the client timeout for the first model load; pass any LLM-critique API key via the environment, never a committed file
 
 ## Alternatives
-- **CLAP/AST directly** — lower level; you build the measurement and verdict layer yourself.
-- **AudioSeek / audio search models** — semantic search across large libraries; lacks agent integration and synthesis.
-- **iZotope RX / Izotope** — professional audio repair and analysis; paid, GUI-only, not agent-friendly.
-- **FFmpeg + loudness tools (ebur128)** — sufficient for metering; no semantic matching.
-- **Sonic Pi / SuperCollider** — code-based sound synthesis; no analysis or evaluation layer.
-- **Freesound + human ear** — manual selection; does not scale.
+- **music-skill** — if you want instrumental music (MIDI/stems/loops) rather than sound effects; analyzed in this same round
+- **Freesound plus your ears** — if you want human selection from a recorded-sound library; trade-off is no agent integration or deterministic code output
+- **CLAP/AST directly** — a lower-level route; you build the measurement, verdict and catalogue layers yourself
+- **iZotope RX** — if you want professional audio repair with a GUI; trade-off is price, no agent-friendliness and no code output
+- **Sonic Pi / SuperCollider** — if you want code-based synthesis; trade-off is no ready catalogue, listening model or agent measurement layer
 
 ## Verdict summary
-- ✅ **Use if:** You have an agent-assisted audio/SFX workflow; local, CPU-only execution is required; you want to automate measurable checks like sync, loudness, and matching; or you want to build a code-based sound bank with `forge`.
-- ❌ **Skip if:** You expect the agent to make creative sound design decisions; speech/music analysis or content above 14 kHz is critical; you need an actively maintained project (no commits in 14 days); or you want a GUI audio editor.
+- ✅ **Use:** If an agent-driven game, app or film workflow needs interface and foley sounds from plain words, sounds the catalogue lacks built from recorded parts, CPU-only local running, and measurable sync/fit checks automated.
+- ❌ **Skip:** If you expect the agent to make creative sound-design decisions (taste, brand tone, mood), need speech/singing/melodies or music composition (only three short loops), critical content above 14 kHz, or a GUI sound editor.

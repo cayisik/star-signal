@@ -1,11 +1,11 @@
 # Star Signal kataloğu
 
-> Üretildi: 2026-12-30 08:05 · Kaynak: `repos/*.md` (477 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-30 08:07 · Kaynak: `repos/*.md` (478 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
 |---|---|
-| Ses ve konuşma | 25 |
+| Ses ve konuşma | 26 |
 | Video ve animasyon | 60 |
 | Tasarım ve arayüz | 58 |
 | Finans ve trading | 12 |
@@ -19,7 +19,7 @@
 | Doküman ve ofis | 15 |
 | DSH eklentileri | 37 |
 
-## Ses ve konuşma (25)
+## Ses ve konuşma (26)
 _TTS, STT, dikte, ses analizi ve üretimi_
 
 - **ACE-Music-V1-Flash** — Tarif ve isteğe bağlı sözlerden vokalli veya enstrümantal parça üretir. Model müziği oluştururken dinlemeye başlayabilirsiniz. · [repo](https://github.com/ACE-Music/ACE-Music-V1-Flash) · JavaScript · Apache-2.0 · ⭐ 8.462
@@ -29,10 +29,11 @@ _TTS, STT, dikte, ses analizi ve üretimi_
 - **cohere-asr.c** — C ile yazılan motor özgün BF16 model dosyalarını doğrudan okur. Ses kayıtlarını yerel olarak metne çevirir ve isteğe bağlı sözcük zamanları üretir. · [repo](https://github.com/antirez/cohere-asr.c) · C · MIT · ⭐ 117
 - **crisperwhisper-turkce-kelime-zamani** — Konuşmayı olduğu gibi yazan (verbatim) bir konuşma-metin hattı: dolgu sesleri, yanlış başlangıçlar ve tekrarlar korunuyor. CrisperWhisper 2.0 Turbo… · [repo](https://github.com/alexturkey/crisperwhisper-turkce-kelime-zamani) · Python · Apache-2.0 (kod) / model ağırlıkları ticari kullanıma kapalı · ⭐ 134
 - **dardo** — Dardo, Mac'te konuşarak söylediğiniz işi ekranı okuyup fare ve klavyeyle yapan açık kaynak bir masaüstü ajanıdır (computer use — ekranı görüp… · [repo](https://github.com/manurueda/dardo) · Rust · MIT · ⭐ 202
-- **earshot** — AI ajanları görüntüyü ve kodu üretebiliyor ama ürettikleri sesi "duyamıyor". earshot, bir ses dosyasını sözcüklerle tarif ediyor (describe), bir… · [repo](https://github.com/Leonxlnx/earshot) · Python · MIT (modeller: CLAP Apache-2.0, AST BSD-3-Clause) · ⭐ 7.624
+- **earshot** — earshot, kodlama ajanına ses yapar ve yaptığı sesi dinler: ajanın sözle tarifini ("çakılda üç adım") 922 tasarımlık katalogdan (384 aile: arayüz… · [repo](https://github.com/Leonxlnx/earshot) · Python · MIT (modeller: CLAP Apache-2.0, AST BSD-3-Clause) · ⭐ 8.167
 - **Echo** — Echo ekranı inceleyip fare ve klavyeyle uygulamalarda işlem yapar. Örneğin bir klasördeki dosyaları düzenleyip sonuçları Excel tablosuna aktarabilir. · [repo](https://github.com/deegolol/echo) · Python · MIT · ⭐ 169
 - **firing-order** — Firing Order, terminalde (en az 80×24) gerçek motoru sürüyormuş gibi gazlayabildiğiniz bir oyuncak/simülatordur; her ses önceden kaydedilmiş örnekler… · [repo](https://github.com/Meenic/firing-order) · C++ · MIT · ⭐ 482
 - **Hover** — Hover komutu seçtiğiniz modele iletir ve ekrandaki hedefi bulur. Rust katmanı eylemi denetler, ardından uygulama neyin değiştiğini gösterir. · [repo](https://github.com/promptadvisers/hover) · Rust · MIT · ⭐ 184
+- **music-skill** — Bir Agent Skill (Claude Code/Codex'te plugin, diğer ajanlarda npx skills): ajana düz sözle istediğiniz müziği söylersiniz, ajan her notu proje… · [repo](https://github.com/owoevan-dev/music-skill) · Python · MIT (üç plugin hostu GPL-3.0; örnekler CC0) · ⭐ 533
 - **Notype** — Mac’te Fn tuşunu basılı tutup konuşun. Notype kaydı seçtiğiniz sağlayıcıya iletir, dolgu sözcüklerini temizleyip noktalama ekler ve tuşu… · [repo](https://github.com/nishant-Tiwari24/notype) · Swift · MIT · ⭐ 401
 - **open-voice-cursor** — Sağ Command tuşunu basılı tutup istediğiniz işlemi söyleyin. Menü çubuğundaki uygulama ekran görüntüsünden hedefi bulup tıklar, metin yazar veya… · [repo](https://github.com/voice-cursor/open-voice-cursor) · Swift · MIT · ⭐ 519
 - **OpenHoot** — Sağ Option tuşunu basılı tutarak konuşun. OpenHoot tuşu bırakınca metni etkin alana ekler ve isterseniz tekrarları yerel olarak temizler. · [repo](https://github.com/etoilee-ai/openhoot) · Swift · MIT · ⭐ 113
