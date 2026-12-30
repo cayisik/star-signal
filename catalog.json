@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30 15:48",
+  "generated": "2026-12-30 15:51",
   "source": "repos/*.md",
   "count": 480,
   "themes": {
@@ -1156,7 +1156,8 @@
         "Oyun veya kısa film için İngilizce replik taslağı hazırlamak.",
         "İki kişilik podcast ya da telefon konuşması denemek.",
         "Uygulamaya çevrimdışı İngilizce ses eklemek.",
-        "Aynı cümleyi farklı tonlarda karşılaştırmak."
+        "Aynı cümleyi farklı tonlarda karşılaştırmak.",
+        "Oyun prototipinde aynı repliğin sakin ve gergin sürümünü karşılaştırmak."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 903 · Fork: 80 · Açık issue/PR: 21 · Son commit: 2026-12-16 · Son sürüm: yok · Son push: 2026-12-16 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): durgun — 16 Aralık 2026'da yayımlandı ve aynı gün son kez değişti. \"En iyi\" iddiası ekibin kendi görüşü. Belgeler incelendi, ses üretilmedi.",
       "stars": 903,
@@ -2374,7 +2375,8 @@
         "Pencere düzenleyici gibi güvendiğin araçların sürekli uyarısını azaltmak.",
         "Büyük Canlı Etkinlik yerine küçük simge kullanmak.",
         "Uyarıyı yalnız güvenmediğin uygulamalar için göstermek.",
-        "Son dönemde bu yetkiyi kullanan uygulamaları görmek."
+        "Son dönemde bu yetkiyi kullanan uygulamaları görmek.",
+        "Sunum sırasında sürekli açılan pencere düzenleyici işaretini sadeleştirmek."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 770 · Fork: 24 · Açık issue/PR: 3 · Son commit: 2026-12-29 · Son sürüm: v1.7.3 (2026-12-29) · Son push: 2026-12-29 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif — 15 Aralık 2026'da açıldı, 1.7.3 yayımlandı. Belgeler ve kayıtlar incelendi, Mac ayarları değiştirilmedi.",
       "stars": 770,
@@ -9027,7 +9029,8 @@
         "Yeni ayar sayfası için iki yerleşimi karşılaştırmak.",
         "Boş sayfa ve düğme metinlerini yerinde düzeltmek.",
         "Menü açılış hareketleri arasından seçmek.",
-        "Aklındaki kaba düzeni çizip ajana göstermek."
+        "Aklındaki kaba düzeni çizip ajana göstermek.",
+        "Yeni kullanıcı ekranında önce soru, sonra bilgi yoğunluğu kararını almak."
       ],
       "health": "Veri tarihi 2026-12-30: Yıldız: 834 · Fork: 23 · Açık issue/PR: 3 · Son commit: 2026-12-22 · Son sürüm: v0.2.1 (2026-12-21) · Son push: 2026-12-22 · Arşiv: hayır · GitHub · Değerlendirme (2026-12-30): aktif, erken sürüm — 9 Aralık 2026'da açıldı, 0.2.1'de; son değişiklik 22 Aralık. Belgeler incelendi, oturum açılmadı.",
       "stars": 834,
