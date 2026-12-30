@@ -3,7 +3,7 @@
 **Repo:** https://github.com/owoevan-dev/music-skill · **Dil:** Python · **Lisans:** MIT (üç plugin hostu GPL-3.0; örnekler CC0)
 
 ## Ne işe yarar?
-Bir Agent Skill (Claude Code/Codex'te plugin, diğer ajanlarda `npx skills`): ajana düz sözle istediğiniz müziği söylersiniz, ajan her notu proje dosyasına yazar, sistem partitürü plana ve enstrümanların tuş aralıklarına karşı denetler, örneklenmiş enstrümanlar ve synth'lerle çalıp miks/master yapar, bölümleri ölçüp sürümler arası farkı çıkarır. Ses üreten bir model yoktur — "üretme, beste ile". Çıktı: MP3/WAV/FLAC, MIDI, parça başı stem'ler ve proje dosyası; bir notu beğenmezseniz değiştirip yeniden render alırsınız (genellikle sadece o parça yeniden sentezlenir). Yalnızca enstrümantal müzik, şarkı sözü yok.
+Bir Agent Skill (Claude Code/Codex'te plugin, diğer ajanlarda `npx skills`): ajana düz sözle istediğiniz müziği söylersiniz, ajan her notu proje dosyasına yazar, sistem partitürü plana ve enstrümanların tuş aralıklarına karşı denetler, örneklenmiş enstrümanlar ve synth'lerle çalıp miks/master yapar, bölümleri ölçüp sürümler arası farkı çıkarır. Ses üreten bir model yoktur — "üretme, bestele". Çıktı: MP3/WAV/FLAC, MIDI, parça başı stem'ler ve proje dosyası; bir notu beğenmezseniz değiştirip yeniden render alırsınız (genellikle sadece o parça yeniden sentezlenir). Yalnızca enstrümantal müzik, şarkı sözü yok.
 
 ## Kullanım alanları
 - Oyun müziği: RPG kasaba teması, korku sahnesi loop'u (Godot/RPG Maker'ın aradığı WAV/Ogg loop noktalarıyla), katmanlı oyun döngüleri
@@ -18,15 +18,15 @@ Bir Agent Skill (Claude Code/Codex'te plugin, diğer ajanlarda `npx skills`): aj
 - Kalite kapıları hem kural hem ölçümle: performans insanlaştırma (zamanlama/loudness sürüklenmesi, legato, gitar bend, piyano pedal), LUFS hedefine master, bölüm bölüm loudness/spektrum/stereo ölçümü; BS.1770 referans tonunda -3,01 LUFS okuması belgeli
 - Lisansı temiz ses bankaları: 32 bankanın kayıtları CC0 / kamu malı / kısıtsız kullanım (VSCO2, VCSL, Salamander, Iowa...), standart kurulumla yapılan müzik atıfsız ticarileşebilir; örnek besteler ve kayıtlar CC0
 - Gizlilik ve bütünlük tasarımı bilinçli: telemetri/hesap/yükleme yok, render çevrimdışı; indirilen her araç ve banka sabit hash ile doğrulanır, indirme hostları kilitli, redirect'ler reddedilir (plugin bankası istisnası adlandırılır)
-- Kanıtlanabilir örnekler: altı parça tek detaylı istek + birden çok revizyon turunda, kimse notlara dokunmadan üretilmiş (Claude Opus 5.6); aynı isteklerde altı modelin ürettiği parça örnekleri ayrı release'te — model farkını kendiniz dinleyebilirsiniz
+- Kanıtlanabilir örnekler: altı parça tek detaylı istek + birden çok revizyon turunda, kimse notlara dokunmadan üretilmiş (Claude Opus 5.6); aynı isteklerde altı modelin ürettiği parça örnekleri ayrı release'te — model farkını kendiniz dinleyebilirsiniz (o örnekler eski 0.7.0 sürümüyle yapılmış)
 - Testler gerçek render'a kadar: `selfcheck.py` 367 kontrol (renderersiz 282), tek notluk revizyonda yalnız ilgili parçanın sentezlendiğini ve farkın doğru dosyalara yayıldığını sınar; CI Ubuntu/macOS/Windows
 
 ## Dezavantajlar
 - Ajan duyamaz: skill ajana dinlediğini asla söyletmez; `review` partitür-plan kurallarına ve ölçümlere bakar, kulağa değil — iyi duyulup duyulmadığı değerlendirmesi tamamen sizindir, model seçimi sonucu büyük ölçüde belirler (bakımcı Claude Opus/Sonnet önerir, tek dinleyici yargısı)
-- v0.20.0 ön sürüm ve tek kişilik: 67 katkının tamamı tek geliştiricide; 1.0 yolculuğu fikir bolluğundan uzamış (README: 0,6–0,8 sonrası 1.0 planı ertelenmiş), PR kabul aralığı dar — yeni fikirlerin ne zaman dondurulacağı belirsiz
+- v0.20.0 ön sürüm ve tek kişilik: 67 katkının tamamı tek geliştiricide; 1.0 yolculuğu fikir bolluğundan uzamış (README: 0,6–0,8 sonrası 1.0 planı ertelenmiş), PR kabul aralığı şimdilik dar
 - Kurulum ağırlığı: tüm bankalar ~4 GB indirme / ~10 GB kurulum (kaynaklar silinmezse ~14 GB boş alan), lite katman kayıplı kopyalar ~1,7/1,2 GB yer kaplar; tüm kurulum klasörü 1–15 GB arası; çevrimdışı/sıfırlanan sandbox'ta kalıcı kurulum tutulamıyor
 - Zaman maliyeti model ve tura bağlı: "hızlı" 5–10 dk, varsayılan (1–2 revizyon) 10–30 dk, on tur "polish" 83 dk sürmüş; max effort aynı hızlı isteği 2,3 katına çıkarmış — makine meşgulken ölçülen süreler iyimser olabilir
-- Ses bankalarının sınırları müziğe yansır: bas tek velocity katmanı, yaylılar yavaş atak, marimba/ksilofon/pikolo seyrek örneklenmiş, örneklenmiş gitar bend'i tüm örneği taşır; tel gitar, koro ve erhu/dàn tránh dışı Doğu Asya enstrümanı yok — bu parçalar seyrek MS Basic GM'e düşer
+- Ses bankalarının sınırları müziğe yansır: bas tek velocity katmanı, yaylılar yavaş atak, marimba/ksilofon/pikolo seyrek örneklenmiş, örneklenmiş gitar bend'i tüm örneği taşır; çelik telli akustik gitar, koro ve erhu/đàn tranh dışında Doğu Asya enstrümanı yok — bu parçalar seyrek MS Basic GM'e düşer
 - Determinizm ve platform pürüzleri: Surge XT osilatörleri rastgele fazdan başlar (aynı parça her sentezde az farklıdır, önbellek bir çekim tutar), VST3 Windows'ta sınanmış, sfizz Linux/macOS'ta elle kurulur; macOS'ta loop Ogg'si için `ffmpeg-full` gerekir
 - Lisans sorumluluğu sizde: eklediğiniz kayıt/VST3/plugin kendi şartlarını taşır, ajanla yazılan müziğin telif durumu ülkenize göre değişir (README açıkça söyler); kod çalıştıran plugin `--code` ile sandbox'sız, kendi haklarınızla koşar
 
@@ -45,9 +45,9 @@ Bir Agent Skill (Claude Code/Codex'te plugin, diğer ajanlarda `npx skills`): aj
 - **Suno / Udio gibi ses üretim modelleri** — şarkı sözü, vokal ve hızlı taslak istiyorsanız; karşılığında düzenlenebilir MIDI/partisyon ve lisans netliği yok
 - **sfx-skill** — aynı yazarın ses efekti becerisi; müzik değil efekt (Godot/Unity/Unreal/Roblox/web export) istiyorsanız
 - **piano-paraphrase** — solo piyano düzenlemeleri (parmak numaralarıyla partisyon) istiyorsanız; deneysel ve yalnız piyano
-- **earshot** — müzik değil ses efekti üretimi/dinlemesi istiyorsanız; bu turda tazelendi
+- **earshot** — müzik değil ses efekti üretimi/dinlemesi istiyorsanız
 - **DAW'da elle besteleme** — tam elle kontrol ve insan yorumu istiyorsanız; karşılığında ajan hızı yok, notların tamamı sizden
 
 ## Karar özeti
 - ✅ **Kullan:** Oyun/videoya enstrümantal fon müziği üretip MIDI/stem olarak düzenlemek, loop noktalarını motora gömmek ve lisansı temiz CC0 bankalarla atıfsız kullanmak istiyorsanız; sonucu kulağınızla yargılamaya hazırsanız.
-- ❌ **Kullanma:** Vokal/şarkı sözü bekliyorsanız (yalnız enstrümantal), ajanın "dinleyip beğenmesini" karar sanacaksanız, 10 GB+ kuruluma ya da 10–80 dakikalık üretim turlarına yer/zamanınız yoksa, ya da tel gitar/koro/Doğu Asya enstrümanları şartsa.
+- ❌ **Kullanma:** Vokal/şarkı sözü bekliyorsanız (yalnız enstrümantal), ajanın "dinleyip beğenmesini" karar sanacaksanız, 10 GB+ kuruluma ya da 10–80 dakikalık üretim turlarına yer/zamanınız yoksa, ya da çelik telli akustik gitar, koro veya erhu/đàn tranh dışındaki Doğu Asya enstrümanları şartsa.

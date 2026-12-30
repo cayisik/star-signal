@@ -25,14 +25,14 @@ geo-check audits whether Google and AI search (ChatGPT, Perplexity, Claude) can 
 - **The score does not measure visibility:** 15 of the 100 points go to `llms.txt`, `llms-full.txt` and `agent-card.json`. [Google's own guide](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) says Google Search does not use files of this kind and that generative search needs no special schema.
 - **Some criteria are shallow:** half of the "citability" score comes from having a single list, table or question heading on the page, the other half from image alt text; with no images at all, that half is awarded in full.
 - **Bot access is tested by imitation:** requests only change the User-Agent. Behind a firewall that verifies IPs, the real bot may get a different result.
-- **The command in the skills may not work:** most skill files say `npx geo-check`, but npm has no package by that name (404 on December 30). The correct form is `npx github:DevBruceWayne/geo-check`.
+- **The command in the skills may not work:** most skill files say `npx geo-check`, but npm has no package by that name (404 on December 30). The correct form is `npx github:DevBruceWayne/geo-check`; a fix is pending in [PR #1](https://github.com/DevBruceWayne/geo-check/pull/1).
 - **Versions are scattered:** the code is 4.5.0, the npm package 4.0.3 and the latest GitHub Release v4.2.0; the README counts 19 MCP tools in one place and 16 in another.
 - **A gap in the GitHub Action:** `compare` mode ignores the `min-score` input, so the threshold will not stop a deployment in that mode.
 - **No Host/Origin check in the local dashboard:** it listens only on 127.0.0.1 but can read project folders named in a request; close it when you are done.
 - **Very young, one person:** it went from 2.0 to 4.5 in three days; no independent user reviews were found.
 
 ## Repo health
-- **Data as of 2026-12-30:** Stars: **5** · Forks: **0** · Open issues/PRs: **0** · Last commit: [2026-12-29](https://github.com/DevBruceWayne/geo-check/commit/5d3264813fd6bedc4cbadcb3848ff27109d0f7c9) · Latest release: [v4.2.0](https://github.com/DevBruceWayne/geo-check/releases/tag/v4.2.0) (2026-12-27; latest tag v4.5.0) · Last push: 2026-12-29 · Archived: no · [GitHub](https://github.com/DevBruceWayne/geo-check)
+- **Data as of 2026-12-30:** Stars: **5** · Forks: **1** · Open issues/PRs: **1** · Last commit: [2026-12-29](https://github.com/DevBruceWayne/geo-check/commit/5d3264813fd6bedc4cbadcb3848ff27109d0f7c9) · Latest release: [v4.2.0](https://github.com/DevBruceWayne/geo-check/releases/tag/v4.2.0) (2026-12-27; latest tag v4.5.0) · Last push: 2026-12-29 · Archived: no · [GitHub](https://github.com/DevBruceWayne/geo-check)
 - Assessment (2026-12-30): **active** — the repo opened on December 25, 2026, and 43 of its 44 commits come from one developer; the latest CI run succeeded. Long-term maintenance is not yet proven.
 
 ## Best practices

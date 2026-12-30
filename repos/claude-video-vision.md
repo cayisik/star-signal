@@ -15,17 +15,17 @@ Claude Code plugin'i ve MCP sunucusu: `/watch-video dosya.mp4 "soru"` dediğiniz
 
 ## Avantajlar
 - Temiz iş bölümü: kare çıkarma ve döküm plugin'de, muhakeme Claude'da; fps/aralık/çözünürlük soruya göre uyarlanır ("özetle" → geniş+düşük fps, "1:30'daki yazı" → dar+yüksek çözünürlük)
-- Backend merdiveni maliyet/gizlilik dengesini kullanıcya bırakır: Gemini ücretsiz katman (1500 istek/gün, konuşma dışı ses olaylarıyla), yerel Whisper ücretsiz ve çevrimdışı, OpenAI ücretli kullanım başına; Whisper modeli `auto` RAM'e göre seçilir
+- Backend merdiveni maliyet/gizlilik dengesini kullanıcya bırakır: Gemini ücretsiz katman (README'ye göre 1500 istek/gün, konuşma dışı ses olaylarıyla; varsayılan modeli şu an hata veriyor, aşağıya bakın), yerel Whisper ücretsiz ve çevrimdışı, OpenAI ücretli kullanım başına; Whisper modeli `auto` RAM'e göre seçilir
 - YouTube yerleşik: yt-dlp yolu, kaynak metadata/altyazı korunumu ve döküm kaynağı etiketi — manuel altyazı otomatik altyazıdan daha güçlü kanıt sayılır
 - Kurulum sürtünmesi düşük: `/plugin marketplace add` + install, MCP sunucusu `npx` ile ilk kullanımda iner (build adımı yok); `/setup-video-vision` sihirbazı ffmpeg/yt-dlp/backend'i doğrular
-- Token/kalite knobs kontrol altında: `~/.claude-video-vision/config.json` içinde çözünürlük (varsayılan 512), format (jpeg/png/webp), fps ve `max_frames` (varsayılan 100); repoda token ölçüm scripti (`measure-tokens.ts`) var
-- Gerçek kullanım sinyali: 1.724 yıldız, 218 fork, birkaç harici katkıcı; bağımsız karşılaştırmalarda (Chatcut) Claude Code video araçları arasında listelenmiş
+- Token/kalite ayarları elinizde: `~/.claude-video-vision/config.json` içinde çözünürlük (varsayılan 512), format (jpeg/png/webp), fps ve `max_frames` (varsayılan 100); repoda token ölçüm scripti (`measure-tokens.ts`) var
+- Gerçek kullanım sinyali: 1.724 yıldız, 218 fork, birkaç harici katkıcı; video düzenleyici üreticisi ChatCut'ın [araç listesinde](https://chatcut.io/blog/claude-video-skills-and-tools) de geçiyor (bağımsız test değil)
 
 ## Dezavantajlar
-- Tempo yavaşlamış: v1.4.0 6 Ekim 2026'da çıktı, 30 Aralık itibarıyla ~12 haftadır sürüm yok; 11 açık PR ve 7 açık issue birikmiş — bakım dururken takılı kalıyorsunuz, tek npm paketi üzerinden `npx @latest` ile gelen sürüm de güncellenmiyor
-- Açık hatalar canlı davranışa dokunuyor: #83 Gemini 3.x modellerinde `thinkingBudget: 0` sabiti 400 hatası veriyor (varsayılan ses modeli dahil), #81 Python Whisper çıktısında zaman damgaları 00:00:00'a çöküyor, #86 `video_analyze` backend tanımsızken sessizce boş döküm dönüyor (`video_watch` yerel alternatife düşerken tutarsız)
-- "İzlemek" örneklemedir: kareler 512px/100 kare tavanlarıyla sınırlı; hızlı hareket, ince detay ve düşük fps'te kaçan anlar Claude'a hiç ulaşmaz — uzun videoda kapsama mı detay mı seçmek zorundasınız, ikisi birden olmaz
-- Sistem bağımlılıkları ağır ve yeni: Node ≥24 şart, ffmpeg olmadan çalışmaz, YouTube için yt-dlp, yerel Whisper için whisper-cpp kurulumu; Windows'ta bozuk `npx` "Unknown command" hatası README'de ayrı sorun giderme bölümüyle anlatılıyor
+- Tempo yavaşlamış: v1.4.0 6 Ekim 2026'da çıktı, 30 Aralık itibarıyla ~12 haftadır sürüm yok; 11 açık PR ve 7 açık issue birikmiş — `npx ...@latest` her zaman npm'deki son sürümü getirir, o da hâlâ 1.4.0; bekleyen düzeltmeler size ulaşmıyor
+- Açık hatalar canlı davranışa dokunuyor: #83 Gemini 3.x modellerinde `thinkingBudget: 0` sabiti 400 hatası veriyor; varsayılan ses modeli `gemini-3-flash-preview` de buna dahil, yani Gemini backend'i ayar değiştirilmeden çalışmıyor (düzeltme PR #84'te bekliyor). #81 Python Whisper çıktısında zaman damgaları 00:00:00'a çöküyor (PR #82 bekliyor), #86 `video_analyze` backend tanımsızken sessizce boş döküm dönüyor (`video_watch` yerel alternatife düşerken tutarsız)
+- "İzlemek" örneklemedir: varsayılan 512px ve 100 karedir, ayardan en çok 2048px ve 1000 kareye çıkar ama token maliyeti de artar; hızlı hareket, ince detay ve düşük fps'te kaçan anlar Claude'a hiç ulaşmaz — uzun videoda kapsama ile detay arasında seçim yapmanız gerekir
+- Sistem bağımlılıkları fazla: Node ≥24 şart, ffmpeg olmadan çalışmaz, YouTube için yt-dlp, yerel Whisper için whisper-cpp kurulumu; Windows'ta bozuk `npx` "Unknown command" hatası README'de ayrı sorun giderme bölümüyle anlatılıyor
 - Tam çevrimdışı sayılmaz: yerel backend sesi yerelde işlese de kareler Claude modeline gider; gizli ekran içeriği maskelenmeden gönderilirse sızıntı riski sürer, Gemini/OpenAI backend'inde ses de bulutadır
 - Asıl deneyim Claude Code plugin'idir (`/watch-video`, video-perception skill'i): MCP sunucusu başka istemcide de kaydolabilir ama komut/skill akışı Claude'a yazılmıştır
 
@@ -40,12 +40,14 @@ Claude Code plugin'i ve MCP sunucusu: `/watch-video dosya.mp4 "soru"` dediğiniz
 - **Senaryo:** Token maliyetini kontrol → **Nasıl kullanılır:** `config.json`da `frame_resolution` ve `max_frames`i sorununza göre ayarlayın (özet için düşük, metin için dar aralıkta yüksek); `measure-tokens` scriptiyle kare başına maliyeti ölçün
 - **Senaryo:** Kurulum takıldı (Windows `npx`) → **Nasıl kullanılır:** npm/Node 24+ sürümünü güncelleyip Claude'u yeniden başlatın; olmazsa global kurulum + `claude mcp add` geçici çözümünü kullanın (global kurulum kendini güncellemez)
 
+- **Senaryo:** Gemini backend'ini şimdi kullanmak → **Nasıl kullanılır:** PR #84 yayınlanana kadar `video_configure` ile `audio_model`i Gemini 3 öncesi, `thinkingBudget: 0` kabul eden bir modele çevirip kısa bir videoda deneyin; hata sürerse `local` + `whisper_engine: cpp` seçin
+
 ## Alternatifler
-- **Scarlet** — videoyu izlemek/analiz etmek değil, kesip yayınlamak istiyorsanız; bu turda analiz edildi, kurgu tarafında
+- **Scarlet** — videoyu izlemek/analiz etmek değil, kesip yayınlamak istiyorsanız
 - **Gemini (native video anlama)** — kare örneklemesi yerine tüm videoyu modele verip tek çağrıda özet/soru istiyorsanız; buluta gönderim ve uzunluk limitleri karşılığında
 - **NotebookLM** — YouTube/ders/podcast kaynaklarını soru-cevap arşivine çevirmek istiyorsanız; yerel dosya ve Claude akışı karşılığında bulut bağımlılığı
 - **ffmpeg + Whisper'ı kendiniz bağlamak** — plugin istemiyorsanız: kareleri siz çıkarıp dökümü siz üretip modele yollarsınız; esnek ama uyarlama işi size kalır
 
 ## Karar özeti
-- ✅ **Kullan:** Claude Code içinde videoyu gösterip soru sormak istiyorsanız — hata kaydı, tutorial, YouTube özeti — ve maliyet/gizlilik dengesini backend seçimiyle (Gemini ücretsiz katmanı ya da yerel Whisper) kendiniz ayarlayacaksanız.
-- ❌ **Kullanma:** Hızlı hareket/ince detayda eksiksiz "izleme", gerçek zamanlı analiz ya da çok uzun videoda tam kapsama bekliyorsanız; Gemini backend'ini #83 düzelmeden kritik akışta kullanacaksanız; ya da Claude Code dışındaki bir ana akışın bel kemiği olacaksa (plugin/skill Claude'a yazılmış).
+- ✅ **Kullan:** Claude Code içinde videoyu gösterip soru sormak istiyorsanız — hata kaydı, tutorial, YouTube özeti — ve maliyet/gizlilik dengesini backend seçimiyle kendiniz ayarlayacaksanız; bugün en sorunsuz görünen yol yerel whisper.cpp.
+- ❌ **Kullanma:** Hızlı hareket/ince detayda eksiksiz "izleme", gerçek zamanlı analiz ya da çok uzun videoda tam kapsama bekliyorsanız; Gemini backend'inin kutudan çıktığı gibi çalışmasını bekliyorsanız (#83 açık); ya da Claude Code dışındaki bir ana akışın bel kemiği olacaksa (plugin/skill Claude'a yazılmış).

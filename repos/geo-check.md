@@ -25,14 +25,14 @@ geo-check, bir sitenin Google ve yapay zekâ aramalarınca (ChatGPT, Perplexity,
 - **Puan görünürlüğü ölçmez:** 100 puanın 15'i `llms.txt`, `llms-full.txt` ve `agent-card.json` dosyalarına ait. [Google'ın kendi rehberi](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) bu tür dosyaları Google Arama'nın kullanmadığını, üretken arama için özel şema da gerekmediğini söylüyor.
 - **Bazı ölçütler yüzeysel:** "alıntılanabilirlik" puanının yarısı sayfada tek bir liste, tablo veya soru başlığı bulunmasıyla, öteki yarısı görsel alt metinleriyle geliyor; hiç görsel yoksa o yarı da tam veriliyor.
 - **Bot erişimi taklitle sınanıyor:** istekler yalnız User-Agent değiştirilerek atılıyor. IP doğrulayan bir güvenlik duvarında gerçek bot farklı sonuç alabilir.
-- **Becerilerdeki komut çalışmayabilir:** beceri dosyalarının çoğu `npx geo-check` diyor, ancak npm'de bu adda paket yok (30 Aralık'ta 404). Doğrusu `npx github:DevBruceWayne/geo-check`.
+- **Becerilerdeki komut çalışmayabilir:** beceri dosyalarının çoğu `npx geo-check` diyor, ancak npm'de bu adda paket yok (30 Aralık'ta 404). Doğrusu `npx github:DevBruceWayne/geo-check`; düzeltme [PR #1](https://github.com/DevBruceWayne/geo-check/pull/1)'de bekliyor.
 - **Sürümler dağınık:** kod 4.5.0, npm paketi 4.0.3, son GitHub Release v4.2.0; README bir yerde 19, başka yerde 16 MCP aracı sayıyor.
 - **GitHub Action'da boşluk:** `compare` modu `min-score` girdisini yok sayıyor; bu modda eşik dağıtımı durdurmaz.
 - **Yerel panelde Host/Origin denetimi yok:** yalnız 127.0.0.1'i dinliyor ama istekte verilen proje klasörlerini okuyabiliyor; işin bitince kapat.
 - **Çok genç ve tek kişilik:** üç günde 2.0'dan 4.5'e çıkmış; bağımsız kullanıcı yorumu bulunamadı.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-30:** Yıldız: **5** · Fork: **0** · Açık issue/PR: **0** · Son commit: [2026-12-29](https://github.com/DevBruceWayne/geo-check/commit/5d3264813fd6bedc4cbadcb3848ff27109d0f7c9) · Son sürüm: [v4.2.0](https://github.com/DevBruceWayne/geo-check/releases/tag/v4.2.0) (2026-12-27; son etiket v4.5.0) · Son push: 2026-12-29 · Arşiv: hayır · [GitHub](https://github.com/DevBruceWayne/geo-check)
+- **Veri tarihi 2026-12-30:** Yıldız: **5** · Fork: **1** · Açık issue/PR: **1** · Son commit: [2026-12-29](https://github.com/DevBruceWayne/geo-check/commit/5d3264813fd6bedc4cbadcb3848ff27109d0f7c9) · Son sürüm: [v4.2.0](https://github.com/DevBruceWayne/geo-check/releases/tag/v4.2.0) (2026-12-27; son etiket v4.5.0) · Son push: 2026-12-29 · Arşiv: hayır · [GitHub](https://github.com/DevBruceWayne/geo-check)
 - Değerlendirme (2026-12-30): **aktif** — repo 25 Aralık 2026'da açıldı, 44 commit'in 43'ü tek geliştiriciden; son CI çalışması başarılı. Uzun vadeli bakım henüz kanıtlanmadı.
 
 ## Best practices

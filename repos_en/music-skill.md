@@ -18,7 +18,7 @@ An Agent Skill (a plugin in Claude Code/Codex, `npx skills` elsewhere): you desc
 - Quality gates by rule and by measure: humanized performance (timing/loudness drift, legato leads, guitar bends, pedalled piano), mastering to a loudness target you set, and per-section loudness/spectrum/stereo analysis; the loudness meter reads −3.01 LUFS for the BS.1770 reference tone
 - Cleanly licensed sound banks: the 32 banks' recordings are CC0, public domain or free for any use (VSCO 2, VCSL, Salamander, University of Iowa…), so music made with the standard setup needs no credit; the example compositions and recordings are CC0
 - Privacy and integrity by design: no telemetry, account or uploads, rendering runs offline; every downloaded tool and bank is checked against a pinned hash, download hosts are locked to publisher/GitHub/PyPI origins, and redirects elsewhere are refused (a plugin's own bank fetch is the named exception)
-- Provable examples: six pieces made in one run from one detailed request with several revision rounds, nobody commenting while written and nobody editing the notes (Claude Opus 5.6); a separate release holds one piece by each of six models on the same requests, so you can hear the model difference yourself
+- Provable examples: six pieces made in one run from one detailed request with several revision rounds, nobody commenting while written and nobody editing the notes (Claude Opus 5.6); a separate release holds one piece by each of six models on the same requests, so you can hear the model difference yourself (those were made with the older 0.7.0)
 - Tests reach real renders: `selfcheck.py` runs 367 checks (282 without a renderer configuration), including that a one-note revision re-synthesizes one part and `compare` finds exactly that change; CI runs on Ubuntu, macOS and Windows
 
 ## Cons
@@ -43,9 +43,9 @@ An Agent Skill (a plugin in Claude Code/Codex, `npx skills` elsewhere): you desc
 
 ## Alternatives
 - **Suno / Udio-style audio generation models** — if you want singing, lyrics and a fast draft; trade-off is no editable MIDI/score and murkier licensing
-- **sfx-skill** — the same author's sound-effects skill, if you want effects with Godot/Unity/Unreal/Roblox/web export rather than music; analyzed as a sibling project
+- **sfx-skill** — the same author's sound-effects skill, if you want effects with Godot/Unity/Unreal/Roblox/web export rather than music
 - **piano-paraphrase** — if you want solo-piano arrangements as scores with fingering; experimental and piano-only
-- **earshot** — if you want sound effects made and listened to rather than music composed; refreshed in this same round
+- **earshot** — if you want sound effects made and listened to rather than music composed
 - **Composing by hand in a DAW** — if you want full manual control and human performance; trade-off is no agent speed, every note is yours
 
 ## Verdict summary
