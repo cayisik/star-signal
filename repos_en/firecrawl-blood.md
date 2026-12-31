@@ -50,7 +50,7 @@ The [speed comparison](https://github.com/firecrawl/firecrawl-blood/blob/v0.6.0/
 
 ## Alternatives
 
-- **[Scrapling](https://starsignal.wintern.dev/en/repos/scrapling/)** — Consider it when you need Python selectors to collect specific fields from pages that require a browser.
+- **[scrapling](https://starsignal.wintern.dev/en/repos/scrapling/)** — Consider it when you need Python selectors to collect specific fields from pages that require a browser.
 
 ## Verdict summary
 

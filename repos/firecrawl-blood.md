@@ -50,7 +50,7 @@ Firecrawl Blood, bir adresi okuyup ana metni Markdown olarak çıkaran ve bağla
 
 ## Alternatifler
 
-- **[Scrapling](https://starsignal.wintern.dev/repos/scrapling/)** — Tarayıcıda çalışan sayfalardan belirli alanları Python seçicileriyle toplamak istediğinde değerlendir.
+- **[scrapling](https://starsignal.wintern.dev/repos/scrapling/)** — Tarayıcıda çalışan sayfalardan belirli alanları Python seçicileriyle toplamak istediğinde değerlendir.
 
 ## Karar özeti
 
