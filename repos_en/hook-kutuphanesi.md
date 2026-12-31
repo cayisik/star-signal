@@ -48,8 +48,9 @@ The suggested process is short. First, write a single sentence describing what s
 
 ## Alternatives
 
-- **[viral-hooks-skill](https://github.com/kumard3/viral-hooks-skill)** — A better fit for exploring English short video examples with source links and speech timing or generating drafts through Claude.
-- **Your publishing archive** — If you publish regularly, match previous titles, topics and viewing figures in a spreadsheet to choose based on results from your own audience.
+- **[content-skills](https://star-signal.winternai.workers.dev/en/repos/content-skills/)** — Choose this to generate several openings for one TikTok, Reels or Shorts idea and turn your pick into a script.
+- **[instagram-agent-skill](https://star-signal.winternai.workers.dev/en/repos/instagram-agent-skill/)** — Choose this to score three Instagram Reels openings and plan the narration and on-screen text for each scene.
+- **[youtube-agent-skill](https://star-signal.winternai.workers.dev/en/repos/youtube-agent-skill/)** — Choose this to compare five YouTube openings and check how well the title and thumbnail text work together.
 
 ## Verdict summary
 

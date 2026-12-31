@@ -48,8 +48,9 @@ Başlamak için GitHub üzerinden dosyaları açmanız yeterli. Çevrimdışı �
 
 ## Alternatifler
 
-- **[viral-hooks-skill](https://github.com/kumard3/viral-hooks-skill)** — İngilizce kısa video örneklerini kaynak bağlantıları ve konuşma zamanlarıyla incelemek veya Claude üzerinden taslak üretmek istediğinizde daha uygun.
-- **Kendi yayın arşiviniz** — Düzenli yayın yapıyorsanız geçmiş başlıkları, konu başlıklarını ve izlenme verilerini bir tabloda eşleştirerek doğrudan kendi izleyicinizden gelen sonuçlarla seçim yapabilirsiniz.
+- **[content-skills](https://star-signal.winternai.workers.dev/repos/content-skills/)** — TikTok, Reels ve Shorts için aynı fikirden birkaç açılış üretip seçtiğiniz açılışı senaryoya dönüştürmek istiyorsanız.
+- **[instagram-agent-skill](https://star-signal.winternai.workers.dev/repos/instagram-agent-skill/)** — Instagram Reels için üç açılışı puanlayıp konuşma ve ekran metnini sahnelere göre planlamak istiyorsanız.
+- **[youtube-agent-skill](https://star-signal.winternai.workers.dev/repos/youtube-agent-skill/)** — YouTube için beş açılışı karşılaştırmak ve başlıkla kapak metninin birbirini destekleyip desteklemediğini kontrol etmek istiyorsanız.
 
 ## Karar özeti
 
