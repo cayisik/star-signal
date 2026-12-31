@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-31 08:50",
+  "generated": "2026-12-31 09:05",
   "source": "repos/*.md",
-  "count": 482,
+  "count": 483,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -4553,6 +4553,27 @@
       "verdict_skip": "İlk diskte kesin sonuç, gerçek 3B hologram veya veri saklama çözümü bekliyorsan.",
       "theme": "medya",
       "file": "repos/holodisc.md"
+    },
+    {
+      "slug": "hook-kutuphanesi",
+      "name": "hook-kutuphanesi",
+      "title": "hook-kutuphanesi — X gönderileri, YouTube başlıkları ve kısa videolar için 82 Türkçe açılış kalıbı ve seçim rehberi",
+      "url": "https://github.com/avenoxai/hook-kutuphanesi",
+      "language": "Türkçe (Markdown)",
+      "license": "CC BY 4.0",
+      "summary": "Bir videoda otomatik altyazının kişi adlarını nasıl yanlış yazdığını gösteriyorsunuz. İlk cümleniz “Bugün otomatik altyazı araçlarını inceleyeceğiz” olursa izleyici hangi sorunu çözeceğinizi henüz bilmiyor. Ekrana aynı ismin iki farklı yazımını getirip “Bu iki altyazıyı da aynı program üretti” diye başladığınızda ise izleyicinin aklında somut bir soru oluşuyor. İki deneme arasında ne değişti?…",
+      "use_cases": [
+        "X gönderisi hazırlamak. Otuz kalıp arasından öğretmeye, deneyim aktarmaya, dikkati çekmeye veya kısa bir etiketle başlamaya uygun olanı seçin. Örneğin bir araç incelemesinde doğrudan karşılaştığınız hatayla başlayabilirsiniz.",
+        "YouTube başlığı yazmak. Yedi gruba ayrılmış 40 kalıptan yararlanarak aynı videoya deney, karşılaştırma ve uyarı başlıkları yazın. Kapaktaki görselin hangi başlığı desteklediğine bakın.",
+        "Reels, TikTok ve Shorts kurgulamak. On iki açılış örneğini ilk kareyi, ilk hareketi ve konuşmanın başladığı anı birlikte planlamak için kullanın. Ekran kaydında imlecin sonuca ulaşmasını bekleten boşluğu kesebilirsiniz.",
+        "Editörle çalışmak. Bir metni geri gönderirken hangi bilginin eksik olduğunu belirtin. “Daha çarpıcı olsun” yerine “İlk satıra hangi dosyanın bozulduğunu ekleyelim” gibi uygulanabilir bir düzeltme önerin."
+      ],
+      "health": "Veri tarihi 2026-12-31: Yıldız: 256 · Fork: 25 · Açık issue: 0 · Açık PR: 1 · Son commit: 2026-12-04 · Son sürüm: GitHub Release yok · Değerlendirme: Yeni, bakım sıklığı henüz belirsiz. Ana dalda tek commit var. Açık düzeltme önerisi, kısa video bölümündeki iki sayıyı açıklıyor. Özgün kaynak 694 açılışın ölçüldüğünü ve seçilen 358 örneğin paylaşıldığını bildiriyor. Bu sayılar İngilizce veri kümesine ait. Türkçe kalıpların etkisi bu incelemede canlı hesaplarda ölçülmedi.",
+      "stars": 256,
+      "verdict_use": "Türkçe içerik üretiyor ve aynı fikri X, YouTube veya kısa video için farklı açılışlarla anlatıp seçenekleri gerekçeli biçimde elemek istiyorsanız.",
+      "verdict_skip": "Başlıkları otomatik üreten, hesabınızdaki performansı ölçen veya Türkçe izlenme verileriyle doğrulanmış tahminler sunan bir araç arıyorsanız.",
+      "theme": "video",
+      "file": "repos/hook-kutuphanesi.md"
     },
     {
       "slug": "hover",

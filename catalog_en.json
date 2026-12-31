@@ -2408,5 +2408,10 @@
     "subtitle": "A local video tool that extracts foreground color and opacity separately from green and blue screen footage",
     "verdict_use": "If you have a compatible NVIDIA GPU and want to adjust opacity and foreground color separately in shots with fine hair or motion blur.",
     "verdict_skip": "If you need to run the main branch on Apple Silicon alone or plan to offer paid inference without a separate agreement."
+  },
+  "hook-kutuphanesi": {
+    "subtitle": "A guide to choosing among 82 Turkish opening patterns for X posts, YouTube titles and short videos",
+    "verdict_use": "If you publish in Turkish and want to try different openings for the same idea on X, YouTube or short video platforms and explain why you chose one.",
+    "verdict_skip": "If you need automatic title generation, performance measurement for your account or predictions validated against Turkish viewing data."
   }
 }

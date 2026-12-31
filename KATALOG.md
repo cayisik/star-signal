@@ -1,12 +1,12 @@
 # Star Signal kataloğu
 
-> Üretildi: 2026-12-31 08:50 · Kaynak: `repos/*.md` (482 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-31 09:05 · Kaynak: `repos/*.md` (483 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
 |---|---|
 | Ses ve konuşma | 26 |
-| Video ve animasyon | 62 |
+| Video ve animasyon | 63 |
 | Tasarım ve arayüz | 59 |
 | Finans ve trading | 12 |
 | Güvenlik ve OSINT | 16 |
@@ -49,7 +49,7 @@ _TTS, STT, dikte, ses analizi ve üretimi_
 - **voxcpm2-turkce-ses-tasarimi** — VoxCPM2 (2B parametreli TTS modeli) üzerine kurulu, Türkçe odaklı bir ses tasarım aracı. İngilizce bir tarifle ("kalın sesli, sıcak tonlu bir… · [repo](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi) · Python (+ Swift) · Apache-2.0 · ⭐ 523
 - **Wingsuit** — Wingsuit sesli isteğinizi uygulama içindeki adımlara çevirir. Wilco adlı asistan macOS Erişilebilirlik arayüzünden düğmeleri ve alanları okuyarak… · [repo](https://github.com/loperdev/wingsuit) · Swift · MIT · ⭐ 585
 
-## Video ve animasyon (62)
+## Video ve animasyon (63)
 _Kodla video, render, motion design_
 
 - **animation-engine** — animation-engine, anlatımlı kısa 3B videonun kamera ve sahnesini konuşmanın kelimelerine göre hazırlayan ajan becerisidir. Claude Code veya Codex… · [repo](https://github.com/nocodehack/animation-engine) · Python · Apache-2.0 · ⭐ 328
@@ -78,6 +78,7 @@ _Kodla video, render, motion design_
 - **explainroo** — explainroo, Claude Code, Codex ve diğer kodlama ajanlarına konu anlatımı veya ürün demosu için MP4 üretmeyi sağlayan açık kaynaklı bir iş akışıdır.… · [repo](https://github.com/vincentsch/explainroo) · JavaScript · MIT · ⭐ 1.714
 - **ffmpeg-skill** — Claude Code, Cursor, Codex veya herhangi bir MCP istemcisine "video editörü" kazandırır: 41 adet tipli Python aracı (kesme, birleştirme, sessizlik… · [repo](https://github.com/kajisho5/ffmpeg-skill) · Python · MIT · ⭐ 18.439
 - **foil** — foil, 3B modelin yüzeyini doku çizilebilecek düz parçalara açan UV aracıdır. Dikiş yerlerini seçer, parçaları düzleştirir ve tek kare dokuya… · [repo](https://github.com/codepawl/foil) · Rust · MIT · ⭐ 338
+- **hook-kutuphanesi** — Bir videoda otomatik altyazının kişi adlarını nasıl yanlış yazdığını gösteriyorsunuz. İlk cümleniz “Bugün otomatik altyazı araçlarını inceleyeceğiz”… · [repo](https://github.com/avenoxai/hook-kutuphanesi) · Türkçe (Markdown) · CC BY 4.0 · ⭐ 256
 - **hyperframes** — Bir videoyu HTML dosyası olarak yazarsın; elementlere data-start, data-duration, data-track-index gibi öznitelikler ekleyip animasyonları (GSAP… · [repo](https://github.com/heygen-com/hyperframes) · TypeScript · Apache-2.0 · ⭐ 111.674
 - **HyperFrames vs motionmaxxing** — HTML'den video üreten iki agent iş akışının karşılaştırması: HyperFrames altyapı katmanı, motionmaxxing zevk/denetim katmanı. · [repo](https://github.com/heygen-com/hyperframes) · TypeScript / JavaScript · Apache-2.0
 - **hypit** — Hypit, Claude Code ve Codex gibi kodlama ajanlarına video üretimi için bir dil ve sistem verir. Bir referans video bıraktığınızda ajan… · [repo](https://github.com/hypit-ai/hypit) · TypeScript · NOASSERTION (Hypit Open Source License — Apache-2.0 + ek şartlar) · ⭐ 33.352
