@@ -1,52 +1,58 @@
-# firecrawl-blood — Firecrawl Local'in scrape/crawl/map/serve komutlarının Blood dilinde yeniden yazımı olan 3 MB'lık deneysel yerel kazıyıcı
+# firecrawl-blood — Web sayfalarını ve belgeleri yerelde Markdown’a çeviren, ajanlara MCP üzerinden araç sunan deneysel Firecrawl istemcisi
 
-**Repo:** https://github.com/kllymx/firecrawl-blood · **Dil:** Blood (.blood) + Python (benchmark scriptleri) · **Lisans:** AGPL-3.0
+**Repo:** https://github.com/firecrawl/firecrawl-blood · **Dil:** Blood + Python (test ve ölçüm betikleri) · **Lisans:** AGPL-3.0
 
 ## Ne işe yarar?
-Resmi (Rust) Firecrawl Local'daki dört komutu — `scrape`, `crawl`, `map`, `serve` — Blood programlama diliyle baştan yazan kişisel bir deney. Çıktı, `fcb` adlı yaklaşık 3 MB tek bir binary: sayfayı çekip HTML'i Markdown'a çeviriyor, siteyi sınırlı derinlikte tarıyor, link haritası çıkarıyor ve `127.0.0.1` üzerinde Firecrawl API'siyle uyumlu `/v2/scrape` sunucusu açıyor. Temizlik kuralları ve dosya düzeni resmi Local'den port edildi; JavaScript render, PDF ve search yok. Windows ve Intel Mac binary'si yok.
+
+Firecrawl Blood, bir adresi okuyup ana metni Markdown olarak çıkaran ve bağlantıları izleyerek dokümantasyon arşivi oluşturabilen bir komut satırı aracı. Aynı işlemleri bir yapay zekâ ajanına da açabiliyor. Örneğin bir kütüphanenin kurulum sayfasını, sürüm notlarını ve PDF kılavuzunu aynı araştırmada kullanabilirsin. Hangi sayfaların taranacağına sen karar veriyorsun. İçeriği yorumlamak ve kaynakları karşılaştırmak ise ajanına kalıyor.
+
+24 Aralık 2026’da [kllymx/firecrawl-blood](https://github.com/kllymx/firecrawl-blood) deposunda incelediğimiz ilk sürüm **v0.3.0** idi. Apple Silicon’da yaklaşık 3 MB tutan program dört iş yapıyordu. `scrape` tek sayfayı okuyor, `map` adresleri listeliyor, `crawl` bağlantıları izliyor, `serve` yerel bir HTTP arayüzü açıyordu. Bugün iki ayrı GitHub deposunda da v0.3.0 etiketi `3c45f90`, v0.6.0 etiketi `ef95ed5` commit’ini gösteriyor. İlk rapordaki 28 yıldız kişisel depoya aitti. Firecrawl hesabındaki yıldızlarla doğrudan büyüme hesabı yapmak yanıltır.
+
+[İki etiket arasında](https://github.com/firecrawl/firecrawl-blood/compare/v0.3.0...v0.6.0) birleştirmeler dahil 160 commit var. [Sürüm notlarına](https://github.com/firecrawl/firecrawl-blood/blob/v0.6.0/CHANGELOG.md) göre v0.3.1 ilk incelemedeki üç sorunu ele aldı. v0.4.0 ile belge okuma, MCP ve isteğe bağlı TLS 1.2 geldi. v0.5.0 yarıda kalan taramaları sürdürmeyi sağladı. v0.6.0 ise numaralı listelerin, PDF içindeki sayıların ve aynı sayfada başka bir bölüme giden bağlantıların nasıl aktarıldığını düzeltti. Bu son değişiklik, bir kılavuzdaki adım numarasını kaynak gösterirken özellikle değerli.
+
+**İki sürümü aynı örnekte denedik.** macOS arm64 dosyalarının SHA-256 değerlerini ilgili sürümlerin sağlama listeleriyle doğruladık. Bulut kapalıyken yerel bir sunucudan Windows-1254 kodlamasını başlıkta bildiren bir sayfa sunduk. İlk sürüm “İğne ışık Şubat” metnini bozuk çıkardı ve bölüm bağlantısını düz yazıya çevirdi. v0.6.0 Türkçe karakterleri doğru okudu, bağlantının `#bolum` hedefini de korudu.
+
+İkinci adreste sunucu, Markdown kabul ettiğini bildiren isteklere 404 döndürüyordu. Eski sürüm tek istekte kaldı ve hata sayfasının gövdesini yazdı. Yeni sürüm aynı adresi tekrar istedi ve 200 aldı. Bu, ilk rapordaki react.dev sorununun kontrollü bir benzetimiydi. Üçüncü sorun olan farklı `github.io` sitelerinin birleşmesi için Public Suffix List kullanımını ve [ayrım testini](https://github.com/firecrawl/firecrawl-blood/blob/v0.6.0/fcb_tests.blood) kaynakta doğruladık. Bu testi çalıştırmadık.
 
 ## Kullanım alanları
-- **Doküman arşivi:** Statik bir doküman sitesini `crawl --out` ile sayfa sayfa Markdown dosyalarına dökmek.
-- **Yerel scrape API:** Ajanlara/SDK'ya `serve --port 3002` üzerinden kredi harcamadan okuma kapısı açmak (Python SDK: `api_key="fc-local"`).
-- **Site envanteri:** `map` ile sayfa listesini çıkarıp tarama kapsamını planlamak.
-- **Tek sayfa hızlı okuma:** `scrape <url> --markdown` ile tek sayfayı anında Markdown almak.
-- **Benchmark tekrarı:** `bench/` altındaki script ve ham sonuçlarla yazarın hız iddialarını kendi makinesinde sınamak.
-- **Dil deneyi:** Pre-alpha Blood dilini gerçek bir iş yükü (fetch, HTML ayrıştırma, HTTP sunucu) üzerinde görmek.
+
+- **Dokümantasyon arşivi.** Önce `fcb map` ile adresleri gör. İlgili bölümü seçip `fcb crawl https://docs.firecrawl.dev/ --limit 20 --out docs` ile küçük bir örnek oluştur.
+- **Ajanla araştırma.** Codex gibi bir istemcide `fcb mcp` çalıştırarak ajana sayfa okuma, bağlantı bulma, belge ayrıştırma ve toplu iş araçlarını ver.
+- **Karma belge koleksiyonu.** Metin katmanı bulunan PDF’leri, Word dosyalarını, sunumları, elektronik tabloları ve EPUB kitaplarını aynı Markdown arşivinde topla.
+- **Mevcut uygulamaya bağlantı.** `fcb serve --port 3002` ile 127.0.0.1 üzerinde Firecrawl v2 uçlarını dene. Uygulamanın kullandığı her yolun nerede işlendiğini ayrıca kontrol et.
 
 ## Avantajlar
-- **Kaydedilmiş sayfada hız:** 1.478 sayfalık doküman crawl'ında medyan süre 0,26 sn (Rust Local 2,84 sn); scrape API bellekteki sayfalarda 10.993 sayfa/sn (64 in-flight istek, Local 980). Farklar `bench/results/` altında ham JSON ile repoda.
-- **Tek küçük binary:** Yaklaşık 3 MB; release'ten indirilip `SHA256SUMS` ile doğrulanıyor, derleyici veya API key gerekmiyor.
-- **SDK uyumu:** `/v2/scrape` (ve `/v1/scrape`) uçları, resmi flag adları (`--limit`, `--max-depth`, `--entire-domain`) ve Local'le aynı `--out` dosya isimleri.
-- **Dürüst dokümantasyon:** README canlı webde farkın kapandığını kendisi yazıyor (100 canlı sayfada Rust Local 1,34 sn, fcb 1,38 sn); ödünler GUIDE'ın Limits bölümünde tek tek listeli.
-- **Saklama ayrıntıları belgeli:** DNS çözümünden sonra metadata/link-local adresleri reddediliyor, `serve` yalnız `127.0.0.1` dinliyor, `--public-only` ve `FIRECRAWL_CLOUD=off` anahtarları var.
-- **Test ve tekrarlanabilir bench:** 17 Blood testi (`blood test`), macOS M5 Max ve Linux VM sonuçları repoda.
+
+- **Kurulum küçük.** Apple Silicon sürümü artık yaklaşık 8,8 MB. [Hazır dosyalar](https://github.com/firecrawl/firecrawl-blood/releases/tag/v0.6.0) macOS 15 ve üzeri ile Linux arm64 ve x86-64 için var. Yerel okuma için Blood derleyicisi veya API anahtarı gerekmiyor.
+- **Tarama emeği korunuyor.** Tamamlanan sayfalar diske yazılıyor. `--resume` eksik dosyaları ve başarısız adresleri yeniden deniyor. Limiti artırarak aynı koleksiyonu genişletebiliyorsun.
+- **Bulut kapsamı seçilebiliyor.** Ağ erişimini engelleyerek yaptığımız MCP araç listesi testinde `FIRECRAWL_CLOUD=off` ile on araç gördük. `search` seçildiğinde yalnızca `firecrawl_search` eklendi. Gerçek arama göndermedik.
+- **Hataları takip etmek kolay.** İlk üç bildirimin yanı sıra yeni sürümdeki liste ve bağlantı düzeltmeleri de kullanıcı örneklerine dayanıyor. [Kayıtlar](https://github.com/kllymx/firecrawl-blood/issues?q=is%3Aissue+is%3Aclosed) eski depoda okunabiliyor.
 
 ## Dezavantajlar
-- **Bir günlük deney:** Tek commit, tek katkıcı, 28 yıldız; yazar Firecrawl'da FDE ama proje kendi dediği gibi "kişisel deney, resmi sürüm değil". Resmi yol hâlâ Rust Local.
-- **Pre-alpha dil:** Blood haftalık değişiyor, paket registry'si yok, TLS yığını denetlenmemiş. TLS 1.3-only, katı HTTP/1.1 parser, IPv4-only — TLS 1.2 siteleri yerelde başarısız.
-- **Render yok:** JavaScript render, yerel PDF/Office ve search yok; JS-ağır sayfada eksik Markdown sessizce dönebilir.
-- **Basit HTML çevirici:** WHATWG ağaç kurucu yerine akışlı tag tarayıcı; biraz daha boilerplate bırakıyor, bazı entity'leri çözmüyor. Bugün 3 açık bug: UTF-8 dışı sayfada charset mojibake'i, content-negotiating sitelerde (react.dev) Accept kaynaklı 404, `*.github.io` gibi çok seviyeli suffix altında ilgisiz host'ların birleştirilmesi.
-- **Cloud fallback varsayılan açık:** `scrape`/`serve` başarısız sayfayı Firecrawl Cloud'a tam URL ile (query dahil) gönderebilir. Kapatılmazsa gizlilik sürprizi.
-- **Dar platform:** Windows ve Intel Mac yok; Linux'ta glibc 2.34+ ve Haswell+ (x86-64-v3) şart. macOS binary'si ad-hoc imzalı, notarize değil.
-- **CA listesi gömülü:** Mozilla listesi 3 Ara 2026 hâliyle `roots.blood` içine derlenmiş; macOS Keychain atlanıyor. Listede olmayan CA sorun çıkarabilir, Keychain'de güvensiz işaretli bir CA Mozilla'da varsa güvenilir sayılır.
-- **AGPL-3.0 copyleft:** Ağ üzerinden kullanım dahil koşullara tabi; kapalı ürüne sessizce gömülemez.
+
+- **Bulut varsayılan olarak açık.** `auto` modunda engellenen sayfalarda veya taranmış PDF’lerde `scrape` ve `serve` tam adresi sorgu parametreleriyle birlikte Firecrawl’a gönderebilir. `serve` bazı API isteklerini de doğrudan iletir. `crawl` ve `map` yerelde çalışır.
+- **İçerik eksik kalabilir.** JavaScript çalıştırılmıyor. Başarılı bir yanıt yalnızca menü içerebilir. Yerel OCR yok. Çizgisiz PDF tablolarında değerler yanlış sütuna kayabilir. Belge doğruluğunu bağımsız ölçmedik.
+- **Uyumluluk sınırlı.** Linux’ta glibc 2.34 ve üzeri, x86-64 tarafında ayrıca v3 işlemci özellikleri gerekiyor. Windows için kaynaktan derleme anlatılıyor. Windows ve Intel Mac için hazır dosya yok.
+- **Bakım ve güvenlik belirsiz.** Blood henüz erken geliştirme aşamasında. TLS katmanı bağımsız denetimden geçmemiş. Varsayılan TLS 1.3, elle yazılan TLS 1.2 istemcisi isteğe bağlı. HTTP/2 desteği yok. Ürüne katmadan önce AGPL-3.0 koşullarını değerlendir.
 
 ## Repo sağlığı
-- **Veri tarihi 2026-12-24:** Yıldız: **28** · Fork: **0** · Açık issue/PR: **3** · Son commit: **2026-12-23** · Son sürüm: **v0.3.0** (2026-12-23) · Son push: 2026-12-23 · Arşiv: hayır
-- Değerlendirme (2026-12-24): **yeni ve deneysel** — tek commit ve tek release aynı gün; bakım sürekliliği henüz yok.
+
+- **Veri tarihi 2026-12-31:** Yıldız: **268** · Fork: **14** · Açık issue/PR: **0** · Son commit: **2026-12-30** · Son sürüm: **v0.6.0** (2026-12-30)
+- Değerlendirme: **Aktif ve deneysel.** Firecrawl deposunda sekiz sürüm var. [README](https://github.com/firecrawl/firecrawl-blood/tree/v0.6.0) çalışmayı hâlâ kişisel deney olarak tanımlıyor ve desteklenen sürüm için Rust tabanlı Firecrawl Local’i gösteriyor.
+
+[Hız karşılaştırması](https://github.com/firecrawl/firecrawl-blood/blob/v0.6.0/BENCHMARKS.md) ilk sürüme ait. Kaydedilmiş 1.478 sayfada sekiz işçiyle Blood 0,26 saniye, Rust 2,84 saniye sürmüş. Rust ayrıca 404 sayfalarını yazmış. Canlı 100 sayfada Rust 1,34 saniye, Blood 1,38 saniye ölçülmüş. Bu sonuçlardan v0.6.0’ın ilk sürümden ne kadar hızlı olduğunu çıkaramıyoruz. Hız testini tekrarlamadık. Yeni sürümü değerlendirirken süreyle birlikte eksiksiz çıkan sayfa sayısını da ölçmek gerekir.
 
 ## Best practices
-- **Senaryo:** Statik doküman arşivi → **Nasıl kullanılır:** Önce `export FIRECRAWL_CLOUD=off` yap, sonra `crawl <url> --limit 100 --out docs` çalıştır. Çıktıda birkaç sayfanın Markdown gövdesini elle kontrol et; JS render olmadığı için eksik sayfa sessiz gelebilir.
-- **Senaryo:** Ajan/SDK entegrasyonu → **Nasıl kullanılır:** `serve --port 3002` açıp Python SDK'da `Firecrawl(api_key="fc-local", api_url="http://127.0.0.1:3002")` kullan. `--allow-private` kapalı kalsın ve sunucuyu localhost dışına açma (istemci kimlik doğrulama yok).
-- **Senaryo:** Gizlilik hassas URL'ler → **Nasıl kullanılır:** CLI/server başlamadan `FIRECRAWL_CLOUD=off` set et; imzalı link, kimlik bilgisi veya özel veri içeren URL verme, çünkü varsayılan fallback tam URL'yi Cloud'a gönderir.
-- **Senaryo:** JS/PDF ağırlıklı sayfalar → **Nasıl kullanılır:** Yerelde deneme; sonuç eksikse retry'nin Cloud kredisi harcayacağını bilerek ya cloud fallback'a bırak ya resmi Local/Cloud'a geç. `success: true` tek başına yeterli sayma, gövdeyi denetle.
-- **Senaryo:** Güvenli kurulum → **Nasıl kullanılır:** Binary'i çalıştırmadan önce `SHA256SUMS` ile doğrula. macOS'ta ad-hoc imza engel çıkarırsa kaynaktan derle (Clang 16+; Blood installer script'ini önce indirip incele).
+
+- **Kesilen işler.** Aynı başlangıç adresini, klasörü ve sayfa filtrelerini koruyarak komuta `--resume` ekle. Gizli JSONL dosyası adres ve başlıkları saklıyor. İstek başlıklarını yeniden vermek gerekiyor. Güncel içerik istiyorsan yeni tarama başlat, mevcut dosyalar devam işleminde korunuyor.
+- **Ajan yetkileri.** [Kılavuzdaki](https://github.com/firecrawl/firecrawl-blood/blob/v0.6.0/GUIDE.md) bulut ayarını doğrudan MCP’yi başlatan sürece ver. Anahtarsız arama hız sınırına tabi. Alexandria veri sağlayıcıları hesap gerektiriyor. Yerel arşiv için giriş yapman gerekmiyor.
+- **Alıntı kalitesi.** Bir tablodaki tutarı, kurulum adımını ve bölüm bağlantısını özgün belgeyle karşılaştır. Hatalı sütun eşleşmesi bulursan o belgeyi otomatik dizine almadan önce elle incele.
 
 ## Alternatifler
 
-- **[scrapling](https://starsignal.wintern.dev/repos/scrapling/)** — tek istekten tam ölçekli taramaya kadar her şeyi tek Python kütüphanesinde toplayan, kendini onaran seçicileri olan kazıma çerçevesi.
-- **[RustXNG](https://starsignal.wintern.dev/repos/RustXNG/)** — Arama sonuçlarını birleştiren ve web sayfalarından metin çıkaran Rust sunucusu.
+- **[Scrapling](https://starsignal.wintern.dev/repos/scrapling/)** — Tarayıcıda çalışan sayfalardan belirli alanları Python seçicileriyle toplamak istediğinde değerlendir.
 
 ## Karar özeti
-- ✅ **Kullan:** Blood dilini merak ediyorsan, statik sayfalarda hız/benchmark deneyi yapmak istiyorsan ya da resmi Local'e hafif bir alternatif denemek istiyorsan (`FIRECRAWL_CLOUD=off` ile).
-- ❌ **Kullanma:** Üretim kazıması yapacaksan; JS render veya PDF gerekiyorsa; Windows/Intel Mac kullanıyorsan; denetlenmemiş TLS riski alamıyorsan; AGPL koşullarının uymadığı bir ürüne gömeceksen.
+
+- ✅ **Kullan:** Herkese açık belgeleri yerelde Markdown’a çevirmek, kesilen taramaları sürdürmek veya bir ajana sınırlı okuma araçları vermek istiyorsan dene.
+- ❌ **Kullanma:** JavaScript çalıştırma, yerel OCR, hatasız tablo aktarımı veya denetlenmiş bir ağ katmanı gerekiyorsa üretim akışını buna bağlama.

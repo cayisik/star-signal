@@ -365,9 +365,9 @@
     "verdict_skip": "Cloud folders like iCloud/Dropbox are your primary workspace (doesn't work); a notarized App Store app is required; you want to add your own custom scripts to the menu; you can't accept the single-developer/6-day-old project risk"
   },
   "firecrawl-blood": {
-    "subtitle": "A 3 MB experimental local scraper: Firecrawl Local's scrape/crawl/map/serve commands rebuilt in Blood",
-    "verdict_use": "You're curious about the Blood language, want to benchmark speed on static pages, or want to try a lightweight alternative to official Local (with FIRECRAWL_CLOUD=off).",
-    "verdict_skip": "You need production scraping, JavaScript rendering or PDFs, Windows/Intel Mac support, an audited TLS stack, or license terms compatible with embedding it in a closed product."
+    "subtitle": "An experimental Firecrawl client that converts web pages and documents to Markdown locally and exposes tools to agents over MCP",
+    "verdict_use": "Try it to convert public documents to Markdown locally, resume interrupted crawls or give an agent a limited set of reading tools.",
+    "verdict_skip": "Avoid building a production workflow around it if you require JavaScript execution, local OCR, exact table extraction or an audited network stack."
   },
   "freqtrade": {
     "subtitle": "Mature open-source bot for backtesting, optimization, and live trading on crypto exchanges",

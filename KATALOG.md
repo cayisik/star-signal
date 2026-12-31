@@ -1,6 +1,6 @@
 # Star Signal kataloğu
 
-> Üretildi: 2026-12-31 13:43 · Kaynak: `repos/*.md` (484 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-31 14:51 · Kaynak: `repos/*.md` (484 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
@@ -222,7 +222,7 @@ _Arama, scraping, tarayıcı otomasyonu_
 - **Agent Reach** — Agent Reach, tek bir CLI ve agent skill üzerinden web araması/okuması ile YouTube, Bilibili, GitHub, V2EX, Reddit, X, Xiaohongshu ve diğer… · [repo](https://github.com/Panniantong/Agent-Reach) · Python · MIT · ⭐ 122.792
 - **AIHOT** — AIHOT, Çinli içerik üreticisi "数字生命卡兹克"ın işlettiği aihot.news AI haber sitesinin motoru. Altı tür kaynaktan (RSS, web listesi, JSON API, X hesabı… · [repo](https://github.com/KKKKhazix/AIHOT) · TypeScript · MIT · ⭐ 12.422
 - **everything** — Puter ekibinin "dünyanın yazılımını sıfırdan yeniden yazıp açık kaynağa açma" iddiasıyla başlattığı monorepo. Excel, Word, PowerPoint, Photoshop… · [repo](https://github.com/HeyPuter/everything) · JavaScript · MIT · ⭐ 11.291
-- **firecrawl-blood** — Resmi (Rust) Firecrawl Local'daki dört komutu — scrape, crawl, map, serve — Blood programlama diliyle baştan yazan kişisel bir deney. Çıktı, fcb adlı… · [repo](https://github.com/kllymx/firecrawl-blood) · Blood (.blood) + Python (benchmark scriptleri) · AGPL-3.0 · ⭐ 28
+- **firecrawl-blood** — Firecrawl Blood, bir adresi okuyup ana metni Markdown olarak çıkaran ve bağlantıları izleyerek dokümantasyon arşivi oluşturabilen bir komut satırı… · [repo](https://github.com/firecrawl/firecrawl-blood) · Blood + Python (test ve ölçüm betikleri) · AGPL-3.0 · ⭐ 268
 - **freedns** — freedns, kendi alan adının altında başkalarına alt alan adı dağıtmanı sağlayan sade bir kayıt sistemidir. Kullanıcı ad ister, sen incelersin, onaydan… · [repo](https://github.com/freedns-my/freedns) · PHP · MIT · ⭐ 2.486
 - **geo-check** — geo-check, bir sitenin Google ve yapay zekâ aramalarınca (ChatGPT, Perplexity, Claude) okunup okunamadığını denetler ve 100 üzerinden puan verir. Bot… · [repo](https://github.com/DevBruceWayne/geo-check) · JavaScript · MIT · ⭐ 5
 - **jev-ultrafast** — Klasik tarayıcı ajanları ekran görüntüsünü okuyup eylem metni yazar; bu deneme ise her adımda sayfadaki görünür kontrolleri [1] button · Change… · [repo](https://github.com/browser-use/jev-ultrafast) · Python · MIT · ⭐ 25.119

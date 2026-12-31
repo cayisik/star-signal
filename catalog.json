@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31 13:43",
+  "generated": "2026-12-31 14:51",
   "source": "repos/*.md",
   "count": 484,
   "themes": {
@@ -3771,22 +3771,21 @@
     {
       "slug": "firecrawl-blood",
       "name": "firecrawl-blood",
-      "title": "firecrawl-blood — Firecrawl Local'in scrape/crawl/map/serve komutlarının Blood dilinde yeniden yazımı olan 3 MB'lık deneysel yerel kazıyıcı",
-      "url": "https://github.com/kllymx/firecrawl-blood",
-      "language": "Blood (.blood) + Python (benchmark scriptleri)",
+      "title": "firecrawl-blood — Web sayfalarını ve belgeleri yerelde Markdown’a çeviren, ajanlara MCP üzerinden araç sunan deneysel Firecrawl istemcisi",
+      "url": "https://github.com/firecrawl/firecrawl-blood",
+      "language": "Blood + Python (test ve ölçüm betikleri)",
       "license": "AGPL-3.0",
-      "summary": "Resmi (Rust) Firecrawl Local'daki dört komutu — scrape, crawl, map, serve — Blood programlama diliyle baştan yazan kişisel bir deney. Çıktı, fcb adlı yaklaşık 3 MB tek bir binary: sayfayı çekip HTML'i Markdown'a çeviriyor, siteyi sınırlı derinlikte tarıyor, link haritası çıkarıyor ve 127.0.0.1 üzerinde Firecrawl API'siyle uyumlu /v2/scrape sunucusu açıyor. Temizlik kuralları ve dosya düzeni resmi…",
+      "summary": "Firecrawl Blood, bir adresi okuyup ana metni Markdown olarak çıkaran ve bağlantıları izleyerek dokümantasyon arşivi oluşturabilen bir komut satırı aracı. Aynı işlemleri bir yapay zekâ ajanına da açabiliyor. Örneğin bir kütüphanenin kurulum sayfasını, sürüm notlarını ve PDF kılavuzunu aynı araştırmada kullanabilirsin. Hangi sayfaların taranacağına sen karar veriyorsun. İçeriği yorumlamak ve…",
       "use_cases": [
-        "Doküman arşivi: Statik bir doküman sitesini crawl --out ile sayfa sayfa Markdown dosyalarına dökmek.",
-        "Yerel scrape API: Ajanlara/SDK'ya serve --port 3002 üzerinden kredi harcamadan okuma kapısı açmak (Python SDK: api_key=\"fc-local\").",
-        "Site envanteri: map ile sayfa listesini çıkarıp tarama kapsamını planlamak.",
-        "Tek sayfa hızlı okuma: scrape <url> --markdown ile tek sayfayı anında Markdown almak.",
-        "Benchmark tekrarı: bench/ altındaki script ve ham sonuçlarla yazarın hız iddialarını kendi makinesinde sınamak."
+        "Dokümantasyon arşivi. Önce fcb map ile adresleri gör. İlgili bölümü seçip fcb crawl https://docs.firecrawl.dev/ --limit 20 --out docs ile küçük bir örnek oluştur.",
+        "Ajanla araştırma. Codex gibi bir istemcide fcb mcp çalıştırarak ajana sayfa okuma, bağlantı bulma, belge ayrıştırma ve toplu iş araçlarını ver.",
+        "Karma belge koleksiyonu. Metin katmanı bulunan PDF’leri, Word dosyalarını, sunumları, elektronik tabloları ve EPUB kitaplarını aynı Markdown arşivinde topla.",
+        "Mevcut uygulamaya bağlantı. fcb serve --port 3002 ile 127.0.0.1 üzerinde Firecrawl v2 uçlarını dene. Uygulamanın kullandığı her yolun nerede işlendiğini ayrıca kontrol et."
       ],
-      "health": "Veri tarihi 2026-12-24: Yıldız: 28 · Fork: 0 · Açık issue/PR: 3 · Son commit: 2026-12-23 · Son sürüm: v0.3.0 (2026-12-23) · Son push: 2026-12-23 · Arşiv: hayır · Değerlendirme (2026-12-24): yeni ve deneysel — tek commit ve tek release aynı gün; bakım sürekliliği henüz yok.",
-      "stars": 28,
-      "verdict_use": "Blood dilini merak ediyorsan, statik sayfalarda hız/benchmark deneyi yapmak istiyorsan ya da resmi Local'e hafif bir alternatif denemek istiyorsan (FIRECRAWL_CLOUD=off ile).",
-      "verdict_skip": "Üretim kazıması yapacaksan; JS render veya PDF gerekiyorsa; Windows/Intel Mac kullanıyorsan; denetlenmemiş TLS riski alamıyorsan; AGPL koşullarının uymadığı bir ürüne gömeceksen.",
+      "health": "Veri tarihi 2026-12-31: Yıldız: 268 · Fork: 14 · Açık issue/PR: 0 · Son commit: 2026-12-30 · Son sürüm: v0.6.0 (2026-12-30) · Değerlendirme: Aktif ve deneysel. Firecrawl deposunda sekiz sürüm var. README çalışmayı hâlâ kişisel deney olarak tanımlıyor ve desteklenen sürüm için Rust tabanlı Firecrawl Local’i gösteriyor.",
+      "stars": 268,
+      "verdict_use": "Herkese açık belgeleri yerelde Markdown’a çevirmek, kesilen taramaları sürdürmek veya bir ajana sınırlı okuma araçları vermek istiyorsan dene.",
+      "verdict_skip": "JavaScript çalıştırma, yerel OCR, hatasız tablo aktarımı veya denetlenmiş bir ağ katmanı gerekiyorsa üretim akışını buna bağlama.",
       "theme": "web",
       "file": "repos/firecrawl-blood.md"
     },
