@@ -1,12 +1,12 @@
 # Star Signal kataloğu
 
-> Üretildi: 2026-12-31 09:05 · Kaynak: `repos/*.md` (483 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-31 13:43 · Kaynak: `repos/*.md` (484 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
 |---|---|
 | Ses ve konuşma | 26 |
-| Video ve animasyon | 63 |
+| Video ve animasyon | 64 |
 | Tasarım ve arayüz | 59 |
 | Finans ve trading | 12 |
 | Güvenlik ve OSINT | 16 |
@@ -49,7 +49,7 @@ _TTS, STT, dikte, ses analizi ve üretimi_
 - **voxcpm2-turkce-ses-tasarimi** — VoxCPM2 (2B parametreli TTS modeli) üzerine kurulu, Türkçe odaklı bir ses tasarım aracı. İngilizce bir tarifle ("kalın sesli, sıcak tonlu bir… · [repo](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi) · Python (+ Swift) · Apache-2.0 · ⭐ 523
 - **Wingsuit** — Wingsuit sesli isteğinizi uygulama içindeki adımlara çevirir. Wilco adlı asistan macOS Erişilebilirlik arayüzünden düğmeleri ve alanları okuyarak… · [repo](https://github.com/loperdev/wingsuit) · Swift · MIT · ⭐ 585
 
-## Video ve animasyon (63)
+## Video ve animasyon (64)
 _Kodla video, render, motion design_
 
 - **animation-engine** — animation-engine, anlatımlı kısa 3B videonun kamera ve sahnesini konuşmanın kelimelerine göre hazırlayan ajan becerisidir. Claude Code veya Codex… · [repo](https://github.com/nocodehack/animation-engine) · Python · Apache-2.0 · ⭐ 328
@@ -62,6 +62,7 @@ _Kodla video, render, motion design_
 - **cinecode** — Claude Code, Cursor ya da Codex gibi bir kodlama ajanına kurulan bir beceri (skill) kiti. "Kısa film yap" dediğinizde ajan sizinle konuşup planı… · [repo](https://github.com/sarpstar/cinecode) · Python (%82) + HTML/JavaScript · MIT · ⭐ 3.571
 - **cinematic-city-blender** — Bu repo, Manhattan üzerinde geçen on saniyelik 8K çekimi bütünüyle Python koduyla kuran bir Blender projesidir. Hazır film, sahne dosyası, kaynak… · [repo](https://github.com/Prithvi-Web/cinematic-city-blender) · Python · MIT · ⭐ 701
 - **cinetic** — Kodlama ajanınızın (Claude Code, Codex) içine kurulan bir motion design (hareketli grafik/tasarım) becerisi. Kısa bir brief yazıyorsunuz: ürün… · [repo](https://github.com/Leonxlnx/cinetic) · TypeScript + JavaScript + Python · MIT (kod; ses kayıtları kendi şartlarında) · ⭐ 9.333
+- **claude-2D-animation** — Bir karakterin kötü bir haber aldığını düşün. Telefona bakıyor, gülümsemesi bir an donuyor, sonra omuzları düşüyor. İlk ve son pozu çizdirmek kolay.… · [repo](https://github.com/sanskarprajapati/claude-2D-animation) · Python · MIT
 - **claude-video-vision** — Claude Code plugin'i ve MCP sunucusu: /watch-video dosya.mp4 "soru" dediğinizde veya bir video/YouTube URL'si andığınızda ffmpeg ile kareler çıkarıp… · [repo](https://github.com/jordanrendric/claude-video-vision) · TypeScript · MIT · ⭐ 1.724
 - **claude-youtube** — Claude Code'a kurulan, tek SKILL.md orkestratörü 14 alt beceriyi /youtube audit, /youtube seo, /youtube script gibi komutlara yönlendiren bir YouTube… · [repo](https://github.com/AgriciDaniel/claude-youtube) · Python · MIT · ⭐ 1.198
 - **ClaudeAnimationBase** — p5.js ve p5.brush üzerine kurulu; "Clawd" karakterinin 31 hazır duygu pozu, 5 temel görünüm açısı, animasyon kuralları ve headless render altyapısını… · [repo](https://github.com/JohnHeibel/ClaudeAnimationBase) · JavaScript (p5.js + p5.brush, Node.js) · MIT · ⭐ 3.747

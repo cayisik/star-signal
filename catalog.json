@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-31 09:05",
+  "generated": "2026-12-31 13:43",
   "source": "repos/*.md",
-  "count": 483,
+  "count": 484,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -1434,6 +1434,27 @@
       "verdict_skip": "Gizli takip, kesin kaza uyarısı veya bakım istemeyen bir hizmet arıyorsan.",
       "theme": "sistem",
       "file": "repos/Clan-Radar.md"
+    },
+    {
+      "slug": "claude-2D-animation",
+      "name": "claude-2D-animation",
+      "title": "claude-2D-animation — Referans çizimlerden konuşmalı çizgi filmler ve diyalogsuz gece sahneleri üreten Claude becerisi",
+      "url": "https://github.com/sanskarprajapati/claude-2D-animation",
+      "language": "Python",
+      "license": "MIT",
+      "summary": "Bir karakterin kötü bir haber aldığını düşün. Telefona bakıyor, gülümsemesi bir an donuyor, sonra omuzları düşüyor. İlk ve son pozu çizdirmek kolay. Seyircinin haberi karakterle aynı anda anlaması ise aradaki duraklamaya bağlı. claude-2D-animation bu duraklamanın kaç kare süreceğini, yüzün ne zaman değişeceğini ve gövdenin tepkiye ne kadar geç katılacağını kodla ayarlamanı sağlıyor. Hedefi sesli…",
+      "use_cases": [
+        "Kısa komedi. Birinin yanlış kişiye mesaj attığını fark ettiği anı birkaç çizimle kurup esprinin önündeki beklemeyi farklı sürelerle denemek.",
+        "Konuşan anlatıcı. Kendi ses kaydındaki vurguları takip eden bir karaktere tam sözcüğün başında parmak kaldırtmak veya cümle sonunda göz kırptırmak.",
+        "Diyalogsuz kısa film. Gece boş bir durakta bekleyen yolcunun umudunu, yaklaşan ışığa doğru attığı tek adımla göstermek.",
+        "Animasyon eğitimi. Aynı itme hareketini hazırlık pozu ekleyerek ve çıkararak karşılaştırmak, seyircinin nesnenin ağırlığını hangi karelerden çıkardığını tartışmak."
+      ],
+      "health": "Son commit: 30 Aralık 2026 · Yıldız: 277 · Fork: 33 · Açık issue: 0 · Son sürüm: GitHub sürümü veya etiketi yok. Eklenti manifesti 1.1.0. · Değerlendirme: 31 Aralık 2026 itibarıyla aktif ve çok yeni. İncelenen commit iki stili adlandırıyor. Geçmişte yalnızca iki commit var. Bağımsız kullanıcı deneyimi sınırlı ve README’deki kalite puanları yapay zekâ değerlendirmelerine dayanıyor.",
+      "stars": null,
+      "verdict_use": "Kısa bir karakter sahnesinde bakışları, duraklamaları ve jestleri kare kare ayarlamak istiyorsan.",
+      "verdict_skip": "Türkçe dudak uyumunu elle kontrol edemiyorsan veya kesintisiz hızlı aksiyonu az sayıda çizimle üretmen gerekiyorsa.",
+      "theme": "video",
+      "file": "repos/claude-2D-animation.md"
     },
     {
       "slug": "Claude-BugHunter",

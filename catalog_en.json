@@ -2413,5 +2413,10 @@
     "subtitle": "A guide to choosing among 82 Turkish opening patterns for X posts, YouTube titles and short videos",
     "verdict_use": "If you publish in Turkish and want to try different openings for the same idea on X, YouTube or short video platforms and explain why you chose one.",
     "verdict_skip": "If you need automatic title generation, performance measurement for your account or predictions validated against Turkish viewing data."
+  },
+  "claude-2D-animation": {
+    "subtitle": "A Claude skill for turning reference drawings into talking cartoons and wordless night scenes",
+    "verdict_use": "If you want to adjust glances, pauses and gestures frame by frame in a short character scene.",
+    "verdict_skip": "If you cannot manually check Turkish lip sync or need continuous fast action from very few drawings."
   }
 }

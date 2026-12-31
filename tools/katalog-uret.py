@@ -40,7 +40,7 @@ THEMES = {
 THEME_BY_SLUG = {}
 for _theme, _slugs in {
     "ses": "betterwispr crisperwhisper-turkce-kelime-zamani voxcpm2-turkce-ses-tasarimi earshot voicestudio TTS",
-    "video": "ClaudeAnimationBase awesome-opus5-5-videos cinecode editonny explainroo hyperframes "
+    "video": "claude-2D-animation ClaudeAnimationBase awesome-opus5-5-videos cinecode editonny explainroo hyperframes "
              "hyperframes-vs-motionmaxxing manimgx motion2code motionmaxxing opus-video-prompts dsh-media-desk "
              "yumurta-stili VideoTurko",
     "tasarim": "ai-iso-skill anatomy chat-demo claude-drawing-skill emilkowalski-skills hairline hallmark impeccable "
