@@ -36,7 +36,7 @@ Claude Code içinde önce `/plugin marketplace add sanskarprajapati/claude-2D-an
 
 ## Repo sağlığı
 
-- Son commit: 30 Aralık 2026 · Yıldız: 277 · Fork: 33 · Açık issue: 0 · Son sürüm: GitHub sürümü veya etiketi yok. Eklenti manifesti 1.1.0.
+- **Veri tarihi 2026-12-31:** Yıldız: **277** · Fork: **33** · Açık issue: **0** · Açık PR: **0** · Son commit: 2026-12-30 · Son sürüm: GitHub sürümü veya etiketi yok. Eklenti manifesti 1.1.0.
 - Değerlendirme: 31 Aralık 2026 itibarıyla aktif ve çok yeni. [İncelenen commit](https://github.com/sanskarprajapati/claude-2D-animation/commit/b4d3159906b10ee4dbfea7246f244943f136685c) iki stili adlandırıyor. Geçmişte yalnızca iki commit var. Bağımsız kullanıcı deneyimi sınırlı ve README’deki kalite puanları yapay zekâ değerlendirmelerine dayanıyor.
 - **Yerel test.** Hazır [The Bus](https://github.com/sanskarprajapati/claude-2D-animation/blob/b4d3159/videos/5-the-bus.mp4) videosu teknik kontrolden geçti. Dosya 19,17 saniye, 1920×1080, 24 kare/saniye ve AAC sesli. Hareket denetimi en uzun duraklamayı 0,58 saniye ölçtü. 360. karede tek bir ani poz değişimi buldu. Bu değer aracın kabul sınırında. Yeni çizim üretimini ve sıfırdan film oluşturmayı denemedim.
 

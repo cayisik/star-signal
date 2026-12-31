@@ -36,7 +36,7 @@ In Claude Code, run `/plugin marketplace add sanskarprajapati/claude-2D-animatio
 
 ## Repo health
 
-- Last commit: December 30, 2026 · Stars: 277 · Forks: 33 · Open issues: 0 · Latest release: No GitHub release or tag. The plugin manifest lists 1.1.0.
+- **Data as of 2026-12-31:** Stars: **277** · Forks: **33** · Open issues: **0** · Open PRs: **0** · Last commit: 2026-12-30 · Latest release: No GitHub release or tag. The plugin manifest lists 1.1.0.
 - Assessment: Active and very new as of December 31, 2026. The [reviewed commit](https://github.com/sanskarprajapati/claude-2D-animation/commit/b4d3159906b10ee4dbfea7246f244943f136685c) names the two styles. The entire history spans two commits. Independent user reports are scarce and the quality scores in the README come from AI reviewers.
 - **Local test.** The supplied [The Bus](https://github.com/sanskarprajapati/claude-2D-animation/blob/b4d3159/videos/5-the-bus.mp4) video passed the technical checks. It runs 19.17 seconds at 1920×1080 and 24 fps with AAC audio. The motion checker measured a longest pause of 0.58 seconds. It found a single abrupt pose change at frame 360, right at the tool’s acceptance limit. I did not test generating new drawings or making a film from scratch.
 

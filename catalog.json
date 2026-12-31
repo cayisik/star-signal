@@ -1449,8 +1449,8 @@
         "Diyalogsuz kısa film. Gece boş bir durakta bekleyen yolcunun umudunu, yaklaşan ışığa doğru attığı tek adımla göstermek.",
         "Animasyon eğitimi. Aynı itme hareketini hazırlık pozu ekleyerek ve çıkararak karşılaştırmak, seyircinin nesnenin ağırlığını hangi karelerden çıkardığını tartışmak."
       ],
-      "health": "Son commit: 30 Aralık 2026 · Yıldız: 277 · Fork: 33 · Açık issue: 0 · Son sürüm: GitHub sürümü veya etiketi yok. Eklenti manifesti 1.1.0. · Değerlendirme: 31 Aralık 2026 itibarıyla aktif ve çok yeni. İncelenen commit iki stili adlandırıyor. Geçmişte yalnızca iki commit var. Bağımsız kullanıcı deneyimi sınırlı ve README’deki kalite puanları yapay zekâ değerlendirmelerine dayanıyor.",
-      "stars": null,
+      "health": "Veri tarihi 2026-12-31: Yıldız: 277 · Fork: 33 · Açık issue: 0 · Açık PR: 0 · Son commit: 2026-12-30 · Son sürüm: GitHub sürümü veya etiketi yok. Eklenti manifesti 1.1.0. · Değerlendirme: 31 Aralık 2026 itibarıyla aktif ve çok yeni. İncelenen commit iki stili adlandırıyor. Geçmişte yalnızca iki commit var. Bağımsız kullanıcı deneyimi sınırlı ve README’deki kalite puanları yapay zekâ değerlendirmelerine dayanıyor.",
+      "stars": 277,
       "verdict_use": "Kısa bir karakter sahnesinde bakışları, duraklamaları ve jestleri kare kare ayarlamak istiyorsan.",
       "verdict_skip": "Türkçe dudak uyumunu elle kontrol edemiyorsan veya kesintisiz hızlı aksiyonu az sayıda çizimle üretmen gerekiyorsa.",
       "theme": "video",
