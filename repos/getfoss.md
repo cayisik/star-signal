@@ -61,7 +61,7 @@ Yönetim ekranı yalnız uygulama eklemekten ibaret değil: öne çıkarma, gizl
 
 ## Alternatifler
 
-- **[rustyard](https://star-signal.winternai.workers.dev/repos/rustyard/)** — Kullandığınız yazılımlara Rust ile yazılmış alternatifler bulan uygulama mağazası.
+- **[rustyard](https://starsignal.wintern.dev/repos/rustyard/)** — Kullandığınız yazılımlara Rust ile yazılmış alternatifler bulan uygulama mağazası.
 
 ## Karar özeti
 - ✅ **Kullan:** Farklı platformlardaki açık kaynak uygulamaları keşfetmek için tek bir başlangıç noktası istiyorsan.

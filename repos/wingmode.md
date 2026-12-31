@@ -43,9 +43,9 @@ Wingmode, Windows 10/11'de sesle (Ctrl+Space) ya da yazarak verdiğiniz görevi 
 
 ## Alternatifler
 
-- **[echo](https://star-signal.winternai.workers.dev/repos/echo/)** — Windows uygulamalarını sesli veya yazılı komutlarla yöneten masaüstü ajanı.
-- **[TerpPilot](https://star-signal.winternai.workers.dev/repos/TerpPilot/)** — Windows uygulamalarını sesle yöneten masaüstü asistanı.
-- **[OpenUltron](https://star-signal.winternai.workers.dev/repos/OpenUltron/)** — Windows ve Android için sesli asistan ve ekran kontrolü.
+- **[echo](https://starsignal.wintern.dev/repos/echo/)** — Windows uygulamalarını sesli veya yazılı komutlarla yöneten masaüstü ajanı.
+- **[TerpPilot](https://starsignal.wintern.dev/repos/TerpPilot/)** — Windows uygulamalarını sesle yöneten masaüstü asistanı.
+- **[OpenUltron](https://starsignal.wintern.dev/repos/OpenUltron/)** — Windows ve Android için sesli asistan ve ekran kontrolü.
 
 ## Karar özeti
 - ✅ **Kullan:** Windows'ta kendi bulut anahtarın ya da yerel modelinle sesle ekran işi yaptırmak istiyorsan ve gönder/öde/sil onayının modelin değil gerçek basışının olmasını şart koşuyorsan; Preview'da başlayıp Live'a kontrollü geçeceksen.

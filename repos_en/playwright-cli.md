@@ -54,9 +54,9 @@ Related source — [playwright.config.ts](https://github.com/microsoft/playwrigh
 
 ## Alternatives
 
-- **[jev-ultrafast](https://star-signal.winternai.workers.dev/en/repos/jev-ultrafast/)** — Fast web agent that selects from numbered page elements without looking at screenshots.
-- **[playwright-mcp](https://star-signal.winternai.workers.dev/en/repos/playwright-mcp/)** — Playwright browser automation over MCP.
-- **[ui-harness](https://star-signal.winternai.workers.dev/en/repos/ui-harness/)** — MCP control of Chrome and native Mac apps.
+- **[jev-ultrafast](https://starsignal.wintern.dev/en/repos/jev-ultrafast/)** — Fast web agent that selects from numbered page elements without looking at screenshots.
+- **[playwright-mcp](https://starsignal.wintern.dev/en/repos/playwright-mcp/)** — Playwright browser automation over MCP.
+- **[ui-harness](https://starsignal.wintern.dev/en/repos/ui-harness/)** — MCP control of Chrome and native Mac apps.
 
 ## Verdict summary
 - ✅ **Use:** If your coding agent needs to open a local/staging web app in a browser, test it, inspect it, and gather evidence.

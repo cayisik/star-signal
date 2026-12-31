@@ -41,8 +41,8 @@ DeepSeek Harness (DSH) oturumlarında modelin bağlam penceresinin neyle dolduğ
 
 ## Alternatifler
 
-- **[dsh-hud](https://star-signal.winternai.workers.dev/repos/dsh-hud/)** — tek panelde git durumu, MCP sunucuları, skill'ler, model ve token/bağlam kullanımı.
-- **[taskfold](https://star-signal.winternai.workers.dev/repos/taskfold/)** — DSH oturumlarında biten görevleri özetleyip bağlam penceresini katlayan eklenti.
+- **[dsh-hud](https://starsignal.wintern.dev/repos/dsh-hud/)** — tek panelde git durumu, MCP sunucuları, skill'ler, model ve token/bağlam kullanımı.
+- **[taskfold](https://starsignal.wintern.dev/repos/taskfold/)** — DSH oturumlarında biten görevleri özetleyip bağlam penceresini katlayan eklenti.
 
 ## Karar özeti
 - ✅ **Kullan:** Uzun ve çok ajanlı DSH oturumlarında bağlam/maliyet teşhisi, araç şeması denetimi ve ekip genelinde sistem promptu standardı için; DSH `0.2.x` hattında ve sürümü sabitleyebiliyorsan.

@@ -43,9 +43,9 @@ Scarlet, macOS/Windows/Ubuntu için Tauri 2 tabanlı (Rust kabuk + Node/SQLite m
 
 ## Alternatifler
 
-- **[Concat](https://star-signal.winternai.workers.dev/repos/Concat/)** — Kurguyu yerel bir zaman çizelgesinde yapıp bazı işlemleri MCP üzerinden ajana bırakmak istiyorsanız.
-- **[editonny](https://star-signal.winternai.workers.dev/repos/editonny/)** — Claude Code ve Codex için yerel, konuşmayla yönetilen video düzenleme skill’i.
-- **[toolkit-video-ia](https://star-signal.winternai.workers.dev/repos/toolkit-video-ia/)** — Claude Code'u yerel video editörüne çeviren, 106 hazır tarzı kopyalayıp uygulayan İspanyolca ajan kiti.
+- **[Concat](https://starsignal.wintern.dev/repos/Concat/)** — Kurguyu yerel bir zaman çizelgesinde yapıp bazı işlemleri MCP üzerinden ajana bırakmak istiyorsanız.
+- **[editonny](https://starsignal.wintern.dev/repos/editonny/)** — Claude Code ve Codex için yerel, konuşmayla yönetilen video düzenleme skill’i.
+- **[toolkit-video-ia](https://starsignal.wintern.dev/repos/toolkit-video-ia/)** — Claude Code'u yerel video editörüne çeviren, 106 hazır tarzı kopyalayıp uygulayan İspanyolca ajan kiti.
 
 ## Karar özeti
 - ✅ **Kullan:** Konuşan kafa/podcast/ders ham görüntülerinizde sohbetle retake-dolgu-ölü hava kesimi yaptırmak, her kesiyi orijinaliyle karşılaştırıp onaylamak ve kendi model planınızı kullanmak istiyorsanız.

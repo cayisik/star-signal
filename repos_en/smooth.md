@@ -42,7 +42,7 @@ Smooth is a single native Rust program that replaces the Windows 11 taskbar, Sta
 
 ## Alternatives
 
-- **[PixelPerch](https://star-signal.winternai.workers.dev/en/repos/PixelPerch/)** — A pop-out Windows panel and optional taskbar replacement.
+- **[PixelPerch](https://starsignal.wintern.dev/en/repos/PixelPerch/)** — A pop-out Windows panel and optional taskbar replacement.
 
 ## Verdict summary
 - ✅ **Use:** If on Windows 11 you want the taskbar, Start, clipboard and Quick Settings folded into one light bar — provided you start with `--try`, can hand keys back to Windows one by one, and like the AI-limit rings.

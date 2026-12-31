@@ -53,8 +53,8 @@ Related source — [lib/client.js](https://github.com/KinGao294/dsh-skin/blob/0a
 
 ## Alternatives
 
-- **[dsh-theme-plugin](https://star-signal.winternai.workers.dev/en/repos/dsh-theme-plugin/)** — Theme studio for the DSH web UI with 5 built-in palettes and 70+ derived tokens.
-- **[dsh-wallpaper-engine](https://star-signal.winternai.workers.dev/en/repos/dsh-wallpaper-engine/)** — Plugin that brings Wallpaper Engine wallpapers behind the DeepSeek Harness chat interface.
+- **[dsh-theme-plugin](https://starsignal.wintern.dev/en/repos/dsh-theme-plugin/)** — Theme studio for the DSH web UI with 5 built-in palettes and 70+ derived tokens.
+- **[dsh-wallpaper-engine](https://starsignal.wintern.dev/en/repos/dsh-wallpaper-engine/)** — Plugin that brings Wallpaper Engine wallpapers behind the DeepSeek Harness chat interface.
 
 ## Verdict summary
 - ✅ **Use if:** You run `dsh web` on a fixed port, don't mind applying PR #20, and like the preset palettes.

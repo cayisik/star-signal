@@ -60,7 +60,7 @@ Related source — [client.js](https://github.com/BeiZi6/dsh-theme-plugin/blob/b
 
 ## Alternatives
 
-- **[dsh-skin](https://star-signal.winternai.workers.dev/en/repos/dsh-skin/)** — Plugin adding 7 preset palettes, wallpaper support, and a 奶龙 desktop mascot to the DSH web UI.
+- **[dsh-skin](https://starsignal.wintern.dev/en/repos/dsh-skin/)** — Plugin adding 7 preset palettes, wallpaper support, and a 奶龙 desktop mascot to the DSH web UI.
 
 ## Verdict summary
 - ✅ **Use:** If you want to quickly try a palette like Nord/Solarized or lock in a brand color via `cordis.patch.yml`.

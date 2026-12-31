@@ -57,10 +57,10 @@ Check isolation with `sakana doctor` before work. Finishing setup without the ne
 
 ## Alternatives
 
-- **[deepseek-harness](https://star-signal.winternai.workers.dev/en/repos/deepseek-harness/)** — Fully composable open-source agent runtime where models, tools, session logs, and even the agent loop itself are plugins.
-- **[jcode](https://star-signal.winternai.workers.dev/en/repos/jcode/)** — A resource-efficiency-focused terminal AI coding agent harness written in Rust.
-- **[grok-build](https://star-signal.winternai.workers.dev/en/repos/grok-build/)** — SpaceXAI's (formerly xAI) Rust-based terminal coding agent and agent runtime with a full-screen TUI.
-- **[lumo-code](https://star-signal.winternai.workers.dev/en/repos/lumo-code/)** — Terminal coding agent with data masking and change review.
+- **[deepseek-harness](https://starsignal.wintern.dev/en/repos/deepseek-harness/)** — Fully composable open-source agent runtime where models, tools, session logs, and even the agent loop itself are plugins.
+- **[jcode](https://starsignal.wintern.dev/en/repos/jcode/)** — A resource-efficiency-focused terminal AI coding agent harness written in Rust.
+- **[grok-build](https://starsignal.wintern.dev/en/repos/grok-build/)** — SpaceXAI's (formerly xAI) Rust-based terminal coding agent and agent runtime with a full-screen TUI.
+- **[lumo-code](https://starsignal.wintern.dev/en/repos/lumo-code/)** — Terminal coding agent with data masking and change review.
 
 ## Verdict summary
 - ✅ **Use:** If you want to use Sakana's model in a supervised test project or study its agent core.

@@ -56,7 +56,7 @@ There are four main work areas: Sculpt, where markers pull the face; Groom, wher
 
 ## Alternatives
 
-- **[mazat](https://star-signal.winternai.workers.dev/en/repos/mazat/)** — a rigged VRM character editor for games.
+- **[mazat](https://starsignal.wintern.dev/en/repos/mazat/)** — a rigged VRM character editor for games.
 
 ## Verdict summary
 - ✅ **Use:** If you want to try a character's face, hair and clothing together and accept frequent changes in a young tool.

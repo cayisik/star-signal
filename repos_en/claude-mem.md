@@ -54,10 +54,10 @@ Related source — [bunfig.toml](https://github.com/thedotmack/claude-mem/blob/e
 
 ## Alternatives
 
-- **[agentmemory](https://star-signal.winternai.workers.dev/en/repos/agentmemory/)** — local memory server providing persistent cross-session memory for AI coding agents.
-- **[avenoxbeyin](https://star-signal.winternai.workers.dev/en/repos/avenoxbeyin/)** — A "second brain" that turns an Obsidian vault into cited persistent memory for Claude Code / Codex.
-- **[cera](https://star-signal.winternai.workers.dev/en/repos/cera/)** — local-first shared memory for MCP agents with a compact project map, searchable archive and task handoffs.
-- **[atel](https://star-signal.winternai.workers.dev/en/repos/atel/)** — Project-local SQLite logs for coding agents.
+- **[agentmemory](https://starsignal.wintern.dev/en/repos/agentmemory/)** — local memory server providing persistent cross-session memory for AI coding agents.
+- **[avenoxbeyin](https://starsignal.wintern.dev/en/repos/avenoxbeyin/)** — A "second brain" that turns an Obsidian vault into cited persistent memory for Claude Code / Codex.
+- **[cera](https://starsignal.wintern.dev/en/repos/cera/)** — local-first shared memory for MCP agents with a compact project map, searchable archive and task handoffs.
+- **[atel](https://starsignal.wintern.dev/en/repos/atel/)** — Project-local SQLite logs for coding agents.
 
 ## Verdict summary
 - ✅ **Use:** If you want cross-session continuity on long-running projects, can define your own privacy boundaries, and accept the extra token cost.

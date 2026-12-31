@@ -42,8 +42,8 @@ Aegis is not a runtime firewall or code scanner; it is a "method pack" that disc
 
 ## Alternatives
 
-- **[agent-skills](https://star-signal.winternai.workers.dev/en/repos/agent-skills/)** — software lifecycle skills for AI coding agents.
-- **[superpowers](https://star-signal.winternai.workers.dev/en/repos/superpowers/)** — For teams that want to clarify requirements, write tests first and implement a plan in stages with a coding agent.
+- **[agent-skills](https://starsignal.wintern.dev/en/repos/agent-skills/)** — software lifecycle skills for AI coding agents.
+- **[superpowers](https://starsignal.wintern.dev/en/repos/superpowers/)** — For teams that want to clarify requirements, write tests first and implement a plan in stages with a coding agent.
 
 ## Verdict summary
 - ✅ **Use:** For long/risky changes, in a multi-host team, or when you want to tie "done" claims to evidence—provided you can pin the version and verify with doctor.

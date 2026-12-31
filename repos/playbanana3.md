@@ -56,7 +56,7 @@ Oyun yönü de var: basketbol topu yüzeylerden sekiyor, boya duvardan akıyor, 
 
 ## Alternatifler
 
-- **[open-scenes](https://star-signal.winternai.workers.dev/repos/open-scenes/)** — tek görselden etkileşimli WebGPU sahneleri.
+- **[open-scenes](https://starsignal.wintern.dev/repos/open-scenes/)** — tek görselden etkileşimli WebGPU sahneleri.
 
 ## Karar özeti
 - ✅ **Kullan:** Tek fotoğrafla etkileşimli ışık ve küçük kamera hareketi denemek istiyorsan.

@@ -55,7 +55,7 @@ Related source — [EXAMPLES.md](https://github.com/multica-ai/andrej-karpathy-s
 
 ## Alternatives
 
-- **[ponytail](https://star-signal.winternai.workers.dev/en/repos/ponytail/)** — Use a single instruction file to encourage an agent to look for simpler solutions before writing more code.
+- **[ponytail](https://starsignal.wintern.dev/en/repos/ponytail/)** — Use a single instruction file to encourage an agent to look for simpler solutions before writing more code.
 
 ## Verdict summary
 - ✅ **Use:** For drawing inspiration and adapting well-diagnosed principles when writing your own agent behavior file; as long as you handle the license situation so it doesn't block commercial use.

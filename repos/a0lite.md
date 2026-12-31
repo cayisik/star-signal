@@ -56,10 +56,10 @@ Eklentiler küçük Python dosyalarıdır ve çekirdekteki işlevi sarabilir. Ö
 
 ## Alternatifler
 
-- **[FreeHand](https://star-signal.winternai.workers.dev/repos/FreeHand/)** — modele tek bash aracı, ~200 kelimelik prompt ve kendi bağlam yönetimini bırakan minimal ajan harness'i.
-- **[deepseek-harness](https://star-signal.winternai.workers.dev/repos/deepseek-harness/)** — Model, araçlar, oturum kaydı ve hatta ajan döngüsünün bile eklenti (plugin) olduğu, tamamen bileştirilebilir açık kaynaklı bir ajan çalışma zamanı.
-- **[goose](https://star-signal.winternai.workers.dev/repos/goose/)** — tek ajanla kod, araştırma, yazma ve otomasyonu model bağımsız çalıştıran genel amaçlı AI ajanı.
-- **[fcode](https://star-signal.winternai.workers.dev/repos/fcode/)** — Terminal ve masaüstünde aynı kodlama oturumunu sürdüren Rust aracı.
+- **[FreeHand](https://starsignal.wintern.dev/repos/FreeHand/)** — modele tek bash aracı, ~200 kelimelik prompt ve kendi bağlam yönetimini bırakan minimal ajan harness'i.
+- **[deepseek-harness](https://starsignal.wintern.dev/repos/deepseek-harness/)** — Model, araçlar, oturum kaydı ve hatta ajan döngüsünün bile eklenti (plugin) olduğu, tamamen bileştirilebilir açık kaynaklı bir ajan çalışma zamanı.
+- **[goose](https://starsignal.wintern.dev/repos/goose/)** — tek ajanla kod, araştırma, yazma ve otomasyonu model bağımsız çalıştıran genel amaçlı AI ajanı.
+- **[fcode](https://starsignal.wintern.dev/repos/fcode/)** — Terminal ve masaüstünde aynı kodlama oturumunu sürdüren Rust aracı.
 
 ## Karar özeti
 - ✅ **Kullan:** Okuyabileceğin küçük bir terminal ajanını kendi işine göre değiştirmek istiyorsan.

@@ -56,8 +56,8 @@ Production uses Vercel. Docker makes trials easier but is not presented as the l
 
 ## Alternatives
 
-- **[qm](https://star-signal.winternai.workers.dev/en/repos/qm/)** — Y Combinator's self-hosted multiplayer agent infrastructure for teams across Slack and the web.
-- **[SoduWork](https://star-signal.winternai.workers.dev/en/repos/SoduWork/)** — Route team requests to different coding agents in a shared workspace, with independent review followed by human approval.
+- **[qm](https://starsignal.wintern.dev/en/repos/qm/)** — Y Combinator's self-hosted multiplayer agent infrastructure for teams across Slack and the web.
+- **[SoduWork](https://starsignal.wintern.dev/en/repos/SoduWork/)** — Route team requests to different coding agents in a shared workspace, with independent review followed by human approval.
 
 ## Verdict summary
 - ✅ **Use:** If one team wants a helper for shared documents and accepts production based on Vercel.

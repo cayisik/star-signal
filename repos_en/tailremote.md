@@ -46,8 +46,8 @@ You install a tiny ~0.5 MB native host on the machine you want to control (macOS
 
 ## Alternatives
 
-- **[kuku-remote](https://star-signal.winternai.workers.dev/en/repos/kuku-remote/)** — remote desktop access with persistent terminal sessions.
-- **[Reminal](https://star-signal.winternai.workers.dev/en/repos/Reminal/)** — zero-port-forwarding remote access tool to manage any machine's terminal, windows, and desktop live from a browser.
+- **[kuku-remote](https://starsignal.wintern.dev/en/repos/kuku-remote/)** — remote desktop access with persistent terminal sessions.
+- **[Reminal](https://starsignal.wintern.dev/en/repos/Reminal/)** — zero-port-forwarding remote access tool to manage any machine's terminal, windows, and desktop live from a browser.
 
 ## Verdict summary
 - ✅ **Use if:** You already use Tailscale or LAN/VPN and want to manage macOS (Apple Silicon) / Windows x64 / Omarchy machines from a browser with no accounts and no relays; a 0.5 MB auditable codebase and daily development are advantages for you.

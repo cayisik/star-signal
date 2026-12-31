@@ -56,7 +56,7 @@ Görüntü tarafı ayrıca zordur. Pi'nin grafik birimi macOS'un beklediği büt
 
 ## Alternatifler
 
-- **[pectin](https://star-signal.winternai.workers.dev/repos/pectin/)** — macOS'u Raspberry Pi 5, Compute Module 5 ve Pi 500+'ta sanallaştırmasız, Metal hızlandırmalı çalıştıran deneysel proje.
+- **[pectin](https://starsignal.wintern.dev/repos/pectin/)** — macOS'u Raspberry Pi 5, Compute Module 5 ve Pi 500+'ta sanallaştırmasız, Metal hızlandırmalı çalıştıran deneysel proje.
 
 ## Karar özeti
 - ✅ **Kullan:** İşletim sistemi uyumluluğunu araştırıyor ve bozulabilecek ayrı bir Pi 5 ayırabiliyorsan.

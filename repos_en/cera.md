@@ -44,10 +44,10 @@ Cera keeps a "tablet" per project (`~/.cera/tablets/*.md`): a short active secti
 
 ## Alternatives
 
-- **[agentmemory](https://star-signal.winternai.workers.dev/en/repos/agentmemory/)** — local memory server providing persistent cross-session memory for AI coding agents.
-- **[claude-mem](https://star-signal.winternai.workers.dev/en/repos/claude-mem/)** — memory system that records agent sessions, compresses them with AI, and injects relevant context into subsequent sessions.
-- **[avenoxbeyin](https://star-signal.winternai.workers.dev/en/repos/avenoxbeyin/)** — A "second brain" that turns an Obsidian vault into cited persistent memory for Claude Code / Codex.
-- **[openwiki](https://star-signal.winternai.workers.dev/en/repos/openwiki/)** — CLI that generates a source-grounded, self-updating Markdown wiki for agents from your codebase.
+- **[agentmemory](https://starsignal.wintern.dev/en/repos/agentmemory/)** — local memory server providing persistent cross-session memory for AI coding agents.
+- **[claude-mem](https://starsignal.wintern.dev/en/repos/claude-mem/)** — memory system that records agent sessions, compresses them with AI, and injects relevant context into subsequent sessions.
+- **[avenoxbeyin](https://starsignal.wintern.dev/en/repos/avenoxbeyin/)** — A "second brain" that turns an Obsidian vault into cited persistent memory for Claude Code / Codex.
+- **[openwiki](https://starsignal.wintern.dev/en/repos/openwiki/)** — CLI that generates a source-grounded, self-updating Markdown wiki for agents from your codebase.
 
 ## Verdict summary
 - ✅ **Use:** If you rotate several MCP agents on one machine over the same project, re-explaining context each session costs real tokens/time, and you will start with a pilot watched via `doctor`/console — wanting lightweight, local, four-tool shared memory.

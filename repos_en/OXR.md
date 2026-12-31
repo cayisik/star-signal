@@ -44,7 +44,7 @@ Pick a two-column sample containing a footnote, table and formula. Inspect parag
 
 ## Alternatives
 
-- **[anydoc](https://star-signal.winternai.workers.dev/en/repos/anydoc/)** — Firecrawl's fast Rust library for converting office documents and PDFs into a single Markdown output.
+- **[anydoc](https://starsignal.wintern.dev/en/repos/anydoc/)** — Firecrawl's fast Rust library for converting office documents and PDFs into a single Markdown output.
 
 ## Verdict summary
 - ✅ **Use:** If you have Linux + NVIDIA (≥24 GB), want to convert table/formula-heavy documents into Markdown/JSON, want to swap in your own layout model, accept the license terms, and are in a research/evaluation phase.

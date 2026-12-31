@@ -63,7 +63,7 @@ Count files and empty directories separately. A byte comparison may miss an empt
 
 ## Alternatives
 
-- **[hatchzip](https://star-signal.winternai.workers.dev/en/repos/hatchzip/)** — archive extractor that reuses the disk space occupied by the archive while unpacking.
+- **[hatchzip](https://starsignal.wintern.dev/en/repos/hatchzip/)** — archive extractor that reuses the disk space occupied by the archive while unpacking.
 
 ## Verdict summary
 - ✅ **Use:** If you want visual archive inspection and scripted processing.

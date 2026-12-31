@@ -43,7 +43,7 @@ nxnative is not an emulator: it processes Switch game files you own (`.nsp`, `.x
 
 ## Alternatives
 
-- **[NX2Apple](https://star-signal.winternai.workers.dev/en/repos/NX2Apple/)** — Point-and-click converter that runs your own Switch game copies as native apps on Apple silicon Macs, iPhones, and iPads.
+- **[NX2Apple](https://starsignal.wintern.dev/en/repos/NX2Apple/)** — Point-and-click converter that runs your own Switch game copies as native apps on Apple silicon Macs, iPhones, and iPads.
 
 ## Verdict summary
 - ✅ **Use:** If you own an Apple silicon Mac and an iPhone 15 Pro+/M1+ iPad, dumped your games yourself, want a smoother native experience than an emulator on well-tested titles, and are open to trying Switch 2 games on Mac.

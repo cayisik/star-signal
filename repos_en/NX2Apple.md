@@ -41,7 +41,7 @@ Instead of emulating your own Switch game dumps (NSP/XCI and your own `prod.keys
 
 ## Alternatives
 
-- **[nxnative](https://star-signal.winternai.workers.dev/en/repos/nxnative/)** — recompilation tool (not an emulator) that runs Switch and Switch 2 games natively on Apple silicon.
+- **[nxnative](https://starsignal.wintern.dev/en/repos/nxnative/)** — recompilation tool (not an emulator) that runs Switch and Switch 2 games natively on Apple silicon.
 
 ## Verdict summary
 - ✅ **Use:** If you have an Apple silicon Mac and a relatively recent iPhone/iPad, already own legal dumps/keys for your games, and want to try profiled games (especially on Mac) with a point-and-click tool; if you knowingly accept the legal risk.

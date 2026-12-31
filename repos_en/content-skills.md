@@ -44,8 +44,8 @@ A set of seven skills built for short-form video creators following the SKILL.md
 
 ## Alternatives
 
-- **[hook-kutuphanesi](https://star-signal.winternai.workers.dev/en/repos/hook-kutuphanesi/)** — A guide to choosing among 82 Turkish opening patterns for X posts, YouTube titles and short videos.
-- **[instagram-agent-skill](https://star-signal.winternai.workers.dev/en/repos/instagram-agent-skill/)** — Score three Reels openings and turn the selected text into a timed sequence of scenes.
+- **[hook-kutuphanesi](https://starsignal.wintern.dev/en/repos/hook-kutuphanesi/)** — A guide to choosing among 82 Turkish opening patterns for X posts, YouTube titles and short videos.
+- **[instagram-agent-skill](https://starsignal.wintern.dev/en/repos/instagram-agent-skill/)** — Score three Reels openings and turn the selected text into a timed sequence of scenes.
 
 ## Verdict summary
 - ✅ **Use:** You produce short-form video and don't have a ready-made "generate hook/script" workflow; you want to learn English-language content or US platform mechanics; or you want a free, file-based, forkable starting point.

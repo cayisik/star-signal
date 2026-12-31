@@ -42,7 +42,7 @@ Pectin runs macOS directly on a Raspberry Pi 5, Compute Module 5 (CM5) or Raspbe
 
 ## Alternatives
 
-- **[MacOS-on-Raspberry-Pi](https://star-signal.winternai.workers.dev/en/repos/MacOS-on-Raspberry-Pi/)** — a macOS user-space experiment on Raspberry Pi 5.
+- **[MacOS-on-Raspberry-Pi](https://starsignal.wintern.dev/en/repos/MacOS-on-Raspberry-Pi/)** — a macOS user-space experiment on Raspberry Pi 5.
 
 ## Verdict summary
 - ✅ **Use:** If you want to try real macOS on a Pi 5/CM5/500+ on a separate spare drive with an easy way back, enjoy dual displays, Metal and GPIO hardware playthings, or prefer the simpler of the two sibling projects.

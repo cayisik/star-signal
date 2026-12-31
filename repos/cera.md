@@ -44,10 +44,10 @@ Cera, her proje için bir "tablet" tutar (`~/.cera/tablets/*.md`): kısa aktif b
 
 ## Alternatifler
 
-- **[agentmemory](https://star-signal.winternai.workers.dev/repos/agentmemory/)** — AI kodlama ajanlarına oturumlar arası kalıcı hafıza kuran yerel bellek sunucusu.
-- **[claude-mem](https://star-signal.winternai.workers.dev/repos/claude-mem/)** — ajan oturumlarını kaydedip AI ile sıkıştıran ve sonraki oturumlara ilgili bağlamı enjekte eden hafıza sistemi.
-- **[avenoxbeyin](https://star-signal.winternai.workers.dev/repos/avenoxbeyin/)** — Obsidian kasasını Claude Code / Codex için kaynak gösteren kalıcı hafızaya çeviren "ikinci beyin".
-- **[openwiki](https://star-signal.winternai.workers.dev/repos/openwiki/)** — Kod tabanınız için ajanların okuyacağı, kaynağa bağlı ve kendini güncelleyen Markdown wiki üreten CLI.
+- **[agentmemory](https://starsignal.wintern.dev/repos/agentmemory/)** — AI kodlama ajanlarına oturumlar arası kalıcı hafıza kuran yerel bellek sunucusu.
+- **[claude-mem](https://starsignal.wintern.dev/repos/claude-mem/)** — ajan oturumlarını kaydedip AI ile sıkıştıran ve sonraki oturumlara ilgili bağlamı enjekte eden hafıza sistemi.
+- **[avenoxbeyin](https://starsignal.wintern.dev/repos/avenoxbeyin/)** — Obsidian kasasını Claude Code / Codex için kaynak gösteren kalıcı hafızaya çeviren "ikinci beyin".
+- **[openwiki](https://starsignal.wintern.dev/repos/openwiki/)** — Kod tabanınız için ajanların okuyacağı, kaynağa bağlı ve kendini güncelleyen Markdown wiki üreten CLI.
 
 ## Karar özeti
 - ✅ **Kullan:** Tek makinede birden çok MCP ajanını aynı projede dönüşümlü kullanıyor, her oturumda bağlamı yeniden anlatmak token/zaman yiyorsa ve pilotla başlayıp `doctor`/konsolla izleyeceksen; hafif, yerel, 4 araçlı ortak bellek istiyorsan.

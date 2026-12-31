@@ -58,10 +58,10 @@ Related source — [docs/clips.md](https://github.com/vincentsch/explainroo/blob
 
 ## Alternatives
 
-- **[cinecode](https://star-signal.winternai.workers.dev/en/repos/cinecode/)** — Choose this to build a film scene by scene and edit the code that draws each frame.
-- **[explainer-video](https://star-signal.winternai.workers.dev/en/repos/explainer-video/)** — A coding agent skill for narrated explainer videos.
-- **[stickman-video-director](https://star-signal.winternai.workers.dev/en/repos/stickman-video-director/)** — an Agent Skill that lets an AI agent produce stickman explainer videos from a single prompt.
-- **[video-shotcraft](https://star-signal.winternai.workers.dev/en/repos/video-shotcraft/)** — an agent skill for Claude Code and Codex that builds editable product promo videos from real screenshots using Remotion.
+- **[cinecode](https://starsignal.wintern.dev/en/repos/cinecode/)** — Choose this to build a film scene by scene and edit the code that draws each frame.
+- **[explainer-video](https://starsignal.wintern.dev/en/repos/explainer-video/)** — A coding agent skill for narrated explainer videos.
+- **[stickman-video-director](https://starsignal.wintern.dev/en/repos/stickman-video-director/)** — an Agent Skill that lets an AI agent produce stickman explainer videos from a single prompt.
+- **[video-shotcraft](https://starsignal.wintern.dev/en/repos/video-shotcraft/)** — an agent skill for Claude Code and Codex that builds editable product promo videos from real screenshots using Remotion.
 
 ## Verdict summary
 - ✅ **Use if:** You want to produce narrated, graphics-heavy explainer videos or product demos with a coding agent and try a local, reproducible pipeline.

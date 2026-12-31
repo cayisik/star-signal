@@ -52,7 +52,7 @@ Related source — [COVERAGE-UPGRADE.md](https://github.com/interplains/zero-bre
 
 ## Alternatives
 
-- **[Zero-Breach-Toolkit](https://star-signal.winternai.workers.dev/en/repos/Zero-Breach-Toolkit/)** — Open-source scanner checking computers and phone backups for known commercial spyware traces (Pegasus, Predator, Graphite, Candiru).
+- **[Zero-Breach-Toolkit](https://starsignal.wintern.dev/en/repos/Zero-Breach-Toolkit/)** — Open-source scanner checking computers and phone backups for known commercial spyware traces (Pegasus, Predator, Graphite, Candiru).
 
 ## Verdict summary
 - ✅ **Use:** As a supplementary, scoped triage check for local traces of a specific campaign, paired with download verification and expert review.

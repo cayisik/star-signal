@@ -57,7 +57,7 @@ Map each date and place in the narration to a page in the source material. Compa
 
 ## Alternatives
 
-- **[explainer-video](https://star-signal.winternai.workers.dev/en/repos/explainer-video/)** — A coding agent skill for narrated explainer videos.
+- **[explainer-video](https://starsignal.wintern.dev/en/repos/explainer-video/)** — A coding agent skill for narrated explainer videos.
 
 ## Verdict summary
 - ✅ **Use:** If you want editable short documentaries about real events and will check research and licenses.

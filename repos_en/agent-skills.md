@@ -57,12 +57,12 @@ Related source — [agents/code-reviewer.md](https://github.com/addyosmani/agent
 
 ## Alternatives
 
-- **[101-percent-of-astra-6.3](https://star-signal.winternai.workers.dev/en/repos/101-percent-of-astra-6.3/)** — 16 Codex skills and a separate Astra profile.
-- **[ECC](https://star-signal.winternai.workers.dev/en/repos/ECC/)** — Configure agent skills, session memory and security checks together.
-- **[superpowers](https://star-signal.winternai.workers.dev/en/repos/superpowers/)** — For teams that want to clarify requirements, write tests first and implement a plan in stages with a coding agent.
-- **[aegis](https://star-signal.winternai.workers.dev/en/repos/aegis/)** — method pack that gives coding agents architectural awareness and evidence-based "done" discipline.
-- **[skills](https://star-signal.winternai.workers.dev/en/repos/skills/)** — small, adaptable agent skills for engineering and workflows.
-- **[tstack](https://star-signal.winternai.workers.dev/en/repos/tstack/)** — Agent skills Theo Browne uses daily: PR creation, multi-model review, and autonomous merge.
+- **[101-percent-of-astra-6.3](https://starsignal.wintern.dev/en/repos/101-percent-of-astra-6.3/)** — 16 Codex skills and a separate Astra profile.
+- **[ECC](https://starsignal.wintern.dev/en/repos/ECC/)** — Configure agent skills, session memory and security checks together.
+- **[superpowers](https://starsignal.wintern.dev/en/repos/superpowers/)** — For teams that want to clarify requirements, write tests first and implement a plan in stages with a coding agent.
+- **[aegis](https://starsignal.wintern.dev/en/repos/aegis/)** — method pack that gives coding agents architectural awareness and evidence-based "done" discipline.
+- **[skills](https://starsignal.wintern.dev/en/repos/skills/)** — small, adaptable agent skills for engineering and workflows.
+- **[tstack](https://starsignal.wintern.dev/en/repos/tstack/)** — Agent skills Theo Browne uses daily: PR creation, multi-model review, and autonomous merge.
 
 ## Verdict summary
 - ✅ **Use:** If you want to standardize testing, security, review, and shipping steps in agent-assisted development—pilot it, tailor it to your team, and pin to a release.

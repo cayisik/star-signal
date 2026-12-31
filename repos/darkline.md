@@ -42,7 +42,7 @@ Darkline, Rust üzerinde ve Rune çerçevesiyle yazılmış ücretsiz, açık ka
 
 ## Alternatifler
 
-- **[pdfcraft](https://star-signal.winternai.workers.dev/repos/pdfcraft/)** — saf Rust ile sıfırdan yazılmış açık kaynak PDF okuyucu ve düzenleyici.
+- **[pdfcraft](https://starsignal.wintern.dev/repos/pdfcraft/)** — saf Rust ile sıfırdan yazılmış açık kaynak PDF okuyucu ve düzenleyici.
 
 ## Karar özeti
 - ✅ **Kullan:** Hesapsız, yüklemesiz ve AI'sız; belgeleriniz cihazda kalırken gerçek yerinde düzenleme, kalıcı karartma, PAdES imza ve CLI/MCP otomasyonu istiyorsan — özellikle hassas belgeler veya ajan destekli belge işleri için.

@@ -53,9 +53,9 @@ Related source — [jury/SKILL.md](https://github.com/juliobsz/skills/blob/f8ffb
 
 ## Alternatives
 
-- **[ai-design-skills](https://star-signal.winternai.workers.dev/en/repos/ai-design-skills/)** — Pre-built skill collection teaching AI coding agents Tailwind-based, single-brand landing page and Figma design rules.
-- **[scroll-craft](https://star-signal.winternai.workers.dev/en/repos/scroll-craft/)** — A skill that teaches AI agents to design distinctive, scroll-driven web pages.
-- **[scroll-world](https://star-signal.winternai.workers.dev/en/repos/scroll-world/)** — an agent skill that turns a brand into a seamless, scroll-driven AI-generated 3D world landing page.
+- **[ai-design-skills](https://starsignal.wintern.dev/en/repos/ai-design-skills/)** — Pre-built skill collection teaching AI coding agents Tailwind-based, single-brand landing page and Figma design rules.
+- **[scroll-craft](https://starsignal.wintern.dev/en/repos/scroll-craft/)** — A skill that teaches AI agents to design distinctive, scroll-driven web pages.
+- **[scroll-world](https://starsignal.wintern.dev/en/repos/scroll-world/)** — an agent skill that turns a brand into a seamless, scroll-driven AI-generated 3D world landing page.
 
 ## Verdict summary
 

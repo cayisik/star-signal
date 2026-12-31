@@ -42,7 +42,7 @@ Smooth, Windows 11'de görev çubuğunun (taskbar), Başlat menüsünün, Alt+Ta
 
 ## Alternatifler
 
-- **[PixelPerch](https://star-signal.winternai.workers.dev/repos/PixelPerch/)** — Windows için açılır bilgi paneli ve isteğe bağlı görev çubuğu.
+- **[PixelPerch](https://starsignal.wintern.dev/repos/PixelPerch/)** — Windows için açılır bilgi paneli ve isteğe bağlı görev çubuğu.
 
 ## Karar özeti
 - ✅ **Kullan:** Windows 11'de görev çubuğu, Başlat, pano ve hızlı ayarları tek hafif çubukta toplamak istiyorsan; önce `--try` ile denemeyi, tuşları teker teker Windows'a iade edebilmeyi ve AI limit halkalarını seviyorsan.

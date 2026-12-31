@@ -49,7 +49,7 @@ Notlarını diskte düz Markdown dosyası olarak tutan bir masaüstü uygulamas�
 
 ## Alternatifler
 
-- **[offidia](https://star-signal.winternai.workers.dev/repos/offidia/)** — notları ve düzenleyiciyi aynı HTML dosyasında taşıyan defter.
+- **[offidia](https://starsignal.wintern.dev/repos/offidia/)** — notları ve düzenleyiciyi aynı HTML dosyasında taşıyan defter.
 
 ## Karar özeti
 - ✅ **Kullan:** Markdown + Git alışkanlığın varsa; AI CLI ajanlarını notlarına bağlamak istiyorsan; veri sahipliği ve offline çalışma senin için kritikse; masaüstünde hızlı, klavye odaklı bir ikinci beyin arıyorsan.

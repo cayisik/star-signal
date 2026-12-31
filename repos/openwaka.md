@@ -56,8 +56,8 @@ Ekip bir kez belge ve uygulama bağlar, sonra farklı kişiler aynı asistandan 
 
 ## Alternatifler
 
-- **[qm](https://star-signal.winternai.workers.dev/repos/qm/)** — Y Combinator'ın Slack ve web üzerinden ekipça çalışan çok kişilikli (multiplayer) ajan altyapısı.
-- **[SoduWork](https://star-signal.winternai.workers.dev/repos/SoduWork/)** — Ekip taleplerini farklı kodlama ajanlarına dağıtmak ve her işi bağımsız incelemeden sonra insan onayına göndermek için ortak bir çalışma alanı sağlar.
+- **[qm](https://starsignal.wintern.dev/repos/qm/)** — Y Combinator'ın Slack ve web üzerinden ekipça çalışan çok kişilikli (multiplayer) ajan altyapısı.
+- **[SoduWork](https://starsignal.wintern.dev/repos/SoduWork/)** — Ekip taleplerini farklı kodlama ajanlarına dağıtmak ve her işi bağımsız incelemeden sonra insan onayına göndermek için ortak bir çalışma alanı sağlar.
 
 ## Karar özeti
 - ✅ **Kullan:** Tek ekip için ortak belgelerle çalışan yardımcı istiyor ve Vercel tabanlı üretimi kabul ediyorsan.

@@ -63,9 +63,9 @@ Canlı kullanımda “dur” dediğiniz anla son fare olayının gerçekleştiğ
 
 ## Alternatifler
 
-- **[airglide](https://star-signal.winternai.workers.dev/repos/airglide/)** — Sesle veya yazıyla masaüstü uygulamalarını yöneten asistan.
-- **[opendive](https://star-signal.winternai.workers.dev/repos/opendive/)** — Ses veya metinle uygulamalar arasında çalışan masaüstü ajanı.
-- **[benson](https://star-signal.winternai.workers.dev/repos/benson/)** — Sesli komutla ekrandaki uygulamaları yöneten masaüstü asistanı.
+- **[airglide](https://starsignal.wintern.dev/repos/airglide/)** — Sesle veya yazıyla masaüstü uygulamalarını yöneten asistan.
+- **[opendive](https://starsignal.wintern.dev/repos/opendive/)** — Ses veya metinle uygulamalar arasında çalışan masaüstü ajanı.
+- **[benson](https://starsignal.wintern.dev/repos/benson/)** — Sesli komutla ekrandaki uygulamaları yöneten masaüstü asistanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Ekrana göre değişen işleri sesle yönlendirebiliyor ve sonucu denetleyebiliyorsan.

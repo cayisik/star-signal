@@ -43,7 +43,7 @@ Tek bir prompt'u (`skills/ponytail/SKILL.md`) yirmiye yakın ajana aynı şekild
 
 ## Alternatifler
 
-- **[andrej-karpathy-skills](https://star-signal.winternai.workers.dev/repos/andrej-karpathy-skills/)** — Karpathy'nin LLM kodlama gözlemlerinden türetilmiş tek `CLAUDE.md` dosyası.
+- **[andrej-karpathy-skills](https://starsignal.wintern.dev/repos/andrej-karpathy-skills/)** — Karpathy'nin LLM kodlama gözlemlerinden türetilmiş tek `CLAUDE.md` dosyası.
 
 ## Karar özeti
 - ✅ **Kullan:** Ajanın sürekli gereksiz soyutlama/kütüphane ürettiği bir kod tabanında çalışıyorsan; maliyet ve token tasarrufunu ölçülmüş bir şeyle desteklemek istiyorsan; Claude Code kullanıyorsan (bant için).

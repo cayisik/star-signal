@@ -43,8 +43,8 @@ Lingshu is a memory infrastructure that writes conversations from DSH sessions i
 
 ## Alternatives
 
-- **[dsh-auto-memory](https://star-signal.winternai.workers.dev/en/repos/dsh-auto-memory/)** — Choose this for automatic recall of relevant information from previous DSH conversations.
-- **[dsh-memento](https://star-signal.winternai.workers.dev/en/repos/dsh-memento/)** — Choose this to approve what moves between DSH sessions, limit the memory budget and audit records in local SQLite storage.
+- **[dsh-auto-memory](https://starsignal.wintern.dev/en/repos/dsh-auto-memory/)** — Choose this for automatic recall of relevant information from previous DSH conversations.
+- **[dsh-memento](https://starsignal.wintern.dev/en/repos/dsh-memento/)** — Choose this to approve what moves between DSH sessions, limit the memory budget and audit records in local SQLite storage.
 
 ## Verdict summary
 - ✅ **Use if:** Local, auditable, plain-text memory; multi-host agent setup; layered permissions and "write-with-evidence" discipline.

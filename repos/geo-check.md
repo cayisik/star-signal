@@ -46,8 +46,8 @@ Aynı sitede ana sayfayı, bir ürün sayfasını ve bir yazıyı ayrı değerle
 
 ## Alternatifler
 
-- **[claude-seo](https://star-signal.winternai.workers.dev/repos/claude-seo/)** — Claude Code içinde 26 alt-skill ve 19 ajanla teknik SEO, GEO/AEO ve site denetimi.
-- **[open-seo-mcp-claude-skills](https://star-signal.winternai.workers.dev/repos/open-seo-mcp-claude-skills/)** — Claude için SEO/GEO denetim, anahtar kelime ve sıralama becerileri (canlı veri Ryze'ın ücretli MCP bağlayıcısından gelir).
+- **[claude-seo](https://starsignal.wintern.dev/repos/claude-seo/)** — Claude Code içinde 26 alt-skill ve 19 ajanla teknik SEO, GEO/AEO ve site denetimi.
+- **[open-seo-mcp-claude-skills](https://starsignal.wintern.dev/repos/open-seo-mcp-claude-skills/)** — Claude için SEO/GEO denetim, anahtar kelime ve sıralama becerileri (canlı veri Ryze'ın ücretli MCP bağlayıcısından gelir).
 
 ## Karar özeti
 - ✅ **Kullan:** Kurulumsuz, ücretsiz ve Türkçe bir teknik SEO/bot erişimi kontrol listesi istiyorsan ve puanı hedef değil ipucu olarak okuyacaksan.

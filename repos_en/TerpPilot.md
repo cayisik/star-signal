@@ -63,9 +63,9 @@ Name a test file with its extension, then describe it indirectly. With two simil
 
 ## Alternatives
 
-- **[echo](https://star-signal.winternai.workers.dev/en/repos/echo/)** — a Windows desktop agent that operates apps through voice or text commands.
-- **[wingmode](https://star-signal.winternai.workers.dev/en/repos/wingmode/)** — Use it on Windows for spoken commands with screen context and manual confirmation of lasting changes.
-- **[OpenUltron](https://star-signal.winternai.workers.dev/en/repos/OpenUltron/)** — Voice assistance and screen control for Windows and Android.
+- **[echo](https://starsignal.wintern.dev/en/repos/echo/)** — a Windows desktop agent that operates apps through voice or text commands.
+- **[wingmode](https://starsignal.wintern.dev/en/repos/wingmode/)** — Use it on Windows for spoken commands with screen context and manual confirmation of lasting changes.
+- **[OpenUltron](https://starsignal.wintern.dev/en/repos/OpenUltron/)** — Voice assistance and screen control for Windows and Android.
 
 ## Verdict summary
 - ✅ **Use:** If you want dictation and app control together on Windows.

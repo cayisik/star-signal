@@ -45,8 +45,8 @@ Change a filter after enumerating page elements. Refresh the list before relying
 
 ## Alternatives
 
-- **[playwright-cli](https://star-signal.winternai.workers.dev/en/repos/playwright-cli/)** — Playwright browser control CLI for coding agents.
-- **[playwright-mcp](https://star-signal.winternai.workers.dev/en/repos/playwright-mcp/)** — Playwright browser automation over MCP.
+- **[playwright-cli](https://starsignal.wintern.dev/en/repos/playwright-cli/)** — Playwright browser control CLI for coding agents.
+- **[playwright-mcp](https://starsignal.wintern.dev/en/repos/playwright-mcp/)** — Playwright browser automation over MCP.
 
 ## Verdict summary
 - ✅ **Use:** For new products, Browser Use's built-in ultrafast mode; also this repo to study, fork, or prototype narrow single-step form/search flows using the System One / "select, don't write" approach.

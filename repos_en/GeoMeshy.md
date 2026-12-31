@@ -57,8 +57,8 @@ A model is built from small shapes and smooth joins. Make the body, window and d
 
 ## Alternatives
 
-- **[bob](https://star-signal.winternai.workers.dev/en/repos/bob/)** — A scriptable 3D engine with feedback for coding agents.
-- **[sculta](https://star-signal.winternai.workers.dev/en/repos/sculta/)** — lightweight, headless 3D modeling engine in pure Rust for AI agents via CLI/MCP.
+- **[bob](https://starsignal.wintern.dev/en/repos/bob/)** — A scriptable 3D engine with feedback for coding agents.
+- **[sculta](https://starsignal.wintern.dev/en/repos/sculta/)** — lightweight, headless 3D modeling engine in pure Rust for AI agents via CLI/MCP.
 
 ## Verdict summary
 - ✅ **Use:** If you want an agent to prepare repeatable game objects whose code can be reviewed.

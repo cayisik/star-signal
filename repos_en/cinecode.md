@@ -45,12 +45,12 @@ A skill kit installed into a coding agent such as Claude Code, Cursor, or Codex.
 
 ## Alternatives
 
-- **[cinetic](https://star-signal.winternai.workers.dev/en/repos/cinetic/)** — Start with a short brief and get both a film and the editable code behind it.
-- **[openfilm](https://star-signal.winternai.workers.dev/en/repos/openfilm/)** — Open-source tool that turns a coding agent into a video agent, authoring films as HTML pages and an editable film.html.
-- **[motionmaxxing](https://star-signal.winternai.workers.dev/en/repos/motionmaxxing/)** — Use this for layout and animation timing guidance when building motion graphics with a coding agent.
-- **[explainer-video](https://star-signal.winternai.workers.dev/en/repos/explainer-video/)** — A coding agent skill for narrated explainer videos.
-- **[explainroo](https://star-signal.winternai.workers.dev/en/repos/explainroo/)** — Coding agent workflow for generating narrated explainer videos and product demos using local tools.
-- **[hyperframes](https://star-signal.winternai.workers.dev/en/repos/hyperframes/)** — An open-source, agent-first video rendering framework that turns HTML/CSS pages into deterministic MP4 videos.
+- **[cinetic](https://starsignal.wintern.dev/en/repos/cinetic/)** — Start with a short brief and get both a film and the editable code behind it.
+- **[openfilm](https://starsignal.wintern.dev/en/repos/openfilm/)** — Open-source tool that turns a coding agent into a video agent, authoring films as HTML pages and an editable film.html.
+- **[motionmaxxing](https://starsignal.wintern.dev/en/repos/motionmaxxing/)** — Use this for layout and animation timing guidance when building motion graphics with a coding agent.
+- **[explainer-video](https://starsignal.wintern.dev/en/repos/explainer-video/)** — A coding agent skill for narrated explainer videos.
+- **[explainroo](https://starsignal.wintern.dev/en/repos/explainroo/)** — Coding agent workflow for generating narrated explainer videos and product demos using local tools.
+- **[hyperframes](https://starsignal.wintern.dev/en/repos/hyperframes/)** — An open-source, agent-first video rendering framework that turns HTML/CSS pages into deterministic MP4 videos.
 
 ## Verdict summary
 - ✅ **Use if:** Claude Code is your daily driver; you create code-generated graphics/animation-heavy content (explainers, ads, music videos, title sequences); you want approval gates and measurable quality checks in the workflow; Turkish content and Turkish voiceover matter.

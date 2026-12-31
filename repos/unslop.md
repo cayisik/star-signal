@@ -42,9 +42,9 @@ unslop bir uygulama kütüphanesi değil, kodlama ajanına yüklenen talimatlar 
 
 ## Alternatifler
 
-- **[anti-slop](https://star-signal.winternai.workers.dev/repos/anti-slop/)** — Ajana hem arayüz hem de metin üretirken kaçınması gereken kalıpları aynı kurallar dosyasıyla göstermek için uygun.
-- **[hallmark](https://star-signal.winternai.workers.dev/repos/hallmark/)** — Ekran tasarlarken hazır temalar arasından seçim yapmak ve sonucu tarayıcıda kurallara göre denetlemek istiyorsanız.
-- **[impeccable](https://star-signal.winternai.workers.dev/repos/impeccable/)** — Var olan bir arayüzün görsel hiyerarşisini inceletmek ve sorunları ayrı komutlarla düzeltmek istiyorsanız.
+- **[anti-slop](https://starsignal.wintern.dev/repos/anti-slop/)** — Ajana hem arayüz hem de metin üretirken kaçınması gereken kalıpları aynı kurallar dosyasıyla göstermek için uygun.
+- **[hallmark](https://starsignal.wintern.dev/repos/hallmark/)** — Ekran tasarlarken hazır temalar arasından seçim yapmak ve sonucu tarayıcıda kurallara göre denetlemek istiyorsanız.
+- **[impeccable](https://starsignal.wintern.dev/repos/impeccable/)** — Var olan bir arayüzün görsel hiyerarşisini inceletmek ve sorunları ayrı komutlarla düzeltmek istiyorsanız.
 
 ## Karar özeti
 - ✅ **Kullan:** Ajana yaptırdığın ekran "bunu da AI yapmış" hissi veriyorsa ve düz prompt yetmiyorsa; önce denetim ve yön onayı isteyip içeriği koruyarak dokuz geçişle temizlemek istiyorsan; Claude Code/Codex/Antigravity kullanıyorsan.

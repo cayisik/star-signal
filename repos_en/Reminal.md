@@ -42,8 +42,8 @@ reminal is a tool launched on a machine with a single command. Running it genera
 
 ## Alternatives
 
-- **[kuku-remote](https://star-signal.winternai.workers.dev/en/repos/kuku-remote/)** — remote desktop access with persistent terminal sessions.
-- **[tailremote](https://star-signal.winternai.workers.dev/en/repos/tailremote/)** — a 0.5 MB native remote desktop server that opens your desktop in any browser over Tailscale or LAN.
+- **[kuku-remote](https://starsignal.wintern.dev/en/repos/kuku-remote/)** — remote desktop access with persistent terminal sessions.
+- **[tailremote](https://starsignal.wintern.dev/en/repos/tailremote/)** — a 0.5 MB native remote desktop server that opens your desktop in any browser over Tailscale or LAN.
 
 ## Verdict summary
 - ✅ **Use it:** Quick access to your own machine from a phone or another device, closed-lid macOS servers, multi-machine agent monitoring and control, temporary PIN-protected terminal/file sharing, and personal or internal enterprise use (unmodified).

@@ -46,7 +46,7 @@ Konuşmayı **olduğu gibi** yazan (verbatim) bir konuşma-metin hattı: dolgu s
 
 ## Alternatifler
 
-- **[cohere-asr.c](https://star-signal.winternai.workers.dev/repos/cohere-asr.c/)** — Cohere Transcribe 2 ve Nano ile yerel ses deşifresi.
+- **[cohere-asr.c](https://starsignal.wintern.dev/repos/cohere-asr.c/)** — Cohere Transcribe 2 ve Nano ile yerel ses deşifresi.
 
 ## Karar özeti
 - ✅ **Kullan:** Türkçe kelime düzeyinde altyazı/karaoke üretiyorsan, elinde 4 GB civarı NVIDIA kart varsa, yerel/offline çalışmak istiyorsan ve verbatim çıktı işine yarıyorsa; lisansın ticari kullanıma uygun olduğunu doğruladıysan.

@@ -56,10 +56,10 @@ Plugins are small Python files that can wrap core work. Chat, model, compaction 
 
 ## Alternatives
 
-- **[FreeHand](https://star-signal.winternai.workers.dev/en/repos/FreeHand/)** — Minimal agent harness that leaves the model with a single bash tool, a ~200-word prompt, and its own context management.
-- **[deepseek-harness](https://star-signal.winternai.workers.dev/en/repos/deepseek-harness/)** — Fully composable open-source agent runtime where models, tools, session logs, and even the agent loop itself are plugins.
-- **[goose](https://star-signal.winternai.workers.dev/en/repos/goose/)** — general-purpose AI agent that does coding, research, writing and automation model-agnostically with one agent.
-- **[fcode](https://star-signal.winternai.workers.dev/en/repos/fcode/)** — Rust coding agent with shared terminal and desktop sessions.
+- **[FreeHand](https://starsignal.wintern.dev/en/repos/FreeHand/)** — Minimal agent harness that leaves the model with a single bash tool, a ~200-word prompt, and its own context management.
+- **[deepseek-harness](https://starsignal.wintern.dev/en/repos/deepseek-harness/)** — Fully composable open-source agent runtime where models, tools, session logs, and even the agent loop itself are plugins.
+- **[goose](https://starsignal.wintern.dev/en/repos/goose/)** — general-purpose AI agent that does coding, research, writing and automation model-agnostically with one agent.
+- **[fcode](https://starsignal.wintern.dev/en/repos/fcode/)** — Rust coding agent with shared terminal and desktop sessions.
 
 ## Verdict summary
 - ✅ **Use:** If you want to adapt a small terminal agent whose code you can read.

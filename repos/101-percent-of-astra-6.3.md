@@ -60,9 +60,9 @@ Yan profil `codex -p astra` komutuyla açılır. Orta çaba ayarını seçer ama
 
 ## Alternatifler
 
-- **[agent-skills](https://star-signal.winternai.workers.dev/repos/agent-skills/)** — AI kodlama ajanları için yazılım yaşam döngüsü becerileri.
-- **[ECC](https://star-signal.winternai.workers.dev/repos/ECC/)** — Ajan becerilerini, oturum belleğini ve güvenlik kontrollerini bir arada yapılandırmak isteyen ekipler için uygun.
-- **[superpowers](https://star-signal.winternai.workers.dev/repos/superpowers/)** — Kodlama ajanıyla gereksinimleri netleştirmek, testleri uygulamadan önce yazmak ve planı adım adım hayata geçirmek isteyen ekipler için uygun.
+- **[agent-skills](https://starsignal.wintern.dev/repos/agent-skills/)** — AI kodlama ajanları için yazılım yaşam döngüsü becerileri.
+- **[ECC](https://starsignal.wintern.dev/repos/ECC/)** — Ajan becerilerini, oturum belleğini ve güvenlik kontrollerini bir arada yapılandırmak isteyen ekipler için uygun.
+- **[superpowers](https://starsignal.wintern.dev/repos/superpowers/)** — Kodlama ajanıyla gereksinimleri netleştirmek, testleri uygulamadan önce yazmak ve planı adım adım hayata geçirmek isteyen ekipler için uygun.
 
 ## Karar özeti
 - ✅ **Kullan:** Codex ve Astra'yı kullanıyor, görev tarifi ile sonuç kontrolünü düzenli hâle getirmek istiyorsan.

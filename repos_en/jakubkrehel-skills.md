@@ -43,8 +43,8 @@ An agent skill collection written by Jakub Krehel (jakub.kr and the Interfaces m
 
 ## Alternatives
 
-- **[impeccable](https://star-signal.winternai.workers.dev/en/repos/impeccable/)** — Audit the visual hierarchy of an existing interface and apply targeted corrections with separate commands.
-- **[emilkowalski-skills](https://star-signal.winternai.workers.dev/en/repos/emilkowalski-skills/)** — 19 skills that teach agents animation and UI taste as rules.
+- **[impeccable](https://starsignal.wintern.dev/en/repos/impeccable/)** — Audit the visual hierarchy of an existing interface and apply targeted corrections with separate commands.
+- **[emilkowalski-skills](https://starsignal.wintern.dev/en/repos/emilkowalski-skills/)** — 19 skills that teach agents animation and UI taste as rules.
 
 ## Verdict summary
 - ✅ **Use:** If you want to tie accessibility, layout, typography, color, UI, and motion review in a web/React product to one ranked report, catch interface regressions in PRs, and set up a rule-based quality bar from design to production. Since it's MIT, if you can vendor the `skills/` folder and feed it your own project's tokens, it more than delivers what teams expecting lint/CI discipline in their foundation are looking for.

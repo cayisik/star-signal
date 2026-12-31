@@ -44,7 +44,7 @@ After switching to dark mode, inspect error, focus and disabled states on form c
 
 ## Alternatives
 
-- **[liquid-glass](https://star-signal.winternai.workers.dev/en/repos/liquid-glass/)** — Refractive glass controls for React.
+- **[liquid-glass](https://starsignal.wintern.dev/en/repos/liquid-glass/)** — Refractive glass controls for React.
 
 ## Verdict summary
 - ✅ **Use:** If you can move to React 19 and are starting a new app where agents will write the UI, or you want an MIT-licensed, actively maintained design system with 150+ accessible components, easy CSS-variable theming and strong agent tooling.

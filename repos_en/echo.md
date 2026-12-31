@@ -63,9 +63,9 @@ Place the secondary display to the left of the primary, where coordinates can be
 
 ## Alternatives
 
-- **[TerpPilot](https://star-signal.winternai.workers.dev/en/repos/TerpPilot/)** — a voice assistant for controlling Windows apps.
-- **[wingmode](https://star-signal.winternai.workers.dev/en/repos/wingmode/)** — Use it on Windows for spoken commands with screen context and manual confirmation of lasting changes.
-- **[OpenUltron](https://star-signal.winternai.workers.dev/en/repos/OpenUltron/)** — Voice assistance and screen control for Windows and Android.
+- **[TerpPilot](https://starsignal.wintern.dev/en/repos/TerpPilot/)** — a voice assistant for controlling Windows apps.
+- **[wingmode](https://starsignal.wintern.dev/en/repos/wingmode/)** — Use it on Windows for spoken commands with screen context and manual confirmation of lasting changes.
+- **[OpenUltron](https://starsignal.wintern.dev/en/repos/OpenUltron/)** — Voice assistance and screen control for Windows and Android.
 
 ## Verdict summary
 - ✅ **Use:** If you can supervise short tasks across Windows apps and check the result.

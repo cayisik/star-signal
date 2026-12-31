@@ -48,9 +48,9 @@ A research platform developed by HKU Data Intelligence Lab (HKUDS) that turns fi
 
 ## Alternatives
 
-- **[freqtrade](https://star-signal.winternai.workers.dev/en/repos/freqtrade/)** — Mature open-source bot for backtesting, optimization, and live trading on crypto exchanges.
-- **[tick-stock-panel](https://star-signal.winternai.workers.dev/en/repos/tick-stock-panel/)** — A self-hosted, single-Docker workbench for A股 strategy development, backtesting, monitoring, and factor mining.
-- **[TradingAgents](https://star-signal.winternai.workers.dev/en/repos/TradingAgents/)** — Compare stock assessments produced by language model agents with different responsibilities.
+- **[freqtrade](https://starsignal.wintern.dev/en/repos/freqtrade/)** — Mature open-source bot for backtesting, optimization, and live trading on crypto exchanges.
+- **[tick-stock-panel](https://starsignal.wintern.dev/en/repos/tick-stock-panel/)** — A self-hosted, single-Docker workbench for A股 strategy development, backtesting, monitoring, and factor mining.
+- **[TradingAgents](https://starsignal.wintern.dev/en/repos/TradingAgents/)** — Compare stock assessments produced by language model agents with different responsibilities.
 
 ## Verdict summary
 - ✅ **Use:** If you want multi-market research + backtesting + paper trading in a single platform; if you want to measure your own trading behavior; if you want to give your agent trading tools via MCP; if you can accept the LLM cost and complexity.

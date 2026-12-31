@@ -63,8 +63,8 @@ Humanizer denemesinde editörün koruması gereken özgün yazar sesini iki düz
 
 ## Alternatifler
 
-- **[anti-slop](https://star-signal.winternai.workers.dev/repos/anti-slop/)** — Ajana hem arayüz hem de metin üretirken kaçınması gereken kalıpları aynı kurallar dosyasıyla göstermek için uygun.
-- **[no-ai-slop](https://star-signal.winternai.workers.dev/repos/no-ai-slop/)** — AI yazımının 20+ klişe kalıbını yazarın sesini bozmadan temizleyen ajan becerisi.
+- **[anti-slop](https://starsignal.wintern.dev/repos/anti-slop/)** — Ajana hem arayüz hem de metin üretirken kaçınması gereken kalıpları aynı kurallar dosyasıyla göstermek için uygun.
+- **[no-ai-slop](https://starsignal.wintern.dev/repos/no-ai-slop/)** — AI yazımının 20+ klişe kalıbını yazarın sesini bozmadan temizleyen ajan becerisi.
 
 ## Karar özeti
 - ✅ **Kullan:** AI taslağını insan okuyucu için daha açık ve daha az kalıp hale getirmek istiyorsan; Türkçe metinde sonucu elle gözden geçir.

@@ -56,9 +56,9 @@ Harp, açık kaynak Warp terminalinin gayriresmî bir fork’udur. Sekme çubuğ
 
 ## Alternatifler
 
-- **[cmux](https://star-signal.winternai.workers.dev/repos/cmux/)** — AI kodlama ajanları için Ghostty tabanlı macOS terminali.
-- **[omux](https://star-signal.winternai.workers.dev/repos/omux/)** — Mac'te Claude Code ve Codex oturumlarını filo halinde yöneten yerel terminal.
-- **[herdr](https://star-signal.winternai.workers.dev/repos/herdr/)** — kodlama ajanlarının içinde yaşadığı terminal çalışma ortamı.
+- **[cmux](https://starsignal.wintern.dev/repos/cmux/)** — AI kodlama ajanları için Ghostty tabanlı macOS terminali.
+- **[omux](https://starsignal.wintern.dev/repos/omux/)** — Mac'te Claude Code ve Codex oturumlarını filo halinde yöneten yerel terminal.
+- **[herdr](https://starsignal.wintern.dev/repos/herdr/)** — kodlama ajanlarının içinde yaşadığı terminal çalışma ortamı.
 
 ## Karar özeti
 - ✅ **Kullan:** macOS’ta birden fazla Claude Code/Codex oturumunu tek görünümde yönetmek isteyen ve erken aşamadaki gayriresmî fork risklerini kabul eden kullanıcılar.

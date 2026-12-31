@@ -59,7 +59,7 @@ Bileşenler bir fiille adlandırılmış, bu da seçimi kolaylaştırıyor: `Gla
 
 ## Alternatifler
 
-- **[astryx](https://star-signal.winternai.workers.dev/repos/astryx/)** — Meta'nın açık kaynak, tamamen özelleştirilebilir, ajanlara hazır React tasarım sistemi.
+- **[astryx](https://starsignal.wintern.dev/repos/astryx/)** — Meta'nın açık kaynak, tamamen özelleştirilebilir, ajanlara hazır React tasarım sistemi.
 
 ## Karar özeti
 - ✅ **Kullan:** React 19 ve Tailwind v4 kullanan bir arayüzde birkaç etkileşimi gerçek cam efektiyle öne çıkarmak istiyorsan.

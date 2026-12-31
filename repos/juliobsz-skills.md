@@ -53,9 +53,9 @@
 
 ## Alternatifler
 
-- **[ai-design-skills](https://star-signal.winternai.workers.dev/repos/ai-design-skills/)** — AI kodlama ajanlarına Tailwind tabanlı, tek markalı landing page ve Figma tasarım kuralları öğreten hazır skill koleksiyonu.
-- **[scroll-craft](https://star-signal.winternai.workers.dev/repos/scroll-craft/)** — AI ajanlarına özgün, scroll odaklı web sayfaları tasarlatan skill.
-- **[scroll-world](https://star-signal.winternai.workers.dev/repos/scroll-world/)** — markayı scroll ile içine dalınan, kesintisiz AI üretimi 3D dünya açılış sayfasına çeviren ajan becerisi.
+- **[ai-design-skills](https://starsignal.wintern.dev/repos/ai-design-skills/)** — AI kodlama ajanlarına Tailwind tabanlı, tek markalı landing page ve Figma tasarım kuralları öğreten hazır skill koleksiyonu.
+- **[scroll-craft](https://starsignal.wintern.dev/repos/scroll-craft/)** — AI ajanlarına özgün, scroll odaklı web sayfaları tasarlatan skill.
+- **[scroll-world](https://starsignal.wintern.dev/repos/scroll-world/)** — markayı scroll ile içine dalınan, kesintisiz AI üretimi 3D dünya açılış sayfasına çeviren ajan becerisi.
 
 ## Karar özeti
 

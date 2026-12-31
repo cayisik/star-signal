@@ -43,7 +43,7 @@ Magnitude is a local inference engine that runs open-weight LLMs (especially ult
 
 ## Alternatives
 
-- **[Edge0](https://star-signal.winternai.workers.dev/en/repos/Edge0/)** — Inference engine that runs 145B/120B sparse MoE models on a single consumer GPU or 64 GB Mac by streaming weights from SSD.
+- **[Edge0](https://starsignal.wintern.dev/en/repos/Edge0/)** — Inference engine that runs 145B/120B sparse MoE models on a single consumer GPU or 64 GB Mac by streaming weights from SSD.
 
 ## Verdict summary
 - ✅ **Use:** On a single-user workstation with Apple Silicon (ideally 16 GB+) or an Ampere+ NVIDIA / Vulkan 1.3 GPU when you want coding agents (OpenCode, Pi, Claude Code, Codex, Cline) on local models; when you want to try MoEs that do not fit in VRAM via RAM/SSD streaming, one-click agent connection, and data staying on the machine under Apache-2.0. Provided you accept pinning versions and falling back to llama.cpp when needed.

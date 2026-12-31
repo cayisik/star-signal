@@ -57,7 +57,7 @@ Link two paths with tags and the board shows which version came from another. Ne
 
 ## Alternatives
 
-- **[tastelab](https://star-signal.winternai.workers.dev/en/repos/tastelab/)** — browser-based UI sketch comparisons with a coding agent.
+- **[tastelab](https://starsignal.wintern.dev/en/repos/tastelab/)** — browser-based UI sketch comparisons with a coding agent.
 
 ## Verdict summary
 - ✅ **Use:** If you want to compare several working HTML options locally and give an agent clear comments.

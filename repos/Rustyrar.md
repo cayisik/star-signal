@@ -63,7 +63,7 @@ Arşiv içindeki toplam dosya sayısını ve boş dizinleri önceden not edin. B
 
 ## Alternatifler
 
-- **[hatchzip](https://star-signal.winternai.workers.dev/repos/hatchzip/)** — arşivleri açarken arşiv dosyasının kapladığı alanı yeniden kullanan çıkarıcı.
+- **[hatchzip](https://starsignal.wintern.dev/repos/hatchzip/)** — arşivleri açarken arşiv dosyasının kapladığı alanı yeniden kullanan çıkarıcı.
 
 ## Karar özeti
 - ✅ **Kullan:** Arşivleri hem görsel olarak incelemek hem betiklerle işlemek istiyorsan.

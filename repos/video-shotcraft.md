@@ -40,9 +40,9 @@ Claude Code veya Codex'e "ürünüm için bir tanıtım filmi yap" demek yeterli
 
 ## Alternatifler
 
-- **[explainroo](https://star-signal.winternai.workers.dev/repos/explainroo/)** — yerel araçlarla anlatımlı video ve ürün demosu üreten kodlama ajanı iş akışı.
-- **[openfilm](https://star-signal.winternai.workers.dev/repos/openfilm/)** — kodlama ajanını video ajanına çeviren, filmi HTML sayfaları ve düzenlenebilir film.html olarak yazan açık kaynak araç.
-- **[viral-hook-launch](https://star-signal.winternai.workers.dev/repos/viral-hook-launch/)** — Bir web sitesi bağlantısından yedi saniyelik kısa bir ürün tanıtımı hazırlamak istiyorsanız.
+- **[explainroo](https://starsignal.wintern.dev/repos/explainroo/)** — yerel araçlarla anlatımlı video ve ürün demosu üreten kodlama ajanı iş akışı.
+- **[openfilm](https://starsignal.wintern.dev/repos/openfilm/)** — kodlama ajanını video ajanına çeviren, filmi HTML sayfaları ve düzenlenebilir film.html olarak yazan açık kaynak araç.
+- **[viral-hook-launch](https://starsignal.wintern.dev/repos/viral-hook-launch/)** — Bir web sitesi bağlantısından yedi saniyelik kısa bir ürün tanıtımı hazırlamak istiyorsanız.
 
 ## Karar özeti
 - ✅ **Kullan:** Claude Code/Codex kullanıyorsan, gerçek ürün sayfalarından keskin ve markaya uygun bir lansman/tanıtım filmi istiyorsan; filmin düzenlenebilir kaynak koduyla birlikte gelmesi ve çekimleri isimle seçebilmek senin için değerliyse.

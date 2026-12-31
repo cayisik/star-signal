@@ -49,9 +49,9 @@ Related source — [docs/configuration.md](https://github.com/TauricResearch/Tra
 
 ## Alternatives
 
-- **[daily_stock_analysis](https://star-signal.winternai.workers.dev/en/repos/daily_stock_analysis/)** — Multi-market LLM stock analysis system that pushes daily decision dashboards to chat and email channels.
-- **[trader-skill](https://star-signal.winternai.workers.dev/en/repos/trader-skill/)** — 11 Claude skills for investor copycatting, screening, and pre-trade risk calculation using public data.
-- **[Vibe-Trading](https://star-signal.winternai.workers.dev/en/repos/Vibe-Trading/)** — open-source trading workspace for natural-language research, backtesting, and (optionally) broker-connected autonomous trading.
+- **[daily_stock_analysis](https://starsignal.wintern.dev/en/repos/daily_stock_analysis/)** — Multi-market LLM stock analysis system that pushes daily decision dashboards to chat and email channels.
+- **[trader-skill](https://starsignal.wintern.dev/en/repos/trader-skill/)** — 11 Claude skills for investor copycatting, screening, and pre-trade risk calculation using public data.
+- **[Vibe-Trading](https://starsignal.wintern.dev/en/repos/Vibe-Trading/)** — open-source trading workspace for natural-language research, backtesting, and (optionally) broker-connected autonomous trading.
 
 ## Verdict summary
 - ✅ **Use:** If you want to study multi-agent finance architectures, build research/prototypes, get a reasoned second opinion on a single stock, or use a point-in-time disciplined backtest skeleton.

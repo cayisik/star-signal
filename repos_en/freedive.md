@@ -61,7 +61,7 @@ Rotate the display and use a test form to check whether the assistant locates th
 
 ## Alternatives
 
-- **[artemis](https://star-signal.winternai.workers.dev/en/repos/artemis/)** — Google agent that turns natural-language instructions into automation running on real Android devices.
+- **[artemis](https://starsignal.wintern.dev/en/repos/artemis/)** — Google agent that turns natural-language instructions into automation running on real Android devices.
 
 ## Verdict summary
 - ✅ **Use:** If you want to choose your model and supervise Android app actions.

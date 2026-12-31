@@ -42,7 +42,7 @@ Rune is a native UI framework written in Rust by the OpenCode team (Anomaly). It
 
 ## Alternatives
 
-- **[UiUi](https://star-signal.winternai.workers.dev/en/repos/UiUi/)** — A C++20 framework that brings UIKit’s programming model to four platforms.
+- **[UiUi](https://starsignal.wintern.dev/en/repos/UiUi/)** — A C++20 framework that brings UIKit’s programming model to four platforms.
 
 ## Verdict summary
 - ✅ **Use if:** You want an MIT license and are building a tool or prototype where an agent works on the UI using headless PNG/tree verification; you can tolerate git pin management and breaking changes for now; you're close to the Anomaly ecosystem.

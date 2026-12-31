@@ -42,11 +42,11 @@ herdr, terminalde çalışan kodlama ajanlarını (Claude Code, Codex, Cursor, O
 
 ## Alternatifler
 
-- **[cmux](https://star-signal.winternai.workers.dev/repos/cmux/)** — AI kodlama ajanları için Ghostty tabanlı macOS terminali.
-- **[harp](https://star-signal.winternai.workers.dev/repos/harp/)** — Claude Code ve Codex oturumlarını tek kenar çubuğunda izleyen macOS terminali.
-- **[omux](https://star-signal.winternai.workers.dev/repos/omux/)** — Mac'te Claude Code ve Codex oturumlarını filo halinde yöneten yerel terminal.
-- **[freemux](https://star-signal.winternai.workers.dev/repos/freemux/)** — Kodlama ajanlarını tek terminalden yöneten Rust aracı.
-- **[orca](https://star-signal.winternai.workers.dev/repos/orca/)** — birden fazla kodlama ajanını paralel çalıştırıp yönetmeye yarayan açık kaynak ajan IDE'si.
+- **[cmux](https://starsignal.wintern.dev/repos/cmux/)** — AI kodlama ajanları için Ghostty tabanlı macOS terminali.
+- **[harp](https://starsignal.wintern.dev/repos/harp/)** — Claude Code ve Codex oturumlarını tek kenar çubuğunda izleyen macOS terminali.
+- **[omux](https://starsignal.wintern.dev/repos/omux/)** — Mac'te Claude Code ve Codex oturumlarını filo halinde yöneten yerel terminal.
+- **[freemux](https://starsignal.wintern.dev/repos/freemux/)** — Kodlama ajanlarını tek terminalden yöneten Rust aracı.
+- **[orca](https://starsignal.wintern.dev/repos/orca/)** — birden fazla kodlama ajanını paralel çalıştırıp yönetmeye yarayan açık kaynak ajan IDE'si.
 
 ## Karar özeti
 - ✅ **Kullan:** Terminalde 2+ kodlama ajanını paralel çalıştırıyorsan, "hangi ajan takıldı" sorusu gününü yiyorsa, SSH ile uzak makinelere ajan koşturuyorsan ve pre-1.0 hızlı değişimi kaldırabiliyorsan.

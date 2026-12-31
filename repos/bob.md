@@ -61,8 +61,8 @@ Bob hazır model kitaplığı değildir; sonuç, ajanın betiği ne kadar iyi ya
 
 ## Alternatifler
 
-- **[GeoMeshy](https://star-signal.winternai.workers.dev/repos/GeoMeshy/)** — kodla üç boyutlu oyun modelleri oluşturma.
-- **[sculta](https://star-signal.winternai.workers.dev/repos/sculta/)** — AI ajanları için saf Rust, CLI/MCP üzerinden çalışan hafif ve headless 3D modelleme motoru.
+- **[GeoMeshy](https://starsignal.wintern.dev/repos/GeoMeshy/)** — kodla üç boyutlu oyun modelleri oluşturma.
+- **[sculta](https://starsignal.wintern.dev/repos/sculta/)** — AI ajanları için saf Rust, CLI/MCP üzerinden çalışan hafif ve headless 3D modelleme motoru.
 
 ## Karar özeti
 - ✅ **Kullan:** Ajanın konuşarak tarif ettiğin parçaları üretip kendi geometri hatalarını düzeltmesini istiyorsan.

@@ -54,10 +54,10 @@ omux, birden çok Claude Code / Codex oturumunu tek pencerede toplayan, SwiftUI 
 
 ## Alternatifler
 
-- **[cmux](https://star-signal.winternai.workers.dev/repos/cmux/)** — AI kodlama ajanları için Ghostty tabanlı macOS terminali.
-- **[harp](https://star-signal.winternai.workers.dev/repos/harp/)** — Claude Code ve Codex oturumlarını tek kenar çubuğunda izleyen macOS terminali.
-- **[herdr](https://star-signal.winternai.workers.dev/repos/herdr/)** — kodlama ajanlarının içinde yaşadığı terminal çalışma ortamı.
-- **[orca](https://star-signal.winternai.workers.dev/repos/orca/)** — birden fazla kodlama ajanını paralel çalıştırıp yönetmeye yarayan açık kaynak ajan IDE'si.
+- **[cmux](https://starsignal.wintern.dev/repos/cmux/)** — AI kodlama ajanları için Ghostty tabanlı macOS terminali.
+- **[harp](https://starsignal.wintern.dev/repos/harp/)** — Claude Code ve Codex oturumlarını tek kenar çubuğunda izleyen macOS terminali.
+- **[herdr](https://starsignal.wintern.dev/repos/herdr/)** — kodlama ajanlarının içinde yaşadığı terminal çalışma ortamı.
+- **[orca](https://starsignal.wintern.dev/repos/orca/)** — birden fazla kodlama ajanını paralel çalıştırıp yönetmeye yarayan açık kaynak ajan IDE'si.
 
 ## Karar özeti
 

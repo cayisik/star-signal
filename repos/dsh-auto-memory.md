@@ -44,8 +44,8 @@ Projeye özgü bir terimi iki ayrı çalışma alanında farklı anlamlarda kull
 
 ## Alternatifler
 
-- **[dsh-memento](https://star-signal.winternai.workers.dev/repos/dsh-memento/)** — DSH oturumları arasında taşınacak bilgileri onaylamak, bellek bütçesini sınırlamak ve kayıtları yerel SQLite veritabanında denetlemek istiyorsanız.
-- **[dsh-memory](https://star-signal.winternai.workers.dev/repos/dsh-memory/)** — DSH konuşmalarından çıkarılan bilgileri birbirine bağlı Markdown dosyalarında okuyup değişiklikleri elle denetlemek istiyorsanız.
+- **[dsh-memento](https://starsignal.wintern.dev/repos/dsh-memento/)** — DSH oturumları arasında taşınacak bilgileri onaylamak, bellek bütçesini sınırlamak ve kayıtları yerel SQLite veritabanında denetlemek istiyorsanız.
+- **[dsh-memory](https://starsignal.wintern.dev/repos/dsh-memory/)** — DSH konuşmalarından çıkarılan bilgileri birbirine bağlı Markdown dosyalarında okuyup değişiklikleri elle denetlemek istiyorsanız.
 
 ## Karar özeti
 - ✅ **Kullan:** Yedekli profilde test etmeyi göze alıyorsan; uzun soluklu, tek makineli projelerde bağlam sürekliliği kritikse; yerel ve ücretsiz semantik erişim istiyorsan.

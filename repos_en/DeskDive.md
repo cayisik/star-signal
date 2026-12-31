@@ -63,7 +63,7 @@ Compare visual targeting with accessibility information. A custom control may be
 
 ## Alternatives
 
-- **[ui-harness](https://star-signal.winternai.workers.dev/en/repos/ui-harness/)** — MCP control of Chrome and native Mac apps.
+- **[ui-harness](https://starsignal.wintern.dev/en/repos/ui-harness/)** — MCP control of Chrome and native Mac apps.
 
 ## Verdict summary
 - ✅ **Use:** You want to supervise a desktop agent.

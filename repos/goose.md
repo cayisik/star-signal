@@ -42,9 +42,9 @@ goose, kod önerisinin ötesine geçen açık kaynaklı bir AI ajanı: komut kur
 
 ## Alternatifler
 
-- **[a0lite](https://star-signal.winternai.workers.dev/repos/a0lite/)** — Python standart kütüphanesiyle çalışan terminal ajanı.
-- **[deepseek-harness](https://star-signal.winternai.workers.dev/repos/deepseek-harness/)** — Model, araçlar, oturum kaydı ve hatta ajan döngüsünün bile eklenti (plugin) olduğu, tamamen bileştirilebilir açık kaynaklı bir ajan çalışma zamanı.
-- **[Octop](https://star-signal.winternai.workers.dev/repos/Octop/)** — tek süreçte web konsolu, CLI, IM kanalları ve zamanlanmış görevleri çalıştıran çok kullanıcılı, kendi sunucunda barındırılan AI asistan platformu.
+- **[a0lite](https://starsignal.wintern.dev/repos/a0lite/)** — Python standart kütüphanesiyle çalışan terminal ajanı.
+- **[deepseek-harness](https://starsignal.wintern.dev/repos/deepseek-harness/)** — Model, araçlar, oturum kaydı ve hatta ajan döngüsünün bile eklenti (plugin) olduğu, tamamen bileştirilebilir açık kaynaklı bir ajan çalışma zamanı.
+- **[Octop](https://starsignal.wintern.dev/repos/Octop/)** — tek süreçte web konsolu, CLI, IM kanalları ve zamanlanmış görevleri çalıştıran çok kullanıcılı, kendi sunucunda barındırılan AI asistan platformu.
 
 ## Karar özeti
 - ✅ **Kullan:** Model bağımsız, kod + araştırma + otomasyonu tek ajanda toplamak, MCP eklentileri ve paylaşılabilir tarifler kullanmak, masaüstü/CLI/ACP üçünü birden almak veya kendi dağıtımını çıkarmak istiyorsan.

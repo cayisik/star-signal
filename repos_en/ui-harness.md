@@ -60,9 +60,9 @@ browser-harness covered only a browser; this version adds the desktop. One docum
 
 ## Alternatives
 
-- **[DeskDive](https://star-signal.winternai.workers.dev/en/repos/DeskDive/)** — A Rust tool giving agents access to the screen, mouse and keyboard.
-- **[playwright-cli](https://star-signal.winternai.workers.dev/en/repos/playwright-cli/)** — Playwright browser control CLI for coding agents.
-- **[playwright-mcp](https://star-signal.winternai.workers.dev/en/repos/playwright-mcp/)** — Playwright browser automation over MCP.
+- **[DeskDive](https://starsignal.wintern.dev/en/repos/DeskDive/)** — A Rust tool giving agents access to the screen, mouse and keyboard.
+- **[playwright-cli](https://starsignal.wintern.dev/en/repos/playwright-cli/)** — Playwright browser control CLI for coding agents.
+- **[playwright-mcp](https://starsignal.wintern.dev/en/repos/playwright-mcp/)** — Playwright browser automation over MCP.
 
 ## Verdict summary
 - ✅ **Use:** If you will supervise work across Chrome and native apps in a separate Mac account.

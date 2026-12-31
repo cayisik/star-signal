@@ -59,8 +59,8 @@ Bir görevde veri şeması, diğerinde arayüz değiştiğinde iki çalışmanı
 
 ## Alternatifler
 
-- **[orca](https://star-signal.winternai.workers.dev/repos/orca/)** — birden fazla kodlama ajanını paralel çalıştırıp yönetmeye yarayan açık kaynak ajan IDE'si.
-- **[t3code](https://star-signal.winternai.workers.dev/repos/t3code/)** — Claude Code, Codex ve diğer kodlama ajanlarını her cihazdan yöneten açık kaynak kontrol düzlemi.
+- **[orca](https://starsignal.wintern.dev/repos/orca/)** — birden fazla kodlama ajanını paralel çalıştırıp yönetmeye yarayan açık kaynak ajan IDE'si.
+- **[t3code](https://starsignal.wintern.dev/repos/t3code/)** — Claude Code, Codex ve diğer kodlama ajanlarını her cihazdan yöneten açık kaynak kontrol düzlemi.
 
 ## Karar özeti
 - ✅ **Kullan:** Linux veya Apple Silicon Mac’te birkaç ajanın değişikliklerini tek ekrandan incelemek istiyorsan.

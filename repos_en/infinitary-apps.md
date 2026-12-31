@@ -60,9 +60,9 @@ This can reduce watching ten agents. Yet if the coordinator's plan is wrong, all
 
 ## Alternatives
 
-- **[cindy](https://star-signal.winternai.workers.dev/en/repos/cindy/)** — Open-source desktop and mobile client for Claude Code, Codex and Pi.
-- **[t3code](https://star-signal.winternai.workers.dev/en/repos/t3code/)** — control panel to manage coding agents like Claude Code / Codex from a single UI on any device.
-- **[orca](https://star-signal.winternai.workers.dev/en/repos/orca/)** — An open-source agent IDE for running and managing multiple coding agents in parallel.
+- **[cindy](https://starsignal.wintern.dev/en/repos/cindy/)** — Open-source desktop and mobile client for Claude Code, Codex and Pi.
+- **[t3code](https://starsignal.wintern.dev/en/repos/t3code/)** — control panel to manage coding agents like Claude Code / Codex from a single UI on any device.
+- **[orca](https://starsignal.wintern.dev/en/repos/orca/)** — An open-source agent IDE for running and managing multiple coding agents in parallel.
 
 ## Verdict summary
 - ✅ **Use:** If you want to gather many agent tasks in one place and step in only at decision points.

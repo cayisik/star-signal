@@ -58,7 +58,7 @@ Mute narration and hide commentary. Ask a viewer which element stood out, what c
 
 ## Alternatives
 
-- **[hypit](https://star-signal.winternai.workers.dev/en/repos/hypit/)** — SVML video system that clones viral videos with AI coding agents into word-anchored, re-runnable video workflows.
+- **[hypit](https://starsignal.wintern.dev/en/repos/hypit/)** — SVML video system that clones viral videos with AI coding agents into word-anchored, re-runnable video workflows.
 
 ## Verdict summary
 - ✅ **Use:** If you want to convert short, flat-shape motion design into editable web code and verify the output against source frames.

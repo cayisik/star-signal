@@ -43,7 +43,7 @@ A skill that places a single prompt (`skills/ponytail/SKILL.md`) identically acr
 
 ## Alternatives
 
-- **[andrej-karpathy-skills](https://star-signal.winternai.workers.dev/en/repos/andrej-karpathy-skills/)** — A single `CLAUDE.md` file derived from Karpathy's observations on LLM coding.
+- **[andrej-karpathy-skills](https://starsignal.wintern.dev/en/repos/andrej-karpathy-skills/)** — A single `CLAUDE.md` file derived from Karpathy's observations on LLM coding.
 
 ## Verdict summary
 - ✅ **Use:** If you work in a codebase where the agent constantly produces unnecessary abstractions/libraries; if you want to back cost and token savings with something measured; if you use Claude Code (for the status band).

@@ -44,9 +44,9 @@ Kodlama ajanınızın (Claude Code, Codex) içine kurulan bir motion design (har
 
 ## Alternatifler
 
-- **[cinecode](https://star-signal.winternai.workers.dev/repos/cinecode/)** — Bir filmi sahne sahne kodlamak ve her karenin nasıl çizildiğini ajanla birlikte değiştirmek isteyenler için uygun.
-- **[openfilm](https://star-signal.winternai.workers.dev/repos/openfilm/)** — kodlama ajanını video ajanına çeviren, filmi HTML sayfaları ve düzenlenebilir film.html olarak yazan açık kaynak araç.
-- **[motionmaxxing](https://star-signal.winternai.workers.dev/repos/motionmaxxing/)** — Bir kodlama ajanıyla hareketli grafik hazırlarken sahne düzeni ve animasyon zamanlaması konusunda tasarım rehberliği arıyorsanız.
+- **[cinecode](https://starsignal.wintern.dev/repos/cinecode/)** — Bir filmi sahne sahne kodlamak ve her karenin nasıl çizildiğini ajanla birlikte değiştirmek isteyenler için uygun.
+- **[openfilm](https://starsignal.wintern.dev/repos/openfilm/)** — kodlama ajanını video ajanına çeviren, filmi HTML sayfaları ve düzenlenebilir film.html olarak yazan açık kaynak araç.
+- **[motionmaxxing](https://starsignal.wintern.dev/repos/motionmaxxing/)** — Bir kodlama ajanıyla hareketli grafik hazırlarken sahne düzeni ve animasyon zamanlaması konusunda tasarım rehberliği arıyorsanız.
 
 ## Karar özeti
 - ✅ **Kullan:** Claude Code/Codex günlük aracınızsa; kodla üretilen, düzenlenebilir lansman/açıklayıcı film yapıyorsanız; tempo, ses ve kredi disiplinini hazır istiyorsanız; bir kelime/palette değişiminde filmi yeniden üretmek yerine kodu editlemek istiyorsanız.

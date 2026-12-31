@@ -63,8 +63,8 @@ Related source — [SKILL.md](https://github.com/blader/humanizer/blob/897c4c2d4
 
 ## Alternatives
 
-- **[anti-slop](https://star-signal.winternai.workers.dev/en/repos/anti-slop/)** — Use one set of rules to flag generic patterns in both interface design and written copy.
-- **[no-ai-slop](https://star-signal.winternai.workers.dev/en/repos/no-ai-slop/)** — Agent skill that strips 20+ AI writing clichés without flattening the author's voice.
+- **[anti-slop](https://starsignal.wintern.dev/en/repos/anti-slop/)** — Use one set of rules to flag generic patterns in both interface design and written copy.
+- **[no-ai-slop](https://starsignal.wintern.dev/en/repos/no-ai-slop/)** — Agent skill that strips 20+ AI writing clichés without flattening the author's voice.
 
 ## Verdict summary
 - ✅ **Use:** If you want to make an AI draft clearer and less formulaic for human readers; review the output manually for Turkish text.

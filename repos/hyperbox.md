@@ -42,7 +42,7 @@ Hyperbox, Linux, macOS ve Windows için Rust ile yazılmış ücretsiz ve açık
 
 ## Alternatifler
 
-- **[inboxctl](https://star-signal.winternai.workers.dev/repos/inboxctl/)** — macOS için klavyeyle yönetilen, yerel aramalı e-posta istemcisi.
+- **[inboxctl](https://starsignal.wintern.dev/repos/inboxctl/)** — macOS için klavyeyle yönetilen, yerel aramalı e-posta istemcisi.
 
 ## Karar özeti
 - ✅ **Kullan:** Tarayıcısız hız, yerel öncelikli posta ve tek tuş akışı istiyorsan; Linux/macOS/Windows'ta birden çok hesabı tek pencerede, takvim ve rezervasyon bağlantısıyla yöneteceksen; ve klavye kısayollarına yatırım yapacaksan.

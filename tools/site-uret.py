@@ -55,7 +55,7 @@ REPOS = ROOT / "repos"
 CATALOG = ROOT / "catalog.json"
 WEB = ROOT / "web"
 DIST = ROOT / "dist"
-SITE_URL = os.environ.get("SITE_URL", "https://star-signal.winternai.workers.dev").rstrip("/")
+SITE_URL = os.environ.get("SITE_URL", "https://starsignal.wintern.dev").rstrip("/")
 TOTAL_COUNT = len(json.loads(CATALOG.read_text(encoding="utf-8"))["repos"]) if CATALOG.exists() else 156
 CF_ANALYTICS = _cf_analytics_block()
 
@@ -359,32 +359,32 @@ MCP_I18N = {
             {
                 "name": "Claude Code",
                 "note": "Terminalde tek komut; ardından Claude Code içinde `/mcp` ile doğrula.",
-                "code": "claude mcp add --transport http star-signal \\\n  https://star-signal.winternai.workers.dev/mcp",
+                "code": "claude mcp add --transport http star-signal \\\n  https://starsignal.wintern.dev/mcp",
             },
             {
                 "name": "Codex",
                 "note": "`~/.codex/config.toml` dosyasına ekle:",
-                "code": '[mcp_servers.star-signal]\nurl = "https://star-signal.winternai.workers.dev/mcp"',
+                "code": '[mcp_servers.star-signal]\nurl = "https://starsignal.wintern.dev/mcp"',
             },
             {
                 "name": "Antigravity",
                 "note": "`~/.gemini/config/mcp_config.json` içindeki `mcpServers` bloğuna ekle:",
-                "code": '{\n  "mcpServers": {\n    "star-signal": {\n      "serverUrl": "https://star-signal.winternai.workers.dev/mcp",\n      "disabled": false\n    }\n  }\n}',
+                "code": '{\n  "mcpServers": {\n    "star-signal": {\n      "serverUrl": "https://starsignal.wintern.dev/mcp",\n      "disabled": false\n    }\n  }\n}',
             },
             {
                 "name": "OpenCode",
                 "note": "Global `~/.config/opencode/opencode.json` ya da proje kökündeki `opencode.json` içine ekle:",
-                "code": '{\n  "$schema": "https://opencode.ai/config.json",\n  "mcp": {\n    "star-signal": {\n      "type": "remote",\n      "url": "https://star-signal.winternai.workers.dev/mcp",\n      "enabled": true\n    }\n  }\n}',
+                "code": '{\n  "$schema": "https://opencode.ai/config.json",\n  "mcp": {\n    "star-signal": {\n      "type": "remote",\n      "url": "https://starsignal.wintern.dev/mcp",\n      "enabled": true\n    }\n  }\n}',
             },
             {
                 "name": "T3 Code",
                 "note": "T3 Code'daki MCP sunucuları ekranından ekle; ya da ajanına yukarıdaki metni yapıştır:",
-                "code": "Ad:  star-signal\nURL: https://star-signal.winternai.workers.dev/mcp",
+                "code": "Ad:  star-signal\nURL: https://starsignal.wintern.dev/mcp",
             },
             {
                 "name": "Cursor",
                 "note": "`~/.cursor/mcp.json` (veya proje içinde `.cursor/mcp.json`) dosyasına ekle:",
-                "code": '{\n  "mcpServers": {\n    "star-signal": {\n      "url": "https://star-signal.winternai.workers.dev/mcp"\n    }\n  }\n}',
+                "code": '{\n  "mcpServers": {\n    "star-signal": {\n      "url": "https://starsignal.wintern.dev/mcp"\n    }\n  }\n}',
             },
         ],
         "clients_note": "Başka bir istemci mi kullanıyorsun? Streamable HTTP destekleyen her istemcide ad `star-signal`, URL yukarıdaki adres; header veya token gerekmez.",
@@ -452,32 +452,32 @@ MCP_I18N = {
             {
                 "name": "Claude Code",
                 "note": "One terminal command; then verify with `/mcp` inside Claude Code.",
-                "code": "claude mcp add --transport http star-signal \\\n  https://star-signal.winternai.workers.dev/mcp",
+                "code": "claude mcp add --transport http star-signal \\\n  https://starsignal.wintern.dev/mcp",
             },
             {
                 "name": "Codex",
                 "note": "Add to `~/.codex/config.toml`:",
-                "code": '[mcp_servers.star-signal]\nurl = "https://star-signal.winternai.workers.dev/mcp"',
+                "code": '[mcp_servers.star-signal]\nurl = "https://starsignal.wintern.dev/mcp"',
             },
             {
                 "name": "Antigravity",
                 "note": "Add to the `mcpServers` block in `~/.gemini/config/mcp_config.json`:",
-                "code": '{\n  "mcpServers": {\n    "star-signal": {\n      "serverUrl": "https://star-signal.winternai.workers.dev/mcp",\n      "disabled": false\n    }\n  }\n}',
+                "code": '{\n  "mcpServers": {\n    "star-signal": {\n      "serverUrl": "https://starsignal.wintern.dev/mcp",\n      "disabled": false\n    }\n  }\n}',
             },
             {
                 "name": "OpenCode",
                 "note": "Add to global `~/.config/opencode/opencode.json` or `opencode.json` at the project root:",
-                "code": '{\n  "$schema": "https://opencode.ai/config.json",\n  "mcp": {\n    "star-signal": {\n      "type": "remote",\n      "url": "https://star-signal.winternai.workers.dev/mcp",\n      "enabled": true\n    }\n  }\n}',
+                "code": '{\n  "$schema": "https://opencode.ai/config.json",\n  "mcp": {\n    "star-signal": {\n      "type": "remote",\n      "url": "https://starsignal.wintern.dev/mcp",\n      "enabled": true\n    }\n  }\n}',
             },
             {
                 "name": "T3 Code",
                 "note": "Add it from the MCP servers screen in T3 Code, or paste the prompt above into your T3 Code agent:",
-                "code": "Name: star-signal\nURL:  https://star-signal.winternai.workers.dev/mcp",
+                "code": "Name: star-signal\nURL:  https://starsignal.wintern.dev/mcp",
             },
             {
                 "name": "Cursor",
                 "note": "Add to `~/.cursor/mcp.json` (or `.cursor/mcp.json` in the project):",
-                "code": '{\n  "mcpServers": {\n    "star-signal": {\n      "url": "https://star-signal.winternai.workers.dev/mcp"\n    }\n  }\n}',
+                "code": '{\n  "mcpServers": {\n    "star-signal": {\n      "url": "https://starsignal.wintern.dev/mcp"\n    }\n  }\n}',
             },
         ],
         "clients_note": "Using another client? Any Streamable HTTP MCP client works with name `star-signal` and the URL above; no headers or token required.",
@@ -1810,7 +1810,7 @@ def build_mcp_setup(lang: str = "tr", repo_count: int = 0) -> str:
     client_cards = []
     for i, client in enumerate(t["clients"], 1):
         cid = f"mcp-client-{i}"
-        code_text = client["code"].replace("https://star-signal.winternai.workers.dev/mcp", MCP_ENDPOINT)
+        code_text = client["code"].replace("https://starsignal.wintern.dev/mcp", MCP_ENDPOINT)
         client_cards.append(
             f"""<article class="mcp-client-card reveal" style="--d:{(i - 1) * 0.03:.2f}s">
             <div class="mcp-client-head">

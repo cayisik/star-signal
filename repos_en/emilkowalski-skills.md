@@ -44,8 +44,8 @@ A skill collection that transfers Emil Kowalski's (formerly Vercel and Linear; c
 
 ## Alternatives
 
-- **[impeccable](https://star-signal.winternai.workers.dev/en/repos/impeccable/)** — Audit the visual hierarchy of an existing interface and apply targeted corrections with separate commands.
-- **[jakubkrehel-skills](https://star-signal.winternai.workers.dev/en/repos/jakubkrehel-skills/)** — 17 agent skills that audit, fix, and build interface quality.
+- **[impeccable](https://starsignal.wintern.dev/en/repos/impeccable/)** — Audit the visual hierarchy of an existing interface and apply targeted corrections with separate commands.
+- **[jakubkrehel-skills](https://starsignal.wintern.dev/en/repos/jakubkrehel-skills/)** — 17 agent skills that audit, fix, and build interface quality.
 
 ## Verdict summary
 - ✅ **Use:** If you want to systematically raise animation and UI quality in a Web/React/Expo/Swift product, enforce "taste" rules on your agent, and standardize motion reviews—and since it's MIT, you can fork it to tune your own thresholds or copy a single SKILL.md into your project.

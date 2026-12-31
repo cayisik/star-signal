@@ -44,8 +44,8 @@ Have one member start a task in Slack and another review it on the web. Use dumm
 
 ## Alternatives
 
-- **[openwaka](https://star-signal.winternai.workers.dev/en/repos/openwaka/)** — A team chat assistant that works with shared files and apps.
-- **[SoduWork](https://star-signal.winternai.workers.dev/en/repos/SoduWork/)** — Route team requests to different coding agents in a shared workspace, with independent review followed by human approval.
+- **[openwaka](https://starsignal.wintern.dev/en/repos/openwaka/)** — A team chat assistant that works with shared files and apps.
+- **[SoduWork](https://starsignal.wintern.dev/en/repos/SoduWork/)** — Route team requests to different coding agents in a shared workspace, with independent review followed by human approval.
 
 ## Verdict summary
 - ✅ **Use:** A small or mid-sized team needs a shared, self-hosted, scope-isolated agent across Slack and the web; you want to keep your own model keys and data residency; you want enterprise-style features like cron/webhooks/MCP/skills under one roof.

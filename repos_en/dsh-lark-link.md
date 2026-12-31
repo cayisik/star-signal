@@ -50,7 +50,7 @@ Related source — [CHANGELOG.md](https://github.com/amlyczz/dsh-lark-link/blob/
 
 ## Alternatives
 
-- **[dsh-im](https://star-signal.winternai.workers.dev/en/repos/dsh-im/)** — Plugin that bridges DSH sessions across 13 chat channels, enabling agent control from your phone.
+- **[dsh-im](https://starsignal.wintern.dev/en/repos/dsh-im/)** — Plugin that bridges DSH sessions across 13 chat channels, enabling agent control from your phone.
 
 ## Verdict summary
 - ✅ **Use:** You are on a team using Feishu and want mobile agent access with a dedicated bot and restricted permissions.

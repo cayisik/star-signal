@@ -56,7 +56,7 @@ A new screen needs two things: most judges must choose it and no score may fall 
 
 ## Alternatives
 
-- **[impeccable](https://star-signal.winternai.workers.dev/en/repos/impeccable/)** — Audit the visual hierarchy of an existing interface and apply targeted corrections with separate commands.
+- **[impeccable](https://starsignal.wintern.dev/en/repos/impeccable/)** — Audit the visual hierarchy of an existing interface and apply targeted corrections with separate commands.
 
 ## Verdict summary
 - ✅ **Use:** If you will improve one important screen with model critiques and a fixed budget.

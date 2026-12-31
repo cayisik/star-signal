@@ -42,8 +42,8 @@ Aegis bir çalışma zamanı güvenlik duvarı ya da kod tarayıcısı değil; k
 
 ## Alternatifler
 
-- **[agent-skills](https://star-signal.winternai.workers.dev/repos/agent-skills/)** — AI kodlama ajanları için yazılım yaşam döngüsü becerileri.
-- **[superpowers](https://star-signal.winternai.workers.dev/repos/superpowers/)** — Kodlama ajanıyla gereksinimleri netleştirmek, testleri uygulamadan önce yazmak ve planı adım adım hayata geçirmek isteyen ekipler için uygun.
+- **[agent-skills](https://starsignal.wintern.dev/repos/agent-skills/)** — AI kodlama ajanları için yazılım yaşam döngüsü becerileri.
+- **[superpowers](https://starsignal.wintern.dev/repos/superpowers/)** — Kodlama ajanıyla gereksinimleri netleştirmek, testleri uygulamadan önce yazmak ve planı adım adım hayata geçirmek isteyen ekipler için uygun.
 
 ## Karar özeti
 - ✅ **Kullan:** Uzun/riskli değişikliklerde, çok hostlu bir ekipte veya "bitti" iddiasını kanıtla ilişkilendirmek istediğinde; sürümü sabitleyip doctor ile doğrulayabiliyorsan.

@@ -41,8 +41,8 @@ Delikli bir parça üretirken önce dış ölçüleri, ardından deliğin çapı
 
 ## Alternatifler
 
-- **[bob](https://star-signal.winternai.workers.dev/repos/bob/)** — Ajanların betikle 3B model üretip denetlemesini sağlayan motor.
-- **[GeoMeshy](https://star-signal.winternai.workers.dev/repos/GeoMeshy/)** — kodla üç boyutlu oyun modelleri oluşturma.
+- **[bob](https://starsignal.wintern.dev/repos/bob/)** — Ajanların betikle 3B model üretip denetlemesini sağlayan motor.
+- **[GeoMeshy](https://starsignal.wintern.dev/repos/GeoMeshy/)** — kodla üç boyutlu oyun modelleri oluşturma.
 
 ## Karar özeti
 - ✅ **Kullan:** AI ajanı çok sayıda küçük, kesin ölçülü ve su geçirmez mekanik parça (flanş, braket, muhafaza) üretmeli ve kısa metin raporlarıyla kendi hatasını düzeltmeli; hafif sunucusuz/edge ortamda GLB-STEP-3MF çıktısı şartsa.

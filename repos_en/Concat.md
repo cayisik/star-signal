@@ -47,10 +47,10 @@ Related source — [LICENSING.md](https://github.com/jub0t/Concat/blob/09ec953ff
 
 ## Alternatives
 
-- **[editonny](https://star-signal.winternai.workers.dev/en/repos/editonny/)** — Local, conversation-driven video editing skill for Claude Code and Codex.
-- **[scarlet](https://star-signal.winternai.workers.dev/en/repos/scarlet/)** — an open-source AI video editor that cuts by conversation and lets you review every change against the original.
-- **[toolkit-video-ia](https://star-signal.winternai.workers.dev/en/repos/toolkit-video-ia/)** — a Spanish-language agent kit that turns Claude Code into a local video editor and copies/applies 106 ready-made styles.
-- **[ffmpeg-skill](https://star-signal.winternai.workers.dev/en/repos/ffmpeg-skill/)** — Agent Skill giving coding agents local FFmpeg video editing, subtitles, and platform-ready exports.
+- **[editonny](https://starsignal.wintern.dev/en/repos/editonny/)** — Local, conversation-driven video editing skill for Claude Code and Codex.
+- **[scarlet](https://starsignal.wintern.dev/en/repos/scarlet/)** — an open-source AI video editor that cuts by conversation and lets you review every change against the original.
+- **[toolkit-video-ia](https://starsignal.wintern.dev/en/repos/toolkit-video-ia/)** — a Spanish-language agent kit that turns Claude Code into a local video editor and copies/applies 106 ready-made styles.
+- **[ffmpeg-skill](https://starsignal.wintern.dev/en/repos/ffmpeg-skill/)** — Agent Skill giving coding agents local FFmpeg video editing, subtitles, and platform-ready exports.
 
 ## Verdict summary
 - ✅ **Use:** You need a modern, completely local editor (captions, stem/voice separation, cloning) without watermarks, accounts, or subscriptions—especially for short vertical videos and MCP-driven agent automation.

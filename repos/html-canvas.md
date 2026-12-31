@@ -57,7 +57,7 @@ Her HTML dosyası ayrı sürümdür. Küçük önizlemelerden birini çift tıkl
 
 ## Alternatifler
 
-- **[tastelab](https://star-signal.winternai.workers.dev/repos/tastelab/)** — Kodlama ajanıyla arayüz taslaklarını tarayıcıda karşılaştırma.
+- **[tastelab](https://starsignal.wintern.dev/repos/tastelab/)** — Kodlama ajanıyla arayüz taslaklarını tarayıcıda karşılaştırma.
 
 ## Karar özeti
 - ✅ **Kullan:** Birkaç çalışan HTML seçeneğini yerelde karşılaştırıp ajanına net yorum vermek istiyorsan.

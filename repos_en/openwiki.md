@@ -42,7 +42,7 @@ OpenWiki turns a code repository (or your personal knowledge sources) into a lin
 
 ## Alternatives
 
-- **[cera](https://star-signal.winternai.workers.dev/en/repos/cera/)** — local-first shared memory for MCP agents with a compact project map, searchable archive and task handoffs.
+- **[cera](https://starsignal.wintern.dev/en/repos/cera/)** — local-first shared memory for MCP agents with a compact project map, searchable archive and task handoffs.
 
 ## Verdict summary
 - ✅ **Use:** Your coding agents (Claude Code, Codex, OpenCode, etc.) frequently lose context in a large or multi-repo codebase; you want to use the agent's own model session without extra cost or account management; you value keeping the wiki as plain Markdown in git, grounded in evidence, and updated in CI.

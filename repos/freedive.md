@@ -61,7 +61,7 @@ Ekranı döndürdükten sonra asistanın yeni düzendeki düğmeyi bulduğunu de
 
 ## Alternatifler
 
-- **[artemis](https://star-signal.winternai.workers.dev/repos/artemis/)** — doğal dil talimatlarını gerçek Android cihazlarda çalışan otomasyona çeviren Google ajanı.
+- **[artemis](https://starsignal.wintern.dev/repos/artemis/)** — doğal dil talimatlarını gerçek Android cihazlarda çalışan otomasyona çeviren Google ajanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Android’de modelini kendin seçip uygulama adımlarını denetlemek istiyorsan.

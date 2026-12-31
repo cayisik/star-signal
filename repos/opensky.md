@@ -59,10 +59,10 @@ Kurulum mikrofonu sınar, bağlanacağın modeli seçtirir ve üç kısa istekle
 
 ## Alternatifler
 
-- **[airglide](https://star-signal.winternai.workers.dev/repos/airglide/)** — Sesle veya yazıyla masaüstü uygulamalarını yöneten asistan.
-- **[benson](https://star-signal.winternai.workers.dev/repos/benson/)** — Sesli komutla ekrandaki uygulamaları yöneten masaüstü asistanı.
-- **[hover](https://star-signal.winternai.workers.dev/repos/hover/)** — Sesli veya yazılı komutlarla masaüstünü yöneten kayan kontrol çubuğu.
-- **[opendive](https://star-signal.winternai.workers.dev/repos/opendive/)** — Ses veya metinle uygulamalar arasında çalışan masaüstü ajanı.
+- **[airglide](https://starsignal.wintern.dev/repos/airglide/)** — Sesle veya yazıyla masaüstü uygulamalarını yöneten asistan.
+- **[benson](https://starsignal.wintern.dev/repos/benson/)** — Sesli komutla ekrandaki uygulamaları yöneten masaüstü asistanı.
+- **[hover](https://starsignal.wintern.dev/repos/hover/)** — Sesli veya yazılı komutlarla masaüstünü yöneten kayan kontrol çubuğu.
+- **[opendive](https://starsignal.wintern.dev/repos/opendive/)** — Ses veya metinle uygulamalar arasında çalışan masaüstü ajanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Masaüstünü sesle yönlendirmek ve modeli yerel ya da bulut olarak kendin seçmek istiyorsan.

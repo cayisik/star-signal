@@ -42,7 +42,7 @@ Pectin, macOS'u bir sanal makine (VM — sanallaştırma) olmadan doğrudan Rasp
 
 ## Alternatifler
 
-- **[MacOS-on-Raspberry-Pi](https://star-signal.winternai.workers.dev/repos/MacOS-on-Raspberry-Pi/)** — Raspberry Pi 5 üzerinde macOS kullanıcı alanı deneyi.
+- **[MacOS-on-Raspberry-Pi](https://starsignal.wintern.dev/repos/MacOS-on-Raspberry-Pi/)** — Raspberry Pi 5 üzerinde macOS kullanıcı alanı deneyi.
 
 ## Karar özeti
 - ✅ **Kullan:** Pi 5/CM5/500+ üzerinde gerçek macOS'u, ayrı bir yedek sürücüyle ve geri dönüş kolaylığıyla denemek istiyorsan; çift ekran, Metal ve GPIO gibi donanım oyuncaklarıyla oynamayı seviyorsan; ya da iki kardeş projeden sade olanını seçiyorsan.

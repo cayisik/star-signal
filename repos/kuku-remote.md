@@ -60,8 +60,8 @@ Uzak masaüstünü geri getirdikten sonra kısa bir metin dosyasını yerel kopy
 
 ## Alternatifler
 
-- **[Reminal](https://star-signal.winternai.workers.dev/repos/Reminal/)** — her makinenin terminalini, pencerelerini ve masaüstünü tarayıcıdan canlı yönetmenizi sağlayan, port açmayan uzaktan erişim aracı.
-- **[tailremote](https://star-signal.winternai.workers.dev/repos/tailremote/)** — Tailscale veya LAN üzerinden masaüstünü herhangi bir tarayıcıda açan 0,5 MB'lık yerel uzak masaüstü sunucusu.
+- **[Reminal](https://starsignal.wintern.dev/repos/Reminal/)** — her makinenin terminalini, pencerelerini ve masaüstünü tarayıcıdan canlı yönetmenizi sağlayan, port açmayan uzaktan erişim aracı.
+- **[tailremote](https://starsignal.wintern.dev/repos/tailremote/)** — Tailscale veya LAN üzerinden masaüstünü herhangi bir tarayıcıda açan 0,5 MB'lık yerel uzak masaüstü sunucusu.
 
 ## Karar özeti
 - ✅ **Kullan:** Farklı cihazlardan hem masaüstüne hem terminale erişmek istiyorsan.

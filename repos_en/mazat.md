@@ -56,7 +56,7 @@ Two files matter. `.avatar.json` is the editable project, while `.vrm` enters a 
 
 ## Alternatives
 
-- **[humanoit](https://star-signal.winternai.workers.dev/en/repos/humanoit/)** — 3D character creation, hair grooming and garment design in a browser.
+- **[humanoit](https://starsignal.wintern.dev/en/repos/humanoit/)** — 3D character creation, hair grooming and garment design in a browser.
 
 ## Verdict summary
 - ✅ **Use:** If you want a quick, editable VRM character in one of three ready game styles.

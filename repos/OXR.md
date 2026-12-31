@@ -44,7 +44,7 @@ PDF ve doküman görüntülerini ajanların kullanabileceği yapıya çeviriyor:
 
 ## Alternatifler
 
-- **[anydoc](https://star-signal.winternai.workers.dev/repos/anydoc/)** — Firecrawl'ın ofis belgelerini ve PDF'leri tek bir Markdown çıktısına çeviren hızlı Rust kütüphanesi.
+- **[anydoc](https://starsignal.wintern.dev/repos/anydoc/)** — Firecrawl'ın ofis belgelerini ve PDF'leri tek bir Markdown çıktısına çeviren hızlı Rust kütüphanesi.
 
 ## Karar özeti
 - ✅ **Kullan:** Linux + NVIDIA (≥24 GB) varsa; tablo/formül ağırlıklı belgeleri Markdown/JSON'a çevirmek istiyorsan; layout modelini değiştirmek istiyorsan; lisans koşullarını kabul ediyorsan; araştırma/deneme aşamasındaysan.

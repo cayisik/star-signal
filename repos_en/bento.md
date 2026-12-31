@@ -59,8 +59,8 @@ Feed the revised data example from one worktree into the component in another. I
 
 ## Alternatives
 
-- **[orca](https://star-signal.winternai.workers.dev/en/repos/orca/)** — An open-source agent IDE for running and managing multiple coding agents in parallel.
-- **[t3code](https://star-signal.winternai.workers.dev/en/repos/t3code/)** — control panel to manage coding agents like Claude Code / Codex from a single UI on any device.
+- **[orca](https://starsignal.wintern.dev/en/repos/orca/)** — An open-source agent IDE for running and managing multiple coding agents in parallel.
+- **[t3code](https://starsignal.wintern.dev/en/repos/t3code/)** — control panel to manage coding agents like Claude Code / Codex from a single UI on any device.
 
 ## Verdict summary
 - ✅ **Use:** If you review several agents’ changes on Linux or an Apple silicon Mac.

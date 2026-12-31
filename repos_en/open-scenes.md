@@ -58,7 +58,7 @@ Move the camera sideways and inspect how the area behind the foreground object i
 
 ## Alternatives
 
-- **[playbanana3](https://star-signal.winternai.workers.dev/en/repos/playbanana3/)** — browser-based 3D scenes from photos and depth maps.
+- **[playbanana3](https://starsignal.wintern.dev/en/repos/playbanana3/)** — browser-based 3D scenes from photos and depth maps.
 
 ## Verdict summary
 - ✅ **Use:** If you have time for a careful single-image demo with WebGPU and Blender.

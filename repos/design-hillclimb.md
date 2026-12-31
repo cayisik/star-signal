@@ -56,7 +56,7 @@ Yeni ekranın kalması için iki şart vardır: hakemlerin çoğu onu seçmeli v
 
 ## Alternatifler
 
-- **[impeccable](https://star-signal.winternai.workers.dev/repos/impeccable/)** — Var olan bir arayüzün görsel hiyerarşisini inceletmek ve sorunları ayrı komutlarla düzeltmek istiyorsanız.
+- **[impeccable](https://starsignal.wintern.dev/repos/impeccable/)** — Var olan bir arayüzün görsel hiyerarşisini inceletmek ve sorunları ayrı komutlarla düzeltmek istiyorsanız.
 
 ## Karar özeti
 - ✅ **Kullan:** Tek önemli ekranı bütçeli biçimde farklı modellerin eleştirisiyle geliştireceksen.

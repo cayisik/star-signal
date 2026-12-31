@@ -58,8 +58,8 @@ Kurulumun tamamlanması kaydın başladığını göstermez. Pi'de proje eklenti
 
 ## Alternatifler
 
-- **[claude-mem](https://star-signal.winternai.workers.dev/repos/claude-mem/)** — ajan oturumlarını kaydedip AI ile sıkıştıran ve sonraki oturumlara ilgili bağlamı enjekte eden hafıza sistemi.
-- **[agentmemory](https://star-signal.winternai.workers.dev/repos/agentmemory/)** — AI kodlama ajanlarına oturumlar arası kalıcı hafıza kuran yerel bellek sunucusu.
+- **[claude-mem](https://starsignal.wintern.dev/repos/claude-mem/)** — ajan oturumlarını kaydedip AI ile sıkıştıran ve sonraki oturumlara ilgili bağlamı enjekte eden hafıza sistemi.
+- **[agentmemory](https://starsignal.wintern.dev/repos/agentmemory/)** — AI kodlama ajanlarına oturumlar arası kalıcı hafıza kuran yerel bellek sunucusu.
 
 ## Karar özeti
 - ✅ **Kullan:** Pi, omp veya Codex oturumlarını yerelde inceleyip gizli veri saklamayı kendin yöneteceksen.

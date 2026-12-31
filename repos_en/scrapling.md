@@ -43,8 +43,8 @@ A web scraping framework that bundles fast HTTP requests, stealth browsers, powe
 
 ## Alternatives
 
-- **[firecrawl-blood](https://star-signal.winternai.workers.dev/en/repos/firecrawl-blood/)** — A 3 MB experimental local scraper: Firecrawl Local's scrape/crawl/map/serve commands rebuilt in Blood.
-- **[RustXNG](https://star-signal.winternai.workers.dev/en/repos/RustXNG/)** — Self-hosted Rust server for metasearch and web page extraction.
+- **[firecrawl-blood](https://starsignal.wintern.dev/en/repos/firecrawl-blood/)** — A 3 MB experimental local scraper: Firecrawl Local's scrape/crawl/map/serve commands rebuilt in Blood.
+- **[RustXNG](https://starsignal.wintern.dev/en/repos/RustXNG/)** — Self-hosted Rust server for metasearch and web page extraction.
 
 ## Verdict summary
 - ✅ **Use:** You have regular scraping workloads, target JS-heavy sites, and are tired of maintaining selectors; want to give an agent scraping capabilities; and stay within a Python stack.

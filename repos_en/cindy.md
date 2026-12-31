@@ -43,9 +43,9 @@ Related source — [NOTICE](https://github.com/makecindy/cindy/blob/8145d37d9192
 
 ## Alternatives
 
-- **[alma](https://star-signal.winternai.workers.dev/en/repos/alma/)** — GUI client that shows herdr coding agents as chats and is itself a multi-provider agent harness for desktop and phone.
-- **[t3code](https://star-signal.winternai.workers.dev/en/repos/t3code/)** — control panel to manage coding agents like Claude Code / Codex from a single UI on any device.
-- **[infinitary-apps](https://star-signal.winternai.workers.dev/en/repos/infinitary-apps/)** — A desktop app for coordinating multiple AI agents.
+- **[alma](https://starsignal.wintern.dev/en/repos/alma/)** — GUI client that shows herdr coding agents as chats and is itself a multi-provider agent harness for desktop and phone.
+- **[t3code](https://starsignal.wintern.dev/en/repos/t3code/)** — control panel to manage coding agents like Claude Code / Codex from a single UI on any device.
+- **[infinitary-apps](https://starsignal.wintern.dev/en/repos/infinitary-apps/)** — A desktop app for coordinating multiple AI agents.
 
 ## Verdict summary
 - ✅ **Use it if:** You want to unify different agent backends and models in a single desktop/mobile workspace and are comfortable with its cloud and telemetry defaults.

@@ -43,8 +43,8 @@ Jakub Krehel'in (jakub.kr ve Interfaces dergisi) yazdığı, ürün arayüzlerin
 
 ## Alternatifler
 
-- **[impeccable](https://star-signal.winternai.workers.dev/repos/impeccable/)** — Var olan bir arayüzün görsel hiyerarşisini inceletmek ve sorunları ayrı komutlarla düzeltmek istiyorsanız.
-- **[emilkowalski-skills](https://star-signal.winternai.workers.dev/repos/emilkowalski-skills/)** — animasyon ve arayüz zevkini ajana kural olarak öğreten 19 beceri.
+- **[impeccable](https://starsignal.wintern.dev/repos/impeccable/)** — Var olan bir arayüzün görsel hiyerarşisini inceletmek ve sorunları ayrı komutlarla düzeltmek istiyorsanız.
+- **[emilkowalski-skills](https://starsignal.wintern.dev/repos/emilkowalski-skills/)** — animasyon ve arayüz zevkini ajana kural olarak öğreten 19 beceri.
 
 ## Karar özeti
 - ✅ **Kullan:** Web/React ürününde erişilebilirlik, düzen, tipografi, renk, UI ve motion denetimini tek sıralı rapora bağlamak, PR'larda arayüz regresyonu yakalamak ve tasarımdan üretime kurala dayalı bir kalite çubuğu kurmak istiyorsan. MIT olduğu için `skills/` klasörünü vendor'layıp kendi projenin token'larıyla besleyebiliyorsan; altyapısında lint/CI disiplini arayan ekiplerin beklediğini fazlasıyla karşılıyor.

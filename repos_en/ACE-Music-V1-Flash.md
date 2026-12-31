@@ -53,7 +53,7 @@ The model stands out for its "looped" design: the middle 8 layers of the 24-laye
 
 ## Alternatives
 
-- **[music-skill](https://star-signal.winternai.workers.dev/en/repos/music-skill/)** — an agent skill that writes every note itself and performs editable instrumental music on sampled instruments and synthesizers.
+- **[music-skill](https://starsignal.wintern.dev/en/repos/music-skill/)** — an agent skill that writes every note itself and performs editable instrumental music on sampled instruments and synthesizers.
 
 ## Verdict summary
 - ✅ **Use:** If you have a suitable graphics card or an Apple silicon Mac and want to generate vocal drafts locally and fix them section by section.

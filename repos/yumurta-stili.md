@@ -44,7 +44,7 @@ Sosyal medyada 10–35 milyon izlenen "yumurta kafa" animasyonlu hikâye Shorts'
 
 ## Alternatifler
 
-- **[stickman-video-director](https://star-signal.winternai.workers.dev/repos/stickman-video-director/)** — AI ajanına tek mesajla çubuk adam (stickman) anlatım videosu çektiren Agent Skill.
+- **[stickman-video-director](https://starsignal.wintern.dev/repos/stickman-video-director/)** — AI ajanına tek mesajla çubuk adam (stickman) anlatım videosu çektiren Agent Skill.
 
 ## Karar özeti
 - ✅ **Kullan:** Dikey hikâye Shorts'unu uçtan uca kodla, tek makinede ve servis ücreti ödemeden üretmek istiyorsanız; Claude/Codex gibi bir ajanla çalışacaksanız; ölçülmüş bir görsel dil ve konuşmaya kilitli zaman çizelgesi arıyorsanız. Önce örnek videoyu render edip kendi makinenizdeki süreyi ve görünümü doğrulayın.

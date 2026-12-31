@@ -56,8 +56,8 @@ Version 0.3.0 also added coding agents. Ask by voice what Codex, Claude Code and
 
 ## Alternatives
 
-- **[dardo](https://star-signal.winternai.workers.dev/en/repos/dardo/)** — Run voice commands on a Mac through your existing Claude Code subscription.
-- **[wingsuit](https://star-signal.winternai.workers.dev/en/repos/wingsuit/)** — a voice assistant that operates Mac apps.
+- **[dardo](https://starsignal.wintern.dev/en/repos/dardo/)** — Run voice commands on a Mac through your existing Claude Code subscription.
+- **[wingsuit](https://starsignal.wintern.dev/en/repos/wingsuit/)** — a voice assistant that operates Mac apps.
 
 ## Verdict summary
 - ✅ **Use:** If you want to try fast voice control of a Mac on harmless tasks while watching it.

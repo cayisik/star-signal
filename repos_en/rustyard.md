@@ -61,7 +61,7 @@ Rustyard also scans programs on your computer and suggests candidates. Its "Oxid
 
 ## Alternatives
 
-- **[getfoss](https://star-signal.winternai.workers.dev/en/repos/getfoss/)** — a platform-based directory of open-source apps.
+- **[getfoss](https://starsignal.wintern.dev/en/repos/getfoss/)** — a platform-based directory of open-source apps.
 
 ## Verdict summary
 - ✅ **Use:** If you are looking for Rust alternatives to familiar tools and want to see their gaps before trying them.

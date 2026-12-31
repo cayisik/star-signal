@@ -61,8 +61,8 @@ Aynı istemi önce tek ajanla, sonra iki yardımcıyla ele alın. Panele yansıy
 
 ## Alternatifler
 
-- **[Glint](https://star-signal.winternai.workers.dev/repos/Glint/)** — macOS çentiğinde (notch) AI kota durumu ve arka plan ajan aktivitesi gösteren yerel uygulama.
-- **[notchling](https://star-signal.winternai.workers.dev/repos/notchling/)** — Mac ekranının üstünde kodlama oturumlarını izleyen masaüstü asistanı.
+- **[Glint](https://starsignal.wintern.dev/repos/Glint/)** — macOS çentiğinde (notch) AI kota durumu ve arka plan ajan aktivitesi gösteren yerel uygulama.
+- **[notchling](https://starsignal.wintern.dev/repos/notchling/)** — Mac ekranının üstünde kodlama oturumlarını izleyen masaüstü asistanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Aynı bilgisayardaki ajanları ve bekleyen onayları tek ekranda görmek istiyorsan.

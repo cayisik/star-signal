@@ -4,7 +4,7 @@ from pathlib import Path
 import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
-SITE = 'https://star-signal.winternai.workers.dev'
+SITE = 'https://starsignal.wintern.dev'
 
 
 def compare(local, live):

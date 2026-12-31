@@ -52,7 +52,7 @@ Zero Breach, AdFection/Candiru casus yazılım kampanyasıyla ilişkili yayımla
 
 ## Alternatifler
 
-- **[Zero-Breach-Toolkit](https://star-signal.winternai.workers.dev/repos/Zero-Breach-Toolkit/)** — Bilinen paralı casus yazılım izlerini (Pegasus, Predator, Graphite, Candiru) bilgisayarda ve telefon yedeklerinde arayan açık kaynak tarayıcı.
+- **[Zero-Breach-Toolkit](https://starsignal.wintern.dev/repos/Zero-Breach-Toolkit/)** — Bilinen paralı casus yazılım izlerini (Pegasus, Predator, Graphite, Candiru) bilgisayarda ve telefon yedeklerinde arayan açık kaynak tarayıcı.
 
 ## Karar özeti
 - ✅ **Kullan:** Belirli kampanyaya ait yerel izler için ek, sınırlı bir triyaj kontrolü olarak; indirme doğrulaması ve uzman değerlendirmesiyle birlikte.

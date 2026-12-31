@@ -58,7 +58,7 @@ Bit ve bayt birimlerini karşılaştırırken sekiz katlık farkı gözden kaç�
 
 ## Alternatifler
 
-- **[NoModem](https://star-signal.winternai.workers.dev/repos/NoModem/)** — ESP32-S3 üzerinde deneysel 4G ve 5G araştırması.
+- **[NoModem](https://starsignal.wintern.dev/repos/NoModem/)** — ESP32-S3 üzerinde deneysel 4G ve 5G araştırması.
 
 ## Karar özeti
 - ✅ **Kullan:** Tek çipte LTE’nin sınırlarını belgelenmiş bir deney üzerinden incelemek istiyorsan.

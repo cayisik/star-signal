@@ -59,7 +59,7 @@ Components are named around one verb, which makes choosing easier: `GlassSlideTo
 
 ## Alternatives
 
-- **[astryx](https://star-signal.winternai.workers.dev/en/repos/astryx/)** — Meta's open source, fully customizable, agent-ready React design system.
+- **[astryx](https://starsignal.wintern.dev/en/repos/astryx/)** — Meta's open source, fully customizable, agent-ready React design system.
 
 ## Verdict summary
 - ✅ **Use:** If you want to highlight a few interactions with a real glass effect in an interface built on React 19 and Tailwind v4.

@@ -53,8 +53,8 @@ DSH'nin tema çalışma zamanına 7 küratörlü palet kaydediyor ve **Ayarlar �
 
 ## Alternatifler
 
-- **[dsh-theme-plugin](https://star-signal.winternai.workers.dev/repos/dsh-theme-plugin/)** — DSH web arayüzü için 5 hazır paletli, 70+ türetilmiş token üreten tema stüdyosu.
-- **[dsh-wallpaper-engine](https://star-signal.winternai.workers.dev/repos/dsh-wallpaper-engine/)** — Wallpaper Engine duvar kağıtlarını DeepSeek Harness sohbet arayüzünün arkasına taşıyan eklenti.
+- **[dsh-theme-plugin](https://starsignal.wintern.dev/repos/dsh-theme-plugin/)** — DSH web arayüzü için 5 hazır paletli, 70+ türetilmiş token üreten tema stüdyosu.
+- **[dsh-wallpaper-engine](https://starsignal.wintern.dev/repos/dsh-wallpaper-engine/)** — Wallpaper Engine duvar kağıtlarını DeepSeek Harness sohbet arayüzünün arkasına taşıyan eklenti.
 
 ## Karar özeti
 - ✅ **Kullan:** Sabit portlu `dsh web` kullanıyorsanız, PR #20'yi uygulamaya razıysanız ve hazır paletler hoşunuza gittiyse.

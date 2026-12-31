@@ -52,7 +52,7 @@ Related source — [client/taskfold-client.mjs](https://github.com/yindf/taskfol
 
 ## Alternatives
 
-- **[dsh-context](https://star-signal.winternai.workers.dev/en/repos/dsh-context/)** — Plugin for visualizing and managing the context window of DSH sessions.
+- **[dsh-context](https://starsignal.wintern.dev/en/repos/dsh-context/)** — Plugin for visualizing and managing the context window of DSH sessions.
 
 ## Verdict summary
 - ✅ **Use:** If you run long coding sessions, can get the agent to reliably open and close tasks, and care about token costs.

@@ -60,7 +60,7 @@ Web sayfası, Python betiği veya LaTeX tablosu çizim için kullanılabilir. Se
 
 ## Alternatifler
 
-- **[iris](https://star-signal.winternai.workers.dev/repos/iris/)** — Bilimsel grafik ve çizimler için 17 ajan becerisi.
+- **[iris](https://starsignal.wintern.dev/repos/iris/)** — Bilimsel grafik ve çizimler için 17 ajan becerisi.
 
 ## Karar özeti
 - ✅ **Kullan:** Bitmeye yakın bir LaTeX makalesinde görsel bütünlük istiyor ve taslakları kendin seçeceksen.

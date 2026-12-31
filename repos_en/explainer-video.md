@@ -59,10 +59,10 @@ Changing captions does not move the narration. Identify the visual cue for a lon
 
 ## Alternatives
 
-- **[cinecode](https://star-signal.winternai.workers.dev/en/repos/cinecode/)** — Choose this to build a film scene by scene and edit the code that draws each frame.
-- **[explainroo](https://star-signal.winternai.workers.dev/en/repos/explainroo/)** — Coding agent workflow for generating narrated explainer videos and product demos using local tools.
-- **[stickman-video-director](https://star-signal.winternai.workers.dev/en/repos/stickman-video-director/)** — an Agent Skill that lets an AI agent produce stickman explainer videos from a single prompt.
-- **[true-story-video](https://star-signal.winternai.workers.dev/en/repos/true-story-video/)** — An agent skill for editing short documentaries from primary sources.
+- **[cinecode](https://starsignal.wintern.dev/en/repos/cinecode/)** — Choose this to build a film scene by scene and edit the code that draws each frame.
+- **[explainroo](https://starsignal.wintern.dev/en/repos/explainroo/)** — Coding agent workflow for generating narrated explainer videos and product demos using local tools.
+- **[stickman-video-director](https://starsignal.wintern.dev/en/repos/stickman-video-director/)** — an Agent Skill that lets an AI agent produce stickman explainer videos from a single prompt.
+- **[true-story-video](https://starsignal.wintern.dev/en/repos/true-story-video/)** — An agent skill for editing short documentaries from primary sources.
 
 ## Verdict summary
 - ✅ **Use:** If you make short videos with frequently updated charts.

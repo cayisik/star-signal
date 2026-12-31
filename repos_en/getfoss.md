@@ -61,7 +61,7 @@ Administration covers more than adding apps: it can feature, hide and review sub
 
 ## Alternatives
 
-- **[rustyard](https://star-signal.winternai.workers.dev/en/repos/rustyard/)** — App store for finding Rust alternatives to familiar programs.
+- **[rustyard](https://starsignal.wintern.dev/en/repos/rustyard/)** — App store for finding Rust alternatives to familiar programs.
 
 ## Verdict summary
 - ✅ **Use:** If you want one starting point for discovering open-source apps on different platforms.

@@ -44,7 +44,7 @@ Günlük projenizin bir kopyasında önce kullandığınız dil sunucusunu, ard�
 
 ## Alternatifler
 
-- **[openidea](https://star-signal.winternai.workers.dev/repos/openidea/)** — IntelliJ IDEA'nın tuş düzeni ve çalışma biçimini Rust çekirdekli masaüstü IDE'ye taşıyan açık kaynak deneme.
+- **[openidea](https://starsignal.wintern.dev/repos/openidea/)** — IntelliJ IDEA'nın tuş düzeni ve çalışma biçimini Rust çekirdekli masaüstü IDE'ye taşıyan açık kaynak deneme.
 
 ## Karar özeti
 - ✅ **Kullan:** VS Code düzenini/eklentilerini düşük bellekli, telemetrisiz, açık kaynaklı bir editörde denemek istiyorsan; AI/uzak geliştirme bağımlı olmayan, deneysel ve izole bir geliştirme ortamına açıksan; son sürüm regresyonlarını sorun etmeyecek kadar erken deneme yapmayı planlıyorsan.

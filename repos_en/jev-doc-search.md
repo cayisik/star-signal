@@ -59,7 +59,7 @@ Search for a known phrase in a document where printed numbers differ from PDF po
 
 ## Alternatives
 
-- **[WeKnora](https://star-signal.winternai.workers.dev/en/repos/WeKnora/)** — Tencent's tri-mode open-source LLM knowledge platform: turns documents into queryable RAG, an autonomous agent, and a self-updating Wiki.
+- **[WeKnora](https://starsignal.wintern.dev/en/repos/WeKnora/)** — Tencent's tri-mode open-source LLM knowledge platform: turns documents into queryable RAG, an autonomous agent, and a self-updating Wiki.
 
 ## Verdict summary
 

@@ -43,7 +43,7 @@ Places local Wallpaper Engine wallpapers (Scene, Web, Video, Picture) behind the
 
 ## Alternatives
 
-- **[dsh-skin](https://star-signal.winternai.workers.dev/en/repos/dsh-skin/)** — Plugin adding 7 preset palettes, wallpaper support, and a 奶龙 desktop mascot to the DSH web UI.
+- **[dsh-skin](https://starsignal.wintern.dev/en/repos/dsh-skin/)** — Plugin adding 7 preset palettes, wallpaper support, and a 奶龙 desktop mascot to the DSH web UI.
 
 ## Verdict summary
 - ✅ **Use:** You want to customize the DSH UI with Wallpaper Engine wallpapers and liquid glass, can install Node 22.12+/pnpm, want a single package for Mac/Windows/Linux, and are willing to monitor GUI performance—especially for Video/static image and lightweight Scene wallpapers.

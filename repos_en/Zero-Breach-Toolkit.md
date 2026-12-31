@@ -47,7 +47,7 @@ A read-only triage tool that searches a user's own devices for **published trace
 
 ## Alternatives
 
-- **[zero-breach](https://star-signal.winternai.workers.dev/en/repos/zero-breach/)** — Local, read-only scanner for AdFection/Candiru traces.
+- **[zero-breach](https://starsignal.wintern.dev/en/repos/zero-breach/)** — Local, read-only scanner for AdFection/Candiru traces.
 
 ## Verdict summary
 - ✅ **Use:** You are a journalist/activist/NGO worker; you want a quick check for known traces on Windows/macOS/Linux; you have an AndroidQF/iPhone backup; you need a readable report for a non-technical user; and you will interpret the results alongside expert review.

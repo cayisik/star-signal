@@ -60,7 +60,7 @@ The timeline has normal Git commits and Claude turns. The latter show work not c
 
 ## Alternatives
 
-- **[owlr-ai](https://star-signal.winternai.workers.dev/en/repos/owlr-ai/)** — an editor extension that maps coding agent activity.
+- **[owlr-ai](https://starsignal.wintern.dev/en/repos/owlr-ai/)** — an editor extension that maps coding agent activity.
 
 ## Verdict summary
 - ✅ **Use:** If you use Claude Code and want to study a large project and its recent changes on a map.

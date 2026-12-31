@@ -61,8 +61,8 @@ Compare one agent with two helpers. Use elapsed time between the initial request
 
 ## Alternatives
 
-- **[Glint](https://star-signal.winternai.workers.dev/en/repos/Glint/)** — Native macOS app that displays AI quota status and background agent activity in the notch.
-- **[notchling](https://star-signal.winternai.workers.dev/en/repos/notchling/)** — Mac desktop assistant that tracks coding sessions above your workspace.
+- **[Glint](https://starsignal.wintern.dev/en/repos/Glint/)** — Native macOS app that displays AI quota status and background agent activity in the notch.
+- **[notchling](https://starsignal.wintern.dev/en/repos/notchling/)** — Mac desktop assistant that tracks coding sessions above your workspace.
 
 ## Verdict summary
 - ✅ **Use:** If you want one view of local agents and pending approvals.

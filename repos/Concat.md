@@ -47,10 +47,10 @@ Concat; macOS, Windows, Linux ve Android'de çalışan, filigran/üyelik/aboneli
 
 ## Alternatifler
 
-- **[editonny](https://star-signal.winternai.workers.dev/repos/editonny/)** — Claude Code ve Codex için yerel, konuşmayla yönetilen video düzenleme skill’i.
-- **[scarlet](https://star-signal.winternai.workers.dev/repos/scarlet/)** — sohbetle kurgu yapıp her değişikliği orijinaliyle karşılaştırmanı sağlayan açık kaynak AI video editörü.
-- **[toolkit-video-ia](https://star-signal.winternai.workers.dev/repos/toolkit-video-ia/)** — Claude Code'u yerel video editörüne çeviren, 106 hazır tarzı kopyalayıp uygulayan İspanyolca ajan kiti.
-- **[ffmpeg-skill](https://star-signal.winternai.workers.dev/repos/ffmpeg-skill/)** — kodlama ajanlarına yerel FFmpeg ile video kurgulama, altyazı ve platform çıktısı veren Agent Skill.
+- **[editonny](https://starsignal.wintern.dev/repos/editonny/)** — Claude Code ve Codex için yerel, konuşmayla yönetilen video düzenleme skill’i.
+- **[scarlet](https://starsignal.wintern.dev/repos/scarlet/)** — sohbetle kurgu yapıp her değişikliği orijinaliyle karşılaştırmanı sağlayan açık kaynak AI video editörü.
+- **[toolkit-video-ia](https://starsignal.wintern.dev/repos/toolkit-video-ia/)** — Claude Code'u yerel video editörüne çeviren, 106 hazır tarzı kopyalayıp uygulayan İspanyolca ajan kiti.
+- **[ffmpeg-skill](https://starsignal.wintern.dev/repos/ffmpeg-skill/)** — kodlama ajanlarına yerel FFmpeg ile video kurgulama, altyazı ve platform çıktısı veren Agent Skill.
 
 ## Karar özeti
 - ✅ **Kullan:** Filigran, hesap ve abonelik olmadan, tamamen yerelde çalışan modern (altyazı, ses ayırma, klonlama) bir editöre ihtiyacın varsa; özellikle kısa dikey videolar ve MCP ile ajan destekli otomasyon için.

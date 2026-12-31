@@ -46,8 +46,8 @@ Kontrol edilecek makineye (macOS, Windows veya Omarchy/Arch+Hyprland) yalnızca 
 
 ## Alternatifler
 
-- **[kuku-remote](https://star-signal.winternai.workers.dev/repos/kuku-remote/)** — masaüstü paylaşımı ve kalıcı terminal sunan uzaktan erişim aracı.
-- **[Reminal](https://star-signal.winternai.workers.dev/repos/Reminal/)** — her makinenin terminalini, pencerelerini ve masaüstünü tarayıcıdan canlı yönetmenizi sağlayan, port açmayan uzaktan erişim aracı.
+- **[kuku-remote](https://starsignal.wintern.dev/repos/kuku-remote/)** — masaüstü paylaşımı ve kalıcı terminal sunan uzaktan erişim aracı.
+- **[Reminal](https://starsignal.wintern.dev/repos/Reminal/)** — her makinenin terminalini, pencerelerini ve masaüstünü tarayıcıdan canlı yönetmenizi sağlayan, port açmayan uzaktan erişim aracı.
 
 ## Karar özeti
 - ✅ **Kullan:** Zaten Tailscale veya LAN/VPN kullanıyorsan, macOS (Apple Silicon) / Windows x64 / Omarchy makinelerini hesapsız, relay'siz ve tarayıcıdan yönetmek istiyorsan; 0,5 MB'lık denetlenebilir kaynak ve günlük geliştirme senin için avantajsa.

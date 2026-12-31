@@ -58,10 +58,10 @@ explainroo, Claude Code, Codex ve diğer kodlama ajanlarına konu anlatımı vey
 
 ## Alternatifler
 
-- **[cinecode](https://star-signal.winternai.workers.dev/repos/cinecode/)** — Bir filmi sahne sahne kodlamak ve her karenin nasıl çizildiğini ajanla birlikte değiştirmek isteyenler için uygun.
-- **[explainer-video](https://star-signal.winternai.workers.dev/repos/explainer-video/)** — Kodla seslendirmeli açıklayıcı video hazırlayan ajan becerisi.
-- **[stickman-video-director](https://star-signal.winternai.workers.dev/repos/stickman-video-director/)** — AI ajanına tek mesajla çubuk adam (stickman) anlatım videosu çektiren Agent Skill.
-- **[video-shotcraft](https://star-signal.winternai.workers.dev/repos/video-shotcraft/)** — Claude Code ve Codex için, gerçek ekran görüntülerinden Remotion ile düzenlenebilir ürün tanıtım filmi yapan ajan becerisi.
+- **[cinecode](https://starsignal.wintern.dev/repos/cinecode/)** — Bir filmi sahne sahne kodlamak ve her karenin nasıl çizildiğini ajanla birlikte değiştirmek isteyenler için uygun.
+- **[explainer-video](https://starsignal.wintern.dev/repos/explainer-video/)** — Kodla seslendirmeli açıklayıcı video hazırlayan ajan becerisi.
+- **[stickman-video-director](https://starsignal.wintern.dev/repos/stickman-video-director/)** — AI ajanına tek mesajla çubuk adam (stickman) anlatım videosu çektiren Agent Skill.
+- **[video-shotcraft](https://starsignal.wintern.dev/repos/video-shotcraft/)** — Claude Code ve Codex için, gerçek ekran görüntülerinden Remotion ile düzenlenebilir ürün tanıtım filmi yapan ajan becerisi.
 
 ## Karar özeti
 - ✅ **Kullan:** Kodlama ajanıyla anlatımlı, grafik ağırlıklı video veya ürün demosu üretmek; yerel ve tekrarlanabilir bir akış denemek istiyorsan.

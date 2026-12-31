@@ -57,8 +57,8 @@ Open the same project on different branches in two terminals. Verify the current
 
 ## Alternatives
 
-- **[herdr](https://star-signal.winternai.workers.dev/en/repos/herdr/)** — terminal workspace where coding agents live.
-- **[orca](https://star-signal.winternai.workers.dev/en/repos/orca/)** — An open-source agent IDE for running and managing multiple coding agents in parallel.
+- **[herdr](https://starsignal.wintern.dev/en/repos/herdr/)** — terminal workspace where coding agents live.
+- **[orca](https://starsignal.wintern.dev/en/repos/orca/)** — An open-source agent IDE for running and managing multiple coding agents in parallel.
 
 ## Verdict summary
 - ✅ **Use:** If you have several coding agents installed and want to pass small, supervised tasks between them.

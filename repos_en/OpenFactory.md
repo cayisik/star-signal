@@ -41,7 +41,7 @@ OpenFactory brings coding agents such as Claude Code, Codex, Grok Build, Antigra
 
 ## Alternatives
 
-- **[orca](https://star-signal.winternai.workers.dev/en/repos/orca/)** — An open-source agent IDE for running and managing multiple coding agents in parallel.
+- **[orca](https://starsignal.wintern.dev/en/repos/orca/)** — An open-source agent IDE for running and managing multiple coding agents in parallel.
 
 ## Verdict summary
 - ✅ **Use:** If you want to gather the Claude/Codex/Grok plans you already pay for in one terminal and install "one builds, another reviews, I call the risky shots" discipline in your project as plain files.

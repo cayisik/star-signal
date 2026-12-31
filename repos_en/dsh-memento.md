@@ -48,8 +48,8 @@ Related source — [PRIVACY.md](https://github.com/PerryLink/dsh-memento/blob/8d
 
 ## Alternatives
 
-- **[dsh-auto-memory](https://star-signal.winternai.workers.dev/en/repos/dsh-auto-memory/)** — Choose this for automatic recall of relevant information from previous DSH conversations.
-- **[dsh-memory](https://star-signal.winternai.workers.dev/en/repos/dsh-memory/)** — Review information extracted from DSH sessions as linked Markdown files you can inspect by hand.
+- **[dsh-auto-memory](https://starsignal.wintern.dev/en/repos/dsh-auto-memory/)** — Choose this for automatic recall of relevant information from previous DSH conversations.
+- **[dsh-memory](https://starsignal.wintern.dev/en/repos/dsh-memory/)** — Review information extracted from DSH sessions as linked Markdown files you can inspect by hand.
 
 ## Verdict summary
 - ✅ **Use:** You want local, auditable, bounded memory; you require human approval for writes; or you want to bring your `CLAUDE.md`/`AGENTS.md` workflow into DSH.

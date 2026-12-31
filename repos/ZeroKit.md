@@ -56,7 +56,7 @@ Bir uygulamanın tamamını buna taşımak zorunda değilsin. Var olan SwiftUI v
 
 ## Alternatifler
 
-- **[UiUi](https://star-signal.winternai.workers.dev/repos/UiUi/)** — UIKit’in arayüz modelini dört platforma taşıyan C++20 çatısı.
+- **[UiUi](https://starsignal.wintern.dev/repos/UiUi/)** — UIKit’in arayüz modelini dört platforma taşıyan C++20 çatısı.
 
 ## Karar özeti
 - ✅ **Kullan:** Özel ve yoğun bir Apple arayüzü yapıyor, Metal kodunu uzun süre sürdürebilecek durumdaysan.

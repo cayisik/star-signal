@@ -54,10 +54,10 @@ Ajanların oturumlar arası bağlam kaybını çözmeyi hedefliyor. Ajan çalı�
 
 ## Alternatifler
 
-- **[agentmemory](https://star-signal.winternai.workers.dev/repos/agentmemory/)** — AI kodlama ajanlarına oturumlar arası kalıcı hafıza kuran yerel bellek sunucusu.
-- **[avenoxbeyin](https://star-signal.winternai.workers.dev/repos/avenoxbeyin/)** — Obsidian kasasını Claude Code / Codex için kaynak gösteren kalıcı hafızaya çeviren "ikinci beyin".
-- **[cera](https://star-signal.winternai.workers.dev/repos/cera/)** — MCP ajanlarına kısa proje haritası, arşiv araması ve görev devri sunan yerel ortak bellek katmanı.
-- **[atel](https://star-signal.winternai.workers.dev/repos/atel/)** — Ajan oturumlarını proje bazında SQLite’a kaydeden araç.
+- **[agentmemory](https://starsignal.wintern.dev/repos/agentmemory/)** — AI kodlama ajanlarına oturumlar arası kalıcı hafıza kuran yerel bellek sunucusu.
+- **[avenoxbeyin](https://starsignal.wintern.dev/repos/avenoxbeyin/)** — Obsidian kasasını Claude Code / Codex için kaynak gösteren kalıcı hafızaya çeviren "ikinci beyin".
+- **[cera](https://starsignal.wintern.dev/repos/cera/)** — MCP ajanlarına kısa proje haritası, arşiv araması ve görev devri sunan yerel ortak bellek katmanı.
+- **[atel](https://starsignal.wintern.dev/repos/atel/)** — Ajan oturumlarını proje bazında SQLite’a kaydeden araç.
 
 ## Karar özeti
 - ✅ **Kullan:** Uzun soluklu projelerde oturumlar arası süreklilik istiyorsan, gizlilik sınırlarını kendin tanımlayabiliyorsan ve ek token maliyetini göze alıyorsan.

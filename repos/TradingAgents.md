@@ -49,9 +49,9 @@ TradingAgents, gerçek bir trading firmasının iş bölümünü taklit eden ço
 
 ## Alternatifler
 
-- **[daily_stock_analysis](https://star-signal.winternai.workers.dev/repos/daily_stock_analysis/)** — LLM ile çok pazarlı hisse analizi yapıp her gün karar panosunu kanallara iten sistem.
-- **[trader-skill](https://star-signal.winternai.workers.dev/repos/trader-skill/)** — halka açık verilerle yatırımcı taklidi, tarama ve emir öncesi risk hesabı yapan 11 Claude skill'i.
-- **[Vibe-Trading](https://star-signal.winternai.workers.dev/repos/Vibe-Trading/)** — doğal dille araştırma, backtest ve (istersen) broker'a bağlı otonom işlem yapan açık kaynak trading çalışma alanı.
+- **[daily_stock_analysis](https://starsignal.wintern.dev/repos/daily_stock_analysis/)** — LLM ile çok pazarlı hisse analizi yapıp her gün karar panosunu kanallara iten sistem.
+- **[trader-skill](https://starsignal.wintern.dev/repos/trader-skill/)** — halka açık verilerle yatırımcı taklidi, tarama ve emir öncesi risk hesabı yapan 11 Claude skill'i.
+- **[Vibe-Trading](https://starsignal.wintern.dev/repos/Vibe-Trading/)** — doğal dille araştırma, backtest ve (istersen) broker'a bağlı otonom işlem yapan açık kaynak trading çalışma alanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Çok ajanlı finans mimarisini öğrenmek, araştırma/prototip yapmak, tek hisse için gerekçeli ikinci görüş almak veya point-in-time disiplinli bir backtest iskeleti aramak istiyorsan.

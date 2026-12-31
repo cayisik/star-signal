@@ -42,7 +42,7 @@ Good Rag, yazınızı değiştirmeden paragrafın satır kırılımlarını, har
 
 ## Alternatifler
 
-- **[fast-justify](https://star-signal.winternai.workers.dev/repos/fast-justify/)** — Web metnini paragrafın tamamını hesaba katarak iki yana yaslayan TypeScript kitaplığı.
+- **[fast-justify](https://starsignal.wintern.dev/repos/fast-justify/)** — Web metnini paragrafın tamamını hesaba katarak iki yana yaslayan TypeScript kitaplığı.
 
 ## Karar özeti
 - ✅ **Kullan:** Paragraflarınızda kısa son satır ve kötü sarkma görüyor, kelime silmeden doğal kenarı koruyarak denge istiyorsanız; geliştirmede panel, üretimde bake ile sıfır çalışma-anı kodu sizin için uygunsa.

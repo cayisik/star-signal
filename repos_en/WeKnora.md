@@ -44,7 +44,7 @@ Add two dated versions of a document. Ask a question whose answer changed, first
 
 ## Alternatives
 
-- **[jev-doc-search](https://star-signal.winternai.workers.dev/en/repos/jev-doc-search/)** — An open-source sample project that locates the page answering a question in long PDFs without using a vector database.
+- **[jev-doc-search](https://starsignal.wintern.dev/en/repos/jev-doc-search/)** — An open-source sample project that locates the page answering a question in long PDFs without using a vector database.
 
 ## Verdict summary
 - ✅ **Use:** Technical teams building a multi-department enterprise knowledge base; those in the WeChat/Feishu/WeCom ecosystem; teams wanting RAG + agent + auto-wiki under one roof; those wanting to expose a knowledge base to AI tools via MCP; teams with Docker/K8s and DevOps capacity

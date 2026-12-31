@@ -41,7 +41,7 @@ viral-hook-launch is an agent skill (skill — a ready-made work recipe added to
 
 ## Alternatives
 
-- **[video-shotcraft](https://star-signal.winternai.workers.dev/en/repos/video-shotcraft/)** — an agent skill for Claude Code and Codex that builds editable product promo videos from real screenshots using Remotion.
+- **[video-shotcraft](https://starsignal.wintern.dev/en/repos/video-shotcraft/)** — an agent skill for Claude Code and Codex that builds editable product promo videos from real screenshots using Remotion.
 
 ## Verdict summary
 - ✅ **Use:** If you want, for your own product's site, to prompt an agent and receive a 7-second fast-cut launch film — accepting the `brand.json` correction step and adding your own sound to a silent film.

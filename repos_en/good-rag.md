@@ -42,7 +42,7 @@ Good Rag is a typesetting tool (typesetting — setting text into lines) that ad
 
 ## Alternatives
 
-- **[fast-justify](https://star-signal.winternai.workers.dev/en/repos/fast-justify/)** — A TypeScript library for paragraph-wide justification on the web.
+- **[fast-justify](https://starsignal.wintern.dev/en/repos/fast-justify/)** — A TypeScript library for paragraph-wide justification on the web.
 
 ## Verdict summary
 - ✅ **Use:** If your paragraphs show short last lines and poor rags and you want balance that keeps the natural edge without deleting words — panel in development, bake with zero runtime code in production.

@@ -50,7 +50,7 @@ PdfCraft, Adobe Acrobat'ın ücretsiz ve açık kaynak alternatifi olarak konuml
 
 ## Alternatifler
 
-- **[darkline](https://star-signal.winternai.workers.dev/repos/darkline/)** — Rust ile yazılmış, ücretsiz ve yerel öncelikli PDF okuyucu/düzenleyici; CLI ve MCP sunucusuyla otomasyona da açık.
+- **[darkline](https://starsignal.wintern.dev/repos/darkline/)** — Rust ile yazılmış, ücretsiz ve yerel öncelikli PDF okuyucu/düzenleyici; CLI ve MCP sunucusuyla otomasyona da açık.
 
 ## Karar özeti
 - ✅ **Kullan:** Ücretsiz, yerel, açık kaynak PDF okuma/düzenleme/redaksiyon ve ajan entegrasyonu arıyorsan; riskli olmayan günlük işleri yedekli dosyalarda yapacaksan; Linux/FreeBSD'de Acrobat alternatifi istiyorsan.

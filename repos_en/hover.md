@@ -61,9 +61,9 @@ Recreate the unread-mail demo with four synthetic messages, two marked read. Exp
 
 ## Alternatives
 
-- **[airglide](https://star-signal.winternai.workers.dev/en/repos/airglide/)** — A desktop assistant that controls apps by voice or text.
-- **[benson](https://star-signal.winternai.workers.dev/en/repos/benson/)** — A voice assistant that operates apps on your screen.
-- **[opensky](https://star-signal.winternai.workers.dev/en/repos/opensky/)** — A voice and text assistant for controlling desktop apps.
+- **[airglide](https://starsignal.wintern.dev/en/repos/airglide/)** — A desktop assistant that controls apps by voice or text.
+- **[benson](https://starsignal.wintern.dev/en/repos/benson/)** — A voice assistant that operates apps on your screen.
+- **[opensky](https://starsignal.wintern.dev/en/repos/opensky/)** — A voice and text assistant for controlling desktop apps.
 
 ## Verdict summary
 - ✅ **Use:** If you want supervised desktop control on a Mac with your choice of model.

@@ -59,9 +59,9 @@ Bir e-posta yanıtıyla terminale yapıştırılacak metni aynı otomatik düzel
 
 ## Alternatifler
 
-- **[betterwispr](https://star-signal.winternai.workers.dev/repos/betterwispr/)** — macOS için yerel dikte ve toplantı notları, 0.2 sürümü ücretli.
-- **[openhoot](https://star-signal.winternai.workers.dev/repos/openhoot/)** — Mac’te İngilizce ve Çince çevrimdışı dikte.
-- **[Psyflow](https://star-signal.winternai.workers.dev/repos/Psyflow/)** — Mac'te cihaz üstünde (~130 ms) çalışan, sesiniz Mac'inizden ayrılmayan bulut kalitesinde sıfır güven (zero trust) dikte uygulaması.
+- **[betterwispr](https://starsignal.wintern.dev/repos/betterwispr/)** — macOS için yerel dikte ve toplantı notları, 0.2 sürümü ücretli.
+- **[openhoot](https://starsignal.wintern.dev/repos/openhoot/)** — Mac’te İngilizce ve Çince çevrimdışı dikte.
+- **[Psyflow](https://starsignal.wintern.dev/repos/Psyflow/)** — Mac'te cihaz üstünde (~130 ms) çalışan, sesiniz Mac'inizden ayrılmayan bulut kalitesinde sıfır güven (zero trust) dikte uygulaması.
 
 ## Karar özeti
 - ✅ **Kullan:** Mac’te farklı uygulamalara dikte etmek ve sağlayıcıyı seçmek istiyorsan.

@@ -57,8 +57,8 @@ Model, küçük şekiller ve yumuşak birleşimlerden oluşur. Örneğin gövdey
 
 ## Alternatifler
 
-- **[bob](https://star-signal.winternai.workers.dev/repos/bob/)** — Ajanların betikle 3B model üretip denetlemesini sağlayan motor.
-- **[sculta](https://star-signal.winternai.workers.dev/repos/sculta/)** — AI ajanları için saf Rust, CLI/MCP üzerinden çalışan hafif ve headless 3D modelleme motoru.
+- **[bob](https://starsignal.wintern.dev/repos/bob/)** — Ajanların betikle 3B model üretip denetlemesini sağlayan motor.
+- **[sculta](https://starsignal.wintern.dev/repos/sculta/)** — AI ajanları için saf Rust, CLI/MCP üzerinden çalışan hafif ve headless 3D modelleme motoru.
 
 ## Karar özeti
 - ✅ **Kullan:** Ajanla, kodu incelenebilir ve tekrar üretilebilir oyun nesneleri hazırlamak istiyorsan.

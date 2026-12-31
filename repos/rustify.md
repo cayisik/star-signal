@@ -55,7 +55,7 @@ Taşıma tarafında eski programın cevabı kaydedilir. Ajan ayrı bir kopyada R
 
 ## Alternatifler
 
-- **[rust-anything](https://star-signal.winternai.workers.dev/repos/rust-anything/)** — Mevcut uygulamanın davranışını kaydedip Rust portunu aynı çağrılarla karşılaştıran migrasyon doğrulama aracı.
+- **[rust-anything](https://starsignal.wintern.dev/repos/rust-anything/)** — Mevcut uygulamanın davranışını kaydedip Rust portunu aynı çağrılarla karşılaştıran migrasyon doğrulama aracı.
 
 ## Karar özeti
 - ✅ **Kullan:** Açık davranış örnekleri olan küçük bir programı Rust'a taşımadan ölçmek ve sonra sınamak istiyorsan.

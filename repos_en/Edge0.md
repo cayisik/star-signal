@@ -43,7 +43,7 @@ Edge0 is an inference framework for sparse (MoE) large language models that keep
 
 ## Alternatives
 
-- **[magnitude](https://star-signal.winternai.workers.dev/en/repos/magnitude/)** — open-source inference engine that tiers models across GPU, RAM, and SSD to run on everyday Macs and PCs.
+- **[magnitude](https://starsignal.wintern.dev/en/repos/magnitude/)** — open-source inference engine that tiers models across GPU, RAM, and SSD to run on everyday Macs and PCs.
 
 ## Verdict summary
 - ✅ **Use:** You want to try a 120B–145B-class sparse model on an existing single 24 GB NVIDIA card or 64 GB Apple Silicon Mac; you are experimenting with local/offline agents and research; and you accept breaking changes and the responsibility of building and benchmarking it yourself.

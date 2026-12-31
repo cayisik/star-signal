@@ -50,7 +50,7 @@ Related source — [bin/lintapple.ts](https://github.com/gholtzap/lintapple/blob
 
 ## Alternatives
 
-- **[impeccable](https://star-signal.winternai.workers.dev/en/repos/impeccable/)** — Audit the visual hierarchy of an existing interface and apply targeted corrections with separate commands.
+- **[impeccable](https://starsignal.wintern.dev/en/repos/impeccable/)** — Audit the visual hierarchy of an existing interface and apply targeted corrections with separate commands.
 
 ## Verdict summary
 - ✅ **Use:** You build frontends with AI/agents and want a measurable UI quality gate; your design system rules can be expressed in JSON; you have Playwright/CI infrastructure; you're an early adopter (v0.1.x tolerance)

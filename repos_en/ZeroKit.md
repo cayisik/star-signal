@@ -56,7 +56,7 @@ You need not move a full app. Put one ZeroKit surface inside SwiftUI or AppKit. 
 
 ## Alternatives
 
-- **[UiUi](https://star-signal.winternai.workers.dev/en/repos/UiUi/)** — A C++20 framework that brings UIKit’s programming model to four platforms.
+- **[UiUi](https://starsignal.wintern.dev/en/repos/UiUi/)** — A C++20 framework that brings UIKit’s programming model to four platforms.
 
 ## Verdict summary
 - ✅ **Use:** If you are building a dense custom Apple interface and can maintain Metal code for a long time.

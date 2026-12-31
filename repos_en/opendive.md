@@ -55,10 +55,10 @@ A demo turns Google Sheets numbers into an Excalidraw flowchart. Notes say both 
 
 ## Alternatives
 
-- **[airglide](https://star-signal.winternai.workers.dev/en/repos/airglide/)** — A desktop assistant that controls apps by voice or text.
-- **[freefall](https://star-signal.winternai.workers.dev/en/repos/freefall/)** — A voice agent that acts on your desktop using screen context.
-- **[benson](https://star-signal.winternai.workers.dev/en/repos/benson/)** — A voice assistant that operates apps on your screen.
-- **[opensky](https://star-signal.winternai.workers.dev/en/repos/opensky/)** — A voice and text assistant for controlling desktop apps.
+- **[airglide](https://starsignal.wintern.dev/en/repos/airglide/)** — A desktop assistant that controls apps by voice or text.
+- **[freefall](https://starsignal.wintern.dev/en/repos/freefall/)** — A voice agent that acts on your desktop using screen context.
+- **[benson](https://starsignal.wintern.dev/en/repos/benson/)** — A voice assistant that operates apps on your screen.
+- **[opensky](https://starsignal.wintern.dev/en/repos/opensky/)** — A voice and text assistant for controlling desktop apps.
 
 ## Verdict summary
 - ✅ **Use:** If you want to try a voice computer assistant, starting with Dry run and low-risk tasks.

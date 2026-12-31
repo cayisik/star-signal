@@ -44,11 +44,11 @@ OpenFilm turns any coding agent—Claude Code, Codex, Cursor, etc.—into a vide
 
 ## Alternatives
 
-- **[cinecode](https://star-signal.winternai.workers.dev/en/repos/cinecode/)** — Choose this to build a film scene by scene and edit the code that draws each frame.
-- **[cinetic](https://star-signal.winternai.workers.dev/en/repos/cinetic/)** — Start with a short brief and get both a film and the editable code behind it.
-- **[motionmaxxing](https://star-signal.winternai.workers.dev/en/repos/motionmaxxing/)** — Use this for layout and animation timing guidance when building motion graphics with a coding agent.
-- **[hyperframes](https://star-signal.winternai.workers.dev/en/repos/hyperframes/)** — An open-source, agent-first video rendering framework that turns HTML/CSS pages into deterministic MP4 videos.
-- **[video-shotcraft](https://star-signal.winternai.workers.dev/en/repos/video-shotcraft/)** — an agent skill for Claude Code and Codex that builds editable product promo videos from real screenshots using Remotion.
+- **[cinecode](https://starsignal.wintern.dev/en/repos/cinecode/)** — Choose this to build a film scene by scene and edit the code that draws each frame.
+- **[cinetic](https://starsignal.wintern.dev/en/repos/cinetic/)** — Start with a short brief and get both a film and the editable code behind it.
+- **[motionmaxxing](https://starsignal.wintern.dev/en/repos/motionmaxxing/)** — Use this for layout and animation timing guidance when building motion graphics with a coding agent.
+- **[hyperframes](https://starsignal.wintern.dev/en/repos/hyperframes/)** — An open-source, agent-first video rendering framework that turns HTML/CSS pages into deterministic MP4 videos.
+- **[video-shotcraft](https://starsignal.wintern.dev/en/repos/video-shotcraft/)** — an agent skill for Claude Code and Codex that builds editable product promo videos from real screenshots using Remotion.
 
 ## Verdict summary
 - ✅ **Use:** If you already use a coding agent (Claude Code, Codex, etc.) and want to produce promo videos, motion graphics, data videos, or captioned social clips while manually tweaking what the agent builds; if you value MIT licensing, local execution, and timeline export to pro editors; if you're a technical user comfortable with v0.x breakage.

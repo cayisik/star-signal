@@ -41,8 +41,8 @@ Bloodshot, beş ayrı uygulamaya tıklamak yerine filmi kodla yazdıran bir stü
 
 ## Alternatifler
 
-- **[hyperframes](https://star-signal.winternai.workers.dev/repos/hyperframes/)** — HTML/CSS ile yazılan sayfaları deterministik MP4 videoya çeviren açık kaynak, ajan-öncelikli video render framework'ü.
-- **[motionscript](https://star-signal.winternai.workers.dev/repos/motionscript/)** — JavaScript ve TypeScript sahnelerini videoya dönüştüren komut satırı aracı.
+- **[hyperframes](https://starsignal.wintern.dev/repos/hyperframes/)** — HTML/CSS ile yazılan sayfaları deterministik MP4 videoya çeviren açık kaynak, ajan-öncelikli video render framework'ü.
+- **[motionscript](https://starsignal.wintern.dev/repos/motionscript/)** — JavaScript ve TypeScript sahnelerini videoya dönüştüren komut satırı aracı.
 
 ## Karar özeti
 - ✅ **Kullan:** Filmi kod olarak yazmak, her karenin deterministik ve başka makinelerde tekrar üretilebilir olmasını, parametreleri ajan dostu araçlarla oynamayı ve tek ikiliyle dağıtmayı istiyorsanız — özellikle macOS arm64/Linux x86_64'te.

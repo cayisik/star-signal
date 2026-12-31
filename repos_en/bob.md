@@ -61,8 +61,8 @@ Bob is not a library of ready models; results depend on how well an agent writes
 
 ## Alternatives
 
-- **[GeoMeshy](https://star-signal.winternai.workers.dev/en/repos/GeoMeshy/)** — building 3D game assets in code.
-- **[sculta](https://star-signal.winternai.workers.dev/en/repos/sculta/)** — lightweight, headless 3D modeling engine in pure Rust for AI agents via CLI/MCP.
+- **[GeoMeshy](https://starsignal.wintern.dev/en/repos/GeoMeshy/)** — building 3D game assets in code.
+- **[sculta](https://starsignal.wintern.dev/en/repos/sculta/)** — lightweight, headless 3D modeling engine in pure Rust for AI agents via CLI/MCP.
 
 ## Verdict summary
 - ✅ **Use:** If you want an agent to produce parts you describe in conversation and correct its own geometry mistakes.

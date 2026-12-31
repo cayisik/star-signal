@@ -58,7 +58,7 @@ Watch the factor of eight between bytes and bits. The reported 7,023 bytes per s
 
 ## Alternatives
 
-- **[NoModem](https://star-signal.winternai.workers.dev/en/repos/NoModem/)** — Experimental 4G and 5G research on ESP32-S3.
+- **[NoModem](https://starsignal.wintern.dev/en/repos/NoModem/)** — Experimental 4G and 5G research on ESP32-S3.
 
 ## Verdict summary
 - ✅ **Use:** If you want to study single-chip LTE through a documented experiment.

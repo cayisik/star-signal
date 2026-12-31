@@ -48,11 +48,11 @@ Superpowers, kodlama ajanına (Claude Code, Codex, Cursor, OpenCode, Gemini CLI 
 
 ## Alternatifler
 
-- **[101-percent-of-astra-6.3](https://star-signal.winternai.workers.dev/repos/101-percent-of-astra-6.3/)** — Codex için 16 beceri ve ayrı bir Astra profili.
-- **[agent-skills](https://star-signal.winternai.workers.dev/repos/agent-skills/)** — AI kodlama ajanları için yazılım yaşam döngüsü becerileri.
-- **[ECC](https://star-signal.winternai.workers.dev/repos/ECC/)** — Ajan becerilerini, oturum belleğini ve güvenlik kontrollerini bir arada yapılandırmak isteyen ekipler için uygun.
-- **[aegis](https://star-signal.winternai.workers.dev/repos/aegis/)** — kodlama ajanlarına mimari farkındalık ve kanıta dayalı "bitti" disiplini kazandıran metod paketi.
-- **[skills](https://star-signal.winternai.workers.dev/repos/skills/)** — mühendislik ve iş akışları için küçük, uyarlanabilir agent skills.
+- **[101-percent-of-astra-6.3](https://starsignal.wintern.dev/repos/101-percent-of-astra-6.3/)** — Codex için 16 beceri ve ayrı bir Astra profili.
+- **[agent-skills](https://starsignal.wintern.dev/repos/agent-skills/)** — AI kodlama ajanları için yazılım yaşam döngüsü becerileri.
+- **[ECC](https://starsignal.wintern.dev/repos/ECC/)** — Ajan becerilerini, oturum belleğini ve güvenlik kontrollerini bir arada yapılandırmak isteyen ekipler için uygun.
+- **[aegis](https://starsignal.wintern.dev/repos/aegis/)** — kodlama ajanlarına mimari farkındalık ve kanıta dayalı "bitti" disiplini kazandıran metod paketi.
+- **[skills](https://starsignal.wintern.dev/repos/skills/)** — mühendislik ve iş akışları için küçük, uyarlanabilir agent skills.
 
 ## Karar özeti
 

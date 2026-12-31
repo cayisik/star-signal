@@ -48,7 +48,7 @@ Related source — [SUPPORT.md](https://github.com/microsoft/FreeHand/blob/0a88f
 
 ## Alternatives
 
-- **[a0lite](https://star-signal.winternai.workers.dev/en/repos/a0lite/)** — A terminal agent built on the Python standard library.
+- **[a0lite](https://starsignal.wintern.dev/en/repos/a0lite/)** — A terminal agent built on the Python standard library.
 
 ## Verdict summary
 - ✅ **Use:** You have long, expensive coding tasks with frontier models (Opus 5.5, GPT-6-astra, Gemini 4 Carbon) and want to test reducing token costs inside a controlled container; or you want to experiment with the minimal-harness concept for research/benchmarking.

@@ -55,10 +55,10 @@ Tanıtımda Google Sheets'teki sayılardan Excalidraw akış şeması yapılıyo
 
 ## Alternatifler
 
-- **[airglide](https://star-signal.winternai.workers.dev/repos/airglide/)** — Sesle veya yazıyla masaüstü uygulamalarını yöneten asistan.
-- **[freefall](https://star-signal.winternai.workers.dev/repos/freefall/)** — Sesli komutlarla masaüstünde işlem yapan ekran ajanı.
-- **[benson](https://star-signal.winternai.workers.dev/repos/benson/)** — Sesli komutla ekrandaki uygulamaları yöneten masaüstü asistanı.
-- **[opensky](https://star-signal.winternai.workers.dev/repos/opensky/)** — Sesle veya yazıyla masaüstü uygulamalarını kontrol eden asistan.
+- **[airglide](https://starsignal.wintern.dev/repos/airglide/)** — Sesle veya yazıyla masaüstü uygulamalarını yöneten asistan.
+- **[freefall](https://starsignal.wintern.dev/repos/freefall/)** — Sesli komutlarla masaüstünde işlem yapan ekran ajanı.
+- **[benson](https://starsignal.wintern.dev/repos/benson/)** — Sesli komutla ekrandaki uygulamaları yöneten masaüstü asistanı.
+- **[opensky](https://starsignal.wintern.dev/repos/opensky/)** — Sesle veya yazıyla masaüstü uygulamalarını kontrol eden asistan.
 
 ## Karar özeti
 - ✅ **Kullan:** Sesli bilgisayar yardımcısını önce Dry run ve düşük riskli işlerle denemek istiyorsan.

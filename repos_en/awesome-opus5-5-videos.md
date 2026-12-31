@@ -53,7 +53,7 @@ Related source — [data/videos.json](https://github.com/yihui-dev/awesome-opus5
 
 ## Alternatives
 
-- **[opus-video-prompts](https://star-signal.winternai.workers.dev/en/repos/opus-video-prompts/)** — copy-paste prompt and case archive for generating videos with code using Claude Opus 5.5.
+- **[opus-video-prompts](https://starsignal.wintern.dev/en/repos/opus-video-prompts/)** — copy-paste prompt and case archive for generating videos with code using Claude Opus 5.5.
 
 ## Verdict summary
 - ✅ **Use:** If you are looking for quick inspiration, ready-made prompts, learning code-based animation, and a raw dataset for your own agent.

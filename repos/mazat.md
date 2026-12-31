@@ -56,7 +56,7 @@ Mazat, oyunlar için Chibi, Anime veya PS2 tarzında iskeletli karakter hazırla
 
 ## Alternatifler
 
-- **[humanoit](https://star-signal.winternai.workers.dev/repos/humanoit/)** — Tarayıcıda 3B karakter, saç ve giysi tasarımı.
+- **[humanoit](https://starsignal.wintern.dev/repos/humanoit/)** — Tarayıcıda 3B karakter, saç ve giysi tasarımı.
 
 ## Karar özeti
 - ✅ **Kullan:** Oyun için üç hazır tarzdan birinde hızlı ve düzenlenebilir VRM karakter istiyorsan.

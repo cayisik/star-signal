@@ -40,7 +40,7 @@ Builds a messaging bridge to DSH: connect Feishu, WeChat, DingTalk, WeCom (bot a
 
 ## Alternatives
 
-- **[dsh-lark-link](https://star-signal.winternai.workers.dev/en/repos/dsh-lark-link/)** — Bidirectional bridge bringing the DSH agent to Feishu/Lark with message-loss recovery.
+- **[dsh-lark-link](https://starsignal.wintern.dev/en/repos/dsh-lark-link/)** — Bidirectional bridge bringing the DSH agent to Feishu/Lark with message-loss recovery.
 
 ## Verdict summary
 - ✅ **Use:** You want to use the agent from your phone with a small number of trusted users on your own machine; you want a single multi-channel setup; and your DSH is on the 0.2.1-rc.2 line.

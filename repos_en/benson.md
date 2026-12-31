@@ -53,11 +53,11 @@ Work is divided into free and paid steps. Opening apps, scrolling, dictation and
 
 ## Alternatives
 
-- **[airglide](https://star-signal.winternai.workers.dev/en/repos/airglide/)** — A desktop assistant that controls apps by voice or text.
-- **[hover](https://star-signal.winternai.workers.dev/en/repos/hover/)** — a floating bar for controlling desktop apps by voice or text.
-- **[opensky](https://star-signal.winternai.workers.dev/en/repos/opensky/)** — A voice and text assistant for controlling desktop apps.
-- **[freefall](https://star-signal.winternai.workers.dev/en/repos/freefall/)** — A voice agent that acts on your desktop using screen context.
-- **[opendive](https://star-signal.winternai.workers.dev/en/repos/opendive/)** — A desktop agent that works across apps by voice or text.
+- **[airglide](https://starsignal.wintern.dev/en/repos/airglide/)** — A desktop assistant that controls apps by voice or text.
+- **[hover](https://starsignal.wintern.dev/en/repos/hover/)** — a floating bar for controlling desktop apps by voice or text.
+- **[opensky](https://starsignal.wintern.dev/en/repos/opensky/)** — A voice and text assistant for controlling desktop apps.
+- **[freefall](https://starsignal.wintern.dev/en/repos/freefall/)** — A voice agent that acts on your desktop using screen context.
+- **[opendive](https://starsignal.wintern.dev/en/repos/opendive/)** — A desktop agent that works across apps by voice or text.
 
 ## Verdict summary
 - ✅ **Use:** If you want everyday desktop work done by voice, with your own API key and your approval on critical steps.

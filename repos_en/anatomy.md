@@ -45,7 +45,7 @@ An agent skill (Claude Code, Antigravity, OpenCode, Codex, MiniMax Code): you gi
 
 ## Alternatives
 
-- **[ai-iso-skill](https://star-signal.winternai.workers.dev/en/repos/ai-iso-skill/)** — A lightweight skill that makes Claude draw "pressable" isometric figures in a single HTML file.
+- **[ai-iso-skill](https://starsignal.wintern.dev/en/repos/ai-iso-skill/)** — A lightweight skill that makes Claude draw "pressable" isometric figures in a single HTML file.
 
 ## Verdict summary
 - ✅ **Use:** If you use Claude Code (or Antigravity/OpenCode/Codex/MiniMax Code), regularly explain systems, and want "one striking figure"; if print/PDF or a consistent visual language matters; if you can accept the time and token cost; and if you'll keep the figure in your own repo.

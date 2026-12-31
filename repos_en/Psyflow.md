@@ -42,9 +42,9 @@ Psyflow is an open-source Mac dictation app (dictation — speech-to-text) you h
 
 ## Alternatives
 
-- **[betterwispr](https://star-signal.winternai.workers.dev/en/repos/betterwispr/)** — Local dictation and meeting notes for macOS, paid since 0.2.
-- **[notype](https://star-signal.winternai.workers.dev/en/repos/notype/)** — Mac dictation that cleans up speech and inserts it into the active field.
-- **[openhoot](https://star-signal.winternai.workers.dev/en/repos/openhoot/)** — Offline English and Chinese dictation for Mac.
+- **[betterwispr](https://starsignal.wintern.dev/en/repos/betterwispr/)** — Local dictation and meeting notes for macOS, paid since 0.2.
+- **[notype](https://starsignal.wintern.dev/en/repos/notype/)** — Mac dictation that cleans up speech and inserts it into the active field.
+- **[openhoot](https://starsignal.wintern.dev/en/repos/openhoot/)** — Offline English and Chinese dictation for Mac.
 
 ## Verdict summary
 - ✅ **Use:** If you are on a Mac (M1+, macOS 14+) and want free, on-device, cloud-free dictation where sensitive text never leaves your machine — and you accept the one-time "Open Anyway" step.

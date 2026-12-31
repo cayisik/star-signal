@@ -5,7 +5,7 @@ import re
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-SITE = "https://star-signal.winternai.workers.dev"
+SITE = "https://starsignal.wintern.dev"
 
 
 class CatalogAlternativesTest(unittest.TestCase):

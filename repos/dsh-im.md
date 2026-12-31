@@ -40,7 +40,7 @@ DSH'ye mesajlaşma köprüsü kurar: QR kod, App Manifest veya hazır bot bilgil
 
 ## Alternatifler
 
-- **[dsh-lark-link](https://star-signal.winternai.workers.dev/repos/dsh-lark-link/)** — DSH ajanını Feishu/Lark'a taşıyan, mesaj kaybını telafi eden iki yönlü köprü.
+- **[dsh-lark-link](https://starsignal.wintern.dev/repos/dsh-lark-link/)** — DSH ajanını Feishu/Lark'a taşıyan, mesaj kaybını telafi eden iki yönlü köprü.
 
 ## Karar özeti
 - ✅ **Kullan:** Kendi makinenizde az sayıda güvenilir kullanıcıyla telefondan ajan kullanmak istiyorsanız; çok kanallı tek kurulum arıyorsanız; DSH'niz 0.2.1-rc.2 hattındaysa.

@@ -49,9 +49,9 @@ Grok Build (`grok`), SpaceXAI'nin terminal tabanlı yapay zekâ kodlama ajanıd�
 
 ## Alternatifler
 
-- **[jcode](https://star-signal.winternai.workers.dev/repos/jcode/)** — Rust ile yazılmış, kaynak verimliliğine odaklı terminal AI coding agent harness'ı.
-- **[lumo-code](https://star-signal.winternai.workers.dev/repos/lumo-code/)** — Terminalde veri maskeleme ve değişiklik inceleme sunan kod ajanı.
-- **[SakanaCode](https://star-signal.winternai.workers.dev/repos/SakanaCode/)** — Terminalde çalışan ve Rust uygulamalarına gömülebilen kodlama ajanı.
+- **[jcode](https://starsignal.wintern.dev/repos/jcode/)** — Rust ile yazılmış, kaynak verimliliğine odaklı terminal AI coding agent harness'ı.
+- **[lumo-code](https://starsignal.wintern.dev/repos/lumo-code/)** — Terminalde veri maskeleme ve değişiklik inceleme sunan kod ajanı.
+- **[SakanaCode](https://starsignal.wintern.dev/repos/SakanaCode/)** — Terminalde çalışan ve Rust uygulamalarına gömülebilen kodlama ajanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Açık kaynaklı, incelenebilir bir terminal ajanı istiyorsan; Claude Code/Codex ayarlarını ve oturumlarını taşımak istiyorsan; kendi modelinle yerel-first çalıştırmak veya $8'lık giriş planıyla denemek istiyorsan.

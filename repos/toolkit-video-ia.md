@@ -42,10 +42,10 @@ FrancoEscob/toolkit-video-ia, Claude Code'a (AGENTS.md okuyan Codex gibi diğer 
 
 ## Alternatifler
 
-- **[Concat](https://star-signal.winternai.workers.dev/repos/Concat/)** — Kurguyu yerel bir zaman çizelgesinde yapıp bazı işlemleri MCP üzerinden ajana bırakmak istiyorsanız.
-- **[editonny](https://star-signal.winternai.workers.dev/repos/editonny/)** — Claude Code ve Codex için yerel, konuşmayla yönetilen video düzenleme skill’i.
-- **[scarlet](https://star-signal.winternai.workers.dev/repos/scarlet/)** — sohbetle kurgu yapıp her değişikliği orijinaliyle karşılaştırmanı sağlayan açık kaynak AI video editörü.
-- **[ffmpeg-skill](https://star-signal.winternai.workers.dev/repos/ffmpeg-skill/)** — kodlama ajanlarına yerel FFmpeg ile video kurgulama, altyazı ve platform çıktısı veren Agent Skill.
+- **[Concat](https://starsignal.wintern.dev/repos/Concat/)** — Kurguyu yerel bir zaman çizelgesinde yapıp bazı işlemleri MCP üzerinden ajana bırakmak istiyorsanız.
+- **[editonny](https://starsignal.wintern.dev/repos/editonny/)** — Claude Code ve Codex için yerel, konuşmayla yönetilen video düzenleme skill’i.
+- **[scarlet](https://starsignal.wintern.dev/repos/scarlet/)** — sohbetle kurgu yapıp her değişikliği orijinaliyle karşılaştırmanı sağlayan açık kaynak AI video editörü.
+- **[ffmpeg-skill](https://starsignal.wintern.dev/repos/ffmpeg-skill/)** — kodlama ajanlarına yerel FFmpeg ile video kurgulama, altyazı ve platform çıktısı veren Agent Skill.
 
 ## Karar özeti
 - ✅ **Kullan:** İspanyolca içerik üretiyorsanız veya İspanyolca rehberle çalışmak sizin için sorun değilse; Claude Code/Codex ile reels, podcast klibi ve sosyal medya videosunu yerelde kesip altyazılayıp animasyon eklemek istiyorsanız; 3 GB kurulumu ve olgunlaşmamış, tek kişilik bir projeyi riske edebiliyorsanız.

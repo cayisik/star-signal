@@ -52,9 +52,9 @@ Close the browser and restart the agent. Check which test site sessions, downloa
 
 ## Alternatives
 
-- **[openbot](https://star-signal.winternai.workers.dev/en/repos/openbot/)** — open-source, self-hosted "AI coworker" platform that gives every AI employee its own computer.
-- **[OpenDots](https://star-signal.winternai.workers.dev/en/repos/OpenDots/)** — Open-source skeleton for always-on AI coworkers with their own computers.
-- **[rakazo](https://star-signal.winternai.workers.dev/en/repos/rakazo/)** — an open-source, self-hosted AI teammate platform that gives every bot its own computer and memory.
+- **[openbot](https://starsignal.wintern.dev/en/repos/openbot/)** — open-source, self-hosted "AI coworker" platform that gives every AI employee its own computer.
+- **[OpenDots](https://starsignal.wintern.dev/en/repos/OpenDots/)** — Open-source skeleton for always-on AI coworkers with their own computers.
+- **[rakazo](https://starsignal.wintern.dev/en/repos/rakazo/)** — an open-source, self-hosted AI teammate platform that gives every bot its own computer and memory.
 
 ## Verdict summary
 

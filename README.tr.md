@@ -6,9 +6,9 @@
 
 Star Signal, Türkçe ve İngilizce olarak elle yazılmış açık kaynak GitHub repo inceleme arşividir. Her repo kendi bağlamında okunur; gerçekten ne işe yaradığı, kime yaradığı, nerede zorlandığı ve net bir **Kullan / Kullanma** kararıyla not edilir.
 
-- **Canlı site:** [star-signal.winternai.workers.dev](https://star-signal.winternai.workers.dev/) ([İngilizce](https://star-signal.winternai.workers.dev/en/))
-- **MCP endpoint:** `https://star-signal.winternai.workers.dev/mcp`
-- **MCP kurulum rehberi:** [Türkçe](https://star-signal.winternai.workers.dev/mcp-kurulum/) · [İngilizce](https://star-signal.winternai.workers.dev/en/mcp-setup/)
+- **Canlı site:** [starsignal.wintern.dev](https://starsignal.wintern.dev/) ([İngilizce](https://starsignal.wintern.dev/en/))
+- **MCP endpoint:** `https://starsignal.wintern.dev/mcp`
+- **MCP kurulum rehberi:** [Türkçe](https://starsignal.wintern.dev/mcp-kurulum/) · [İngilizce](https://starsignal.wintern.dev/en/mcp-setup/)
 - **Public repo:** [github.com/cayisik/star-signal](https://github.com/cayisik/star-signal)
 
 ---
@@ -35,7 +35,7 @@ Yıldız sayısı popülerliği ölçer, işe yararlığı değil. Star Signal d
 
 Star Signal, uzak bir **Model Context Protocol (MCP)** sunucusu sunar. Böylece ajanların iş akışından çıkmadan arşivde arama yapabilir, tam Markdown incelemelerini okuyabilir, temaları listeleyebilir ve öne çıkan repoları çekebilir.
 
-- **Endpoint:** `https://star-signal.winternai.workers.dev/mcp`
+- **Endpoint:** `https://starsignal.wintern.dev/mcp`
 - **Taşıma:** Streamable HTTP (`POST /mcp`, JSON-RPC 2.0)
 - **Erişim:** Durumsuz (stateless), salt okunur, kimlik doğrulaması veya token gerekmez, ücretsiz
 
@@ -50,21 +50,21 @@ Star Signal, uzak bir **Model Context Protocol (MCP)** sunucusu sunar. Böylece 
 
 ### Nasıl Bağlanır?
 
-**En kolay yol:** [Ana sayfadaki](https://star-signal.winternai.workers.dev/) **Metni kopyala** düğmesine tıkla ya da [MCP kurulum rehberindeki](https://star-signal.winternai.workers.dev/mcp-kurulum/) ajan metnini kopyalayıp doğrudan ajanına yapıştır.
+**En kolay yol:** [Ana sayfadaki](https://starsignal.wintern.dev/) **Metni kopyala** düğmesine tıkla ya da [MCP kurulum rehberindeki](https://starsignal.wintern.dev/mcp-kurulum/) ajan metnini kopyalayıp doğrudan ajanına yapıştır.
 
 İstemciye göre elle eklemek için:
 
 **Claude Code**
 
 ```sh
-claude mcp add --transport http star-signal https://star-signal.winternai.workers.dev/mcp
+claude mcp add --transport http star-signal https://starsignal.wintern.dev/mcp
 ```
 
 **Codex** (`~/.codex/config.toml`)
 
 ```toml
 [mcp_servers.star-signal]
-url = "https://star-signal.winternai.workers.dev/mcp"
+url = "https://starsignal.wintern.dev/mcp"
 ```
 
 **Antigravity** (`~/.gemini/config/mcp_config.json`)
@@ -73,7 +73,7 @@ url = "https://star-signal.winternai.workers.dev/mcp"
 {
   "mcpServers": {
     "star-signal": {
-      "serverUrl": "https://star-signal.winternai.workers.dev/mcp",
+      "serverUrl": "https://starsignal.wintern.dev/mcp",
       "disabled": false
     }
   }
@@ -88,7 +88,7 @@ url = "https://star-signal.winternai.workers.dev/mcp"
   "mcp": {
     "star-signal": {
       "type": "remote",
-      "url": "https://star-signal.winternai.workers.dev/mcp",
+      "url": "https://starsignal.wintern.dev/mcp",
       "enabled": true
     }
   }
@@ -101,7 +101,7 @@ url = "https://star-signal.winternai.workers.dev/mcp"
 {
   "mcpServers": {
     "star-signal": {
-      "url": "https://star-signal.winternai.workers.dev/mcp"
+      "url": "https://starsignal.wintern.dev/mcp"
     }
   }
 }
@@ -109,7 +109,7 @@ url = "https://star-signal.winternai.workers.dev/mcp"
 
 **T3 Code**
 
-T3 Code'daki MCP sunucuları ekranından ad olarak `star-signal`, URL olarak `https://star-signal.winternai.workers.dev/mcp` girerek ekleyebilirsin.
+T3 Code'daki MCP sunucuları ekranından ad olarak `star-signal`, URL olarak `https://starsignal.wintern.dev/mcp` girerek ekleyebilirsin.
 
 ### Örnek Kullanım
 

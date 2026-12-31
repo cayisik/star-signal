@@ -43,9 +43,9 @@ Claude Code, Codex gibi dosya okuyup komut çalıştırabilen AI ajanlarına kur
 
 ## Alternatifler
 
-- **[explainer-video](https://star-signal.winternai.workers.dev/repos/explainer-video/)** — Kodla seslendirmeli açıklayıcı video hazırlayan ajan becerisi.
-- **[explainroo](https://star-signal.winternai.workers.dev/repos/explainroo/)** — yerel araçlarla anlatımlı video ve ürün demosu üreten kodlama ajanı iş akışı.
-- **[yumurta-stili](https://star-signal.winternai.workers.dev/repos/yumurta-stili/)** — 3B dünyada 2B yumurta kafalı karakterlerle, ölçülmüş stilde koddan dikey Shorts.
+- **[explainer-video](https://starsignal.wintern.dev/repos/explainer-video/)** — Kodla seslendirmeli açıklayıcı video hazırlayan ajan becerisi.
+- **[explainroo](https://starsignal.wintern.dev/repos/explainroo/)** — yerel araçlarla anlatımlı video ve ürün demosu üreten kodlama ajanı iş akışı.
+- **[yumurta-stili](https://starsignal.wintern.dev/repos/yumurta-stili/)** — 3B dünyada 2B yumurta kafalı karakterlerle, ölçülmüş stilde koddan dikey Shorts.
 
 ## Karar özeti
 - ✅ **Kullan:** Codex/Claude Code gibi güçlü bir kodlama ajanı kullanıyorsan, yüz göstermeyen kanal için düzenli çubuk adam anlatım videosu üretmek istiyorsan, video modeli kredisi ödemeden yerelde B stilinde çıktı almayı ve 20 stil denemeyi istiyorsan.

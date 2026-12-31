@@ -60,7 +60,7 @@ Son satır bilerek bütün genişliğe yayılmaz. Bir veya iki sözcük kalan sa
 
 ## Alternatifler
 
-- **[good-rag](https://star-signal.winternai.workers.dev/repos/good-rag/)** — Web ve baskıda kelimeleri silmeden satır sonlarını dengeleyen, kötü sarkmaları kırmızı işaretleyen dizgi (typesetting — metni satıra dizme) aracı.
+- **[good-rag](https://starsignal.wintern.dev/repos/good-rag/)** — Web ve baskıda kelimeleri silmeden satır sonlarını dengeleyen, kötü sarkmaları kırmızı işaretleyen dizgi (typesetting — metni satıra dizme) aracı.
 
 ## Karar özeti
 - ✅ **Kullan:** Kendi metin çizim sistemini yazıyor ve soldan sağa paragrafı dengeli yaslamak istiyorsan.

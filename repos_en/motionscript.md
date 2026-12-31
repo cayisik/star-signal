@@ -56,9 +56,9 @@ A scene is code that follows a timeline: text is here on one frame and there on 
 
 ## Alternatives
 
-- **[bloodshot](https://star-signal.winternai.workers.dev/en/repos/bloodshot/)** — a code-first film studio written in Blood that compiles each film to a single ~5 MB native binary instead of clicking through five apps.
-- **[hyperframes](https://star-signal.winternai.workers.dev/en/repos/hyperframes/)** — An open-source, agent-first video rendering framework that turns HTML/CSS pages into deterministic MP4 videos.
-- **[motionmaxxing](https://star-signal.winternai.workers.dev/en/repos/motionmaxxing/)** — Use this for layout and animation timing guidance when building motion graphics with a coding agent.
+- **[bloodshot](https://starsignal.wintern.dev/en/repos/bloodshot/)** — a code-first film studio written in Blood that compiles each film to a single ~5 MB native binary instead of clicking through five apps.
+- **[hyperframes](https://starsignal.wintern.dev/en/repos/hyperframes/)** — An open-source, agent-first video rendering framework that turns HTML/CSS pages into deterministic MP4 videos.
+- **[motionmaxxing](https://starsignal.wintern.dev/en/repos/motionmaxxing/)** — Use this for layout and animation timing guidance when building motion graphics with a coding agent.
 
 ## Verdict summary
 - ✅ **Use:** If you want to privately try browserless code video and study its structure.

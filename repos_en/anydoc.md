@@ -44,7 +44,7 @@ Converts Word, PowerPoint, Excel (including legacy `.doc`/`.xls`/`.ppt`), OpenDo
 
 ## Alternatives
 
-- **[OXR](https://star-signal.winternai.workers.dev/en/repos/OXR/)** — 1.3B-parameter open-source document parsing model trained with an RSI loop (Markdown/JSON + layout coordinates).
+- **[OXR](https://starsignal.wintern.dev/en/repos/OXR/)** — 1.3B-parameter open-source document parsing model trained with an RSI loop (Markdown/JSON + layout coordinates).
 
 ## Verdict summary
 - ✅ **Use:** You need to convert mixed office documents into fast, consistent Markdown; at least one of Rust, Node, Python, or WASM is in your stack; you want a deterministic, CPU-only solution for structured documents without OCR; or you want to give agents document-reading capabilities.

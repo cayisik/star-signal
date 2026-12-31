@@ -47,7 +47,7 @@ Paralı casus yazılımların (Pegasus, Predator, Graphite, Candiru/DevilsTongue
 
 ## Alternatifler
 
-- **[zero-breach](https://star-signal.winternai.workers.dev/repos/zero-breach/)** — AdFection/Candiru izleri için yerel ve salt-okunur tarama aracı.
+- **[zero-breach](https://starsignal.wintern.dev/repos/zero-breach/)** — AdFection/Candiru izleri için yerel ve salt-okunur tarama aracı.
 
 ## Karar özeti
 - ✅ **Kullan:** Gazeteci/aktivist/STK çalışanıysan; Windows/macOS/Linux'ta bilinen izleri hızlıca kontrol etmek istiyorsan; AndroidQF/iPhone yedeğin varsa; teknik bilgisi olmayan birine anlaşılır rapor vermek istiyorsan; sonucu uzman değerlendirmesiyle birlikte okuyacaksan.

@@ -44,7 +44,7 @@ Make two variations of a baseline prompt, changing only the topic in one and onl
 
 ## Alternatives
 
-- **[awesome-opus5-5-videos](https://star-signal.winternai.workers.dev/en/repos/awesome-opus5-5-videos/)** — Explore examples and prompts from Claude Opus 5.5 videos before drafting your own instructions.
+- **[awesome-opus5-5-videos](https://starsignal.wintern.dev/en/repos/awesome-opus5-5-videos/)** — Explore examples and prompts from Claude Opus 5.5 videos before drafting your own instructions.
 
 ## Verdict summary
 - ✅ **Use it if:** You have Claude Code + Opus 5.5, make code-generatable work such as motion graphics / explainers / lyric videos, and want a ready-made starter prompt along with a technical roadmap.

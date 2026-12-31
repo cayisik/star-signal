@@ -50,7 +50,7 @@ Related source — [ACCESSIBILITY.md](https://github.com/storytold/pdfcraft/blob
 
 ## Alternatives
 
-- **[darkline](https://star-signal.winternai.workers.dev/en/repos/darkline/)** — free, local-first PDF reader and editor in Rust with permanent redaction, PAdES signing and a CLI/MCP automation surface.
+- **[darkline](https://starsignal.wintern.dev/en/repos/darkline/)** — free, local-first PDF reader and editor in Rust with permanent redaction, PAdES signing and a CLI/MCP automation surface.
 
 ## Verdict summary
 - ✅ **Use:** You want a free, local, open-source PDF reader/editor with redaction and agent integration; you plan to do non-critical everyday work on backed-up files; you want an Acrobat alternative on Linux/FreeBSD.

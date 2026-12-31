@@ -45,8 +45,8 @@ DeepSeek Harness'ın web arayüzünü çatallamadan, resmi Cordis bundle/profile
 
 ## Alternatifler
 
-- **[DS-Bot](https://star-signal.winternai.workers.dev/repos/DS-Bot/)** — DeepSeek Harness üzerinde kalıcı botlardan oluşan ekip: ana bot, bot-arası mesajlar ve grup sohbetleri.
-- **[dsh-workflow](https://star-signal.winternai.workers.dev/repos/dsh-workflow/)** — DSH'nin tek seferlik çoklu ajan çağrısını kalıcı ve yönetilebilir iş akışlarına çeviren orkestrasyon katmanı.
+- **[DS-Bot](https://starsignal.wintern.dev/repos/DS-Bot/)** — DeepSeek Harness üzerinde kalıcı botlardan oluşan ekip: ana bot, bot-arası mesajlar ve grup sohbetleri.
+- **[dsh-workflow](https://starsignal.wintern.dev/repos/dsh-workflow/)** — DSH'nin tek seferlik çoklu ajan çağrısını kalıcı ve yönetilebilir iş akışlarına çeviren orkestrasyon katmanı.
 
 ## Karar özeti
 - ✅ **Kullan:** DSH'yi gün boyu açık bir iş istasyonuna çevirmek istiyorsan (zamanlanmış kartlar, alt görev ağacı, Issue→PR, telefon/SSH erişimi) ve kurulumun ilk seferdeki sürtünmesini kabul ediyorsan; günlük sürüm hattını takip edebileceksen.

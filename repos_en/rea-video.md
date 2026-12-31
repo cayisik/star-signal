@@ -43,7 +43,7 @@
 
 ## Alternatives
 
-- **[claude-video-vision](https://star-signal.winternai.workers.dev/en/repos/claude-video-vision/)** — a perception layer that lets Claude Code watch video through ffmpeg frames and timestamped transcripts.
+- **[claude-video-vision](https://starsignal.wintern.dev/en/repos/claude-video-vision/)** — a perception layer that lets Claude Code watch video through ffmpeg frames and timestamped transcripts.
 
 ## Verdict summary
 - ✅ **Use:** You want to extract the production recipe of a reference video (camera count, which scenes are AI/code/live-action, subtitle/rhythm/audio breakdown) into a budgeted reproduction plan; you have the original video or can supply a paid vision model or let the agent inspect frames; your team runs agents like Claude Code or Codex.

@@ -42,8 +42,8 @@ Dardo is an open-source desktop agent on the Mac that does what you say by readi
 
 ## Alternatives
 
-- **[open-voice-cursor](https://star-signal.winternai.workers.dev/en/repos/open-voice-cursor/)** — voice control for the Mac mouse and keyboard.
-- **[wingsuit](https://star-signal.winternai.workers.dev/en/repos/wingsuit/)** — a voice assistant that operates Mac apps.
+- **[open-voice-cursor](https://starsignal.wintern.dev/en/repos/open-voice-cursor/)** — voice control for the Mac mouse and keyboard.
+- **[wingsuit](https://starsignal.wintern.dev/en/repos/wingsuit/)** — a voice assistant that operates Mac apps.
 
 ## Verdict summary
 - ✅ **Use:** If you have an Apple silicon Mac and a Claude (or ChatGPT) plan you already pay for, want a full day of voice-driven screen work with no credit meter, and require payment to pass only on your own yes.

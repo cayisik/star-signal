@@ -60,9 +60,9 @@ browser-harness yalnız tarayıcıyı kapsıyordu; bu sürüm masaüstünü de e
 
 ## Alternatifler
 
-- **[DeskDive](https://star-signal.winternai.workers.dev/repos/DeskDive/)** — Yapay zekâ ajanlarına ekran, fare ve klavye erişimi sağlayan Rust aracı.
-- **[playwright-cli](https://star-signal.winternai.workers.dev/repos/playwright-cli/)** — kodlama ajanları için Playwright tarayıcı kontrol CLI’si.
-- **[playwright-mcp](https://star-signal.winternai.workers.dev/repos/playwright-mcp/)** — MCP üzerinden Playwright tarayıcı otomasyonu.
+- **[DeskDive](https://starsignal.wintern.dev/repos/DeskDive/)** — Yapay zekâ ajanlarına ekran, fare ve klavye erişimi sağlayan Rust aracı.
+- **[playwright-cli](https://starsignal.wintern.dev/repos/playwright-cli/)** — kodlama ajanları için Playwright tarayıcı kontrol CLI’si.
+- **[playwright-mcp](https://starsignal.wintern.dev/repos/playwright-mcp/)** — MCP üzerinden Playwright tarayıcı otomasyonu.
 
 ## Karar özeti
 - ✅ **Kullan:** Ayrı bir Mac hesabında Chrome ve yerel uygulamalar arasında geçen işi izleyerek deneyeceksen.

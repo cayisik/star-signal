@@ -42,7 +42,7 @@ XERJ is a local-first search engine packaged as a single Rust binary offering BM
 
 ## Alternatives
 
-- **[context-mode](https://star-signal.winternai.workers.dev/en/repos/context-mode/)** — Local search over tool output for coding agents.
+- **[context-mode](https://starsignal.wintern.dev/en/repos/context-mode/)** — Local search over tool output for coding agents.
 
 ## Verdict summary
 - ✅ **Use if:** You want to cut agent token costs on private/niche/unmemorized code, combine ES-compatible hybrid search + agent memory in a single binary on one machine, and pilot it by pinning a version despite the RC churn.

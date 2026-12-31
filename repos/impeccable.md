@@ -52,13 +52,13 @@ Kodlama ajanlarına tasarım dili kazandıran bir komut seti. `npx impeccable in
 
 ## Alternatifler
 
-- **[hallmark](https://star-signal.winternai.workers.dev/repos/hallmark/)** — Ekran tasarlarken hazır temalar arasından seçim yapmak ve sonucu tarayıcıda kurallara göre denetlemek istiyorsanız.
-- **[unslop](https://star-signal.winternai.workers.dev/repos/unslop/)** — Hazır şablona benzeyen bir arayüzü ürünün içeriğine ve kullanım biçimine göre yeniden düzenlemek istiyorsanız.
-- **[jakubkrehel-skills](https://star-signal.winternai.workers.dev/repos/jakubkrehel-skills/)** — arayüz kalitesini denetleyen, düzelten ve üreten 17 ajan becerisi.
-- **[emilkowalski-skills](https://star-signal.winternai.workers.dev/repos/emilkowalski-skills/)** — animasyon ve arayüz zevkini ajana kural olarak öğreten 19 beceri.
-- **[lintapple](https://star-signal.winternai.workers.dev/repos/lintapple/)** — AI'ın ürettiği arayüzleri tasarım kurallarına göre denetleyen UI linter'ı.
-- **[anti-slop](https://star-signal.winternai.workers.dev/repos/anti-slop/)** — Ajana hem arayüz hem de metin üretirken kaçınması gereken kalıpları aynı kurallar dosyasıyla göstermek için uygun.
-- **[design-hillclimb](https://star-signal.winternai.workers.dev/repos/design-hillclimb/)** — Arayüz değişikliklerini bağımsız model puanlarıyla sınayan ajan becerisi.
+- **[hallmark](https://starsignal.wintern.dev/repos/hallmark/)** — Ekran tasarlarken hazır temalar arasından seçim yapmak ve sonucu tarayıcıda kurallara göre denetlemek istiyorsanız.
+- **[unslop](https://starsignal.wintern.dev/repos/unslop/)** — Hazır şablona benzeyen bir arayüzü ürünün içeriğine ve kullanım biçimine göre yeniden düzenlemek istiyorsanız.
+- **[jakubkrehel-skills](https://starsignal.wintern.dev/repos/jakubkrehel-skills/)** — arayüz kalitesini denetleyen, düzelten ve üreten 17 ajan becerisi.
+- **[emilkowalski-skills](https://starsignal.wintern.dev/repos/emilkowalski-skills/)** — animasyon ve arayüz zevkini ajana kural olarak öğreten 19 beceri.
+- **[lintapple](https://starsignal.wintern.dev/repos/lintapple/)** — AI'ın ürettiği arayüzleri tasarım kurallarına göre denetleyen UI linter'ı.
+- **[anti-slop](https://starsignal.wintern.dev/repos/anti-slop/)** — Ajana hem arayüz hem de metin üretirken kaçınması gereken kalıpları aynı kurallar dosyasıyla göstermek için uygun.
+- **[design-hillclimb](https://starsignal.wintern.dev/repos/design-hillclimb/)** — Arayüz değişikliklerini bağımsız model puanlarıyla sınayan ajan becerisi.
 
 ## Karar özeti
 - ✅ **Kullan:** Birden fazla ajan/araç kullanıyorsan ve tasarım kalitesini tekrar edilebilir komutlara bağlamak istiyorsan; sürümlü kurulum ve geniş ajan desteği senin için önemliyse.

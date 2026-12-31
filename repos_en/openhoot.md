@@ -61,9 +61,9 @@ It can also record calls. With system sound included, your microphone is `You` a
 
 ## Alternatives
 
-- **[betterwispr](https://star-signal.winternai.workers.dev/en/repos/betterwispr/)** — Local dictation and meeting notes for macOS, paid since 0.2.
-- **[notype](https://star-signal.winternai.workers.dev/en/repos/notype/)** — Mac dictation that cleans up speech and inserts it into the active field.
-- **[Psyflow](https://star-signal.winternai.workers.dev/en/repos/Psyflow/)** — zero-trust dictation for Mac that runs on-device at cloud-grade accuracy in ~130 ms, free and open source.
+- **[betterwispr](https://starsignal.wintern.dev/en/repos/betterwispr/)** — Local dictation and meeting notes for macOS, paid since 0.2.
+- **[notype](https://starsignal.wintern.dev/en/repos/notype/)** — Mac dictation that cleans up speech and inserts it into the active field.
+- **[Psyflow](https://starsignal.wintern.dev/en/repos/Psyflow/)** — zero-trust dictation for Mac that runs on-device at cloud-grade accuracy in ~130 ms, free and open source.
 
 ## Verdict summary
 - ✅ **Use:** If you dictate English or Chinese on a Mac and will set privacy options first.

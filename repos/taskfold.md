@@ -52,7 +52,7 @@ Uzun DSH oturumlarında tamamlanan işleri adlandırılmış görevlere bölüp 
 
 ## Alternatifler
 
-- **[dsh-context](https://star-signal.winternai.workers.dev/repos/dsh-context/)** — DSH oturumlarının bağlam penceresini görselleştiren ve yöneten eklenti.
+- **[dsh-context](https://starsignal.wintern.dev/repos/dsh-context/)** — DSH oturumlarının bağlam penceresini görselleştiren ve yöneten eklenti.
 
 ## Karar özeti
 - ✅ **Kullan:** Uzun kodlama oturumları yapıyorsan, ajanı görev açıp kapatmaya ikna edebiliyorsan ve token maliyeti önemliyse.

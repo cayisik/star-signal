@@ -43,9 +43,9 @@ Rakazo, Grok Bot / OpenClaw tarzı barındırılan AI ajanlarına açık kaynakl
 
 ## Alternatifler
 
-- **[openbot](https://star-signal.winternai.workers.dev/repos/openbot/)** — her AI çalışanına kendi bilgisayarını veren, kendi sunucunda çalışan açık kaynak "AI coworker" platformu.
-- **[OpenDots](https://star-signal.winternai.workers.dev/repos/OpenDots/)** — Kendi bilgisayarına sahip, sürekli açık AI çalışma arkadaşları için açık kaynak iskelet.
-- **[openmuse](https://star-signal.winternai.workers.dev/repos/openmuse/)** — kendi tarayıcısı, terminali ve dosyalarıyla çalışan, kendi sunucunda barındırabileceğin kişisel ajan.
+- **[openbot](https://starsignal.wintern.dev/repos/openbot/)** — her AI çalışanına kendi bilgisayarını veren, kendi sunucunda çalışan açık kaynak "AI coworker" platformu.
+- **[OpenDots](https://starsignal.wintern.dev/repos/OpenDots/)** — Kendi bilgisayarına sahip, sürekli açık AI çalışma arkadaşları için açık kaynak iskelet.
+- **[openmuse](https://starsignal.wintern.dev/repos/openmuse/)** — kendi tarayıcısı, terminali ve dosyalarıyla çalışan, kendi sunucunda barındırabileceğin kişisel ajan.
 
 ## Karar özeti
 - ✅ **Kullan:** Her bota kendi tarayıcı/masaüstü/bilgisayarını ve hafızasını veren, modelini ve sandbox'ını kendin seçtiğin bir AI takım arkadaşı platformu arıyorsan; Docker/VPS işletmeyi biliyorsan; Apache-2.0 ve verinin kendinde kalması önemliyse; hızlı değişen genç bir projeye ayak uydurabiliyorsan.

@@ -50,7 +50,7 @@
 
 ## Alternatifler
 
-- **[Vibe-Trading](https://star-signal.winternai.workers.dev/repos/Vibe-Trading/)** — doğal dille araştırma, backtest ve (istersen) broker'a bağlı otonom işlem yapan açık kaynak trading çalışma alanı.
+- **[Vibe-Trading](https://starsignal.wintern.dev/repos/Vibe-Trading/)** — doğal dille araştırma, backtest ve (istersen) broker'a bağlı otonom işlem yapan açık kaynak trading çalışma alanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Kripto stratejisi geliştirip backtest/dry-run ile ölçmek, sonra küçük sermayeyle canlıya geçmek istiyorsan; Python biliyorsan ve GPL-3.0 senin için sorun değilse.

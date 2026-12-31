@@ -43,7 +43,7 @@ Büyük bir projeyi açmadan önce günlük kullandığınız yeniden adlandırm
 
 ## Alternatifler
 
-- **[rscode](https://star-signal.winternai.workers.dev/repos/rscode/)** — Visual Studio Code'un Rust ile yeniden yazılmış, Electron'suz yerel sürümü.
+- **[rscode](https://starsignal.wintern.dev/repos/rscode/)** — Visual Studio Code'un Rust ile yeniden yazılmış, Electron'suz yerel sürümü.
 
 ## Karar özeti
 - ✅ **Kullan:** IntelliJ kısayollarına alışkınsın, hafif/tek pencerede çok araç denemek istiyorsun ve deneysel bir projeyi küçük repoda test etmeye açıksın; Rust/Tauri masaüstü IDE mimarisini incelemek veya erken geri bildirim vermek istiyorsan.

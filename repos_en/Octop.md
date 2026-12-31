@@ -43,8 +43,8 @@ Octop is an open-source, self-hosted AI assistant platform released by Tencent C
 
 ## Alternatives
 
-- **[botstack](https://star-signal.winternai.workers.dev/en/repos/botstack/)** — deploy your own always-on AI bots to Vercel with one command, chatting on web, Slack, Telegram and iMessage.
-- **[goose](https://star-signal.winternai.workers.dev/en/repos/goose/)** — general-purpose AI agent that does coding, research, writing and automation model-agnostically with one agent.
+- **[botstack](https://starsignal.wintern.dev/en/repos/botstack/)** — deploy your own always-on AI bots to Vercel with one command, chatting on web, Slack, Telegram and iMessage.
+- **[goose](https://starsignal.wintern.dev/en/repos/goose/)** — general-purpose AI agent that does coding, research, writing and automation model-agnostically with one agent.
 
 ## Verdict summary
 - ✅ **Use:** If you want a self-hosted, multi-user, multi-channel (IM + web + cron) AI assistant for a home or small team; if you want to wire coding agents into a single dashboard via ACP with MIT-licensed flexibility; if you accept beta risk and plan to update regularly.

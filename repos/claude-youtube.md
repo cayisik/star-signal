@@ -41,7 +41,7 @@ Claude Code'a kurulan, tek `SKILL.md` orkestratörü 14 alt beceriyi `/youtube a
 
 ## Alternatifler
 
-- **[youtube-agent-skill](https://star-signal.winternai.workers.dev/repos/youtube-agent-skill/)** — Claude için bir YouTube kanalını yöneten 11 beceri ve 6 bağımlılıksız Python aracı.
+- **[youtube-agent-skill](https://starsignal.wintern.dev/repos/youtube-agent-skill/)** — Claude için bir YouTube kanalını yöneten 11 beceri ve 6 bağımlılıksız Python aracı.
 
 ## Karar özeti
 - ✅ **Kullan:** Claude Code kullanan bir içerik üreticisiysen ve tek pakette denetim, fikir, senaryo, SEO/meta paketi ve Shorts planı istiyorsan; önce API'siz denemeye, para rakamlarını doğrulamaya ve 1.0.0 PR'larıyla güncellemeye razıysan.

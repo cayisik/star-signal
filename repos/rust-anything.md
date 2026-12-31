@@ -43,7 +43,7 @@
 
 ## Alternatifler
 
-- **[rustify](https://star-signal.winternai.workers.dev/repos/rustify/)** — Rust’a taşınan kodu özgün programla karşılaştıran Mac uygulaması.
+- **[rustify](https://starsignal.wintern.dev/repos/rustify/)** — Rust’a taşınan kodu özgün programla karşılaştıran Mac uygulaması.
 
 ## Karar özeti
 - ✅ **Kullan:** Ölçülmüş bir darboğazı parça parça Rust'a taşıyorsan, gerçek çağıran girdilerini toplayabiliyorsan ve ajan üretimi koda "davranış aynı mı" kanıtı arayan bir ekip/kapı istiyorsan; özellikle JS/TS/Python/Go/Ruby/Java'da birim düzeyi portta.

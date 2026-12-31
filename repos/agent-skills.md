@@ -57,12 +57,12 @@ agent-skills, kodlama ajanlarına bir özelliği fikir aşamasından canlıya al
 
 ## Alternatifler
 
-- **[101-percent-of-astra-6.3](https://star-signal.winternai.workers.dev/repos/101-percent-of-astra-6.3/)** — Codex için 16 beceri ve ayrı bir Astra profili.
-- **[ECC](https://star-signal.winternai.workers.dev/repos/ECC/)** — Ajan becerilerini, oturum belleğini ve güvenlik kontrollerini bir arada yapılandırmak isteyen ekipler için uygun.
-- **[superpowers](https://star-signal.winternai.workers.dev/repos/superpowers/)** — Kodlama ajanıyla gereksinimleri netleştirmek, testleri uygulamadan önce yazmak ve planı adım adım hayata geçirmek isteyen ekipler için uygun.
-- **[aegis](https://star-signal.winternai.workers.dev/repos/aegis/)** — kodlama ajanlarına mimari farkındalık ve kanıta dayalı "bitti" disiplini kazandıran metod paketi.
-- **[skills](https://star-signal.winternai.workers.dev/repos/skills/)** — mühendislik ve iş akışları için küçük, uyarlanabilir agent skills.
-- **[tstack](https://star-signal.winternai.workers.dev/repos/tstack/)** — Theo Browne'un her gün kullandığı ajan becerileri: PR açma, çoklu-model review ve otonom merge.
+- **[101-percent-of-astra-6.3](https://starsignal.wintern.dev/repos/101-percent-of-astra-6.3/)** — Codex için 16 beceri ve ayrı bir Astra profili.
+- **[ECC](https://starsignal.wintern.dev/repos/ECC/)** — Ajan becerilerini, oturum belleğini ve güvenlik kontrollerini bir arada yapılandırmak isteyen ekipler için uygun.
+- **[superpowers](https://starsignal.wintern.dev/repos/superpowers/)** — Kodlama ajanıyla gereksinimleri netleştirmek, testleri uygulamadan önce yazmak ve planı adım adım hayata geçirmek isteyen ekipler için uygun.
+- **[aegis](https://starsignal.wintern.dev/repos/aegis/)** — kodlama ajanlarına mimari farkındalık ve kanıta dayalı "bitti" disiplini kazandıran metod paketi.
+- **[skills](https://starsignal.wintern.dev/repos/skills/)** — mühendislik ve iş akışları için küçük, uyarlanabilir agent skills.
+- **[tstack](https://starsignal.wintern.dev/repos/tstack/)** — Theo Browne'un her gün kullandığı ajan becerileri: PR açma, çoklu-model review ve otonom merge.
 
 ## Karar özeti
 - ✅ **Kullan:** Ajanla geliştirme sürecinde test, güvenlik, review ve yayınlama adımlarını ortaklaştırmak istiyorsan; pilotta dene, ekibine göre uyarla ve sürüme sabitle.

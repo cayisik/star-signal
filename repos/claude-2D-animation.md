@@ -49,7 +49,7 @@ Claude Code içinde önce `/plugin marketplace add sanskarprajapati/claude-2D-an
 
 ## Alternatifler
 
-- **[ClaudeAnimationBase](https://star-signal.winternai.workers.dev/repos/ClaudeAnimationBase/)** — Hazır karakter pozlarıyla başlayıp el boyaması görünümü p5.js ve p5.brush üzerinden kodlamak istiyorsan seç.
+- **[ClaudeAnimationBase](https://starsignal.wintern.dev/repos/ClaudeAnimationBase/)** — Hazır karakter pozlarıyla başlayıp el boyaması görünümü p5.js ve p5.brush üzerinden kodlamak istiyorsan seç.
 
 ## Karar özeti
 

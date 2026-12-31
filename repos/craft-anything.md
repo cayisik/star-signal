@@ -42,7 +42,7 @@ Craft Anything bir hedefi (web sitesi, masaüstü/telefon uygulaması, oyun veya
 
 ## Alternatifler
 
-- **[replica-skill](https://star-signal.winternai.workers.dev/repos/replica-skill/)** — Bir uygulamayı inceleyip özelliklerini sıfırdan yeniden kuran 11 Claude skill'i.
+- **[replica-skill](https://starsignal.wintern.dev/repos/replica-skill/)** — Bir uygulamayı inceleyip özelliklerini sıfırdan yeniden kuran 11 Claude skill'i.
 
 ## Karar özeti
 - ✅ **Kullan:** Bir site/uygulama/oyunun nasıl çalıştığını anlamak ve clean-room kopyasını kendi kodlama ajanınla üretmek istiyorsan; incelemeyi kanıtlarla, karşılaştırmayı ölçerek yapmak istiyorsan; CLI/MCP üzerinden kendi ajanına inceleme motoru sunmak istiyorsan.

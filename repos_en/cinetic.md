@@ -44,9 +44,9 @@ A motion design skill installed inside your coding agent (Claude Code, Codex). Y
 
 ## Alternatives
 
-- **[cinecode](https://star-signal.winternai.workers.dev/en/repos/cinecode/)** — Choose this to build a film scene by scene and edit the code that draws each frame.
-- **[openfilm](https://star-signal.winternai.workers.dev/en/repos/openfilm/)** — Open-source tool that turns a coding agent into a video agent, authoring films as HTML pages and an editable film.html.
-- **[motionmaxxing](https://star-signal.winternai.workers.dev/en/repos/motionmaxxing/)** — Use this for layout and animation timing guidance when building motion graphics with a coding agent.
+- **[cinecode](https://starsignal.wintern.dev/en/repos/cinecode/)** — Choose this to build a film scene by scene and edit the code that draws each frame.
+- **[openfilm](https://starsignal.wintern.dev/en/repos/openfilm/)** — Open-source tool that turns a coding agent into a video agent, authoring films as HTML pages and an editable film.html.
+- **[motionmaxxing](https://starsignal.wintern.dev/en/repos/motionmaxxing/)** — Use this for layout and animation timing guidance when building motion graphics with a coding agent.
 
 ## Verdict summary
 - ✅ **Use if:** Claude Code/Codex is your daily driver; you make code-generated, editable launch/explainer films; you want pacing, audio, and attribution discipline out of the box; you prefer editing code over regenerating the whole film when a word or palette changes.

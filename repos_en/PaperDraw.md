@@ -60,7 +60,7 @@ Web pages, Python scripts or LaTeX tables can make a display. The first draft is
 
 ## Alternatives
 
-- **[iris](https://star-signal.winternai.workers.dev/en/repos/iris/)** — 17 agent skills for scientific plots and illustrations.
+- **[iris](https://starsignal.wintern.dev/en/repos/iris/)** — 17 agent skills for scientific plots and illustrations.
 
 ## Verdict summary
 - ✅ **Use:** If you want visual consistency in a nearly finished LaTeX paper and will choose among drafts yourself.

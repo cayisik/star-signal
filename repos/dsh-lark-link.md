@@ -50,7 +50,7 @@ DSH oturumlarını Feishu/Lark botu üzerinden kullanmayı sağlayan bir köprü
 
 ## Alternatifler
 
-- **[dsh-im](https://star-signal.winternai.workers.dev/repos/dsh-im/)** — DSH oturumlarını 13 sohbet kanalına köprüleyen, ajanı telefondan kullanmayı sağlayan eklenti.
+- **[dsh-im](https://starsignal.wintern.dev/repos/dsh-im/)** — DSH oturumlarını 13 sohbet kanalına köprüleyen, ajanı telefondan kullanmayı sağlayan eklenti.
 
 ## Karar özeti
 - ✅ **Kullan:** Feishu kullanan ekipte, ayrı bot ve kısıtlı izinlerle telefondan ajan erişimi istiyorsan.

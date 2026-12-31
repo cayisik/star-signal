@@ -63,7 +63,7 @@ Apply a local label and move the message from another client on a test account. 
 
 ## Alternatives
 
-- **[hyperbox](https://star-signal.winternai.workers.dev/en/repos/hyperbox/)** — local-first hyper-fast email client in Rust and Qt Quick that draws mail on the GPU with no browser inside.
+- **[hyperbox](https://starsignal.wintern.dev/en/repos/hyperbox/)** — local-first hyper-fast email client in Rust and Qt Quick that draws mail on the GPU with no browser inside.
 
 ## Verdict summary
 - ✅ **Use:** If you manage high notification volume on a Mac with keyboard commands and rules.

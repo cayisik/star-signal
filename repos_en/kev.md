@@ -45,8 +45,8 @@ Kev is a small family of "decision models" that reads a piece of text (support t
 
 ## Alternatives
 
-- **[laya](https://star-signal.winternai.workers.dev/en/repos/laya/)** — open-source decision engine that outputs typed decisions (choice, score, yes/no) in a single pass without generating text.
-- **[vegaml](https://star-signal.winternai.workers.dev/en/repos/vegaml/)** — Python library that produces pre-typed decisions using a frozen language model + a small physics engine.
+- **[laya](https://starsignal.wintern.dev/en/repos/laya/)** — open-source decision engine that outputs typed decisions (choice, score, yes/no) in a single pass without generating text.
+- **[vegaml](https://starsignal.wintern.dev/en/repos/vegaml/)** — Python library that produces pre-typed decisions using a frozen language model + a small physics engine.
 
 ## Verdict summary
 - ✅ **Use:** If you want to run typed, multi-question decisions like support/ticket routing on your own GPU/Mac without sending data out; if you're looking for an API-compatible open path off Jev; if you have labeled data to fine-tune for your domain; if you're targeting high volume at low cost with 0.8B/4B.

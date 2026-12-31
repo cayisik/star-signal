@@ -59,7 +59,7 @@ Rerun a fixed command and check that an earlier failure is not reported as curre
 
 ## Alternatives
 
-- **[xerj](https://star-signal.winternai.workers.dev/en/repos/xerj/)** — a single-Rust-binary local search engine and MCP server that returns passages instead of grep results to coding agents.
+- **[xerj](https://starsignal.wintern.dev/en/repos/xerj/)** — a single-Rust-binary local search engine and MCP server that returns passages instead of grep results to coding agents.
 
 ## Verdict summary
 - ✅ **Use:** If your agent repeatedly revisits large results.

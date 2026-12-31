@@ -57,8 +57,8 @@ Değişiklik yaptırırken `--worktree` seçersen araç mevcut, henüz commit ed
 
 ## Alternatifler
 
-- **[herdr](https://star-signal.winternai.workers.dev/repos/herdr/)** — kodlama ajanlarının içinde yaşadığı terminal çalışma ortamı.
-- **[orca](https://star-signal.winternai.workers.dev/repos/orca/)** — birden fazla kodlama ajanını paralel çalıştırıp yönetmeye yarayan açık kaynak ajan IDE'si.
+- **[herdr](https://starsignal.wintern.dev/repos/herdr/)** — kodlama ajanlarının içinde yaşadığı terminal çalışma ortamı.
+- **[orca](https://starsignal.wintern.dev/repos/orca/)** — birden fazla kodlama ajanını paralel çalıştırıp yönetmeye yarayan açık kaynak ajan IDE'si.
 
 ## Karar özeti
 - ✅ **Kullan:** Kurulu birden fazla kodlama ajanın var ve küçük, denetlenen işler paslamak istiyorsan.

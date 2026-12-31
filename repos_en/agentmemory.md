@@ -43,10 +43,10 @@ Test how decisions change across sessions. Save the old test command in one sess
 
 ## Alternatives
 
-- **[claude-mem](https://star-signal.winternai.workers.dev/en/repos/claude-mem/)** — memory system that records agent sessions, compresses them with AI, and injects relevant context into subsequent sessions.
-- **[avenoxbeyin](https://star-signal.winternai.workers.dev/en/repos/avenoxbeyin/)** — A "second brain" that turns an Obsidian vault into cited persistent memory for Claude Code / Codex.
-- **[cera](https://star-signal.winternai.workers.dev/en/repos/cera/)** — local-first shared memory for MCP agents with a compact project map, searchable archive and task handoffs.
-- **[atel](https://star-signal.winternai.workers.dev/en/repos/atel/)** — Project-local SQLite logs for coding agents.
+- **[claude-mem](https://starsignal.wintern.dev/en/repos/claude-mem/)** — memory system that records agent sessions, compresses them with AI, and injects relevant context into subsequent sessions.
+- **[avenoxbeyin](https://starsignal.wintern.dev/en/repos/avenoxbeyin/)** — A "second brain" that turns an Obsidian vault into cited persistent memory for Claude Code / Codex.
+- **[cera](https://starsignal.wintern.dev/en/repos/cera/)** — local-first shared memory for MCP agents with a compact project map, searchable archive and task handoffs.
+- **[atel](https://starsignal.wintern.dev/en/repos/atel/)** — Project-local SQLite logs for coding agents.
 
 ## Verdict summary
 - ✅ **Use:** If you use multiple coding agents and cross-session context loss slows down your daily workflow; if you want local-first, auditable, zero-cost memory; and if you care about inspecting what is remembered via viewer/audit.

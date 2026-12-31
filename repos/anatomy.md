@@ -45,7 +45,7 @@ Agent skill'i (Claude Code, Antigravity, OpenCode, Codex, MiniMax Code): tek sat
 
 ## Alternatifler
 
-- **[ai-iso-skill](https://star-signal.winternai.workers.dev/repos/ai-iso-skill/)** — Claude'a tek HTML dosyasında "basılabilir" izometrik figürler çizdiren hafif bir skill.
+- **[ai-iso-skill](https://starsignal.wintern.dev/repos/ai-iso-skill/)** — Claude'a tek HTML dosyasında "basılabilir" izometrik figürler çizdiren hafif bir skill.
 
 ## Karar özeti
 - ✅ **Kullan:** Claude Code (veya Antigravity/OpenCode/Codex/MiniMax Code) kullanıyor, düzenli sistem anlatıyor ve "bir tane çarpıcı figür" istiyorsan; baskı/PDF veya tutarlı görsel dil önemliyse; süre ve token maliyetini göze alabiliyorsan; figürü kendi reponda tutacaksan.

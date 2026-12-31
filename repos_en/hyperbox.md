@@ -42,7 +42,7 @@ Hyperbox is a free, open-source email client for Linux, macOS and Windows, writt
 
 ## Alternatives
 
-- **[inboxctl](https://star-signal.winternai.workers.dev/en/repos/inboxctl/)** — A keyboard-driven macOS email client with local search.
+- **[inboxctl](https://starsignal.wintern.dev/en/repos/inboxctl/)** — A keyboard-driven macOS email client with local search.
 
 ## Verdict summary
 - ✅ **Use:** If you want browserless speed, local-first mail and a one-key flow across Linux/macOS/Windows with several accounts in one window, a calendar and booking links — and you will invest in learning the shortcuts.

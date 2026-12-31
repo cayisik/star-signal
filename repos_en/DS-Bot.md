@@ -47,8 +47,8 @@ A plugin built for DeepSeek Harness (DSH) that turns DSH into a "bot team." You 
 
 ## Alternatives
 
-- **[dsh-workflow](https://star-signal.winternai.workers.dev/en/repos/dsh-workflow/)** — Orchestration layer turning DSH's one-off multi-agent calls into persistent, manageable workflows.
-- **[dsh-web](https://star-signal.winternai.workers.dev/en/repos/dsh-web/)** — Plugin suite turning the DSH Web GUI into a full workstation with a task board, cron automation, agent teams, and CDP browser view.
+- **[dsh-workflow](https://starsignal.wintern.dev/en/repos/dsh-workflow/)** — Orchestration layer turning DSH's one-off multi-agent calls into persistent, manageable workflows.
+- **[dsh-web](https://starsignal.wintern.dev/en/repos/dsh-web/)** — Plugin suite turning the DSH Web GUI into a full workstation with a task board, cron automation, agent teams, and CDP browser view.
 
 ## Verdict summary
 - ✅ **Use if:** You use DSH and want a persistent bot team or group chats; easy Windows installation matters; you want to distribute Office generation and MCP capabilities across bots; you're willing to give feedback knowing it's a 0.2 preview.

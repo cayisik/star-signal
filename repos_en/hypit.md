@@ -42,8 +42,8 @@ Hypit gives coding agents like Claude Code and Codex a language and system for v
 
 ## Alternatives
 
-- **[popost](https://star-signal.winternai.workers.dev/en/repos/popost/)** — An agent skill that turns social links into editable video and image projects.
-- **[motion2code](https://star-signal.winternai.workers.dev/en/repos/motion2code/)** — agent skill that converts motion design videos into SVG/GSAP code with comparative verification.
+- **[popost](https://starsignal.wintern.dev/en/repos/popost/)** — An agent skill that turns social links into editable video and image projects.
+- **[motion2code](https://starsignal.wintern.dev/en/repos/motion2code/)** — agent skill that converts motion design videos into SVG/GSAP code with comparative verification.
 
 ## Verdict summary
 - ✅ **Use:** For teams already using Claude Code/Codex that regularly produce short-form video and want to generate host/product/language variants of the same structure; if you want an editable, re-runnable project and word-anchored revisions.

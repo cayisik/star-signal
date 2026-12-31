@@ -48,9 +48,9 @@ An investment research suite for Claude consisting of 11 distinct skills and pur
 
 ## Alternatives
 
-- **[daily_stock_analysis](https://star-signal.winternai.workers.dev/en/repos/daily_stock_analysis/)** — Multi-market LLM stock analysis system that pushes daily decision dashboards to chat and email channels.
-- **[TradingAgents](https://star-signal.winternai.workers.dev/en/repos/TradingAgents/)** — Compare stock assessments produced by language model agents with different responsibilities.
-- **[day-trader-skill](https://star-signal.winternai.workers.dev/en/repos/day-trader-skill/)** — 11-part day-trading toolkit for Claude (scanner, entry timer, risk gate, "time machine").
+- **[daily_stock_analysis](https://starsignal.wintern.dev/en/repos/daily_stock_analysis/)** — Multi-market LLM stock analysis system that pushes daily decision dashboards to chat and email channels.
+- **[TradingAgents](https://starsignal.wintern.dev/en/repos/TradingAgents/)** — Compare stock assessments produced by language model agents with different responsibilities.
+- **[day-trader-skill](https://starsignal.wintern.dev/en/repos/day-trader-skill/)** — 11-part day-trading toolkit for Claude (scanner, entry timer, risk gate, "time machine").
 
 ## Verdict summary
 - ✅ **Use:** If you want to organize public US market data, track 13F/Congressional flows, and run pre-trade budget and risk checks, and are willing to start in paper mode while verifying outputs.

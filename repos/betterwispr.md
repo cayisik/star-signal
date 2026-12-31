@@ -46,9 +46,9 @@ BetterWispr ile Mac’te ⌥ Space tuşlarını basılı tutup konuşursunuz. Tu
 
 ## Alternatifler
 
-- **[notype](https://star-signal.winternai.workers.dev/repos/notype/)** — Mac’te konuşmayı düzenleyip etkin metin alanına yazan dikte uygulaması.
-- **[openhoot](https://star-signal.winternai.workers.dev/repos/openhoot/)** — Mac’te İngilizce ve Çince çevrimdışı dikte.
-- **[Psyflow](https://star-signal.winternai.workers.dev/repos/Psyflow/)** — Mac'te cihaz üstünde (~130 ms) çalışan, sesiniz Mac'inizden ayrılmayan bulut kalitesinde sıfır güven (zero trust) dikte uygulaması.
+- **[notype](https://starsignal.wintern.dev/repos/notype/)** — Mac’te konuşmayı düzenleyip etkin metin alanına yazan dikte uygulaması.
+- **[openhoot](https://starsignal.wintern.dev/repos/openhoot/)** — Mac’te İngilizce ve Çince çevrimdışı dikte.
+- **[Psyflow](https://starsignal.wintern.dev/repos/Psyflow/)** — Mac'te cihaz üstünde (~130 ms) çalışan, sesiniz Mac'inizden ayrılmayan bulut kalitesinde sıfır güven (zero trust) dikte uygulaması.
 
 ## Karar özeti
 - ✅ **Kullan:** Mac’te yerel dikte ve toplantı notu istiyorsanız ve cihaz başına tek seferlik ücreti kabul ediyorsanız.

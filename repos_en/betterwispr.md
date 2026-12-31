@@ -46,9 +46,9 @@ Hold ⌥ Space on a Mac, speak and release to paste at the cursor. Recognition r
 
 ## Alternatives
 
-- **[notype](https://star-signal.winternai.workers.dev/en/repos/notype/)** — Mac dictation that cleans up speech and inserts it into the active field.
-- **[openhoot](https://star-signal.winternai.workers.dev/en/repos/openhoot/)** — Offline English and Chinese dictation for Mac.
-- **[Psyflow](https://star-signal.winternai.workers.dev/en/repos/Psyflow/)** — zero-trust dictation for Mac that runs on-device at cloud-grade accuracy in ~130 ms, free and open source.
+- **[notype](https://starsignal.wintern.dev/en/repos/notype/)** — Mac dictation that cleans up speech and inserts it into the active field.
+- **[openhoot](https://starsignal.wintern.dev/en/repos/openhoot/)** — Offline English and Chinese dictation for Mac.
+- **[Psyflow](https://starsignal.wintern.dev/en/repos/Psyflow/)** — zero-trust dictation for Mac that runs on-device at cloud-grade accuracy in ~130 ms, free and open source.
 
 ## Verdict summary
 - ✅ **Use it if:** You want local dictation and meeting notes on a Mac and accept a one-time fee per device.

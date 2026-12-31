@@ -45,7 +45,7 @@ An 11-part "app cloning" pipeline written for Claude Code: `/replica-recon` maps
 
 ## Alternatives
 
-- **[craft-anything](https://star-signal.winternai.workers.dev/en/repos/craft-anything/)** — Use the desktop app, CLI or MCP interface to study observable behavior and implement features independently.
+- **[craft-anything](https://starsignal.wintern.dev/en/repos/craft-anything/)** — Use the desktop app, CLI or MCP interface to study observable behavior and implement features independently.
 
 ## Verdict summary
 - ✅ **Use it:** You build fast MVPs/prototypes with Claude Code, want to learn an app's flows to build your own niche product, like the recon/parity/rebranding discipline, knowingly accept the legal risks, or want to study the skill architecture as an example.

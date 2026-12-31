@@ -63,9 +63,9 @@ Related source — [EXAMPLES.md](https://github.com/nateherkai/scroll-craft/blob
 
 ## Alternatives
 
-- **[ai-design-skills](https://star-signal.winternai.workers.dev/en/repos/ai-design-skills/)** — Pre-built skill collection teaching AI coding agents Tailwind-based, single-brand landing page and Figma design rules.
-- **[juliobsz-skills](https://star-signal.winternai.workers.dev/en/repos/juliobsz-skills/)** — an agent skill that builds award-caliber websites from a one-line brief.
-- **[scroll-world](https://star-signal.winternai.workers.dev/en/repos/scroll-world/)** — an agent skill that turns a brand into a seamless, scroll-driven AI-generated 3D world landing page.
+- **[ai-design-skills](https://starsignal.wintern.dev/en/repos/ai-design-skills/)** — Pre-built skill collection teaching AI coding agents Tailwind-based, single-brand landing page and Figma design rules.
+- **[juliobsz-skills](https://starsignal.wintern.dev/en/repos/juliobsz-skills/)** — an agent skill that builds award-caliber websites from a one-line brief.
+- **[scroll-world](https://starsignal.wintern.dev/en/repos/scroll-world/)** — an agent skill that turns a brand into a seamless, scroll-driven AI-generated 3D world landing page.
 
 ## Verdict summary
 - ✅ **Use:** You want to produce visually ambitious, page-specific scroll experiences with an agent and are willing to invest time in the design and setup workflow.

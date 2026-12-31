@@ -43,8 +43,8 @@ Octop, Tencent Cloud'un açık kaynak yaptığı ve kendi makinesinde çalışt�
 
 ## Alternatifler
 
-- **[botstack](https://star-signal.winternai.workers.dev/repos/botstack/)** — tek komutla kendi Vercel hesabına web, Slack, Telegram ve iMessage'da çalışan kalıcı yapay zekâ botları kuran iskelet.
-- **[goose](https://star-signal.winternai.workers.dev/repos/goose/)** — tek ajanla kod, araştırma, yazma ve otomasyonu model bağımsız çalıştıran genel amaçlı AI ajanı.
+- **[botstack](https://starsignal.wintern.dev/repos/botstack/)** — tek komutla kendi Vercel hesabına web, Slack, Telegram ve iMessage'da çalışan kalıcı yapay zekâ botları kuran iskelet.
+- **[goose](https://starsignal.wintern.dev/repos/goose/)** — tek ajanla kod, araştırma, yazma ve otomasyonu model bağımsız çalıştıran genel amaçlı AI ajanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Ev/küçük ekip içinde kendi sunucunda çok kullanıcılı, çok kanallı (IM + web + cron) AI asistanı istiyorsan; ACP ile kodlama ajanlarını tek panele bağlamak ve MIT lisansıyla esnek kullanmak istiyorsan; beta riskini kabul edip düzenli güncelleme yapacaksan.

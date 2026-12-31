@@ -54,7 +54,7 @@ Bu depo, araç kullanabilen ve paralel alt ajan çalıştırabilen kodlama ajanl
 
 ## Alternatifler
 
-- **[codex-security](https://star-signal.winternai.workers.dev/repos/codex-security/)** — OpenAI'nin kod tabanındaki güvenlik açıklarını bulan, doğrulayan ve düzelten açık kaynak CLI + TypeScript SDK'sı.
+- **[codex-security](https://starsignal.wintern.dev/repos/codex-security/)** — OpenAI'nin kod tabanındaki güvenlik açıklarını bulan, doğrulayan ve düzelten açık kaynak CLI + TypeScript SDK'sı.
 
 ## Karar özeti
 - ✅ **Kullan:** Ajan destekli, kapsamı belgelenmiş ve insan gözetimli kod incelemesi istiyorsan; sandbox ve maliyet koşullarını karşılayabiliyorsan.

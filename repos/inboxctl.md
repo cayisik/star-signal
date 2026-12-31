@@ -63,7 +63,7 @@ Bir iletiye yerel etiket ekleyip bağlantı yokken görünümünü değiştirin.
 
 ## Alternatifler
 
-- **[hyperbox](https://star-signal.winternai.workers.dev/repos/hyperbox/)** — Rust ve Qt Quick ile yazılmış, tarayıcı kullanmadan GPU'da posta çizen yerel öncelikli hızlı e-posta istemcisi.
+- **[hyperbox](https://starsignal.wintern.dev/repos/hyperbox/)** — Rust ve Qt Quick ile yazılmış, tarayıcı kullanmadan GPU'da posta çizen yerel öncelikli hızlı e-posta istemcisi.
 
 ## Karar özeti
 - ✅ **Kullan:** Mac’te yoğun bildirim trafiğini klavye ve kurallarla yönetiyorsan.

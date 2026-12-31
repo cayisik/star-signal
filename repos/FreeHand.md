@@ -48,7 +48,7 @@ Freehand, kodlama ajanlarına (Codex, Claude Code, OpenCode vb.) alıştığım�
 
 ## Alternatifler
 
-- **[a0lite](https://star-signal.winternai.workers.dev/repos/a0lite/)** — Python standart kütüphanesiyle çalışan terminal ajanı.
+- **[a0lite](https://starsignal.wintern.dev/repos/a0lite/)** — Python standart kütüphanesiyle çalışan terminal ajanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Frontier model (Opus 5.5, GPT-6-astra, Gemini 4 Carbon) ile uzun ve pahalı kodlama görevleriniz varsa, token maliyetini düşürmek için kontrollü bir container'da denemek istiyorsanız; minimal harness fikrini araştırma/benchmark için kurcalayacaksanız.

@@ -57,8 +57,8 @@ Speech becomes text locally. Claude, Gemini, Ollama or LM Studio then answer. Ev
 
 ## Alternatives
 
-- **[Glint](https://star-signal.winternai.workers.dev/en/repos/Glint/)** — Native macOS app that displays AI quota status and background agent activity in the notch.
-- **[patchbay](https://star-signal.winternai.workers.dev/en/repos/patchbay/)** — a local dashboard for live Claude Code, Codex and OpenCode sessions.
+- **[Glint](https://starsignal.wintern.dev/en/repos/Glint/)** — Native macOS app that displays AI quota status and background agent activity in the notch.
+- **[patchbay](https://starsignal.wintern.dev/en/repos/patchbay/)** — a local dashboard for live Claude Code, Codex and OpenCode sessions.
 
 ## Verdict summary
 - ✅ **Use:** If you want to keep several coding agents visible on a Mac and try simple voice help.

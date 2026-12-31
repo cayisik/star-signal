@@ -43,7 +43,7 @@ OpenAI's Codex Security command-line tool and TypeScript SDK: scans a codebase t
 
 ## Alternatives
 
-- **[security-audit-skill](https://star-signal.winternai.workers.dev/en/repos/security-audit-skill/)** — a multi-stage security audit workflow for coding agents.
+- **[security-audit-skill](https://starsignal.wintern.dev/en/repos/security-audit-skill/)** — a multi-stage security audit workflow for coding agents.
 
 ## Verdict summary
 - ✅ **Use:** You want to add an agentic security eye to your codebase and can measure and accept the scan cost; wiring threat model + validated findings + patch suggestions into CI via CLI/SDK/GitHub Action makes your workflow easier; or you're in the OpenAI/Codex ecosystem and want an official Apache-2.0 tool.

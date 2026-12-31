@@ -63,9 +63,9 @@ Observe the interval between saying stop and the final mouse event. Use two dist
 
 ## Alternatives
 
-- **[airglide](https://star-signal.winternai.workers.dev/en/repos/airglide/)** — A desktop assistant that controls apps by voice or text.
-- **[opendive](https://star-signal.winternai.workers.dev/en/repos/opendive/)** — A desktop agent that works across apps by voice or text.
-- **[benson](https://star-signal.winternai.workers.dev/en/repos/benson/)** — A voice assistant that operates apps on your screen.
+- **[airglide](https://starsignal.wintern.dev/en/repos/airglide/)** — A desktop assistant that controls apps by voice or text.
+- **[opendive](https://starsignal.wintern.dev/en/repos/opendive/)** — A desktop agent that works across apps by voice or text.
+- **[benson](https://starsignal.wintern.dev/en/repos/benson/)** — A voice assistant that operates apps on your screen.
 
 ## Verdict summary
 - ✅ **Use:** If you can supervise voice-driven tasks that depend on screen context.

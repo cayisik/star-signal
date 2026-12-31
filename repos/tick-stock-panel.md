@@ -47,8 +47,8 @@ Bir stratejinin geçmiş sonuçlarını incelerken her işlem gününde gerçekt
 
 ## Alternatifler
 
-- **[daily_stock_analysis](https://star-signal.winternai.workers.dev/repos/daily_stock_analysis/)** — LLM ile çok pazarlı hisse analizi yapıp her gün karar panosunu kanallara iten sistem.
-- **[Vibe-Trading](https://star-signal.winternai.workers.dev/repos/Vibe-Trading/)** — doğal dille araştırma, backtest ve (istersen) broker'a bağlı otonom işlem yapan açık kaynak trading çalışma alanı.
+- **[daily_stock_analysis](https://starsignal.wintern.dev/repos/daily_stock_analysis/)** — LLM ile çok pazarlı hisse analizi yapıp her gün karar panosunu kanallara iten sistem.
+- **[Vibe-Trading](https://starsignal.wintern.dev/repos/Vibe-Trading/)** — doğal dille araştırma, backtest ve (istersen) broker'a bağlı otonom işlem yapan açık kaynak trading çalışma alanı.
 
 ## Karar özeti
 - ✅ **Kullan:** A股 üzerine nicel strateji geliştirip backtest etmek, faktör taramak ve kendi sunucunda tek servisle izlemek istiyorsan; Çince dokümantasyonla baş edebiliyorsan.

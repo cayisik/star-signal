@@ -53,11 +53,11 @@ Benson, ekranı görüp senin yerine tıklayan, yazan ve kaydıran sesli bir mas
 
 ## Alternatifler
 
-- **[airglide](https://star-signal.winternai.workers.dev/repos/airglide/)** — Sesle veya yazıyla masaüstü uygulamalarını yöneten asistan.
-- **[hover](https://star-signal.winternai.workers.dev/repos/hover/)** — Sesli veya yazılı komutlarla masaüstünü yöneten kayan kontrol çubuğu.
-- **[opensky](https://star-signal.winternai.workers.dev/repos/opensky/)** — Sesle veya yazıyla masaüstü uygulamalarını kontrol eden asistan.
-- **[freefall](https://star-signal.winternai.workers.dev/repos/freefall/)** — Sesli komutlarla masaüstünde işlem yapan ekran ajanı.
-- **[opendive](https://star-signal.winternai.workers.dev/repos/opendive/)** — Ses veya metinle uygulamalar arasında çalışan masaüstü ajanı.
+- **[airglide](https://starsignal.wintern.dev/repos/airglide/)** — Sesle veya yazıyla masaüstü uygulamalarını yöneten asistan.
+- **[hover](https://starsignal.wintern.dev/repos/hover/)** — Sesli veya yazılı komutlarla masaüstünü yöneten kayan kontrol çubuğu.
+- **[opensky](https://starsignal.wintern.dev/repos/opensky/)** — Sesle veya yazıyla masaüstü uygulamalarını kontrol eden asistan.
+- **[freefall](https://starsignal.wintern.dev/repos/freefall/)** — Sesli komutlarla masaüstünde işlem yapan ekran ajanı.
+- **[opendive](https://starsignal.wintern.dev/repos/opendive/)** — Ses veya metinle uygulamalar arasında çalışan masaüstü ajanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Günlük masaüstü işlerini sesle yaptırmak, kendi API anahtarını kullanmak ve kritik adımları onaylamak istiyorsan.

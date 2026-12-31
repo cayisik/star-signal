@@ -44,8 +44,8 @@ A personal experiment that rewrites the four commands of the official (Rust) Fir
 
 ## Alternatives
 
-- **[scrapling](https://star-signal.winternai.workers.dev/en/repos/scrapling/)** — An all-in-one Python web scraping framework with self-healing selectors, scaling from single requests to full crawls.
-- **[RustXNG](https://star-signal.winternai.workers.dev/en/repos/RustXNG/)** — Self-hosted Rust server for metasearch and web page extraction.
+- **[scrapling](https://starsignal.wintern.dev/en/repos/scrapling/)** — An all-in-one Python web scraping framework with self-healing selectors, scaling from single requests to full crawls.
+- **[RustXNG](https://starsignal.wintern.dev/en/repos/RustXNG/)** — Self-hosted Rust server for metasearch and web page extraction.
 
 ## Verdict summary
 - ✅ **Use:** You're curious about the Blood language, want to benchmark speed on static pages, or want to try a lightweight alternative to official Local (with `FIRECRAWL_CLOUD=off`).

@@ -51,11 +51,11 @@ Related source — [DESIGN.md](https://github.com/heygen-com/hyperframes/blob/5f
 
 ## Alternatives
 
-- **[bloodshot](https://star-signal.winternai.workers.dev/en/repos/bloodshot/)** — a code-first film studio written in Blood that compiles each film to a single ~5 MB native binary instead of clicking through five apps.
-- **[motionscript](https://star-signal.winternai.workers.dev/en/repos/motionscript/)** — A command-line renderer for JavaScript and TypeScript video scenes.
-- **[motionmaxxing](https://star-signal.winternai.workers.dev/en/repos/motionmaxxing/)** — Use this for layout and animation timing guidance when building motion graphics with a coding agent.
-- **[openfilm](https://star-signal.winternai.workers.dev/en/repos/openfilm/)** — Open-source tool that turns a coding agent into a video agent, authoring films as HTML pages and an editable film.html.
-- **[cinecode](https://star-signal.winternai.workers.dev/en/repos/cinecode/)** — Choose this to build a film scene by scene and edit the code that draws each frame.
+- **[bloodshot](https://starsignal.wintern.dev/en/repos/bloodshot/)** — a code-first film studio written in Blood that compiles each film to a single ~5 MB native binary instead of clicking through five apps.
+- **[motionscript](https://starsignal.wintern.dev/en/repos/motionscript/)** — A command-line renderer for JavaScript and TypeScript video scenes.
+- **[motionmaxxing](https://starsignal.wintern.dev/en/repos/motionmaxxing/)** — Use this for layout and animation timing guidance when building motion graphics with a coding agent.
+- **[openfilm](https://starsignal.wintern.dev/en/repos/openfilm/)** — Open-source tool that turns a coding agent into a video agent, authoring films as HTML pages and an editable film.html.
+- **[cinecode](https://starsignal.wintern.dev/en/repos/cinecode/)** — Choose this to build a film scene by scene and edit the code that draws each frame.
 
 ## Verdict summary
 - ✅ **Use:** With teams that know HTML/CSS; for automated or scaled video generation with agents; for deterministic motion graphics in CI; when you want to version brand videos as code

@@ -52,7 +52,7 @@ Bir konektörü seçmeden önce başarısız çağrıların ve yeniden denemeler
 
 ## Alternatifler
 
-- **[treg](https://star-signal.winternai.workers.dev/repos/treg/)** — Ajana ayrı servis anahtarları vermeden ortak bir adres üzerinden araç aratmak, çağrı fiyatını görmek ve seçilen işlemi yürütmek istiyorsanız.
+- **[treg](https://starsignal.wintern.dev/repos/treg/)** — Ajana ayrı servis anahtarları vermeden ortak bir adres üzerinden araç aratmak, çağrı fiyatını görmek ve seçilen işlemi yürütmek istiyorsanız.
 
 ## Karar özeti
 - ✅ **Kullan:** Kendi API'nizi ajan-erişimli kataloğa açmak, ücretlendirme/şema desenini incelemek veya yerelde motoru denemek için.

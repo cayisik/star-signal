@@ -52,13 +52,13 @@ Related source — [ENGINE_VERSION](https://github.com/pbakaus/impeccable/blob/9
 
 ## Alternatives
 
-- **[hallmark](https://star-signal.winternai.workers.dev/en/repos/hallmark/)** — Pick a starting theme and check the resulting screen against design rules in the browser.
-- **[unslop](https://star-signal.winternai.workers.dev/en/repos/unslop/)** — Adapt a generic interface to the product’s actual content and usage.
-- **[jakubkrehel-skills](https://star-signal.winternai.workers.dev/en/repos/jakubkrehel-skills/)** — 17 agent skills that audit, fix, and build interface quality.
-- **[emilkowalski-skills](https://star-signal.winternai.workers.dev/en/repos/emilkowalski-skills/)** — 19 skills that teach agents animation and UI taste as rules.
-- **[lintapple](https://star-signal.winternai.workers.dev/en/repos/lintapple/)** — UI linter that audits AI-generated interfaces against design rules.
-- **[anti-slop](https://star-signal.winternai.workers.dev/en/repos/anti-slop/)** — Use one set of rules to flag generic patterns in both interface design and written copy.
-- **[design-hillclimb](https://star-signal.winternai.workers.dev/en/repos/design-hillclimb/)** — An agent skill for evaluating UI edits with independent model scores.
+- **[hallmark](https://starsignal.wintern.dev/en/repos/hallmark/)** — Pick a starting theme and check the resulting screen against design rules in the browser.
+- **[unslop](https://starsignal.wintern.dev/en/repos/unslop/)** — Adapt a generic interface to the product’s actual content and usage.
+- **[jakubkrehel-skills](https://starsignal.wintern.dev/en/repos/jakubkrehel-skills/)** — 17 agent skills that audit, fix, and build interface quality.
+- **[emilkowalski-skills](https://starsignal.wintern.dev/en/repos/emilkowalski-skills/)** — 19 skills that teach agents animation and UI taste as rules.
+- **[lintapple](https://starsignal.wintern.dev/en/repos/lintapple/)** — UI linter that audits AI-generated interfaces against design rules.
+- **[anti-slop](https://starsignal.wintern.dev/en/repos/anti-slop/)** — Use one set of rules to flag generic patterns in both interface design and written copy.
+- **[design-hillclimb](https://starsignal.wintern.dev/en/repos/design-hillclimb/)** — An agent skill for evaluating UI edits with independent model scores.
 
 ## Verdict summary
 - ✅ **Use:** If you use multiple agents/tools and want to tie design quality to repeatable commands; if versioned installation and broad agent support matter to you.

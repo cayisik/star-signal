@@ -41,8 +41,8 @@ A plugin that shows what fills the model's context window in DeepSeek Harness (D
 
 ## Alternatives
 
-- **[dsh-hud](https://star-signal.winternai.workers.dev/en/repos/dsh-hud/)** — git status, MCP servers, skills, model, and token/context usage in a single panel.
-- **[taskfold](https://star-signal.winternai.workers.dev/en/repos/taskfold/)** — plugin that summarizes finished tasks and folds the context window in DSH sessions.
+- **[dsh-hud](https://starsignal.wintern.dev/en/repos/dsh-hud/)** — git status, MCP servers, skills, model, and token/context usage in a single panel.
+- **[taskfold](https://starsignal.wintern.dev/en/repos/taskfold/)** — plugin that summarizes finished tasks and folds the context window in DSH sessions.
 
 ## Verdict summary
 - ✅ **Use it if:** You need context/cost diagnostics, tool schema auditing, and a team-wide system prompt standard in long or multi-agent DSH sessions, and you are on DSH `0.2.x` and able to pin versions.

@@ -45,12 +45,12 @@ Claude Code, Cursor ya da Codex gibi bir kodlama ajanına kurulan bir beceri (sk
 
 ## Alternatifler
 
-- **[cinetic](https://star-signal.winternai.workers.dev/repos/cinetic/)** — Kısa bir proje tarifinden yola çıkarak filmle birlikte sonradan değiştirebileceğiniz kaynak kodu da üretir.
-- **[openfilm](https://star-signal.winternai.workers.dev/repos/openfilm/)** — kodlama ajanını video ajanına çeviren, filmi HTML sayfaları ve düzenlenebilir film.html olarak yazan açık kaynak araç.
-- **[motionmaxxing](https://star-signal.winternai.workers.dev/repos/motionmaxxing/)** — Bir kodlama ajanıyla hareketli grafik hazırlarken sahne düzeni ve animasyon zamanlaması konusunda tasarım rehberliği arıyorsanız.
-- **[explainer-video](https://star-signal.winternai.workers.dev/repos/explainer-video/)** — Kodla seslendirmeli açıklayıcı video hazırlayan ajan becerisi.
-- **[explainroo](https://star-signal.winternai.workers.dev/repos/explainroo/)** — yerel araçlarla anlatımlı video ve ürün demosu üreten kodlama ajanı iş akışı.
-- **[hyperframes](https://star-signal.winternai.workers.dev/repos/hyperframes/)** — HTML/CSS ile yazılan sayfaları deterministik MP4 videoya çeviren açık kaynak, ajan-öncelikli video render framework'ü.
+- **[cinetic](https://starsignal.wintern.dev/repos/cinetic/)** — Kısa bir proje tarifinden yola çıkarak filmle birlikte sonradan değiştirebileceğiniz kaynak kodu da üretir.
+- **[openfilm](https://starsignal.wintern.dev/repos/openfilm/)** — kodlama ajanını video ajanına çeviren, filmi HTML sayfaları ve düzenlenebilir film.html olarak yazan açık kaynak araç.
+- **[motionmaxxing](https://starsignal.wintern.dev/repos/motionmaxxing/)** — Bir kodlama ajanıyla hareketli grafik hazırlarken sahne düzeni ve animasyon zamanlaması konusunda tasarım rehberliği arıyorsanız.
+- **[explainer-video](https://starsignal.wintern.dev/repos/explainer-video/)** — Kodla seslendirmeli açıklayıcı video hazırlayan ajan becerisi.
+- **[explainroo](https://starsignal.wintern.dev/repos/explainroo/)** — yerel araçlarla anlatımlı video ve ürün demosu üreten kodlama ajanı iş akışı.
+- **[hyperframes](https://starsignal.wintern.dev/repos/hyperframes/)** — HTML/CSS ile yazılan sayfaları deterministik MP4 videoya çeviren açık kaynak, ajan-öncelikli video render framework'ü.
 
 ## Karar özeti
 - ✅ **Kullan:** Claude Code günlük aracınızsa; kodla üretilen grafik/animasyon ağırlıklı içerik (açıklayıcı, reklam, müzik videosu, jenerik) yapıyorsanız; süreçte onay kapıları ve ölçülebilir kalite kontrolü istiyorsanız; Türkçe içerik ve Türkçe ses önemliyse.

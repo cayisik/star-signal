@@ -43,7 +43,7 @@ nxnative bir emülatör değildir: sahip olduğun Switch oyun dosyalarını (`.n
 
 ## Alternatifler
 
-- **[NX2Apple](https://star-signal.winternai.workers.dev/repos/NX2Apple/)** — kendi Switch oyun kopyalarını Apple silicon Mac, iPhone ve iPad'de yerel uygulama olarak çalıştıran tıklamalı dönüştürücü.
+- **[NX2Apple](https://starsignal.wintern.dev/repos/NX2Apple/)** — kendi Switch oyun kopyalarını Apple silicon Mac, iPhone ve iPad'de yerel uygulama olarak çalıştıran tıklamalı dönüştürücü.
 
 ## Karar özeti
 - ✅ **Kullan:** Apple silicon Mac'in ve iPhone 15 Pro+/M1+ iPad'in varsa, oyunlarını kendin dump'ladıysan, iyi test edilmiş oyunlarda emülatörden daha akıcı yerel bir deneyim istiyorsan ve Switch 2 oyunlarını Mac'te denemeye açıksan.

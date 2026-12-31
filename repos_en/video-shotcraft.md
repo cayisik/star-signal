@@ -40,9 +40,9 @@ Just tell Claude Code or Codex "make a promo video for my product": the skill ca
 
 ## Alternatives
 
-- **[explainroo](https://star-signal.winternai.workers.dev/en/repos/explainroo/)** — Coding agent workflow for generating narrated explainer videos and product demos using local tools.
-- **[openfilm](https://star-signal.winternai.workers.dev/en/repos/openfilm/)** — Open-source tool that turns a coding agent into a video agent, authoring films as HTML pages and an editable film.html.
-- **[viral-hook-launch](https://star-signal.winternai.workers.dev/en/repos/viral-hook-launch/)** — Create a seven-second product launch clip from a website URL.
+- **[explainroo](https://starsignal.wintern.dev/en/repos/explainroo/)** — Coding agent workflow for generating narrated explainer videos and product demos using local tools.
+- **[openfilm](https://starsignal.wintern.dev/en/repos/openfilm/)** — Open-source tool that turns a coding agent into a video agent, authoring films as HTML pages and an editable film.html.
+- **[viral-hook-launch](https://starsignal.wintern.dev/en/repos/viral-hook-launch/)** — Create a seven-second product launch clip from a website URL.
 
 ## Verdict summary
 - ✅ **Use if:** You use Claude Code/Codex and want a crisp, on-brand launch/promo video from real product pages; having editable source code alongside the video and picking shots by name is valuable to you.

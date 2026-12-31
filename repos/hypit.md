@@ -42,8 +42,8 @@ Hypit, Claude Code ve Codex gibi kodlama ajanlarına video üretimi için bir di
 
 ## Alternatifler
 
-- **[popost](https://star-signal.winternai.workers.dev/repos/popost/)** — Sosyal medya bağlantılarından düzenlenebilir video ve görsel projeleri oluşturan ajan becerisi.
-- **[motion2code](https://star-signal.winternai.workers.dev/repos/motion2code/)** — motion tasarım videolarını karşılaştırmalı doğrulamayla SVG/GSAP koduna dönüştüren ajan becerisi.
+- **[popost](https://starsignal.wintern.dev/repos/popost/)** — Sosyal medya bağlantılarından düzenlenebilir video ve görsel projeleri oluşturan ajan becerisi.
+- **[motion2code](https://starsignal.wintern.dev/repos/motion2code/)** — motion tasarım videolarını karşılaştırmalı doğrulamayla SVG/GSAP koduna dönüştüren ajan becerisi.
 
 ## Karar özeti
 - ✅ **Kullan:** Zaten Claude Code/Codex kullanan, kısa formatlı videoyu düzenli üreten ve aynı yapının sunucu/ürün/dil varyantlarını çıkarmak isteyen ekipler için; düzenlenebilir, yeniden çalıştırılabilir proje ve kelimeye çıpalı revizyon kazancı arıyorsanız.

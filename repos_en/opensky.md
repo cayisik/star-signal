@@ -59,10 +59,10 @@ Setup tests your microphone, helps choose a model and lets you practice three sh
 
 ## Alternatives
 
-- **[airglide](https://star-signal.winternai.workers.dev/en/repos/airglide/)** — A desktop assistant that controls apps by voice or text.
-- **[benson](https://star-signal.winternai.workers.dev/en/repos/benson/)** — A voice assistant that operates apps on your screen.
-- **[hover](https://star-signal.winternai.workers.dev/en/repos/hover/)** — a floating bar for controlling desktop apps by voice or text.
-- **[opendive](https://star-signal.winternai.workers.dev/en/repos/opendive/)** — A desktop agent that works across apps by voice or text.
+- **[airglide](https://starsignal.wintern.dev/en/repos/airglide/)** — A desktop assistant that controls apps by voice or text.
+- **[benson](https://starsignal.wintern.dev/en/repos/benson/)** — A voice assistant that operates apps on your screen.
+- **[hover](https://starsignal.wintern.dev/en/repos/hover/)** — a floating bar for controlling desktop apps by voice or text.
+- **[opendive](https://starsignal.wintern.dev/en/repos/opendive/)** — A desktop agent that works across apps by voice or text.
 
 ## Verdict summary
 - ✅ **Use:** If you want to direct your desktop by voice and choose between local and cloud models yourself.

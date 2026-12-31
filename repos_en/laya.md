@@ -42,8 +42,8 @@ Laya does not generate text like a language model; it reads the text you pass in
 
 ## Alternatives
 
-- **[kev](https://star-signal.winternai.workers.dev/en/repos/kev/)** — Qwen-based open-source decision model family you can run and fine-tune locally.
-- **[vegaml](https://star-signal.winternai.workers.dev/en/repos/vegaml/)** — Python library that produces pre-typed decisions using a frozen language model + a small physics engine.
+- **[kev](https://starsignal.wintern.dev/en/repos/kev/)** — Qwen-based open-source decision model family you can run and fine-tune locally.
+- **[vegaml](https://starsignal.wintern.dev/en/repos/vegaml/)** — Python library that produces pre-typed decisions using a frozen language model + a small physics engine.
 
 ## Verdict summary
 - ✅ **Use:** You have labeled data and at least one T4-class GPU, and you want high-volume, narrow, structured decisions (triage, routing, scoring, spam/phishing) on your own infrastructure with zero token fees plus probability and uncertainty outputs—and can spare a few engineering days for fine-tuning and calibration.

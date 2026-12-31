@@ -51,8 +51,8 @@ Claude Code ve Codex için hazırlanmış, PR yaşam döngüsünü uçtan uca y�
 
 ## Alternatifler
 
-- **[agent-skills](https://star-signal.winternai.workers.dev/repos/agent-skills/)** — AI kodlama ajanları için yazılım yaşam döngüsü becerileri.
-- **[skills](https://star-signal.winternai.workers.dev/repos/skills/)** — mühendislik ve iş akışları için küçük, uyarlanabilir agent skills.
+- **[agent-skills](https://starsignal.wintern.dev/repos/agent-skills/)** — AI kodlama ajanları için yazılım yaşam döngüsü becerileri.
+- **[skills](https://starsignal.wintern.dev/repos/skills/)** — mühendislik ve iş akışları için küçük, uyarlanabilir agent skills.
 
 ## Karar özeti
 - ✅ **Kullan:** Claude Code/Codex ile PR otomasyonu istiyorsan; çoklu-model review fikrini seviyorsan; düşük riskli repolarda, korumalı dallarla ve insan kapısıyla kullanacaksan; becerileri başlangıç noktası olarak uyarlayacaksan.

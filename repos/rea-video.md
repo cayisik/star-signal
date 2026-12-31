@@ -43,7 +43,7 @@ rea-video bir video üretici değil, bir "video otopsisi" aracı. Videoyu sahnel
 
 ## Alternatifler
 
-- **[claude-video-vision](https://star-signal.winternai.workers.dev/repos/claude-video-vision/)** — Claude Code'a ffmpeg kareleri ve zaman damgalı ses dökümüyle video izleme yeteneği veren algı katmanı.
+- **[claude-video-vision](https://starsignal.wintern.dev/repos/claude-video-vision/)** — Claude Code'a ffmpeg kareleri ve zaman damgalı ses dökümüyle video izleme yeteneği veren algı katmanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Bir referans videonun yapım reçetesini (kaç kamera, hangi sahneler AI/kod/çekim, altyazı/ritim/ses dökümü) çıkarıp bütçeli bir yeniden üretim planı yapmak istiyorsan; elinde orijinal video varsa veya ücretli bir görüntü modeli veya ajanın kareleri görmesi sağlanabiliyorsa; ekibinde Claude Code/Codex gibi ajanlar çalışıyorsa.

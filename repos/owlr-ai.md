@@ -59,7 +59,7 @@ owlr üç farklı soruya cevap verir: ajan şu an hangi dosyada, hangi parçalar
 
 ## Alternatifler
 
-- **[atlas](https://star-signal.winternai.workers.dev/repos/atlas/)** — Claude Code içinde kodun ve değişikliklerin etkileşimli haritası.
+- **[atlas](https://starsignal.wintern.dev/repos/atlas/)** — Claude Code içinde kodun ve değişikliklerin etkileşimli haritası.
 
 ## Karar özeti
 - ✅ **Kullan:** Ajanın kodu nasıl okuduğunu ve mimariyi nasıl değiştirdiğini editörde izlemek istiyorsan.

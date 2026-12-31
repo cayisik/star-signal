@@ -43,7 +43,7 @@ Compositor is a native photo and image compositing editor for macOS users who do
 
 ## Alternatives
 
-- **[photocraft](https://star-signal.winternai.workers.dev/en/repos/photocraft/)** — open-source photo editor written from scratch in pure Rust, preserving Photoshop's layout and PSD files.
+- **[photocraft](https://starsignal.wintern.dev/en/repos/photocraft/)** — open-source photo editor written from scratch in pure Rust, preserving Photoshop's layout and PSD files.
 
 ## Verdict summary
 - ✅ **Use:** You're on an Apple silicon Mac + macOS 26, your work is screen/RGB compositing and retouching, you're used to Photoshop shortcuts, and you want a free, open-source app with AI agent integration—and you're willing to test your PSD archive and transition gradually.

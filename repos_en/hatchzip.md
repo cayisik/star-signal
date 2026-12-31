@@ -65,7 +65,7 @@ Related source — [Cargo.toml](https://github.com/xevrion/hatchzip/blob/2753623
 
 ## Alternatives
 
-- **[Rustyrar](https://star-signal.winternai.workers.dev/en/repos/Rustyrar/)** — an archive manager with previews for Windows, Linux and macOS.
+- **[Rustyrar](https://starsignal.wintern.dev/en/repos/Rustyrar/)** — an archive manager with previews for Windows, Linux and macOS.
 
 ## Verdict summary
 - ✅ **Use:** If you don't have enough free space to match the archive size and accept the archive being consumed during extraction to save space; use an up-to-date release and keep a backup.

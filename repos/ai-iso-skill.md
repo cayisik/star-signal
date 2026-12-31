@@ -51,7 +51,7 @@ Claude Code ve Claude.ai için hazırlanmış bir skill (yetenek dosyası). Kurd
 
 ## Alternatifler
 
-- **[anatomy](https://star-signal.winternai.workers.dev/repos/anatomy/)** — Bir kavramı hareketli bir makine çizimiyle anlatmanız gerekiyorsa, tek satırlık tarifinizden etkileşimli bir izometrik sahne oluşturur. Okur parçaları inceleyerek aralarındaki ilişkiyi görebilir.
+- **[anatomy](https://starsignal.wintern.dev/repos/anatomy/)** — Bir kavramı hareketli bir makine çizimiyle anlatmanız gerekiyorsa, tek satırlık tarifinizden etkileşimli bir izometrik sahne oluşturur. Okur parçaları inceleyerek aralarındaki ilişkiyi görebilir.
 
 ## Karar özeti
 - ✅ **Kullan:** Tek HTML dosyası olarak paylaşılabilen, etkileşimli ve sade bir teknik illüstrasyon istiyorsan; Claude Code kullanıyor ve 2 komutla kurulumu bitirmek istiyorsan.

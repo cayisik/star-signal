@@ -43,8 +43,8 @@ Hızlı HTTP istekleri, gizlenen (stealth) tarayıcılar, güçlü seçiciler ve
 
 ## Alternatifler
 
-- **[firecrawl-blood](https://star-signal.winternai.workers.dev/repos/firecrawl-blood/)** — Firecrawl Local'in scrape/crawl/map/serve komutlarının Blood dilinde yeniden yazımı olan 3 MB'lık deneysel yerel kazıyıcı.
-- **[RustXNG](https://star-signal.winternai.workers.dev/repos/RustXNG/)** — Arama sonuçlarını birleştiren ve web sayfalarından metin çıkaran Rust sunucusu.
+- **[firecrawl-blood](https://starsignal.wintern.dev/repos/firecrawl-blood/)** — Firecrawl Local'in scrape/crawl/map/serve komutlarının Blood dilinde yeniden yazımı olan 3 MB'lık deneysel yerel kazıyıcı.
+- **[RustXNG](https://starsignal.wintern.dev/repos/RustXNG/)** — Arama sonuçlarını birleştiren ve web sayfalarından metin çıkaran Rust sunucusu.
 
 ## Karar özeti
 - ✅ **Kullan:** Düzenli kazıma işin varsa, siteler JS ağırlıklıysa ve seçici bakımından yorulduysan; ajanına kazıma yeteneği vermek istiyorsan; Python hattında kalıyorsan.

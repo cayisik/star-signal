@@ -59,7 +59,7 @@ Bir hata düzeldikten sonra aynı komutu yeniden çalıştırıp eski hata satı
 
 ## Alternatifler
 
-- **[xerj](https://star-signal.winternai.workers.dev/repos/xerj/)** — Kodlama ajanlarına grep yerine pasaj döndüren tek Rust binary'lik yerel arama motoru ve MCP sunucusu.
+- **[xerj](https://starsignal.wintern.dev/repos/xerj/)** — Kodlama ajanlarına grep yerine pasaj döndüren tek Rust binary'lik yerel arama motoru ve MCP sunucusu.
 
 ## Karar özeti
 - ✅ **Kullan:** Ajanın aynı büyük çıktıya defalarca dönüyorsa.

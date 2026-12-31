@@ -42,9 +42,9 @@ OpenDots is an application skeleton (template) released by CopilotKit as an open
 
 ## Alternatives
 
-- **[openbot](https://star-signal.winternai.workers.dev/en/repos/openbot/)** — open-source, self-hosted "AI coworker" platform that gives every AI employee its own computer.
-- **[rakazo](https://star-signal.winternai.workers.dev/en/repos/rakazo/)** — an open-source, self-hosted AI teammate platform that gives every bot its own computer and memory.
-- **[openmuse](https://star-signal.winternai.workers.dev/en/repos/openmuse/)** — self-hostable personal agent with its own browser, terminal, and files.
+- **[openbot](https://starsignal.wintern.dev/en/repos/openbot/)** — open-source, self-hosted "AI coworker" platform that gives every AI employee its own computer.
+- **[rakazo](https://starsignal.wintern.dev/en/repos/rakazo/)** — an open-source, self-hosted AI teammate platform that gives every bot its own computer and memory.
+- **[openmuse](https://starsignal.wintern.dev/en/repos/openmuse/)** — self-hostable personal agent with its own browser, terminal, and files.
 
 ## Verdict summary
 - ✅ **Use it if:** You're prototyping a single-user, self-hosted agent workspace with approval gates and computer access; want to learn the AG-UI/CopilotKit architecture or borrow parts of its codebase; and the CopilotKit Intelligence licensing model works for you.

@@ -44,7 +44,7 @@ On a test device, observe whether automation pauses when a permission dialog app
 
 ## Alternatives
 
-- **[freedive](https://star-signal.winternai.workers.dev/en/repos/freedive/)** — an Android assistant that follows voice or text instructions inside apps.
+- **[freedive](https://starsignal.wintern.dev/en/repos/freedive/)** — an Android assistant that follows voice or text instructions inside apps.
 
 ## Verdict summary
 - ✅ **Use:** You want natural-language automation and exploratory testing on real Android devices; you want to give IDE agents like Claude Code, Codex, or Antigravity phone access via MCP; you're looking for an Apache-2.0, Google-backed starting point; and you can absorb API key costs.

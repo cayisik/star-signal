@@ -63,9 +63,9 @@ Deneme dosyasının adını iki ayrı biçimde söyleyin. Önce tam adı uzantı
 
 ## Alternatifler
 
-- **[echo](https://star-signal.winternai.workers.dev/repos/echo/)** — Windows uygulamalarını sesli veya yazılı komutlarla yöneten masaüstü ajanı.
-- **[wingmode](https://star-signal.winternai.workers.dev/repos/wingmode/)** — Windows masaüstünde sesli komutları ekran görüntüsüyle birlikte yorumlayan ve kalıcı işlemlerde kullanıcı onayı bekleyen bir asistan arıyorsanız.
-- **[OpenUltron](https://star-signal.winternai.workers.dev/repos/OpenUltron/)** — Windows ve Android için sesli asistan ve ekran kontrolü.
+- **[echo](https://starsignal.wintern.dev/repos/echo/)** — Windows uygulamalarını sesli veya yazılı komutlarla yöneten masaüstü ajanı.
+- **[wingmode](https://starsignal.wintern.dev/repos/wingmode/)** — Windows masaüstünde sesli komutları ekran görüntüsüyle birlikte yorumlayan ve kalıcı işlemlerde kullanıcı onayı bekleyen bir asistan arıyorsanız.
+- **[OpenUltron](https://starsignal.wintern.dev/repos/OpenUltron/)** — Windows ve Android için sesli asistan ve ekran kontrolü.
 
 ## Karar özeti
 - ✅ **Kullan:** Windows'ta dikteyle uygulama kontrolünü birlikte kullanmak istiyorsan.

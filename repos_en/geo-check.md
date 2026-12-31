@@ -46,8 +46,8 @@ Evaluate a homepage, product page and article separately. Look for repeated omis
 
 ## Alternatives
 
-- **[claude-seo](https://star-signal.winternai.workers.dev/en/repos/claude-seo/)** — technical SEO, GEO/AEO, and site audits inside Claude Code with 26 sub-skills and 19 agents.
-- **[open-seo-mcp-claude-skills](https://star-signal.winternai.workers.dev/en/repos/open-seo-mcp-claude-skills/)** — SEO/GEO audit, keyword, and rank-tracking skills for Claude (live data comes from Ryze's paid MCP connector).
+- **[claude-seo](https://starsignal.wintern.dev/en/repos/claude-seo/)** — technical SEO, GEO/AEO, and site audits inside Claude Code with 26 sub-skills and 19 agents.
+- **[open-seo-mcp-claude-skills](https://starsignal.wintern.dev/en/repos/open-seo-mcp-claude-skills/)** — SEO/GEO audit, keyword, and rank-tracking skills for Claude (live data comes from Ryze's paid MCP connector).
 
 ## Verdict summary
 - ✅ **Use:** If you want a free technical SEO and bot access checklist with no installation and Turkish support, and will read the score as a hint rather than a goal.

@@ -41,8 +41,8 @@ Record outer dimensions, hole diameter and center before generating a perforated
 
 ## Alternatives
 
-- **[bob](https://star-signal.winternai.workers.dev/en/repos/bob/)** — A scriptable 3D engine with feedback for coding agents.
-- **[GeoMeshy](https://star-signal.winternai.workers.dev/en/repos/GeoMeshy/)** — building 3D game assets in code.
+- **[bob](https://starsignal.wintern.dev/en/repos/bob/)** — A scriptable 3D engine with feedback for coding agents.
+- **[GeoMeshy](https://starsignal.wintern.dev/en/repos/GeoMeshy/)** — building 3D game assets in code.
 
 ## Verdict summary
 - ✅ **Use:** An AI agent needs to generate many small, precisely dimensioned, watertight mechanical parts (flanges, brackets, enclosures) and self-correct from short text reports; GLB/STEP/3MF output in a lightweight serverless/edge environment is a must.

@@ -57,11 +57,11 @@ Mac'te arayüz izinleri erişilebilirlikten gelir. Windows'ta benzer pencere bil
 
 ## Alternatifler
 
-- **[benson](https://star-signal.winternai.workers.dev/repos/benson/)** — Sesli komutla ekrandaki uygulamaları yöneten masaüstü asistanı.
-- **[hover](https://star-signal.winternai.workers.dev/repos/hover/)** — Sesli veya yazılı komutlarla masaüstünü yöneten kayan kontrol çubuğu.
-- **[opensky](https://star-signal.winternai.workers.dev/repos/opensky/)** — Sesle veya yazıyla masaüstü uygulamalarını kontrol eden asistan.
-- **[opendive](https://star-signal.winternai.workers.dev/repos/opendive/)** — Ses veya metinle uygulamalar arasında çalışan masaüstü ajanı.
-- **[freefall](https://star-signal.winternai.workers.dev/repos/freefall/)** — Sesli komutlarla masaüstünde işlem yapan ekran ajanı.
+- **[benson](https://starsignal.wintern.dev/repos/benson/)** — Sesli komutla ekrandaki uygulamaları yöneten masaüstü asistanı.
+- **[hover](https://starsignal.wintern.dev/repos/hover/)** — Sesli veya yazılı komutlarla masaüstünü yöneten kayan kontrol çubuğu.
+- **[opensky](https://starsignal.wintern.dev/repos/opensky/)** — Sesle veya yazıyla masaüstü uygulamalarını kontrol eden asistan.
+- **[opendive](https://starsignal.wintern.dev/repos/opendive/)** — Ses veya metinle uygulamalar arasında çalışan masaüstü ajanı.
+- **[freefall](https://starsignal.wintern.dev/repos/freefall/)** — Sesli komutlarla masaüstünde işlem yapan ekran ajanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Basit masaüstü komutlarını model kotası harcamadan sesle yapmak istiyorsan.

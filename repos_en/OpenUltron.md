@@ -60,9 +60,9 @@ The two versions have different strengths. The PC side listens offline for a wak
 
 ## Alternatives
 
-- **[echo](https://star-signal.winternai.workers.dev/en/repos/echo/)** — a Windows desktop agent that operates apps through voice or text commands.
-- **[TerpPilot](https://star-signal.winternai.workers.dev/en/repos/TerpPilot/)** — a voice assistant for controlling Windows apps.
-- **[wingmode](https://star-signal.winternai.workers.dev/en/repos/wingmode/)** — Use it on Windows for spoken commands with screen context and manual confirmation of lasting changes.
+- **[echo](https://starsignal.wintern.dev/en/repos/echo/)** — a Windows desktop agent that operates apps through voice or text commands.
+- **[TerpPilot](https://starsignal.wintern.dev/en/repos/TerpPilot/)** — a voice assistant for controlling Windows apps.
+- **[wingmode](https://starsignal.wintern.dev/en/repos/wingmode/)** — Use it on Windows for spoken commands with screen context and manual confirmation of lasting changes.
 
 ## Verdict summary
 - ✅ **Use:** If you want to try the same free voice assistant on Windows and Android and use screen control under supervision.

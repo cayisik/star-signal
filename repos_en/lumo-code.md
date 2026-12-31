@@ -55,10 +55,10 @@ A session record is signed as a chain. `lumo verify` can show whether a line cha
 
 ## Alternatives
 
-- **[fcode](https://star-signal.winternai.workers.dev/en/repos/fcode/)** — Rust coding agent with shared terminal and desktop sessions.
-- **[jcode](https://star-signal.winternai.workers.dev/en/repos/jcode/)** — A resource-efficiency-focused terminal AI coding agent harness written in Rust.
-- **[grok-build](https://star-signal.winternai.workers.dev/en/repos/grok-build/)** — SpaceXAI's (formerly xAI) Rust-based terminal coding agent and agent runtime with a full-screen TUI.
-- **[SakanaCode](https://star-signal.winternai.workers.dev/en/repos/SakanaCode/)** — a terminal coding agent with an embeddable Rust core.
+- **[fcode](https://starsignal.wintern.dev/en/repos/fcode/)** — Rust coding agent with shared terminal and desktop sessions.
+- **[jcode](https://starsignal.wintern.dev/en/repos/jcode/)** — A resource-efficiency-focused terminal AI coding agent harness written in Rust.
+- **[grok-build](https://starsignal.wintern.dev/en/repos/grok-build/)** — SpaceXAI's (formerly xAI) Rust-based terminal coding agent and agent runtime with a full-screen TUI.
+- **[SakanaCode](https://starsignal.wintern.dev/en/repos/SakanaCode/)** — a terminal coding agent with an embeddable Rust core.
 
 ## Verdict summary
 - ✅ **Use:** If you use a Proton account and value masking and detailed change review.

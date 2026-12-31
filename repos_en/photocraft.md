@@ -47,7 +47,7 @@ Related source — [ACCESSIBILITY.md](https://github.com/storytold/photocraft/bl
 
 ## Alternatives
 
-- **[Compositor](https://star-signal.winternai.workers.dev/en/repos/Compositor/)** — Open-source, Photoshop-style layered image editor built for Apple silicon Macs.
+- **[Compositor](https://starsignal.wintern.dev/en/repos/Compositor/)** — Open-source, Photoshop-style layered image editor built for Apple silicon Macs.
 
 ## Verdict summary
 - ✅ **Use:** You want to try a free, offline editor with a Photoshop layout, inspect PSD structure, script batch basic edits via CLI/MCP, or contribute to a Rust/WASM editor architecture.

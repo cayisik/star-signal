@@ -42,9 +42,9 @@ goose is an open-source AI agent that goes beyond code suggestions: it builds an
 
 ## Alternatives
 
-- **[a0lite](https://star-signal.winternai.workers.dev/en/repos/a0lite/)** — A terminal agent built on the Python standard library.
-- **[deepseek-harness](https://star-signal.winternai.workers.dev/en/repos/deepseek-harness/)** — Fully composable open-source agent runtime where models, tools, session logs, and even the agent loop itself are plugins.
-- **[Octop](https://star-signal.winternai.workers.dev/en/repos/Octop/)** — Multi-user, self-hosted AI assistant platform running a web console, CLI, IM channels, and scheduled tasks in a single process.
+- **[a0lite](https://starsignal.wintern.dev/en/repos/a0lite/)** — A terminal agent built on the Python standard library.
+- **[deepseek-harness](https://starsignal.wintern.dev/en/repos/deepseek-harness/)** — Fully composable open-source agent runtime where models, tools, session logs, and even the agent loop itself are plugins.
+- **[Octop](https://starsignal.wintern.dev/en/repos/Octop/)** — Multi-user, self-hosted AI assistant platform running a web console, CLI, IM channels, and scheduled tasks in a single process.
 
 ## Verdict summary
 - ✅ **Use:** If you want to bring model-agnostic coding + research + automation together in one agent, use MCP extensions and shareable recipes, get desktop/CLI/ACP all at once, or ship your own distribution.

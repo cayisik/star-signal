@@ -53,7 +53,7 @@ Modelin farkı "döngülü" yapısında: 24 katmanlı Qwen3.5 2B'nin ortadaki 8 
 
 ## Alternatifler
 
-- **[music-skill](https://star-signal.winternai.workers.dev/repos/music-skill/)** — ajanın her notu yazıp örneklenmiş enstrümanlar ve synth'lerle çaldığı, düzenlenebilir enstrümantal müzik üretim becerisi.
+- **[music-skill](https://starsignal.wintern.dev/repos/music-skill/)** — ajanın her notu yazıp örneklenmiş enstrümanlar ve synth'lerle çaldığı, düzenlenebilir enstrümantal müzik üretim becerisi.
 
 ## Karar özeti
 - ✅ **Kullan:** Uygun ekran kartın veya Apple silicon Mac'in varsa ve vokalli taslakları yerelde üretip bölüm bölüm düzeltmek istiyorsan.

@@ -61,7 +61,7 @@ The report is written to `aeo/report.md` and draft fixes go under `aeo/fixes/`. 
 
 ## Alternatives
 
-- **[claude-seo](https://star-signal.winternai.workers.dev/en/repos/claude-seo/)** — technical SEO, GEO/AEO, and site audits inside Claude Code with 26 sub-skills and 19 agents.
+- **[claude-seo](https://starsignal.wintern.dev/en/repos/claude-seo/)** — technical SEO, GEO/AEO, and site audits inside Claude Code with 26 sub-skills and 19 agents.
 
 ## Verdict summary
 - ✅ **Use:** If you can spend a few hours studying, with evidence, why AI answers do not recommend you.

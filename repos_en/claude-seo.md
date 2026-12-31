@@ -54,9 +54,9 @@ Related source — [PRIVACY.md](https://github.com/AgriciDaniel/claude-seo/blob/
 
 ## Alternatives
 
-- **[geo-check](https://star-signal.winternai.workers.dev/en/repos/geo-check/)** — A zero-dependency auditor that scores sites for search engines and AI crawlers.
-- **[open-seo-mcp-claude-skills](https://star-signal.winternai.workers.dev/en/repos/open-seo-mcp-claude-skills/)** — SEO/GEO audit, keyword, and rank-tracking skills for Claude (live data comes from Ryze's paid MCP connector).
-- **[openaeo](https://star-signal.winternai.workers.dev/en/repos/openaeo/)** — An agent skill for auditing product recommendations and citations in AI answers.
+- **[geo-check](https://starsignal.wintern.dev/en/repos/geo-check/)** — A zero-dependency auditor that scores sites for search engines and AI crawlers.
+- **[open-seo-mcp-claude-skills](https://starsignal.wintern.dev/en/repos/open-seo-mcp-claude-skills/)** — SEO/GEO audit, keyword, and rank-tracking skills for Claude (live data comes from Ryze's paid MCP connector).
+- **[openaeo](https://starsignal.wintern.dev/en/repos/openaeo/)** — An agent skill for auditing product recommendations and citations in AI answers.
 
 ## Verdict summary
 - ✅ **Use:** If you use Claude Code and want a repeatable SEO audit checklist, and have time to verify findings with primary tools.

@@ -41,10 +41,10 @@ Coqui TTS (🐸TTS) is a Python library and training toolkit that packs deep-lea
 
 ## Alternatives
 
-- **[caramel-2](https://star-signal.winternai.workers.dev/en/repos/caramel-2/)** — An offline English speech model for Apple Silicon.
-- **[voicebox](https://star-signal.winternai.workers.dev/en/repos/voicebox/)** — a local AI voice studio combining voice cloning, TTS, dictation, STT and agent voice output on your own machine.
-- **[voicestudio](https://star-signal.winternai.workers.dev/en/repos/voicestudio/)** — Choose this for local voice cloning, voice design, dubbing and audiobook production in a single desktop app.
-- **[voxcpm2-turkce-ses-tasarimi](https://star-signal.winternai.workers.dev/en/repos/voxcpm2-turkce-ses-tasarimi/)** — Turkish TTS tool that designs voices from prompts and runs on a 4 GB GPU.
+- **[caramel-2](https://starsignal.wintern.dev/en/repos/caramel-2/)** — An offline English speech model for Apple Silicon.
+- **[voicebox](https://starsignal.wintern.dev/en/repos/voicebox/)** — a local AI voice studio combining voice cloning, TTS, dictation, STT and agent voice output on your own machine.
+- **[voicestudio](https://starsignal.wintern.dev/en/repos/voicestudio/)** — Choose this for local voice cloning, voice design, dubbing and audiobook production in a single desktop app.
+- **[voxcpm2-turkce-ses-tasarimi](https://starsignal.wintern.dev/en/repos/voxcpm2-turkce-ses-tasarimi/)** — Turkish TTS tool that designs voices from prompts and runs on a 4 GB GPU.
 
 ## Verdict summary
 - ✅ **Use:** If you can set up a Python 3.9–3.11 environment and want to try a ready model/research right away, do personal or academic XTTS cloning, or keep an existing Coqui pipeline running exactly as is.

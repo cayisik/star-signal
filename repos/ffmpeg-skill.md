@@ -42,9 +42,9 @@ Claude Code, Cursor, Codex veya herhangi bir MCP istemcisine "video editörü" k
 
 ## Alternatifler
 
-- **[editonny](https://star-signal.winternai.workers.dev/repos/editonny/)** — Claude Code ve Codex için yerel, konuşmayla yönetilen video düzenleme skill’i.
-- **[toolkit-video-ia](https://star-signal.winternai.workers.dev/repos/toolkit-video-ia/)** — Claude Code'u yerel video editörüne çeviren, 106 hazır tarzı kopyalayıp uygulayan İspanyolca ajan kiti.
-- **[Concat](https://star-signal.winternai.workers.dev/repos/Concat/)** — Kurguyu yerel bir zaman çizelgesinde yapıp bazı işlemleri MCP üzerinden ajana bırakmak istiyorsanız.
+- **[editonny](https://starsignal.wintern.dev/repos/editonny/)** — Claude Code ve Codex için yerel, konuşmayla yönetilen video düzenleme skill’i.
+- **[toolkit-video-ia](https://starsignal.wintern.dev/repos/toolkit-video-ia/)** — Claude Code'u yerel video editörüne çeviren, 106 hazır tarzı kopyalayıp uygulayan İspanyolca ajan kiti.
+- **[Concat](https://starsignal.wintern.dev/repos/Concat/)** — Kurguyu yerel bir zaman çizelgesinde yapıp bazı işlemleri MCP üzerinden ajana bırakmak istiyorsanız.
 
 ## Karar özeti
 - ✅ **Kullan:** Claude Code/Cursor/Codex ile yerel video düzenlemeyi (kesme, sessizlik, dikey kırpma, yakma altyazı, gürlük, platform denetimi) tekrar eden bir iş akışına dönüştüreceksen; medya buluta çıkmadan ajanın kendi çıktısını ölçmesini istiyorsan; sürüm pinleyip MCP yüzeyini daraltmaya razıysan.

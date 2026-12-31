@@ -51,11 +51,11 @@ Bir videoyu HTML dosyası olarak yazarsın; elementlere `data-start`, `data-dura
 
 ## Alternatifler
 
-- **[bloodshot](https://star-signal.winternai.workers.dev/repos/bloodshot/)** — tıklamak yerine kodla film yazdığınız, Blood dilinde tek ~5 MB'lık yerel ikili dosyaya derlenen kod-öncelikli film stüdyosu.
-- **[motionscript](https://star-signal.winternai.workers.dev/repos/motionscript/)** — JavaScript ve TypeScript sahnelerini videoya dönüştüren komut satırı aracı.
-- **[motionmaxxing](https://star-signal.winternai.workers.dev/repos/motionmaxxing/)** — Bir kodlama ajanıyla hareketli grafik hazırlarken sahne düzeni ve animasyon zamanlaması konusunda tasarım rehberliği arıyorsanız.
-- **[openfilm](https://star-signal.winternai.workers.dev/repos/openfilm/)** — kodlama ajanını video ajanına çeviren, filmi HTML sayfaları ve düzenlenebilir film.html olarak yazan açık kaynak araç.
-- **[cinecode](https://star-signal.winternai.workers.dev/repos/cinecode/)** — Bir filmi sahne sahne kodlamak ve her karenin nasıl çizildiğini ajanla birlikte değiştirmek isteyenler için uygun.
+- **[bloodshot](https://starsignal.wintern.dev/repos/bloodshot/)** — tıklamak yerine kodla film yazdığınız, Blood dilinde tek ~5 MB'lık yerel ikili dosyaya derlenen kod-öncelikli film stüdyosu.
+- **[motionscript](https://starsignal.wintern.dev/repos/motionscript/)** — JavaScript ve TypeScript sahnelerini videoya dönüştüren komut satırı aracı.
+- **[motionmaxxing](https://starsignal.wintern.dev/repos/motionmaxxing/)** — Bir kodlama ajanıyla hareketli grafik hazırlarken sahne düzeni ve animasyon zamanlaması konusunda tasarım rehberliği arıyorsanız.
+- **[openfilm](https://starsignal.wintern.dev/repos/openfilm/)** — kodlama ajanını video ajanına çeviren, filmi HTML sayfaları ve düzenlenebilir film.html olarak yazan açık kaynak araç.
+- **[cinecode](https://starsignal.wintern.dev/repos/cinecode/)** — Bir filmi sahne sahne kodlamak ve her karenin nasıl çizildiğini ajanla birlikte değiştirmek isteyenler için uygun.
 
 ## Karar özeti
 - ✅ **Kullan:** HTML/CSS bilen ekiplerle; ajanlarla otomatik/ölçekli video üretiminde; CI'da deterministik motion graphics'te; marka videolarını kod olarak versiyonlamak istediğinde

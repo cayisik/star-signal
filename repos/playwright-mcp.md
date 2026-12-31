@@ -57,9 +57,9 @@ Playwright MCP, bir MCP istemcisine tarayıcı kontrol araçları verir. Ajan sa
 
 ## Alternatifler
 
-- **[jev-ultrafast](https://star-signal.winternai.workers.dev/repos/jev-ultrafast/)** — Ekrana bakmadan, numaralı sayfa elemanları arasından seçim yapan hızlı web ajanı.
-- **[playwright-cli](https://star-signal.winternai.workers.dev/repos/playwright-cli/)** — kodlama ajanları için Playwright tarayıcı kontrol CLI’si.
-- **[ui-harness](https://star-signal.winternai.workers.dev/repos/ui-harness/)** — Chrome ve yerel Mac uygulamalarını MCP üzerinden yöneten araç.
+- **[jev-ultrafast](https://starsignal.wintern.dev/repos/jev-ultrafast/)** — Ekrana bakmadan, numaralı sayfa elemanları arasından seçim yapan hızlı web ajanı.
+- **[playwright-cli](https://starsignal.wintern.dev/repos/playwright-cli/)** — kodlama ajanları için Playwright tarayıcı kontrol CLI’si.
+- **[ui-harness](https://starsignal.wintern.dev/repos/ui-harness/)** — Chrome ve yerel Mac uygulamalarını MCP üzerinden yöneten araç.
 
 ## Karar özeti
 - ✅ **Kullan:** Zengin browser context’i, yapılandırılmış sayfa keşfi ve uzun süreli MCP iş akışı önemliyse.

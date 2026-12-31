@@ -44,8 +44,8 @@ Resmi (Rust) Firecrawl Local'daki dört komutu — `scrape`, `crawl`, `map`, `se
 
 ## Alternatifler
 
-- **[scrapling](https://star-signal.winternai.workers.dev/repos/scrapling/)** — tek istekten tam ölçekli taramaya kadar her şeyi tek Python kütüphanesinde toplayan, kendini onaran seçicileri olan kazıma çerçevesi.
-- **[RustXNG](https://star-signal.winternai.workers.dev/repos/RustXNG/)** — Arama sonuçlarını birleştiren ve web sayfalarından metin çıkaran Rust sunucusu.
+- **[scrapling](https://starsignal.wintern.dev/repos/scrapling/)** — tek istekten tam ölçekli taramaya kadar her şeyi tek Python kütüphanesinde toplayan, kendini onaran seçicileri olan kazıma çerçevesi.
+- **[RustXNG](https://starsignal.wintern.dev/repos/RustXNG/)** — Arama sonuçlarını birleştiren ve web sayfalarından metin çıkaran Rust sunucusu.
 
 ## Karar özeti
 - ✅ **Kullan:** Blood dilini merak ediyorsan, statik sayfalarda hız/benchmark deneyi yapmak istiyorsan ya da resmi Local'e hafif bir alternatif denemek istiyorsan (`FIRECRAWL_CLOUD=off` ile).

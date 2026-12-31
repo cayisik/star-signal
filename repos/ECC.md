@@ -53,9 +53,9 @@ Kendisini "agent harness performans optimizasyon sistemi" olarak tanımlıyor: b
 
 ## Alternatifler
 
-- **[101-percent-of-astra-6.3](https://star-signal.winternai.workers.dev/repos/101-percent-of-astra-6.3/)** — Codex için 16 beceri ve ayrı bir Astra profili.
-- **[agent-skills](https://star-signal.winternai.workers.dev/repos/agent-skills/)** — AI kodlama ajanları için yazılım yaşam döngüsü becerileri.
-- **[superpowers](https://star-signal.winternai.workers.dev/repos/superpowers/)** — Kodlama ajanıyla gereksinimleri netleştirmek, testleri uygulamadan önce yazmak ve planı adım adım hayata geçirmek isteyen ekipler için uygun.
+- **[101-percent-of-astra-6.3](https://starsignal.wintern.dev/repos/101-percent-of-astra-6.3/)** — Codex için 16 beceri ve ayrı bir Astra profili.
+- **[agent-skills](https://starsignal.wintern.dev/repos/agent-skills/)** — AI kodlama ajanları için yazılım yaşam döngüsü becerileri.
+- **[superpowers](https://starsignal.wintern.dev/repos/superpowers/)** — Kodlama ajanıyla gereksinimleri netleştirmek, testleri uygulamadan önce yazmak ve planı adım adım hayata geçirmek isteyen ekipler için uygun.
 
 ## Karar özeti
 - ✅ **Kullan:** Ajan iş akışını uçtan uca standartlaştırmak istiyorsan ve modülleri tek tek seçip güvenlik kurallarını denetleyecek vaktin varsa.

@@ -41,7 +41,7 @@ viral-hook-launch, bir web sitesi linkini alıp yaklaşık 7 saniyelik, 1920×10
 
 ## Alternatifler
 
-- **[video-shotcraft](https://star-signal.winternai.workers.dev/repos/video-shotcraft/)** — Claude Code ve Codex için, gerçek ekran görüntülerinden Remotion ile düzenlenebilir ürün tanıtım filmi yapan ajan becerisi.
+- **[video-shotcraft](https://starsignal.wintern.dev/repos/video-shotcraft/)** — Claude Code ve Codex için, gerçek ekran görüntülerinden Remotion ile düzenlenebilir ürün tanıtım filmi yapan ajan becerisi.
 
 ## Karar özeti
 - ✅ **Kullan:** Kendi ürününüzün sitesi için, ajana istem verip 7 saniyelik hızlı kesimli lansman filmi almak istiyorsanız; `brand.json` düzeltmesini ve sessiz filime kendi sesinizi eklemeyi kabul ediyorsanız.

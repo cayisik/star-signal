@@ -55,7 +55,7 @@ Tek bir `CLAUDE.md` dosyası. Andrej Karpathy'nin LLM'lerin kod yazarken yaptı�
 
 ## Alternatifler
 
-- **[ponytail](https://star-signal.winternai.workers.dev/repos/ponytail/)** — Ajanın yeni kod yazmadan önce daha basit bir çözüm aramasını istiyorsanız tek dosyalık bir yaklaşım sunar.
+- **[ponytail](https://starsignal.wintern.dev/repos/ponytail/)** — Ajanın yeni kod yazmadan önce daha basit bir çözüm aramasını istiyorsanız tek dosyalık bir yaklaşım sunar.
 
 ## Karar özeti
 - ✅ **Kullan:** Kendi ajan davranış dosyanı yazarken ilham almak ve iyi teşhis edilmiş ilkeleri uyarlamak için; lisansı ticari kullanıma engel olmayacak şekilde ele alacaksan.

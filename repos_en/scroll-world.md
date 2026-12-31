@@ -40,8 +40,8 @@ This is a "skill" package built for Claude Code, Codex, and `SKILL.md`-compatibl
 
 ## Alternatives
 
-- **[scroll-craft](https://star-signal.winternai.workers.dev/en/repos/scroll-craft/)** — A skill that teaches AI agents to design distinctive, scroll-driven web pages.
-- **[juliobsz-skills](https://star-signal.winternai.workers.dev/en/repos/juliobsz-skills/)** — an agent skill that builds award-caliber websites from a one-line brief.
+- **[scroll-craft](https://starsignal.wintern.dev/en/repos/scroll-craft/)** — A skill that teaches AI agents to design distinctive, scroll-driven web pages.
+- **[juliobsz-skills](https://starsignal.wintern.dev/en/repos/juliobsz-skills/)** — an agent skill that builds award-caliber websites from a one-line brief.
 
 ## Verdict summary
 - ✅ **Use if:** You want an impressive landing page prototype for a brand with physical spaces, and AI image/video generation budgets (at least tens of dollars) plus wait times aren't an issue; you want to set it up with Claude Code/Codex and adopt the frame-aligned seam and cost-gate workflow directly.

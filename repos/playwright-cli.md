@@ -54,9 +54,9 @@ Playwright CLI, ajanın terminal komutlarıyla gerçek bir tarayıcı açıp say
 
 ## Alternatifler
 
-- **[jev-ultrafast](https://star-signal.winternai.workers.dev/repos/jev-ultrafast/)** — Ekrana bakmadan, numaralı sayfa elemanları arasından seçim yapan hızlı web ajanı.
-- **[playwright-mcp](https://star-signal.winternai.workers.dev/repos/playwright-mcp/)** — MCP üzerinden Playwright tarayıcı otomasyonu.
-- **[ui-harness](https://star-signal.winternai.workers.dev/repos/ui-harness/)** — Chrome ve yerel Mac uygulamalarını MCP üzerinden yöneten araç.
+- **[jev-ultrafast](https://starsignal.wintern.dev/repos/jev-ultrafast/)** — Ekrana bakmadan, numaralı sayfa elemanları arasından seçim yapan hızlı web ajanı.
+- **[playwright-mcp](https://starsignal.wintern.dev/repos/playwright-mcp/)** — MCP üzerinden Playwright tarayıcı otomasyonu.
+- **[ui-harness](https://starsignal.wintern.dev/repos/ui-harness/)** — Chrome ve yerel Mac uygulamalarını MCP üzerinden yöneten araç.
 
 ## Karar özeti
 - ✅ **Kullan:** Kodlama ajanının yerel/staging web uygulamasını tarayıcıda açıp test etmesi, incelemesi ve kanıt toplaması gerekiyorsa.

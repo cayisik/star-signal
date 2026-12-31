@@ -49,7 +49,7 @@ Klasik Git, saatlerce çalışıp tek push yapan insanlar için tasarlandı; bin
 
 ## Alternatifler
 
-- **[git-mq](https://star-signal.winternai.workers.dev/repos/git-mq/)** — Paralel Git çalışmalarını test ederek ana dala sırayla alır.
+- **[git-mq](https://starsignal.wintern.dev/repos/git-mq/)** — Paralel Git çalışmalarını test ederek ana dala sırayla alır.
 
 ## Karar özeti
 - ✅ **Kullan:** Onlarca/yüzlerce ajanı aynı dalda çalıştırıyorsan; sunucu merkezli landing ve çakışma çözümü arıyorsan; ajan kimlik/politika yönetimi istiyorsan; lisansı hukukla netleştirebiliyorsan; erken aşama riskini kabul ediyorsan.

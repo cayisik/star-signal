@@ -43,7 +43,7 @@ Bir Agent Skill (Claude Code/Codex'te plugin, diğer ajanlarda `npx skills`): aj
 
 ## Alternatifler
 
-- **[ACE-Music-V1-Flash](https://star-signal.winternai.workers.dev/repos/ACE-Music-V1-Flash/)** — Metin ve şarkı sözlerinden yerel müzik üretimi.
+- **[ACE-Music-V1-Flash](https://starsignal.wintern.dev/repos/ACE-Music-V1-Flash/)** — Metin ve şarkı sözlerinden yerel müzik üretimi.
 
 ## Karar özeti
 - ✅ **Kullan:** Oyun/videoya enstrümantal fon müziği üretip MIDI/stem olarak düzenlemek, loop noktalarını motora gömmek ve lisansı temiz CC0 bankalarla atıfsız kullanmak istiyorsanız; sonucu kulağınızla yargılamaya hazırsanız.

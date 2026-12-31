@@ -42,10 +42,10 @@ FrancoEscob/toolkit-video-ia is a skill and tool kit that turns your computer in
 
 ## Alternatives
 
-- **[Concat](https://star-signal.winternai.workers.dev/en/repos/Concat/)** — Edit on a local timeline and delegate selected operations to an agent via MCP.
-- **[editonny](https://star-signal.winternai.workers.dev/en/repos/editonny/)** — Local, conversation-driven video editing skill for Claude Code and Codex.
-- **[scarlet](https://star-signal.winternai.workers.dev/en/repos/scarlet/)** — an open-source AI video editor that cuts by conversation and lets you review every change against the original.
-- **[ffmpeg-skill](https://star-signal.winternai.workers.dev/en/repos/ffmpeg-skill/)** — Agent Skill giving coding agents local FFmpeg video editing, subtitles, and platform-ready exports.
+- **[Concat](https://starsignal.wintern.dev/en/repos/Concat/)** — Edit on a local timeline and delegate selected operations to an agent via MCP.
+- **[editonny](https://starsignal.wintern.dev/en/repos/editonny/)** — Local, conversation-driven video editing skill for Claude Code and Codex.
+- **[scarlet](https://starsignal.wintern.dev/en/repos/scarlet/)** — an open-source AI video editor that cuts by conversation and lets you review every change against the original.
+- **[ffmpeg-skill](https://starsignal.wintern.dev/en/repos/ffmpeg-skill/)** — Agent Skill giving coding agents local FFmpeg video editing, subtitles, and platform-ready exports.
 
 ## Verdict summary
 - ✅ **Use:** If you produce Spanish-language content or working with Spanish guides is fine for you; if you want to cut, caption and animate reels, podcast clips and social media videos locally with Claude Code/Codex; if you can afford the 3 GB setup and an immature, single-person project.

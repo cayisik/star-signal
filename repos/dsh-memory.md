@@ -43,8 +43,8 @@ Lingshu, DSH oturumlarındaki konuşmaları düz markdown dosyalarından oluşan
 
 ## Alternatifler
 
-- **[dsh-auto-memory](https://star-signal.winternai.workers.dev/repos/dsh-auto-memory/)** — DSH içinde konuşmayı izleyip geçmiş bilgileri gerektiğinde otomatik olarak geri getiren bir bellek katmanı arıyorsanız.
-- **[dsh-memento](https://star-signal.winternai.workers.dev/repos/dsh-memento/)** — DSH oturumları arasında taşınacak bilgileri onaylamak, bellek bütçesini sınırlamak ve kayıtları yerel SQLite veritabanında denetlemek istiyorsanız.
+- **[dsh-auto-memory](https://starsignal.wintern.dev/repos/dsh-auto-memory/)** — DSH içinde konuşmayı izleyip geçmiş bilgileri gerektiğinde otomatik olarak geri getiren bir bellek katmanı arıyorsanız.
+- **[dsh-memento](https://starsignal.wintern.dev/repos/dsh-memento/)** — DSH oturumları arasında taşınacak bilgileri onaylamak, bellek bütçesini sınırlamak ve kayıtları yerel SQLite veritabanında denetlemek istiyorsanız.
 
 ## Karar özeti
 - ✅ **Kullan:** Yerel, denetlenebilir, düz metin hafıza; çok hostlu ajan düzeni; katmanlı izin ve "kanıtla yazma" disiplini.

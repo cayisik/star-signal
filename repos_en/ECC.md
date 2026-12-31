@@ -53,9 +53,9 @@ Related source — [COMMANDS-QUICK-REF.md](https://github.com/affaan-m/ECC/blob/
 
 ## Alternatives
 
-- **[101-percent-of-astra-6.3](https://star-signal.winternai.workers.dev/en/repos/101-percent-of-astra-6.3/)** — 16 Codex skills and a separate Astra profile.
-- **[agent-skills](https://star-signal.winternai.workers.dev/en/repos/agent-skills/)** — software lifecycle skills for AI coding agents.
-- **[superpowers](https://star-signal.winternai.workers.dev/en/repos/superpowers/)** — For teams that want to clarify requirements, write tests first and implement a plan in stages with a coding agent.
+- **[101-percent-of-astra-6.3](https://starsignal.wintern.dev/en/repos/101-percent-of-astra-6.3/)** — 16 Codex skills and a separate Astra profile.
+- **[agent-skills](https://starsignal.wintern.dev/en/repos/agent-skills/)** — software lifecycle skills for AI coding agents.
+- **[superpowers](https://starsignal.wintern.dev/en/repos/superpowers/)** — For teams that want to clarify requirements, write tests first and implement a plan in stages with a coding agent.
 
 ## Verdict summary
 - ✅ **Use if:** You want to standardize your agent workflow end-to-end and have time to cherry-pick individual modules and audit the security rules.

@@ -43,7 +43,7 @@ Try your usual rename and go-to-definition shortcuts on a small project before o
 
 ## Alternatives
 
-- **[rscode](https://star-signal.winternai.workers.dev/en/repos/rscode/)** — a native, Electron-free rewrite of Visual Studio Code in Rust.
+- **[rscode](https://starsignal.wintern.dev/en/repos/rscode/)** — a native, Electron-free rewrite of Visual Studio Code in Rust.
 
 ## Verdict summary
 - ✅ **Use:** If you are used to IntelliJ shortcuts, want to try a lightweight/multi-tool-in-one-window setup, and are open to testing an experimental project on a small repo; or if you want to inspect a Rust/Tauri desktop IDE architecture or give early feedback.

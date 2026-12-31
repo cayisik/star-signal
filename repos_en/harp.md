@@ -56,9 +56,9 @@ Related source — [FAQ.md](https://github.com/dominikmartn/harp/blob/31eed50bae
 
 ## Alternatives
 
-- **[cmux](https://star-signal.winternai.workers.dev/en/repos/cmux/)** — Ghostty-based macOS terminal for AI coding agents.
-- **[omux](https://star-signal.winternai.workers.dev/en/repos/omux/)** — native terminal for managing fleets of Claude Code and Codex sessions on Mac.
-- **[herdr](https://star-signal.winternai.workers.dev/en/repos/herdr/)** — terminal workspace where coding agents live.
+- **[cmux](https://starsignal.wintern.dev/en/repos/cmux/)** — Ghostty-based macOS terminal for AI coding agents.
+- **[omux](https://starsignal.wintern.dev/en/repos/omux/)** — native terminal for managing fleets of Claude Code and Codex sessions on Mac.
+- **[herdr](https://starsignal.wintern.dev/en/repos/herdr/)** — terminal workspace where coding agents live.
 
 ## Verdict summary
 - ✅ **Use:** Users who want to manage multiple Claude Code/Codex sessions in a single view on macOS and accept the risks of an early-stage unofficial fork.

@@ -47,8 +47,8 @@ DeepSeek Harness (DSH) için yazılmış bir eklenti: DSH'yi "bot ekibine" çevi
 
 ## Alternatifler
 
-- **[dsh-workflow](https://star-signal.winternai.workers.dev/repos/dsh-workflow/)** — DSH'nin tek seferlik çoklu ajan çağrısını kalıcı ve yönetilebilir iş akışlarına çeviren orkestrasyon katmanı.
-- **[dsh-web](https://star-signal.winternai.workers.dev/repos/dsh-web/)** — DSH Web GUI'yi görev panosu, cron otomasyonu, ajan takımları ve CDP tarayıcı görünümüyle kurumsallaştıran eklenti ailesi.
+- **[dsh-workflow](https://starsignal.wintern.dev/repos/dsh-workflow/)** — DSH'nin tek seferlik çoklu ajan çağrısını kalıcı ve yönetilebilir iş akışlarına çeviren orkestrasyon katmanı.
+- **[dsh-web](https://starsignal.wintern.dev/repos/dsh-web/)** — DSH Web GUI'yi görev panosu, cron otomasyonu, ajan takımları ve CDP tarayıcı görünümüyle kurumsallaştıran eklenti ailesi.
 
 ## Karar özeti
 - ✅ **Kullan:** DSH kullanıyorsan ve kalıcı bot ekibi/grup sohbeti istiyorsan; Windows'ta kurulum kolaylığı önemliyse; Office üretimi ve MCP yeteneklerini botlara dağıtmak istiyorsan; 0.2 preview olduğunu bilerek geri bildirim vereceksen.

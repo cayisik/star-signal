@@ -42,11 +42,11 @@ herdr is a terminal multiplexer that hosts terminal-based coding agents (Claude 
 
 ## Alternatives
 
-- **[cmux](https://star-signal.winternai.workers.dev/en/repos/cmux/)** — Ghostty-based macOS terminal for AI coding agents.
-- **[harp](https://star-signal.winternai.workers.dev/en/repos/harp/)** — macOS terminal for monitoring Claude Code and Codex sessions in a single sidebar.
-- **[omux](https://star-signal.winternai.workers.dev/en/repos/omux/)** — native terminal for managing fleets of Claude Code and Codex sessions on Mac.
-- **[freemux](https://star-signal.winternai.workers.dev/en/repos/freemux/)** — A Rust terminal interface for coordinating coding agents.
-- **[orca](https://star-signal.winternai.workers.dev/en/repos/orca/)** — An open-source agent IDE for running and managing multiple coding agents in parallel.
+- **[cmux](https://starsignal.wintern.dev/en/repos/cmux/)** — Ghostty-based macOS terminal for AI coding agents.
+- **[harp](https://starsignal.wintern.dev/en/repos/harp/)** — macOS terminal for monitoring Claude Code and Codex sessions in a single sidebar.
+- **[omux](https://starsignal.wintern.dev/en/repos/omux/)** — native terminal for managing fleets of Claude Code and Codex sessions on Mac.
+- **[freemux](https://starsignal.wintern.dev/en/repos/freemux/)** — A Rust terminal interface for coordinating coding agents.
+- **[orca](https://starsignal.wintern.dev/en/repos/orca/)** — An open-source agent IDE for running and managing multiple coding agents in parallel.
 
 ## Verdict summary
 - ✅ **Use:** If you run 2+ coding agents in parallel in the terminal, spend your day wondering "which agent is stuck," run agents on remote machines over SSH, and can handle rapid pre-1.0 churn.

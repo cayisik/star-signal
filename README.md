@@ -6,9 +6,9 @@
 
 Star Signal is a hand-written archive of open-source GitHub repository reviews in Turkish and English. Every repository is read in context and documented with what it actually does, who it helps, where it falls short, and a clear **Ship / Skip** verdict.
 
-- **Live site:** [star-signal.winternai.workers.dev](https://star-signal.winternai.workers.dev/en/) ([Turkish](https://star-signal.winternai.workers.dev/))
-- **MCP endpoint:** `https://star-signal.winternai.workers.dev/mcp`
-- **MCP setup guide:** [English](https://star-signal.winternai.workers.dev/en/mcp-setup/) · [Turkish](https://star-signal.winternai.workers.dev/mcp-kurulum/)
+- **Live site:** [starsignal.wintern.dev](https://starsignal.wintern.dev/en/) ([Turkish](https://starsignal.wintern.dev/))
+- **MCP endpoint:** `https://starsignal.wintern.dev/mcp`
+- **MCP setup guide:** [English](https://starsignal.wintern.dev/en/mcp-setup/) · [Turkish](https://starsignal.wintern.dev/mcp-kurulum/)
 - **Repository:** [github.com/cayisik/star-signal](https://github.com/cayisik/star-signal)
 
 ---
@@ -35,7 +35,7 @@ Star counts measure hype, not utility. Star Signal evaluates repositories by wha
 
 Star Signal exposes a remote **Model Context Protocol (MCP)** server so your AI agents can search the archive, read full Markdown reviews, inspect themes, and pull top-starred picks without leaving your workflow.
 
-- **Endpoint:** `https://star-signal.winternai.workers.dev/mcp`
+- **Endpoint:** `https://starsignal.wintern.dev/mcp`
 - **Transport:** Streamable HTTP (`POST /mcp`, JSON-RPC 2.0)
 - **Access:** Stateless, read-only, no authentication or token required, free
 
@@ -50,21 +50,21 @@ Star Signal exposes a remote **Model Context Protocol (MCP)** server so your AI 
 
 ### How to Connect
 
-**Easiest path:** Click **Copy prompt** on the [homepage](https://star-signal.winternai.workers.dev/en/) or copy the setup prompt from the [MCP setup guide](https://star-signal.winternai.workers.dev/en/mcp-setup/) and paste it directly into your agent.
+**Easiest path:** Click **Copy prompt** on the [homepage](https://starsignal.wintern.dev/en/) or copy the setup prompt from the [MCP setup guide](https://starsignal.wintern.dev/en/mcp-setup/) and paste it directly into your agent.
 
 Or add it manually per client:
 
 **Claude Code**
 
 ```sh
-claude mcp add --transport http star-signal https://star-signal.winternai.workers.dev/mcp
+claude mcp add --transport http star-signal https://starsignal.wintern.dev/mcp
 ```
 
 **Codex** (`~/.codex/config.toml`)
 
 ```toml
 [mcp_servers.star-signal]
-url = "https://star-signal.winternai.workers.dev/mcp"
+url = "https://starsignal.wintern.dev/mcp"
 ```
 
 **Antigravity** (`~/.gemini/config/mcp_config.json`)
@@ -73,7 +73,7 @@ url = "https://star-signal.winternai.workers.dev/mcp"
 {
   "mcpServers": {
     "star-signal": {
-      "serverUrl": "https://star-signal.winternai.workers.dev/mcp",
+      "serverUrl": "https://starsignal.wintern.dev/mcp",
       "disabled": false
     }
   }
@@ -88,7 +88,7 @@ url = "https://star-signal.winternai.workers.dev/mcp"
   "mcp": {
     "star-signal": {
       "type": "remote",
-      "url": "https://star-signal.winternai.workers.dev/mcp",
+      "url": "https://starsignal.wintern.dev/mcp",
       "enabled": true
     }
   }
@@ -101,7 +101,7 @@ url = "https://star-signal.winternai.workers.dev/mcp"
 {
   "mcpServers": {
     "star-signal": {
-      "url": "https://star-signal.winternai.workers.dev/mcp"
+      "url": "https://starsignal.wintern.dev/mcp"
     }
   }
 }
@@ -109,7 +109,7 @@ url = "https://star-signal.winternai.workers.dev/mcp"
 
 **T3 Code**
 
-Add a remote MCP server from the MCP servers screen using name `star-signal` and URL `https://star-signal.winternai.workers.dev/mcp`.
+Add a remote MCP server from the MCP servers screen using name `star-signal` and URL `https://starsignal.wintern.dev/mcp`.
 
 ### Example Prompt
 

@@ -53,10 +53,10 @@ Related source — [PRODUCT.md](https://github.com/soumatheusgomes/editonny/blob
 
 ## Alternatives
 
-- **[Concat](https://star-signal.winternai.workers.dev/en/repos/Concat/)** — Edit on a local timeline and delegate selected operations to an agent via MCP.
-- **[scarlet](https://star-signal.winternai.workers.dev/en/repos/scarlet/)** — an open-source AI video editor that cuts by conversation and lets you review every change against the original.
-- **[toolkit-video-ia](https://star-signal.winternai.workers.dev/en/repos/toolkit-video-ia/)** — a Spanish-language agent kit that turns Claude Code into a local video editor and copies/applies 106 ready-made styles.
-- **[ffmpeg-skill](https://star-signal.winternai.workers.dev/en/repos/ffmpeg-skill/)** — Agent Skill giving coding agents local FFmpeg video editing, subtitles, and platform-ready exports.
+- **[Concat](https://starsignal.wintern.dev/en/repos/Concat/)** — Edit on a local timeline and delegate selected operations to an agent via MCP.
+- **[scarlet](https://starsignal.wintern.dev/en/repos/scarlet/)** — an open-source AI video editor that cuts by conversation and lets you review every change against the original.
+- **[toolkit-video-ia](https://starsignal.wintern.dev/en/repos/toolkit-video-ia/)** — a Spanish-language agent kit that turns Claude Code into a local video editor and copies/applies 106 ready-made styles.
+- **[ffmpeg-skill](https://starsignal.wintern.dev/en/repos/ffmpeg-skill/)** — Agent Skill giving coding agents local FFmpeg video editing, subtitles, and platform-ready exports.
 
 ## Verdict summary
 - ✅ **Use if:** You prefer local processing, use Claude Code/Codex, and can handle setup and output verification yourself.

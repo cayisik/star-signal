@@ -63,7 +63,7 @@ Ekran görüntüsüne göre karar veren bir araçla erişilebilirlik ağacını 
 
 ## Alternatifler
 
-- **[ui-harness](https://star-signal.winternai.workers.dev/repos/ui-harness/)** — Chrome ve yerel Mac uygulamalarını MCP üzerinden yöneten araç.
+- **[ui-harness](https://starsignal.wintern.dev/repos/ui-harness/)** — Chrome ve yerel Mac uygulamalarını MCP üzerinden yöneten araç.
 
 ## Karar özeti
 - ✅ **Kullan:** Masaüstü ajanını gözetim altında çalıştıracaksanız.

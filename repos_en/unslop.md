@@ -42,9 +42,9 @@ unslop is not an application library; it is a skill made up of instructions and 
 
 ## Alternatives
 
-- **[anti-slop](https://star-signal.winternai.workers.dev/en/repos/anti-slop/)** — Use one set of rules to flag generic patterns in both interface design and written copy.
-- **[hallmark](https://star-signal.winternai.workers.dev/en/repos/hallmark/)** — Pick a starting theme and check the resulting screen against design rules in the browser.
-- **[impeccable](https://star-signal.winternai.workers.dev/en/repos/impeccable/)** — Audit the visual hierarchy of an existing interface and apply targeted corrections with separate commands.
+- **[anti-slop](https://starsignal.wintern.dev/en/repos/anti-slop/)** — Use one set of rules to flag generic patterns in both interface design and written copy.
+- **[hallmark](https://starsignal.wintern.dev/en/repos/hallmark/)** — Pick a starting theme and check the resulting screen against design rules in the browser.
+- **[impeccable](https://starsignal.wintern.dev/en/repos/impeccable/)** — Audit the visual hierarchy of an existing interface and apply targeted corrections with separate commands.
 
 ## Verdict summary
 - ✅ **Use if:** An agent-generated screen screams "AI made this" and plain prompts aren't enough; you want an audit and direction sign-off first, followed by a nine-pass cleanup that preserves content; you use Claude Code, Codex, or Antigravity.

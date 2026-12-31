@@ -57,9 +57,9 @@ fcode bir arka plan hizmetiyle çalışır. Terminalde açtığın oturum bu hiz
 
 ## Alternatifler
 
-- **[jcode](https://star-signal.winternai.workers.dev/repos/jcode/)** — Rust ile yazılmış, kaynak verimliliğine odaklı terminal AI coding agent harness'ı.
-- **[lumo-code](https://star-signal.winternai.workers.dev/repos/lumo-code/)** — Terminalde veri maskeleme ve değişiklik inceleme sunan kod ajanı.
-- **[a0lite](https://star-signal.winternai.workers.dev/repos/a0lite/)** — Python standart kütüphanesiyle çalışan terminal ajanı.
+- **[jcode](https://starsignal.wintern.dev/repos/jcode/)** — Rust ile yazılmış, kaynak verimliliğine odaklı terminal AI coding agent harness'ı.
+- **[lumo-code](https://starsignal.wintern.dev/repos/lumo-code/)** — Terminalde veri maskeleme ve değişiklik inceleme sunan kod ajanı.
+- **[a0lite](https://starsignal.wintern.dev/repos/a0lite/)** — Python standart kütüphanesiyle çalışan terminal ajanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Aynı kodlama oturumunu birkaç arayüzde, kendi modelinle sürdürmek istiyorsan.

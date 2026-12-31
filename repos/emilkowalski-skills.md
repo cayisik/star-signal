@@ -44,8 +44,8 @@ Emil Kowalski'nin (Vercel ve Linear'da çalışmış; Sonner ve Vaul'un yazarı)
 
 ## Alternatifler
 
-- **[impeccable](https://star-signal.winternai.workers.dev/repos/impeccable/)** — Var olan bir arayüzün görsel hiyerarşisini inceletmek ve sorunları ayrı komutlarla düzeltmek istiyorsanız.
-- **[jakubkrehel-skills](https://star-signal.winternai.workers.dev/repos/jakubkrehel-skills/)** — arayüz kalitesini denetleyen, düzelten ve üreten 17 ajan becerisi.
+- **[impeccable](https://starsignal.wintern.dev/repos/impeccable/)** — Var olan bir arayüzün görsel hiyerarşisini inceletmek ve sorunları ayrı komutlarla düzeltmek istiyorsanız.
+- **[jakubkrehel-skills](https://starsignal.wintern.dev/repos/jakubkrehel-skills/)** — arayüz kalitesini denetleyen, düzelten ve üreten 17 ajan becerisi.
 
 ## Karar özeti
 - ✅ **Kullan:** Web/React/Expo/Swift ürününde animasyon ve arayüz kalitesini sistematik yükseltmek, ajana "zevk" kuralı dayatmak ve motion review'ını standartlaştırmak istiyorsan. MIT olduğu için fork'layıp kendi eşiklerinle uyarlayabiliyor, tek bir SKILL.md'yi projeye kopyalayabiliyorsan.

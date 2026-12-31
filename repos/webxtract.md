@@ -60,7 +60,7 @@ Makale metnini çıkarırken başlık, ara başlık ve son paragrafı kaynak say
 
 ## Alternatifler
 
-- **[RustXNG](https://star-signal.winternai.workers.dev/repos/RustXNG/)** — Arama sonuçlarını birleştiren ve web sayfalarından metin çıkaran Rust sunucusu.
+- **[RustXNG](https://starsignal.wintern.dev/repos/RustXNG/)** — Arama sonuçlarını birleştiren ve web sayfalarından metin çıkaran Rust sunucusu.
 
 ## Karar özeti
 - ✅ **Kullan:** Elindeki makale HTML’lerini yerel olarak metne dönüştürmek istiyorsan.

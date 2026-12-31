@@ -47,8 +47,8 @@ When reviewing historical results, identify what data was available on each trad
 
 ## Alternatives
 
-- **[daily_stock_analysis](https://star-signal.winternai.workers.dev/en/repos/daily_stock_analysis/)** — Multi-market LLM stock analysis system that pushes daily decision dashboards to chat and email channels.
-- **[Vibe-Trading](https://star-signal.winternai.workers.dev/en/repos/Vibe-Trading/)** — open-source trading workspace for natural-language research, backtesting, and (optionally) broker-connected autonomous trading.
+- **[daily_stock_analysis](https://starsignal.wintern.dev/en/repos/daily_stock_analysis/)** — Multi-market LLM stock analysis system that pushes daily decision dashboards to chat and email channels.
+- **[Vibe-Trading](https://starsignal.wintern.dev/en/repos/Vibe-Trading/)** — open-source trading workspace for natural-language research, backtesting, and (optionally) broker-connected autonomous trading.
 
 ## Verdict summary
 - ✅ **Use:** You want to build and backtest quantitative strategies for A股, screen factors, and monitor them via a single self-hosted service; and you can navigate Chinese documentation.

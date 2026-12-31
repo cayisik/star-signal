@@ -59,7 +59,7 @@ This is most useful when an agent would choose a design alone from a three-line 
 
 ## Alternatives
 
-- **[html-canvas](https://star-signal.winternai.workers.dev/en/repos/html-canvas/)** — a local board for comparing and annotating interactive HTML prototypes.
+- **[html-canvas](https://starsignal.wintern.dev/en/repos/html-canvas/)** — a local board for comparing and annotating interactive HTML prototypes.
 
 ## Verdict summary
 - ✅ **Use:** If you want an agent to show concrete interface options before it codes.

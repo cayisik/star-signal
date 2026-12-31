@@ -58,8 +58,8 @@ Edit identically named files in two projects. Check that session search results 
 
 ## Alternatives
 
-- **[claude-mem](https://star-signal.winternai.workers.dev/en/repos/claude-mem/)** — memory system that records agent sessions, compresses them with AI, and injects relevant context into subsequent sessions.
-- **[agentmemory](https://star-signal.winternai.workers.dev/en/repos/agentmemory/)** — local memory server providing persistent cross-session memory for AI coding agents.
+- **[claude-mem](https://starsignal.wintern.dev/en/repos/claude-mem/)** — memory system that records agent sessions, compresses them with AI, and injects relevant context into subsequent sessions.
+- **[agentmemory](https://starsignal.wintern.dev/en/repos/agentmemory/)** — local memory server providing persistent cross-session memory for AI coding agents.
 
 ## Verdict summary
 - ✅ **Use:** If you will inspect Pi, omp or Codex sessions locally and manage sensitive data yourself.

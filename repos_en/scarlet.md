@@ -43,9 +43,9 @@ Scarlet is a Tauri 2 desktop AI video editor for macOS, Windows and Ubuntu (Rust
 
 ## Alternatives
 
-- **[Concat](https://star-signal.winternai.workers.dev/en/repos/Concat/)** — Edit on a local timeline and delegate selected operations to an agent via MCP.
-- **[editonny](https://star-signal.winternai.workers.dev/en/repos/editonny/)** — Local, conversation-driven video editing skill for Claude Code and Codex.
-- **[toolkit-video-ia](https://star-signal.winternai.workers.dev/en/repos/toolkit-video-ia/)** — a Spanish-language agent kit that turns Claude Code into a local video editor and copies/applies 106 ready-made styles.
+- **[Concat](https://starsignal.wintern.dev/en/repos/Concat/)** — Edit on a local timeline and delegate selected operations to an agent via MCP.
+- **[editonny](https://starsignal.wintern.dev/en/repos/editonny/)** — Local, conversation-driven video editing skill for Claude Code and Codex.
+- **[toolkit-video-ia](https://starsignal.wintern.dev/en/repos/toolkit-video-ia/)** — a Spanish-language agent kit that turns Claude Code into a local video editor and copies/applies 106 ready-made styles.
 
 ## Verdict summary
 - ✅ **Use:** If you want conversational retake/filler/dead-air cuts on talking-head, podcast or lecture footage, with every change reviewed against the original before it sticks, on your own model plan.

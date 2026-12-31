@@ -58,7 +58,7 @@ Kamerayı yana kaydırıp öndeki nesnenin arkasında açılan alanın nasıl do
 
 ## Alternatifler
 
-- **[playbanana3](https://star-signal.winternai.workers.dev/repos/playbanana3/)** — fotoğraf ve derinlik haritasından tarayıcıda 3B sahne.
+- **[playbanana3](https://starsignal.wintern.dev/repos/playbanana3/)** — fotoğraf ve derinlik haritasından tarayıcıda 3B sahne.
 
 ## Karar özeti
 - ✅ **Kullan:** WebGPU ve Blender ile özenli, tek görsel tabanlı bir demo hazırlayacak zamanın varsa.

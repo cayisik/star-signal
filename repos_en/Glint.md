@@ -43,8 +43,8 @@ Glint is a compact indicator app that sits in the notch (the black camera cutout
 
 ## Alternatives
 
-- **[notchling](https://star-signal.winternai.workers.dev/en/repos/notchling/)** — Mac desktop assistant that tracks coding sessions above your workspace.
-- **[patchbay](https://star-signal.winternai.workers.dev/en/repos/patchbay/)** — a local dashboard for live Claude Code, Codex and OpenCode sessions.
+- **[notchling](https://starsignal.wintern.dev/en/repos/notchling/)** — Mac desktop assistant that tracks coding sessions above your workspace.
+- **[patchbay](https://starsignal.wintern.dev/en/repos/patchbay/)** — a local dashboard for live Claude Code, Codex and OpenCode sessions.
 
 ## Verdict summary
 - ✅ **Use it:** Worth trying if you want a Turkish UI, local privacy, and an agent approval light in the notch; the Claude/Codex/Antigravity/Grok quartet is enough; and you're okay with the initial launch warning step.

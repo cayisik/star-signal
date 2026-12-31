@@ -60,7 +60,7 @@ The basic idea is not to replace all of Windows but to gather small information 
 
 ## Alternatives
 
-- **[smooth](https://star-signal.winternai.workers.dev/en/repos/smooth/)** — Rust desktop shell for Windows 11 that folds the taskbar, Start menu and window switcher into one glass bar.
+- **[smooth](https://starsignal.wintern.dev/en/repos/smooth/)** — Rust desktop shell for Windows 11 that folds the taskbar, Start menu and window switcher into one glass bar.
 
 ## Verdict summary
 - ✅ **Use:** If you want music, clipboard, notes and quick settings together in one small panel on Windows.

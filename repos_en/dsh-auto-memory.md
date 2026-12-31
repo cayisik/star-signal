@@ -44,8 +44,8 @@ Use the same term with different meanings in two workspaces. Start a new session
 
 ## Alternatives
 
-- **[dsh-memento](https://star-signal.winternai.workers.dev/en/repos/dsh-memento/)** — Choose this to approve what moves between DSH sessions, limit the memory budget and audit records in local SQLite storage.
-- **[dsh-memory](https://star-signal.winternai.workers.dev/en/repos/dsh-memory/)** — Review information extracted from DSH sessions as linked Markdown files you can inspect by hand.
+- **[dsh-memento](https://starsignal.wintern.dev/en/repos/dsh-memento/)** — Choose this to approve what moves between DSH sessions, limit the memory budget and audit records in local SQLite storage.
+- **[dsh-memory](https://starsignal.wintern.dev/en/repos/dsh-memory/)** — Review information extracted from DSH sessions as linked Markdown files you can inspect by hand.
 
 ## Verdict summary
 - ✅ **Use:** If you're willing to test in a backed-up profile, context continuity across long-running single-machine projects is critical, and you want local, free semantic retrieval.

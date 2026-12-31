@@ -61,7 +61,7 @@ Rustyard ayrıca bilgisayarında bulunan araçları tarayıp aday önerir. "Oxid
 
 ## Alternatifler
 
-- **[getfoss](https://star-signal.winternai.workers.dev/repos/getfoss/)** — Açık kaynak uygulamaları platforma göre listeleyen katalog.
+- **[getfoss](https://starsignal.wintern.dev/repos/getfoss/)** — Açık kaynak uygulamaları platforma göre listeleyen katalog.
 
 ## Karar özeti
 - ✅ **Kullan:** Bildiğin araçlara Rust alternatifi arıyor ve eksiklerini görerek denemek istiyorsan.

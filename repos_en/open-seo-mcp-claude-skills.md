@@ -40,8 +40,8 @@ A set of 8 Claude "skills" (`SKILL.md` instruction files) published by Ryze AI c
 
 ## Alternatives
 
-- **[claude-seo](https://star-signal.winternai.workers.dev/en/repos/claude-seo/)** — technical SEO, GEO/AEO, and site audits inside Claude Code with 26 sub-skills and 19 agents.
-- **[geo-check](https://star-signal.winternai.workers.dev/en/repos/geo-check/)** — A zero-dependency auditor that scores sites for search engines and AI crawlers.
+- **[claude-seo](https://starsignal.wintern.dev/en/repos/claude-seo/)** — technical SEO, GEO/AEO, and site audits inside Claude Code with 26 sub-skills and 19 agents.
+- **[geo-check](https://starsignal.wintern.dev/en/repos/geo-check/)** — A zero-dependency auditor that scores sites for search engines and AI crawlers.
 
 ## Verdict summary
 - ✅ **Use:** If you do SEO/GEO analysis with Claude Code and already have access to the Ryze ecosystem (or a trial plan); or if you want to use the skills strictly as Markdown instructions with your own metrics/CSV exports; if you want ready-made, readable, MIT-licensed workflow templates.

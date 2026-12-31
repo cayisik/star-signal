@@ -43,7 +43,7 @@ Compositor, Adobe Photoshop'a ücret ödemek istemeyen ama GIMP'in arayüzüne a
 
 ## Alternatifler
 
-- **[photocraft](https://star-signal.winternai.workers.dev/repos/photocraft/)** — Photoshop'un düzenini ve PSD dosyalarını koruyan, sıfırdan saf Rust ile yazılmış açık kaynak fotoğraf düzenleyici.
+- **[photocraft](https://starsignal.wintern.dev/repos/photocraft/)** — Photoshop'un düzenini ve PSD dosyalarını koruyan, sıfırdan saf Rust ile yazılmış açık kaynak fotoğraf düzenleyici.
 
 ## Karar özeti
 - ✅ **Kullan:** Apple silicon Mac + macOS 26 kullanıyorsan, işin ekran/RGB kompozisyon ve rötuşsa, Photoshop kısayollarına alışkınsan ve ücretsiz/açık kaynak + AI ajan entegrasyonu istiyorsan; PSD arşivini test edip kademeli geçiş yapacaksan.

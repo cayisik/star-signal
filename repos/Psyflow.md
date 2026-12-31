@@ -42,9 +42,9 @@ Psyflow, Mac'te tuşu basılı tutup konuşarak yazdıran açık kaynak dikte (d
 
 ## Alternatifler
 
-- **[betterwispr](https://star-signal.winternai.workers.dev/repos/betterwispr/)** — macOS için yerel dikte ve toplantı notları, 0.2 sürümü ücretli.
-- **[notype](https://star-signal.winternai.workers.dev/repos/notype/)** — Mac’te konuşmayı düzenleyip etkin metin alanına yazan dikte uygulaması.
-- **[openhoot](https://star-signal.winternai.workers.dev/repos/openhoot/)** — Mac’te İngilizce ve Çince çevrimdışı dikte.
+- **[betterwispr](https://starsignal.wintern.dev/repos/betterwispr/)** — macOS için yerel dikte ve toplantı notları, 0.2 sürümü ücretli.
+- **[notype](https://starsignal.wintern.dev/repos/notype/)** — Mac’te konuşmayı düzenleyip etkin metin alanına yazan dikte uygulaması.
+- **[openhoot](https://starsignal.wintern.dev/repos/openhoot/)** — Mac’te İngilizce ve Çince çevrimdışı dikte.
 
 ## Karar özeti
 - ✅ **Kullan:** Mac'te (M1+, macOS 14+) ücretsiz, cihaz üstü ve bulutsuz dikte istiyorsan; hassas metinleri asla buluta göndermeyeceksen ve kısa süreli Open Anyway adımını kabul ediyorsan.

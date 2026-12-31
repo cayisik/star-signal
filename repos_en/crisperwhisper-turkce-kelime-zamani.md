@@ -46,7 +46,7 @@ A verbatim speech-to-text pipeline that transcribes speech **as spoken**: filler
 
 ## Alternatives
 
-- **[cohere-asr.c](https://star-signal.winternai.workers.dev/en/repos/cohere-asr.c/)** — Local speech transcription with Cohere Transcribe 2 and Nano.
+- **[cohere-asr.c](https://starsignal.wintern.dev/en/repos/cohere-asr.c/)** — Local speech transcription with Cohere Transcribe 2 and Nano.
 
 ## Verdict summary
 - ✅ **Use:** You generate Turkish word-level subtitles/karaoke, have an NVIDIA card around 4 GB, want local/offline execution, and need verbatim output—provided you have verified that the license is suitable for commercial use.

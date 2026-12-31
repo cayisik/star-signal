@@ -59,7 +59,7 @@ Tern'i klasik terminalden ayıran asıl nokta kalıcılıktır. Pencere, telefon
 
 ## Alternatifler
 
-- **[cmux](https://star-signal.winternai.workers.dev/repos/cmux/)** — AI kodlama ajanları için Ghostty tabanlı macOS terminali.
+- **[cmux](https://starsignal.wintern.dev/repos/cmux/)** — AI kodlama ajanları için Ghostty tabanlı macOS terminali.
 
 ## Karar özeti
 - ✅ **Kullan:** Terminal, dosya ve ajanları kalıcı bir çalışma alanında birleştirip farklı cihazlardan açmak istiyorsan.

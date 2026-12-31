@@ -57,10 +57,10 @@ Related source — [CHANGELOG.md](https://github.com/manaflow-ai/cmux/blob/80801
 
 ## Alternatives
 
-- **[harp](https://star-signal.winternai.workers.dev/en/repos/harp/)** — macOS terminal for monitoring Claude Code and Codex sessions in a single sidebar.
-- **[omux](https://star-signal.winternai.workers.dev/en/repos/omux/)** — native terminal for managing fleets of Claude Code and Codex sessions on Mac.
-- **[herdr](https://star-signal.winternai.workers.dev/en/repos/herdr/)** — terminal workspace where coding agents live.
-- **[tern](https://star-signal.winternai.workers.dev/en/repos/tern/)** — A persistent terminal workspace with built-in file viewers.
+- **[harp](https://starsignal.wintern.dev/en/repos/harp/)** — macOS terminal for monitoring Claude Code and Codex sessions in a single sidebar.
+- **[omux](https://starsignal.wintern.dev/en/repos/omux/)** — native terminal for managing fleets of Claude Code and Codex sessions on Mac.
+- **[herdr](https://starsignal.wintern.dev/en/repos/herdr/)** — terminal workspace where coding agents live.
+- **[tern](https://starsignal.wintern.dev/en/repos/tern/)** — A persistent terminal workspace with built-in file viewers.
 
 ## Verdict summary
 - ✅ **Use:** You run multiple AI coding agents in separate panes on macOS and want notifications and CLI automation.

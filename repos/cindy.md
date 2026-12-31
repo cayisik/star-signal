@@ -46,9 +46,9 @@ Cindy, Electron masaüstü (macOS/Windows/Linux) ve Expo/React Native mobil (iOS
 
 ## Alternatifler
 
-- **[alma](https://star-signal.winternai.workers.dev/repos/alma/)** — herdr'da koşan kod ajanlarını sohbet gibi gösteren ve kendisi de çok sağlayıcılı ajan olan masaüstü + telefon istemcisi (harness — ajan iskeleti).
-- **[t3code](https://star-signal.winternai.workers.dev/repos/t3code/)** — Claude Code, Codex ve diğer kodlama ajanlarını her cihazdan yöneten açık kaynak kontrol düzlemi.
-- **[infinitary-apps](https://star-signal.winternai.workers.dev/repos/infinitary-apps/)** — Birden çok yapay zekâ ajanını yöneten masaüstü uygulaması.
+- **[alma](https://starsignal.wintern.dev/repos/alma/)** — herdr'da koşan kod ajanlarını sohbet gibi gösteren ve kendisi de çok sağlayıcılı ajan olan masaüstü + telefon istemcisi (harness — ajan iskeleti).
+- **[t3code](https://starsignal.wintern.dev/repos/t3code/)** — Claude Code, Codex ve diğer kodlama ajanlarını her cihazdan yöneten açık kaynak kontrol düzlemi.
+- **[infinitary-apps](https://starsignal.wintern.dev/repos/infinitary-apps/)** — Birden çok yapay zekâ ajanını yöneten masaüstü uygulaması.
 
 ## Karar özeti
 - ✅ **Kullan:** Farklı ajan altyapılarını ve modelleri tek masaüstü/mobil çalışma alanında birleştirmek, telefondan masaüstüne erişmek ve güçlü otomasyon/paralel ajan akışları istiyor; bulut ve telemetry tercihlerini bilinçli seçip yönetabiliyorsan.

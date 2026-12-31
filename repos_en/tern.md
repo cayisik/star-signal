@@ -59,7 +59,7 @@ Persistence is what separates Tern from an ordinary terminal. Window, phone and 
 
 ## Alternatives
 
-- **[cmux](https://star-signal.winternai.workers.dev/en/repos/cmux/)** — Ghostty-based macOS terminal for AI coding agents.
+- **[cmux](https://starsignal.wintern.dev/en/repos/cmux/)** — Ghostty-based macOS terminal for AI coding agents.
 
 ## Verdict summary
 - ✅ **Use:** If you want terminal, files and agents in one persistent workspace you can open from different devices.

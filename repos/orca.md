@@ -54,14 +54,14 @@ Orca, kendi aboneliklerinle kullandığın CLI kodlama ajanlarını (Claude Code
 
 ## Alternatifler
 
-- **[bento](https://star-signal.winternai.workers.dev/repos/bento/)** — Paralel kodlama ajanlarını ayrı Git çalışma dizinlerinde yöneten geliştirme ortamı.
-- **[t3code](https://star-signal.winternai.workers.dev/repos/t3code/)** — Claude Code, Codex ve diğer kodlama ajanlarını her cihazdan yöneten açık kaynak kontrol düzlemi.
-- **[freemux](https://star-signal.winternai.workers.dev/repos/freemux/)** — Kodlama ajanlarını tek terminalden yöneten Rust aracı.
-- **[herdr](https://star-signal.winternai.workers.dev/repos/herdr/)** — kodlama ajanlarının içinde yaşadığı terminal çalışma ortamı.
-- **[infinitary-apps](https://star-signal.winternai.workers.dev/repos/infinitary-apps/)** — Birden çok yapay zekâ ajanını yöneten masaüstü uygulaması.
-- **[OpenFactory](https://star-signal.winternai.workers.dev/repos/OpenFactory/)** — Farklı sağlayıcılardaki mevcut kodlama aboneliklerinizi tek terminalde toplayıp ajanlara iş dağıtmak istiyorsanız.
-- **[alma](https://star-signal.winternai.workers.dev/repos/alma/)** — herdr'da koşan kod ajanlarını sohbet gibi gösteren ve kendisi de çok sağlayıcılı ajan olan masaüstü + telefon istemcisi (harness — ajan iskeleti).
-- **[omux](https://star-signal.winternai.workers.dev/repos/omux/)** — Mac'te Claude Code ve Codex oturumlarını filo halinde yöneten yerel terminal.
+- **[bento](https://starsignal.wintern.dev/repos/bento/)** — Paralel kodlama ajanlarını ayrı Git çalışma dizinlerinde yöneten geliştirme ortamı.
+- **[t3code](https://starsignal.wintern.dev/repos/t3code/)** — Claude Code, Codex ve diğer kodlama ajanlarını her cihazdan yöneten açık kaynak kontrol düzlemi.
+- **[freemux](https://starsignal.wintern.dev/repos/freemux/)** — Kodlama ajanlarını tek terminalden yöneten Rust aracı.
+- **[herdr](https://starsignal.wintern.dev/repos/herdr/)** — kodlama ajanlarının içinde yaşadığı terminal çalışma ortamı.
+- **[infinitary-apps](https://starsignal.wintern.dev/repos/infinitary-apps/)** — Birden çok yapay zekâ ajanını yöneten masaüstü uygulaması.
+- **[OpenFactory](https://starsignal.wintern.dev/repos/OpenFactory/)** — Farklı sağlayıcılardaki mevcut kodlama aboneliklerinizi tek terminalde toplayıp ajanlara iş dağıtmak istiyorsanız.
+- **[alma](https://starsignal.wintern.dev/repos/alma/)** — herdr'da koşan kod ajanlarını sohbet gibi gösteren ve kendisi de çok sağlayıcılı ajan olan masaüstü + telefon istemcisi (harness — ajan iskeleti).
+- **[omux](https://starsignal.wintern.dev/repos/omux/)** — Mac'te Claude Code ve Codex oturumlarını filo halinde yöneten yerel terminal.
 
 ## Karar özeti
 - ✅ **Kullan:** Birden çok CLI ajanını paralel yönetmek, inceleme + bot + worktree'yi tek yerde toplamak, MIT ve çok platformlu bir çözüm istiyorsan; uzaktan/telefondan kontrol gerekiyorsa.

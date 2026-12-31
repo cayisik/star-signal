@@ -42,7 +42,7 @@ Darkline is a free, open-source, local-first PDF reader and editor written in Ru
 
 ## Alternatives
 
-- **[pdfcraft](https://star-signal.winternai.workers.dev/en/repos/pdfcraft/)** — open-source PDF reader and editor written from scratch in pure Rust.
+- **[pdfcraft](https://starsignal.wintern.dev/en/repos/pdfcraft/)** — open-source PDF reader and editor written from scratch in pure Rust.
 
 ## Verdict summary
 - ✅ **Use:** If you want account-less, upload-less, AI-less PDF work that keeps documents on your device — with real in-place editing, permanent redaction, PAdES signing and CLI/MCP automation, especially for sensitive documents or agent-assisted document work.

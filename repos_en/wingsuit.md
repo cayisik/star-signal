@@ -58,8 +58,8 @@ Compare bolding the first two rows with bolding headings. An explanatory row can
 
 ## Alternatives
 
-- **[dardo](https://star-signal.winternai.workers.dev/en/repos/dardo/)** — Run voice commands on a Mac through your existing Claude Code subscription.
-- **[open-voice-cursor](https://star-signal.winternai.workers.dev/en/repos/open-voice-cursor/)** — voice control for the Mac mouse and keyboard.
+- **[dardo](https://starsignal.wintern.dev/en/repos/dardo/)** — Run voice commands on a Mac through your existing Claude Code subscription.
+- **[open-voice-cursor](https://starsignal.wintern.dev/en/repos/open-voice-cursor/)** — voice control for the Mac mouse and keyboard.
 
 ## Verdict summary
 - ✅ **Use:** If you want to start and review multi-step Mac tasks by voice.

@@ -60,8 +60,8 @@ Compare the remote copy with the original after reconnection. Clipboard sync can
 
 ## Alternatives
 
-- **[Reminal](https://star-signal.winternai.workers.dev/en/repos/Reminal/)** — zero-port-forwarding remote access tool to manage any machine's terminal, windows, and desktop live from a browser.
-- **[tailremote](https://star-signal.winternai.workers.dev/en/repos/tailremote/)** — a 0.5 MB native remote desktop server that opens your desktop in any browser over Tailscale or LAN.
+- **[Reminal](https://starsignal.wintern.dev/en/repos/Reminal/)** — zero-port-forwarding remote access tool to manage any machine's terminal, windows, and desktop live from a browser.
+- **[tailremote](https://starsignal.wintern.dev/en/repos/tailremote/)** — a 0.5 MB native remote desktop server that opens your desktop in any browser over Tailscale or LAN.
 
 ## Verdict summary
 - ✅ **Use:** If you need desktop and terminal access across devices.

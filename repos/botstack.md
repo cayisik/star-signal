@@ -46,7 +46,7 @@ Aynı mesajı iki kanaldan gönderip yanıtların doğru konuşmaya döndüğün
 
 ## Alternatifler
 
-- **[Octop](https://star-signal.winternai.workers.dev/repos/Octop/)** — tek süreçte web konsolu, CLI, IM kanalları ve zamanlanmış görevleri çalıştıran çok kullanıcılı, kendi sunucunda barındırılan AI asistan platformu.
+- **[Octop](https://starsignal.wintern.dev/repos/Octop/)** — tek süreçte web konsolu, CLI, IM kanalları ve zamanlanmış görevleri çalıştıran çok kullanıcılı, kendi sunucunda barındırılan AI asistan platformu.
 
 ## Karar özeti
 - ✅ **Kullan:** Kendi Vercel hesabında, Composio araçlarıyla web/Slack/Telegram/iMessage'da koşan ve konuşmalar arası hatırlayan çok kanallı bir botu tek komutla ayağa kaldırmak istiyorsan ve Node 26.15+ kullanabiliyorsan.

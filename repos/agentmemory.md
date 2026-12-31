@@ -43,10 +43,10 @@ Bir kararın nasıl güncellendiğini iki oturumla sınayın. İlkinde eski test
 
 ## Alternatifler
 
-- **[claude-mem](https://star-signal.winternai.workers.dev/repos/claude-mem/)** — ajan oturumlarını kaydedip AI ile sıkıştıran ve sonraki oturumlara ilgili bağlamı enjekte eden hafıza sistemi.
-- **[avenoxbeyin](https://star-signal.winternai.workers.dev/repos/avenoxbeyin/)** — Obsidian kasasını Claude Code / Codex için kaynak gösteren kalıcı hafızaya çeviren "ikinci beyin".
-- **[cera](https://star-signal.winternai.workers.dev/repos/cera/)** — MCP ajanlarına kısa proje haritası, arşiv araması ve görev devri sunan yerel ortak bellek katmanı.
-- **[atel](https://star-signal.winternai.workers.dev/repos/atel/)** — Ajan oturumlarını proje bazında SQLite’a kaydeden araç.
+- **[claude-mem](https://starsignal.wintern.dev/repos/claude-mem/)** — ajan oturumlarını kaydedip AI ile sıkıştıran ve sonraki oturumlara ilgili bağlamı enjekte eden hafıza sistemi.
+- **[avenoxbeyin](https://starsignal.wintern.dev/repos/avenoxbeyin/)** — Obsidian kasasını Claude Code / Codex için kaynak gösteren kalıcı hafızaya çeviren "ikinci beyin".
+- **[cera](https://starsignal.wintern.dev/repos/cera/)** — MCP ajanlarına kısa proje haritası, arşiv araması ve görev devri sunan yerel ortak bellek katmanı.
+- **[atel](https://starsignal.wintern.dev/repos/atel/)** — Ajan oturumlarını proje bazında SQLite’a kaydeden araç.
 
 ## Karar özeti
 - ✅ **Kullan:** Birden çok kodlama ajanı kullanıyorsan ve oturumlar arası bağlam kaybı günlük iş akışını yavaşlatıyorsa; yerel-first, denetlenebilir ve maliyetsiz hafıza istiyorsan; viewer/audit ile neyin hatırlandığını kontrol etmeyi önemsiyorsan.

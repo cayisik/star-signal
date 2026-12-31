@@ -47,7 +47,7 @@ Splits the workflow around a day trade into 11 separate Claude skills: chart sca
 
 ## Alternatives
 
-- **[trader-skill](https://star-signal.winternai.workers.dev/en/repos/trader-skill/)** — 11 Claude skills for investor copycatting, screening, and pre-trade risk calculation using public data.
+- **[trader-skill](https://starsignal.wintern.dev/en/repos/trader-skill/)** — 11 Claude skills for investor copycatting, screening, and pre-trade risk calculation using public data.
 
 ## Verdict summary
 - ✅ **Use:** You use Claude Code and want to learn day-trading discipline (scan → entry → exit → sizing → risk), practice paper trading, or bring the "pre-trade probability check" idea into your own tools.

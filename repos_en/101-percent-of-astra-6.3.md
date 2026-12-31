@@ -60,9 +60,9 @@ The side profile opens with `codex -p astra`. It selects medium effort but does 
 
 ## Alternatives
 
-- **[agent-skills](https://star-signal.winternai.workers.dev/en/repos/agent-skills/)** — software lifecycle skills for AI coding agents.
-- **[ECC](https://star-signal.winternai.workers.dev/en/repos/ECC/)** — Configure agent skills, session memory and security checks together.
-- **[superpowers](https://star-signal.winternai.workers.dev/en/repos/superpowers/)** — For teams that want to clarify requirements, write tests first and implement a plan in stages with a coding agent.
+- **[agent-skills](https://starsignal.wintern.dev/en/repos/agent-skills/)** — software lifecycle skills for AI coding agents.
+- **[ECC](https://starsignal.wintern.dev/en/repos/ECC/)** — Configure agent skills, session memory and security checks together.
+- **[superpowers](https://starsignal.wintern.dev/en/repos/superpowers/)** — For teams that want to clarify requirements, write tests first and implement a plan in stages with a coding agent.
 
 ## Verdict summary
 - ✅ **Use:** If you use Codex with Astra and want to make task briefs and result checks routine.

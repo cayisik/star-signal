@@ -60,7 +60,7 @@ Theme Studio içinde denediğiniz paletin başlangıç değerlerini saklayarak t
 
 ## Alternatifler
 
-- **[dsh-skin](https://star-signal.winternai.workers.dev/repos/dsh-skin/)** — DSH web arayüzüne 7 hazır palet, duvar kağıdı ve 奶龙 masaüstü maskotu ekleyen eklenti.
+- **[dsh-skin](https://starsignal.wintern.dev/repos/dsh-skin/)** — DSH web arayüzüne 7 hazır palet, duvar kağıdı ve 奶龙 masaüstü maskotu ekleyen eklenti.
 
 ## Karar özeti
 - ✅ **Kullan:** Nord/Solarized gibi bir paleti hızlıca denemek veya marka rengini `cordis.patch.yml` ile sabitlemek istiyorsanız.

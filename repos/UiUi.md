@@ -61,8 +61,8 @@ Bir liste satırını seçtiğinizde ayrıntı denetleyicisi açılıyorsa geri 
 
 ## Alternatifler
 
-- **[rune](https://star-signal.winternai.workers.dev/repos/rune/)** — Anomaly'nin kendi çizicisi, metin yığını ve yaylarıyla gelen GPU tabanlı native Rust UI çatısı.
-- **[ZeroKit](https://star-signal.winternai.workers.dev/repos/ZeroKit/)** — macOS ve iOS arayüzlerini doğrudan Metal ile çizen Swift kütüphanesi.
+- **[rune](https://starsignal.wintern.dev/repos/rune/)** — Anomaly'nin kendi çizicisi, metin yığını ve yaylarıyla gelen GPU tabanlı native Rust UI çatısı.
+- **[ZeroKit](https://starsignal.wintern.dev/repos/ZeroKit/)** — macOS ve iOS arayüzlerini doğrudan Metal ile çizen Swift kütüphanesi.
 
 ## Karar özeti
 - ✅ **Kullan:** C++ ekibin UIKit tarzı etkileşimleri Android ve web ile paylaşmak istiyorsa.

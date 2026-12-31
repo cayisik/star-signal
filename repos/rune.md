@@ -42,7 +42,7 @@ Rune, OpenCode ekibinin (Anomaly) Rust ile yazdığı native UI çatısıdır. m
 
 ## Alternatifler
 
-- **[UiUi](https://star-signal.winternai.workers.dev/repos/UiUi/)** — UIKit’in arayüz modelini dört platforma taşıyan C++20 çatısı.
+- **[UiUi](https://starsignal.wintern.dev/repos/UiUi/)** — UIKit’in arayüz modelini dört platforma taşıyan C++20 çatısı.
 
 ## Karar özeti
 - ✅ **Kullan:** Lisansta MIT istiyorsan ve ajanın UI üzerinde başsız PNG/ağaç doğrulamasıyla çalışacağı bir araç/prototip geliştiriyorsan; git pin yönetimini ve kırıcı değişiklik riskini şimdilik göze alabiliyorsan; Anomaly ekosistemine yakınsan.

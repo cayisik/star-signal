@@ -43,8 +43,8 @@ Glint, Mac ekranının üst ortasındaki çentiğe (notch, kameranın olduğu si
 
 ## Alternatifler
 
-- **[notchling](https://star-signal.winternai.workers.dev/repos/notchling/)** — Mac ekranının üstünde kodlama oturumlarını izleyen masaüstü asistanı.
-- **[patchbay](https://star-signal.winternai.workers.dev/repos/patchbay/)** — Claude Code, Codex ve OpenCode oturumlarını canlı gösteren yerel panel.
+- **[notchling](https://starsignal.wintern.dev/repos/notchling/)** — Mac ekranının üstünde kodlama oturumlarını izleyen masaüstü asistanı.
+- **[patchbay](https://starsignal.wintern.dev/repos/patchbay/)** — Claude Code, Codex ve OpenCode oturumlarını canlı gösteren yerel panel.
 
 ## Karar özeti
 - ✅ **Kullan:** Türkçe arayüz, yerel gizlilik ve çentikte ajan onay ışığı istiyorsan; Claude/Codex/Antigravity/Grok dörtlüsü yeterliyorsa ve ilk uyarı adımını göze alıyorsan denemeye değer.

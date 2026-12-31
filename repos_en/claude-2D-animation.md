@@ -49,7 +49,7 @@ In Claude Code, run `/plugin marketplace add sanskarprajapati/claude-2D-animatio
 
 ## Alternatives
 
-- **[ClaudeAnimationBase](https://star-signal.winternai.workers.dev/en/repos/ClaudeAnimationBase/)** — Choose this to start with ready-made character poses and code a hand-painted look using p5.js and p5.brush.
+- **[ClaudeAnimationBase](https://starsignal.wintern.dev/en/repos/ClaudeAnimationBase/)** — Choose this to start with ready-made character poses and code a hand-painted look using p5.js and p5.brush.
 
 ## Verdict summary
 

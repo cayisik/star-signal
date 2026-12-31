@@ -46,7 +46,7 @@ Send the same message through two channels. Check that each reply returns to the
 
 ## Alternatives
 
-- **[Octop](https://star-signal.winternai.workers.dev/en/repos/Octop/)** — Multi-user, self-hosted AI assistant platform running a web console, CLI, IM channels, and scheduled tasks in a single process.
+- **[Octop](https://starsignal.wintern.dev/en/repos/Octop/)** — Multi-user, self-hosted AI assistant platform running a web console, CLI, IM channels, and scheduled tasks in a single process.
 
 ## Verdict summary
 - ✅ **Use:** If you want a multi-channel bot (web/Slack/Telegram/iMessage) with Composio tools and cross-conversation memory, deployed to your own Vercel account with one command — and you can run Node 26.15+.

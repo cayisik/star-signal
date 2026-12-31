@@ -47,7 +47,7 @@ Bir gün içi işlemin (day trade) etrafındaki işleri 11 ayrı Claude skill'in
 
 ## Alternatifler
 
-- **[trader-skill](https://star-signal.winternai.workers.dev/repos/trader-skill/)** — halka açık verilerle yatırımcı taklidi, tarama ve emir öncesi risk hesabı yapan 11 Claude skill'i.
+- **[trader-skill](https://starsignal.wintern.dev/repos/trader-skill/)** — halka açık verilerle yatırımcı taklidi, tarama ve emir öncesi risk hesabı yapan 11 Claude skill'i.
 
 ## Karar özeti
 - ✅ **Kullan:** Claude Code kullanıyorsan gün içi işlem disiplinini (tarama → giriş → çıkış → boyut → risk) öğrenmek, paper trading pratiği yapmak veya "işlem öncesi olasılık kontrolü" fikrini kendi araçlarına taşımak istiyorsan. MIT, sıfır kurulum ve offline test paketi hâlâ değerli.

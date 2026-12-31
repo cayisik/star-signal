@@ -15,7 +15,7 @@ import sys
 import time
 
 ROOT = Path(__file__).resolve().parents[1]
-SITE = "https://star-signal.winternai.workers.dev"
+SITE = "https://starsignal.wintern.dev"
 
 
 def run(*cmd):

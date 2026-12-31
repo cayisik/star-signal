@@ -57,8 +57,8 @@ Sesle konuşma yerelde yazıya döner. Sonraki yanıt için Claude, Gemini, Olla
 
 ## Alternatifler
 
-- **[Glint](https://star-signal.winternai.workers.dev/repos/Glint/)** — macOS çentiğinde (notch) AI kota durumu ve arka plan ajan aktivitesi gösteren yerel uygulama.
-- **[patchbay](https://star-signal.winternai.workers.dev/repos/patchbay/)** — Claude Code, Codex ve OpenCode oturumlarını canlı gösteren yerel panel.
+- **[Glint](https://starsignal.wintern.dev/repos/Glint/)** — macOS çentiğinde (notch) AI kota durumu ve arka plan ajan aktivitesi gösteren yerel uygulama.
+- **[patchbay](https://starsignal.wintern.dev/repos/patchbay/)** — Claude Code, Codex ve OpenCode oturumlarını canlı gösteren yerel panel.
 
 ## Karar özeti
 - ✅ **Kullan:** Mac'te birkaç kodlama ajanını görünür tutmak ve basit sesli yardım denemek istiyorsan.

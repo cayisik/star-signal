@@ -54,10 +54,10 @@ omux is a native macOS app written with SwiftUI + SwiftTerm that gathers multipl
 
 ## Alternatives
 
-- **[cmux](https://star-signal.winternai.workers.dev/en/repos/cmux/)** — Ghostty-based macOS terminal for AI coding agents.
-- **[harp](https://star-signal.winternai.workers.dev/en/repos/harp/)** — macOS terminal for monitoring Claude Code and Codex sessions in a single sidebar.
-- **[herdr](https://star-signal.winternai.workers.dev/en/repos/herdr/)** — terminal workspace where coding agents live.
-- **[orca](https://star-signal.winternai.workers.dev/en/repos/orca/)** — An open-source agent IDE for running and managing multiple coding agents in parallel.
+- **[cmux](https://starsignal.wintern.dev/en/repos/cmux/)** — Ghostty-based macOS terminal for AI coding agents.
+- **[harp](https://starsignal.wintern.dev/en/repos/harp/)** — macOS terminal for monitoring Claude Code and Codex sessions in a single sidebar.
+- **[herdr](https://starsignal.wintern.dev/en/repos/herdr/)** — terminal workspace where coding agents live.
+- **[orca](https://starsignal.wintern.dev/en/repos/orca/)** — An open-source agent IDE for running and managing multiple coding agents in parallel.
 
 ## Verdict summary
 

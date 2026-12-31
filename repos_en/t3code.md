@@ -42,11 +42,11 @@ t3code doesn't build its own agent; it drives agents already installed and logge
 
 ## Alternatives
 
-- **[alma](https://star-signal.winternai.workers.dev/en/repos/alma/)** — GUI client that shows herdr coding agents as chats and is itself a multi-provider agent harness for desktop and phone.
-- **[cindy](https://star-signal.winternai.workers.dev/en/repos/cindy/)** — Open-source desktop and mobile client for Claude Code, Codex and Pi.
-- **[bento](https://star-signal.winternai.workers.dev/en/repos/bento/)** — An IDE that runs parallel coding agents in separate Git worktrees.
-- **[orca](https://star-signal.winternai.workers.dev/en/repos/orca/)** — An open-source agent IDE for running and managing multiple coding agents in parallel.
-- **[infinitary-apps](https://star-signal.winternai.workers.dev/en/repos/infinitary-apps/)** — A desktop app for coordinating multiple AI agents.
+- **[alma](https://starsignal.wintern.dev/en/repos/alma/)** — GUI client that shows herdr coding agents as chats and is itself a multi-provider agent harness for desktop and phone.
+- **[cindy](https://starsignal.wintern.dev/en/repos/cindy/)** — Open-source desktop and mobile client for Claude Code, Codex and Pi.
+- **[bento](https://starsignal.wintern.dev/en/repos/bento/)** — An IDE that runs parallel coding agents in separate Git worktrees.
+- **[orca](https://starsignal.wintern.dev/en/repos/orca/)** — An open-source agent IDE for running and managing multiple coding agents in parallel.
+- **[infinitary-apps](https://starsignal.wintern.dev/en/repos/infinitary-apps/)** — A desktop app for coordinating multiple AI agents.
 
 ## Verdict summary
 - ✅ **Use:** If you manage multiple coding agents (especially Claude Code + Codex) in one place, want remote/mobile approval flows, want to pair git worktree + PR loops with agents, and value MIT licensing and forkability.

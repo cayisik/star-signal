@@ -43,7 +43,7 @@ OpenAI'nin Codex Security komut satırı aracı ve TypeScript SDK'sıdır: kod t
 
 ## Alternatifler
 
-- **[security-audit-skill](https://star-signal.winternai.workers.dev/repos/security-audit-skill/)** — kodlama ajanları için çok aşamalı güvenlik denetimi iş akışı.
+- **[security-audit-skill](https://starsignal.wintern.dev/repos/security-audit-skill/)** — kodlama ajanları için çok aşamalı güvenlik denetimi iş akışı.
 
 ## Karar özeti
 - ✅ **Kullan:** Kod tabanına ajan tabanlı bir güvenlik gözü eklemek istiyorsan ve tarama maliyetini ölçüp göze alabiliyorsan; tehdit modeli + doğrulanmış bulgu + yama önerisi akışını CLI/SDK/GitHub Action ile CI'a bağlamak işini kolaylaştırıyorsa; OpenAI/Codex ekosistemindeysen ve Apache-2.0 resmi bir araç arıyorsan.

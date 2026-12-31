@@ -55,7 +55,7 @@ Kütüphane olarak kullanımı üç çağrıya indirilmiş: ağ arayüzünü olu
 
 ## Alternatifler
 
-- **[ChipCell](https://star-signal.winternai.workers.dev/repos/ChipCell/)** — tek mikrodenetleyicide LTE bağlantısını gösteren laboratuvar deneyi.
+- **[ChipCell](https://starsignal.wintern.dev/repos/ChipCell/)** — tek mikrodenetleyicide LTE bağlantısını gösteren laboratuvar deneyi.
 
 ## Karar özeti
 - ✅ **Kullan:** Hücresel ağları öğrenmek, çevredeki hücreleri pasif olarak taramak veya izinli bir laboratuvarda araştırma yapmak istiyorsan.

@@ -57,9 +57,9 @@ fcode uses a background service. A terminal session stays there, and the desktop
 
 ## Alternatives
 
-- **[jcode](https://star-signal.winternai.workers.dev/en/repos/jcode/)** — A resource-efficiency-focused terminal AI coding agent harness written in Rust.
-- **[lumo-code](https://star-signal.winternai.workers.dev/en/repos/lumo-code/)** — Terminal coding agent with data masking and change review.
-- **[a0lite](https://star-signal.winternai.workers.dev/en/repos/a0lite/)** — A terminal agent built on the Python standard library.
+- **[jcode](https://starsignal.wintern.dev/en/repos/jcode/)** — A resource-efficiency-focused terminal AI coding agent harness written in Rust.
+- **[lumo-code](https://starsignal.wintern.dev/en/repos/lumo-code/)** — Terminal coding agent with data masking and change review.
+- **[a0lite](https://starsignal.wintern.dev/en/repos/a0lite/)** — A terminal agent built on the Python standard library.
 
 ## Verdict summary
 - ✅ **Use:** If you want one coding session across interfaces with your own model.

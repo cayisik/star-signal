@@ -44,8 +44,8 @@
 
 ## Alternatives
 
-- **[content-skills](https://star-signal.winternai.workers.dev/en/repos/content-skills/)** — Free seven-part agent skill pack for writing hooks, scripts, and ideas for TikTok, Reels, and Shorts.
-- **[hook-kutuphanesi](https://star-signal.winternai.workers.dev/en/repos/hook-kutuphanesi/)** — A guide to choosing among 82 Turkish opening patterns for X posts, YouTube titles and short videos.
+- **[content-skills](https://starsignal.wintern.dev/en/repos/content-skills/)** — Free seven-part agent skill pack for writing hooks, scripts, and ideas for TikTok, Reels, and Shorts.
+- **[hook-kutuphanesi](https://starsignal.wintern.dev/en/repos/hook-kutuphanesi/)** — A guide to choosing among 82 Turkish opening patterns for X posts, YouTube titles and short videos.
 
 ## Verdict summary
 - ✅ **Use:** You have Claude Code (paid plan), run a solo account producing Reels/captions, and want to kill weak hooks before filming along with beat/caption linting and swipe research. Worthwhile if you fill out voice.md and review every output yourself before posting.

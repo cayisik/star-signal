@@ -41,8 +41,8 @@ Peter Yang'ın hazırladığı bir ajan becerisi (agent skill): Claude Code, Cod
 
 ## Alternatifler
 
-- **[anti-slop](https://star-signal.winternai.workers.dev/repos/anti-slop/)** — Ajana hem arayüz hem de metin üretirken kaçınması gereken kalıpları aynı kurallar dosyasıyla göstermek için uygun.
-- **[humanizer](https://star-signal.winternai.workers.dev/repos/humanizer/)** — AI metnindeki kalıp ifadeleri düzenleyen, ajanlar için yazı becerisi.
+- **[anti-slop](https://starsignal.wintern.dev/repos/anti-slop/)** — Ajana hem arayüz hem de metin üretirken kaçınması gereken kalıpları aynı kurallar dosyasıyla göstermek için uygun.
+- **[humanizer](https://starsignal.wintern.dev/repos/humanizer/)** — AI metnindeki kalıp ifadeleri düzenleyen, ajanlar için yazı becerisi.
 
 ## Karar özeti
 - ✅ **Kullan:** İngilizce içerik üretiyorsan ve kendi taslaklarındaki AI kokusunu yazarın sesini koruyarak azaltmak istiyorsan; ajan çıktılarına hafif bir yayın öncesi süzgeç arıyorsan; MIT lisanslı, tek dosyalık, hemen kurulabilir bir çözüm yeterliyse.

@@ -56,7 +56,7 @@ Iris Memory separates a one-time request for thinner lines from a lab rule. An a
 
 ## Alternatives
 
-- **[PaperDraw](https://star-signal.winternai.workers.dev/en/repos/PaperDraw/)** — An agent workflow for figures and tables in LaTeX papers.
+- **[PaperDraw](https://starsignal.wintern.dev/en/repos/PaperDraw/)** — An agent workflow for figures and tables in LaTeX papers.
 
 ## Verdict summary
 - ✅ **Use:** If you want scientific figures with sources and checking steps.

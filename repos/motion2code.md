@@ -58,7 +58,7 @@ Hareketin okunurluğunu değerlendirmek için önce ses ve açıklamaları kapat
 
 ## Alternatifler
 
-- **[hypit](https://star-signal.winternai.workers.dev/repos/hypit/)** — viral videoları AI kodlama ajanlarıyla klonlayıp kelimeye çıpalı, yeniden çalıştırılabilir video iş akışlarına çeviren SVML video sistemi.
+- **[hypit](https://starsignal.wintern.dev/repos/hypit/)** — viral videoları AI kodlama ajanlarıyla klonlayıp kelimeye çıpalı, yeniden çalıştırılabilir video iş akışlarına çeviren SVML video sistemi.
 
 ## Karar özeti
 - ✅ **Kullan:** Kısa, düz şekilli motion tasarımını düzenlenebilir web koduna çevirmek ve çıktıyı kaynak karelerle doğrulamak istiyorsan.

@@ -49,7 +49,7 @@ Related source — [Makefile](https://github.com/feder-cr/git-ai/blob/a17ad0f7f4
 
 ## Alternatives
 
-- **[git-mq](https://star-signal.winternai.workers.dev/en/repos/git-mq/)** — tests and merges parallel Git work through a shared queue.
+- **[git-mq](https://starsignal.wintern.dev/en/repos/git-mq/)** — tests and merges parallel Git work through a shared queue.
 
 ## Verdict summary
 - ✅ **Use:** You run dozens or hundreds of agents on the same branch; you want server-centric landing and conflict resolution; you need agent identity/policy management; you can clear the license with legal; you accept early-stage risk.

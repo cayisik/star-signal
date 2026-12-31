@@ -59,7 +59,7 @@ The author, antirez, also created Redis, but a known name does not mean this new
 
 ## Alternatives
 
-- **[crisperwhisper-turkce-kelime-zamani](https://star-signal.winternai.workers.dev/en/repos/crisperwhisper-turkce-kelime-zamani/)** — Word-level timestamped, verbatim Turkish STT on a 4 GB GPU.
+- **[crisperwhisper-turkce-kelime-zamani](https://starsignal.wintern.dev/en/repos/crisperwhisper-turkce-kelime-zamani/)** — Word-level timestamped, verbatim Turkish STT on a 4 GB GPU.
 
 ## Verdict summary
 - ✅ **Use:** If you can build it and need fast local transcription of WAV in a supported language.

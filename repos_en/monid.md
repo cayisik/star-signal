@@ -52,7 +52,7 @@ Before choosing a connector, check the provider’s terms for charges on failed 
 
 ## Alternatives
 
-- **[treg](https://star-signal.winternai.workers.dev/en/repos/treg/)** — Let agents find tools, check call prices and run selected operations through one endpoint without handing out individual service keys.
+- **[treg](https://starsignal.wintern.dev/en/repos/treg/)** — Let agents find tools, check call prices and run selected operations through one endpoint without handing out individual service keys.
 
 ## Verdict summary
 - ✅ **Use:** To expose your own API in an agent-accessible catalog, study its billing/schema patterns, or test the engine locally.

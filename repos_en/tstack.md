@@ -51,8 +51,8 @@ Related source — [skills/file-pr/SKILL.md](https://github.com/t3dotgg/tstack/b
 
 ## Alternatives
 
-- **[agent-skills](https://star-signal.winternai.workers.dev/en/repos/agent-skills/)** — software lifecycle skills for AI coding agents.
-- **[skills](https://star-signal.winternai.workers.dev/en/repos/skills/)** — small, adaptable agent skills for engineering and workflows.
+- **[agent-skills](https://starsignal.wintern.dev/en/repos/agent-skills/)** — software lifecycle skills for AI coding agents.
+- **[skills](https://starsignal.wintern.dev/en/repos/skills/)** — small, adaptable agent skills for engineering and workflows.
 
 ## Verdict summary
 - ✅ **Use:** If you want PR automation with Claude Code/Codex, like the multi-model review concept, plan to use it in low-risk repos with protected branches and a human gate, and intend to adapt the skills as a starting point.

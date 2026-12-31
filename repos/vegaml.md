@@ -43,8 +43,8 @@ Vega'ya bir metin (durum) ve cevabın tipi önceden sabitlenmiş bir soru verirs
 
 ## Alternatifler
 
-- **[kev](https://star-signal.winternai.workers.dev/repos/kev/)** — Qwen tabanlı, kendi cihazında çalıştırıp eğitebileceğin açık kaynak karar (decision) modeli ailesi.
-- **[laya](https://star-signal.winternai.workers.dev/repos/laya/)** — metin üretmeden tek geçişte tipli kararlar (seçim, puan, evet/hayır) veren açık kaynak karar motoru.
+- **[kev](https://starsignal.wintern.dev/repos/kev/)** — Qwen tabanlı, kendi cihazında çalıştırıp eğitebileceğin açık kaynak karar (decision) modeli ailesi.
+- **[laya](https://starsignal.wintern.dev/repos/laya/)** — metin üretmeden tek geçişte tipli kararlar (seçim, puan, evet/hayır) veren açık kaynak karar motoru.
 
 ## Karar özeti
 - ✅ **Kullan:** Veri gizliliği / kurum içi çalışma şartsa; kalibre olasılık + abstain gerekiyorsa (guardrail, triyaj); uzun dökümanlarda hızlı yerel kararlar gerekiyorsa; GPU kısıtlıysa (0.8B, ~80 ms); az etiketle few-shot başlık kuruyorsanız

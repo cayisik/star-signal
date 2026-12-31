@@ -54,7 +54,7 @@ Related source — [SECURITY.md](https://github.com/cloudflare/security-audit-sk
 
 ## Alternatives
 
-- **[codex-security](https://star-signal.winternai.workers.dev/en/repos/codex-security/)** — OpenAI's open-source CLI + TypeScript SDK that finds, validates, and fixes vulnerabilities in a codebase.
+- **[codex-security](https://starsignal.wintern.dev/en/repos/codex-security/)** — OpenAI's open-source CLI + TypeScript SDK that finds, validates, and fixes vulnerabilities in a codebase.
 
 ## Verdict summary
 - ✅ **Use:** You want an agent-assisted, documented-scope, human-supervised code review, and can meet the sandboxing and cost requirements.

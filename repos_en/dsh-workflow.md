@@ -50,8 +50,8 @@ Related source — [compatibility.json](https://github.com/omdsh-dev/dsh_workflo
 
 ## Alternatives
 
-- **[DS-Bot](https://star-signal.winternai.workers.dev/en/repos/DS-Bot/)** — Persistent bot teams on DeepSeek Harness: main bot, inter-bot messaging, and group chats.
-- **[dsh-web](https://star-signal.winternai.workers.dev/en/repos/dsh-web/)** — Plugin suite turning the DSH Web GUI into a full workstation with a task board, cron automation, agent teams, and CDP browser view.
+- **[DS-Bot](https://starsignal.wintern.dev/en/repos/DS-Bot/)** — Persistent bot teams on DeepSeek Harness: main bot, inter-bot messaging, and group chats.
+- **[dsh-web](https://starsignal.wintern.dev/en/repos/dsh-web/)** — Plugin suite turning the DSH Web GUI into a full workstation with a task board, cron automation, agent teams, and CDP browser view.
 
 ## Verdict summary
 - ✅ **Use:** If you can pin DSH to an older rc line to make recurring multi-agent workflows auditable, and are prepared to read the code and take over maintenance.

@@ -53,7 +53,7 @@
 
 ## Alternatifler
 
-- **[opus-video-prompts](https://star-signal.winternai.workers.dev/repos/opus-video-prompts/)** — Claude Opus 5.5'in kodla video üretmesi için kopyala-yapıştır prompt ve vaka arşivi.
+- **[opus-video-prompts](https://starsignal.wintern.dev/repos/opus-video-prompts/)** — Claude Opus 5.5'in kodla video üretmesi için kopyala-yapıştır prompt ve vaka arşivi.
 
 ## Karar özeti
 - ✅ **Kullan:** Hızlı ilham, hazır prompt, kod tabanlı animasyon öğrenme ve kendi ajanın için ham veri seti arıyorsan.

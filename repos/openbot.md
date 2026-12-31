@@ -44,9 +44,9 @@ OpenBot, her AI ajanına ayrı bir bilgisayar veriyor: kendi Chromium tarayıcı
 
 ## Alternatifler
 
-- **[OpenDots](https://star-signal.winternai.workers.dev/repos/OpenDots/)** — Kendi bilgisayarına sahip, sürekli açık AI çalışma arkadaşları için açık kaynak iskelet.
-- **[rakazo](https://star-signal.winternai.workers.dev/repos/rakazo/)** — kendi sunucunda çalışan, her botuna ayrı bilgisayar ve hafıza veren açık kaynaklı AI takım arkadaşı platformu.
-- **[openmuse](https://star-signal.winternai.workers.dev/repos/openmuse/)** — kendi tarayıcısı, terminali ve dosyalarıyla çalışan, kendi sunucunda barındırabileceğin kişisel ajan.
+- **[OpenDots](https://starsignal.wintern.dev/repos/OpenDots/)** — Kendi bilgisayarına sahip, sürekli açık AI çalışma arkadaşları için açık kaynak iskelet.
+- **[rakazo](https://starsignal.wintern.dev/repos/rakazo/)** — kendi sunucunda çalışan, her botuna ayrı bilgisayar ve hafıza veren açık kaynaklı AI takım arkadaşı platformu.
+- **[openmuse](https://starsignal.wintern.dev/repos/openmuse/)** — kendi tarayıcısı, terminali ve dosyalarıyla çalışan, kendi sunucunda barındırabileceğin kişisel ajan.
 
 ## Karar özeti
 - ✅ **Kullan:** Kurum içinde self-hosted, denetlenebilir, politika kontrollü AI çalışanları istiyorsan; elinde Docker/K8s işletecek bir platform mühendisi varsa; zaten AG-UI konuşan ajanların varsa; güvenlik ekibi "hangi kural durdurdu, veri nereye gitti" sorusunun cevabını istiyorsa; alpha toleransın varsa.

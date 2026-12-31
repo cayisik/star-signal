@@ -49,7 +49,7 @@ Related source — [REVIEW.md](https://github.com/refactoringhq/tolaria/blob/20f
 
 ## Alternatives
 
-- **[offidia](https://star-signal.winternai.workers.dev/en/repos/offidia/)** — a notebook that stores notes and their editor in one HTML file.
+- **[offidia](https://starsignal.wintern.dev/en/repos/offidia/)** — a notebook that stores notes and their editor in one HTML file.
 
 ## Verdict summary
 - ✅ **Use:** You already work with Markdown + Git; you want to connect AI CLI agents to your notes; data ownership and offline use are critical to you; and you're looking for a fast, keyboard-first second brain on desktop.

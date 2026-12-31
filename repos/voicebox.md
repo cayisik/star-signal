@@ -43,9 +43,9 @@ jamiepine/voicebox, ElevenLabs (ses üretimi) ve WisprFlow (dikte) yerine geçme
 
 ## Alternatifler
 
-- **[TTS](https://star-signal.winternai.workers.dev/repos/TTS/)** — metni konuşmaya çeviren, XTTS ile ses klonlayan ve çok sayıda hazır modeli olan derin öğrenme araç seti.
-- **[voicestudio](https://star-signal.winternai.workers.dev/repos/voicestudio/)** — Bir masaüstü uygulamasında yerel ses klonlama, ses tasarımı, dublaj ve sesli kitap üretimini birlikte kullanmak istiyorsanız.
-- **[voxcpm2-turkce-ses-tasarimi](https://star-signal.winternai.workers.dev/repos/voxcpm2-turkce-ses-tasarimi/)** — 4 GB ekran kartında çalışan, tarifle ses tasarlayan Türkçe TTS aracı.
+- **[TTS](https://starsignal.wintern.dev/repos/TTS/)** — metni konuşmaya çeviren, XTTS ile ses klonlayan ve çok sayıda hazır modeli olan derin öğrenme araç seti.
+- **[voicestudio](https://starsignal.wintern.dev/repos/voicestudio/)** — Bir masaüstü uygulamasında yerel ses klonlama, ses tasarımı, dublaj ve sesli kitap üretimini birlikte kullanmak istiyorsanız.
+- **[voxcpm2-turkce-ses-tasarimi](https://starsignal.wintern.dev/repos/voxcpm2-turkce-ses-tasarimi/)** — 4 GB ekran kartında çalışan, tarifle ses tasarlayan Türkçe TTS aracı.
 
 ## Karar özeti
 - ✅ **Kullan:** Sesi makineden çıkarmadan klonlama, TTS, dikte, STT ve sesli kitabı tek uygulamada istiyorsanız; Apple Silicon veya NVIDIA/AMD GPU'lu bir masaüstünüz varsa; Claude Code/Cursor gibi ajanlara ses vermek (MCP) veya OpenAI uyumlu yerel TTS endpoint'i kurmak istiyorsanız; büyük ve hızlı büyüyen ama tek geliştiriciye dayalı bir projeyi ticari olmayan ya da lisansı incelenmiş işlerde kullanabiliyorsanız.

@@ -57,11 +57,11 @@ Mac uses accessibility access for interface facts, and Windows uses its own wind
 
 ## Alternatives
 
-- **[benson](https://star-signal.winternai.workers.dev/en/repos/benson/)** — A voice assistant that operates apps on your screen.
-- **[hover](https://star-signal.winternai.workers.dev/en/repos/hover/)** — a floating bar for controlling desktop apps by voice or text.
-- **[opensky](https://star-signal.winternai.workers.dev/en/repos/opensky/)** — A voice and text assistant for controlling desktop apps.
-- **[opendive](https://star-signal.winternai.workers.dev/en/repos/opendive/)** — A desktop agent that works across apps by voice or text.
-- **[freefall](https://star-signal.winternai.workers.dev/en/repos/freefall/)** — A voice agent that acts on your desktop using screen context.
+- **[benson](https://starsignal.wintern.dev/en/repos/benson/)** — A voice assistant that operates apps on your screen.
+- **[hover](https://starsignal.wintern.dev/en/repos/hover/)** — a floating bar for controlling desktop apps by voice or text.
+- **[opensky](https://starsignal.wintern.dev/en/repos/opensky/)** — A voice and text assistant for controlling desktop apps.
+- **[opendive](https://starsignal.wintern.dev/en/repos/opendive/)** — A desktop agent that works across apps by voice or text.
+- **[freefall](https://starsignal.wintern.dev/en/repos/freefall/)** — A voice agent that acts on your desktop using screen context.
 
 ## Verdict summary
 - ✅ **Use:** If you want simple desktop commands by voice without spending model quota.

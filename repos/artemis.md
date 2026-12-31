@@ -44,7 +44,7 @@ Bir izin penceresi açıldığında otomasyonun durup durmadığını ve sonraki
 
 ## Alternatifler
 
-- **[freedive](https://star-signal.winternai.workers.dev/repos/freedive/)** — Android uygulamalarında sesli veya yazılı talimatları adım adım uygulayan asistan.
+- **[freedive](https://starsignal.wintern.dev/repos/freedive/)** — Android uygulamalarında sesli veya yazılı talimatları adım adım uygulayan asistan.
 
 ## Karar özeti
 - ✅ **Kullan:** Gerçek Android cihazda doğal dilden otomasyon ve keşifsel test istiyorsan; Claude Code/Codex/Antigravity gibi IDE ajanlarına MCP ile telefon erişimi vermek istiyorsan; Apache-2.0 lisanslı, Google kaynaklı bir başlangıç noktası arıyorsan; API anahtarı maliyetini göze alabiliyorsan.

@@ -43,7 +43,7 @@
 
 ## Alternatives
 
-- **[rustify](https://star-signal.winternai.workers.dev/en/repos/rustify/)** — a Mac app for comparing Rust ports with the original program.
+- **[rustify](https://starsignal.wintern.dev/en/repos/rustify/)** — a Mac app for comparing Rust ports with the original program.
 
 ## Verdict summary
 - ✅ **Use:** You're incrementally porting a measured bottleneck to Rust, can collect real caller inputs, and want a team gate proving behavioral parity for agent-written code—especially for unit-level ports in JS/TS/Python/Go/Ruby/Java.

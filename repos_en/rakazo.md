@@ -43,9 +43,9 @@ Rakazo is an open-source, self-hosted alternative to hosted AI agents like Grok 
 
 ## Alternatives
 
-- **[openbot](https://star-signal.winternai.workers.dev/en/repos/openbot/)** — open-source, self-hosted "AI coworker" platform that gives every AI employee its own computer.
-- **[OpenDots](https://star-signal.winternai.workers.dev/en/repos/OpenDots/)** — Open-source skeleton for always-on AI coworkers with their own computers.
-- **[openmuse](https://star-signal.winternai.workers.dev/en/repos/openmuse/)** — self-hostable personal agent with its own browser, terminal, and files.
+- **[openbot](https://starsignal.wintern.dev/en/repos/openbot/)** — open-source, self-hosted "AI coworker" platform that gives every AI employee its own computer.
+- **[OpenDots](https://starsignal.wintern.dev/en/repos/OpenDots/)** — Open-source skeleton for always-on AI coworkers with their own computers.
+- **[openmuse](https://starsignal.wintern.dev/en/repos/openmuse/)** — self-hostable personal agent with its own browser, terminal, and files.
 
 ## Verdict summary
 - ✅ **Use if:** You're looking for an AI teammate platform that gives each bot its own browser/desktop/computer and memory while letting you choose your own models and sandboxes; you know how to operate Docker/VPS infrastructure; Apache-2.0 licensing and keeping data on your own servers matter; you can keep up with a fast-moving young project.

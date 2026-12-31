@@ -51,7 +51,7 @@ Preview the figure at print size. Check where fine lines merge and which part ea
 
 ## Alternatives
 
-- **[anatomy](https://star-signal.winternai.workers.dev/en/repos/anatomy/)** — Turn a one-line description into an interactive isometric machine diagram when readers need to explore relationships between moving parts.
+- **[anatomy](https://starsignal.wintern.dev/en/repos/anatomy/)** — Turn a one-line description into an interactive isometric machine diagram when readers need to explore relationships between moving parts.
 
 ## Verdict summary
 - ✅ **Use:** If you want an interactive, clean technical illustration shareable as a single HTML file; and you use Claude Code and want setup done in 2 commands.

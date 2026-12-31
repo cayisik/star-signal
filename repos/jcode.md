@@ -50,11 +50,11 @@ Terminalde çalışan bir AI kodlama agent'ı (harness): TUI arayüzü, oturum y
 
 ## Alternatifler
 
-- **[deepseek-harness](https://star-signal.winternai.workers.dev/repos/deepseek-harness/)** — Model, araçlar, oturum kaydı ve hatta ajan döngüsünün bile eklenti (plugin) olduğu, tamamen bileştirilebilir açık kaynaklı bir ajan çalışma zamanı.
-- **[SakanaCode](https://star-signal.winternai.workers.dev/repos/SakanaCode/)** — Terminalde çalışan ve Rust uygulamalarına gömülebilen kodlama ajanı.
-- **[fcode](https://star-signal.winternai.workers.dev/repos/fcode/)** — Terminal ve masaüstünde aynı kodlama oturumunu sürdüren Rust aracı.
-- **[lumo-code](https://star-signal.winternai.workers.dev/repos/lumo-code/)** — Terminalde veri maskeleme ve değişiklik inceleme sunan kod ajanı.
-- **[grok-build](https://star-signal.winternai.workers.dev/repos/grok-build/)** — SpaceXAI'nin (eski xAI) Rust ile yazılmış, tam ekran TUI'lı terminal kodlama ajanı ve ajan çalışma zamanı.
+- **[deepseek-harness](https://starsignal.wintern.dev/repos/deepseek-harness/)** — Model, araçlar, oturum kaydı ve hatta ajan döngüsünün bile eklenti (plugin) olduğu, tamamen bileştirilebilir açık kaynaklı bir ajan çalışma zamanı.
+- **[SakanaCode](https://starsignal.wintern.dev/repos/SakanaCode/)** — Terminalde çalışan ve Rust uygulamalarına gömülebilen kodlama ajanı.
+- **[fcode](https://starsignal.wintern.dev/repos/fcode/)** — Terminal ve masaüstünde aynı kodlama oturumunu sürdüren Rust aracı.
+- **[lumo-code](https://starsignal.wintern.dev/repos/lumo-code/)** — Terminalde veri maskeleme ve değişiklik inceleme sunan kod ajanı.
+- **[grok-build](https://starsignal.wintern.dev/repos/grok-build/)** — SpaceXAI'nin (eski xAI) Rust ile yazılmış, tam ekran TUI'lı terminal kodlama ajanı ve ajan çalışma zamanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Terminal-first geliştiriciysen ve aynı makinede çok sayıda paralel agent çalıştırmak istiyorsan; kaynak kısıtlı ortamda (CI, düşük RAM, sunucu) agent koşturacaksan; çoklu sağlayıcı/abonelik ve yerel modelleri tek arayüzde yönetmek istiyorsan; açık kaynak, denetlenebilir bir harness arıyorsan

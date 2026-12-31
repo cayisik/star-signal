@@ -54,9 +54,9 @@ Claude Code için yazılmış, SEO denetimi yapan bir eklenti/skill paketi. 26 a
 
 ## Alternatifler
 
-- **[geo-check](https://star-signal.winternai.workers.dev/repos/geo-check/)** — Siteyi arama motorları ve yapay zekâ botları için puanlayan, bağımlılıksız denetim aracı.
-- **[open-seo-mcp-claude-skills](https://star-signal.winternai.workers.dev/repos/open-seo-mcp-claude-skills/)** — Claude için SEO/GEO denetim, anahtar kelime ve sıralama becerileri (canlı veri Ryze'ın ücretli MCP bağlayıcısından gelir).
-- **[openaeo](https://star-signal.winternai.workers.dev/repos/openaeo/)** — Yapay zekâ yanıtlarında ürün önerilerini ve kaynaklarını denetleyen ajan becerisi.
+- **[geo-check](https://starsignal.wintern.dev/repos/geo-check/)** — Siteyi arama motorları ve yapay zekâ botları için puanlayan, bağımlılıksız denetim aracı.
+- **[open-seo-mcp-claude-skills](https://starsignal.wintern.dev/repos/open-seo-mcp-claude-skills/)** — Claude için SEO/GEO denetim, anahtar kelime ve sıralama becerileri (canlı veri Ryze'ın ücretli MCP bağlayıcısından gelir).
+- **[openaeo](https://starsignal.wintern.dev/repos/openaeo/)** — Yapay zekâ yanıtlarında ürün önerilerini ve kaynaklarını denetleyen ajan becerisi.
 
 ## Karar özeti
 - ✅ **Kullan:** Claude Code kullanıyorsan ve tekrarlanabilir SEO denetim listesi istiyorsan; bulguları birincil araçlarla doğrulayacak vaktin varsa.

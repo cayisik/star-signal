@@ -43,9 +43,9 @@ Wingmode is an open-source desktop agent for Windows 10/11 that does the task yo
 
 ## Alternatives
 
-- **[echo](https://star-signal.winternai.workers.dev/en/repos/echo/)** — a Windows desktop agent that operates apps through voice or text commands.
-- **[TerpPilot](https://star-signal.winternai.workers.dev/en/repos/TerpPilot/)** — a voice assistant for controlling Windows apps.
-- **[OpenUltron](https://star-signal.winternai.workers.dev/en/repos/OpenUltron/)** — Voice assistance and screen control for Windows and Android.
+- **[echo](https://starsignal.wintern.dev/en/repos/echo/)** — a Windows desktop agent that operates apps through voice or text commands.
+- **[TerpPilot](https://starsignal.wintern.dev/en/repos/TerpPilot/)** — a voice assistant for controlling Windows apps.
+- **[OpenUltron](https://starsignal.wintern.dev/en/repos/OpenUltron/)** — Voice assistance and screen control for Windows and Android.
 
 ## Verdict summary
 - ✅ **Use:** If you are on Windows and want voice-driven screen tasks with your own cloud key or a local model, where send/pay/delete can only be approved by your own physical press — starting in Preview before going Live.

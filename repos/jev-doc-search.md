@@ -59,7 +59,7 @@ Basılı sayfa numarasıyla PDF sırasının farklı olduğu bir belgeden biline
 
 ## Alternatifler
 
-- **[WeKnora](https://star-signal.winternai.workers.dev/repos/WeKnora/)** — Tencent'in üç modlu açık kaynak LLM bilgi platformu: dokümanları sorgulanabilir RAG'e, otonom ajana ve kendi kendini güncelleyen Wiki'ye çevirir.
+- **[WeKnora](https://starsignal.wintern.dev/repos/WeKnora/)** — Tencent'in üç modlu açık kaynak LLM bilgi platformu: dokümanları sorgulanabilir RAG'e, otonom ajana ve kendi kendini güncelleyen Wiki'ye çevirir.
 
 ## Karar özeti
 

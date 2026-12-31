@@ -61,7 +61,7 @@ Rapor `aeo/report.md`, düzeltme taslakları ise `aeo/fixes/` altında oluşur. 
 
 ## Alternatifler
 
-- **[claude-seo](https://star-signal.winternai.workers.dev/repos/claude-seo/)** — Claude Code içinde 26 alt-skill ve 19 ajanla teknik SEO, GEO/AEO ve site denetimi.
+- **[claude-seo](https://starsignal.wintern.dev/repos/claude-seo/)** — Claude Code içinde 26 alt-skill ve 19 ajanla teknik SEO, GEO/AEO ve site denetimi.
 
 ## Karar özeti
 - ✅ **Kullan:** Yapay zekâ yanıtlarında neden önerilmediğini kanıtlarıyla incelemek için birkaç saat ayırabiliyorsan.

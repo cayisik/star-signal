@@ -42,7 +42,7 @@ OpenWiki, bir kod deposunu (ya da kişisel bilgi kaynaklarınızı) kodlama ajan
 
 ## Alternatifler
 
-- **[cera](https://star-signal.winternai.workers.dev/repos/cera/)** — MCP ajanlarına kısa proje haritası, arşiv araması ve görev devri sunan yerel ortak bellek katmanı.
+- **[cera](https://starsignal.wintern.dev/repos/cera/)** — MCP ajanlarına kısa proje haritası, arşiv araması ve görev devri sunan yerel ortak bellek katmanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Kodlama ajanlarınız (Claude Code, Codex, OpenCode vb.) büyük/çok depolu bir kod tabanında bağlamı sık kaybediyorsa; ajanın kendi model oturumunu kullanıp ek maliyet/hesap yönetimi istemiyorsanız; wiki'nin git'te düz Markdown olarak kalmasını, kanıta bağlanmasını ve CI'da güncellenmesini önemsiyorsanız.

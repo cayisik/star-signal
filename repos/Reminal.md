@@ -42,8 +42,8 @@ reminal, bir makinede tek komutla başlatılan bir araç. Çalıştırınca bir 
 
 ## Alternatifler
 
-- **[kuku-remote](https://star-signal.winternai.workers.dev/repos/kuku-remote/)** — masaüstü paylaşımı ve kalıcı terminal sunan uzaktan erişim aracı.
-- **[tailremote](https://star-signal.winternai.workers.dev/repos/tailremote/)** — Tailscale veya LAN üzerinden masaüstünü herhangi bir tarayıcıda açan 0,5 MB'lık yerel uzak masaüstü sunucusu.
+- **[kuku-remote](https://starsignal.wintern.dev/repos/kuku-remote/)** — masaüstü paylaşımı ve kalıcı terminal sunan uzaktan erişim aracı.
+- **[tailremote](https://starsignal.wintern.dev/repos/tailremote/)** — Tailscale veya LAN üzerinden masaüstünü herhangi bir tarayıcıda açan 0,5 MB'lık yerel uzak masaüstü sunucusu.
 
 ## Karar özeti
 - ✅ **Kullan:** Telefondan/servisten kendi makinene hızlı erişim, kapak-kapalı macOS sunucu, çok makinede ajan izleme-kumanda, PIN'li geçici terminal/dosya paylaşımı ve kişisel/iç kurumsal (modifiye etmeden) kullanım için.

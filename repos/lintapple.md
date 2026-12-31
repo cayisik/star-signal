@@ -50,7 +50,7 @@
 
 ## Alternatifler
 
-- **[impeccable](https://star-signal.winternai.workers.dev/repos/impeccable/)** — Var olan bir arayüzün görsel hiyerarşisini inceletmek ve sorunları ayrı komutlarla düzeltmek istiyorsanız.
+- **[impeccable](https://starsignal.wintern.dev/repos/impeccable/)** — Var olan bir arayüzün görsel hiyerarşisini inceletmek ve sorunları ayrı komutlarla düzeltmek istiyorsanız.
 
 ## Karar özeti
 - ✅ **Kullan:** AI/agent'larla frontend üretiyorsan ve ölçülebilir UI kalite kapısı istiyorsan; design system kuralların JSON'da ifade edilebiliyorsa; Playwright/CI altyapın varsa; erken benimseyiciysen (v0.1.x toleransı)

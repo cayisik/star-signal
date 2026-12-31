@@ -42,7 +42,7 @@ XERJ, tek bir Rust binary'si içinde BM25 tam-metin + vektör + hibrit arama, ko
 
 ## Alternatifler
 
-- **[context-mode](https://star-signal.winternai.workers.dev/repos/context-mode/)** — Kodlama ajanları için araç çıktılarını yerelde indeksleyen eklenti.
+- **[context-mode](https://starsignal.wintern.dev/repos/context-mode/)** — Kodlama ajanları için araç çıktılarını yerelde indeksleyen eklenti.
 
 ## Karar özeti
 - ✅ **Kullan:** Özel/niş/henüz ezbere alınmamış kodda ajan token maliyetini düşürmek, tek makinede ES uyumlu hibrit arama + ajan hafızasını tek binary'de toplamak ve RC hızına rağmen sürümü sabitleyerek pilotlamak istiyorsan.

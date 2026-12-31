@@ -49,9 +49,9 @@ Related source — [SOURCE_REV](https://github.com/xai-org/grok-build/blob/2bdd1
 
 ## Alternatives
 
-- **[jcode](https://star-signal.winternai.workers.dev/en/repos/jcode/)** — A resource-efficiency-focused terminal AI coding agent harness written in Rust.
-- **[lumo-code](https://star-signal.winternai.workers.dev/en/repos/lumo-code/)** — Terminal coding agent with data masking and change review.
-- **[SakanaCode](https://star-signal.winternai.workers.dev/en/repos/SakanaCode/)** — a terminal coding agent with an embeddable Rust core.
+- **[jcode](https://starsignal.wintern.dev/en/repos/jcode/)** — A resource-efficiency-focused terminal AI coding agent harness written in Rust.
+- **[lumo-code](https://starsignal.wintern.dev/en/repos/lumo-code/)** — Terminal coding agent with data masking and change review.
+- **[SakanaCode](https://starsignal.wintern.dev/en/repos/SakanaCode/)** — a terminal coding agent with an embeddable Rust core.
 
 ## Verdict summary
 - ✅ **Use:** If you want an open-source, inspectable terminal agent; want to migrate Claude Code/Codex settings and sessions; or want to run local-first with your own model or try the $8 entry plan.

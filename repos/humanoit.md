@@ -56,7 +56,7 @@ Dört ana çalışma alanı vardır: yüzü işaretçilerle çekiştirdiğin Scu
 
 ## Alternatifler
 
-- **[mazat](https://star-signal.winternai.workers.dev/repos/mazat/)** — oyunlar için iskeletli VRM karakter düzenleyicisi.
+- **[mazat](https://starsignal.wintern.dev/repos/mazat/)** — oyunlar için iskeletli VRM karakter düzenleyicisi.
 
 ## Karar özeti
 - ✅ **Kullan:** Karakterin yüzünü, saçını ve kıyafetini birlikte denemek istiyor, genç bir aracın sık değişmesini kabul ediyorsan.

@@ -41,7 +41,7 @@ A YouTube content pack installed into Claude Code, where a single `SKILL.md` orc
 
 ## Alternatives
 
-- **[youtube-agent-skill](https://star-signal.winternai.workers.dev/en/repos/youtube-agent-skill/)** — 11 skills and 6 zero-dependency Python tools for Claude to run a YouTube channel.
+- **[youtube-agent-skill](https://starsignal.wintern.dev/en/repos/youtube-agent-skill/)** — 11 skills and 6 zero-dependency Python tools for Claude to run a YouTube channel.
 
 ## Verdict summary
 - ✅ **Use:** You are a creator who works in Claude Code and wants audits, ideas, scripts, SEO/metadata packages, and Shorts planning in one pack — and you are willing to trial it without APIs first, verify its money figures, and update it when the 1.0.0 PRs land.

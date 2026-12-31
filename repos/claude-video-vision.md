@@ -44,7 +44,7 @@ Claude Code plugin'i ve MCP sunucusu: `/watch-video dosya.mp4 "soru"` dediğiniz
 
 ## Alternatifler
 
-- **[rea-video](https://star-signal.winternai.workers.dev/repos/rea-video/)** — video'yu kare kare analiz edip her sahnenin nasıl yapıldığını (çekim / AI / kod) ve nasıl yeniden üretileceğini çıkaran ajan becerisi.
+- **[rea-video](https://starsignal.wintern.dev/repos/rea-video/)** — video'yu kare kare analiz edip her sahnenin nasıl yapıldığını (çekim / AI / kod) ve nasıl yeniden üretileceğini çıkaran ajan becerisi.
 
 ## Karar özeti
 - ✅ **Kullan:** Claude Code içinde videoyu gösterip soru sormak istiyorsanız — hata kaydı, tutorial, YouTube özeti — ve maliyet/gizlilik dengesini backend seçimiyle kendiniz ayarlayacaksanız; bugün en sorunsuz görünen yol yerel whisper.cpp.

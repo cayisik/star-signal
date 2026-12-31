@@ -41,8 +41,8 @@
 
 ## Alternatives
 
-- **[claude-youtube](https://star-signal.winternai.workers.dev/en/repos/claude-youtube/)** — a 14-command skill pack that turns Claude Code into a YouTube growth consultant.
-- **[hook-kutuphanesi](https://star-signal.winternai.workers.dev/en/repos/hook-kutuphanesi/)** — A guide to choosing among 82 Turkish opening patterns for X posts, YouTube titles and short videos.
+- **[claude-youtube](https://starsignal.wintern.dev/en/repos/claude-youtube/)** — a 14-command skill pack that turns Claude Code into a YouTube growth consultant.
+- **[hook-kutuphanesi](https://starsignal.wintern.dev/en/repos/hook-kutuphanesi/)** — A guide to choosing among 82 Turkish opening patterns for X posts, YouTube titles and short videos.
 
 ## Verdict summary
 - ✅ **Use:** You are a creator growing a YouTube channel and want to speed up scripting, packaging, retention analysis, and edit prep with Claude Code; you want an MIT-licensed, free, zero-dependency toolkit; and you are willing to maintain your own fork for extra features.

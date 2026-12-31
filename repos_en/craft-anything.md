@@ -42,7 +42,7 @@ When you point Craft Anything at a target (a website, desktop/mobile app, game, 
 
 ## Alternatives
 
-- **[replica-skill](https://star-signal.winternai.workers.dev/en/repos/replica-skill/)** — 11 Claude skills that analyze an app and rebuild its features from scratch.
+- **[replica-skill](https://starsignal.wintern.dev/en/repos/replica-skill/)** — 11 Claude skills that analyze an app and rebuild its features from scratch.
 
 ## Verdict summary
 - ✅ **Use:** If you want to understand how a site, app, or game works and build a clean-room replica using your own coding agent; if you want evidence-backed inspection and measured comparisons; or if you want to expose the inspection engine to your own agent via CLI/MCP.

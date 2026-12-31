@@ -42,8 +42,8 @@ Laya bir dil modeli gibi metin yazmıyor; verdiğin metni (talep, e-posta, ilan,
 
 ## Alternatifler
 
-- **[kev](https://star-signal.winternai.workers.dev/repos/kev/)** — Qwen tabanlı, kendi cihazında çalıştırıp eğitebileceğin açık kaynak karar (decision) modeli ailesi.
-- **[vegaml](https://star-signal.winternai.workers.dev/repos/vegaml/)** — Donmuş bir dil modeli + küçük bir fizik motoruyla, önceden tiplenmiş kararlar üreten Python kütüphanesi.
+- **[kev](https://starsignal.wintern.dev/repos/kev/)** — Qwen tabanlı, kendi cihazında çalıştırıp eğitebileceğin açık kaynak karar (decision) modeli ailesi.
+- **[vegaml](https://starsignal.wintern.dev/repos/vegaml/)** — Donmuş bir dil modeli + küçük bir fizik motoruyla, önceden tiplenmiş kararlar üreten Python kütüphanesi.
 
 ## Karar özeti
 - ✅ **Kullan:** Etiketli verin ve en az bir T4 sınıfı GPU'n varsa; yüksek hacimli, dar ve yapılandırılmış kararları (triyaj, yönlendirme, puanlama, spam/phishing) kendi altyapında, token ücreti ödemeden ve olasılık + "emin değilim" çıktısıyla almak istiyorsan. Fine-tune ve kalibrasyon için birkaç mühendislik günü ayırabiliyorsan.

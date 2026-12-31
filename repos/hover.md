@@ -61,9 +61,9 @@ README’deki okunmamış e-postaları gösterme örneğini dört yapay iletiyle
 
 ## Alternatifler
 
-- **[airglide](https://star-signal.winternai.workers.dev/repos/airglide/)** — Sesle veya yazıyla masaüstü uygulamalarını yöneten asistan.
-- **[benson](https://star-signal.winternai.workers.dev/repos/benson/)** — Sesli komutla ekrandaki uygulamaları yöneten masaüstü asistanı.
-- **[opensky](https://star-signal.winternai.workers.dev/repos/opensky/)** — Sesle veya yazıyla masaüstü uygulamalarını kontrol eden asistan.
+- **[airglide](https://starsignal.wintern.dev/repos/airglide/)** — Sesle veya yazıyla masaüstü uygulamalarını yöneten asistan.
+- **[benson](https://starsignal.wintern.dev/repos/benson/)** — Sesli komutla ekrandaki uygulamaları yöneten masaüstü asistanı.
+- **[opensky](https://starsignal.wintern.dev/repos/opensky/)** — Sesle veya yazıyla masaüstü uygulamalarını kontrol eden asistan.
 
 ## Karar özeti
 - ✅ **Kullan:** Mac’te modelini seçip masaüstü komutlarını gözetim altında çalıştırmak istiyorsan.

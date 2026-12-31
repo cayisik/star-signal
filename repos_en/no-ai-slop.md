@@ -41,8 +41,8 @@ An agent skill created by Peter Yang that teaches coding/chat agents like Claude
 
 ## Alternatives
 
-- **[anti-slop](https://star-signal.winternai.workers.dev/en/repos/anti-slop/)** — Use one set of rules to flag generic patterns in both interface design and written copy.
-- **[humanizer](https://star-signal.winternai.workers.dev/en/repos/humanizer/)** — agent writing skill that cleans up formulaic AI phrasing.
+- **[anti-slop](https://starsignal.wintern.dev/en/repos/anti-slop/)** — Use one set of rules to flag generic patterns in both interface design and written copy.
+- **[humanizer](https://starsignal.wintern.dev/en/repos/humanizer/)** — agent writing skill that cleans up formulaic AI phrasing.
 
 ## Verdict summary
 - ✅ **Use:** If you produce English content and want to reduce AI-isms in your drafts while preserving the author's voice; if you want a lightweight pre-publish filter for agent outputs; if an MIT-licensed, single-file, instant-install solution is enough.

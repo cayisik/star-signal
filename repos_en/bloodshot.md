@@ -41,8 +41,8 @@ Bloodshot is a studio that writes the film in code instead of clicking through f
 
 ## Alternatives
 
-- **[hyperframes](https://star-signal.winternai.workers.dev/en/repos/hyperframes/)** — An open-source, agent-first video rendering framework that turns HTML/CSS pages into deterministic MP4 videos.
-- **[motionscript](https://star-signal.winternai.workers.dev/en/repos/motionscript/)** — A command-line renderer for JavaScript and TypeScript video scenes.
+- **[hyperframes](https://starsignal.wintern.dev/en/repos/hyperframes/)** — An open-source, agent-first video rendering framework that turns HTML/CSS pages into deterministic MP4 videos.
+- **[motionscript](https://starsignal.wintern.dev/en/repos/motionscript/)** — A command-line renderer for JavaScript and TypeScript video scenes.
 
 ## Verdict summary
 - ✅ **Use:** If you want to write film as code, have every frame deterministic and reproducible on other machines, tweak parameters with agent-friendly tools and ship one binary — especially on macOS arm64/Linux x86_64.

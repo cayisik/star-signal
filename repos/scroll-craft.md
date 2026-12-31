@@ -63,9 +63,9 @@ Bir sayfada kaydırmanın yüzde ellisine gelindiğinde hangi içerik görünmel
 
 ## Alternatifler
 
-- **[ai-design-skills](https://star-signal.winternai.workers.dev/repos/ai-design-skills/)** — AI kodlama ajanlarına Tailwind tabanlı, tek markalı landing page ve Figma tasarım kuralları öğreten hazır skill koleksiyonu.
-- **[juliobsz-skills](https://star-signal.winternai.workers.dev/repos/juliobsz-skills/)** — Tek satırlık brief'ten ödül seviyesinde web sitesi üreten bir agent skill'i.
-- **[scroll-world](https://star-signal.winternai.workers.dev/repos/scroll-world/)** — markayı scroll ile içine dalınan, kesintisiz AI üretimi 3D dünya açılış sayfasına çeviren ajan becerisi.
+- **[ai-design-skills](https://starsignal.wintern.dev/repos/ai-design-skills/)** — AI kodlama ajanlarına Tailwind tabanlı, tek markalı landing page ve Figma tasarım kuralları öğreten hazır skill koleksiyonu.
+- **[juliobsz-skills](https://starsignal.wintern.dev/repos/juliobsz-skills/)** — Tek satırlık brief'ten ödül seviyesinde web sitesi üreten bir agent skill'i.
+- **[scroll-world](https://starsignal.wintern.dev/repos/scroll-world/)** — markayı scroll ile içine dalınan, kesintisiz AI üretimi 3D dünya açılış sayfasına çeviren ajan becerisi.
 
 ## Karar özeti
 - ✅ **Kullan:** Ajanla görsel olarak iddialı ve sayfaya özgü scroll deneyimleri üretmek, tasarım/kurulum sürecine zaman ayırmak istiyorsan.

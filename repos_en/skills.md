@@ -58,9 +58,9 @@ Related source — [SCOPE.md](https://github.com/mattpocock/skills/blob/558baad3
 
 ## Alternatives
 
-- **[agent-skills](https://star-signal.winternai.workers.dev/en/repos/agent-skills/)** — software lifecycle skills for AI coding agents.
-- **[tstack](https://star-signal.winternai.workers.dev/en/repos/tstack/)** — Agent skills Theo Browne uses daily: PR creation, multi-model review, and autonomous merge.
-- **[superpowers](https://star-signal.winternai.workers.dev/en/repos/superpowers/)** — For teams that want to clarify requirements, write tests first and implement a plan in stages with a coding agent.
+- **[agent-skills](https://starsignal.wintern.dev/en/repos/agent-skills/)** — software lifecycle skills for AI coding agents.
+- **[tstack](https://starsignal.wintern.dev/en/repos/tstack/)** — Agent skills Theo Browne uses daily: PR creation, multi-model review, and autonomous merge.
+- **[superpowers](https://starsignal.wintern.dev/en/repos/superpowers/)** — For teams that want to clarify requirements, write tests first and implement a plan in stages with a coding agent.
 
 ## Verdict summary
 - ✅ **Use:** If you want to bring requirement clarification and TDD habits into your agent workflow and tailor the skills to your team.

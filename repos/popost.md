@@ -52,7 +52,7 @@ Popost, bir sosyal medya bağlantısındaki video veya görsel gönderinin yapı
 
 ## Alternatifler
 
-- **[hypit](https://star-signal.winternai.workers.dev/repos/hypit/)** — viral videoları AI kodlama ajanlarıyla klonlayıp kelimeye çıpalı, yeniden çalıştırılabilir video iş akışlarına çeviren SVML video sistemi.
+- **[hypit](https://starsignal.wintern.dev/repos/hypit/)** — viral videoları AI kodlama ajanlarıyla klonlayıp kelimeye çıpalı, yeniden çalıştırılabilir video iş akışlarına çeviren SVML video sistemi.
 
 ## Karar özeti
 - ✅ **Kullan:** Beğendiğin bir gönderi biçimini kendi içeriğine hızla uyarlamak, sonucu da kod ve katman olarak düzenlemeye devam etmek istiyorsan.

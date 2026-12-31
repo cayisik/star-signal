@@ -42,9 +42,9 @@ OpenDots, OpenAI'ın "Dots" ürününün açık kaynak muadili olarak CopilotKit
 
 ## Alternatifler
 
-- **[openbot](https://star-signal.winternai.workers.dev/repos/openbot/)** — her AI çalışanına kendi bilgisayarını veren, kendi sunucunda çalışan açık kaynak "AI coworker" platformu.
-- **[rakazo](https://star-signal.winternai.workers.dev/repos/rakazo/)** — kendi sunucunda çalışan, her botuna ayrı bilgisayar ve hafıza veren açık kaynaklı AI takım arkadaşı platformu.
-- **[openmuse](https://star-signal.winternai.workers.dev/repos/openmuse/)** — kendi tarayıcısı, terminali ve dosyalarıyla çalışan, kendi sunucunda barındırabileceğin kişisel ajan.
+- **[openbot](https://starsignal.wintern.dev/repos/openbot/)** — her AI çalışanına kendi bilgisayarını veren, kendi sunucunda çalışan açık kaynak "AI coworker" platformu.
+- **[rakazo](https://starsignal.wintern.dev/repos/rakazo/)** — kendi sunucunda çalışan, her botuna ayrı bilgisayar ve hafıza veren açık kaynaklı AI takım arkadaşı platformu.
+- **[openmuse](https://starsignal.wintern.dev/repos/openmuse/)** — kendi tarayıcısı, terminali ve dosyalarıyla çalışan, kendi sunucunda barındırabileceğin kişisel ajan.
 
 ## Karar özeti
 - ✅ **Kullan:** Tek kullanıcılı, kendi sunucunda çalışan, onay mekanizmalı ve bilgisayar erişimli bir ajan çalışma alanı prototipliyorsan; AG-UI/CopilotKit mimarisini öğrenmek veya kodundan parça almak istiyorsan; CopilotKit Intelligence lisans modeli sana uyuyorsa.

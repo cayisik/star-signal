@@ -44,8 +44,8 @@ Kısa video üreticileri için yazılmış, SKILL.md standardına uyan yedi bece
 
 ## Alternatifler
 
-- **[hook-kutuphanesi](https://star-signal.winternai.workers.dev/repos/hook-kutuphanesi/)** — X gönderileri, YouTube başlıkları ve kısa videolar için 82 Türkçe açılış kalıbı ve seçim rehberi.
-- **[instagram-agent-skill](https://star-signal.winternai.workers.dev/repos/instagram-agent-skill/)** — Reels için üç açılışı puanlayıp seçtiğiniz metni süreleri belirlenmiş sahnelere bölmek istediğinizde kullanın.
+- **[hook-kutuphanesi](https://starsignal.wintern.dev/repos/hook-kutuphanesi/)** — X gönderileri, YouTube başlıkları ve kısa videolar için 82 Türkçe açılış kalıbı ve seçim rehberi.
+- **[instagram-agent-skill](https://starsignal.wintern.dev/repos/instagram-agent-skill/)** — Reels için üç açılışı puanlayıp seçtiğiniz metni süreleri belirlenmiş sahnelere bölmek istediğinizde kullanın.
 
 ## Karar özeti
 - ✅ **Kullan:** Kısa video üretiyorsan ve elinde hazır bir "kanca/senaryo üret" akışı yoksa; İngilizce içerik ya da ABD platform mantığını öğrenmek istiyorsan; bedava, dosya tabanlı ve fork edilebilir bir başlangıç arıyorsan.

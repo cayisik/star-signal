@@ -48,8 +48,8 @@ DeepSeek Harness oturumları arasında hatırlanması gereken olguları tutan bi
 
 ## Alternatifler
 
-- **[dsh-auto-memory](https://star-signal.winternai.workers.dev/repos/dsh-auto-memory/)** — DSH içinde konuşmayı izleyip geçmiş bilgileri gerektiğinde otomatik olarak geri getiren bir bellek katmanı arıyorsanız.
-- **[dsh-memory](https://star-signal.winternai.workers.dev/repos/dsh-memory/)** — DSH konuşmalarından çıkarılan bilgileri birbirine bağlı Markdown dosyalarında okuyup değişiklikleri elle denetlemek istiyorsanız.
+- **[dsh-auto-memory](https://starsignal.wintern.dev/repos/dsh-auto-memory/)** — DSH içinde konuşmayı izleyip geçmiş bilgileri gerektiğinde otomatik olarak geri getiren bir bellek katmanı arıyorsanız.
+- **[dsh-memory](https://starsignal.wintern.dev/repos/dsh-memory/)** — DSH konuşmalarından çıkarılan bilgileri birbirine bağlı Markdown dosyalarında okuyup değişiklikleri elle denetlemek istiyorsanız.
 
 ## Karar özeti
 - ✅ **Kullan:** Yerel, denetlenebilir ve sınırlı hafıza istiyorsan; yazmaların insan onayından geçmesini şart koşuyorsan; `CLAUDE.md`/`AGENTS.md` alışkanlığını DSH'ye taşımak istiyorsan.

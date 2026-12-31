@@ -57,7 +57,7 @@ Each table row can open as a page. See one task as a board card, calendar day an
 
 ## Alternatives
 
-- **[tolaria](https://star-signal.winternai.workers.dev/en/repos/tolaria/)** — An AI-agent-ready desktop knowledge base app that versions Markdown files with Git.
+- **[tolaria](https://starsignal.wintern.dev/en/repos/tolaria/)** — An AI-agent-ready desktop knowledge base app that versions Markdown files with Git.
 
 ## Verdict summary
 - ✅ **Use:** If you want to carry notes and their app in one file and use them offline.

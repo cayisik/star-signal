@@ -60,7 +60,7 @@ The project says queue control adds about 40 milliseconds. That is not test time
 
 ## Alternatives
 
-- **[git-ai](https://star-signal.winternai.workers.dev/en/repos/git-ai/)** — Server-centric Git for hundreds of coding agents: CAS landing, changeset log, and agent identities.
+- **[git-ai](https://starsignal.wintern.dev/en/repos/git-ai/)** — Server-centric Git for hundreds of coding agents: CAS landing, changeset log, and agent identities.
 
 ## Verdict summary
 - ✅ **Use:** If you test and merge changes from several trusted agents on your own machine.

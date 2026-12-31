@@ -63,9 +63,9 @@ Echo çizimlerini sınarken hedef pencereyle görev çubuğunun aynı monitörde
 
 ## Alternatifler
 
-- **[TerpPilot](https://star-signal.winternai.workers.dev/repos/TerpPilot/)** — Windows uygulamalarını sesle yöneten masaüstü asistanı.
-- **[wingmode](https://star-signal.winternai.workers.dev/repos/wingmode/)** — Windows masaüstünde sesli komutları ekran görüntüsüyle birlikte yorumlayan ve kalıcı işlemlerde kullanıcı onayı bekleyen bir asistan arıyorsanız.
-- **[OpenUltron](https://star-signal.winternai.workers.dev/repos/OpenUltron/)** — Windows ve Android için sesli asistan ve ekran kontrolü.
+- **[TerpPilot](https://starsignal.wintern.dev/repos/TerpPilot/)** — Windows uygulamalarını sesle yöneten masaüstü asistanı.
+- **[wingmode](https://starsignal.wintern.dev/repos/wingmode/)** — Windows masaüstünde sesli komutları ekran görüntüsüyle birlikte yorumlayan ve kalıcı işlemlerde kullanıcı onayı bekleyen bir asistan arıyorsanız.
+- **[OpenUltron](https://starsignal.wintern.dev/repos/OpenUltron/)** — Windows ve Android için sesli asistan ve ekran kontrolü.
 
 ## Karar özeti
 - ✅ **Kullan:** Windows’ta farklı uygulamalara yayılan kısa işleri komutla yürütüp sonucu kontrol edebiliyorsan.

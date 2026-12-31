@@ -56,7 +56,7 @@ Iris Memory, bir defalık "çizgiyi inceltin" isteğini laboratuvar kuralından 
 
 ## Alternatifler
 
-- **[PaperDraw](https://star-signal.winternai.workers.dev/repos/PaperDraw/)** — LaTeX makaleleri için şekil ve tablo hazırlayan ajan iş akışı.
+- **[PaperDraw](https://starsignal.wintern.dev/repos/PaperDraw/)** — LaTeX makaleleri için şekil ve tablo hazırlayan ajan iş akışı.
 
 ## Karar özeti
 - ✅ **Kullan:** Bilimsel figürü kaynak ve kontrol adımıyla birlikte hazırlamak istiyorsan.

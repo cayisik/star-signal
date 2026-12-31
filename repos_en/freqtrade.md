@@ -50,7 +50,7 @@ A Python-based crypto trading bot developed since 2017. You can write a strategy
 
 ## Alternatives
 
-- **[Vibe-Trading](https://star-signal.winternai.workers.dev/en/repos/Vibe-Trading/)** — open-source trading workspace for natural-language research, backtesting, and (optionally) broker-connected autonomous trading.
+- **[Vibe-Trading](https://starsignal.wintern.dev/en/repos/Vibe-Trading/)** — open-source trading workspace for natural-language research, backtesting, and (optionally) broker-connected autonomous trading.
 
 ## Verdict summary
 - ✅ **Use:** You want to develop a crypto strategy, validate it with backtesting/dry-run, and then go live with small capital; you know Python and GPL-3.0 is not an issue for you.

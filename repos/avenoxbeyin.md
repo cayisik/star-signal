@@ -44,9 +44,9 @@ Notlarınız Markdown dosyası olarak Obsidian kasasında kalır; ajan (Claude C
 
 ## Alternatifler
 
-- **[agentmemory](https://star-signal.winternai.workers.dev/repos/agentmemory/)** — AI kodlama ajanlarına oturumlar arası kalıcı hafıza kuran yerel bellek sunucusu.
-- **[claude-mem](https://star-signal.winternai.workers.dev/repos/claude-mem/)** — ajan oturumlarını kaydedip AI ile sıkıştıran ve sonraki oturumlara ilgili bağlamı enjekte eden hafıza sistemi.
-- **[cera](https://star-signal.winternai.workers.dev/repos/cera/)** — MCP ajanlarına kısa proje haritası, arşiv araması ve görev devri sunan yerel ortak bellek katmanı.
+- **[agentmemory](https://starsignal.wintern.dev/repos/agentmemory/)** — AI kodlama ajanlarına oturumlar arası kalıcı hafıza kuran yerel bellek sunucusu.
+- **[claude-mem](https://starsignal.wintern.dev/repos/claude-mem/)** — ajan oturumlarını kaydedip AI ile sıkıştıran ve sonraki oturumlara ilgili bağlamı enjekte eden hafıza sistemi.
+- **[cera](https://starsignal.wintern.dev/repos/cera/)** — MCP ajanlarına kısa proje haritası, arşiv araması ve görev devri sunan yerel ortak bellek katmanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Obsidian kullanıyorsanız, Claude Code/Codex'i günlük araç olarak kullanıyorsanız, notların yerelde ve Markdown olarak kalması şartsa, Türkçe çalışıyorsanız ve arama kalitesinden çok "kaynağıyla hatırlama" istiyorsanız.

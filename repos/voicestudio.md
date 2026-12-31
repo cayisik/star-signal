@@ -45,9 +45,9 @@ Sesi buluta göndermeden, kendi bilgisayarında konuşma üreten bir masaüstü 
 
 ## Alternatifler
 
-- **[TTS](https://star-signal.winternai.workers.dev/repos/TTS/)** — metni konuşmaya çeviren, XTTS ile ses klonlayan ve çok sayıda hazır modeli olan derin öğrenme araç seti.
-- **[voicebox](https://star-signal.winternai.workers.dev/repos/voicebox/)** — kendi makinenizde ses klonlama, TTS, dikte, STT ve ajan seslendirmesini birleştiren yerel AI ses stüdyosu.
-- **[voxcpm2-turkce-ses-tasarimi](https://star-signal.winternai.workers.dev/repos/voxcpm2-turkce-ses-tasarimi/)** — 4 GB ekran kartında çalışan, tarifle ses tasarlayan Türkçe TTS aracı.
+- **[TTS](https://starsignal.wintern.dev/repos/TTS/)** — metni konuşmaya çeviren, XTTS ile ses klonlayan ve çok sayıda hazır modeli olan derin öğrenme araç seti.
+- **[voicebox](https://starsignal.wintern.dev/repos/voicebox/)** — kendi makinenizde ses klonlama, TTS, dikte, STT ve ajan seslendirmesini birleştiren yerel AI ses stüdyosu.
+- **[voxcpm2-turkce-ses-tasarimi](https://starsignal.wintern.dev/repos/voxcpm2-turkce-ses-tasarimi/)** — 4 GB ekran kartında çalışan, tarifle ses tasarlayan Türkçe TTS aracı.
 
 ## Karar özeti
 - ✅ **Kullan:** Sesin makineden çıkmaması gerekiyorsa, klonlama + dublaj + dikte + sesli kitabı tek arayüzde istiyorsan, elinde Apple Silicon veya NVIDIA'lı bir makine varsa, motorları deneyerek kendi kalite/hız dengesini kurmak istiyorsan.

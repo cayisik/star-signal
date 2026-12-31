@@ -50,8 +50,8 @@ DSH'nin yerleşik `workflow` aracı "bu seferlik birkaç işi paralel koştur" d
 
 ## Alternatifler
 
-- **[DS-Bot](https://star-signal.winternai.workers.dev/repos/DS-Bot/)** — DeepSeek Harness üzerinde kalıcı botlardan oluşan ekip: ana bot, bot-arası mesajlar ve grup sohbetleri.
-- **[dsh-web](https://star-signal.winternai.workers.dev/repos/dsh-web/)** — DSH Web GUI'yi görev panosu, cron otomasyonu, ajan takımları ve CDP tarayıcı görünümüyle kurumsallaştıran eklenti ailesi.
+- **[DS-Bot](https://starsignal.wintern.dev/repos/DS-Bot/)** — DeepSeek Harness üzerinde kalıcı botlardan oluşan ekip: ana bot, bot-arası mesajlar ve grup sohbetleri.
+- **[dsh-web](https://starsignal.wintern.dev/repos/dsh-web/)** — DSH Web GUI'yi görev panosu, cron otomasyonu, ajan takımları ve CDP tarayıcı görünümüyle kurumsallaştıran eklenti ailesi.
 
 ## Karar özeti
 - ✅ **Kullan:** DSH'yi eski bir rc hattına sabitleyip tekrarlayan çoklu ajan akışlarını denetlenebilir hale getirmek istiyorsan ve kodu okuyup bakımını üstleneceksen.

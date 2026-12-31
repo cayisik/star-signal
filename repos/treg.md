@@ -42,7 +42,7 @@ treg, ajanların ihtiyaç duyduğu dış servisleri (SEO/backlink, kişi–şirk
 
 ## Alternatifler
 
-- **[monid](https://star-signal.winternai.workers.dev/repos/monid/)** — Birden fazla ücretli servise ortak bakiye üzerinden erişirken sağlayıcı bağlantılarının nasıl kurulduğunu da incelemek istiyorsanız.
+- **[monid](https://starsignal.wintern.dev/repos/monid/)** — Birden fazla ücretli servise ortak bakiye üzerinden erişirken sağlayıcı bağlantılarının nasıl kurulduğunu da incelemek istiyorsanız.
 
 ## Karar özeti
 - ✅ **Kullan:** Ajanların tek seferlik SEO, zenginleştirme, reklam, scraping işlerini abonelik almadan çağrı başına yapmasını istiyorsan; birden çok sağlayıcıyı tek token/proxy arkasında toplamak, ekip anahtarlarını merkezî ve denetlenebilir tutmak istiyorsan; kendi ekibin için iç kullanımda self-host lisansı sana yetiyorsa; hızlı değişen, aktif bir projeyi takip etmeye hazırsan.

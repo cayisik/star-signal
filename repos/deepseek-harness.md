@@ -46,10 +46,10 @@ deepseek-harness (`dsh`), DeepSeek AI'ın 13 Ağustos 2026'da yayımladığı, C
 
 ## Alternatifler
 
-- **[a0lite](https://star-signal.winternai.workers.dev/repos/a0lite/)** — Python standart kütüphanesiyle çalışan terminal ajanı.
-- **[goose](https://star-signal.winternai.workers.dev/repos/goose/)** — tek ajanla kod, araştırma, yazma ve otomasyonu model bağımsız çalıştıran genel amaçlı AI ajanı.
-- **[jcode](https://star-signal.winternai.workers.dev/repos/jcode/)** — Rust ile yazılmış, kaynak verimliliğine odaklı terminal AI coding agent harness'ı.
-- **[SakanaCode](https://star-signal.winternai.workers.dev/repos/SakanaCode/)** — Terminalde çalışan ve Rust uygulamalarına gömülebilen kodlama ajanı.
+- **[a0lite](https://starsignal.wintern.dev/repos/a0lite/)** — Python standart kütüphanesiyle çalışan terminal ajanı.
+- **[goose](https://starsignal.wintern.dev/repos/goose/)** — tek ajanla kod, araştırma, yazma ve otomasyonu model bağımsız çalıştıran genel amaçlı AI ajanı.
+- **[jcode](https://starsignal.wintern.dev/repos/jcode/)** — Rust ile yazılmış, kaynak verimliliğine odaklı terminal AI coding agent harness'ı.
+- **[SakanaCode](https://starsignal.wintern.dev/repos/SakanaCode/)** — Terminalde çalışan ve Rust uygulamalarına gömülebilen kodlama ajanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Ajan altyapısı veya çok ajanlı sistem kuruyorsan; döngü dahil her parçayı değiştirebilmek, denetlenebilir oturum kaydı ve PTC/Creator gibi modlar işine yarıyorsa; preview riskini ve token maliyetini göze alıyorsan.

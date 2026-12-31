@@ -59,9 +59,9 @@ Email capitalization and punctuation can damage file paths. Dictate a folder, hy
 
 ## Alternatives
 
-- **[betterwispr](https://star-signal.winternai.workers.dev/en/repos/betterwispr/)** — Local dictation and meeting notes for macOS, paid since 0.2.
-- **[openhoot](https://star-signal.winternai.workers.dev/en/repos/openhoot/)** — Offline English and Chinese dictation for Mac.
-- **[Psyflow](https://star-signal.winternai.workers.dev/en/repos/Psyflow/)** — zero-trust dictation for Mac that runs on-device at cloud-grade accuracy in ~130 ms, free and open source.
+- **[betterwispr](https://starsignal.wintern.dev/en/repos/betterwispr/)** — Local dictation and meeting notes for macOS, paid since 0.2.
+- **[openhoot](https://starsignal.wintern.dev/en/repos/openhoot/)** — Offline English and Chinese dictation for Mac.
+- **[Psyflow](https://starsignal.wintern.dev/en/repos/Psyflow/)** — zero-trust dictation for Mac that runs on-device at cloud-grade accuracy in ~130 ms, free and open source.
 
 ## Verdict summary
 - ✅ **Use:** If you want cross-app Mac dictation with a provider of your choice.

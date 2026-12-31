@@ -58,7 +58,7 @@ Related source — [docs/architecture.md](https://github.com/a903067276-rgb/dsh-
 
 ## Alternatives
 
-- **[dsh-context](https://star-signal.winternai.workers.dev/en/repos/dsh-context/)** — Plugin for visualizing and managing the context window of DSH sessions.
+- **[dsh-context](https://starsignal.wintern.dev/en/repos/dsh-context/)** — Plugin for visualizing and managing the context window of DSH sessions.
 
 ## Verdict summary
 - ✅ **Use:** You work in a multi-repo workspace on macOS and want to see git status alongside token/context usage at a glance.

@@ -56,7 +56,7 @@ Display is another challenge. Pi graphics lack some Vulkan features macOS expect
 
 ## Alternatives
 
-- **[pectin](https://star-signal.winternai.workers.dev/en/repos/pectin/)** — experimental project that runs macOS directly on Raspberry Pi 5, Compute Module 5 and Pi 500+ with hardware-accelerated Metal, no virtual machine.
+- **[pectin](https://starsignal.wintern.dev/en/repos/pectin/)** — experimental project that runs macOS directly on Raspberry Pi 5, Compute Module 5 and Pi 500+ with hardware-accelerated Metal, no virtual machine.
 
 ## Verdict summary
 - ✅ **Use:** If you research operating system compatibility and can set aside a Pi 5 that may break.

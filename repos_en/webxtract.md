@@ -60,7 +60,7 @@ Compare the extracted title, subheadings and last paragraph with the source page
 
 ## Alternatives
 
-- **[RustXNG](https://star-signal.winternai.workers.dev/en/repos/RustXNG/)** — Self-hosted Rust server for metasearch and web page extraction.
+- **[RustXNG](https://starsignal.wintern.dev/en/repos/RustXNG/)** — Self-hosted Rust server for metasearch and web page extraction.
 
 ## Verdict summary
 - ✅ **Use:** If you want to convert stored article HTML to text locally.

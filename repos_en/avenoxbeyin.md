@@ -44,9 +44,9 @@ Your notes remain Markdown files inside your Obsidian vault; in every session, t
 
 ## Alternatives
 
-- **[agentmemory](https://star-signal.winternai.workers.dev/en/repos/agentmemory/)** — local memory server providing persistent cross-session memory for AI coding agents.
-- **[claude-mem](https://star-signal.winternai.workers.dev/en/repos/claude-mem/)** — memory system that records agent sessions, compresses them with AI, and injects relevant context into subsequent sessions.
-- **[cera](https://star-signal.winternai.workers.dev/en/repos/cera/)** — local-first shared memory for MCP agents with a compact project map, searchable archive and task handoffs.
+- **[agentmemory](https://starsignal.wintern.dev/en/repos/agentmemory/)** — local memory server providing persistent cross-session memory for AI coding agents.
+- **[claude-mem](https://starsignal.wintern.dev/en/repos/claude-mem/)** — memory system that records agent sessions, compresses them with AI, and injects relevant context into subsequent sessions.
+- **[cera](https://starsignal.wintern.dev/en/repos/cera/)** — local-first shared memory for MCP agents with a compact project map, searchable archive and task handoffs.
 
 ## Verdict summary
 - ✅ **Use:** If you use Obsidian, rely on Claude Code/Codex daily, require notes to remain local Markdown files, work in Turkish, and value "remembering with citations" over semantic search quality.

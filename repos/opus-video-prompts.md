@@ -44,7 +44,7 @@ Aynı istemi iki kez çalıştırırken ilk denemede yalnızca konuyu, ikincisin
 
 ## Alternatifler
 
-- **[awesome-opus5-5-videos](https://star-signal.winternai.workers.dev/repos/awesome-opus5-5-videos/)** — Bir video üretim komutunu sıfırdan yazmadan önce Claude Opus 5.5 ile hazırlanmış örnekleri ve kullanılan istemleri inceleyebilirsiniz.
+- **[awesome-opus5-5-videos](https://starsignal.wintern.dev/repos/awesome-opus5-5-videos/)** — Bir video üretim komutunu sıfırdan yazmadan önce Claude Opus 5.5 ile hazırlanmış örnekleri ve kullanılan istemleri inceleyebilirsiniz.
 
 ## Karar özeti
 - ✅ **Kullan:** Claude Code + Opus 5.5 varsa, motion graphics / explainer / lirik video gibi kodla üretilebilir işler yapıyorsan ve hazır bir başlangıç prompt'u ile teknik yol haritası arıyorsan.

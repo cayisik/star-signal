@@ -48,11 +48,11 @@ Superpowers is a set of composable skills and bootstrap instructions that push a
 
 ## Alternatives
 
-- **[101-percent-of-astra-6.3](https://star-signal.winternai.workers.dev/en/repos/101-percent-of-astra-6.3/)** — 16 Codex skills and a separate Astra profile.
-- **[agent-skills](https://star-signal.winternai.workers.dev/en/repos/agent-skills/)** — software lifecycle skills for AI coding agents.
-- **[ECC](https://star-signal.winternai.workers.dev/en/repos/ECC/)** — Configure agent skills, session memory and security checks together.
-- **[aegis](https://star-signal.winternai.workers.dev/en/repos/aegis/)** — method pack that gives coding agents architectural awareness and evidence-based "done" discipline.
-- **[skills](https://star-signal.winternai.workers.dev/en/repos/skills/)** — small, adaptable agent skills for engineering and workflows.
+- **[101-percent-of-astra-6.3](https://starsignal.wintern.dev/en/repos/101-percent-of-astra-6.3/)** — 16 Codex skills and a separate Astra profile.
+- **[agent-skills](https://starsignal.wintern.dev/en/repos/agent-skills/)** — software lifecycle skills for AI coding agents.
+- **[ECC](https://starsignal.wintern.dev/en/repos/ECC/)** — Configure agent skills, session memory and security checks together.
+- **[aegis](https://starsignal.wintern.dev/en/repos/aegis/)** — method pack that gives coding agents architectural awareness and evidence-based "done" discipline.
+- **[skills](https://starsignal.wintern.dev/en/repos/skills/)** — small, adaptable agent skills for engineering and workflows.
 
 ## Verdict summary
 

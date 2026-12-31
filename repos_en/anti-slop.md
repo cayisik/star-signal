@@ -43,11 +43,11 @@ anti-slop is not a style guide, it's a filter: as an AI agent builds or edits UI
 
 ## Alternatives
 
-- **[unslop](https://star-signal.winternai.workers.dev/en/repos/unslop/)** — Adapt a generic interface to the product’s actual content and usage.
-- **[hallmark](https://star-signal.winternai.workers.dev/en/repos/hallmark/)** — Pick a starting theme and check the resulting screen against design rules in the browser.
-- **[no-ai-slop](https://star-signal.winternai.workers.dev/en/repos/no-ai-slop/)** — Agent skill that strips 20+ AI writing clichés without flattening the author's voice.
-- **[humanizer](https://star-signal.winternai.workers.dev/en/repos/humanizer/)** — agent writing skill that cleans up formulaic AI phrasing.
-- **[impeccable](https://star-signal.winternai.workers.dev/en/repos/impeccable/)** — Audit the visual hierarchy of an existing interface and apply targeted corrections with separate commands.
+- **[unslop](https://starsignal.wintern.dev/en/repos/unslop/)** — Adapt a generic interface to the product’s actual content and usage.
+- **[hallmark](https://starsignal.wintern.dev/en/repos/hallmark/)** — Pick a starting theme and check the resulting screen against design rules in the browser.
+- **[no-ai-slop](https://starsignal.wintern.dev/en/repos/no-ai-slop/)** — Agent skill that strips 20+ AI writing clichés without flattening the author's voice.
+- **[humanizer](https://starsignal.wintern.dev/en/repos/humanizer/)** — agent writing skill that cleans up formulaic AI phrasing.
+- **[impeccable](https://starsignal.wintern.dev/en/repos/impeccable/)** — Audit the visual hierarchy of an existing interface and apply targeted corrections with separate commands.
 
 ## Verdict summary
 - ✅ **Use:** You continuously generate web UIs/landing pages/copy with an AI agent and "AI smell" keeps returning; you can already define your own design direction with `DESIGN.md`; you want an auditable delivery gate like a PASS/FAIL report; you want to cover 17+ agents with one install; and you don't mind starting with a single-file (`antislop.md`) trial.

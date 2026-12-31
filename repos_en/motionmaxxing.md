@@ -42,11 +42,11 @@ motionmaxxing is a skill directory that teaches motion graphics production to Cl
 
 ## Alternatives
 
-- **[cinecode](https://star-signal.winternai.workers.dev/en/repos/cinecode/)** — Choose this to build a film scene by scene and edit the code that draws each frame.
-- **[cinetic](https://star-signal.winternai.workers.dev/en/repos/cinetic/)** — Start with a short brief and get both a film and the editable code behind it.
-- **[openfilm](https://star-signal.winternai.workers.dev/en/repos/openfilm/)** — Open-source tool that turns a coding agent into a video agent, authoring films as HTML pages and an editable film.html.
-- **[hyperframes](https://star-signal.winternai.workers.dev/en/repos/hyperframes/)** — An open-source, agent-first video rendering framework that turns HTML/CSS pages into deterministic MP4 videos.
-- **[motionscript](https://star-signal.winternai.workers.dev/en/repos/motionscript/)** — A command-line renderer for JavaScript and TypeScript video scenes.
+- **[cinecode](https://starsignal.wintern.dev/en/repos/cinecode/)** — Choose this to build a film scene by scene and edit the code that draws each frame.
+- **[cinetic](https://starsignal.wintern.dev/en/repos/cinetic/)** — Start with a short brief and get both a film and the editable code behind it.
+- **[openfilm](https://starsignal.wintern.dev/en/repos/openfilm/)** — Open-source tool that turns a coding agent into a video agent, authoring films as HTML pages and an editable film.html.
+- **[hyperframes](https://starsignal.wintern.dev/en/repos/hyperframes/)** — An open-source, agent-first video rendering framework that turns HTML/CSS pages into deterministic MP4 videos.
+- **[motionscript](https://starsignal.wintern.dev/en/repos/motionscript/)** — A command-line renderer for JavaScript and TypeScript video scenes.
 
 ## Verdict summary
 - ✅ **Use:** If you use Claude Code (or an agent that reads SKILL.md) and want to quickly produce "deliberate-looking" promo films; if you want local, free, editable HTML output; or if you want to learn motion rules or borrow its QA gates.

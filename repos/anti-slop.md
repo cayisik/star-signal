@@ -43,11 +43,11 @@ anti-slop bir stil rehberi değil, bir filtredir: AI ajanı arayüz, web sayfas�
 
 ## Alternatifler
 
-- **[unslop](https://star-signal.winternai.workers.dev/repos/unslop/)** — Hazır şablona benzeyen bir arayüzü ürünün içeriğine ve kullanım biçimine göre yeniden düzenlemek istiyorsanız.
-- **[hallmark](https://star-signal.winternai.workers.dev/repos/hallmark/)** — Ekran tasarlarken hazır temalar arasından seçim yapmak ve sonucu tarayıcıda kurallara göre denetlemek istiyorsanız.
-- **[no-ai-slop](https://star-signal.winternai.workers.dev/repos/no-ai-slop/)** — AI yazımının 20+ klişe kalıbını yazarın sesini bozmadan temizleyen ajan becerisi.
-- **[humanizer](https://star-signal.winternai.workers.dev/repos/humanizer/)** — AI metnindeki kalıp ifadeleri düzenleyen, ajanlar için yazı becerisi.
-- **[impeccable](https://star-signal.winternai.workers.dev/repos/impeccable/)** — Var olan bir arayüzün görsel hiyerarşisini inceletmek ve sorunları ayrı komutlarla düzeltmek istiyorsanız.
+- **[unslop](https://starsignal.wintern.dev/repos/unslop/)** — Hazır şablona benzeyen bir arayüzü ürünün içeriğine ve kullanım biçimine göre yeniden düzenlemek istiyorsanız.
+- **[hallmark](https://starsignal.wintern.dev/repos/hallmark/)** — Ekran tasarlarken hazır temalar arasından seçim yapmak ve sonucu tarayıcıda kurallara göre denetlemek istiyorsanız.
+- **[no-ai-slop](https://starsignal.wintern.dev/repos/no-ai-slop/)** — AI yazımının 20+ klişe kalıbını yazarın sesini bozmadan temizleyen ajan becerisi.
+- **[humanizer](https://starsignal.wintern.dev/repos/humanizer/)** — AI metnindeki kalıp ifadeleri düzenleyen, ajanlar için yazı becerisi.
+- **[impeccable](https://starsignal.wintern.dev/repos/impeccable/)** — Var olan bir arayüzün görsel hiyerarşisini inceletmek ve sorunları ayrı komutlarla düzeltmek istiyorsanız.
 
 ## Karar özeti
 - ✅ **Kullan:** AI ajanıyla sürekli web arayüzü/landing sayfası/metin üretiyorsanız ve "AI kokusu" sürekli geri geliyorsa; `DESIGN.md` ile kendi tasarım yönünüzü zaten belirleyebiliyorsanız; PASS/FAIL raporu gibi denetlenebilir bir teslim kapısı; 17+ ajanı tek kurulumla kapsamak istiyorsanız; tek dosyalık (`antislop.md`) denemeyle başlamaktan çekinmiyorsanız.

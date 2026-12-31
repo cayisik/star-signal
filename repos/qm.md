@@ -44,8 +44,8 @@ Bir ekip üyesi Slack üzerinden görev başlatsın, diğeri web arayüzünden s
 
 ## Alternatifler
 
-- **[openwaka](https://star-signal.winternai.workers.dev/repos/openwaka/)** — Ekip sohbetlerinden ortak dosya ve uygulamalarla çalışan yapay zekâ asistanı.
-- **[SoduWork](https://star-signal.winternai.workers.dev/repos/SoduWork/)** — Ekip taleplerini farklı kodlama ajanlarına dağıtmak ve her işi bağımsız incelemeden sonra insan onayına göndermek için ortak bir çalışma alanı sağlar.
+- **[openwaka](https://starsignal.wintern.dev/repos/openwaka/)** — Ekip sohbetlerinden ortak dosya ve uygulamalarla çalışan yapay zekâ asistanı.
+- **[SoduWork](https://starsignal.wintern.dev/repos/SoduWork/)** — Ekip taleplerini farklı kodlama ajanlarına dağıtmak ve her işi bağımsız incelemeden sonra insan onayına göndermek için ortak bir çalışma alanı sağlar.
 
 ## Karar özeti
 - ✅ **Kullan:** Küçük/orta bir ekip Slack ve web'den ortak, kendi bulutunda barındırılan, kapsam izolasyonlu bir ajana ihtiyaç duyuyorsa; kendi model anahtarınızı ve veri yerinizi korumak istiyorsanız; cron/webhook/MCP/skill gibi kurumsal özellikleri tek çatı altında arıyorsanız.

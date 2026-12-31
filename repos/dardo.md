@@ -42,8 +42,8 @@ Dardo, Mac'te konuşarak söylediğiniz işi ekranı okuyup fare ve klavyeyle ya
 
 ## Alternatifler
 
-- **[open-voice-cursor](https://star-signal.winternai.workers.dev/repos/open-voice-cursor/)** — Mac’te sesli komutlarla fare ve klavye kontrolü.
-- **[wingsuit](https://star-signal.winternai.workers.dev/repos/wingsuit/)** — Mac uygulamalarında sesli komutlarla işlem yapan yapay zekâ asistanı.
+- **[open-voice-cursor](https://starsignal.wintern.dev/repos/open-voice-cursor/)** — Mac’te sesli komutlarla fare ve klavye kontrolü.
+- **[wingsuit](https://starsignal.wintern.dev/repos/wingsuit/)** — Mac uygulamalarında sesli komutlarla işlem yapan yapay zekâ asistanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Apple silicon Mac'in, hâlihazırda bir Claude (veya ChatGPT) planın varsa ve sesle gün boyu ekran işi yaptırıp kredi sayacı görmek istemiyorsan; ödemenin ancak senin onayınla geçmesini şart koşuyorsan.

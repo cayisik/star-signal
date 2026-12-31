@@ -42,11 +42,11 @@ t3code kendi ajanını üretmez; makinede zaten kurulu ve giriş yapılmış aja
 
 ## Alternatifler
 
-- **[alma](https://star-signal.winternai.workers.dev/repos/alma/)** — herdr'da koşan kod ajanlarını sohbet gibi gösteren ve kendisi de çok sağlayıcılı ajan olan masaüstü + telefon istemcisi (harness — ajan iskeleti).
-- **[cindy](https://star-signal.winternai.workers.dev/repos/cindy/)** — Claude Code, Codex ve Pi'yi masaüstü ve telefonda tek çalışma alanında birleştiren açık kaynak AI ajan istemcisi.
-- **[bento](https://star-signal.winternai.workers.dev/repos/bento/)** — Paralel kodlama ajanlarını ayrı Git çalışma dizinlerinde yöneten geliştirme ortamı.
-- **[orca](https://star-signal.winternai.workers.dev/repos/orca/)** — birden fazla kodlama ajanını paralel çalıştırıp yönetmeye yarayan açık kaynak ajan IDE'si.
-- **[infinitary-apps](https://star-signal.winternai.workers.dev/repos/infinitary-apps/)** — Birden çok yapay zekâ ajanını yöneten masaüstü uygulaması.
+- **[alma](https://starsignal.wintern.dev/repos/alma/)** — herdr'da koşan kod ajanlarını sohbet gibi gösteren ve kendisi de çok sağlayıcılı ajan olan masaüstü + telefon istemcisi (harness — ajan iskeleti).
+- **[cindy](https://starsignal.wintern.dev/repos/cindy/)** — Claude Code, Codex ve Pi'yi masaüstü ve telefonda tek çalışma alanında birleştiren açık kaynak AI ajan istemcisi.
+- **[bento](https://starsignal.wintern.dev/repos/bento/)** — Paralel kodlama ajanlarını ayrı Git çalışma dizinlerinde yöneten geliştirme ortamı.
+- **[orca](https://starsignal.wintern.dev/repos/orca/)** — birden fazla kodlama ajanını paralel çalıştırıp yönetmeye yarayan açık kaynak ajan IDE'si.
+- **[infinitary-apps](https://starsignal.wintern.dev/repos/infinitary-apps/)** — Birden çok yapay zekâ ajanını yöneten masaüstü uygulaması.
 
 ## Karar özeti
 - ✅ **Kullan:** Birden çok kodlama ajanını (özellikle Claude Code + Codex) tek yerden yönetiyorsan, uzaktan/telefondan onay akışı istiyorsan, git worktree + PR döngüsünü ajanlarla birleştirmek istiyorsan, MIT lisansı ve fork edilebilirlik senin için önemliyse.

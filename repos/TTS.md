@@ -41,10 +41,10 @@ Coqui TTS (🐸TTS), metni doğal konuşmaya çeviren derin öğrenme modellerin
 
 ## Alternatifler
 
-- **[caramel-2](https://star-signal.winternai.workers.dev/repos/caramel-2/)** — Apple Silicon üzerinde çevrimdışı İngilizce konuşma üreten ses modeli.
-- **[voicebox](https://star-signal.winternai.workers.dev/repos/voicebox/)** — kendi makinenizde ses klonlama, TTS, dikte, STT ve ajan seslendirmesini birleştiren yerel AI ses stüdyosu.
-- **[voicestudio](https://star-signal.winternai.workers.dev/repos/voicestudio/)** — Bir masaüstü uygulamasında yerel ses klonlama, ses tasarımı, dublaj ve sesli kitap üretimini birlikte kullanmak istiyorsanız.
-- **[voxcpm2-turkce-ses-tasarimi](https://star-signal.winternai.workers.dev/repos/voxcpm2-turkce-ses-tasarimi/)** — 4 GB ekran kartında çalışan, tarifle ses tasarlayan Türkçe TTS aracı.
+- **[caramel-2](https://starsignal.wintern.dev/repos/caramel-2/)** — Apple Silicon üzerinde çevrimdışı İngilizce konuşma üreten ses modeli.
+- **[voicebox](https://starsignal.wintern.dev/repos/voicebox/)** — kendi makinenizde ses klonlama, TTS, dikte, STT ve ajan seslendirmesini birleştiren yerel AI ses stüdyosu.
+- **[voicestudio](https://starsignal.wintern.dev/repos/voicestudio/)** — Bir masaüstü uygulamasında yerel ses klonlama, ses tasarımı, dublaj ve sesli kitap üretimini birlikte kullanmak istiyorsanız.
+- **[voxcpm2-turkce-ses-tasarimi](https://starsignal.wintern.dev/repos/voxcpm2-turkce-ses-tasarimi/)** — 4 GB ekran kartında çalışan, tarifle ses tasarlayan Türkçe TTS aracı.
 
 ## Karar özeti
 - ✅ **Kullan:** Python 3.9–3.11 ortamı kurabiliyorsan, hazır modeli/araştırmayı hemen denemek, kişisel veya akademik XTTS klonlama ve eski Coqui pipeline'larını aynen çalıştırmak istiyorsan.

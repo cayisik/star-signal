@@ -57,10 +57,10 @@ cmux, Ghostty’nin terminal render motorunu kullanan yerel macOS terminal uygul
 
 ## Alternatifler
 
-- **[harp](https://star-signal.winternai.workers.dev/repos/harp/)** — Claude Code ve Codex oturumlarını tek kenar çubuğunda izleyen macOS terminali.
-- **[omux](https://star-signal.winternai.workers.dev/repos/omux/)** — Mac'te Claude Code ve Codex oturumlarını filo halinde yöneten yerel terminal.
-- **[herdr](https://star-signal.winternai.workers.dev/repos/herdr/)** — kodlama ajanlarının içinde yaşadığı terminal çalışma ortamı.
-- **[tern](https://star-signal.winternai.workers.dev/repos/tern/)** — Terminal oturumlarını ve proje dosyalarını aynı pencerede tutar.
+- **[harp](https://starsignal.wintern.dev/repos/harp/)** — Claude Code ve Codex oturumlarını tek kenar çubuğunda izleyen macOS terminali.
+- **[omux](https://starsignal.wintern.dev/repos/omux/)** — Mac'te Claude Code ve Codex oturumlarını filo halinde yöneten yerel terminal.
+- **[herdr](https://starsignal.wintern.dev/repos/herdr/)** — kodlama ajanlarının içinde yaşadığı terminal çalışma ortamı.
+- **[tern](https://starsignal.wintern.dev/repos/tern/)** — Terminal oturumlarını ve proje dosyalarını aynı pencerede tutar.
 
 ## Karar özeti
 - ✅ **Kullan:** macOS’ta birden fazla AI kodlama ajanını ayrı panellerde çalıştırıyor ve bildirim/CLI otomasyonu istiyorsan.

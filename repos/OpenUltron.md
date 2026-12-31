@@ -60,9 +60,9 @@ OpenUltron, Windows bilgisayarını veya Android telefonunu sesle kullanmanı sa
 
 ## Alternatifler
 
-- **[echo](https://star-signal.winternai.workers.dev/repos/echo/)** — Windows uygulamalarını sesli veya yazılı komutlarla yöneten masaüstü ajanı.
-- **[TerpPilot](https://star-signal.winternai.workers.dev/repos/TerpPilot/)** — Windows uygulamalarını sesle yöneten masaüstü asistanı.
-- **[wingmode](https://star-signal.winternai.workers.dev/repos/wingmode/)** — Windows masaüstünde sesli komutları ekran görüntüsüyle birlikte yorumlayan ve kalıcı işlemlerde kullanıcı onayı bekleyen bir asistan arıyorsanız.
+- **[echo](https://starsignal.wintern.dev/repos/echo/)** — Windows uygulamalarını sesli veya yazılı komutlarla yöneten masaüstü ajanı.
+- **[TerpPilot](https://starsignal.wintern.dev/repos/TerpPilot/)** — Windows uygulamalarını sesle yöneten masaüstü asistanı.
+- **[wingmode](https://starsignal.wintern.dev/repos/wingmode/)** — Windows masaüstünde sesli komutları ekran görüntüsüyle birlikte yorumlayan ve kalıcı işlemlerde kullanıcı onayı bekleyen bir asistan arıyorsanız.
 
 ## Karar özeti
 - ✅ **Kullan:** Windows ve Android'de aynı ücretsiz sesli asistanı denemek, ekran kontrolünü de gözetim altında kullanmak istiyorsan.

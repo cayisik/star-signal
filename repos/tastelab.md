@@ -59,7 +59,7 @@ Aracın en yararlı olduğu an, ajan üç satırlık istekten tek başına bir t
 
 ## Alternatifler
 
-- **[html-canvas](https://star-signal.winternai.workers.dev/repos/html-canvas/)** — Etkileşimli HTML taslaklarını yan yana inceleme ve işaretleme aracı.
+- **[html-canvas](https://starsignal.wintern.dev/repos/html-canvas/)** — Etkileşimli HTML taslaklarını yan yana inceleme ve işaretleme aracı.
 
 ## Karar özeti
 - ✅ **Kullan:** Ajanın kodlamadan önce sana somut arayüz seçenekleri göstermesini istiyorsan.

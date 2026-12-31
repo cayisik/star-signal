@@ -65,7 +65,7 @@ HatchZip karşılaştırmasında arşivin kapladığı yerle hedef klasördeki k
 
 ## Alternatifler
 
-- **[Rustyrar](https://star-signal.winternai.workers.dev/repos/Rustyrar/)** — Windows, Linux ve macOS için önizlemeli arşiv yöneticisi.
+- **[Rustyrar](https://starsignal.wintern.dev/repos/Rustyrar/)** — Windows, Linux ve macOS için önizlemeli arşiv yöneticisi.
 
 ## Karar özeti
 - ✅ **Kullan:** Arşivin kendisi kadar boş alanın yoksa ve alan kazanımı için arşivin işlem sırasında tüketilmesini kabul ediyorsan; güncel sürüm kullanıp yedek al.

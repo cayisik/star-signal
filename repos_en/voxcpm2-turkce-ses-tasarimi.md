@@ -46,9 +46,9 @@ A Turkish-focused voice design tool built on VoxCPM2 (a 2B-parameter TTS model).
 
 ## Alternatives
 
-- **[TTS](https://star-signal.winternai.workers.dev/en/repos/TTS/)** — deep-learning text-to-speech toolkit with XTTS voice cloning and a large zoo of pretrained models.
-- **[voicebox](https://star-signal.winternai.workers.dev/en/repos/voicebox/)** — a local AI voice studio combining voice cloning, TTS, dictation, STT and agent voice output on your own machine.
-- **[voicestudio](https://star-signal.winternai.workers.dev/en/repos/voicestudio/)** — Choose this for local voice cloning, voice design, dubbing and audiobook production in a single desktop app.
+- **[TTS](https://starsignal.wintern.dev/en/repos/TTS/)** — deep-learning text-to-speech toolkit with XTTS voice cloning and a large zoo of pretrained models.
+- **[voicebox](https://starsignal.wintern.dev/en/repos/voicebox/)** — a local AI voice studio combining voice cloning, TTS, dictation, STT and agent voice output on your own machine.
+- **[voicestudio](https://starsignal.wintern.dev/en/repos/voicestudio/)** — Choose this for local voice cloning, voice design, dubbing and audiobook production in a single desktop app.
 
 ## Verdict summary
 - ✅ **Use:** If you produce Turkish voiceovers, have a ~4 GB NVIDIA GPU, want to run locally/offline, and find the "prompt-based voice design" workflow useful.

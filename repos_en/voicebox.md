@@ -43,9 +43,9 @@ jamiepine/voicebox is a fully local voice I/O studio aiming to replace both Elev
 
 ## Alternatives
 
-- **[TTS](https://star-signal.winternai.workers.dev/en/repos/TTS/)** — deep-learning text-to-speech toolkit with XTTS voice cloning and a large zoo of pretrained models.
-- **[voicestudio](https://star-signal.winternai.workers.dev/en/repos/voicestudio/)** — Choose this for local voice cloning, voice design, dubbing and audiobook production in a single desktop app.
-- **[voxcpm2-turkce-ses-tasarimi](https://star-signal.winternai.workers.dev/en/repos/voxcpm2-turkce-ses-tasarimi/)** — Turkish TTS tool that designs voices from prompts and runs on a 4 GB GPU.
+- **[TTS](https://starsignal.wintern.dev/en/repos/TTS/)** — deep-learning text-to-speech toolkit with XTTS voice cloning and a large zoo of pretrained models.
+- **[voicestudio](https://starsignal.wintern.dev/en/repos/voicestudio/)** — Choose this for local voice cloning, voice design, dubbing and audiobook production in a single desktop app.
+- **[voxcpm2-turkce-ses-tasarimi](https://starsignal.wintern.dev/en/repos/voxcpm2-turkce-ses-tasarimi/)** — Turkish TTS tool that designs voices from prompts and runs on a 4 GB GPU.
 
 ## Verdict summary
 - ✅ **Use:** If you want cloning, TTS, dictation, STT and audiobooks in one app without audio leaving your machine; if you have a desktop with Apple Silicon or an NVIDIA/AMD GPU; if you want to give agents like Claude Code/Cursor a voice (MCP) or run an OpenAI-compatible local TTS endpoint; if you can use a large, fast-growing but single-developer project for non-commercial work or with a reviewed licence.

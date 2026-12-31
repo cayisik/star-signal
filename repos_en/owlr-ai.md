@@ -59,7 +59,7 @@ The first AI scan may send code structure and document pieces to confirm technol
 
 ## Alternatives
 
-- **[atlas](https://star-signal.winternai.workers.dev/en/repos/atlas/)** — an interactive map of code and changes for Claude Code.
+- **[atlas](https://starsignal.wintern.dev/en/repos/atlas/)** — an interactive map of code and changes for Claude Code.
 
 ## Verdict summary
 - ✅ **Use:** If you want to watch in your editor how an agent reads code and changes the architecture.

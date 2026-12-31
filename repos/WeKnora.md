@@ -44,7 +44,7 @@ Bilgi tabanına aynı belgenin iki tarihli sürümünü ekleyin. İki sürümde 
 
 ## Alternatifler
 
-- **[jev-doc-search](https://star-signal.winternai.workers.dev/repos/jev-doc-search/)** — Uzun PDF'lerde sorunun cevabının bulunduğu sayfayı bulan, vektör veritabanı kullanmayan açık kaynak örnek proje.
+- **[jev-doc-search](https://starsignal.wintern.dev/repos/jev-doc-search/)** — Uzun PDF'lerde sorunun cevabının bulunduğu sayfayı bulan, vektör veritabanı kullanmayan açık kaynak örnek proje.
 
 ## Karar özeti
 - ✅ **Kullan:** Çok departmanlı kurumsal bilgi tabanı kuran teknik ekipler; WeChat/Feishu/WeCom ekosisteminde olanlar; RAG + ajan + otomatik wiki'yi tek çatıda isteyenler; bilgi tabanını MCP ile AI araçlarına sunmak isteyenler; Docker/K8s ve DevOps kapasitesi olan ekipler

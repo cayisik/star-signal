@@ -48,9 +48,9 @@ HKU Data Intelligence Lab'ın (HKUDS) geliştirdiği, finans sorularını çalı
 
 ## Alternatifler
 
-- **[freqtrade](https://star-signal.winternai.workers.dev/repos/freqtrade/)** — kripto borsalarında backtest, optimizasyon ve canlı işlem yapan olgun açık kaynak bot.
-- **[tick-stock-panel](https://star-signal.winternai.workers.dev/repos/tick-stock-panel/)** — A股 için self-hosted, tek Docker'lık strateji + backtest + izleme + faktör madenciliği tezgahı.
-- **[TradingAgents](https://star-signal.winternai.workers.dev/repos/TradingAgents/)** — Bir hisseyi farklı görevler üstlenen dil modeli ajanlarına inceletip görüşlerini karşılaştırmak istiyorsanız.
+- **[freqtrade](https://starsignal.wintern.dev/repos/freqtrade/)** — kripto borsalarında backtest, optimizasyon ve canlı işlem yapan olgun açık kaynak bot.
+- **[tick-stock-panel](https://starsignal.wintern.dev/repos/tick-stock-panel/)** — A股 için self-hosted, tek Docker'lık strateji + backtest + izleme + faktör madenciliği tezgahı.
+- **[TradingAgents](https://starsignal.wintern.dev/repos/TradingAgents/)** — Bir hisseyi farklı görevler üstlenen dil modeli ajanlarına inceletip görüşlerini karşılaştırmak istiyorsanız.
 
 ## Karar özeti
 - ✅ **Kullan:** Çok pazarlı araştırma + backtest + paper trading'i tek platformda istiyorsan; kendi işlem davranışını ölçmek istiyorsan; ajanına MCP üzerinden trading araçları vermek istiyorsan; LLM maliyetini ve karmaşıklığını göze alabiliyorsan.

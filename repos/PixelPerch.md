@@ -60,7 +60,7 @@ Ana fikir, Windows'u bütünüyle değiştirmek değil, küçük bilgileri tek y
 
 ## Alternatifler
 
-- **[smooth](https://star-signal.winternai.workers.dev/repos/smooth/)** — Windows 11'in görev çubuğu, Başlat menüsü ve Alt+Tab'ını tek cam çubukta toplayan Rust masaüstü kabuğu (shell — masaüstü kabuğu).
+- **[smooth](https://starsignal.wintern.dev/repos/smooth/)** — Windows 11'in görev çubuğu, Başlat menüsü ve Alt+Tab'ını tek cam çubukta toplayan Rust masaüstü kabuğu (shell — masaüstü kabuğu).
 
 ## Karar özeti
 - ✅ **Kullan:** Windows'ta müzik, pano, not ve hızlı ayarları tek küçük panelde toplamak istiyorsan.

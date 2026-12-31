@@ -40,8 +40,8 @@ Ryze AI'nın yayınladığı 8 adet Claude "skill" (SKILL.md talimat dosyası): 
 
 ## Alternatifler
 
-- **[claude-seo](https://star-signal.winternai.workers.dev/repos/claude-seo/)** — Claude Code içinde 26 alt-skill ve 19 ajanla teknik SEO, GEO/AEO ve site denetimi.
-- **[geo-check](https://star-signal.winternai.workers.dev/repos/geo-check/)** — Siteyi arama motorları ve yapay zekâ botları için puanlayan, bağımlılıksız denetim aracı.
+- **[claude-seo](https://starsignal.wintern.dev/repos/claude-seo/)** — Claude Code içinde 26 alt-skill ve 19 ajanla teknik SEO, GEO/AEO ve site denetimi.
+- **[geo-check](https://starsignal.wintern.dev/repos/geo-check/)** — Siteyi arama motorları ve yapay zekâ botları için puanlayan, bağımlılıksız denetim aracı.
 
 ## Karar özeti
 - ✅ **Kullan:** Claude Code ile SEO/GEO analizi yapıyorsan ve Ryze ekosistemine (veya deneme planına) zaten erişimin varsa; ya da becerileri yalnızca Markdown talimatı olarak kendi göstergelerinizle/CSV çıktılarınızla kullanmak istiyorsan. Hazır, okunabilir ve MIT lisanslı akış şablonları arıyorsan.

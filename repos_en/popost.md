@@ -52,7 +52,7 @@ The flow has three parts. You install the skill with one command (`npm install -
 
 ## Alternatives
 
-- **[hypit](https://star-signal.winternai.workers.dev/en/repos/hypit/)** — SVML video system that clones viral videos with AI coding agents into word-anchored, re-runnable video workflows.
+- **[hypit](https://starsignal.wintern.dev/en/repos/hypit/)** — SVML video system that clones viral videos with AI coding agents into word-anchored, re-runnable video workflows.
 
 ## Verdict summary
 - ✅ **Use:** If you want to adapt a post format you like to your own content quickly and keep editing the result as code and layers.

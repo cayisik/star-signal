@@ -40,8 +40,8 @@ Claude Code, Codex ve `SKILL.md` uyumlu ajanlar için hazırlanmış bir "beceri
 
 ## Alternatifler
 
-- **[scroll-craft](https://star-signal.winternai.workers.dev/repos/scroll-craft/)** — AI ajanlarına özgün, scroll odaklı web sayfaları tasarlatan skill.
-- **[juliobsz-skills](https://star-signal.winternai.workers.dev/repos/juliobsz-skills/)** — Tek satırlık brief'ten ödül seviyesinde web sitesi üreten bir agent skill'i.
+- **[scroll-craft](https://starsignal.wintern.dev/repos/scroll-craft/)** — AI ajanlarına özgün, scroll odaklı web sayfaları tasarlatan skill.
+- **[juliobsz-skills](https://starsignal.wintern.dev/repos/juliobsz-skills/)** — Tek satırlık brief'ten ödül seviyesinde web sitesi üreten bir agent skill'i.
 
 ## Karar özeti
 - ✅ **Kullan:** Fiziki sahnesi olan marka için etkileyici bir açılış sayfası prototipi istiyorsan, AI görüntü/video üretim bütçesi (en az onlarca dolar) ve bekleme süresi sorun değilse; Claude Code/Codex ile kurup kare hizalı dikiş ve maliyet kapısı prosedürünü doğrudan devralmak istiyorsan.

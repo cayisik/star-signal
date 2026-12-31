@@ -45,8 +45,8 @@ Kev, bir metni (destek talebi, sözleşme, e-posta, GitHub issue) ve ona sorulan
 
 ## Alternatifler
 
-- **[laya](https://star-signal.winternai.workers.dev/repos/laya/)** — metin üretmeden tek geçişte tipli kararlar (seçim, puan, evet/hayır) veren açık kaynak karar motoru.
-- **[vegaml](https://star-signal.winternai.workers.dev/repos/vegaml/)** — Donmuş bir dil modeli + küçük bir fizik motoruyla, önceden tiplenmiş kararlar üreten Python kütüphanesi.
+- **[laya](https://starsignal.wintern.dev/repos/laya/)** — metin üretmeden tek geçişte tipli kararlar (seçim, puan, evet/hayır) veren açık kaynak karar motoru.
+- **[vegaml](https://starsignal.wintern.dev/repos/vegaml/)** — Donmuş bir dil modeli + küçük bir fizik motoruyla, önceden tiplenmiş kararlar üreten Python kütüphanesi.
 
 ## Karar özeti
 - ✅ **Kullan:** Destek/talep yönlendirme gibi tipli, çok sorulu kararları veri dışarı çıkarmadan kendi GPU'nda/Mac'inde çalıştırmak istiyorsan; Jev'den çıkmak için API-uyumlu açık bir yol arıyorsan; kendi alanına ince ayar yapacak etiketli verin varsa; 0.8B/4B ile düşük maliyetle yüksek hacim hedefliyorsan.

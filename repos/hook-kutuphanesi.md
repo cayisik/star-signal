@@ -48,9 +48,9 @@ Başlamak için GitHub üzerinden dosyaları açmanız yeterli. Çevrimdışı �
 
 ## Alternatifler
 
-- **[content-skills](https://star-signal.winternai.workers.dev/repos/content-skills/)** — TikTok, Reels ve Shorts için aynı fikirden birkaç açılış üretip seçtiğiniz açılışı senaryoya dönüştürmek istiyorsanız.
-- **[instagram-agent-skill](https://star-signal.winternai.workers.dev/repos/instagram-agent-skill/)** — Instagram Reels için üç açılışı puanlayıp konuşma ve ekran metnini sahnelere göre planlamak istiyorsanız.
-- **[youtube-agent-skill](https://star-signal.winternai.workers.dev/repos/youtube-agent-skill/)** — YouTube için beş açılışı karşılaştırmak ve başlıkla kapak metninin birbirini destekleyip desteklemediğini kontrol etmek istiyorsanız.
+- **[content-skills](https://starsignal.wintern.dev/repos/content-skills/)** — TikTok, Reels ve Shorts için aynı fikirden birkaç açılış üretip seçtiğiniz açılışı senaryoya dönüştürmek istiyorsanız.
+- **[instagram-agent-skill](https://starsignal.wintern.dev/repos/instagram-agent-skill/)** — Instagram Reels için üç açılışı puanlayıp konuşma ve ekran metnini sahnelere göre planlamak istiyorsanız.
+- **[youtube-agent-skill](https://starsignal.wintern.dev/repos/youtube-agent-skill/)** — YouTube için beş açılışı karşılaştırmak ve başlıkla kapak metninin birbirini destekleyip desteklemediğini kontrol etmek istiyorsanız.
 
 ## Karar özeti
 

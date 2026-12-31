@@ -46,10 +46,10 @@ Related source — [BENCHMARK.md](https://github.com/deepseek-ai/deepseek-harnes
 
 ## Alternatives
 
-- **[a0lite](https://star-signal.winternai.workers.dev/en/repos/a0lite/)** — A terminal agent built on the Python standard library.
-- **[goose](https://star-signal.winternai.workers.dev/en/repos/goose/)** — general-purpose AI agent that does coding, research, writing and automation model-agnostically with one agent.
-- **[jcode](https://star-signal.winternai.workers.dev/en/repos/jcode/)** — A resource-efficiency-focused terminal AI coding agent harness written in Rust.
-- **[SakanaCode](https://star-signal.winternai.workers.dev/en/repos/SakanaCode/)** — a terminal coding agent with an embeddable Rust core.
+- **[a0lite](https://starsignal.wintern.dev/en/repos/a0lite/)** — A terminal agent built on the Python standard library.
+- **[goose](https://starsignal.wintern.dev/en/repos/goose/)** — general-purpose AI agent that does coding, research, writing and automation model-agnostically with one agent.
+- **[jcode](https://starsignal.wintern.dev/en/repos/jcode/)** — A resource-efficiency-focused terminal AI coding agent harness written in Rust.
+- **[SakanaCode](https://starsignal.wintern.dev/en/repos/SakanaCode/)** — a terminal coding agent with an embeddable Rust core.
 
 ## Verdict summary
 - ✅ **Use:** If you're building agent infrastructure or multi-agent systems; if swapping every layer including the loop, auditable session logging, and modes like PTC/Creator are useful to you; and if you're willing to accept preview risk and higher token costs.

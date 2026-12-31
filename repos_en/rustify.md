@@ -55,7 +55,7 @@ For a move, the old program's answers are recorded. An agent writes Rust in a se
 
 ## Alternatives
 
-- **[rust-anything](https://star-signal.winternai.workers.dev/en/repos/rust-anything/)** — migration verification tool that records an existing app's behavior and compares a Rust port against the same calls.
+- **[rust-anything](https://starsignal.wintern.dev/en/repos/rust-anything/)** — migration verification tool that records an existing app's behavior and compares a Rust port against the same calls.
 
 ## Verdict summary
 - ✅ **Use:** If you want to measure and then test moving a small program with clear behavior to Rust.

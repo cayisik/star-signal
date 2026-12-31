@@ -41,7 +41,7 @@ OpenFactory, Claude Code, Codex, Grok Build, Antigravity/Gemini CLI ve OpenCode 
 
 ## Alternatifler
 
-- **[orca](https://star-signal.winternai.workers.dev/repos/orca/)** — birden fazla kodlama ajanını paralel çalıştırıp yönetmeye yarayan açık kaynak ajan IDE'si.
+- **[orca](https://starsignal.wintern.dev/repos/orca/)** — birden fazla kodlama ajanını paralel çalıştırıp yönetmeye yarayan açık kaynak ajan IDE'si.
 
 ## Karar özeti
 - ✅ **Kullan:** Zaten ödediğiniz Claude/Codex/Grok planlarını tek terminalde toplayıp "biri yapsın, diğeri incelesin, riskli kararı ben vereyim" disiplinini düz dosya kurallarıyla projenize kurmak istiyorsanız.

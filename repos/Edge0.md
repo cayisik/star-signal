@@ -43,7 +43,7 @@ Edge0, seyrek (MoE) büyük dil modellerinin tüm ağırlıklarını belleğe s�
 
 ## Alternatifler
 
-- **[magnitude](https://star-signal.winternai.workers.dev/repos/magnitude/)** — modelleri GPU, RAM ve SSD arasında katmanlayıp sıradan Mac ve PC'lerde çalıştıran açık kaynak çıkarım motoru.
+- **[magnitude](https://starsignal.wintern.dev/repos/magnitude/)** — modelleri GPU, RAM ve SSD arasında katmanlayıp sıradan Mac ve PC'lerde çalıştıran açık kaynak çıkarım motoru.
 
 ## Karar özeti
 - ✅ **Kullan:** 120B–145B sınıfı seyrek bir modeli elindeki tek 24 GB NVIDIA kartta veya 64 GB Apple Silicon Mac'te denemek istiyorsan; yerel/offline ajan ve araştırma amaçlı deney yapıyorsan; kırıcı değişiklikleri ve kendi derleme/ölçüm sorumluluğunu kabul ediyorsan.

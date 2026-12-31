@@ -57,7 +57,7 @@ Four takes are made by default and the cleanest is chosen. This aims for quality
 
 ## Alternatives
 
-- **[TTS](https://star-signal.winternai.workers.dev/en/repos/TTS/)** — deep-learning text-to-speech toolkit with XTTS voice cloning and a large zoo of pretrained models.
+- **[TTS](https://starsignal.wintern.dev/en/repos/TTS/)** — deep-learning text-to-speech toolkit with XTTS voice cloning and a large zoo of pretrained models.
 
 ## Verdict summary
 - ✅ **Use:** If you want short, natural English dialogue on an Apple silicon Mac.

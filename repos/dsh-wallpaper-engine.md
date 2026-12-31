@@ -43,7 +43,7 @@ Bilgisayardaki Wallpaper Engine duvar kağıtlarını (Scene, Web, Video, Pictur
 
 ## Alternatifler
 
-- **[dsh-skin](https://star-signal.winternai.workers.dev/repos/dsh-skin/)** — DSH web arayüzüne 7 hazır palet, duvar kağıdı ve 奶龙 masaüstü maskotu ekleyen eklenti.
+- **[dsh-skin](https://starsignal.wintern.dev/repos/dsh-skin/)** — DSH web arayüzüne 7 hazır palet, duvar kağıdı ve 奶龙 masaüstü maskotu ekleyen eklenti.
 
 ## Karar özeti
 - ✅ **Kullan:** DSH arayüzünü Wallpaper Engine duvar kağıtları ve liquid glass ile görselleştirmek istiyorsan, Node 22.12+/pnpm kurabiliyorsan, Mac/Windows/Linux tek paket arıyorsan ve GUI performansını takip edebileceksen; özellikle Video/statik görsel ve hafif Scene ağırlıklı kullanımda.

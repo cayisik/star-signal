@@ -43,8 +43,8 @@ You pass Vega a text (state) and a question whose answer type is fixed in advanc
 
 ## Alternatives
 
-- **[kev](https://star-signal.winternai.workers.dev/en/repos/kev/)** — Qwen-based open-source decision model family you can run and fine-tune locally.
-- **[laya](https://star-signal.winternai.workers.dev/en/repos/laya/)** — open-source decision engine that outputs typed decisions (choice, score, yes/no) in a single pass without generating text.
+- **[kev](https://starsignal.wintern.dev/en/repos/kev/)** — Qwen-based open-source decision model family you can run and fine-tune locally.
+- **[laya](https://starsignal.wintern.dev/en/repos/laya/)** — open-source decision engine that outputs typed decisions (choice, score, yes/no) in a single pass without generating text.
 
 ## Verdict summary
 - ✅ **Use:** If data privacy / on-prem execution is mandatory; if calibrated probabilities + abstain are needed (guardrails, triage); if fast local decisions on long documents are required; if GPU is constrained (0.8B, ~80 ms); if you are building a few-shot head with few labels

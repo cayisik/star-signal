@@ -57,7 +57,7 @@ Varsayılan olarak dört aday üretip en temizini seçmesi kaliteyi artırmayı 
 
 ## Alternatifler
 
-- **[TTS](https://star-signal.winternai.workers.dev/repos/TTS/)** — metni konuşmaya çeviren, XTTS ile ses klonlayan ve çok sayıda hazır modeli olan derin öğrenme araç seti.
+- **[TTS](https://starsignal.wintern.dev/repos/TTS/)** — metni konuşmaya çeviren, XTTS ile ses klonlayan ve çok sayıda hazır modeli olan derin öğrenme araç seti.
 
 ## Karar özeti
 - ✅ **Kullan:** Apple silicon Mac'te kısa, doğal İngilizce diyalog üretmek istiyorsan.

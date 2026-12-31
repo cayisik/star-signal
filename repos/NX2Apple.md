@@ -41,7 +41,7 @@ NX2Apple, kendi Switch oyun dökümlerinizi (NSP/XCI ve kendi `prod.keys` dosyan
 
 ## Alternatifler
 
-- **[nxnative](https://star-signal.winternai.workers.dev/repos/nxnative/)** — Switch ve Switch 2 oyunlarını Apple çipi üzerinde yerel olarak çalıştıran (emülatör değil) derleme aracı.
+- **[nxnative](https://starsignal.wintern.dev/repos/nxnative/)** — Switch ve Switch 2 oyunlarını Apple çipi üzerinde yerel olarak çalıştıran (emülatör değil) derleme aracı.
 
 ## Karar özeti
 - ✅ **Kullan:** Apple silicon Mac'in ve görece yeni bir iPhone/iPad'in varsa, oyunlarının kendi yasal dökümü/anahtarı zaten varsa, tıklamalı araçla profilli oyunları (özellikle Mac'te) denemek istiyorsan; hukuki riski bilinçli olarak üstleniyorsan.

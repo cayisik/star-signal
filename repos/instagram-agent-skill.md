@@ -44,8 +44,8 @@ Claude Code'a kurulan 13 skill (`/ig-reel`, `/ig-viral`, `/ig-caption` … `/ig-
 
 ## Alternatifler
 
-- **[content-skills](https://star-signal.winternai.workers.dev/repos/content-skills/)** — TikTok, Reels ve Shorts için kanca/senaryo/fikir yazdıran yedi parçalık ücretsiz agent skill paketi.
-- **[hook-kutuphanesi](https://star-signal.winternai.workers.dev/repos/hook-kutuphanesi/)** — X gönderileri, YouTube başlıkları ve kısa videolar için 82 Türkçe açılış kalıbı ve seçim rehberi.
+- **[content-skills](https://starsignal.wintern.dev/repos/content-skills/)** — TikTok, Reels ve Shorts için kanca/senaryo/fikir yazdıran yedi parçalık ücretsiz agent skill paketi.
+- **[hook-kutuphanesi](https://starsignal.wintern.dev/repos/hook-kutuphanesi/)** — X gönderileri, YouTube başlıkları ve kısa videolar için 82 Türkçe açılış kalıbı ve seçim rehberi.
 
 ## Karar özeti
 - ✅ **Kullan:** Claude Code'un var (ücretli plan), Reels/caption üreten tek kişilik bir hesabın var ve istediğin şey zayıf hook'u çekimden önce öldürmek, beat/caption lint'i ve swipe araştırması ise. voice.md'yi doldurup her çıktıyı kendin okuyarak basıyorsan değerli.

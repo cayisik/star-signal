@@ -44,9 +44,9 @@ OpenBot gives each AI agent a separate computer: its own Chromium browser, its o
 
 ## Alternatives
 
-- **[OpenDots](https://star-signal.winternai.workers.dev/en/repos/OpenDots/)** — Open-source skeleton for always-on AI coworkers with their own computers.
-- **[rakazo](https://star-signal.winternai.workers.dev/en/repos/rakazo/)** — an open-source, self-hosted AI teammate platform that gives every bot its own computer and memory.
-- **[openmuse](https://star-signal.winternai.workers.dev/en/repos/openmuse/)** — self-hostable personal agent with its own browser, terminal, and files.
+- **[OpenDots](https://starsignal.wintern.dev/en/repos/OpenDots/)** — Open-source skeleton for always-on AI coworkers with their own computers.
+- **[rakazo](https://starsignal.wintern.dev/en/repos/rakazo/)** — an open-source, self-hosted AI teammate platform that gives every bot its own computer and memory.
+- **[openmuse](https://starsignal.wintern.dev/en/repos/openmuse/)** — self-hostable personal agent with its own browser, terminal, and files.
 
 ## Verdict summary
 - ✅ **Use it if:** You want self-hosted, auditable, policy-controlled AI employees inside your organization; have a platform engineer to operate Docker/K8s; already have agents speaking AG-UI; your security team wants answers to "which rule blocked this, where did the data go"; and you have tolerance for alpha software.

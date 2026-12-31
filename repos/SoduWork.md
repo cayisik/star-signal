@@ -43,8 +43,8 @@ SoduWork, kodlama ajanı harness'larını (Pi, OpenCode, DeepSeek Harness, Qwen 
 
 ## Alternatifler
 
-- **[openwaka](https://star-signal.winternai.workers.dev/repos/openwaka/)** — Ekip sohbetlerinden ortak dosya ve uygulamalarla çalışan yapay zekâ asistanı.
-- **[qm](https://star-signal.winternai.workers.dev/repos/qm/)** — Y Combinator'ın Slack ve web üzerinden ekipça çalışan çok kişilikli (multiplayer) ajan altyapısı.
+- **[openwaka](https://starsignal.wintern.dev/repos/openwaka/)** — Ekip sohbetlerinden ortak dosya ve uygulamalarla çalışan yapay zekâ asistanı.
+- **[qm](https://starsignal.wintern.dev/repos/qm/)** — Y Combinator'ın Slack ve web üzerinden ekipça çalışan çok kişilikli (multiplayer) ajan altyapısı.
 
 ## Karar özeti
 - ✅ **Kullan:** Küçük bir ekip veya ajanssan, birden çok harness/modeli tek çatıda kullanıp "kabul kriteri → bağımsız AI incelemesi → insan onayı" düzenini ve plugin tabanlı bilgi paylaşımını istiyorsan; self-hosted, denetlenebilir bir katman arıyorsan ve Anthropic/Claude dışı bir model yığınıyla çalışıyorsan.

@@ -57,9 +57,9 @@ Related source — [SECURITY_MODEL.md](https://github.com/microsoft/playwright-m
 
 ## Alternatives
 
-- **[jev-ultrafast](https://star-signal.winternai.workers.dev/en/repos/jev-ultrafast/)** — Fast web agent that selects from numbered page elements without looking at screenshots.
-- **[playwright-cli](https://star-signal.winternai.workers.dev/en/repos/playwright-cli/)** — Playwright browser control CLI for coding agents.
-- **[ui-harness](https://star-signal.winternai.workers.dev/en/repos/ui-harness/)** — MCP control of Chrome and native Mac apps.
+- **[jev-ultrafast](https://starsignal.wintern.dev/en/repos/jev-ultrafast/)** — Fast web agent that selects from numbered page elements without looking at screenshots.
+- **[playwright-cli](https://starsignal.wintern.dev/en/repos/playwright-cli/)** — Playwright browser control CLI for coding agents.
+- **[ui-harness](https://starsignal.wintern.dev/en/repos/ui-harness/)** — MCP control of Chrome and native Mac apps.
 
 ## Verdict summary
 - ✅ **Use:** If rich browser context, structured page exploration, and long-running MCP workflows matter.

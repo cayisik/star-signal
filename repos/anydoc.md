@@ -44,7 +44,7 @@ Word, PowerPoint, Excel (eski `.doc`/`.xls`/`.ppt` dahil), OpenDocument, RTF, EP
 
 ## Alternatifler
 
-- **[OXR](https://star-signal.winternai.workers.dev/repos/OXR/)** — 1,3B parametreli, RSI döngüsüyle eğitilmiş açık kaynak doküman ayrıştırma modeli (Markdown/JSON + layout koordinatları).
+- **[OXR](https://starsignal.wintern.dev/repos/OXR/)** — 1,3B parametreli, RSI döngüsüyle eğitilmiş açık kaynak doküman ayrıştırma modeli (Markdown/JSON + layout koordinatları).
 
 ## Karar özeti
 - ✅ **Kullan:** Karışık ofis belgelerini hızlı ve tutarlı Markdown'a çevirmen gerekiyorsa; Rust/Node/Python/WASM'den en az biri iş akışındaysa; OCR gerektirmeyen yapısal belgelerde deterministik, CPU-only bir çözüm istiyorsan; ajanlara belge okuma yeteneği eklemek istiyorsan.

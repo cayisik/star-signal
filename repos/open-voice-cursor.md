@@ -56,8 +56,8 @@ Open Voice Cursor, Mac'ini sesle veya yazıyla kullandıran bir menü çubuğu u
 
 ## Alternatifler
 
-- **[dardo](https://star-signal.winternai.workers.dev/repos/dardo/)** — Mac üzerindeki sesli işlemleri mevcut Claude Code aboneliğiniz üzerinden yürütmek istiyorsanız.
-- **[wingsuit](https://star-signal.winternai.workers.dev/repos/wingsuit/)** — Mac uygulamalarında sesli komutlarla işlem yapan yapay zekâ asistanı.
+- **[dardo](https://starsignal.wintern.dev/repos/dardo/)** — Mac üzerindeki sesli işlemleri mevcut Claude Code aboneliğiniz üzerinden yürütmek istiyorsanız.
+- **[wingsuit](https://starsignal.wintern.dev/repos/wingsuit/)** — Mac uygulamalarında sesli komutlarla işlem yapan yapay zekâ asistanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Mac'te hızlı sesli ekran kontrolünü zararsız işlerde, başında durarak denemek istiyorsan.

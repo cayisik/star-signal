@@ -59,7 +59,7 @@ Yazar antirez, Redis'in de geliştiricisidir; ancak tanınmış bir ad yeni proj
 
 ## Alternatifler
 
-- **[crisperwhisper-turkce-kelime-zamani](https://star-signal.winternai.workers.dev/repos/crisperwhisper-turkce-kelime-zamani/)** — 4 GB GPU'da kelime kelime zaman damgalı, "ne söylendiyse onu yazan" Türkçe STT.
+- **[crisperwhisper-turkce-kelime-zamani](https://starsignal.wintern.dev/repos/crisperwhisper-turkce-kelime-zamani/)** — 4 GB GPU'da kelime kelime zaman damgalı, "ne söylendiyse onu yazan" Türkçe STT.
 
 ## Karar özeti
 - ✅ **Kullan:** Desteklenen dildeki WAV kaydını yerelde hızlı çevirecek ve programı derleyebileceksen.

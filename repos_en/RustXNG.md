@@ -59,9 +59,9 @@ The independent source count in research is useful. Still, six sites copying one
 
 ## Alternatives
 
-- **[firecrawl-blood](https://star-signal.winternai.workers.dev/en/repos/firecrawl-blood/)** — A 3 MB experimental local scraper: Firecrawl Local's scrape/crawl/map/serve commands rebuilt in Blood.
-- **[scrapling](https://star-signal.winternai.workers.dev/en/repos/scrapling/)** — An all-in-one Python web scraping framework with self-healing selectors, scaling from single requests to full crawls.
-- **[webxtract](https://star-signal.winternai.workers.dev/en/repos/webxtract/)** — a JavaScript library for extracting article text and metadata from raw HTML.
+- **[firecrawl-blood](https://starsignal.wintern.dev/en/repos/firecrawl-blood/)** — A 3 MB experimental local scraper: Firecrawl Local's scrape/crawl/map/serve commands rebuilt in Blood.
+- **[scrapling](https://starsignal.wintern.dev/en/repos/scrapling/)** — An all-in-one Python web scraping framework with self-healing selectors, scaling from single requests to full crawls.
+- **[webxtract](https://starsignal.wintern.dev/en/repos/webxtract/)** — a JavaScript library for extracting article text and metadata from raw HTML.
 
 ## Verdict summary
 - ✅ **Use:** If you want to give an agent or app a search and page reading service you run yourself.

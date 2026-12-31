@@ -57,7 +57,7 @@ Anlatım metnindeki her tarih ve yer adını dayandığı belgenin ilgili sayfas
 
 ## Alternatifler
 
-- **[explainer-video](https://star-signal.winternai.workers.dev/repos/explainer-video/)** — Kodla seslendirmeli açıklayıcı video hazırlayan ajan becerisi.
+- **[explainer-video](https://starsignal.wintern.dev/repos/explainer-video/)** — Kodla seslendirmeli açıklayıcı video hazırlayan ajan becerisi.
 
 ## Karar özeti
 - ✅ **Kullan:** Araştırma ve lisans kontrolünü yapacağın gerçek olaylardan düzenlenebilir kısa belgesel istiyorsan.

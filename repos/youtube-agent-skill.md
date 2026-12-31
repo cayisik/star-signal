@@ -41,8 +41,8 @@ Claude'a (Claude Code veya `/plugin` pazarı üzerinden) kurulan 11 hazır komut
 
 ## Alternatifler
 
-- **[claude-youtube](https://star-signal.winternai.workers.dev/repos/claude-youtube/)** — Claude Code'u 14 komutluk bir YouTube büyüme danışmanına çeviren skill paketi.
-- **[hook-kutuphanesi](https://star-signal.winternai.workers.dev/repos/hook-kutuphanesi/)** — X gönderileri, YouTube başlıkları ve kısa videolar için 82 Türkçe açılış kalıbı ve seçim rehberi.
+- **[claude-youtube](https://starsignal.wintern.dev/repos/claude-youtube/)** — Claude Code'u 14 komutluk bir YouTube büyüme danışmanına çeviren skill paketi.
+- **[hook-kutuphanesi](https://starsignal.wintern.dev/repos/hook-kutuphanesi/)** — X gönderileri, YouTube başlıkları ve kısa videolar için 82 Türkçe açılış kalıbı ve seçim rehberi.
 
 ## Karar özeti
 - ✅ **Kullan:** YouTube kanalı büyüten bir içerik üreticisiysen ve Claude Code ile senaryo/başlık/retention/kurgu hazırlığını hızlandırmak istiyorsan; MIT lisanslı, ücretsiz ve bağımlılıksız bir araç seti arıyorsan; ekstra özellikler için kendi çatalında bakım yapmaya razıysan.

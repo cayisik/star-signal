@@ -61,8 +61,8 @@ Open a detail controller from a list. On return, check scroll offset, selection 
 
 ## Alternatives
 
-- **[rune](https://star-signal.winternai.workers.dev/en/repos/rune/)** — Anomaly's GPU-based native Rust UI framework with its own renderer, text stack, and springs.
-- **[ZeroKit](https://star-signal.winternai.workers.dev/en/repos/ZeroKit/)** — A Swift library for drawing macOS and iOS interfaces directly with Metal.
+- **[rune](https://starsignal.wintern.dev/en/repos/rune/)** — Anomaly's GPU-based native Rust UI framework with its own renderer, text stack, and springs.
+- **[ZeroKit](https://starsignal.wintern.dev/en/repos/ZeroKit/)** — A Swift library for drawing macOS and iOS interfaces directly with Metal.
 
 ## Verdict summary
 - ✅ **Use:** If your C++ team wants to share UIKit-style interactions with Android and the web.

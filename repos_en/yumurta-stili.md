@@ -44,7 +44,7 @@ An agent skill and rendering engine built to reproduce—by **measuring**—the 
 
 ## Alternatives
 
-- **[stickman-video-director](https://star-signal.winternai.workers.dev/en/repos/stickman-video-director/)** — an Agent Skill that lets an AI agent produce stickman explainer videos from a single prompt.
+- **[stickman-video-director](https://starsignal.wintern.dev/en/repos/stickman-video-director/)** — an Agent Skill that lets an AI agent produce stickman explainer videos from a single prompt.
 
 ## Verdict summary
 - ✅ **Use:** You want to generate vertical story Shorts end-to-end from code on a single machine with no service fees; you will work with an agent like Claude/Codex; you want a measured visual language and a speech-locked timeline. Render the sample video first to verify render time and visual output on your machine.

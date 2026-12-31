@@ -43,8 +43,8 @@ Instead of replacing coding agent harnesses (Pi, OpenCode, DeepSeek Harness, Qwe
 
 ## Alternatives
 
-- **[openwaka](https://star-signal.winternai.workers.dev/en/repos/openwaka/)** — A team chat assistant that works with shared files and apps.
-- **[qm](https://star-signal.winternai.workers.dev/en/repos/qm/)** — Y Combinator's self-hosted multiplayer agent infrastructure for teams across Slack and the web.
+- **[openwaka](https://starsignal.wintern.dev/en/repos/openwaka/)** — A team chat assistant that works with shared files and apps.
+- **[qm](https://starsignal.wintern.dev/en/repos/qm/)** — Y Combinator's self-hosted multiplayer agent infrastructure for teams across Slack and the web.
 
 ## Verdict summary
 - ✅ **Use if:** You're a small team or agency looking to run multiple harnesses/models under one roof with an "acceptance criteria → independent AI review → human approval" flow and plugin-based knowledge sharing; you want a self-hosted, auditable layer and run a non-Anthropic/Claude model stack.

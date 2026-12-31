@@ -59,9 +59,9 @@ Araştırma çıktısındaki "bağımsız kaynak" sayısı yararlıdır. Yine de
 
 ## Alternatifler
 
-- **[firecrawl-blood](https://star-signal.winternai.workers.dev/repos/firecrawl-blood/)** — Firecrawl Local'in scrape/crawl/map/serve komutlarının Blood dilinde yeniden yazımı olan 3 MB'lık deneysel yerel kazıyıcı.
-- **[scrapling](https://star-signal.winternai.workers.dev/repos/scrapling/)** — tek istekten tam ölçekli taramaya kadar her şeyi tek Python kütüphanesinde toplayan, kendini onaran seçicileri olan kazıma çerçevesi.
-- **[webxtract](https://star-signal.winternai.workers.dev/repos/webxtract/)** — ham HTML’den makale metni ve üstveri çıkaran JavaScript kütüphanesi.
+- **[firecrawl-blood](https://starsignal.wintern.dev/repos/firecrawl-blood/)** — Firecrawl Local'in scrape/crawl/map/serve komutlarının Blood dilinde yeniden yazımı olan 3 MB'lık deneysel yerel kazıyıcı.
+- **[scrapling](https://starsignal.wintern.dev/repos/scrapling/)** — tek istekten tam ölçekli taramaya kadar her şeyi tek Python kütüphanesinde toplayan, kendini onaran seçicileri olan kazıma çerçevesi.
+- **[webxtract](https://starsignal.wintern.dev/repos/webxtract/)** — ham HTML’den makale metni ve üstveri çıkaran JavaScript kütüphanesi.
 
 ## Karar özeti
 - ✅ **Kullan:** Ajanına veya uygulamana kendi yönettiğin arama ve sayfa okuma hizmeti vermek istiyorsan.

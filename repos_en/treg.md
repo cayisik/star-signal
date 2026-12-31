@@ -42,7 +42,7 @@ treg is a tool registry and call proxy that aggregates external services needed 
 
 ## Alternatives
 
-- **[monid](https://star-signal.winternai.workers.dev/en/repos/monid/)** — Inspect provider connectors while using a shared balance across multiple paid services.
+- **[monid](https://starsignal.wintern.dev/en/repos/monid/)** — Inspect provider connectors while using a shared balance across multiple paid services.
 
 ## Verdict summary
 - ✅ **Use:** You want agents to run one-off SEO, enrichment, ads, and scraping tasks on a pay-per-call basis without buying subscriptions; you want to consolidate multiple providers behind a single token/proxy and keep team keys centralized and auditable; the self-host license for internal team use meets your needs; and you are ready to keep up with a fast-moving, active project.

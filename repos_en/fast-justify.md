@@ -60,7 +60,7 @@ The last line deliberately stays natural. Stretching one or two words across a f
 
 ## Alternatives
 
-- **[good-rag](https://star-signal.winternai.workers.dev/en/repos/good-rag/)** — a typesetting tool for print and web that balances line breaks without deleting words, marking poor rags in red.
+- **[good-rag](https://starsignal.wintern.dev/en/repos/good-rag/)** — a typesetting tool for print and web that balances line breaks without deleting words, marking poor rags in red.
 
 ## Verdict summary
 - ✅ **Use:** If you write your own text renderer and want balanced left-to-right paragraphs.

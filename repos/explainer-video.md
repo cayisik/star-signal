@@ -59,10 +59,10 @@ Altyazı dosyasını sonradan güncellemek seslendirme zamanını değiştirmez.
 
 ## Alternatifler
 
-- **[cinecode](https://star-signal.winternai.workers.dev/repos/cinecode/)** — Bir filmi sahne sahne kodlamak ve her karenin nasıl çizildiğini ajanla birlikte değiştirmek isteyenler için uygun.
-- **[explainroo](https://star-signal.winternai.workers.dev/repos/explainroo/)** — yerel araçlarla anlatımlı video ve ürün demosu üreten kodlama ajanı iş akışı.
-- **[stickman-video-director](https://star-signal.winternai.workers.dev/repos/stickman-video-director/)** — AI ajanına tek mesajla çubuk adam (stickman) anlatım videosu çektiren Agent Skill.
-- **[true-story-video](https://star-signal.winternai.workers.dev/repos/true-story-video/)** — Birincil kaynaklardan kısa belgesel hazırlayan ajan becerisi.
+- **[cinecode](https://starsignal.wintern.dev/repos/cinecode/)** — Bir filmi sahne sahne kodlamak ve her karenin nasıl çizildiğini ajanla birlikte değiştirmek isteyenler için uygun.
+- **[explainroo](https://starsignal.wintern.dev/repos/explainroo/)** — yerel araçlarla anlatımlı video ve ürün demosu üreten kodlama ajanı iş akışı.
+- **[stickman-video-director](https://starsignal.wintern.dev/repos/stickman-video-director/)** — AI ajanına tek mesajla çubuk adam (stickman) anlatım videosu çektiren Agent Skill.
+- **[true-story-video](https://starsignal.wintern.dev/repos/true-story-video/)** — Birincil kaynaklardan kısa belgesel hazırlayan ajan becerisi.
 
 ## Karar özeti
 - ✅ **Kullan:** Sık güncellenen grafiklerle kısa videolar hazırlıyorsan.

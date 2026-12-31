@@ -58,8 +58,8 @@ Bir elektronik tabloda “ilk iki satırı kalın yap” ile “başlıkları ka
 
 ## Alternatifler
 
-- **[dardo](https://star-signal.winternai.workers.dev/repos/dardo/)** — Mac üzerindeki sesli işlemleri mevcut Claude Code aboneliğiniz üzerinden yürütmek istiyorsanız.
-- **[open-voice-cursor](https://star-signal.winternai.workers.dev/repos/open-voice-cursor/)** — Mac’te sesli komutlarla fare ve klavye kontrolü.
+- **[dardo](https://starsignal.wintern.dev/repos/dardo/)** — Mac üzerindeki sesli işlemleri mevcut Claude Code aboneliğiniz üzerinden yürütmek istiyorsanız.
+- **[open-voice-cursor](https://starsignal.wintern.dev/repos/open-voice-cursor/)** — Mac’te sesli komutlarla fare ve klavye kontrolü.
 
 ## Karar özeti
 - ✅ **Kullan:** Mac uygulamalarında çok adımlı işleri sesle başlatıp incelemek istiyorsan.

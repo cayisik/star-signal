@@ -44,7 +44,7 @@ Test your language server and formatter on a project copy. Save the same file he
 
 ## Alternatives
 
-- **[openidea](https://star-signal.winternai.workers.dev/en/repos/openidea/)** — open-source experiment bringing IntelliJ IDEA's keymap and workflow to a desktop IDE with a Rust core.
+- **[openidea](https://starsignal.wintern.dev/en/repos/openidea/)** — open-source experiment bringing IntelliJ IDEA's keymap and workflow to a desktop IDE with a Rust core.
 
 ## Verdict summary
 - ✅ **Use if:** You want to try the VS Code layout and extensions in a low-memory, telemetry-free, open-source editor; you're open to an experimental, isolated dev environment that doesn't rely on AI or remote development; you're planning early evaluation and don't mind regressions in recent releases.

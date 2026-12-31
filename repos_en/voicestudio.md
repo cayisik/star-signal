@@ -45,9 +45,9 @@ A desktop application that generates speech on your own computer without sending
 
 ## Alternatives
 
-- **[TTS](https://star-signal.winternai.workers.dev/en/repos/TTS/)** — deep-learning text-to-speech toolkit with XTTS voice cloning and a large zoo of pretrained models.
-- **[voicebox](https://star-signal.winternai.workers.dev/en/repos/voicebox/)** — a local AI voice studio combining voice cloning, TTS, dictation, STT and agent voice output on your own machine.
-- **[voxcpm2-turkce-ses-tasarimi](https://star-signal.winternai.workers.dev/en/repos/voxcpm2-turkce-ses-tasarimi/)** — Turkish TTS tool that designs voices from prompts and runs on a 4 GB GPU.
+- **[TTS](https://starsignal.wintern.dev/en/repos/TTS/)** — deep-learning text-to-speech toolkit with XTTS voice cloning and a large zoo of pretrained models.
+- **[voicebox](https://starsignal.wintern.dev/en/repos/voicebox/)** — a local AI voice studio combining voice cloning, TTS, dictation, STT and agent voice output on your own machine.
+- **[voxcpm2-turkce-ses-tasarimi](https://starsignal.wintern.dev/en/repos/voxcpm2-turkce-ses-tasarimi/)** — Turkish TTS tool that designs voices from prompts and runs on a 4 GB GPU.
 
 ## Verdict summary
 - ✅ **Use:** If audio must never leave your machine, if you want cloning + dubbing + dictation + audiobooks in a single interface, if you have an Apple Silicon or NVIDIA machine, and if you want to experiment with engines to dial in your own quality/speed balance.

@@ -43,7 +43,7 @@ An Agent Skill (a plugin in Claude Code/Codex, `npx skills` elsewhere): you desc
 
 ## Alternatives
 
-- **[ACE-Music-V1-Flash](https://star-signal.winternai.workers.dev/en/repos/ACE-Music-V1-Flash/)** — Local music generation from descriptions and lyrics.
+- **[ACE-Music-V1-Flash](https://starsignal.wintern.dev/en/repos/ACE-Music-V1-Flash/)** — Local music generation from descriptions and lyrics.
 
 ## Verdict summary
 - ✅ **Use:** If you want instrumental music for a game or video that stays editable as MIDI/stems, loops at the points your engine expects, and is made with cleanly licensed CC0 banks needing no credit — and you are ready to judge the result by ear yourself.

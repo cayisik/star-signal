@@ -44,7 +44,7 @@ A Claude Code plugin and MCP server: when you run `/watch-video file.mp4 "questi
 
 ## Alternatives
 
-- **[rea-video](https://star-signal.winternai.workers.dev/en/repos/rea-video/)** — agent skill that analyzes a video frame by frame to reverse-engineer how each scene was made (filmed / AI / code) and how to reproduce it.
+- **[rea-video](https://starsignal.wintern.dev/en/repos/rea-video/)** — agent skill that analyzes a video frame by frame to reverse-engineer how each scene was made (filmed / AI / code) and how to reproduce it.
 
 ## Verdict summary
 - ✅ **Use:** If you want to show a video to Claude Code and ask questions about it — bug recordings, tutorials, YouTube summaries — and will set the cost/privacy balance yourself via backend choice; local whisper.cpp looks like the smoothest path today.

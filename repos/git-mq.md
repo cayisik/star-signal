@@ -60,7 +60,7 @@ Proje kuyruk yönetiminin yaklaşık 40 milisaniye ek yük getirdiğini söylüy
 
 ## Alternatifler
 
-- **[git-ai](https://star-signal.winternai.workers.dev/repos/git-ai/)** — Yüzlerce kodlama ajanı için sunucu merkezli Git: CAS ile landing, değişiklik günlüğü ve ajan kimlikleri.
+- **[git-ai](https://starsignal.wintern.dev/repos/git-ai/)** — Yüzlerce kodlama ajanı için sunucu merkezli Git: CAS ile landing, değişiklik günlüğü ve ajan kimlikleri.
 
 ## Karar özeti
 - ✅ **Kullan:** Kendi makinende birkaç güvenilir ajanın değişikliğini testten geçirerek birleştiriyorsan.

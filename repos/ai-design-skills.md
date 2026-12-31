@@ -44,9 +44,9 @@ Claude Code, Cursor, Codex, Windsurf gibi ajanların çıktısı olan web sayfal
 
 ## Alternatifler
 
-- **[juliobsz-skills](https://star-signal.winternai.workers.dev/repos/juliobsz-skills/)** — Tek satırlık brief'ten ödül seviyesinde web sitesi üreten bir agent skill'i.
-- **[scroll-craft](https://star-signal.winternai.workers.dev/repos/scroll-craft/)** — AI ajanlarına özgün, scroll odaklı web sayfaları tasarlatan skill.
-- **[hallmark](https://star-signal.winternai.workers.dev/repos/hallmark/)** — Ekran tasarlarken hazır temalar arasından seçim yapmak ve sonucu tarayıcıda kurallara göre denetlemek istiyorsanız.
+- **[juliobsz-skills](https://starsignal.wintern.dev/repos/juliobsz-skills/)** — Tek satırlık brief'ten ödül seviyesinde web sitesi üreten bir agent skill'i.
+- **[scroll-craft](https://starsignal.wintern.dev/repos/scroll-craft/)** — AI ajanlarına özgün, scroll odaklı web sayfaları tasarlatan skill.
+- **[hallmark](https://starsignal.wintern.dev/repos/hallmark/)** — Ekran tasarlarken hazır temalar arasından seçim yapmak ve sonucu tarayıcıda kurallara göre denetlemek istiyorsanız.
 
 ## Karar özeti
 - ✅ **Kullan:** Tek kişilik ekip olarak sıfırdan sade, Tailwind tabanlı bir landing page üretiyorsan ve ajanın font/boşluk/motion değerlerini kendisinin uydurmasını istemiyorsan; MIT + tek dosya + kanıtlanmış kurulum kolaylığı yeterliyse; çıktıyı yayına almadan önce kopya ve gerçekliği sen denetleyeceksen.

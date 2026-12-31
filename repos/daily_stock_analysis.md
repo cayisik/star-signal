@@ -45,9 +45,9 @@ A股, Hong Kong, ABD, Japonya, Kore ve Tayvan hisselerinden oluşan takip listes
 
 ## Alternatifler
 
-- **[trader-skill](https://star-signal.winternai.workers.dev/repos/trader-skill/)** — halka açık verilerle yatırımcı taklidi, tarama ve emir öncesi risk hesabı yapan 11 Claude skill'i.
-- **[TradingAgents](https://star-signal.winternai.workers.dev/repos/TradingAgents/)** — Bir hisseyi farklı görevler üstlenen dil modeli ajanlarına inceletip görüşlerini karşılaştırmak istiyorsanız.
-- **[tick-stock-panel](https://star-signal.winternai.workers.dev/repos/tick-stock-panel/)** — A股 için self-hosted, tek Docker'lık strateji + backtest + izleme + faktör madenciliği tezgahı.
+- **[trader-skill](https://starsignal.wintern.dev/repos/trader-skill/)** — halka açık verilerle yatırımcı taklidi, tarama ve emir öncesi risk hesabı yapan 11 Claude skill'i.
+- **[TradingAgents](https://starsignal.wintern.dev/repos/TradingAgents/)** — Bir hisseyi farklı görevler üstlenen dil modeli ajanlarına inceletip görüşlerini karşılaştırmak istiyorsanız.
+- **[tick-stock-panel](https://starsignal.wintern.dev/repos/tick-stock-panel/)** — A股 için self-hosted, tek Docker'lık strateji + backtest + izleme + faktör madenciliği tezgahı.
 
 ## Karar özeti
 - ✅ **Kullan:** Çin/Asya pazarlarını takip ediyorsan ve her sabah otomatik, çok kanallı bir özet istiyorsan; sunucusuz (Actions) kurulum ve LLM sağlayıcı esnekliği senin için değerliyse.

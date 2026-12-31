@@ -44,7 +44,7 @@ Koyu temaya geçtikten sonra form alanlarının hata, odak ve devre dışı duru
 
 ## Alternatifler
 
-- **[liquid-glass](https://star-signal.winternai.workers.dev/repos/liquid-glass/)** — React için ışığı kıran cam efektli denetimler.
+- **[liquid-glass](https://starsignal.wintern.dev/repos/liquid-glass/)** — React için ışığı kıran cam efektli denetimler.
 
 ## Karar özeti
 - ✅ **Kullan:** React 19'a geçebiliyorsanız, ajanların UI yazacağı yeni bir uygulama kuruyorsanız ya da 150+ erişilebilir bileşeni olan, MIT lisanslı, CSS değişkenleriyle kolay temalanan ve aktif geliştirilen bir tasarım sistemi arıyorsanız.

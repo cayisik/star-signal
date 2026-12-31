@@ -58,7 +58,7 @@ Composer araç çubuğuna bir gösterge düğmesi ekliyor; tıklanınca resmi sa
 
 ## Alternatifler
 
-- **[dsh-context](https://star-signal.winternai.workers.dev/repos/dsh-context/)** — DSH oturumlarının bağlam penceresini görselleştiren ve yöneten eklenti.
+- **[dsh-context](https://starsignal.wintern.dev/repos/dsh-context/)** — DSH oturumlarının bağlam penceresini görselleştiren ve yöneten eklenti.
 
 ## Karar özeti
 - ✅ **Kullan:** macOS'ta çok repolu workspace'te çalışıyorsan, git durumu ile token/bağlamı tek bakışta görmek istiyorsan.

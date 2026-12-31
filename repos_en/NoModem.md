@@ -55,7 +55,7 @@ Used as a library, it comes down to three calls: create the network interface, l
 
 ## Alternatives
 
-- **[ChipCell](https://star-signal.winternai.workers.dev/en/repos/ChipCell/)** — a laboratory LTE demonstration on one microcontroller.
+- **[ChipCell](https://starsignal.wintern.dev/en/repos/ChipCell/)** — a laboratory LTE demonstration on one microcontroller.
 
 ## Verdict summary
 - ✅ **Use:** If you want to learn about mobile networks, passively scan nearby cells, or do research in an authorized lab.

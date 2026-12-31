@@ -57,7 +57,7 @@ Tablo satırı bir sayfa gibi açılabilir. Aynı görevi önce pano kartı, son
 
 ## Alternatifler
 
-- **[tolaria](https://star-signal.winternai.workers.dev/repos/tolaria/)** — Markdown dosyalarını Git ile sürümleyen, AI ajanlarına hazır masaüstü bilgi tabanı uygulaması.
+- **[tolaria](https://starsignal.wintern.dev/repos/tolaria/)** — Markdown dosyalarını Git ile sürümleyen, AI ajanlarına hazır masaüstü bilgi tabanı uygulaması.
 
 ## Karar özeti
 - ✅ **Kullan:** Notlarını uygulamasıyla birlikte tek dosyada taşımak ve internetsiz kullanmak istiyorsan.

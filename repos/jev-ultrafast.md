@@ -45,8 +45,8 @@ Sayfada seçenekleri sıraladıktan sonra filtreyi değiştirin. Eski numaranın
 
 ## Alternatifler
 
-- **[playwright-cli](https://star-signal.winternai.workers.dev/repos/playwright-cli/)** — kodlama ajanları için Playwright tarayıcı kontrol CLI’si.
-- **[playwright-mcp](https://star-signal.winternai.workers.dev/repos/playwright-mcp/)** — MCP üzerinden Playwright tarayıcı otomasyonu.
+- **[playwright-cli](https://starsignal.wintern.dev/repos/playwright-cli/)** — kodlama ajanları için Playwright tarayıcı kontrol CLI’si.
+- **[playwright-mcp](https://starsignal.wintern.dev/repos/playwright-mcp/)** — MCP üzerinden Playwright tarayıcı otomasyonu.
 
 ## Karar özeti
 - ✅ **Kullan:** Yeni ürün için Browser Use'ın yerleşik ultrafast modu; ayrıca System One / "seç, yazma" yaklaşımını öğrenmek, fork'lamak veya dar kapsamlı tek adımlı form arama akışlarını prototiplemek için bu depo.

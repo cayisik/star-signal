@@ -48,9 +48,9 @@ Claude için 11 ayrı beceri ve saf Python aracından oluşan bir yatırım ara�
 
 ## Alternatifler
 
-- **[daily_stock_analysis](https://star-signal.winternai.workers.dev/repos/daily_stock_analysis/)** — LLM ile çok pazarlı hisse analizi yapıp her gün karar panosunu kanallara iten sistem.
-- **[TradingAgents](https://star-signal.winternai.workers.dev/repos/TradingAgents/)** — Bir hisseyi farklı görevler üstlenen dil modeli ajanlarına inceletip görüşlerini karşılaştırmak istiyorsanız.
-- **[day-trader-skill](https://star-signal.winternai.workers.dev/repos/day-trader-skill/)** — Claude için 11 parçalı gün içi işlem araç seti (tarayıcı, giriş zamanlayıcı, risk kapısı, "zaman makinesi").
+- **[daily_stock_analysis](https://starsignal.wintern.dev/repos/daily_stock_analysis/)** — LLM ile çok pazarlı hisse analizi yapıp her gün karar panosunu kanallara iten sistem.
+- **[TradingAgents](https://starsignal.wintern.dev/repos/TradingAgents/)** — Bir hisseyi farklı görevler üstlenen dil modeli ajanlarına inceletip görüşlerini karşılaştırmak istiyorsanız.
+- **[day-trader-skill](https://starsignal.wintern.dev/repos/day-trader-skill/)** — Claude için 11 parçalı gün içi işlem araç seti (tarayıcı, giriş zamanlayıcı, risk kapısı, "zaman makinesi").
 
 ## Karar özeti
 - ✅ **Kullan:** ABD piyasalarına dair kamuya açık verileri düzenlemek, 13F/Kongre akışını takip etmek ve emir öncesi bütçe-risk hesabı yapmak istiyorsan; paper modda ve sonuçları doğrulayarak başlayacaksan.

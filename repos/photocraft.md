@@ -47,7 +47,7 @@ PhotoCraft, Adobe Photoshop'un "temiz oda" (clean-room) yeniden yazımı: menül
 
 ## Alternatifler
 
-- **[Compositor](https://star-signal.winternai.workers.dev/repos/Compositor/)** — Apple silicon Mac'ler için Photoshop tarzı katmanlı, açık kaynak görsel düzenleyici.
+- **[Compositor](https://starsignal.wintern.dev/repos/Compositor/)** — Apple silicon Mac'ler için Photoshop tarzı katmanlı, açık kaynak görsel düzenleyici.
 
 ## Karar özeti
 - ✅ **Kullan:** Photoshop düzeninde ücretsiz/çevrimdışı bir editör denemek, PSD yapısını incelemek, CLI/MCP ile toplu temel düzenlemeler yapmak veya Rust/WASM editör mimarisine katkı vermek istiyorsan.

@@ -44,8 +44,8 @@ A monorepo that extends DeepSeek Harness's web UI via the official profile mecha
 
 ## Alternatives
 
-- **[DS-Bot](https://star-signal.winternai.workers.dev/en/repos/DS-Bot/)** — Persistent bot teams on DeepSeek Harness: main bot, inter-bot messaging, and group chats.
-- **[dsh-workflow](https://star-signal.winternai.workers.dev/en/repos/dsh-workflow/)** — Orchestration layer turning DSH's one-off multi-agent calls into persistent, manageable workflows.
+- **[DS-Bot](https://starsignal.wintern.dev/en/repos/DS-Bot/)** — Persistent bot teams on DeepSeek Harness: main bot, inter-bot messaging, and group chats.
+- **[dsh-workflow](https://starsignal.wintern.dev/en/repos/dsh-workflow/)** — Orchestration layer turning DSH's one-off multi-agent calls into persistent, manageable workflows.
 
 ## Verdict summary
 - ✅ **Use:** If you want to turn DSH into an always-on workstation (scheduled cards, subtask trees, Issue→PR, phone/SSH access) and are willing to accept the initial setup friction.

@@ -56,7 +56,7 @@ There is a playful side: basketballs bounce, paint runs down walls and glowing b
 
 ## Alternatives
 
-- **[open-scenes](https://star-signal.winternai.workers.dev/en/repos/open-scenes/)** — interactive WebGPU scenes from a single image.
+- **[open-scenes](https://starsignal.wintern.dev/en/repos/open-scenes/)** — interactive WebGPU scenes from a single image.
 
 ## Verdict summary
 - ✅ **Use:** If you want interactive light and small camera moves from one photo.

@@ -42,9 +42,9 @@ Turns Claude Code, Cursor, Codex, or any MCP client into a "video editor": runs 
 
 ## Alternatives
 
-- **[editonny](https://star-signal.winternai.workers.dev/en/repos/editonny/)** — Local, conversation-driven video editing skill for Claude Code and Codex.
-- **[toolkit-video-ia](https://star-signal.winternai.workers.dev/en/repos/toolkit-video-ia/)** — a Spanish-language agent kit that turns Claude Code into a local video editor and copies/applies 106 ready-made styles.
-- **[Concat](https://star-signal.winternai.workers.dev/en/repos/Concat/)** — Edit on a local timeline and delegate selected operations to an agent via MCP.
+- **[editonny](https://starsignal.wintern.dev/en/repos/editonny/)** — Local, conversation-driven video editing skill for Claude Code and Codex.
+- **[toolkit-video-ia](https://starsignal.wintern.dev/en/repos/toolkit-video-ia/)** — a Spanish-language agent kit that turns Claude Code into a local video editor and copies/applies 106 ready-made styles.
+- **[Concat](https://starsignal.wintern.dev/en/repos/Concat/)** — Edit on a local timeline and delegate selected operations to an agent via MCP.
 
 ## Verdict summary
 - ✅ **Use:** You want to turn local video editing (trimming, silence removal, vertical cropping, burned-in subtitles, loudness, platform checks) with Claude Code/Cursor/Codex into a repeatable workflow; you want the agent to measure its own output without media leaving for the cloud; and you are willing to pin versions and narrow the MCP surface.

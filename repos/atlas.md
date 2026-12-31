@@ -60,7 +60,7 @@ Zaman çizgisinde iki tür kayıt vardır: normal Git commit'leri ve Claude ile 
 
 ## Alternatifler
 
-- **[owlr-ai](https://star-signal.winternai.workers.dev/repos/owlr-ai/)** — kod ajanlarının değişikliklerini proje haritasında gösteren editör eklentisi.
+- **[owlr-ai](https://starsignal.wintern.dev/repos/owlr-ai/)** — kod ajanlarının değişikliklerini proje haritasında gösteren editör eklentisi.
 
 ## Karar özeti
 - ✅ **Kullan:** Claude Code kullanıyor, büyük projeyi ve son değişikliklerini haritada incelemek istiyorsan.
