@@ -40,14 +40,6 @@ Univer is an Office SDK written in TypeScript for embedding a spreadsheet (Sheet
 - **Budget and scope decision →** Compare your requirements against the `univer.ai/compare` "Open source only" filter; if file conversion or collaboration is needed, factor in licensing cost ($99+/month) and Server SDK setup from the start.
 - **Version management →** Pin all `@univerjs/*` packages to the same version (lockfile/overrides), read `docs/API_STABILITY.md` and the changelog before upgrading; avoid depending on internal (non-public Facade) APIs.
 
-## Alternatives
-- **ONLYOFFICE Docs** — when you need XLSX/DOCX/PPTX import/export and a complete office suite; embedded as a separate document server under AGPL-3.0 (Community) or a commercial license
-- **Handsontable** — when you need an Excel-feeling data grid rather than a full office engine; formulas come via separate HyperFormula, and commercial use is paid
-- **AG Grid** — when you mainly need large-data listing and light editing; the Community edition is MIT with no formula engine
-- **SheetJS / ExcelJS / openpyxl** — much simpler when you only need to read/write `.xlsx` and don't need a live editor
-- **SpreadJS (MESCIUS) / Syncfusion Spreadsheet** — when an Excel-like feature set and enterprise support come first; commercial license (SpreadJS is per developer + per deployment)
-- **Luckysheet / FortuneSheet** — Luckysheet is archived (migration to Univer is recommended); if you need to move off Luckysheet quickly, FortuneSheet (MIT) can be a short-term stopgap
-
 ## Verdict summary
 - ✅ **Use:** You want to embed an Apache-2.0-licensed spreadsheet/document editor in a product with your own data storage; you need formula + render + plugin infrastructure; you have budget/need for commercial modules or plan to upgrade later, and you're ready for the monorepo/plugin learning curve.
 - ❌ **Skip:** XLSX/DOCX/PPTX import/export, charts, pivot tables, or real-time collaboration must be free and out of the box; you have no commercial license budget ($99+/month); it's overkill for a simple grid/table display; or your team lacks capacity to track fast release changes.

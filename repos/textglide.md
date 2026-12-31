@@ -40,12 +40,6 @@ textglide, ücretsiz ve açık kaynak bir eklentidir (add-on): PDF.js'in görün
 - **Senaryo:** Güvenlik güncellemesi → **Nasıl kullanılır:** PDF.js 6.2.108+ kullanın (5.6.83-6.2.107'de GHSA-hq66-cqwq-w95j var); testler 6.5 ve eski kurulumlarda 5.7 ile yapıldı
 - **Senaryo:** Vurgular ve tema → **Nasıl kullanılır:** Kaydedilmiş vurgular için `renderHighlightSvg` kullanın, renkleri `--textglide-color`/`--textglide-opacity` CSS değişkenlerinden verin; kenar çubuğu isterseniz `marginMarkers: true`
 
-## Alternatifler
-- **PDF.js'in yerleşik metin katmanı** — ek bağımlılık istemiyorsan; karşılığında denklemlerde yamalı kutular, boşlukta duran seçim ve kirli kopya kabul gerekir
-- **react-pdf** — React bileşenleriyle PDF görüntüleme istiyorsan; metin seçimi yine PDF.js katmanına dayanır, textglide overlayHost ile üzerine eklenebilir
-- **PDFium tabanlı görüntüleyiciler (örn. üzerinden derlenenler)** — tarayıcı dışı, sunucu tarafı PDF işleme lazımsa; textglide yalnızca tarayıcıda ve PDF.js'e özel
-- **Kendi seçim mantığınız** — tek sütunlu, denklemsüz basit belgeler yeterliyse; sütun/drag-boşluk/kopya temizliği işini kendiniz yaparsınız
-
 ## Karar özeti
 - ✅ **Kullan:** PDF.js tabanlı görüntüleyicinizde metin seçimi denklem/sütun/boşluk yüzünden kırılıyorsa ve temiz paragraf kopyası 31 KB'lık bağımlılıksız eklentiyle geliyorsa; PDF.js 6.2.108+ kullanıyorsan.
 - ❌ **Kullanma:** Firefox'u ya da gerçek mobil dokunma tutamaçlarını üretimde şart koşuyorsan; taranmış (OCR'siz) PDF'lerde seçim bekliyorsan; 0.1.x tek katkıcılı paketi kritik üründe tek başına bırakacaksan.

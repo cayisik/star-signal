@@ -54,11 +54,6 @@ DSH'de komutlar, oturumlar, ayarlar ve eklenti envanteri ayrı yüzeylerde duruy
 
 İlgili kaynak — [docs/dsh-plugin-contracts.md](https://github.com/0xsline/dsh-spotlight/blob/b3565e8629d9a393d764681e96f4c41100cc12fa/docs/dsh-plugin-contracts.md).
 
-## Alternatifler
-- **DSH'nin yerleşik slash menüsü ve oturum listesi** — yalnız komut çalıştırmak ve oturum değiştirmek yeterliyse.
-- **Tarayıcı yer imi / kısayolu** — belirli bir DSH ekranına tek tuşla dönmek için.
-- **Raycast veya Alfred (macOS)** — DSH dışındaki uygulamalarla ortak tek palet istiyorsan.
-
 ## Karar özeti
 - ✅ **Kullan:** Klavye odaklı çalışıyorsan, çok oturum açıyorsan ve DSH sürümünü sabitleyip küçük kırılmaları göze alabiliyorsan.
 - ❌ **Kullanma:** Güncel DSH 0.2.x hattında "kur ve unut" istikrarı arıyorsan; görünür klavye vurgusu senin için şartsa.

@@ -42,12 +42,8 @@ Bilgisayardaki Wallpaper Engine duvar kağıtlarını (Scene, Web, Video, Pictur
 - **Performans takibi:** Yorum alan topluluk issue'larına bak; M serisi Mac'te 4K/çok katmanlı sahnelerde sıcaklık artarsa statik görsel veya Video'ya geç, çoklu tema/deri eklentileriyle birlikte kullanmadan önce "birlikte var olma" notunu oku.
 
 ## Alternatifler
-- **Yerel Wallpaper Engine (Windows) / Lively Wallpaper** — Duvar kağıtlarını masaüstünde istiyorsan ve DSH arayüzünü değiştirmek istemiyorsan; daha olgun ve render uyumu daha yüksek.
-- **DSH dahili tema / `dsh-better-sidebar` veya başka tema eklentileri** — Yalnızca renk, cam efekti, kenar çubuğu ve font istiyorsan; daha hafif ve bakım yüzeyi küçük.
-- **Basit CSS/özel arka plan (kendi userscript'in)** — Tek bir statik görsel/animasyon yeterliyse ve bağımlılık/GPU maliyeti istemiyorsan.
-- **OBS/video duvar kağıdı arka planı + şeffaf pencere** — Video ağırlıklı, hafif bir çözüm arıyorsan; ama DSH entegrasyonu ve etkileşim yoktur.
-- **Wallpaper Engine'de kalıp ekranı ikiye bölmek** — DSH'yi tam ekran kullanmıyorsan ve pencere arkası görünmesi yeterliyse.
-- **Repodan çatallayıp hafifletmek** — Kendi özelleştirmeni yapmak veya istenmeyen alt paketleri çıkarmak istiyorsan (MIT lisansı buna izin verir).
+
+- **[dsh-skin](https://star-signal.winternai.workers.dev/repos/dsh-skin/)** — DSH web arayüzüne 7 hazır palet, duvar kağıdı ve 奶龙 masaüstü maskotu ekleyen eklenti.
 
 ## Karar özeti
 - ✅ **Kullan:** DSH arayüzünü Wallpaper Engine duvar kağıtları ve liquid glass ile görselleştirmek istiyorsan, Node 22.12+/pnpm kurabiliyorsan, Mac/Windows/Linux tek paket arıyorsan ve GUI performansını takip edebileceksen; özellikle Video/statik görsel ve hafif Scene ağırlıklı kullanımda.

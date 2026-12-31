@@ -45,11 +45,10 @@ Hold ⌥ Space on a Mac, speak and release to paste at the cursor. Recognition r
 **Worked example.** Check your installed version. Keeping the old free build and moving to 0.2 are separate decisions. Only a README remains in the current tree, so it cannot support a source audit of the new application.
 
 ## Alternatives
-- **Handy** (MIT, ~33k stars, macOS+Windows+Linux) — if you also need Windows/Linux or want the most mature open-source dictation tool
-- **VoiceInk** (GPL-3.0, macOS, source free / compiled $25) — if you want a more polished out-of-the-box app with per-app modes
-- **superwhisper** ($8.49/month or $249.99 lifetime) — if you want iPhone/Windows support and a ready-made, commercially supported experience
-- **Wispr Flow** (cloud, subscription) — if you need mobile + desktop on one account, MCP integration, and commercial support
-- **MacWhisper** — primarily for file/media transcription and meeting archives rather than live dictation
+
+- **[notype](https://star-signal.winternai.workers.dev/en/repos/notype/)** — Mac dictation that cleans up speech and inserts it into the active field.
+- **[openhoot](https://star-signal.winternai.workers.dev/en/repos/openhoot/)** — Offline English and Chinese dictation for Mac.
+- **[Psyflow](https://star-signal.winternai.workers.dev/en/repos/Psyflow/)** — zero-trust dictation for Mac that runs on-device at cloud-grade accuracy in ~130 ms, free and open source.
 
 ## Verdict summary
 - ✅ **Use it if:** You want local dictation and meeting notes on a Mac and accept a one-time fee per device.

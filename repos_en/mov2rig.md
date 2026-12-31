@@ -54,13 +54,6 @@ Human review comes last. Source and character play together; `qa.json` marks unc
 - **Scenario:** Final edit → **How to use:** Do not animate everything again. Isolate the warned range in Blender and keep poses at both ends.
 - **Scenario:** Publishing → **How to use:** Consider rights to choreography too. A distinctive dance may belong to someone even when no face appears.
 
-## Alternatives
-- **MediaPipe Pose** — If you only need body points for your own tool.
-- **Mixamo** — If ready motion is enough without video.
-- **Blender** — If you will do final correction by hand.
-- **Rokoko Video** — If uploading video to a ready motion capture service is enough.
-- **FreeMoCap** — If you will build stronger research motion capture with several cameras.
-
 ## Verdict summary
 - ✅ **Use:** If you want to transfer a short clear performance and correct problem frames by eye.
 - ❌ **Skip:** If you need flawless tracking in crowds, health measurements or automatic production approval.

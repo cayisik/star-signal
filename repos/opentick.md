@@ -59,13 +59,6 @@ Sanal hesapta 100 bin dolar, 10 kat teminat ve alış-satışta yüzde 0,04 ücr
 - **Senaryo:** Demo günlüğü → **Nasıl kullanılır:** Hangi fiyat kaynağı, saat dilimi ve piyasanın kullanıldığını not et. Ertesi gün aynı kararın farklı veriyle neden değiştiğini inceleyebilirsin.
 - **Senaryo:** Yedekleme → **Nasıl kullanılır:** Çizim ve ayarların yalnız tarayıcıda kaldığını hesaba kat. Tarayıcı verisini temizlemeden önce önemli görünümün ekran görüntüsünü ve kullandığın değerleri ayrıca yaz.
 
-## Alternatifler
-- **TradingView** — Çok sayıda piyasa ve oturmuş grafik ortamı istiyorsan.
-- **Lightweight Charts** — Kendi web sayfana yalnız grafik koyacaksan.
-- **Backtrader** — Stratejiyi geçmiş veriyle gerçekten sınayacaksan.
-- **Hyperliquid Testnet** — Gerçek borsaya benzeyen sanal emir altyapısını denemek istiyorsan.
-- **QuantConnect** — Geçmiş veride komisyon ve kayma içeren kodlu strateji testi arıyorsan.
-
 ## Karar özeti
 - ✅ **Kullan:** Kripto grafiklerini ve emir türlerini ücretsiz, sanal parayla öğrenmek istiyorsan.
 - ❌ **Kullanma:** Gerçek işlem, güvenilir geri test veya kolay kurulan yerel canlı veri gerekiyorsa.

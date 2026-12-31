@@ -40,12 +40,8 @@ NX2Apple, kendi Switch oyun dökümlerinizi (NSP/XCI ve kendi `prod.keys` dosyan
 - **Senaryo:** Hata bildirimi → **Nasıl kullanılır:** Başlatıcı/derleme sorunları için repo issue formları + "Copy diagnostics" ve Build log; oyunun çökmesi/performansı için upstream **seedds/nxnative** issue; anahtar/oyun dosyası asla eklenmez.
 
 ## Alternatifler
-- **seedds/nxnative** — terminalden derlemeyle uğraşmak istemiyorsan değil, tersine; GUI yerine komut satırı ve daha güncel/deneysel özellikler öncelikliyse
-- **jhaizhou-ops/S2Arm** — Android (Beta) desteği de istiyorsan ya da daha geniş platform/cihaz tabanı ve Apache-2.0 arıyorsan
-- **iCosiSenpai/AetherNX** — nxnative üzerine farklı bir Studio/Companion paketi ve oyun profili koleksiyonu denemek istiyorsan
-- **kencalx/NX18** — en yeni donanıma (iPhone 18/Duo, Metal 4, iPad M3+) özel hedeflenmiş bir türev arıyorsan
-- **widmonstertony/nxnative** — iOS 16.1–17 / eski A10X iPad gibi NX2Apple'ın desteklemediği cihazlarda çalıştırmak istiyorsan
-- **Resmi Nintendo Switch / Nintendo Switch Online** — hukuki risk ve sideload zahmeti istemiyorsan, taşınabilir oyun için tek sorunsuz yol
+
+- **[nxnative](https://star-signal.winternai.workers.dev/repos/nxnative/)** — Switch ve Switch 2 oyunlarını Apple çipi üzerinde yerel olarak çalıştıran (emülatör değil) derleme aracı.
 
 ## Karar özeti
 - ✅ **Kullan:** Apple silicon Mac'in ve görece yeni bir iPhone/iPad'in varsa, oyunlarının kendi yasal dökümü/anahtarı zaten varsa, tıklamalı araçla profilli oyunları (özellikle Mac'te) denemek istiyorsan; hukuki riski bilinçli olarak üstleniyorsan.

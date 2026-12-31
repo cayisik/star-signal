@@ -42,11 +42,9 @@ Hızlı HTTP istekleri, gizlenen (stealth) tarayıcılar, güçlü seçiciler ve
 - **Senaryo:** RAG → **Nasıl kullanılır:** Tek sayfa için `page.markdown()`, site geneli için `ContentSpider` ile Markdown korpusu üret; temizliği kendi eşiklerinle doğrula, çıktıyı doğrudan indekse basma.
 
 ## Alternatifler
-- **Scrapy** — yalnızca tarama hattı ve olgun ekosistem (middleware, item pipeline) istiyorsan; ama JS/stealth için ayrı Playwright eklentisi gerekir.
-- **Playwright (doğrudan)** — tek bir senaryoyu, birkaç sayfa için otomatikleştiriyorsan; tarama çerçevesi fazlalık.
-- **Crawlee (Node/Python)** — Node tarafında kalıyorsan; Scrapling'in Python dışına çıkmayan kısmını karşılar.
-- **Arşivdeki Agent Reach / playwright-mcp** — asıl ihtiyaç "ajanın sayfayı okuması" ise, genel amaçlı tarayıcı aracı daha az kurulumla yeter.
-- **BeautifulSoup + requests** — beş sayfalık tek seferlik işlerde Scrapling'in bağımlılık yükü gereksiz.
+
+- **[firecrawl-blood](https://star-signal.winternai.workers.dev/repos/firecrawl-blood/)** — Firecrawl Local'in scrape/crawl/map/serve komutlarının Blood dilinde yeniden yazımı olan 3 MB'lık deneysel yerel kazıyıcı.
+- **[RustXNG](https://star-signal.winternai.workers.dev/repos/RustXNG/)** — Arama sonuçlarını birleştiren ve web sayfalarından metin çıkaran Rust sunucusu.
 
 ## Karar özeti
 - ✅ **Kullan:** Düzenli kazıma işin varsa, siteler JS ağırlıklıysa ve seçici bakımından yorulduysan; ajanına kazıma yeteneği vermek istiyorsan; Python hattında kalıyorsan.

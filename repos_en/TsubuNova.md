@@ -54,13 +54,6 @@ The web page is for trying; the download is for producing. Engine packages, PNG 
 - **Scenario:** Sound model → **How to use:** Check model access, disk and license first. If a sound goes into a game, record its model and prompt beside the file.
 - **Scenario:** Version → **How to use:** Verify the archive with `SHA256SUMS.txt` and fix it with your game. Compare the same project in a new version before updating.
 
-## Alternatives
-- **Niagara** — If you will make detailed effects only in Unreal.
-- **Unity VFX Graph** — If all production is in Unity.
-- **pixelfx** — If 2D effects in a pixel style are enough.
-- **EffekseerForWebGL** — If you will play Effekseer effects directly in a web game.
-- **PopcornFX** — If a studio with several engines wants a commercially supported tool.
-
 ## Verdict summary
 - ✅ **Use:** If you want to carry one effect across engines or generate game effect ideas quickly.
 - ❌ **Skip:** If you want packages from the web demo alone, long scenes, or engine-specific fine tuning.

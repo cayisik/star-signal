@@ -54,12 +54,7 @@ The sample is simple. If 20 of 100 trials time out, counting 56 successes among 
 - **Scenario:** Privacy → **How to use:** Remove customer names before using your report in the local page. With BigQuery, check which rows leave with the account owner.
 - **Scenario:** Contributing → **How to use:** Send one calculation, raw table and expected answer. New broad principles may distract from a scoring repair.
 
-## Alternatives
-- **MLflow** — If you want to record your own model experiments.
-- **DVC** — If you will version data and results.
-- **OpenML** — If you want shared tasks and experiment comparisons.
-- **Quarto** — If you want experiment, code and report in a repeatable document.
-- **Great Expectations** — If you will check missing and wrong table values before reporting.
+Link each result row to its run log. Recalculate the mean with failed runs excluded to measure the difference.
 
 ## Verdict summary
 - ✅ **Use:** If you want to teach or study how missing trials and scoring affect research claims.

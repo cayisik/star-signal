@@ -57,11 +57,7 @@ Record input and output sample rates. Compare sharp transients at both ends of a
 
 **Scope.** We inspected [README.md](https://github.com/ethanplusai/tempu/blob/5969b5148eb88bdd7b88506c5a6950fdf067a0ad/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance.
 
-## Alternatives
-Separate microphone routing from requesting an edit through chat. Compare GarageBand and Logic Pro using a short speech region and check timing after transfer.
-
-- **GarageBand** — For quick recording with built-in virtual instruments.
-- **Logic Pro** — For long sessions with multiple microphones.
+Solo the edited track before accepting a change. Then play the full session to compare entrances and level balance.
 
 ## Verdict summary
 - ✅ **Use:** If you want to develop short musical ideas with an agent and edit the notes on Mac.

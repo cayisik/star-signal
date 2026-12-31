@@ -54,12 +54,10 @@ omux is a native macOS app written with SwiftUI + SwiftTerm that gathers multipl
 
 ## Alternatives
 
-- **Muxy** (muxy-app/muxy, ~2.4k stars) — lightweight terminal multiplexer; in 0.12.7 omux added a migration tool that imports projects and settings from it, so trying it is not one-way. More mature, but lacks the worktree/PR/diff workflow.
-- **cmux** — if you want to do the same job with a more mature, multi-terminal/agent-tab approach and do not strictly need worktree/PR integration.
-- **tmux + git worktree scripts** — for those who already have their own setup and prefer staying in the terminal over a GUI; free and portable, though you set up status tracking and diff review manually.
-- **Claude Code's VS Code extension** — if one or two sessions alongside your code are enough; no fleet management, worktrees, or browser panel.
-- **Orca / Herdr / Rex** — other new tools solving the same problem, if you prefer different ergonomics over a macOS-native interface.
-- **Claude Code's built-in terminal workflow** — if you work with a single session, an extra app is unnecessary.
+- **[cmux](https://star-signal.winternai.workers.dev/en/repos/cmux/)** — Ghostty-based macOS terminal for AI coding agents.
+- **[harp](https://star-signal.winternai.workers.dev/en/repos/harp/)** — macOS terminal for monitoring Claude Code and Codex sessions in a single sidebar.
+- **[herdr](https://star-signal.winternai.workers.dev/en/repos/herdr/)** — terminal workspace where coding agents live.
+- **[orca](https://star-signal.winternai.workers.dev/en/repos/orca/)** — An open-source agent IDE for running and managing multiple coding agents in parallel.
 
 ## Verdict summary
 

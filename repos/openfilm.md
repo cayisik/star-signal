@@ -43,12 +43,12 @@ OpenFilm, Claude Code, Codex, Cursor gibi herhangi bir kodlama ajanını video y
 - **Senaryo:** Profesyonel editörde son rötuş → **Nasıl kullanılır:** Render yerine zaman çizelgesini FCP/Premiere/Resolve/CapCut projesi olarak dışa aktar; 4K render'ı yerel donanımda yap, üretim servislerinin anahtarlarını Studio → Providers'tan yalnızca gerekli olanlar için ekle.
 
 ## Alternatifler
-- **HyperFrames (HeyGen)** — Apache-2.0, HTML/CSS/JS + GSAP ile ajan güdümlü hareketli grafik; daha olgun ekosistem, bulut render ve Studio masaüstü uygulaması istiyorsan
-- **Remotion** — Videoyu React bileşenleri olarak yazmak, veriyle toplu/şablon video üretmek veya Player'ı uygulamaya gömmek istiyorsan (3 kişiden büyük ekiplerde ücretli lisans)
-- **Cinecode** — Tek cümlelik brief'ten zaman çizelgesine dokunmadan bitmiş MP4 çıksın istiyorsan
-- **OpenMontage** — Araştırma, senaryo, ses, kurgu ve render'ı tek otomatik boru hattında, bütçe sınırıyla isteyenler için (AGPL-3.0)
-- **html-explainer** — Açıklayıcı/knowledge videolarında anahtarsız (edge-tts) toplu üretim ve elle editör istemiyorsan
-- **CapCut / DaVinci Resolve / Final Cut Pro** — Ham kamera görüntüsünü klasik kurguyla, AI ajanı olmadan kesmek istiyorsan
+
+- **[cinecode](https://star-signal.winternai.workers.dev/repos/cinecode/)** — Bir filmi sahne sahne kodlamak ve her karenin nasıl çizildiğini ajanla birlikte değiştirmek isteyenler için uygun.
+- **[cinetic](https://star-signal.winternai.workers.dev/repos/cinetic/)** — Kısa bir proje tarifinden yola çıkarak filmle birlikte sonradan değiştirebileceğiniz kaynak kodu da üretir.
+- **[motionmaxxing](https://star-signal.winternai.workers.dev/repos/motionmaxxing/)** — Bir kodlama ajanıyla hareketli grafik hazırlarken sahne düzeni ve animasyon zamanlaması konusunda tasarım rehberliği arıyorsanız.
+- **[hyperframes](https://star-signal.winternai.workers.dev/repos/hyperframes/)** — HTML/CSS ile yazılan sayfaları deterministik MP4 videoya çeviren açık kaynak, ajan-öncelikli video render framework'ü.
+- **[video-shotcraft](https://star-signal.winternai.workers.dev/repos/video-shotcraft/)** — Claude Code ve Codex için, gerçek ekran görüntülerinden Remotion ile düzenlenebilir ürün tanıtım filmi yapan ajan becerisi.
 
 ## Karar özeti
 - ✅ **Kullan:** Zaten bir kodlama ajanı (Claude Code, Codex vb.) kullanıyorsan ve tanıtım videosu, hareketli grafik, veri videosu veya altyazılı sosyal klip üretip ajanın yaptığını elle düzeltmek istiyorsan; MIT lisansı, yerel çalışma ve profesyonel editöre zaman çizelgesi aktarımı önemsiyorsan; v0.x kırılmalarını göze alabilecek teknik bir kullanıcıysan.

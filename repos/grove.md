@@ -61,11 +61,7 @@ Bir yanıtın kayda geçirilme zamanı ile yanıtın doğru olması farklı soru
 
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/charles-grove/grove/blob/955e48fa957c782dba23b58ce388c95695663fc1/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık.
 
-## Alternatifler
-Ekip yalnızca belirli bir belgeye dayanan soruları yanıtlıyorsa belge araması yeterli olabilir. Talimatlar düzenli olarak değişiyorsa promptfoo ile aynı örnekleri her sürümde çalıştırmak uygun bir tamamlayıcıdır. Grove içinde yaptığınız düzeltmeyi dışarıda sakladığınız küçük bir değerlendirme kümesiyle karşılaştırmanız eski hataların dönüşünü görünür kılar.
-
-- **AnythingLLM** — önceliğiniz belge sohbetiyse.
-- **promptfoo** — istemleri otomatik bir test sürecinde karşılaştırmak için.
+Aynı düzeltmenin yakın kopyalarını eğitim ve değerlendirme kümelerine dağıtmayın. Yeni talimatı daha önce görülmemiş bir görevle sınayın.
 
 ## Karar özeti
 - ✅ **Kullan:** Sık tekrarlanan işlerde düzeltmelerin araç talimatlarına nasıl yansıdığını izlemek istiyorsan.

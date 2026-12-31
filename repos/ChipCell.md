@@ -57,10 +57,8 @@ Bit ve bayt birimlerini karşılaştırırken sekiz katlık farkı gözden kaç�
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/whstudio123/ChipCell/blob/fbc3e204266ee9d3fee23d5b139d02c8821dfa39/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [CONTRIBUTING.md](https://github.com/whstudio123/ChipCell/blob/fbc3e204266ee9d3fee23d5b139d02c8821dfa39/CONTRIBUTING.md) ve [ROADMAP.md](https://github.com/whstudio123/ChipCell/blob/fbc3e204266ee9d3fee23d5b139d02c8821dfa39/ROADMAP.md).
 
 ## Alternatifler
-Bir ağ dersinde aynı koşulları tüm sınıfa vermek için ns-3 üzerinde tekrar edilebilir senaryolar seçebilirsiniz. ChipCell ise kısıtlı belleğe ve işlem süresine sahip tek bir cihazın neleri sığdırabildiğini tartışmak için ilginç. İki çalışmanın ölçüm birimlerini aynı grafiğe koymadan önce simülasyon zamanı ile gerçek geçen süreyi ayırın.
 
-- **ns-3** — radyo yayını olmadan ağ simülasyonu için.
-- **srsRAN 4G** — bilgisayar tabanlı LTE laboratuvarları için.
+- **[NoModem](https://star-signal.winternai.workers.dev/repos/NoModem/)** — ESP32-S3 üzerinde deneysel 4G ve 5G araştırması.
 
 ## Karar özeti
 - ✅ **Kullan:** Tek çipte LTE’nin sınırlarını belgelenmiş bir deney üzerinden incelemek istiyorsan.

@@ -60,10 +60,10 @@ Recreate the unread-mail demo with four synthetic messages, two marked read. Exp
 **Scope.** We inspected [README.md](https://github.com/promptadvisers/hover/blob/d206b8885c66fbb0f6a7468f5b367b16f4877ecc/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [CHANGELOG.md](https://github.com/promptadvisers/hover/blob/d206b8885c66fbb0f6a7468f5b367b16f4877ecc/CHANGELOG.md), [CONTRIBUTING.md](https://github.com/promptadvisers/hover/blob/d206b8885c66fbb0f6a7468f5b367b16f4877ecc/CONTRIBUTING.md) and [SECURITY.md](https://github.com/promptadvisers/hover/blob/d206b8885c66fbb0f6a7468f5b367b16f4877ecc/SECURITY.md).
 
 ## Alternatives
-Naming a button differs from interpreting a window. Compare native voice controls with Hover and Skyfall according to local model support and sharing policy.
 
-- **Skyfall** — for strictly local inference on a compatible Mac.
-- **Voice Control** — for standard voice commands on a Mac.
+- **[airglide](https://star-signal.winternai.workers.dev/en/repos/airglide/)** — A desktop assistant that controls apps by voice or text.
+- **[benson](https://star-signal.winternai.workers.dev/en/repos/benson/)** — A voice assistant that operates apps on your screen.
+- **[opensky](https://star-signal.winternai.workers.dev/en/repos/opensky/)** — A voice and text assistant for controlling desktop apps.
 
 ## Verdict summary
 - ✅ **Use:** If you want supervised desktop control on a Mac with your choice of model.

@@ -42,12 +42,9 @@ Vega'ya bir metin (durum) ve cevabın tipi önceden sabitlenmiş bir soru verirs
 - **Senaryo:** Üretime alma öncesi → **Nasıl kullanılır:** kendi verinizden doğrulama setiyle kalibrasyonu ve abstain oranını ölçün; `vegaml==0.9.0` gibi sürüm pin'leyin (minor sürümler davranış değiştirebiliyor)
 
 ## Alternatifler
-- **Laya** (aynı yazar, ModernBERT tabanlı ~421M non-autoregressive karar motoru) — LLM tabanı istemiyorsanız ve fine-tune'i baştan kabul ediyorsanız Vega yerine bunu seçin
-- **Jev / hosted API (api.typesafe.ai)** — ham doğruluk kritikse ve veri dışarı çıkabiliyorsa hosted referans daha yüksek accuracy veriyor
-- **SetFit / sentence-transformers + lojistik regresyon** — az etiketli basit sınıflandırmada çok daha hafif, olgun ve kanıtlanmış yol
-- **ModernBERT / DeBERTa fine-tune** — görev başına en yüksek doğruluğu hedefliyor ve eğitim maliyetini göze alıyorsanız
-- **LLM + yapılandırılmış çıktı (Instructor / Outlines / Pydantic)** — şema esnekliği ve genel yetenek gerekiyorsa (kalibrasyon ve hız kaybıyla)
-- **GLiNER vb. zero-shot çıkarım modelleri** — karar değil, metinden varlık/bilgi çıkarmak istiyorsanız
+
+- **[kev](https://star-signal.winternai.workers.dev/repos/kev/)** — Qwen tabanlı, kendi cihazında çalıştırıp eğitebileceğin açık kaynak karar (decision) modeli ailesi.
+- **[laya](https://star-signal.winternai.workers.dev/repos/laya/)** — metin üretmeden tek geçişte tipli kararlar (seçim, puan, evet/hayır) veren açık kaynak karar motoru.
 
 ## Karar özeti
 - ✅ **Kullan:** Veri gizliliği / kurum içi çalışma şartsa; kalibre olasılık + abstain gerekiyorsa (guardrail, triyaj); uzun dökümanlarda hızlı yerel kararlar gerekiyorsa; GPU kısıtlıysa (0.8B, ~80 ms); az etiketle few-shot başlık kuruyorsanız

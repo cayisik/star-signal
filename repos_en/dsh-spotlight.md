@@ -54,11 +54,6 @@ In DSH, commands, sessions, settings, and plugin inventory live on separate surf
 
 Related source — [docs/dsh-plugin-contracts.md](https://github.com/0xsline/dsh-spotlight/blob/b3565e8629d9a393d764681e96f4c41100cc12fa/docs/dsh-plugin-contracts.md).
 
-## Alternatives
-- **DSH's built-in slash menu and session list** — if running commands and switching sessions is enough.
-- **Browser bookmarks / shortcuts** — to jump back to a specific DSH screen with a single keystroke.
-- **Raycast or Alfred (macOS)** — if you want a single shared palette across apps outside DSH too.
-
 ## Verdict summary
 - ✅ **Use if:** You work keyboard-first, open many sessions, and are willing to pin your DSH version and accept minor breakages.
 - ❌ **Skip if:** You're looking for "install and forget" stability on the current DSH 0.2.x line; visible keyboard selection highlighting is essential for you.

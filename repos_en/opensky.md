@@ -58,11 +58,11 @@ Setup tests your microphone, helps choose a model and lets you practice three sh
 - **Scenario:** Several displays → **How to use:** Share only one screen, keep the password manager on another and do not assume the choice remains after quitting.
 
 ## Alternatives
-- **benson** — If you want similar help with saved skills and scheduling.
-- **macOS Voice Control** — If fixed commands without AI are enough.
-- **AutoHotkey** — If you need Windows shortcuts that behave identically every time.
-- **opendive** — If you want to compare explicit control modes such as Dry run and Guide.
-- **ui-harness** — If you want to add Mac control to a coding agent rather than use a chat app.
+
+- **[airglide](https://star-signal.winternai.workers.dev/en/repos/airglide/)** — A desktop assistant that controls apps by voice or text.
+- **[benson](https://star-signal.winternai.workers.dev/en/repos/benson/)** — A voice assistant that operates apps on your screen.
+- **[hover](https://star-signal.winternai.workers.dev/en/repos/hover/)** — a floating bar for controlling desktop apps by voice or text.
+- **[opendive](https://star-signal.winternai.workers.dev/en/repos/opendive/)** — A desktop agent that works across apps by voice or text.
 
 ## Verdict summary
 - ✅ **Use:** If you want to direct your desktop by voice and choose between local and cloud models yourself.

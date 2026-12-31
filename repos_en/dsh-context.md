@@ -40,10 +40,9 @@ A plugin that shows what fills the model's context window in DeepSeek Harness (D
 - **Scenario:** DSH upgrade → **How to use:** Run `dsh plugin --profile web update dsh-context@latest`, compare `docs/compatibility.md` and `dsh.compatibility.dshReleases` in `package.json` against the target DSH version, and pin DSH if they do not match.
 
 ## Alternatives
-- **DSH's built-in context ring and session stats** — If "how much room is left" is all you need, an extra plugin and broader data access are unnecessary.
-- **dsh-TUI** — If a live context bar, TPS, and session cost in the terminal suffice, no browser panel is needed.
-- **dsh-milestone / dsh-meow-cachebilling** — Narrower plugins focused on duration/TTFT or billing; verify their scope before installing.
-- **External observability (OpenTelemetry, provider dashboards)** — If you need org-wide, out-of-session cost accounting.
+
+- **[dsh-hud](https://star-signal.winternai.workers.dev/en/repos/dsh-hud/)** — git status, MCP servers, skills, model, and token/context usage in a single panel.
+- **[taskfold](https://star-signal.winternai.workers.dev/en/repos/taskfold/)** — plugin that summarizes finished tasks and folds the context window in DSH sessions.
 
 ## Verdict summary
 - ✅ **Use it if:** You need context/cost diagnostics, tool schema auditing, and a team-wide system prompt standard in long or multi-agent DSH sessions, and you are on DSH `0.2.x` and able to pin versions.

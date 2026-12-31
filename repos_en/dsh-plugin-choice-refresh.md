@@ -55,11 +55,6 @@ Related source — [CHANGELOG.md](https://github.com/Pasumao/dsh-plugin-choice-r
 
 **Scope.** We inspected [README.md](https://github.com/Pasumao/dsh-plugin-choice-refresh/blob/65ff234f421a8edb1b273ab5d69d45c24428f7ba/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [CHANGELOG.md](https://github.com/Pasumao/dsh-plugin-choice-refresh/blob/65ff234f421a8edb1b273ab5d69d45c24428f7ba/CHANGELOG.md).
 
-## Alternatives
-- **Free-text reply** — Dismissing the card and typing "give me three other options along axis X" achieves the same thing reliably.
-- **Custom slash command** — Defining a preset command for question types you use often is more predictable.
-- **Built-in DSH question card** — If questions rarely miss the mark, no extra plugin is needed.
-
 ## Verdict summary
 - ✅ **Use it if:** You work frequently with multiple-choice questions and want to try the convenience of "re-ask from another angle in one click."
 - ❌ **Skip it if:** You need deterministic results, don't want system messages written into session history, or are looking for an actively maintained plugin.

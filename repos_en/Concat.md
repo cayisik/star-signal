@@ -46,10 +46,11 @@ Concat is a local video editor running on macOS, Windows, Linux, and Android wit
 Related source — [LICENSING.md](https://github.com/jub0t/Concat/blob/09ec953ff2f3f3659065399c3db1dceb04acd150/LICENSING.md).
 
 ## Alternatives
-- **CapCut** — if you want ready-made templates, stock assets, and cloud workflows without subscription, watermark, or privacy concerns
-- **Shotcut** — if you want a more mature, general-purpose FFmpeg/MLT-based editor independent of fast-moving hype
-- **Kdenlive** — if you want a mature, free editor in the KDE ecosystem with a large effects library
-- **DaVinci Resolve (free)** — if professional color grading, audio, and multi-cam workflows are your top priority
+
+- **[editonny](https://star-signal.winternai.workers.dev/en/repos/editonny/)** — Local, conversation-driven video editing skill for Claude Code and Codex.
+- **[scarlet](https://star-signal.winternai.workers.dev/en/repos/scarlet/)** — an open-source AI video editor that cuts by conversation and lets you review every change against the original.
+- **[toolkit-video-ia](https://star-signal.winternai.workers.dev/en/repos/toolkit-video-ia/)** — a Spanish-language agent kit that turns Claude Code into a local video editor and copies/applies 106 ready-made styles.
+- **[ffmpeg-skill](https://star-signal.winternai.workers.dev/en/repos/ffmpeg-skill/)** — Agent Skill giving coding agents local FFmpeg video editing, subtitles, and platform-ready exports.
 
 ## Verdict summary
 - ✅ **Use:** You need a modern, completely local editor (captions, stem/voice separation, cloning) without watermarks, accounts, or subscriptions—especially for short vertical videos and MCP-driven agent automation.

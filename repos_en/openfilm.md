@@ -43,12 +43,12 @@ OpenFilm turns any coding agent—Claude Code, Codex, Cursor, etc.—into a vide
 - **Scenario:** Final polish in a pro NLE → **How to use:** Instead of rendering out directly, export the timeline as an FCP/Premiere/Resolve/CapCut project; run 4K renders on local hardware, and add generation service keys in Studio → Providers only for the ones you actually need.
 
 ## Alternatives
-- **HyperFrames (HeyGen)** — Apache-2.0, agent-driven motion graphics with HTML/CSS/JS + GSAP; if you want a more mature ecosystem, cloud rendering, and a Studio desktop app
-- **Remotion** — if you want to author video as React components, batch/template-generate videos from data, or embed a Player in an app (paid license for teams >3)
-- **Cinecode** — if you want a finished MP4 from a one-sentence brief without ever touching a timeline
-- **OpenMontage** — for those wanting research, scripting, audio, editing, and rendering in one automated pipeline with budget caps (AGPL-3.0)
-- **html-explainer** — for explainer/knowledge videos if you want keyless batch generation (`edge-tts`) without a manual editor
-- **CapCut / DaVinci Resolve / Final Cut Pro** — if you want to cut raw camera footage using traditional editing without an AI agent
+
+- **[cinecode](https://star-signal.winternai.workers.dev/en/repos/cinecode/)** — Choose this to build a film scene by scene and edit the code that draws each frame.
+- **[cinetic](https://star-signal.winternai.workers.dev/en/repos/cinetic/)** — Start with a short brief and get both a film and the editable code behind it.
+- **[motionmaxxing](https://star-signal.winternai.workers.dev/en/repos/motionmaxxing/)** — Use this for layout and animation timing guidance when building motion graphics with a coding agent.
+- **[hyperframes](https://star-signal.winternai.workers.dev/en/repos/hyperframes/)** — An open-source, agent-first video rendering framework that turns HTML/CSS pages into deterministic MP4 videos.
+- **[video-shotcraft](https://star-signal.winternai.workers.dev/en/repos/video-shotcraft/)** — an agent skill for Claude Code and Codex that builds editable product promo videos from real screenshots using Remotion.
 
 ## Verdict summary
 - ✅ **Use:** If you already use a coding agent (Claude Code, Codex, etc.) and want to produce promo videos, motion graphics, data videos, or captioned social clips while manually tweaking what the agent builds; if you value MIT licensing, local execution, and timeline export to pro editors; if you're a technical user comfortable with v0.x breakage.

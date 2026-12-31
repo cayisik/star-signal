@@ -56,13 +56,6 @@ Film on saniyeden kısa sanılsa da içinde 1.311 insan ve 150 araç var. Hareke
 - **Senaryo:** Bellek planı → **Nasıl kullanılır:** Önce 1080p ve kısa kare aralığı üret. Grafik kartının ne kadar yer kullandığını yaz; 8K sonucu yalnız sahnenin sayısından tahmin etme.
 - **Senaryo:** Teslim → **Nasıl kullanılır:** Kullanılan güneş yönü, komut ve sahne sürümünü filmle birlikte sakla. Bir yıl sonra sadece MP4 ile aynı şehri değiştirmek zorunda kalma.
 
-## Alternatifler
-- **bob** — Blender olmadan daha küçük sahneler üretmek istiyorsan.
-- **BlenderGIS** — Gerçek harita ve yükseklik verisi gerekiyorsa.
-- **Houdini** — Büyük yapımda ayarlanabilir şehir sistemi kuracaksan.
-- **Buildify** — Hazır bina varyasyonlarıyla daha görsel bir şehir kurmak istiyorsan.
-- **Blosm** — Gerçek açık harita verisinden Blender'da mahalle başlangıcı gerekiyorsa.
-
 ## Karar özeti
 - ✅ **Kullan:** Bir ajanla kurulmuş ayrıntılı şehir çekiminin nasıl yapıldığını öğrenmek istiyorsan.
 - ❌ **Kullanma:** Hazır oyun haritası, gerçek Manhattan verisi veya yakın plan karakter arıyorsan.

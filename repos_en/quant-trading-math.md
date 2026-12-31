@@ -58,13 +58,6 @@ The repo is a workbook for spotting misleading results, not investment advice. I
 - **Scenario:** Real portfolio → **How to use:** Do not use the report alone. Before adding money, show another backtest with fees, price spread, delay and realistic trade size.
 - **Scenario:** Teaching → **How to use:** First choose the best of 50 random return series. Then reveal the trial count and ask students why the verdict should change.
 
-## Alternatives
-- **QuantStats** — If you want ready performance reports and charts.
-- **Backtrader** — If you want to simulate a strategy on past data.
-- **freqtrade** — If you are looking for a working bot platform for crypto.
-- **vectorbt** — If you want to simulate many strategy settings quickly.
-- **QuantLib** — If you want a broad, established library for options and fixed income.
-
 ## Verdict summary
 - ✅ **Use:** If you want to learn risk and strategy math through code and are willing to question its results.
 - ❌ **Skip:** If you would base a real-money decision on one command or want a ready trading bot.

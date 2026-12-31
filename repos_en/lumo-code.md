@@ -54,11 +54,11 @@ A session record is signed as a chain. `lumo verify` can show whether a line cha
 - **Scenario:** Updating → **How to use:** Use `lumo update --check` first. Install on a test computer and open it to others after checking the package.
 
 ## Alternatives
-- **fcode** — If you want a local-model tool whose source can be built.
-- **Aider** — If you want an established, Git-focused agent.
-- **Continue** — If you want help inside a code editor.
-- **OpenCode** — If you want many model providers in an open tool that can be built.
-- **Presidio** — If you need personal data masking inside your own app rather than an agent.
+
+- **[fcode](https://star-signal.winternai.workers.dev/en/repos/fcode/)** — Rust coding agent with shared terminal and desktop sessions.
+- **[jcode](https://star-signal.winternai.workers.dev/en/repos/jcode/)** — A resource-efficiency-focused terminal AI coding agent harness written in Rust.
+- **[grok-build](https://star-signal.winternai.workers.dev/en/repos/grok-build/)** — SpaceXAI's (formerly xAI) Rust-based terminal coding agent and agent runtime with a full-screen TUI.
+- **[SakanaCode](https://star-signal.winternai.workers.dev/en/repos/SakanaCode/)** — a terminal coding agent with an embeddable Rust core.
 
 ## Verdict summary
 - ✅ **Use:** If you use a Proton account and value masking and detailed change review.

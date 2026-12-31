@@ -48,10 +48,10 @@ Grok Build (`grok`) is SpaceXAI's terminal-based AI coding agent: it understands
 Related source — [SOURCE_REV](https://github.com/xai-org/grok-build/blob/2bdd1d6a6369de0e8c68132ea4539e9abd9e14a8/SOURCE_REV).
 
 ## Alternatives
-- **Claude Code** — if the hardest tasks and top benchmark scores are your priority (closed source, starts at $20/month)
-- **Codex CLI** — if you want the command sandbox enabled by default, lower cost per task, and already have a ChatGPT plan (also Apache-2.0 open source)
-- **OpenCode** — if you want a multi-provider, fully open-source TUI
-- **Cursor** — now Grok Build's desktop app; if you want an in-editor agent experience
+
+- **[jcode](https://star-signal.winternai.workers.dev/en/repos/jcode/)** — A resource-efficiency-focused terminal AI coding agent harness written in Rust.
+- **[lumo-code](https://star-signal.winternai.workers.dev/en/repos/lumo-code/)** — Terminal coding agent with data masking and change review.
+- **[SakanaCode](https://star-signal.winternai.workers.dev/en/repos/SakanaCode/)** — a terminal coding agent with an embeddable Rust core.
 
 ## Verdict summary
 - ✅ **Use:** If you want an open-source, inspectable terminal agent; want to migrate Claude Code/Codex settings and sessions; or want to run local-first with your own model or try the $8 entry plan.

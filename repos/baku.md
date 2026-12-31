@@ -58,13 +58,6 @@ Psychoscript bütün Blender eklentilerini çalıştıran yeni bir Python değil
 - **Senaryo:** GLB teslimi → **Nasıl kullanılır:** Dört boş hareket hazırla: duran, dönen, yürüyen ve yüz ifadesi olan. Bunların hepsi hedef motorda çalışmadan modeli kabul etme.
 - **Senaryo:** İkinci ajan → **Nasıl kullanılır:** İki ajana aynı oturum adını verme. Her iş için ayrı sahne kullan, sonunda dosyayı kaydedip birleştirme işini tek ajana bırak.
 
-## Alternatifler
-- **bob** — Blender kurmadan ajanla basit model ve görüntü üretmek istiyorsan.
-- **Blender Python API** — Hazır eklentilerini ve tam denetimi koruyacaksan.
-- **Blender arayüzü** — Modeli elle şekillendireceksen.
-- **sculta** — Blender dosyası değil, ajan için ayrı bir küçük 3B motor istiyorsan.
-- **BlenderKit** — Asıl amacın hazır model ve malzeme bulmaksa.
-
 ## Karar özeti
 - ✅ **Kullan:** Ajanın aynı Blender sahnesinde çok sayıda küçük, geri alınabilir değişiklik yapmasını istiyorsan.
 - ❌ **Kullanma:** Python eklentilerine bağlıysan, iskeletli GLTF teslim edeceksen veya sahneyi elle kuracaksan.

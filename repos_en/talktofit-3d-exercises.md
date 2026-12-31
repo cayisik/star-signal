@@ -40,12 +40,6 @@ TalktoFit 3D Exercises is a library of 680 exercises on male and female body mod
 - **Scenario:** Adding it to an Android app → **How to use:** Take `exercise-player.aar` from the latest release into `libs`, put the `data` folder under `src/main/assets` in your Jetpack Compose project; do not read the catalogue on the main thread
 - **Scenario:** Using it in your own product → **How to use:** If you ship gym3d equipment, add its licence text to your licences page, do not use the "TalktoFit" name/logo as your own brand, and ship only the clips you need
 
-## Alternatives
-- **Video exercise libraries (ready stock videos)** — if you want filmed real-human movement and production quality; rotation, muscle highlighting and mistake switching do not exist in video, and file sizes are far larger
-- **Ready-made 3D avatar SDKs (e.g. commercial character systems)** — if you want your own avatar on a ready engine; the 680-exercise catalogue and mistake variants arrive ready-made here
-- **Your own motion-capture shoot** — if lifelike movement and your own coach are a must; the key-pose code system here is much faster and cheaper
-- **2D/GIF catalogues like ExerciseDB** — if a visual reference and light weight are enough; 3D rotation and muscle colouring abilities do not exist there
-
 ## Verdict summary
 - ✅ **Use:** If you want to show 680 ready exercises live, rotatable and comparable against mistakes across three platforms instead of shooting video — accepting v2.0.x youth and the ~300 MB data size.
 - ❌ **Skip:** If you must support devices below iOS 18 or Android 12/OpenGL ES 3; if you expect measurable muscle data or medical accuracy; if you would use the TalktoFit brand in your own product; or if you must ship to a critical product without performance evidence beyond the emulator.

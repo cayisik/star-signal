@@ -44,11 +44,8 @@ Agent skill'i (Claude Code, Antigravity, OpenCode, Codex, MiniMax Code): tek sat
 - **Senaryo:** Kurulum → **Nasıl kullanılır:** `npx skills add wheresryan22/anatomy -g -a claude-code` (veya `-a antigravity|opencode|codex|minimax-code`); sürüm çıkmadığı için `main`i sabitle veya commit SHA'sına pinle.
 
 ## Alternatifler
-- **Mermaid / D2 / PlantUML** — hızlı, standart, dokümana gömülü diyagramlar; yapı şeması istiyorsan.
-- **Excalidraw / Figma (elle çizim)** — tam kontrol ve marka uyumu; üretim yavaş ve tekrar edilemez.
-- **Agent'a düz "izometrik çizim" istetmek** — dakikalar içinde grafik-benzeri çıktı; craft tutarlılığı gerekmiyorsa yeterli.
-- **Diğer diyagram skill'leri** — farklı görsel diller; makineli anlatım istemiyorsan.
-- **anime.js / GSAP + SVG** — kendi interaktif figürünü kodla kurmak istiyorsan; kontrol sende, süre maliyeti de.
+
+- **[ai-iso-skill](https://star-signal.winternai.workers.dev/repos/ai-iso-skill/)** — Claude'a tek HTML dosyasında "basılabilir" izometrik figürler çizdiren hafif bir skill.
 
 ## Karar özeti
 - ✅ **Kullan:** Claude Code (veya Antigravity/OpenCode/Codex/MiniMax Code) kullanıyor, düzenli sistem anlatıyor ve "bir tane çarpıcı figür" istiyorsan; baskı/PDF veya tutarlı görsel dil önemliyse; süre ve token maliyetini göze alabiliyorsan; figürü kendi reponda tutacaksan.

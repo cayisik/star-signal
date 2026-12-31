@@ -60,10 +60,9 @@ Aynı istemi önce tek ajanla, sonra iki yardımcıyla ele alın. Panele yansıy
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/ktataa/patchbay/blob/de3b907cd4d4eb16c33ad1e52fe92d1767823785/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık.
 
 ## Alternatifler
-Terminalde bekleyen işe doğrudan yazmanız gerekiyorsa tmux küçük bir ek yükle bu ihtiyacı karşılar. Patchbay farklı araçların durumlarını bir bakışta okumak için değerlidir. Langfuse ile ölçülen model çağrılarını terminal satırlarıyla bire bir eşleştirmeden önce bir görevin birden fazla çağrı üretebildiğini hesaba katın.
 
-- **tmux** — Birden fazla terminali doğrudan yönetmek için.
-- **Langfuse** — Uygulama düzeyinde model çağrılarını ekipçe incelemek için.
+- **[Glint](https://star-signal.winternai.workers.dev/repos/Glint/)** — macOS çentiğinde (notch) AI kota durumu ve arka plan ajan aktivitesi gösteren yerel uygulama.
+- **[notchling](https://star-signal.winternai.workers.dev/repos/notchling/)** — Mac ekranının üstünde kodlama oturumlarını izleyen masaüstü asistanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Aynı bilgisayardaki ajanları ve bekleyen onayları tek ekranda görmek istiyorsan.

@@ -53,12 +53,11 @@ Teslim iki parçadır: izlenecek MP4 ve düzenleme arşivi. Arşivde temiz gör�
 - **Senaryo:** Düzenleme arşivi → **Nasıl kullanılır:** ZIP'i başka klasörde aç, altyazının bir sözcüğünü değiştir ve MP4 üretmeyi dene. Yalnız dosya sayısı arşivin kullanılabildiğini göstermez.
 - **Senaryo:** Yayın → **Nasıl kullanılır:** Gerçek kişi, saldırı veya sağlık olayı varsa haber kaynağıyla bir kez daha kontrol et. Yapay sesi ve canlandırılan bölümü ekranda belirt.
 
+Anlatım metnindeki her tarih ve yer adını dayandığı belgenin ilgili sayfasıyla eşleştirin. Kullandığınız fotoğrafın çekim tarihi ile anlatılan olayın tarihini karşılaştırın. Daha sonra çekilmiş bir görüntü kullanıyorsanız bunu ekranda belirtin. Kurgu değiştiğinde görselin yanlış bir cümle altında kalmadığını son videoyu sesli izleyerek kontrol edin. Görsel kullanım izinlerini de kaynağın yanında saklayın.
+
 ## Alternatifler
-- **MotionHarness** — Fotoğraflı belgesel yerine hareketli grafik ağırlıklı video istiyorsan.
-- **CapCut** — Metin ve görsellerin hazırsa, kurguyu elle yapacaksan.
-- **DaVinci Resolve** — Son renk, ses ve kurgu denetimini kendin yapacaksan.
-- **Descript** — Kayıtlı konuşmayı yazı düzenler gibi kesmek ve yayınlamak istiyorsan.
-- **Tella** — Ekran veya kamera kaydını hızlı anlatıma dönüştürmek yeterliyse.
+
+- **[explainer-video](https://star-signal.winternai.workers.dev/repos/explainer-video/)** — Kodla seslendirmeli açıklayıcı video hazırlayan ajan becerisi.
 
 ## Karar özeti
 - ✅ **Kullan:** Araştırma ve lisans kontrolünü yapacağın gerçek olaylardan düzenlenebilir kısa belgesel istiyorsan.

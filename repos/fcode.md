@@ -56,11 +56,10 @@ fcode bir arka plan hizmetiyle çalışır. Terminalde açtığın oturum bu hiz
 - **Senaryo:** Windows indirme → **Nasıl kullanılır:** Uygulamanın yanındaki `SHA256SUMS.txt` özetini resmî sayfadan al. İmza henüz üretimde açılmadıysa yalnız simgenin fcode görünmesine güvenme.
 
 ## Alternatifler
-- **a0lite** — Daha küçük ve kolay okunur terminal ajanı istiyorsan.
-- **Codex CLI** — OpenAI hesabınla daha yerleşik bir araç kullanacaksan.
-- **Aider** — Git merkezli basit kod düzenleme yetiyorsa.
-- **OpenCode** — Terminal, masaüstü ve daha geniş kullanım örneği olan bir seçenek arıyorsan.
-- **Cline** — Kod düzenleyicisinde kontrol noktaları ve onay ekranı daha önemliyse.
+
+- **[jcode](https://star-signal.winternai.workers.dev/repos/jcode/)** — Rust ile yazılmış, kaynak verimliliğine odaklı terminal AI coding agent harness'ı.
+- **[lumo-code](https://star-signal.winternai.workers.dev/repos/lumo-code/)** — Terminalde veri maskeleme ve değişiklik inceleme sunan kod ajanı.
+- **[a0lite](https://star-signal.winternai.workers.dev/repos/a0lite/)** — Python standart kütüphanesiyle çalışan terminal ajanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Aynı kodlama oturumunu birkaç arayüzde, kendi modelinle sürdürmek istiyorsan.

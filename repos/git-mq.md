@@ -59,11 +59,8 @@ Proje kuyruk yönetiminin yaklaşık 40 milisaniye ek yük getirdiğini söylüy
 - **Senaryo:** Hafta sonu özeti → **Nasıl kullanılır:** `git mq stats` sonucundan bekleme, hata ve karantina sayısını al. Çok sayıda karantina varsa yeni ajan eklemeden önce en sık bozulan testi düzelt.
 
 ## Alternatifler
-- **GitHub Merge Queue** — Ekip GitHub kullanıyor ve planı destekliyorsa.
-- **Mergify** — Bulutta kural ve kuyruk yönetimi istiyorsan.
-- **bors-ng** — Kendi sunucunda sınanmış birleştirme yaklaşımını inceleyeceksen.
-- **GitLab Merge Trains** — Ekip GitLab kullanıyor ve birleşme düzenini sunucuya bırakacaksa.
-- **Trunk Merge** — Birkaç PR'ı yönetilen bir hizmette sıraya koyman yeterliyse.
+
+- **[git-ai](https://star-signal.winternai.workers.dev/repos/git-ai/)** — Yüzlerce kodlama ajanı için sunucu merkezli Git: CAS ile landing, değişiklik günlüğü ve ajan kimlikleri.
 
 ## Karar özeti
 - ✅ **Kullan:** Kendi makinende birkaç güvenilir ajanın değişikliğini testten geçirerek birleştiriyorsan.

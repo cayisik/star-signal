@@ -59,13 +59,6 @@ Program tek ağaçla sınırlı değildir. Araziyi şekillendirebilir, çim boya
 - **Senaryo:** Performans kararı → **Nasıl kullanılır:** Aynı ormanı 20, 100 ve 500 ağaçla dene. Yalnız ortalama kareyi değil, kamerayı hızlı çevirdiğinde oluşan en kötü takılmayı da yaz.
 - **Senaryo:** İçe aktarma → **Nasıl kullanılır:** GLB'yi önce boş bir projede aç. Kendi ışık ve malzemenle sorun çıkarsa Studio hatasıyla sahne ayarını ayırmak kolaylaşır.
 
-## Alternatifler
-- **SpeedTree** — Büyük stüdyoda yerleşik bitki üretim hattı istiyorsan.
-- **Blender Geometry Nodes** — Kuralları Blender içinde kendin kuracaksan.
-- **Hazır varlık paketi** — Ağaçları değiştirmeyeceksen ve zamanın azsa.
-- **Tree It** — Windows'ta küçük, ücretsiz bir ağaç üreticisi yetiyorsa.
-- **ez-tree** — Three.js içinde daha küçük bir açık kaynak ağaç kütüphanesi istiyorsan.
-
 ## Karar özeti
 - ✅ **Kullan:** Oyun veya web sahnesi için değiştirilebilir, ücretsiz ve çok çeşitli bitkiler istiyorsan.
 - ❌ **Kullanma:** Botanik doğruluk, Türkçe arayüz veya WebGL2'siz cihaz desteği gerekiyorsa.

@@ -59,11 +59,8 @@ Web pages, Python scripts or LaTeX tables can make a display. The first draft is
 - **Scenario:** Feedback → **How to use:** Instead of "make it prettier", say which claim is misunderstood and which data cannot be seen. Let the agent choose design while you set the accuracy rule.
 
 ## Alternatives
-- **Matplotlib** — If you want data charts in code that reproduce exactly.
-- **PGFPlots** — If you want charts to stay inside LaTeX.
-- **Inkscape** — If you will draw the diagram yourself with full control.
-- **Figma** — If you want to draw a figure through step-by-step human choices.
-- **TikZ** — If keeping a paper diagram in LaTeX and adjusting by hand is enough.
+
+- **[iris](https://star-signal.winternai.workers.dev/en/repos/iris/)** — 17 agent skills for scientific plots and illustrations.
 
 ## Verdict summary
 - ✅ **Use:** If you want visual consistency in a nearly finished LaTeX paper and will choose among drafts yourself.

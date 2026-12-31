@@ -41,10 +41,10 @@ unslop bir uygulama kütüphanesi değil, kodlama ajanına yüklenen talimatlar 
 - **Çıktıyı doğrula:** Modelin kendi kontrol listesine güvenme; aralık değerlerini script'le, rakamları ve metinleri gözle, render'ı tarayıcıda kontrol et
 
 ## Alternatifler
-- **Düz prompt** ("bu UI'ı AI kokmayacak şekilde güzelleştir") — aynı ekranda degrade/emoji'yi çoğunlukla temizler; ancak bölümü silme/yeni içerik uydurma ve yön onayı adımı yoktur
-- **Hallmark (Nutlope/hallmark)** — tema kütüphanesi ve anti-pattern taraması ağırlıklı, "sıfırdan marka hissi" istediğinde unslop'a alternatif rota
-- **Kendi tasarım sistemin / frontend-design skill'leri** — zaten tasarım sistemin varsa unslop'un yeniden tasarımını değil yalnız denetim + polish modunu kullan
-- **Profesyonel designer** — yazarın kendisi $199'a tek ekran unslop hizmeti sunuyor; kritik ekranlarda insan gözü hâlâ en güvenilir seçenek
+
+- **[anti-slop](https://star-signal.winternai.workers.dev/repos/anti-slop/)** — Ajana hem arayüz hem de metin üretirken kaçınması gereken kalıpları aynı kurallar dosyasıyla göstermek için uygun.
+- **[hallmark](https://star-signal.winternai.workers.dev/repos/hallmark/)** — Ekran tasarlarken hazır temalar arasından seçim yapmak ve sonucu tarayıcıda kurallara göre denetlemek istiyorsanız.
+- **[impeccable](https://star-signal.winternai.workers.dev/repos/impeccable/)** — Var olan bir arayüzün görsel hiyerarşisini inceletmek ve sorunları ayrı komutlarla düzeltmek istiyorsanız.
 
 ## Karar özeti
 - ✅ **Kullan:** Ajana yaptırdığın ekran "bunu da AI yapmış" hissi veriyorsa ve düz prompt yetmiyorsa; önce denetim ve yön onayı isteyip içeriği koruyarak dokuz geçişle temizlemek istiyorsan; Claude Code/Codex/Antigravity kullanıyorsan.

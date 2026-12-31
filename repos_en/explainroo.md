@@ -57,10 +57,11 @@ Related source — [docs/clips.md](https://github.com/vincentsch/explainroo/blob
 **Scope.** We inspected [README.md](https://github.com/vincentsch/explainroo/blob/5dbd3af80c278d3646afd0da0a4e524032cf52d8/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [docs/contributing.md](https://github.com/vincentsch/explainroo/blob/5dbd3af80c278d3646afd0da0a4e524032cf52d8/docs/contributing.md).
 
 ## Alternatives
-- **Remotion** — for React-based programmatic video and automated render pipelines.
-- **Motion Canvas** — for building and controlling animations scene by scene.
-- **Manim** — for precise mathematical and algorithmic animations.
-- **OBS or Screen Studio** — when recording the actual application screen is enough.
+
+- **[cinecode](https://star-signal.winternai.workers.dev/en/repos/cinecode/)** — Choose this to build a film scene by scene and edit the code that draws each frame.
+- **[explainer-video](https://star-signal.winternai.workers.dev/en/repos/explainer-video/)** — A coding agent skill for narrated explainer videos.
+- **[stickman-video-director](https://star-signal.winternai.workers.dev/en/repos/stickman-video-director/)** — an Agent Skill that lets an AI agent produce stickman explainer videos from a single prompt.
+- **[video-shotcraft](https://star-signal.winternai.workers.dev/en/repos/video-shotcraft/)** — an agent skill for Claude Code and Codex that builds editable product promo videos from real screenshots using Remotion.
 
 ## Verdict summary
 - ✅ **Use if:** You want to produce narrated, graphics-heavy explainer videos or product demos with a coding agent and try a local, reproducible pipeline.

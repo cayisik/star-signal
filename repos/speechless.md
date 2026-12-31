@@ -53,12 +53,6 @@ Speechless için dudakların tamamının kadrajda kaldığı ve yüzün eşit ay
 
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/andytyler/speechless/blob/4daee8985574f964437d9e2fedc8a8fbed4e52a6/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık.
 
-## Alternatifler
-Mikrofon kullanabildiğiniz bir ortamda aynı metni macOS Dikte ile deneyin. Kameraya bakarak sessiz söylemenin sağladığı yararı düzeltme süresiyle birlikte değerlendirin. MacWhisper ise zaten ses içeren kayıtları işler. İki tür girdinin farklı bilgi taşıması hata oranını doğrudan kıyaslamayı zorlaştırır.
-
-- **macOS Dikte** — sesli konuşabiliyorsanız ve kameraya bakmak istemiyorsanız.
-- **MacWhisper** — önceden kaydedilmiş ses dosyalarını metne çevirmek için.
-
 ## Karar özeti
 - ✅ **Kullan:** Apple Silicon Mac'te sessizce kısa İngilizce taslaklar yazmak ve sonuçları kontrol etmek istiyorsan.
 - ❌ **Kullanma:** Türkçe dikte, Intel Mac desteği veya kontrol gerektirmeyen bir transkript gerekiyorsa ya da kamera izni veremiyorsan.

@@ -41,10 +41,9 @@ Dardo is an open-source desktop agent on the Mac that does what you say by readi
 - **Scenario:** Telling a setup problem from a breakage → **How to use:** When startup fails, read `/Applications/Dardo.app/Contents/MacOS/Dardo doctor`; it names the missing file or permission faster than hunting by hand
 
 ## Alternatives
-- **OpenAI Skydive** — if you want the official signed experience watching the whole screen as live video, games included; trade-off is a heavy monthly fee and ChatGPT Pro only
-- **Freefall** — if you want the Mac-first open engine Dardo grew from; Dardo rewrote its shape and most safety rules, so connecting your own plan is tidier in Dardo
-- **Opensky** — if you need macOS/Linux/Windows together and typing commands as well as speaking; do not expect Dardo's Mac voice flow
-- **DeskDive / Glide** — if the fastest click from a terminal is enough for small jobs; Glide is quicker where no model is needed (0.03 s vs 0.3 s in their own measurement), but long spoken chains are Dardo's ground
+
+- **[open-voice-cursor](https://star-signal.winternai.workers.dev/en/repos/open-voice-cursor/)** — voice control for the Mac mouse and keyboard.
+- **[wingsuit](https://star-signal.winternai.workers.dev/en/repos/wingsuit/)** — a voice assistant that operates Mac apps.
 
 ## Verdict summary
 - ✅ **Use:** If you have an Apple silicon Mac and a Claude (or ChatGPT) plan you already pay for, want a full day of voice-driven screen work with no credit meter, and require payment to pass only on your own yes.

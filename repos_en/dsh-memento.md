@@ -47,11 +47,9 @@ A memory layer that persists facts that need to be remembered across DeepSeek Ha
 Related source — [PRIVACY.md](https://github.com/PerryLink/dsh-memento/blob/8d936894fd177e8d85893007e5f72ebc4ff9103f/PRIVACY.md).
 
 ## Alternatives
-- **CLAUDE.md / AGENTS.md** — if human-edited plain text in a single repo is enough; zero dependencies and full transparency.
-- **dsh-mnemon / @openviking/dsh-memory-plugin** — hosted mem0/Honcho or Volcengine side; if you want cloud memory (per the README's own comparison).
-- **Official MCP memory servers** — if you need shared memory with clients outside DSH.
-- **dsh-auto-memory** — if you want automatic, model-driven recall without manual authoring (larger and more ambitious).
-- **Plain SQLite + your own script** — if you want full control over the memory schema and lifecycle.
+
+- **[dsh-auto-memory](https://star-signal.winternai.workers.dev/en/repos/dsh-auto-memory/)** — Choose this for automatic recall of relevant information from previous DSH conversations.
+- **[dsh-memory](https://star-signal.winternai.workers.dev/en/repos/dsh-memory/)** — Review information extracted from DSH sessions as linked Markdown files you can inspect by hand.
 
 ## Verdict summary
 - ✅ **Use:** You want local, auditable, bounded memory; you require human approval for writes; or you want to bring your `CLAUDE.md`/`AGENTS.md` workflow into DSH.

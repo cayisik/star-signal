@@ -41,11 +41,7 @@ Yeni açılan bir iOS simülatörü Siri, Spotlight indeksleme, fotoğraf analiz
 - **Senaryo:** Ödeme/Photos picker gibi tek ürünü test etmek → **Nasıl kullanılır:** Reboot istemiyorsanız `simslim enable <udid> icloud,photos` ile geçici açın, iş bitince `simslim disable`; kalıcı olsun istiyorsanız `--save dev.json` ekleyin.
 - **Senaryo:** Bellek bütçesi planlamak → **Nasıl kullanılır:** README tablosuna değil, kendi makinenizde `simslim measure <udid>` çıktısına güvenin; host macOS/Xcode sürümünü sabit tutun (iOS 26 tercih edilir, iOS 27'de 3–13 GB arası değişebilir).
 
-## Alternatifler
-- **xcrun simctl (stok araçlar)** — Başka bir araç kurmak istemiyorsanız ve simülatör sayısını düşürmek sizin için yeterliyse; servis kapatma yeteneği olmadığı için aynı kazancı vermez.
-- **Daha güçlü donanım / daha büyük hosted CI runner** — Bellek sorununu doğrudan parayla çözmek istiyorsanız; simslim'in aksine simülatör başına maliyeti düşürmez, sadece tavanı yükseltir.
-- **Bulut cihaz çiftlikleri (BrowserStack, Sauce Labs, Firebase Test Lab vb.)** — Gerçek cihaz matrisi veya tamamen yönetilen altyapı gerekiyorsa; yerel Mac'teki hız ve kontrolü kaybedersiniz.
-- **mobai-ci (aynı ekip)** — GitHub Actions üzerinde hazır simülatör hazırlama adımı istiyorsanız; simslim'i içeren tamamlayıcı bir katman, alternatif değil.
+Hafifletilmiş simülatörde başarısız olan testi aynı işletim sistemi sürümüne sahip temiz bir simülatörde tekrarlayın. Devre dışı kalan servislere bağımlılıkları kaydedin.
 
 ## Karar özeti
 - ✅ **Kullan:** Mac'te aynı anda çok simülatör (ajanlar, paralel UI test, CI) çalıştırıyorsanız ve testleriniz kapatılan servislere bağımlı değilse.

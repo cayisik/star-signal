@@ -39,12 +39,6 @@ DSH'nin sağ kenar çubuğunu dosya ağacı, düzenlenebilir editör, git paneli
 - **Senaryo:** Kendi eklentinize sekme eklemek → **Nasıl kullanılır:** `import type {} from 'dsh-better-sidebar'` ile tip birleşmesini tetikleyin, `export const inject = ['betterSidebar']` yazın ve `ctx.effect(() => ctx.betterSidebar.registerTab({ id: 'my-plugin:db', title: 'Database', component: … }))` döndürün. Servis **yalnızca tarayıcı yarısındadır**; host tarafı `/sidebar/api/*` rotalarını kullanır.
 - **Senaryo:** Hassas makinede kullanım → **Nasıl kullanılır:** `fs` rotalarını sınırlanmamış kabul edin (ayrı kullanıcı/konteyner), HTML sandbox'ını açık bırakın, kapatmayı yalnızca güvendiğiniz içerikte yapın.
 
-## Alternatifler
-- **DSH'nin yerleşik sağ paneli** (dosya önizleme, terminal, tarayıcı) — sadece bakmak yetiyorsa, sürüm pinleme derdi olmadan.
-- **dsh-file-review-tab / dsh-sidebar-qa / dsh-sidenote** — diff inceleme, seçip sorma veya not alma gibi tek bir ihtiyaç için daha hafif eklentiler.
-- **VS Code / Cursor + DSH terminali** — editör ve git GUI zaten varken.
-- **git + ripgrep + tmux** — yalnızca arama ve geçmiş için panel istemiyorsanız, sıfır eklenti yükü.
-
 ## Karar özeti
 - ✅ **Kullan:** Günün çoğunu DSH'de geçirip dosya + git + terminal + yan sohbeti tek panelde istiyorsanız; host sürümünüzü sabitleyebiliyorsanız; kendi eklentinize sekme ekleyecekseniz.
 - ❌ **Kullanma:** DSH 0.2.1 hattında `@latest` ile kurmaya çalışacaksanız; çok kullanıcılı veya hassas bir makinede dosya sistemi sınırı olmadan çalıştıracaksanız; ayda bir dosya bakmak için bu kadar yüzey istemiyorsanız.

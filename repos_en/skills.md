@@ -57,9 +57,10 @@ A collection of coding-agent skills curated from Matt Pocock's personal workflow
 Related source — [SCOPE.md](https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/SCOPE.md).
 
 ## Alternatives
-- **addyosmani/agent-skills** — if you want a broader, phased lifecycle framework covering security, performance, CI/CD, and releases.
-- **Superpowers (obra)** — if you want a stricter, longer, autonomous coding workflow.
-- **In-house team skills** — if you want to standardize mandatory organizational processes rather than personal workflows.
+
+- **[agent-skills](https://star-signal.winternai.workers.dev/en/repos/agent-skills/)** — software lifecycle skills for AI coding agents.
+- **[tstack](https://star-signal.winternai.workers.dev/en/repos/tstack/)** — Agent skills Theo Browne uses daily: PR creation, multi-model review, and autonomous merge.
+- **[superpowers](https://star-signal.winternai.workers.dev/en/repos/superpowers/)** — For teams that want to clarify requirements, write tests first and implement a plan in stages with a coding agent.
 
 ## Verdict summary
 - ✅ **Use:** If you want to bring requirement clarification and TDD habits into your agent workflow and tailor the skills to your team.

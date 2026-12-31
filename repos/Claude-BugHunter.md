@@ -41,13 +41,6 @@ Claude Code (ve açık `SKILL.md` biçimini okuyan OpenCode, Codex CLI, Hermes A
 - **Senaryo:** Özel hijyen ve tekrarlanabilirlik → **Nasıl kullanılır:** `cbh`'yi `pipx` ile ayrı kur; yeni becerileri `skills/` altında `SKILL.md` standardına göre yaz ve repodaki `eval/` ile `engine/test_*.py` paketlerini çalıştırarak katkı ver.
 - **Senaryo:** Kurumsal politika uyumu → **Nasıl kullanılır:** Çalışma öncesi yetki belgesini (engagement letter / program kapsamı) hazır tut, Anthropic Cyber Verification Program'a başvur ve `SECURITY.md`'deki yasakları ekiple paylaş.
 
-## Alternatifler
-- **PentestGPT** — akıl yürüten, oturum hafızalı uzun sınav/pentest otomasyonu isteyip 88 becerilik hazır kütüphaneye ihtiyaç duymuyorsan
-- **HackingBuddyGPT** — kendi ortamında daha araştırma odaklı, otomatik yetki yükseltme deneyleri yapmak istiyorsan (Claude Code'a bağlı kalmadan)
-- **nuclei / Burp Suite Pro (tarayıcılar)** — deterministik imza tabanlı tarama ve tekrarlanabilir CI taraması yeterliyse; model çıktısına bağımlı olmak istemiyorsan
-- **Sade Claude Code + kendi `SKILL.md`'lerin** — 1-2 uzmanlık alanında kendi yöntemini kurmak, 40 bin yıldızlı paketin ağırlığını ve token yükünü taşımamak istiyorsan
-- **Resmî Anthropic siber güvenlik araçları / CVP kılavuzları** — kurumsal uyum ve denetlenebilirlik öncelikliyse; topluluk paketi yerine resmi kaynak tercih ediyorsan
-
 ## Karar özeti
 - ✅ **Kullan:** Yetkili bug bounty veya dış red-team işi yapıyorsan; Claude Code (veya Codex/OpenCode) kullanıyor, 88 becerilik hazır yöntem ve raporlama disiplinini sıfırdan kurmak istemiyorsan; token maliyetini ve kapsam sorumluluğunu üstlenebiliyorsan; MIT/CC BY lisansı senin için uygunsa.
 - ❌ **Kullanma:** İç Active Directory, C2, kalıcılık veya AV/EDR atlatma gerektiren iç red-team işi yapıyorsan; yalnızca tarama/otomasyon aracı arıyorsan; Anthropic model korumalarıyla uğraşmak istemiyorsan; sıkı denetlenmiş, SLA'lı ve resmi bir güvenlik ürünü bekliyorsan; 88 becerinin bakımını ve hızlı değişen bilgi tabanını takip edemeyeceksen.

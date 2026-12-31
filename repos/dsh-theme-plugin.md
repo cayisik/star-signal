@@ -59,9 +59,8 @@ Theme Studio içinde denediğiniz paletin başlangıç değerlerini saklayarak t
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/BeiZi6/dsh-theme-plugin/blob/b3e7e143532c4b6df71da753d2336bb018949d2a/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık.
 
 ## Alternatifler
-- DSH'nin yerleşik teması (sistem / açık / koyu) — sıfır risk, sadece üç seçenek.
-- `dsh-skin` — daha çok hazır palet, duvar kağıdı ve maskot; ama açık bir uyumluluk sorunu var.
-- `dsh-anthropic-fonts` — yalnızca tipografi değişsin istiyorsanız daha dar ve daha güncel.
+
+- **[dsh-skin](https://star-signal.winternai.workers.dev/repos/dsh-skin/)** — DSH web arayüzüne 7 hazır palet, duvar kağıdı ve 奶龙 masaüstü maskotu ekleyen eklenti.
 
 ## Karar özeti
 - ✅ **Kullan:** Nord/Solarized gibi bir paleti hızlıca denemek veya marka rengini `cordis.patch.yml` ile sabitlemek istiyorsanız.

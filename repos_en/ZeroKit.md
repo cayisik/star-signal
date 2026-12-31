@@ -55,11 +55,8 @@ You need not move a full app. Put one ZeroKit surface inside SwiftUI or AppKit. 
 - **Scenario:** Going back → **How to use:** Keep the standard screen for a month. Do not leave users waiting if a system update breaks the Metal surface.
 
 ## Alternatives
-- **SwiftUI** — If standard forms and settings must be built quickly.
-- **AppKit / UIKit** — If detailed control of mature system components is enough.
-- **MTKView** — If only part of the app needs custom drawing.
-- **Nuke** — If stutter mainly comes from loading and caching large images.
-- **Texture** — If UIKit needs heavy lists with background layout.
+
+- **[UiUi](https://star-signal.winternai.workers.dev/en/repos/UiUi/)** — A C++20 framework that brings UIKit’s programming model to four platforms.
 
 ## Verdict summary
 - ✅ **Use:** If you are building a dense custom Apple interface and can maintain Metal code for a long time.

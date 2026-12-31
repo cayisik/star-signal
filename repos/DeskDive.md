@@ -62,10 +62,8 @@ Ekran görüntüsüne göre karar veren bir araçla erişilebilirlik ağacını 
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/lymvista/DeskDive/blob/68349a83f7df0d822dd96dd9ac20d9a7d2ed553c/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [CONTRIBUTING.md](https://github.com/lymvista/DeskDive/blob/68349a83f7df0d822dd96dd9ac20d9a7d2ed553c/CONTRIBUTING.md) ve [SECURITY.md](https://github.com/lymvista/DeskDive/blob/68349a83f7df0d822dd96dd9ac20d9a7d2ed553c/SECURITY.md).
 
 ## Alternatifler
-Tek bir web formu için Playwright öğe adlarını ve bekleme koşullarını açıkça tanımlamanıza izin verir. Tarayıcıdan dosya seçiciye, oradan masaüstü uygulamasına geçilen bir işte bu sınır değişir. DeskDive seçiminin maliyetini değerlendirirken uygulamalar arası geçişlerin sıklığını ve yanlış hedefe tıklamanın sonuçlarını birlikte tartın.
 
-- Playwright — Tarayıcıya özgü tekrarlanabilir testler için.
-- Hammerspoon — macOS üzerinde sabit kısayollar için.
+- **[ui-harness](https://star-signal.winternai.workers.dev/repos/ui-harness/)** — Chrome ve yerel Mac uygulamalarını MCP üzerinden yöneten araç.
 
 ## Karar özeti
 - ✅ **Kullan:** Masaüstü ajanını gözetim altında çalıştıracaksanız.

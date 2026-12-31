@@ -56,11 +56,8 @@ Varsayılan olarak dört aday üretip en temizini seçmesi kaliteyi artırmayı 
 - **Senaryo:** Kayıt arşivi → **Nasıl kullanılır:** Her WAV yanında metin, ses adı, ton, tohum ve model sürümünü sakla. Aynı karakteri sonraki bölümde yeniden üretmek yalnız dosya adından daha kolay olur.
 
 ## Alternatifler
-- **VoxCPM2** — Türkçe veya çok dilli ses gerekiyorsa.
-- **Piper** — Zayıf cihazda hafif ve hızlı seslendirme yetiyorsa.
-- **ElevenLabs** — Geniş ses kitaplığı ve bulut hizmeti istiyorsan.
-- **Kokoro** — Daha küçük, açık İngilizce ses modeliyle hızlı seslendirme deneyeceksen.
-- **OpenVoice** — Farklı dil ve sesi örnekten taklit etme lisansını ayrıca kontrol edip araştıracaksan.
+
+- **[TTS](https://star-signal.winternai.workers.dev/repos/TTS/)** — metni konuşmaya çeviren, XTTS ile ses klonlayan ve çok sayıda hazır modeli olan derin öğrenme araç seti.
 
 ## Karar özeti
 - ✅ **Kullan:** Apple silicon Mac'te kısa, doğal İngilizce diyalog üretmek istiyorsan.

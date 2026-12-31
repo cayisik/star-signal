@@ -47,13 +47,10 @@ A research platform developed by HKU Data Intelligence Lab (HKUDS) that turns fi
 - **Scenario:** Security → **How to use:** Store broker keys in environment variables/a secret store, check the official channel list in SECURITY.md, and ignore fake tokens/invites.
 
 ## Alternatives
-- **TradingAgents (TauricResearch)** — narrower in scope, focused on multi-agent analysis and debate; if you want a lighter, readable reference.
-- **Microsoft Qlib** — LLM-free, mature quantitative research and backtesting infrastructure; if you are doing serious alpha research.
-- **FinRobot (AI4Finance)** — if you want institutional financial analysis reports and agent workflows.
-- **OpenBB** — data and research platform; for gathering data without an agent layer.
-- **NautilusTrader** — high-performance, event-driven execution and backtesting; if you do not want an LLM layer.
-- **freqtrade / backtrader** — smaller and easier to learn for crypto or simple strategy backtesting.
-- **day-trader-skill** — lightweight, zero-setup intraday trading checklist inside Claude; if you do not want to set up a platform.
+
+- **[freqtrade](https://star-signal.winternai.workers.dev/en/repos/freqtrade/)** — Mature open-source bot for backtesting, optimization, and live trading on crypto exchanges.
+- **[tick-stock-panel](https://star-signal.winternai.workers.dev/en/repos/tick-stock-panel/)** — A self-hosted, single-Docker workbench for A股 strategy development, backtesting, monitoring, and factor mining.
+- **[TradingAgents](https://star-signal.winternai.workers.dev/en/repos/TradingAgents/)** — Compare stock assessments produced by language model agents with different responsibilities.
 
 ## Verdict summary
 - ✅ **Use:** If you want multi-market research + backtesting + paper trading in a single platform; if you want to measure your own trading behavior; if you want to give your agent trading tools via MCP; if you can accept the LLM cost and complexity.

@@ -41,13 +41,6 @@ A ready-made "agent skills" bundle for Claude Code (and OpenCode, Codex CLI, Her
 - **Scenario:** Custom hygiene and reproducibility → **How to use:** Install `cbh` separately via `pipx`; write new skills under `skills/` following the `SKILL.md` standard and contribute by running the repo's `eval/` and `engine/test_*.py` suites.
 - **Scenario:** Corporate policy compliance → **How to use:** Keep the authorization document (engagement letter / program scope) handy before starting, apply to Anthropic's Cyber Verification Program, and share the prohibitions in `SECURITY.md` with the team.
 
-## Alternatives
-- **PentestGPT** — if you want reasoning, session-memory long exam/pentest automation and don't need a ready 88-skill library
-- **HackingBuddyGPT** — if you want more research-oriented automated privilege-escalation experiments in your own environment (without being tied to Claude Code)
-- **nuclei / Burp Suite Pro (scanners)** — if deterministic signature-based scanning and repeatable CI scanning are enough and you don't want to depend on model output
-- **Plain Claude Code + your own `SKILL.md` files** — if you want to build your own method in 1-2 specialty areas without carrying the weight and token load of the 40k-star bundle
-- **Official Anthropic cybersecurity tools / CVP guidance** — if corporate compliance and auditability come first and you prefer official sources over a community bundle
-
 ## Verdict summary
 - ✅ **Use:** You do authorized bug bounty or external red-team work; you use Claude Code (or Codex/OpenCode) and don't want to build an 88-skill methodology and reporting discipline from scratch; you can bear the token cost and scope responsibility; MIT/CC BY licensing works for you.
 - ❌ **Skip:** Your internal red-team work requires internal Active Directory, C2, persistence or AV/EDR evasion; you only want a scanning/automation tool; you don't want to deal with Anthropic model safeguards; you expect a strictly audited, SLA-backed, official security product; you can't keep up with maintaining 88 skills and a fast-moving knowledge base.

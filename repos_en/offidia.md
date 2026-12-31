@@ -56,11 +56,8 @@ Each table row can open as a page. See one task as a board card, calendar day an
 - **Scenario:** Moving a table → **How to use:** Take 20 CSV rows first and check date and multi-select. Import the full list only if formulas, links and people fields agree.
 
 ## Alternatives
-- **Obsidian** — If you want each note in a separate Markdown file.
-- **tolaria** — If you want to manage a local knowledge base in another way.
-- **Google Docs / Notion** — If several people will write at the same time.
-- **Joplin** — If encryption and syncing devices matter more than one file.
-- **Logseq** — If you want open Markdown notes with links instead of one HTML.
+
+- **[tolaria](https://star-signal.winternai.workers.dev/en/repos/tolaria/)** — An AI-agent-ready desktop knowledge base app that versions Markdown files with Git.
 
 ## Verdict summary
 - ✅ **Use:** If you want to carry notes and their app in one file and use them offline.

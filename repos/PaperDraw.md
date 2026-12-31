@@ -59,11 +59,8 @@ Web sayfası, Python betiği veya LaTeX tablosu çizim için kullanılabilir. Se
 - **Senaryo:** Hata notu → **Nasıl kullanılır:** "Daha güzel yap" yerine hangi yargının yanlış anlaşıldığını ve hangi verinin görünmediğini yaz. Çizim tasarımını ajanın seçmesine izin verirken doğruluk ölçüsünü sen belirle.
 
 ## Alternatifler
-- **Matplotlib** — Veri grafiğini kodla ve birebir yeniden üretmek istiyorsan.
-- **PGFPlots** — Grafiğin doğrudan LaTeX içinde kalmasını istiyorsan.
-- **Inkscape** — Şemayı kendin, tam denetimle çizeceksen.
-- **Figma** — Grafiği tamamen insan seçimiyle ve adım adım çizmek istiyorsan.
-- **TikZ** — Makale içi şemanın kaynağını LaTeX'te tutmak ve elle ayarlamak yeterliyse.
+
+- **[iris](https://star-signal.winternai.workers.dev/repos/iris/)** — Bilimsel grafik ve çizimler için 17 ajan becerisi.
 
 ## Karar özeti
 - ✅ **Kullan:** Bitmeye yakın bir LaTeX makalesinde görsel bütünlük istiyor ve taslakları kendin seçeceksen.

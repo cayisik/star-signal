@@ -42,12 +42,8 @@
 - **Security/compliance:** Frames are sent to third parties when a vision model is enabled—keep it off for sensitive screen recordings. Do not publish verbatim copies of others' videos; use the output for technical learning and remaking with assets you own.
 
 ## Alternatives
-- **Hypit** — if a quick "generate one like this" result is enough and you don't care about analysis/planning (`rea-video` doesn't generate)
-- **capsule-cinema** — complementary when you want to turn `rea-video`'s plan into actual video, reproducing scene by scene
-- **PySceneDetect** — if you only need cut/scene boundaries; more mature, free, and tested, though it doesn't distinguish AI vs. live-action
-- **video-deconstruct** — if the goal is a narrative "director-style" chapter/line/shot list rather than a production breakdown
-- **Local video evaluators (e.g., Harness's `bc` skill)** — if you just want a one-off watch-and-comment pass, the agent's built-in vision may suffice
-- **REA (morluto/rea)** — when you want non-video "what is this built with" extraction for software or URLs
+
+- **[claude-video-vision](https://star-signal.winternai.workers.dev/en/repos/claude-video-vision/)** — a perception layer that lets Claude Code watch video through ffmpeg frames and timestamped transcripts.
 
 ## Verdict summary
 - ✅ **Use:** You want to extract the production recipe of a reference video (camera count, which scenes are AI/code/live-action, subtitle/rhythm/audio breakdown) into a budgeted reproduction plan; you have the original video or can supply a paid vision model or let the agent inspect frames; your team runs agents like Claude Code or Codex.

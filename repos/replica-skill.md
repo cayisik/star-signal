@@ -44,12 +44,8 @@ Claude Code için yazılmış 11 parçalı bir "uygulama klonlama" hattı: `/rep
 - **Senaryo:** Bakım → **Nasıl kullanılır:** Repo güncellenmediği için fork'la; #18 ve #10 düzeltmelerini kendin uygula veya açık PR'ları incele; sürüm pinle.
 
 ## Alternatifler
-- **Sıfırdan kendi ürününü yapmak** (Claude Code + normal spec) — hukuki risk yok, daha yavaş ama temiz.
-- **v0 / Lovable / Bolt** — UI prototipini hızlı çıkarmak; klon değil, kendi tasarımın.
-- **ShipFast / create-t3-app** — auth, ödeme, landing gibi SaaS iskeleti; klonlama yok.
-- **Açık kaynak klonlar (Cal.com, Documenso, Plausible)** — lisanslarına uygun şekilde kullan; hazır ve olgun.
-- **AppFollow / G2 / Sensor Tower** — yorum ve pazar analizi; `replica-entrepreneur`ın manuel hali.
-- **Marka/patent vekili** — ticari klonda zorunlu adım; araçların yerini tutmaz.
+
+- **[craft-anything](https://star-signal.winternai.workers.dev/repos/craft-anything/)** — Bir uygulamanın görünen davranışını inceleyip özelliklerini bağımsız bir projede yeniden geliştirmek için masaüstü arayüzü, CLI ve MCP seçenekleri sunar.
 
 ## Karar özeti
 - ✅ **Kullan:** Claude Code ile hızlı MVP/prototip çıkarıyorsan; bir uygulamanın akışlarını öğrenip kendi niş ürününü kurmak istiyorsan; recon/parite/yeniden markalama disiplini hoşuna gidiyorsa; hukuki riski bilinçli üstleniyorsan; skill mimarisini örnek alacaksan.

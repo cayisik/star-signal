@@ -54,12 +54,7 @@ There is no need to rebuild an index on each page. Process a pack during the bui
 - **Scenario:** Mobile test → **How to use:** Draw 20 icons with finger and pen. Count top-ten success apart from mouse results because finger lines are thicker and shake.
 - **Scenario:** Empty state → **How to use:** Do not search one dot or a tiny line. Ask for more drawing and always keep name search by keyboard.
 
-## Alternatives
-- **Icônes** — If searching icons on a ready site is enough.
-- **Fuse.js** — If you will find icons by name and tag.
-- **CLIP-based search** — If meaning matters more than shape.
-- **@xenova/transformers** — If you will combine meaning and image search with a browser model.
-- **Iconify** — If access to broad icon collections in one format is enough without drawing.
+Sketch the outline first, then add internal detail. Compare the top results and see which detail distinguishes similar silhouettes. Check legibility at small sizes separately.
 
 ## Verdict summary
 - ✅ **Use:** If you want to add a fast, private "draw to find an icon" feature in a browser.

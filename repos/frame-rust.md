@@ -58,13 +58,6 @@ Wallpaper Engine'i tamamen silmek yerine onu yanında tutmak ilk deneme için da
 - **Senaryo:** Oyun testi → **Nasıl kullanılır:** Her zaman oynadığın oyunu açıp duvar kâğıdının durduğunu ve kapanınca yeniden başladığını gör; kenarlıksız pencere kipini ayrıca dene.
 - **Senaryo:** İkinci bilgisayar → **Nasıl kullanılır:** Workshop kitaplığını taşımadan önce orada da Wallpaper Engine kurulumu ve görsel hakkı bulunduğunu kontrol et; uygulama ayarı tek başına sahne dosyalarını getirmez.
 
-## Alternatifler
-- **Wallpaper Engine** — Workshop sahnelerinde en yüksek uyumluluk istiyorsan.
-- **Lively Wallpaper** — Windows'ta video ve web arka planı için daha eski bir açık kaynak seçenek arıyorsan.
-- **Rainmeter** — Yalnız masaüstü göstergeleri gerekiyorsa.
-- **ScreenPlay** — Windows ve Linux için başka bir açık kaynak duvar kâğıdı uygulamasını denemek istiyorsan.
-- **PowerToys** — Hareketli arka plan değil, pencere yerleşimi ve sistem araçları lazımsa.
-
 ## Karar özeti
 - ✅ **Kullan:** Windows'ta video, Live2D ve mevcut sahnelerini ücretsiz tek uygulamada kullanmak istiyorsan.
 - ❌ **Kullanma:** Bütün Workshop sahnelerinin birebir çalışması veya sorunsuz Linux desteği şartsa.

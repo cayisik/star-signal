@@ -58,13 +58,6 @@ The first run downloads about 4 GB: 3.4 GB for SAM 3, 0.4 GB for MoGe-2 area wor
 - **Scenario:** Format → **How to use:** Choose the one output your training tool needs. Do not later fix COCO by hand and leave YOLO with old labels.
 - **Scenario:** Similar classes → **How to use:** "Lamp" also accepts chandeliers and wall lights. Change matching before a bulk run if you need them separate.
 
-## Alternatives
-- **Label Studio** — If several people will create or correct labels by hand.
-- **CVAT** — If you need detailed polygons and video labels.
-- **Autodistill** — If you want automatic labels with different base models.
-- **Roboflow Annotate** — If you want cloud teamwork and dataset versions.
-- **labelme** — If drawing a few photos by hand on your computer is enough.
-
 ## Verdict summary
 - ✅ **Use:** If you want first labels without sending photos away and will check them by hand.
 - ❌ **Skip:** If you lack model access or expect definitive training data without human review.

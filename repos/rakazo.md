@@ -42,12 +42,10 @@ Rakazo, Grok Bot / OpenClaw tarzı barındırılan AI ajanlarına açık kaynakl
 - **Senaryo:** Yükseltme → **Nasıl kullanılır:** Sürümleri sabitle; `docs/self-host-upgrading.md`'yi takip et, sürüm notlarında migration/breaking change var mı bak; üretimde `latest` yerine belirli tag kullan ve önce yedek al.
 
 ## Alternatifler
-- **OpenClaw** — Daha olgun, config dosyalarıyla tam kontrol isteyen ve "bilgisayarı olan ajan" için daha yerleşik ekosistem arıyorsan (Rakazo README'si de alternatif olarak sayıyor)
-- **Hermes Agent** — Hafif, terminal/ajan odaklı ve daha az servis altyapısı isteyen bir kurulum yeterliyse
-- **n8n / Activepieces** — Sadece zamanlanmış otomasyon ve uygulama bağlantıları (workflow) lazımsa; ajanın kendi bilgisayarı ve serbest sohbeti kritik değilse
-- **Dify / Langflow** — Kendi LLM uygulama ve RAG/chatbot akışlarını görsel kurmak istiyorsan; "takım arkadaşı + masaüstü" modeli yerine uygulama geliştirme
-- **LibreChat / Open WebUI** — Sadece çoklu model sohbet arayüzü ve ekip erişimi yeterliyse, ağır sandbox altyapısı istemiyorsan
-- **Grok Bot / Lindy AI (barındırılan)** — Self-host ve operasyon yükü istemiyorsan, aylık ücret karşılığı hazır hizmet yeterliyse
+
+- **[openbot](https://star-signal.winternai.workers.dev/repos/openbot/)** — her AI çalışanına kendi bilgisayarını veren, kendi sunucunda çalışan açık kaynak "AI coworker" platformu.
+- **[OpenDots](https://star-signal.winternai.workers.dev/repos/OpenDots/)** — Kendi bilgisayarına sahip, sürekli açık AI çalışma arkadaşları için açık kaynak iskelet.
+- **[openmuse](https://star-signal.winternai.workers.dev/repos/openmuse/)** — kendi tarayıcısı, terminali ve dosyalarıyla çalışan, kendi sunucunda barındırabileceğin kişisel ajan.
 
 ## Karar özeti
 - ✅ **Kullan:** Her bota kendi tarayıcı/masaüstü/bilgisayarını ve hafızasını veren, modelini ve sandbox'ını kendin seçtiğin bir AI takım arkadaşı platformu arıyorsan; Docker/VPS işletmeyi biliyorsan; Apache-2.0 ve verinin kendinde kalması önemliyse; hızlı değişen genç bir projeye ayak uydurabiliyorsan.

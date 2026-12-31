@@ -56,11 +56,12 @@ Mac uses accessibility access for interface facts, and Windows uses its own wind
 - **Scenario:** Your list → **How to use:** Write ten weekly commands. If two need a model, compare cost and time, then use keyboard shortcuts for the rest.
 
 ## Alternatives
-- **opensky** — If you want signed packages and more frequent maintenance.
-- **Raycast** — If quick keyboard commands on a Mac are enough.
-- **Power Automate Desktop** — If you will repeat the same Windows steps reliably.
-- **FlaUI** — If you want scripted control of Windows apps in a test.
-- **AutoHotkey** — If the same text or shortcut must work the same way each time on Windows.
+
+- **[benson](https://star-signal.winternai.workers.dev/en/repos/benson/)** — A voice assistant that operates apps on your screen.
+- **[hover](https://star-signal.winternai.workers.dev/en/repos/hover/)** — a floating bar for controlling desktop apps by voice or text.
+- **[opensky](https://star-signal.winternai.workers.dev/en/repos/opensky/)** — A voice and text assistant for controlling desktop apps.
+- **[opendive](https://star-signal.winternai.workers.dev/en/repos/opendive/)** — A desktop agent that works across apps by voice or text.
+- **[freefall](https://star-signal.winternai.workers.dev/en/repos/freefall/)** — A voice agent that acts on your desktop using screen context.
 
 ## Verdict summary
 - ✅ **Use:** If you want simple desktop commands by voice without spending model quota.

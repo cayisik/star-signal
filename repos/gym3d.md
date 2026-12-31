@@ -59,11 +59,7 @@ Bir salonda aynı makineden on tane bulunduğunu düşünün. Her birini bağım
 
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/devteamdrew/gym3d/blob/d8465534f23d1d1cca2dac5b8b4826ea5bbfc98e/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık.
 
-## Alternatifler
-Sweet Home 3D ile odanın genel planını çıkarmak, Blender ile belirli bir markanın özel parçasını modellemek daha uygun olabilir. Gym3D’nin avantajını tarayıcıdaki bir yerleşim düzenleyicisinde aynı ekipmanı farklı renk ve konumlarla yeniden oluştururken ölçün. Bu durumda yeniden dışa aktarma gereksinimi önem kazanır.
-
-- **Blender** — Özel ekipmanı elle modellemek için.
-- **Sweet Home 3D** — Genel iç mekân planını görsel olarak çizmek için.
+Ekipmanı sahneye ekledikten sonra ölçüsünü bir metre uzunluğundaki referans nesneyle karşılaştırın. Zemine temas eden parçaların yüksekliğine bakın.
 
 ## Karar özeti
 - ✅ **Kullan:** Three.js ile ölçekli ve hareketli spor salonu sahneleri kuruyorsan.

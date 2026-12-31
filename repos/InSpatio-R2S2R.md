@@ -54,13 +54,6 @@ InSpatio-R2S2R, robotu simülasyonda eğitip gerçek masada deneme sürecini pay
 - **Senaryo:** Başarısızlık kaydı → **Nasıl kullanılır:** Göremedi, ulaşamadı, tutamadı, düşürdü ve yanlış ürünü aldı için ayrı etiket kullan. Tek başarı yüzdesi sonraki düzeltmeyi göstermez.
 - **Senaryo:** Kaynak planı → **Nasıl kullanılır:** Bütün 1.218 nesneyi indirmeden önce 32 nesnelik makale kümesini kullan. Disk, lisans ve çarpışma modeli kalitesini kontrol edip genişlet.
 
-## Alternatifler
-- **robosuite** — Standart robot görevleri ve simülasyon istiyorsan.
-- **Isaac Lab** — Büyük paralel robot eğitimi yapacaksan.
-- **LeRobot** — Gerçek gösterimlerle küçük robot öğrenmesine başlayacaksan.
-- **ManiSkill** — Paralel simülasyonda hazır tutma ve yerleştirme görevlerini kıyaslayacaksan.
-- **RoboCasa** — Mutfak gibi daha çeşitli ev görevlerinde robot verisi gerekiyorsa.
-
 ## Karar özeti
 - ✅ **Kullan:** Simülasyondan gerçek robota geçişin sınırlarını sayılarla araştırmak istiyorsan.
 - ❌ **Kullanma:** Üretimde gözetimsiz çalışan robot, tek kurulum veya her nesnede yüksek başarı bekliyorsan.

@@ -56,11 +56,8 @@ Link two paths with tags and the board shows which version came from another. Ne
 - **Scenario:** Final test → **How to use:** After building the real app, retry the selected shortcut. An HTML draft does not represent full server or sign-in work.
 
 ## Alternatives
-- **tastelab** — If you want an English interface and guided choices with an agent.
-- **Storybook** — If you will inspect states of existing components.
-- **Figma** — If you want shared visual design before code.
-- **Figma Make** — If a team wants a live draft made from a shared design.
-- **Ladle** — If trying small React component stories in a browser is enough.
+
+- **[tastelab](https://star-signal.winternai.workers.dev/en/repos/tastelab/)** — browser-based UI sketch comparisons with a coding agent.
 
 ## Verdict summary
 - ✅ **Use:** If you want to compare several working HTML options locally and give an agent clear comments.

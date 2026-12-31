@@ -42,12 +42,12 @@ geo-check audits whether Google and AI search (ChatGPT, Perplexity, Claude) can 
 - **Scenario:** Moving from an SPA to server-rendered HTML → **How to use:** Run `audit` before and after and compare the raw HTML word count; confirm the result against indexing data in Search Console.
 - **Scenario:** Tracking a brand in AI answers → **How to use:** Run `cite` regularly with your own key and the same questions; each question is asked only once, so do not read a single result as a trend.
 
+Evaluate a homepage, product page and article separately. Look for repeated omissions in the shared template. When fixing an isolated issue, keep the other two pages as controls.
+
 ## Alternatives
-- **claude-seo** — If you want a broader and far more widely used SEO skill pack inside Claude Code.
-- **openaeo** — If the real question is whether AI recommends your product; it examines actual answers to unbranded questions.
-- **Lighthouse** — If you want a mature tool that measures page speed and basic SEO in a browser.
-- **Google Search Console** — If you need real indexing, query and click data.
-- **Screaming Frog** — If you need deep, mature crawling of large sites.
+
+- **[claude-seo](https://star-signal.winternai.workers.dev/en/repos/claude-seo/)** — technical SEO, GEO/AEO, and site audits inside Claude Code with 26 sub-skills and 19 agents.
+- **[open-seo-mcp-claude-skills](https://star-signal.winternai.workers.dev/en/repos/open-seo-mcp-claude-skills/)** — SEO/GEO audit, keyword, and rank-tracking skills for Claude (live data comes from Ryze's paid MCP connector).
 
 ## Verdict summary
 - ✅ **Use:** If you want a free technical SEO and bot access checklist with no installation and Turkish support, and will read the score as a hint rather than a goal.

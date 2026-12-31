@@ -56,11 +56,7 @@ Give concurrent service requests distinct short and long payloads. Reverse compl
 
 **Scope.** We inspected [README.md](https://github.com/anomalyco/blood/blob/fe57e413108e68fa00392980d12d3f9b0defc03b/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [.github/SECURITY.md](https://github.com/anomalyco/blood/blob/fe57e413108e68fa00392980d12d3f9b0defc03b/.github/SECURITY.md) and [CONTRIBUTING.md](https://github.com/anomalyco/blood/blob/fe57e413108e68fa00392980d12d3f9b0defc03b/CONTRIBUTING.md).
 
-## Alternatives
-Compare error returns and deployment artifacts on one endpoint first. Existing Rust or Go tooling has value. Include debugger and packaging investigation in the cost of adopting Blood.
-
-- **Rust** — for ownership checks with a stable toolchain.
-- **Go** — for network services with garbage collection.
+Compile a small program for both native and WebAssembly targets. Compare output with empty input, Turkish characters and boundary values. If results diverge, record the compiler version and target in the bug report.
 
 ## Verdict summary
 - ✅ **Use:** If you want to explore a new language’s testing tools in a small prototype.

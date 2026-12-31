@@ -45,10 +45,10 @@ Cindy, Electron masaüstü (macOS/Windows/Linux) ve Expo/React Native mobil (iOS
 İlgili kaynak — [NOTICE](https://github.com/makecindy/cindy/blob/8145d37d91926bb35b496f2db4193daf66705d85/NOTICE).
 
 ## Alternatifler
-- **T3 Code** — açık kaynak masaüstü+telefon ajan uygulaması yeterliyse; Cindy'nin model servisi, Office/görsel üretimi, Çin sohbet kanalları ve uzak masaüstü gibi ekstraları istemiyorsan.
-- **Orca (Stably)** — paralel ajan + worktree + PR takibi Çin iş sohbetleri ve uzak masaüstü olmadan yeterliyse (ad benzerliğine dikkat: Cindy'nin kendi çoklu ajan bileşeninin kod adı da "Orca").
-- **Claude Code veya Codex CLI'yi doğrudan kullanmak** — tek ajan altyapısı yeterliyse, ek istemci/hesap/telemetry istemiyorsan.
-- **OpenHands / Continue** — farklı yerel/uzak ajan veya IDE içi model yönetimi akışı gerektiğinde.
+
+- **[alma](https://star-signal.winternai.workers.dev/repos/alma/)** — herdr'da koşan kod ajanlarını sohbet gibi gösteren ve kendisi de çok sağlayıcılı ajan olan masaüstü + telefon istemcisi (harness — ajan iskeleti).
+- **[t3code](https://star-signal.winternai.workers.dev/repos/t3code/)** — Claude Code, Codex ve diğer kodlama ajanlarını her cihazdan yöneten açık kaynak kontrol düzlemi.
+- **[infinitary-apps](https://star-signal.winternai.workers.dev/repos/infinitary-apps/)** — Birden çok yapay zekâ ajanını yöneten masaüstü uygulaması.
 
 ## Karar özeti
 - ✅ **Kullan:** Farklı ajan altyapılarını ve modelleri tek masaüstü/mobil çalışma alanında birleştirmek, telefondan masaüstüne erişmek ve güçlü otomasyon/paralel ajan akışları istiyor; bulut ve telemetry tercihlerini bilinçli seçip yönetabiliyorsan.

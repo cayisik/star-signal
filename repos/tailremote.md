@@ -45,12 +45,9 @@ Kontrol edilecek makineye (macOS, Windows veya Omarchy/Arch+Hyprland) yalnızca 
 - **Üretim öncesi pilot:** Kritik makinede önce bir hafta pilot kullan, sürüm notlarını takip et (hızlı değişim var) ve Intel GPU donanım kodlayıcı, çoklu monitör, 120 Hz sanal ekran gibi senaryoları kendi donanımında test et (açık issue'lar: #46, #97).
 
 ## Alternatifler
-- **RustDesk** — geniş Linux/Windows/macOS desteği, self-host relay ve kod ile bağlanma istiyorsan
-- **Moonlight + Sunshine** — oyun, HDR/4:4:4 ve gamepad öncelikli, düşük gecikmeli akış istiyorsan
-- **Parsec** — renk hassasiyeti/gaming ve olgun istemci; hesap zorunluluğu ve Warp ücreti kabul edilebilirse
-- **TeamViewer / AnyDesk** — teknik olmayan kullanıcılara kod/ID ile ad-hoc destek vereceksen
-- **Chrome Remote Desktop / Windows RDP / Tailscale SSH** — kurulumu en az olan, yalnız basit uzak erişim yeterliyse
-- **WayVNC / xrdp / GNOME Remote Desktop** — X11 veya GNOME/KDE masaüstü olan Linux makineleri için
+
+- **[kuku-remote](https://star-signal.winternai.workers.dev/repos/kuku-remote/)** — masaüstü paylaşımı ve kalıcı terminal sunan uzaktan erişim aracı.
+- **[Reminal](https://star-signal.winternai.workers.dev/repos/Reminal/)** — her makinenin terminalini, pencerelerini ve masaüstünü tarayıcıdan canlı yönetmenizi sağlayan, port açmayan uzaktan erişim aracı.
 
 ## Karar özeti
 - ✅ **Kullan:** Zaten Tailscale veya LAN/VPN kullanıyorsan, macOS (Apple Silicon) / Windows x64 / Omarchy makinelerini hesapsız, relay'siz ve tarayıcıdan yönetmek istiyorsan; 0,5 MB'lık denetlenebilir kaynak ve günlük geliştirme senin için avantajsa.

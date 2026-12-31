@@ -43,11 +43,6 @@ Beş çalışma biçimi var. Dub konuşmayı yeni sesle değiştirir. Voice-over
 - **Senaryo:** Uzun röportaj → **Nasıl kullanılır:** Düzeltilmiş altyazıyı önce proje kopyasına alın. Tek repliği değiştirdikten sonra komşu replikleri ve daha önce onayladığınız uzak bir bölümü de dinleyin. Konuşmacının izni olmadan sesini klonlamayın.
 - **Senaryo:** Hassas kayıt → **Nasıl kullanılır:** Bulut seçeneklerini kapatın. İstatistikler için `STUDIO_TELEMETRY=0` kullanın. Model indirmeleri bittikten sonra örnek bir videoyu ağ bağlantısı kesikken baştan sona dışa aktarın.
 
-## Alternatifler
-- **Subtitle Edit** — Önceliğiniz altyazı zamanlamasını, satır sonlarını ve okuma hızını elle düzeltmekse.
-- **WhisperX** — Konuşmacı ayrımı ve kelime zamanlarını kendi Python uygulamanızda işleyecekseniz.
-- **DaVinci Resolve** — Sesleri ayrı kanallarda karıştırmak ve görüntüyü kare kare düzenlemek istiyorsanız.
-
 ## Karar özeti
 - ✅ **Kullan:** Kendi videolarını yerelde Türkçeye uyarlamak, sesleri ve altyazıları aynı yerde düzeltmek istiyorsan ve donanımın uygunsa.
 - ❌ **Kullanma:** Türkçe arayüz, Intel Mac desteği veya tüm modeller için tek bir ticari lisans gerekiyorsa.

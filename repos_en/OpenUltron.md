@@ -59,11 +59,10 @@ The two versions have different strengths. The PC side listens offline for a wak
 - **Scenario:** Free provider → **How to use:** Read storage and training terms before connecting, then try invented records instead of real people from your calendar.
 
 ## Alternatives
-- **opensky** — If you want a ready, signed installer on Windows or Mac.
-- **Windows Voice Access** — If desktop commands without AI are enough.
-- **Android Voice Access** — If you need predictable voice navigation on the phone.
-- **Home Assistant Assist** — If you mainly want local voice control for home devices.
-- **Tasker** — If you want rule-based Android automation with repeatable results.
+
+- **[echo](https://star-signal.winternai.workers.dev/en/repos/echo/)** — a Windows desktop agent that operates apps through voice or text commands.
+- **[TerpPilot](https://star-signal.winternai.workers.dev/en/repos/TerpPilot/)** — a voice assistant for controlling Windows apps.
+- **[wingmode](https://star-signal.winternai.workers.dev/en/repos/wingmode/)** — Use it on Windows for spoken commands with screen context and manual confirmation of lasting changes.
 
 ## Verdict summary
 - ✅ **Use:** If you want to try the same free voice assistant on Windows and Android and use screen control under supervision.

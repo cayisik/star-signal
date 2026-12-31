@@ -40,11 +40,11 @@ RSCode, VS Code 1.151.0'ın arayüzünü, editörünü ve servislerini Electron 
 - **Kurumsal/kurulum:** Linux'ta APT/DNF paketi yerine `curl … | python3 -I -` yerine Homebrew/Scoop/APT/DNF gibi paket yöneticisini tercih et; yalnızca GitHub Releases veya rscode.app'tan indir, SHA-256 kontrolünü doğrula.
 - **Katkı/uzun ömür:** Kendi kritik eklentiniz veya düzeltme ihtiyacınız varsa `port/ledger.md` ile hangi parçanın kapsandığını kontrol et ve PR aç; proje PR sayısı yüksek, upstream ile uyumu ledger takip ediyor.
 
+Günlük projenizin bir kopyasında önce kullandığınız dil sunucusunu, ardından biçimlendiriciyi deneyin. Aynı dosyayı özgün editörde ve burada kaydedip Git farkını karşılaştırın. Satır sonu veya girinti değişiklikleri varsa ekip ayarlarının hangi bölümünün okunmadığını araştırın. Eklenti bağımlılıklarını ayrı listeleyin.
+
 ## Alternatifler
-- **VS Code / VSCodium** — uyumluluk ve kurumsal uzak geliştirme (devcontainer, SSH, tunnel) şartsa; VSCodium saf açık kaynak ancak Electron yükü aynı
-- **Zed** — olgun, Rust tabanlı, ekipli ve sürdürülebilir (VC destekli) bir hafif editör istiyorsan; VS Code eklenti ekosistemi yok
-- **Cursor / Windsurf** — AI kodlama deneyimini editör içinde istiyorsan (RSCode'da AI yok, ayrıca kapalı kaynak)
-- **Neovim / Helix** — terminalden, minimum bellek ve tam kontrol istiyorsan; öğrenme eğrisi yüksek
+
+- **[openidea](https://star-signal.winternai.workers.dev/repos/openidea/)** — IntelliJ IDEA'nın tuş düzeni ve çalışma biçimini Rust çekirdekli masaüstü IDE'ye taşıyan açık kaynak deneme.
 
 ## Karar özeti
 - ✅ **Kullan:** VS Code düzenini/eklentilerini düşük bellekli, telemetrisiz, açık kaynaklı bir editörde denemek istiyorsan; AI/uzak geliştirme bağımlı olmayan, deneysel ve izole bir geliştirme ortamına açıksan; son sürüm regresyonlarını sorun etmeyecek kadar erken deneme yapmayı planlıyorsan.

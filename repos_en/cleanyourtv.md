@@ -42,14 +42,7 @@ Uses Android TV and Google TV's open ADB bridge to disable (not delete) OEM ads,
 - **Scenario:** After a firmware update → **How to use:** reapply the list with `check.py --fix`, reboot, and verify Home.
 - **Scenario:** No computer/AI subscription → **How to use:** use TidyTV (phone-based, one-tap undo) or CleanMyTV; these are independent projects, so use at your own discretion.
 
-## Alternatives
-- **TidyTV** — works from a phone if you lack a computer and AI subscription; pulls lists from cleanyourtv.
-- **tv-detox** — smaller, single-purpose prompt; less fragmented setup.
-- **Universal Android Debloater (UAD)** — general Android debloater; lacks TV-specific lists, but well-known and mature.
-- **Projectivy / AT4K / Kyu / FLauncher** — if you only want to swap the launcher; from the Play Store, no ADB needed.
-- **ADB AppControl** — for those wanting manual control via a Windows GUI.
-- **Pi-hole / AdGuard DNS** — network-level ad/tracker blocking; never touches the TV.
-- **Google TV "Apps only mode"** — the official way to simplify the home screen without touching the launcher.
+Record the active input and default home screen before restarting the TV. After startup, test the remote’s Home button, HDMI switching, volume settings and your streaming app. Put the device to sleep and wake it again. Record the two tests separately because some problems only appear when the launcher reloads.
 
 ## Verdict summary
 - ✅ **Use:** You own an Android/Google TV, are annoyed by ads and telemetry, are disciplined about toggling ADB on and off, and are willing to accept a potential factory reset—especially if your TV model is already ready in `examples/`.

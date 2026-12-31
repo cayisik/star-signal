@@ -50,12 +50,6 @@ Replaces the "Deep diving…" / "深度求索中…" text displayed while a turn
 
 Related source — [CHANGELOG.md](https://github.com/01Virex/dsh-status-rotator/blob/dd5d1ed86015d5a8cbd1db2f939ec411f65ddf85/CHANGELOG.md).
 
-## Alternatives
-- **DSH default status line** — zero risk, zero maintenance; you lose nothing functional.
-- **dsh-whale-sway** — if you only want the tail animation; the plugin referenced in the README.
-- **Theme/appearance plugins** — if you want to restyle the entire UI.
-- **Your own small CSS** — a 7.9 MB plugin is overkill for a one-off color or font tweak.
-
 ## Verdict summary
 - ✅ **Use if:** You want visual variety and humor in personal DSH Web and don't mind the animation overhead.
 - ❌ **Skip if:** You work on a low-power machine or remote desktop; you upgrade DSH frequently; you expect functional info from the status line.

@@ -54,10 +54,8 @@ Tek bir `CLAUDE.md` dosyası. Andrej Karpathy'nin LLM'lerin kod yazarken yaptı�
 İlgili kaynak — [EXAMPLES.md](https://github.com/multica-ai/andrej-karpathy-skills/blob/2c606141936f1eeef17fa3043a72095b4765b9c2/EXAMPLES.md).
 
 ## Alternatifler
-- **Kendi `CLAUDE.md` / `AGENTS.md` dosyan** — projeye özgü, tam kontrol; en yüksek getiri.
-- **superpowers / ECC** — daha geniş davranış ve iş akışı sistemleri.
-- **Anthropic'in resmî skill'leri** — lisansı net, bakımlı, üretim için güvenli.
-- **OpenAI/Google'ın prompt rehberleri** — ilke düzeyinde benzer tavsiyeler, açık lisanslı.
+
+- **[ponytail](https://star-signal.winternai.workers.dev/repos/ponytail/)** — Ajanın yeni kod yazmadan önce daha basit bir çözüm aramasını istiyorsanız tek dosyalık bir yaklaşım sunar.
 
 ## Karar özeti
 - ✅ **Kullan:** Kendi ajan davranış dosyanı yazarken ilham almak ve iyi teşhis edilmiş ilkeleri uyarlamak için; lisansı ticari kullanıma engel olmayacak şekilde ele alacaksan.

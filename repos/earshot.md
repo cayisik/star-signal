@@ -42,13 +42,6 @@ earshot, kodlama ajanına ses yapar ve yaptığı sesi dinler: ajanın İngilizc
 - **Senaryo:** Çevrimdışı/gizlilik → **Nasıl kullanılır:** `earshot doctor --fetch` ile modelleri önceden indirin, sonra `EARSHOT_OFFLINE=1` kullanın; önbellek bozulursa araç sessizce yeniden indirmez, hatayı görürsünüz
 - **Senaryo:** Ajan entegrasyonu → **Nasıl kullanılır:** MCP'yi `EARSHOT_THREADS=3` ile kaydedin ve ilk çağrıda model yüklemesi için istemci zaman aşımını artırın; `llm` eleştirisi için API anahtarını ortam değişkeninden verin
 
-## Alternatifler
-- **music-skill** — ses efekti değil enstrümantal müzik (MIDI/stem/loop) istiyorsanız
-- **Freesound + kulak** — insan seçimi ve hazır kayıt kütüphanesi istiyorsanız; ajan entegrasyonu ve deterministik kod çıktısı yok
-- **CLAP/AST doğrudan** — daha düşük seviye; ölçüm/verdict ve katalog katmanını kendiniz kurarsınız
-- **iZotope RX** — profesyonel ses onarımı ve GUI istiyorsanız; ücretli, ajan dostu değil, kod çıktısı yok
-- **Sonic Pi / SuperCollider** — kodla ses üretimi istiyorsanız; hazır katalog, dinleme modeli ve ajan ölçüm katmanı yok
-
 ## Karar özeti
 - ✅ **Kullan:** Ajanla yürüyen oyun/uygulama/film projende sözle arayüz ve foley sesi üretmek, katalog dışı sesi parçalardan kurmak, CPU-only yerel çalışmak ve senkron/uyum gibi ölçülebilir kontrolleri otomatikleştirmek istiyorsan.
 - ❌ **Kullanma:** Türkçe isteklerle doğrudan çalışmasını bekliyorsan; Yaratıcı ses tasarımı kararını (tat, marka tonu, ruh hali) ajanın vermesini bekliyorsan; konuşma/şarkı/melodi üretimi ya da müzikal besteleme istiyorsan (üç kısa döngü dışında müzik yok); 14 kHz üstü kritikse; ya da GUI'li bir ses editörü arıyorsan.

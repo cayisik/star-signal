@@ -55,11 +55,6 @@ DSH ajanı `ask_user_question` / `ask_user_choice` ile çoktan seçmeli soru sor
 
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/Pasumao/dsh-plugin-choice-refresh/blob/65ff234f421a8edb1b273ab5d69d45c24428f7ba/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [CHANGELOG.md](https://github.com/Pasumao/dsh-plugin-choice-refresh/blob/65ff234f421a8edb1b273ab5d69d45c24428f7ba/CHANGELOG.md).
 
-## Alternatifler
-- **Serbest metin cevabı** — kartı kapatıp "başka üç seçenek ver, X ekseninde" yazmak aynı işi garantili yapar.
-- **Kendi slash komutun** — sık kullandığın soru tipleri için hazır komut tanımlamak daha öngörülebilir.
-- **Yerleşik DSH soru kartı** — sorular nadiren ıskalıyorsa ek eklentiye gerek yok.
-
 ## Karar özeti
 - ✅ **Kullan:** Çoktan seçmeli sorularla sık çalışıyorsan ve "bir tıkla başka açıdan sor" kolaylığını denemek istiyorsan.
 - ❌ **Kullanma:** Sonucun deterministik olmasını istiyorsan, oturum geçmişine sistem mesajı yazılmasını istemiyorsan veya bakımı süren bir eklenti arıyorsan.

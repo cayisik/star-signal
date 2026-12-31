@@ -58,11 +58,7 @@ Hakemlikte sıralama başarısıyla kabul ihtimalini ayırın. Örneğin README�
 
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/mikutyan4/P-Accept/blob/f947857460806b6e47db903321adbf8ef38fa016/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [CONTRIBUTING.md](https://github.com/mikutyan4/P-Accept/blob/f947857460806b6e47db903321adbf8ef38fa016/CONTRIBUTING.md).
 
-## Alternatifler
-Semantic Scholar ile karşılaştırma grubunu kendiniz oluşturabilir, OpenReview üzerinden hakemlerin hangi gerekçeleri kullandığını okuyabilirsiniz. P-Accept bu okumadan önce taslağın zayıf görünen bölümlerini seçmeye yardımcı olabilir. İki hakemin aynı konuya farklı ağırlık vermesi tek puanla alınan yayın kararının neden kırılgan olduğunu gösterir.
-
-- **OpenReview** — yayımlanmış hakem görüşlerini doğrudan incelemek için.
-- **Semantic Scholar** — ilgili çalışmaları elle seçmek için.
+Karşılaştırmaya giren makalelerin yöntemlerini ve çalışma alanlarını inceleyin. Konu benzerliği düşükse önerilerin hangilerinin yalnızca alan farkından kaynaklandığını ayırın.
 
 ## Karar özeti
 - ✅ **Kullan:** Başvuru öncesinde karşılaştırmalı geri bildirimle taslağını geliştirmek istiyorsan.

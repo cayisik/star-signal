@@ -46,10 +46,8 @@ PhotoCraft, Adobe Photoshop'un "temiz oda" (clean-room) yeniden yazımı: menül
 İlgili kaynak — [ACCESSIBILITY.md](https://github.com/storytold/photocraft/blob/6b06462afe9f6871aa33aaf60be83b26f4c0d745/ACCESSIBILITY.md).
 
 ## Alternatifler
-- **GIMP / Krita** — olgun, günlük iş için güvenilir açık kaynak düzenleme istiyorsan (özellikle resim/RAW işlerinde)
-- **Photopea** — kurulum yapmadan tarayıcıda PSD ile çalışmak istiyorsan; yıllardır olgun, çevrimiçi abonelik modeli var
-- **Affinity Photo** — profesyonel, tek seferlik satın alımlı Photoshop alternatifi (Linux'ta Wine üzerinden)
-- **Adobe Photoshop** — Camera Raw, üretken yapay zekâ, eklenti ekosistemi ve piksel birebir uyum şartsa
+
+- **[Compositor](https://star-signal.winternai.workers.dev/repos/Compositor/)** — Apple silicon Mac'ler için Photoshop tarzı katmanlı, açık kaynak görsel düzenleyici.
 
 ## Karar özeti
 - ✅ **Kullan:** Photoshop düzeninde ücretsiz/çevrimdışı bir editör denemek, PSD yapısını incelemek, CLI/MCP ile toplu temel düzenlemeler yapmak veya Rust/WASM editör mimarisine katkı vermek istiyorsan.

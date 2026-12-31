@@ -53,11 +53,7 @@ Review odd and even pages separately because the binding switches sides. Croppin
 
 **Scope.** We inspected [README.md](https://github.com/joshpuckett/papero-engine/blob/1092297f351e31c83bda948208a4d1546ea53ea7/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance.
 
-## Alternatives
-OCRmyPDF can add a text layer after cleanup. ScanTailor Advanced suits interactive cropping. Papero fits browser integration. Benchmark representative scans before using customer files.
-
-- **ScanTailor Advanced** — for interactive batch editing on desktop.
-- **OCRmyPDF** — to produce PDFs with a searchable text layer.
+Compare all four corners with the source photo. Check that cropping and shadow removal preserved page numbers, handwritten notes and thin table lines along the margins.
 
 ## Verdict summary
 - ✅ **Use:** If you want local page restoration in a web app.

@@ -40,13 +40,7 @@ SolidCraft, Fusion 360 tarzı parametrik 3D modelleme akışını (kısıtlı es
 - **Hassas parça kontrolü:** Kritik parçalarda çekirdeğe güvenmeden önce STEP'i FreeCAD/başka bir araçta açıp hacim, kütle merkezi ve sınır kutusunu karşılaştır; taslaklı/kalıp parçalarında FreeCAD'i ana araç tut.
 - **Baskıya giden iş:** Tek parça + 3D baskı için SolidCraft'ta modelle → slicer'a doğrudan gönder; CAM, FEM veya resmi çizim gerekiyorsa STEP dışa aktarıp işi FreeCAD'de bitir (geçmiş kaybolur).
 
-## Alternatifler
-- **FreeCAD** — olgun geometri çekirdeği, CAM/FEM/TechDraw ve 20 yıllık ekosistem gerekiyorsa; üretim işlerinde şimdilik daha güvenli
-- **Onshape / Fusion 360** — bulut işbirliği, olgun montaj ve resmi destek şartsa (kapalı kaynak/abonelik)
-- **CadQuery / build123d** — yalnız Python kodlu, başsız parametrik CAD ve otomasyon yeterliyse
-- **OpenSCAD** — basit, kod tabanlı, deterministik modelleme ve STL çıktısı kâfiyse (karmaşık yüzey/fillet yok)
-- **SolveSpace** — çok hafif, kısıtlı eskiz odaklı masaüstü parametrik modelleyici istiyorsan
-- **Plasticity** — serbest yüzey / tasarım odaklı, ticari ama uygun fiyatlı alternatif arıyorsan
+Parametrik modelde bir bağlantı parçası çizin ve iki deliğin merkezini kenarlardan ölçülendirerek yerleştirin. Parçanın genişliğini değiştirdiğinizde hangi deliğin hangi kenarı izlediğine bakın. Sonra kalınlığı artırıp yuvarlatılmış köşelerin ve deliklerin hâlâ üretilebildiğini kontrol edin. Zaman çizelgesindeki ilk eskize dönerek bir ölçüyü eski değerine getirin. Sonucun başlangıçtaki parçayla aynı olup olmadığını dış ölçüler ve delik aralığı üzerinden karşılaştırın. Bu deneme, sonraki işlemlerin hangi çizgiye veya yüzeye bağlı olduğunu ortaya çıkarır.
 
 ## Karar özeti
 - ✅ **Kullan:** Açık kaynak, ücretsiz parametrik CAD öğrenmek veya 3D baskı için parça/muhafaza modellemek istiyorsan; AI ajanı veya script ile CAD otomasyonu denemek istiyorsan; MIT/Apache lisansı ve tek dosyalık taşınabilir tasarım önemliyse.

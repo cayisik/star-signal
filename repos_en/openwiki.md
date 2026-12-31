@@ -41,11 +41,8 @@ OpenWiki turns a code repository (or your personal knowledge sources) into a lin
 - **Multi-repo and personal use:** Create a workspace from a shared parent directory like `~/dev` with `openwiki link`, and have the agent search via `openwiki_search`. For a personal wiki, run `openwiki auth <source>` + `openwiki ingest all` after `openwiki personal --init`; move state to a backup-friendly directory via `OPENWIKI_CONFIG_DIR`.
 
 ## Alternatives
-- **DeepWiki (Cognition)** — if a zero-setup web-based repo wiki is enough and you don't need evidence-grounded output written to your own repo
-- **repomix / gitingest** — if the goal is packing/compressing a one-off context bundle into an agent prompt rather than building a wiki
-- **Plain `AGENTS.md` / `CLAUDE.md` + an agent skill** — if you want zero dependencies, token cost, or maintenance overhead; the approach advocated by the HN "thin wrapper" critique
-- **Aider repo map / Sourcegraph** — if you only need symbol/graph-based code access or enterprise code search
-- **Mintlify / Docusaurus + hand-written docs** — if the output is human-facing documentation and automatic agent updates aren't desired
+
+- **[cera](https://star-signal.winternai.workers.dev/en/repos/cera/)** — local-first shared memory for MCP agents with a compact project map, searchable archive and task handoffs.
 
 ## Verdict summary
 - ✅ **Use:** Your coding agents (Claude Code, Codex, OpenCode, etc.) frequently lose context in a large or multi-repo codebase; you want to use the agent's own model session without extra cost or account management; you value keeping the wiki as plain Markdown in git, grounded in evidence, and updated in CI.

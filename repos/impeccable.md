@@ -51,11 +51,14 @@ Kodlama ajanlarına tasarım dili kazandıran bir komut seti. `npx impeccable in
 İlgili kaynak — [ENGINE_VERSION](https://github.com/pbakaus/impeccable/blob/98b3a9d307d5e2477bac5fba66b557c8728bf3ad/ENGINE_VERSION).
 
 ## Alternatifler
-- **hallmark** — 50 temalı, tarayıcıda lint eden, Floor/Reflex katmanlı alternatif; MIT.
-- **frontend-design / anthropic-frontend-design** — daha genel estetik rehberi; komut seti ve lint yok.
-- **web-design-guidelines / vercel-web-design-guidelines** — erişilebilirlik ve UX denetimi; üretim değil denetim.
-- **Storybook + Chromatic** — görsel regresyon; tasarım kalitesini ölçmek için deterministik yaklaşım.
-- **Kendi tasarım token + lint setin** — marka sistemine tam uyum istiyorsan.
+
+- **[hallmark](https://star-signal.winternai.workers.dev/repos/hallmark/)** — Ekran tasarlarken hazır temalar arasından seçim yapmak ve sonucu tarayıcıda kurallara göre denetlemek istiyorsanız.
+- **[unslop](https://star-signal.winternai.workers.dev/repos/unslop/)** — Hazır şablona benzeyen bir arayüzü ürünün içeriğine ve kullanım biçimine göre yeniden düzenlemek istiyorsanız.
+- **[jakubkrehel-skills](https://star-signal.winternai.workers.dev/repos/jakubkrehel-skills/)** — arayüz kalitesini denetleyen, düzelten ve üreten 17 ajan becerisi.
+- **[emilkowalski-skills](https://star-signal.winternai.workers.dev/repos/emilkowalski-skills/)** — animasyon ve arayüz zevkini ajana kural olarak öğreten 19 beceri.
+- **[lintapple](https://star-signal.winternai.workers.dev/repos/lintapple/)** — AI'ın ürettiği arayüzleri tasarım kurallarına göre denetleyen UI linter'ı.
+- **[anti-slop](https://star-signal.winternai.workers.dev/repos/anti-slop/)** — Ajana hem arayüz hem de metin üretirken kaçınması gereken kalıpları aynı kurallar dosyasıyla göstermek için uygun.
+- **[design-hillclimb](https://star-signal.winternai.workers.dev/repos/design-hillclimb/)** — Arayüz değişikliklerini bağımsız model puanlarıyla sınayan ajan becerisi.
 
 ## Karar özeti
 - ✅ **Kullan:** Birden fazla ajan/araç kullanıyorsan ve tasarım kalitesini tekrar edilebilir komutlara bağlamak istiyorsan; sürümlü kurulum ve geniş ajan desteği senin için önemliyse.

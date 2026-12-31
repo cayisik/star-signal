@@ -37,12 +37,7 @@ A tool designed to remove traces indicating AI generation from your own content:
 - **Scenario:** Cloud/Cowork session where the service isn't reachable → **How to use:** Don't force the full service setup; install the text-only `clean-user-facing-text` bundle and stick to text-only scope.
 - **Scenario:** Suspected statistical text watermark → **How to use:** Specify constraints to preserve meaning before asking the agent to rewrite, re-inspect afterward, and review the output manually; never assume it is "completely clean."
 
-## Alternatives
-- **`clean-user-facing-text` (inside this repo)** — if deterministic Layer A cleanup on your own text without running a service is enough
-- **General metadata tools like EXIFTool** — if stripping EXIF/XMP alone is enough; don't expect C2PA or AI text-trace coverage
-- **Manual human rewriting / editing** — the most reliable route when preserving exact meaning matters more than removing statistical watermarks
-- **Provenance-preserving verification/disclosure flow** — if you are required to disclose AI origin, choose C2PA/SynthID verification and disclosure instead of removal
-- **Visible watermark removal tools (e.g., Snapseed Healing)** — if you only need to erase visible logos/marks; this repo targets invisible AI provenance traces, which is a different problem
+Provenance records can matter for archives and permission tracking. Keep a separate original of your own work. Record changes to the publication copy, applications used and the person who approved it. Color profiles, orientation and description fields may serve different purposes in a publishing system. Compare appearance in your editor and the destination viewer. The absence of a readable marker cannot establish how a work was made. Preserve disclosures and required credits in the publication text. For team handoffs, document how to access the original.
 
 ## Verdict summary
 - ✅ **Use if:** You want to scrub AI provenance traces from your own content locally and auditably for privacy; you want to gate agent-written files via hooks or pre-commit; you want to add it as a skill in your Claude Code/Codex/Cursor workflow.

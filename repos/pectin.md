@@ -41,10 +41,8 @@ Pectin, macOS'u bir sanal makine (VM — sanallaştırma) olmadan doğrudan Rasp
 - **Senaryo:** Malum mu Pectin mi → **Nasıl kullanılır:** Hazır varsayılanlar ve basitlik istiyorsanız Pectin, her ayarı kendiniz kurcalamak istiyorsanız Malum; ikisi de ayrı sürücüde koştuğu için sırayla deneyebilirsiniz
 
 ## Alternatifler
-- **Project Malum (Cam396)** — aynı hedefe daha fazla ayar ve denetimle ilerlemek istiyorsan; Pectin'in sade varsayılanları yerine derin kurcalama sunar, aynı ekip kod paylaşır
-- **Gerçek bir Mac mini / ikinci el Apple silicon Mac** — günlük, güvenilir macOS işi ise; Pectin'in deneysel sürücü ve kısmi Metal sorunlarını yaşamazsın, karşılığında çok daha pahalı
-- **macOS sanal makinesi (UTM/Parallels, Apple silicon üzerinde)** — Mac'inizde zaten varsa; Pectin'in Pi donanım oyuncakları (GPIO, çift HDMI, fan) yok ama kurulum olgun ve geri alınabilir
-- **Asahi Linux (Apple silicon'da Linux)** — ters yönde meraklıysan; Pi'de macOS yerine Apple donanımında Linux deneyimi verir, macOS masaüstü sunmaz
+
+- **[MacOS-on-Raspberry-Pi](https://star-signal.winternai.workers.dev/repos/MacOS-on-Raspberry-Pi/)** — Raspberry Pi 5 üzerinde macOS kullanıcı alanı deneyi.
 
 ## Karar özeti
 - ✅ **Kullan:** Pi 5/CM5/500+ üzerinde gerçek macOS'u, ayrı bir yedek sürücüyle ve geri dönüş kolaylığıyla denemek istiyorsan; çift ekran, Metal ve GPIO gibi donanım oyuncaklarıyla oynamayı seviyorsan; ya da iki kardeş projeden sade olanını seçiyorsan.

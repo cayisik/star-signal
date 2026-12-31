@@ -56,11 +56,11 @@ Projenin yalıtımını çalıştırmadan önce `sakana doctor` ile denetlemek g
 - **Senaryo:** Sürüm → **Nasıl kullanılır:** GitHub'daki değişikliği ve kendi doğruladığın kurulum özetini yaz. Otomatik yenileme kapatılabiliyorsa ekip pilotunda kapat, sonra küçük değişiklikleri tek tek al.
 
 ## Alternatifler
-- **fcode** — Yerel model ve hazır masaüstü seçeneği istiyorsan.
-- **Codex CLI** — Var olan OpenAI hesabınla çalışacaksan.
-- **Aider** — Git odaklı, farklı model destekli bir araç arıyorsan.
-- **OpenCode** — Daha geniş sağlayıcı seçimiyle ayrı masaüstü ve terminal kullanmak istiyorsan.
-- **Goose** — Yetki ve tarif akışlarını terminal dışından da düzenlemek istiyorsan.
+
+- **[deepseek-harness](https://star-signal.winternai.workers.dev/repos/deepseek-harness/)** — Model, araçlar, oturum kaydı ve hatta ajan döngüsünün bile eklenti (plugin) olduğu, tamamen bileştirilebilir açık kaynaklı bir ajan çalışma zamanı.
+- **[jcode](https://star-signal.winternai.workers.dev/repos/jcode/)** — Rust ile yazılmış, kaynak verimliliğine odaklı terminal AI coding agent harness'ı.
+- **[grok-build](https://star-signal.winternai.workers.dev/repos/grok-build/)** — SpaceXAI'nin (eski xAI) Rust ile yazılmış, tam ekran TUI'lı terminal kodlama ajanı ve ajan çalışma zamanı.
+- **[lumo-code](https://star-signal.winternai.workers.dev/repos/lumo-code/)** — Terminalde veri maskeleme ve değişiklik inceleme sunan kod ajanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Sakana modelini gözetimli bir deneme projesinde kullanmak veya ajan çekirdeğini araştırmak istiyorsan.

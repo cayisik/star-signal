@@ -60,11 +60,8 @@ The report is written to `aeo/report.md` and draft fixes go under `aeo/fixes/`. 
 - **Scenario:** Wrong brand → **How to use:** If an answer confuses companies, align name, founding place, product type and official site in profiles, then ask a separate identity question.
 
 ## Alternatives
-- **geo-check** — If you want a quick automatic check of whether bots can read your site.
-- **claude-seo** — If you want a broad skill pack for general search optimization.
-- **Google Search Console** — If you will measure real queries and clicks on Google.
-- **Profound** — If you need a paid panel that continuously tracks several AI engines.
-- **Ahrefs** — If you mainly need Google search, backlinks and query volume.
+
+- **[claude-seo](https://star-signal.winternai.workers.dev/en/repos/claude-seo/)** — technical SEO, GEO/AEO, and site audits inside Claude Code with 26 sub-skills and 19 agents.
 
 ## Verdict summary
 - ✅ **Use:** If you can spend a few hours studying, with evidence, why AI answers do not recommend you.

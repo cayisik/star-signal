@@ -46,13 +46,8 @@ Splits the workflow around a day trade into 11 separate Claude skills: chart sca
 - **Scenario:** Windows → **How to use:** Expect path/encoding bugs (#46 is open); running under WSL has less friction.
 
 ## Alternatives
-- **trader-skill (same author)** — if you want 13F copying, screening, tax lots, and rebalancing; investment research rather than day trading.
-- **TradingAgents (TauricResearch)** — if you want full reasoned analysis from LLM agents; high token cost, unsuitable for intraday speed.
-- **freqtrade** — if you want a real bot, backtesting, and live execution on the crypto side.
-- **backtrader / vectorbt** — if you want to code your own strategy and run serious backtests; no prebuilt skill flow.
-- **Alpaca API + your own script** — fewer layers if you only need order execution and position tracking.
-- **TradingView + Pine** — if visual charting, fast prototyping, and alerts are enough.
-- **yfinance + pandas** — the leanest data pull; discipline and checklists are up to you.
+
+- **[trader-skill](https://star-signal.winternai.workers.dev/en/repos/trader-skill/)** — 11 Claude skills for investor copycatting, screening, and pre-trade risk calculation using public data.
 
 ## Verdict summary
 - ✅ **Use:** You use Claude Code and want to learn day-trading discipline (scan → entry → exit → sizing → risk), practice paper trading, or bring the "pre-trade probability check" idea into your own tools.

@@ -61,11 +61,7 @@ Number ten observations. Check five under normal conditions, three around a brie
 
 **Scope.** We inspected [README.md](https://github.com/khangvicky/Ui_Nexus_Agent/blob/5bb6d748763677866007637b0eacc197c7ba30e6/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [references/INSTALL.md](https://github.com/khangvicky/Ui_Nexus_Agent/blob/5bb6d748763677866007637b0eacc197c7ba30e6/references/INSTALL.md).
 
-## Alternatives
-Use GitHub Issues for a lasting record and Slack for people across devices. Treat local chat handoff as temporary and preserve decisions in project notes.
-
-- **GitHub Issues** — for persistent tasks tracked by a team.
-- **Slack** — for messaging teammates across devices.
+Open two conversations with similar titles and verify that a harmless test message reaches only the selected one.
 
 ## Verdict summary
 - ✅ **Use:** If you relay task context between agent apps on one Windows machine.

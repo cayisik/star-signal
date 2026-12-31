@@ -54,11 +54,11 @@ Oturum kaydı zincir şeklinde imzalanır. `lumo verify` sonradan bir satırın 
 - **Senaryo:** Güncelleme → **Nasıl kullanılır:** Önce `lumo update --check` ile yalnız sürümü öğren. Yeni paketi test bilgisayarında kur, özet doğrulanmışsa ekibe aç.
 
 ## Alternatifler
-- **fcode** — Kaynağı derlenebilir yerel model aracı istiyorsan.
-- **Aider** — Git odaklı ve daha yerleşik ajan arıyorsan.
-- **Continue** — Yardımı kod düzenleyicinin içinde kullanacaksan.
-- **OpenCode** — Çok sayıda model sağlayıcısını derlenebilir açık kaynak araçla kullanacaksan.
-- **Presidio** — Ajan değil, kendi uygulamanda kişisel veriyi bulup maskelemek istiyorsan.
+
+- **[fcode](https://star-signal.winternai.workers.dev/repos/fcode/)** — Terminal ve masaüstünde aynı kodlama oturumunu sürdüren Rust aracı.
+- **[jcode](https://star-signal.winternai.workers.dev/repos/jcode/)** — Rust ile yazılmış, kaynak verimliliğine odaklı terminal AI coding agent harness'ı.
+- **[grok-build](https://star-signal.winternai.workers.dev/repos/grok-build/)** — SpaceXAI'nin (eski xAI) Rust ile yazılmış, tam ekran TUI'lı terminal kodlama ajanı ve ajan çalışma zamanı.
+- **[SakanaCode](https://star-signal.winternai.workers.dev/repos/SakanaCode/)** — Terminalde çalışan ve Rust uygulamalarına gömülebilen kodlama ajanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Proton hesabınla çalışıyor, maskeleme ve ayrıntılı değişiklik incelemesini önemsiyorsan.

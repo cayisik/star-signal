@@ -47,13 +47,7 @@ A **function-by-function Rust port** of TypeScript 7 (`tsgo`, written in Go), ai
 
 Related source — [Cargo.toml](https://github.com/oxc-project/tsrs/blob/4e307f246f634e98c889986465310f01d170c760/Cargo.toml).
 
-## Alternatives
-- **TypeScript 7 / tsgo (Go)** — official fast compiler; serves as tsrs's reference and is more mature today.
-- **TypeScript 5.x (JS)** — widest ecosystem and compatibility; slower and higher memory usage.
-- **swc** — fast TS/JS transpilation; does not perform type checking.
-- **esbuild** — very fast bundling/transpilation; no type checking.
-- **oxlint** — oxc's linter; complementary rather than a type checker.
-- **Bun/Deno built-in transpilers** — fast execution; still require `tsc` for deep type checking.
+Compare diagnostic codes and file positions from both compilers with identical project settings. Measure incremental builds separately.
 
 ## Verdict summary
 - ✅ **Use:** If you want to cut CI time/RAM in a large TS monorepo, are ready to test compatibility with TypeScript 7 beta, need TS compilation in WASM, or plan to contribute to the oxc/Rust ecosystem.

@@ -55,11 +55,8 @@ There are four main work areas: Sculpt, where markers pull the face; Groom, wher
 - **Scenario:** Anime character → **How to use:** After opening the template, apply body and face separately, then choose the drawing set and renderer; skipping steps may leave an incomplete look.
 
 ## Alternatives
-- **Blender** — If you want scenes, lighting, modeling and animation in one free tool.
-- **MetaHuman Creator** — If producing photorealistic humans inside Unreal is your main job.
-- **Marvelous Designer** — If you need production-quality patterns and cloth.
-- **mazat** — If editing VRM characters for a game is enough.
-- **VRoid Studio** — If you want an easier, more settled tool for anime-style VRM characters.
+
+- **[mazat](https://star-signal.winternai.workers.dev/en/repos/mazat/)** — a rigged VRM character editor for games.
 
 ## Verdict summary
 - ✅ **Use:** If you want to try a character's face, hair and clothing together and accept frequent changes in a young tool.

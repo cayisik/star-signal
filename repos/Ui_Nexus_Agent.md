@@ -61,11 +61,7 @@ Ui_Nexus_Agent ile farklı sohbetler arasında geçerken gönderen ve alıcını
 
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/khangvicky/Ui_Nexus_Agent/blob/5bb6d748763677866007637b0eacc197c7ba30e6/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [references/INSTALL.md](https://github.com/khangvicky/Ui_Nexus_Agent/blob/5bb6d748763677866007637b0eacc197c7ba30e6/references/INSTALL.md).
 
-## Alternatifler
-Bir konuşmanın aylar sonra ekipçe aranması gerekiyorsa GitHub Issues kalıcı bir karar kaydı sağlar. Farklı cihazlar arasında insanlarla görüşmek Slack’in alanıdır. Buradaki araç aynı makinedeki kısa ajan alışverişi için anlamlı. Nihai kararı bir sohbet başlığına bağımlı bırakmadan proje notuna aktarın.
-
-- **GitHub Issues** — ekipçe izlenen kalıcı görevler için.
-- **Slack** — farklı cihazlardaki ekip üyeleri arasında mesajlaşmak için.
+Benzer başlıklı iki sohbet açıp zararsız bir test mesajının yalnızca seçtiğiniz konuşmaya ulaştığını kontrol edin.
 
 ## Karar özeti
 - ✅ **Kullan:** Aynı Windows makinesinde farklı ajan uygulamaları arasında görev bilgisi aktarıyorsan.

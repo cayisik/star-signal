@@ -40,12 +40,7 @@ Kodun bir aday çözüm üretmesini, bir "dünya modeli"nin (JEPA-Anything) bu a
 - **Senaryo:** Yeni bir alana taşıma (örn. güvenlik, veri analizi) → **Nasıl kullanılır:** `docs/workflow.md`'deki stage arayüzlerini izleyip mevcut bir adapter'ı (ör. `tasks/reaction_optimization`) şablon alın; önce smoke/evaluate modunda kanıt üretin, tam döngü sayılarını sonra hedefleyin.
 - **Senaryo:** Reaksiyon/kimya optimizasyonu → **Nasıl kullanılır:** `tasks/reaction_optimization/infer.py`'yi kendi deney düzeneğinizin koşul uzayıyla eşleyin; Bayes optimizasyonuna alternatif olarak aynı deney bütçesinde karşılaştırmalı deney tasarlayın.
 
-## Alternatifler
-- **JEPA-Anything** — yalnızca tahmin edici dünya modeli altyapısı istiyorsanız, tam RSI döngüsüne gerek yoksa bunu kullanın
-- **ScienceBuddy / diğer Gen-Verse repoları** — bilimsel ajan odaklı, daha kompakt bir kendini geliştirme akışı arıyorsanız
-- **RLAnything / klasik RL ajanları** — GUI görevleri için dünya modeli yerine ödül tabanlı RL tercih ediyorsanız (makalede karşılaştırma var, RSI-Anything öne geçiyor)
-- **DSPy / GEPA / OpenEvolve tarzı** — prompt ve programları dünya modeli olmadan evrimsel/otomatik optimizasyonla iyileştirmek istiyorsanız
-- **ReasonFlux-Coder / Qwen2.5-Coder + test güdümlü best-of-n** — yalnızca kod onarımı gerekiyorsa, çerçevenin tamamı gereksiz ağırlık olur
+Modelin adaylar için tahmin ettiği sıralamayı gerçek ölçümlerden önce kaydedin. Düşük puan verdiği birkaç adayı da deneyerek iyi bir çözümü erken eleme riskini ölçün.
 
 ## Karar özeti
 - ✅ **Kullan:** RSI, dünya modeli ve tahmin-güdümlü ajan araştırıyorsanız; makaleyi yeniden üretmek istiyorsanız; kendi alanınıza adapter yazıp aynı döngüyü denemek istiyorsanız; geri bildirimi pahalı bilimsel optimizasyon döngüleri (kimya, laboratuvar) tasarlıyorsanız.

@@ -54,13 +54,6 @@ Her alıştırma bir başlık dosyasıyla başlar. İşlevin adı, ne alacağı 
 - **Senaryo:** Mac kullanımı → **Nasıl kullanılır:** Linux kapsayıcısında klasörü bağlayıp aynı test betiğini çalıştır. Derleyici uyarılarını açık tut ve AddressSanitizer sonucunu da karşılaştır.
 - **Senaryo:** İnceleme → **Nasıl kullanılır:** Bitirdiğin modülü bir ay sonra yeniden aç. Adlandırma, taşma ve yarım kalan kurulum hatalarını bu kez sen bulup düzelt.
 
-## Alternatifler
-- **Exercism C** — Daha kısa alıştırma ve mentor istiyorsan.
-- **GLib** — Öğrenmek değil, hazır veri yapısı kullanmak istiyorsan.
-- **CS50** — C'ye ders videolarıyla sıfırdan başlayacaksan.
-- **Build Your Own X** — Veritabanı, Git veya kabuk gibi daha büyük şeyleri sıfırdan yazmak istiyorsan.
-- **Beej's Guide** — Özellikle C ağ programlamasını anlatımlı öğrenmek istiyorsan.
-
 ## Karar özeti
 - ✅ **Kullan:** C'nin bellek ve veri yapılarını hata yaparak, testlerle öğrenmek istiyorsan.
 - ❌ **Kullanma:** Hemen üretime ekleyeceğin güvenli kütüphane veya çok temel programlama dersi arıyorsan.

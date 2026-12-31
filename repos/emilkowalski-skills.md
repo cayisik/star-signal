@@ -43,12 +43,9 @@ Emil Kowalski'nin (Vercel ve Linear'da çalışmış; Sonner ve Vaul'un yazarı)
 - **Senaryo:** Kütüphane/prototip → `pick-ui-library` (önce `package.json`'a baktır), `prototype` ile üç farklı yön denetle, Sonner sorunları için `ask-sonner`. Kurulumu `npx skills add` ile her seferinde çekmek yerine fork + commit SHA + proje içi `skills/` kopyasıyla sabitle.
 
 ## Alternatifler
-- **anthropics/skills** — resmi, doküman/artifact ve genel ajan becerileri; tasarım-motion zevki ve denetim çubuğu yok.
-- **mattpocock/skills** — mühendislik iş akışı (grilling, TDD, review, PR); arayüz kalitesi değil, süreç.
-- **Vercel web-interface-guidelines** — a11y/UX için kural listesi; animasyon craft'ı, Before/After denetimi ve zevk katmanı yok.
-- **animations.dev** — aynı yazarın insan için kursu; daha derin ama ajana talimat olarak paketlenmemiş, ücretli ve oturum içi kullanılamıyor.
-- **Motion dokümanları / Apple HIG** — birincil kaynak ve gerekçe; "ne zaman animate etmemeli" ve denetim disiplini için ajana konuşan katman değil.
-- **Kendi DESIGN.md + proje becerin** — marka ve ekip zevkine tam uyum, tam kontrol; kurasyon, bakım ve denetim sana kalır.
+
+- **[impeccable](https://star-signal.winternai.workers.dev/repos/impeccable/)** — Var olan bir arayüzün görsel hiyerarşisini inceletmek ve sorunları ayrı komutlarla düzeltmek istiyorsanız.
+- **[jakubkrehel-skills](https://star-signal.winternai.workers.dev/repos/jakubkrehel-skills/)** — arayüz kalitesini denetleyen, düzelten ve üreten 17 ajan becerisi.
 
 ## Karar özeti
 - ✅ **Kullan:** Web/React/Expo/Swift ürününde animasyon ve arayüz kalitesini sistematik yükseltmek, ajana "zevk" kuralı dayatmak ve motion review'ını standartlaştırmak istiyorsan. MIT olduğu için fork'layıp kendi eşiklerinle uyarlayabiliyor, tek bir SKILL.md'yi projeye kopyalayabiliyorsan.

@@ -57,13 +57,6 @@ Bu koleksiyon tek bir hazır film motoru değildir. Her örnek kendi kodunu taş
 - **Senaryo:** Ses ekleme → **Nasıl kullanılır:** Önce görüntü olaylarının kare numaralarını yaz, sonra kısa sesleri bu listeye yerleştir. Kurgu değişince sesin kendiliğinden doğru kalacağını varsayma.
 - **Senaryo:** Takım değerlendirmesi → **Nasıl kullanılır:** Karelere bakmadan önce anlatmak istediğin tek duyguyu yaz. Üç stil seçeneğini aynı cümleye göre değerlendirmek, yalnız teknik gösterişi seçmeni önler.
 
-## Alternatifler
-- **cpp-motion-guide** — Önce kamera hareketlerini öğrenmek istiyorsan.
-- **Blender** — Sahneyi görsel arayüzde düzenlemek istiyorsan.
-- **hyperframes** — Hareketli yazı ve ürün videosunu HTML ile hazırlamak daha uygunsa.
-- **Manim** — Matematik ve ders grafikleri 3B film görünümünden daha önemliyse.
-- **Three.js** — Kısa sahnenin web sayfasında etkileşimli çalışması gerekiyorsa.
-
 ## Karar özeti
 - ✅ **Kullan:** Bir ajanla C++ kısa filmi yapacak ve hazır görünüm koddan başlayacaksan.
 - ❌ **Kullanma:** Yalnız Windows kullanıyorsan, kod derlemek istemiyorsan veya uzun kurgu düzenleyicisi arıyorsan.

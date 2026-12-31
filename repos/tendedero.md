@@ -40,12 +40,7 @@ macOS'ta ekran görüntüsü çektikçe, görüntü masaüstüne düşmek yerine
 - **Çoklu monitör** → İpi ikinci ekranda da kullanacaksan menü çubuğundan ilgili ekranı hedefle, fotoğraf boyutunu "small" yap; tam ekran uygulama (sunum/oyun) sırasında ipin gizlenme davranışını "Bring the line down" ayarından ihtiyacına göre kapat.
 - **Katkı/çeviri** → Çeviriler `Sources/Tendedero/Resources` altında `.lproj` klasörlerinde; PR göndermeden önce `swift scripts/check-strings.swift` ile eksik metin kontrolü çalıştır. Kaynaktan derleme: `scripts/build-app.sh` (Xcode şart değil, ad-hoc imza ile derlenir).
 
-## Alternatifler
-- **macOS yerleşik yüzen önizleme + masaüstü** — hiç araç kurmak istemiyorsan, sadece son görüntüye hızlı erişim yeterliyse.
-- **CleanShot X / Shottr / Xnip** — açıklama (annotation), kaydırmalı yakalama, OCR, bulut paylaşımı gibi gerçek "yönetim" ihtiyaçlarında; Tendedero yerine değil, yanına.
-- **Yoink / Dropover** — sadece görsel değil, her türlü dosya/içerik için genel "geçici raf" isteyenlere.
-- **Paste / Maccy** — ihtiyaç masaüstü temizliği değil, pano geçmişi ise.
-- **Clothesline (C#/WPF portu)** — Windows'ta aynı "çamaşır ipi" fikrini isteyenler için.
+Aynı uygulamadan arka arkaya üç ekran görüntüsü alın. İkinci görüntüyü bir belgeye sürükleyin ve belgenin içine gerçekten kopyalandığını kontrol edin. Görüntüyü üst şeritten kaldırdıktan sonra belgeyi yeniden açın. Dosya bağlantısının korunup korunmadığını bu şekilde görebilirsiniz. Birden fazla ekran kullanıyorsanız şeridin hangi ekranda açıldığını da deneyin.
 
 ## Karar özeti
 - ✅ **Kullan:** Çok ekran görüntüsü alıyor ve masaüstünün birikmesini istemiyorsan; görüntüyü hızlıca bir sohbete/dosyaya sürüklemek iş akışındaysa; ücretsiz, yerel, gizlilik dostu ve notarize bir araç arıyorsan.

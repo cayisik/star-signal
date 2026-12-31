@@ -58,10 +58,11 @@ Altyazı dosyasını sonradan güncellemek seslendirme zamanını değiştirmez.
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/doorlessai/explainer-video/blob/be559f988bb6f46134d199ba865d2df65f42a708/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [docs/CHANGELOG.md](https://github.com/doorlessai/explainer-video/blob/be559f988bb6f46134d199ba865d2df65f42a708/docs/CHANGELOG.md) ve [docs/CONTRIBUTING.md](https://github.com/doorlessai/explainer-video/blob/be559f988bb6f46134d199ba865d2df65f42a708/docs/CONTRIBUTING.md).
 
 ## Alternatifler
-Manim ile bir denklem dönüşümünün her matematik adımını tanımlayabilir, Remotion ile mevcut React bileşenlerinizi kullanabilirsiniz. Buradaki seçim ise bir anlatı metninin hem seslendirmeyi hem sahne sırasını yönlendirmesini istediğinizde anlamlı. Ekibinizin en sık değiştirdiği şeyin veri mi, anlatıcı metni mi, bileşen mi olduğuna bakın.
 
-- **Manim** — matematik animasyonları için.
-- **Remotion** — React ile video bileşenleri yazmak için.
+- **[cinecode](https://star-signal.winternai.workers.dev/repos/cinecode/)** — Bir filmi sahne sahne kodlamak ve her karenin nasıl çizildiğini ajanla birlikte değiştirmek isteyenler için uygun.
+- **[explainroo](https://star-signal.winternai.workers.dev/repos/explainroo/)** — yerel araçlarla anlatımlı video ve ürün demosu üreten kodlama ajanı iş akışı.
+- **[stickman-video-director](https://star-signal.winternai.workers.dev/repos/stickman-video-director/)** — AI ajanına tek mesajla çubuk adam (stickman) anlatım videosu çektiren Agent Skill.
+- **[true-story-video](https://star-signal.winternai.workers.dev/repos/true-story-video/)** — Birincil kaynaklardan kısa belgesel hazırlayan ajan becerisi.
 
 ## Karar özeti
 - ✅ **Kullan:** Sık güncellenen grafiklerle kısa videolar hazırlıyorsan.

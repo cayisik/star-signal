@@ -42,13 +42,6 @@ LearnHarness (Electron + Next.js) is an open-source desktop app that uses an AI 
 - **Working with PDFs/lecture notes:** Drag or attach notes into the window; the agent can crop slide figures and generate arrow-annotated visual explanations — cross-check critical claims against the original PDF.
 - **Development/plugins:** After `npm ci && npm run plugins:setup && npm run dev`, experiment by editing system prompts; start your own plugin from `docs/plugin-authoring.md` and `examples/plugins/`, and note `npm test` uses fixtures/fake providers without spending real API keys.
 
-## Alternatives
-- **Your own prompts + ChatGPT/Claude/DeepSeek** — if you want to understand a one-off topic without needing graph/session tracking: zero setup and simpler
-- **Khanmigo / Brilliant / Duolingo** — if you want ready-made curated content/pedagogy and don't care about bringing your own model or local data
-- **Anki** — if spaced repetition alone is enough rather than adaptive instruction
-- **MasteryHarness / twig / lukemxlr/learnharness** — if you dislike an upstream release or want your own deployment like a Proxmox server + iPad support (separate forks, same AGPL)
-- **agentmemory / claude-mem** — actually a different job: if you want cross-session memory for a coding agent; LearnHarness aims to teach.
-
 ## Verdict summary
 - ✅ **Use:** If you want a tutor app that starts "where your understanding stops," tracks across sessions, and keeps your data and keys on your device; if AGPL-3.0 works for you (personal/educational use); and if you want a fast-evolving tool with free model choice and plugin extensibility.
 - ❌ **Skip:** If you plan to embed it in a closed-source commercial product (AGPL); if you need maturity signals like plugin/file-format stability and low issue load (2 months old, 1,027 open items); if you don't want unsigned installers/SmartScreen warnings on Windows; if fully offline operation is mandatory; or if you don't want to install a heavy desktop/agent distribution just to ask a one-off question.

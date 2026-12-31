@@ -40,11 +40,7 @@ A curated directory of community-built plugins for DeepSeek Harness (`dsh`). It 
 - **When contributing:** Add only `data/plugins/<owner>__<repo>.yml`; never edit the README manually. Run `npm ci && node scripts/generate-readme.mjs` locally to pass CI validation beforehand, and quote descriptions containing `: `.
 - **Tool integration:** Don't parse the 6 MB README; consume jsDelivr `index.json`/`count.json` and the structured data under `data/`.
 
-## Alternatives
-- **dsh-market** — the unofficial marketplace UI recommended by this list, if you want search in Settings and one-click install/update
-- **Other community awesome lists** (e.g., `kejixiaoliang/awesome-dsh-plugins`, `SihanTeng/awesome-deepseek-harness-plugins`) — if you prefer a smaller list with different editorial filtering
-- **GitHub `topic:dsh-plugin` search and marketplace sites like dsh.so / dsh.deepseek404.com** — if you want raw discovery and per-site security scanning instead of a curated list
-- **Official `deepseek-ai/deepseek-harness` docs** — for DSH's own installation and API reference rather than plugin discovery
+Follow the directory entry to the plugin repository. Check the tested DeepSeek Harness version, file access and uninstall instructions. Record the release number if its documentation differs from the directory description. Enable only that plugin in a test profile. Once the new command appears, disable the plugin and reopen the same session. Lingering buttons or recurring startup errors point to compatibility problems worth investigating before rolling it out to the team. Save the error message with the plugin version.
 
 ## Verdict summary
 - ✅ **Use:** You're looking for plugins in DeepSeek Harness, need a broad and up-to-date community catalog, or want to consume a machine-readable plugin index for the DSH ecosystem—provided you're willing to inspect sources before installing and test unfamiliar or risky plugins in isolation.

@@ -54,12 +54,7 @@ Solo play opens as a separate HTML on a computer. Two-person Private drive needs
 - **Scenario:** Local play → **How to use:** Check that the HTML file's nearby assets came too. Turn internet off and open it in a new browser profile.
 - **Scenario:** Learning code → **How to use:** Change one car value and keep an old copy. Moving road geometry first creates rival and control faults together.
 
-## Alternatives
-- **SuperTuxKart** — If you want many tracks and local or online races.
-- **Godot** — If you will build a driving game in an editor.
-- **A Three.js vehicle example** — If you only want basic web driving physics.
-- **HexGL** — If you want a faster, science-fiction race in the browser.
-- **Rapier** — If studying a physics engine for your own web car is enough.
+Use the same car and starting point when racing a ghost. Compare corner entry and exit separately. Mark sections with frame rate drops.
 
 ## Verdict summary
 - ✅ **Use:** If you want calm, single-route browser driving and open game source.

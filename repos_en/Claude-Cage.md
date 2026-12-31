@@ -41,13 +41,6 @@ Runs Claude Code and Claude Desktop in a lightweight Debian 13 virtual machine (
 - **Least privilege on plugins:** Host plugins include permission declarations and approval dialogs; install only plugins you need, and choose "always allow" and MCP tool permissions deliberately.
 - **Stop and back up before updating:** Persistent workspace and session data live on the virtual disk; save tasks and stop any running agents before updating. Remember Linux updates require manual installation.
 
-## Alternatives
-- **agent-vm (sylvinus)** — the leaner base Cage originated from; if Claude Code + basic file isolation suffices and you don't want network/fingerprint management.
-- **zbateson/claude-cage** — if filesystem isolation, a git filter, and iptables-based allowlist/blocklist suffice (no sudo required, lighter).
-- **jcdentonintheflesh/claude-cage** — if you want a simple Docker-based sandbox locked to a single folder.
-- **Plain Lima / Docker + devcontainer** — if you already know this stack and want to build network, fingerprint, and mobile management yourself.
-- **Anthropic's official sandbox/permission mechanisms** — if a simple, officially supported boundary without platform-restriction concerns suffices and you don't need Cage's proxy and account management layer.
-
 ## Verdict summary
 - ✅ **Use:** You want heavy separation of Claude Code/Desktop from your host machine, a distinct exit IP and fingerprint, single-pane management of multiple Claude subscriptions, or session handoff from your phone; you already have a proxy node and can tolerate the fragility of 0.2.x releases.
 - ❌ **Skip:** You don't want proxy/account management and only need a simple file sandbox; you require a stable, API-settled production tool with low issue load; or you enforce isolating every project behind its own security boundary (projects in the same config share the same VM).

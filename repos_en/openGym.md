@@ -41,10 +41,7 @@ A comprehensive application designed to plan gym workouts, log sets, and track p
 - **AI coach is optional:** No AI service is called in the default setup. Leave `COACH_DISABLED=1` if not using it; if using it, enter only your own provider key following `docs/AI_COACH.md`. The MCP server is not included in the Docker image and is installed separately.
 - **Privacy settings:** Leave `AUDIT_IP=off` (default) and `ALLOW_GUEST=0`; use behind non-public HTTPS; enable `INTEGRATIONS_ALLOW_LAN` only if you want Home Assistant webhooks.
 
-## Alternatives
-- **Hevy / Strong** — if you want a mature mobile app and broad integrations without dealing with self-hosted setup (subscription, cloud data).
-- **wger** — if you prefer a Django-based, database-backed, multi-user open-source tracker with a more "classic server" architecture.
-- **FitNotes** — if an Android-only, completely offline, very lightweight logbook is enough (one of openGym's import sources).
+Check entries in kilograms and pounds for the same exercise when migrating records. Separate warm-up sets from working sets. Calculate the first week’s training volume manually and compare it with the displayed figure. Remove duplicate rows.
 
 ## Verdict summary
 - ✅ **Use:** If you want your data to stay on your own home server, want comprehensive workout logging + progress analytics, can set up Docker/HTTPS, and want a community-backed project with regular releases.

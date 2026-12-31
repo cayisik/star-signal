@@ -58,10 +58,9 @@ Bir görevde veri şeması, diğerinde arayüz değiştiğinde iki çalışmanı
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/ThreeDotsLabs/bento/blob/6d609c07da6cf4af5006776958286d14beb0d565/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [CONTRIBUTING.md](https://github.com/ThreeDotsLabs/bento/blob/6d609c07da6cf4af5006776958286d14beb0d565/CONTRIBUTING.md) ve [SECURITY.md](https://github.com/ThreeDotsLabs/bento/blob/6d609c07da6cf4af5006776958286d14beb0d565/SECURITY.md).
 
 ## Alternatifler
-Git worktree komutlarını zaten kullanan bir ekipte yeni aracın katkısı dizin oluşturmaktan çok çoklu işlerin izlenmesinde ortaya çıkabilir. Bir hafta boyunca bekleyen onayları ve unutulan çalışma dizinlerini sayın. VS Code üzerinden yürüttüğünüz mevcut inceleme adımlarının kaçını koruyabildiğinizi de not edin.
 
-- **Git worktree** — dizinleri terminalden kendiniz yönetmek için.
-- **VS Code** — mevcut eklenti düzeninizi korumak için.
+- **[orca](https://star-signal.winternai.workers.dev/repos/orca/)** — birden fazla kodlama ajanını paralel çalıştırıp yönetmeye yarayan açık kaynak ajan IDE'si.
+- **[t3code](https://star-signal.winternai.workers.dev/repos/t3code/)** — Claude Code, Codex ve diğer kodlama ajanlarını her cihazdan yöneten açık kaynak kontrol düzlemi.
 
 ## Karar özeti
 - ✅ **Kullan:** Linux veya Apple Silicon Mac’te birkaç ajanın değişikliklerini tek ekrandan incelemek istiyorsan.

@@ -53,11 +53,10 @@ An SEO auditing plugin/skill pack written for Claude Code. It consists of 26 sub
 Related source — [PRIVACY.md](https://github.com/AgriciDaniel/claude-seo/blob/63e1a5905c709e2149f0143d6c29b67892baa140/PRIVACY.md).
 
 ## Alternatives
-- **Screaming Frog / Sitebulb** — crawl-based technical SEO auditing; deterministic and mature.
-- **Ahrefs / Semrush** — backlink, keyword, and competitor analysis; platforms rather than agents.
-- **Lighthouse CI** — performance/accessibility gate; non-SEO but measurable.
-- **Google Search Console API** — real indexing and query data; should be the primary source in every audit.
-- **Your own Python scripts + GSC API** — if you want narrow scope and full control.
+
+- **[geo-check](https://star-signal.winternai.workers.dev/en/repos/geo-check/)** — A zero-dependency auditor that scores sites for search engines and AI crawlers.
+- **[open-seo-mcp-claude-skills](https://star-signal.winternai.workers.dev/en/repos/open-seo-mcp-claude-skills/)** — SEO/GEO audit, keyword, and rank-tracking skills for Claude (live data comes from Ryze's paid MCP connector).
+- **[openaeo](https://star-signal.winternai.workers.dev/en/repos/openaeo/)** — An agent skill for auditing product recommendations and citations in AI answers.
 
 ## Verdict summary
 - ✅ **Use:** If you use Claude Code and want a repeatable SEO audit checklist, and have time to verify findings with primary tools.

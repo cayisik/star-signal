@@ -59,13 +59,6 @@ Testin üç parçası vardır: olası eylemler, uygulamanın o anki durumu ve hi
 - **Senaryo:** Uzun arama → **Nasıl kullanılır:** Gece çalışmasında süreyi, bulunan yeni durum sayısını ve tekrar anahtarlarını sakla. Aynı testin ertesi gün başka sonuç vermesi hata değil, yeni bir sıranın denenmesi olabilir.
 - **Senaryo:** Uygun hedef → **Nasıl kullanılır:** Önce daha önce gerçekten yaşanmış bir yarış hatasını seç. Araç bilinen sorunu bulamıyorsa modelini düzeltmeden geniş taramaya geçme.
 
-## Alternatifler
-- **fast-check** — TypeScript'te yalnız rastgele girdili test yetiyorsa.
-- **Loom** — Sadece Rust iş parçacığı sıralarını inceleyeceksen.
-- **k6** — Doğruluk değil, yük altında hız ölçeceksen.
-- **Stryker** — Eşzamanlılık değil, mevcut testlerin koddaki küçük hataları yakalayıp yakalamadığını ölçecekse.
-- **Jepsen** — Dağıtık veritabanını ağ bölünmesi altında derinlemesine sınamak gerekiyorsa.
-
 ## Karar özeti
 - ✅ **Kullan:** "Bazen oluyor" denen hataları aynı sırayla yeniden üretip düzeltmek istiyorsan.
 - ❌ **Kullanma:** Windows ana ortamınsa, yalnız yük testi gerekiyorsa veya sistemin kurallarını yazacak zamanın yoksa.

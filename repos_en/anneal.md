@@ -57,13 +57,6 @@ The receipt answers three questions: which rule was proved, what was accepted as
 - **Scenario:** Choosing a tool → **How to use:** Examine one small `unsafe` function with a Miri test, Kani check and Anneal. Record which finds each fault before spreading one tool across the repo.
 - **Scenario:** Alpha release → **How to use:** Update in a separate branch, compare the old receipt with the new assumption list and merge only after explaining differences.
 
-## Alternatives
-- **Kani** — If you want bounded model checking without writing Lean.
-- **Verus** — If you want to write specifications inside Rust code.
-- **Miri** — If finding undefined behavior in running tests is enough.
-- **Creusot** — If you want pre- and postconditions on Rust functions with another proof system.
-- **Prusti** — If you will compare Rust verification with an older academic tool.
-
 ## Verdict summary
 - ✅ **Use:** If your team knows Lean and is studying a small, critical Rust function in depth.
 - ❌ **Skip:** If you want automatic security approval, quick setup, or a mature tool covering all of Rust.

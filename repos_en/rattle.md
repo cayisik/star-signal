@@ -55,11 +55,7 @@ Weaken a precondition and identify which callers benefit. Does the body still kn
 
 **Scope.** We inspected [README.md](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance.
 
-## Alternatives
-Verus keeps verification close to an existing Rust product. Lean permits a theorem independent of the implementation language. Rattle illustrates how a contract travels through representations toward a machine model. Restrict a term project to one function and one environmental assumption.
-
-- Verus — proofs over Rust code
-- Lean — general theorem proving
+After tightening a function precondition, check compiler output for existing callers that fail to satisfy the new proof obligation.
 
 ## Verdict summary
 - ✅ **Use:** You study compiler proofs on trusted examples.

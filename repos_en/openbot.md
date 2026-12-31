@@ -43,12 +43,10 @@ OpenBot gives each AI agent a separate computer: its own Chromium browser, its o
 - **Scenario:** Multi-Bot setup and version tracking → **How to use:** Define coworkers as YAML configs under `examples/fintech/` rather than code (one Bot = one job), schedule routines on a 15-minute cadence floor, and gate external write steps behind approval. Pin images to tags like `:v0.2.0` instead of `:latest`; establish a fork strategy to merge upstream regularly.
 
 ## Alternatives
-- **Browser Use / Playwright MCP** — if you only want browser automation without the governance, multi-user, and audit overhead.
-- **OpenClaw / Goose** — personal, single-user local agent if you don't want to stand up this much infrastructure.
-- **Claude Cowork / Grok Bot** — turnkey hosted experience with zero ops, if keeping sessions and data with the vendor is acceptable.
-- **LangGraph Platform / CrewAI / Mastra** — if an agent runtime is enough and you're willing to build browser isolation + policy + audit yourself.
-- **E2B / Daytona** — if you only want sandboxed "computer" infrastructure and plan to write the gateway yourself.
-- **Dify / Flowise / n8n** — if you want to build workflows/chatbots and don't need computer-use or per-Bot isolation.
+
+- **[OpenDots](https://star-signal.winternai.workers.dev/en/repos/OpenDots/)** — Open-source skeleton for always-on AI coworkers with their own computers.
+- **[rakazo](https://star-signal.winternai.workers.dev/en/repos/rakazo/)** — an open-source, self-hosted AI teammate platform that gives every bot its own computer and memory.
+- **[openmuse](https://star-signal.winternai.workers.dev/en/repos/openmuse/)** — self-hostable personal agent with its own browser, terminal, and files.
 
 ## Verdict summary
 - ✅ **Use it if:** You want self-hosted, auditable, policy-controlled AI employees inside your organization; have a platform engineer to operate Docker/K8s; already have agents speaking AG-UI; your security team wants answers to "which rule blocked this, where did the data go"; and you have tolerance for alpha software.

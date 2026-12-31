@@ -52,10 +52,8 @@ The model stands out for its "looped" design: the middle 8 layers of the 24-laye
 - **Scenario:** Vocals in your language → **How to use:** Generate the same lyrics with three seeds, listen to difficult sounds, then repair the best version by editing a section.
 
 ## Alternatives
-- **music-skill** — If you do not need vocals and want instrumental music whose every note you can edit as MIDI.
-- **Suno** — If you want to generate songs in the cloud without installing anything.
-- **MusicGen** — If a small, well-known open model is enough for research.
-- **YuE2** — If you want to compare the open model that ranks second in the same quality test.
+
+- **[music-skill](https://star-signal.winternai.workers.dev/en/repos/music-skill/)** — an agent skill that writes every note itself and performs editable instrumental music on sampled instruments and synthesizers.
 
 ## Verdict summary
 - ✅ **Use:** If you have a suitable graphics card or an Apple silicon Mac and want to generate vocal drafts locally and fix them section by section.

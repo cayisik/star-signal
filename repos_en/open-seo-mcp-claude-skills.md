@@ -39,11 +39,9 @@ A set of 8 Claude "skills" (`SKILL.md` instruction files) published by Ryze AI c
 - **Mixing with your own connector:** You can technically keep the skills strictly as instructions and pair them with your own DataForSEO/GSC MCP server so you aren't tied to a Ryze subscription.
 
 ## Alternatives
-- **Official or open-source google-search-console / GA4 MCP servers** — if you want to connect directly with your own Google credentials without an intermediary subscription
-- **claude-seo (AgriciDaniel)** — if you want broader SEO audit instructions and tools without tying yourself to an MCP connector/subscription
-- **DataForSEO MCP + your own key** — if you want to pull keyword/backlink/SERP data through your own API account with no intermediary markup
-- **Semrush / Ahrefs** — if a turnkey UI, competitor tracking, and team sharing are the priority (pricier, not embedded in Claude)
-- **Other Ryze AI repos** (`ryze-ai-agent-seo-skills`, `ryze-ai-agent-google-search-console-mcp`) — if a narrower Search Console-focused skill set from the same provider is enough
+
+- **[claude-seo](https://star-signal.winternai.workers.dev/en/repos/claude-seo/)** — technical SEO, GEO/AEO, and site audits inside Claude Code with 26 sub-skills and 19 agents.
+- **[geo-check](https://star-signal.winternai.workers.dev/en/repos/geo-check/)** — A zero-dependency auditor that scores sites for search engines and AI crawlers.
 
 ## Verdict summary
 - ✅ **Use:** If you do SEO/GEO analysis with Claude Code and already have access to the Ryze ecosystem (or a trial plan); or if you want to use the skills strictly as Markdown instructions with your own metrics/CSV exports; if you want ready-made, readable, MIT-licensed workflow templates.

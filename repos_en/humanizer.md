@@ -62,8 +62,9 @@ Related source — [SKILL.md](https://github.com/blader/humanizer/blob/897c4c2d4
 **Scope.** We inspected [README.md](https://github.com/blader/humanizer/blob/897c4c2d4ba6af94e842382c0a1df9fea419e121/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [CHANGELOG.md](https://github.com/blader/humanizer/blob/897c4c2d4ba6af94e842382c0a1df9fea419e121/CHANGELOG.md).
 
 ## Alternatives
-- **No AI Slop** — if you want a "detect without touching" workflow that reports patterns before rewriting.
-- **Built-in agent editing** — if you only need to polish a few sentences without installing a separate skill.
+
+- **[anti-slop](https://star-signal.winternai.workers.dev/en/repos/anti-slop/)** — Use one set of rules to flag generic patterns in both interface design and written copy.
+- **[no-ai-slop](https://star-signal.winternai.workers.dev/en/repos/no-ai-slop/)** — Agent skill that strips 20+ AI writing clichés without flattening the author's voice.
 
 ## Verdict summary
 - ✅ **Use:** If you want to make an AI draft clearer and less formulaic for human readers; review the output manually for Turkish text.

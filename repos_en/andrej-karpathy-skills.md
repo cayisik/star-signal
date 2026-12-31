@@ -54,10 +54,8 @@ A single `CLAUDE.md` file. It contains rules derived from Andrej Karpathy's obse
 Related source — [EXAMPLES.md](https://github.com/multica-ai/andrej-karpathy-skills/blob/2c606141936f1eeef17fa3043a72095b4765b9c2/EXAMPLES.md).
 
 ## Alternatives
-- **Your own `CLAUDE.md` / `AGENTS.md` file** — project-specific, full control; highest return.
-- **superpowers / ECC** — broader behavior and workflow systems.
-- **Anthropic's official skills** — clear licensing, maintained, safe for production.
-- **Prompt guides from OpenAI/Google** — similar principle-level advice, openly licensed.
+
+- **[ponytail](https://star-signal.winternai.workers.dev/en/repos/ponytail/)** — Use a single instruction file to encourage an agent to look for simpler solutions before writing more code.
 
 ## Verdict summary
 - ✅ **Use:** For drawing inspiration and adapting well-diagnosed principles when writing your own agent behavior file; as long as you handle the license situation so it doesn't block commercial use.

@@ -55,11 +55,6 @@ Related source — [app-store-optimization/HOW_TO_USE.md](https://github.com/ali
 
 **Scope.** We inspected [README.md](https://github.com/alirezarezvani/claude-code-aso-skill/blob/94148561f173a917b45f8fd125e3025fa25cba85/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [.claude/INSTALL.md](https://github.com/alirezarezvani/claude-code-aso-skill/blob/94148561f173a917b45f8fd125e3025fa25cba85/.claude/INSTALL.md), [.github/CONTRIBUTING.md](https://github.com/alirezarezvani/claude-code-aso-skill/blob/94148561f173a917b45f8fd125e3025fa25cba85/.github/CONTRIBUTING.md) and [.github/SECURITY.md](https://github.com/alirezarezvani/claude-code-aso-skill/blob/94148561f173a917b45f8fd125e3025fa25cba85/.github/SECURITY.md).
 
-## Alternatives
-- AppTweak or Sensor Tower — when paid, comprehensive ASO and competitive intelligence data is required.
-- App Store Connect and Google Play Console — to verify first-party performance data for your own app.
-- Manual ASO research + Claude — when you want tighter, step-by-step control.
-
 ## Verdict summary
 - ✅ **Use if:** You want to generate ASO drafts and task checklists within the Claude ecosystem; verify outputs against live store data.
 - ❌ **Skip if:** You expect exact search volume/ranking telemetry or market intelligence on par with paid professional ASO platforms.

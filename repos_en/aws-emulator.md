@@ -47,12 +47,7 @@ AWS Emulator is a server/program that responds locally to APIs for over 200 AWS 
 
 Related source — [Cargo.toml](https://github.com/aws/aws-emulator/blob/91f0f5360c5cb9ecd578e122f5ae585c0f6ed45e/Cargo.toml).
 
-## Alternatives
-- **LocalStack** — if you want a more mature, broadly community-backed emulator with closer IAM behavior (has paid tiers)
-- **Moto** — if you want a lightweight, importable Python library for mocking AWS in tests
-- **fakecloud** — if you prefer an open-source, lightweight LocalStack alternative
-- **Real AWS sandbox account (ephemeral stack)** — if you need to test IAM, cross-region, and production behavior faithfully
-- **Using `aws-emulator` + real AWS together as AWS's own test tool** — if you want both fast local loops and pre-release real-cloud verification
+Record the service endpoints used in tests and verify in network logs that no requests reached a live cloud account.
 
 ## Verdict summary
 - ✅ **Use:** You want free, account-free frequent testing locally or in CI; the services you use have strong fidelity scores; you want isolated embedded tests in Rust; or you want an officially AWS-backed tool with no licensing restrictions.

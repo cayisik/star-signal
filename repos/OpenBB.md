@@ -44,13 +44,7 @@ OpenBB, kamuya açık (public) veriyi tek bir Python arayüzünde toplayan bir A
 - **Senaryo:** Ajan entegrasyonu → **Nasıl kullanılır:** MCP sunucusunu yalnızca gerekli veri uçlarıyla aç; canlı veri yerine önbellekli/read-only kullanım tercih et.
 - **Senaryo:** Sürüm yükseltme → **Nasıl kullanılır:** `develop` yerine sürümlü paket kullan, yükseltmeden önce kendi test setini çalıştır (v5 ve Python 3.10 düşürülmesi bunu zorunlu kılıyor).
 
-## Alternatifler
-- **yfinance / pandas-datareader** — sadece ücretsiz fiyat verisi yeterliyse daha hafif.
-- **Financial Modeling Prep / Polygon / Databento** — doğrudan sağlayıcı API'si; ODP katmanı olmadan daha az soyutlama, daha çok kontrol.
-- **Microsoft Qlib** — nicel araştırma ve backtest; veri katmanı değil araştırma çerçevesi.
-- **Vibe-Trading / TradingAgents** — veri + ajan + backtest birlikte; LLM maliyetini göze alıyorsan.
-- **Bloomberg / Refinitiv** — kurumsal, ücretli ve lisanslı veri; PIT ve düzeltme garantisi istiyorsan.
-- **pandas-datareader + kendi cache'in** — küçük ekipler için en düşük sürtünmeli yol.
+İki sağlayıcıdan aynı tarih aralığına ait fiyatları alırken işlem para birimini, borsa saat dilimini ve bölünme düzeltmesini kaydedin. Tatil gününde eksik satırla sıfır değeri birbirinden ayırın. Birleştirme işleminden önce birkaç tarihi ham yanıttan elle kontrol edin. Sonuçları başka bir tabloya aktarıyorsanız sütun adlarının yanında sağlayıcının adını ve verinin çekildiği zamanı da saklayın.
 
 ## Karar özeti
 - ✅ **Kullan:** Çok kaynaklı finansal veriyi tek arayüzde toplamak, Python/Excel/Workspace/MCP arasında paylaşmak ve açık kaynak çekirdek üzerine kendi verini eklemek istiyorsan.

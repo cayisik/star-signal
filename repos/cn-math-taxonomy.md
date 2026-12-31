@@ -41,13 +41,6 @@
 - **Senaryo: farklı ders kitabı baskısını eşlemek** → `data/mappings/` altındaki varyant dosyalarını (ör. `hukeji-math-junior.json`, `beijing-math.json`) incele, kendi baskını `docs/edition-mappings.md` kurallarına göre ekle; yeni id uydurma, `id-aliases.json` ile geriye uyumu koru.
 - **Senaryo: ticari ürün planı** → CC BY-NC 4.0 nedeniyle önce issue üzerinden veya README'deki e-posta/X ile yazılı izin al; alternatif olarak açık lisanslı türevlere bak (lisanslarını kendin doğrula).
 
-## Alternatifler
-- **sijie-yin/pure-math-taxonomy** — Bu depodan türetilmiş, matematik/Çince/İngilizce/fizik odaklı "temiz" sürüm; daha küçük ve sade veriyle başlamak istiyorsan (açıklamasında upstream'i "MIT" diye anıyor; bu repodaki lisans CC BY-NC 4.0, türev lisansı kullanmadan önce doğrula)
-- **haojing8312/cn-k12-math-knowledge-graph** — Yalnız 1–9. sınıf Çin matematik ön koşul grafiği ve 3B gezinti isteyene daha odaklı seçenek
-- **os-taxonomy (açık K–12 müfredat grafiği)** — Çin dışı (uluslararası) müfredat ve İngilizce içerik gerekiyorsa bu Çin odaklı veri seti yerine bakılmalı
-- **Kendi veri setin + `validate.py` kalıbı** — Lisans/ticari kullanım tamamen senin kontrolünde olsun istiyorsan: topoloji kurallarını bu repodaki doğrulama yaklaşımından esinlenip kendi içeriğini üret
-- **Khan Academy / EdGraph türü ticari müfredat servisleri** — Hazır API ve öğretmen denetimli içerik önceliksli; bu repodaki AI üretimi veriyi doğrulamak istemeyen ekipler için
-
 ## Karar özeti
 - ✅ **Kullan:** Çince K–12 içeriği için bilgi grafiği/ön koşul verisi arıyorsan; bütçesi sıfır, JSON tabanlı, kendi denetimini yapacak teknik ekip varsa; ticari olmayan araştırma, prototip, eğitim aracı veya LLM RAG bağlamı kuracaksan; tarihli sürüm ve doğrulama betikleriyle şeffaf kaynak istiyorsan.
 - ❌ **Kullanma:** Ücretli uygulama/kurs gibi ticari kullanım düşünüyorsan (CC BY-NC 4.0, ayrı izin şart); öğretmen onaylı, hazır soru bankasını olduğu gibi üretime alacaksan; Türkçe/İngilizce hazır müfredat arıyorsan; hazır web/diagnostik uygulama kodu bekliyorsan (özel depoya taşındı); düşük yıldız/az bilinen farklı bir proje arıyorsan bu proje 11 bin yıldızlı ve topluluk ilgisi yüksek.

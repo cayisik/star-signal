@@ -43,11 +43,9 @@
 - **Scenario:** After running the humanizer → **How to use:** Always read the output of `python3 skills/ig-human/humanize.py draft.txt --report`: edge-case bugs like a dangling "And!" or altered handles/disclosures can slip through; diff with `detect.py before.txt after.txt`, but don't treat the score as a guarantee—cleaned drafts still stayed FLAGGED in external testing.
 
 ## Alternatives
-- **sergebulaev/instagram-skills** (~1,058★, MIT, active) — if you want Claude Code + Codex support or an option to publish via Publora (a third-party service); Jake's set is writing-only.
-- **postzen-dev/instagram-agent-skill** (~119★) — the same set wired to PostZen; if you want actual publishing/comments/DMs/analytics, at the cost of requiring a service account + Business/Creator account.
-- **Jakeschincariol/linkedin-agent-skill** (same author) — if your platform is LinkedIn; 21-formula hooks + the same humanizer pattern.
-- **Meta Content Publishing API (official)** — if auto-publishing is truly required, this is the right path; requires a Meta developer app, linked Page, and app review—no skill can grant this for you.
-- **Schedulers like Buffer / Later / Metricool** — if your job is only planning/scheduling, you don't need a writing skill; handle content creation separately.
+
+- **[content-skills](https://star-signal.winternai.workers.dev/en/repos/content-skills/)** — Free seven-part agent skill pack for writing hooks, scripts, and ideas for TikTok, Reels, and Shorts.
+- **[hook-kutuphanesi](https://star-signal.winternai.workers.dev/en/repos/hook-kutuphanesi/)** — A guide to choosing among 82 Turkish opening patterns for X posts, YouTube titles and short videos.
 
 ## Verdict summary
 - ✅ **Use:** You have Claude Code (paid plan), run a solo account producing Reels/captions, and want to kill weak hooks before filming along with beat/caption linting and swipe research. Worthwhile if you fill out voice.md and review every output yourself before posting.

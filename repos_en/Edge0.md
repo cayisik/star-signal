@@ -42,11 +42,8 @@ Edge0 is an inference framework for sparse (MoE) large language models that keep
 - **Upgrade discipline:** Because configuration changes between versions, pin a working version (tag/commit); run `ctest --preset cpu -L "L0|L1"` on your build and verify platform bugs from open issues (#322, #244) on your hardware.
 
 ## Alternatives
-- **llama.cpp / Ollama** — if the model fits in memory (≤32B class) or <35B suffices: mature, easy to set up, broad hardware support
-- **vLLM / SGLang** — for server-class GPUs and high concurrency; no need for desktop weight streaming
-- **Strata (Niko1221) / other GGML-based engines** — the foundation Edge0 forked from; fewer layers if you do not need Edge0's own models and latent MoE support
-- **MLX / MLX-LM (Apple Silicon)** — for models that fit in Mac memory alone; Edge0's Mac path is also Metal/MLX-based
-- **Qwen3.8-Flash-Next / Qwen3.8-27B directly** — quality baseline and smaller model reported in independent tests to match or beat 120B
+
+- **[magnitude](https://star-signal.winternai.workers.dev/en/repos/magnitude/)** — open-source inference engine that tiers models across GPU, RAM, and SSD to run on everyday Macs and PCs.
 
 ## Verdict summary
 - ✅ **Use:** You want to try a 120B–145B-class sparse model on an existing single 24 GB NVIDIA card or 64 GB Apple Silicon Mac; you are experimenting with local/offline agents and research; and you accept breaking changes and the responsibility of building and benchmarking it yourself.

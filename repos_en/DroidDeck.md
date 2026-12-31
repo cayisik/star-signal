@@ -38,12 +38,7 @@ DroidDeck runs as its own launcher on Android and uses a bundled Linux runtime +
 - **Update discipline:** Read the release notes (`docs/releases`) before updating; hold off on automatic component/driver updates while holding active save states. If you hit an issue, share `Share logs` output in Discord `#bug-reports`.
 - **Store and recomp usage:** Only link Epic/GOG/Xbox accounts you own; in the Recomp tab, only pick ports of games you own from the curated list—don't download external sources/ROMs.
 
-## Alternatives
-- **Winlator** — if you want a classic rootless Wine-based Windows-on-Android solution with broader device compatibility and don't care about the Steam UI
-- **GameHub / GameNative** — if broader GPU support and lightweight, per-game launching are enough
-- **Armada OS** — if you want deeper Steam integration that requires flashing a Linux-based OS onto the device (root/bootloader)
-- **Moonlight / Sunshine** — if streaming from a powerful local PC works for you and you want to avoid heat/battery/storage issues altogether
-- **Steam Deck / Windows handheld** — if compatibility and stability are top priorities and you can justify the hardware cost
+Record free space before installing a game and measure it again after setting up the runtime. Restart the game to check that saves and controller mappings persist.
 
 ## Verdict summary
 - ✅ **Use:** If you have a Snapdragon 8 Gen 1+ (Adreno 730+) phone or handheld, want to play your Steam library offline without rooting, can tolerate setup friction and thermals, and are willing to contribute/give feedback to a fast-moving open-source project.

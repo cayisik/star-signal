@@ -48,11 +48,11 @@ Superpowers is a set of composable skills and bootstrap instructions that push a
 
 ## Alternatives
 
-- **OpenSpec / spec-driven development tools** — when you want a written spec first and a lightweight contract independent of the agent flow, without mandatory TDD and review.
-- **BMAD-METHOD or an in-house prompt runner** — when you want the process fully embedded in your own CI and ticket system instead of relying on a community marketplace.
-- **Plain Claude Code/Codex sessions (CLAUDE.md + AGENTS.md)** — when you want low token budget and maximum speed, and you already enforce process discipline with your own files.
-- **Aider + git commit flow or your own test-first runner** — when you want a model-agnostic, deterministic red/green loop built with your own repo tooling.
-- **End-to-end agent platforms like GitHub Copilot Workspace / Devin** — when you want a managed solution with an SLA rather than a self-installed plugin.
+- **[101-percent-of-astra-6.3](https://star-signal.winternai.workers.dev/en/repos/101-percent-of-astra-6.3/)** — 16 Codex skills and a separate Astra profile.
+- **[agent-skills](https://star-signal.winternai.workers.dev/en/repos/agent-skills/)** — software lifecycle skills for AI coding agents.
+- **[ECC](https://star-signal.winternai.workers.dev/en/repos/ECC/)** — Configure agent skills, session memory and security checks together.
+- **[aegis](https://star-signal.winternai.workers.dev/en/repos/aegis/)** — method pack that gives coding agents architectural awareness and evidence-based "done" discipline.
+- **[skills](https://star-signal.winternai.workers.dev/en/repos/skills/)** — small, adaptable agent skills for engineering and workflows.
 
 ## Verdict summary
 

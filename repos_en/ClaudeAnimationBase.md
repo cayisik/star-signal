@@ -51,12 +51,7 @@ Built on p5.js and p5.brush, this starter kit bundles 31 preset emotion poses fo
 
 Related source — [ANIMATION_GUIDE.md](https://github.com/JohnHeibel/ClaudeAnimationBase/blob/0ac8bf2b31942376cb6b8c4074715595d512acd2/ANIMATION_GUIDE.md).
 
-## Alternatives
-- **Remotion** — data-driven, deterministic video generation with React/TypeScript; lacks the hand-painted aesthetic.
-- **Manim** — mathematical/explainer animations; not suited for character acting.
-- **Blender + Grease Pencil** — true 2D drawing feel and full camera control; done manually rather than generated via agent-written code.
-- **p5.brush (standalone)** — just the brush library; no character, emotion, or rendering infrastructure.
-- **Runway / Pika / Sora** — video diffusion; this repo is better suited when you need frame-by-frame control and a consistent character.
+Play the motion from the front and the side. Watch for foot sliding as the pose changes.
 
 ## Verdict summary
 - ✅ **Use:** You want to prototype short, stylized, hand-painted 2D cartoons using a capable agent like Claude Code, and want a solid starting point to learn or fork the pipeline.

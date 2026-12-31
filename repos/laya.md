@@ -41,11 +41,9 @@ Laya bir dil modeli gibi metin yazmıyor; verdiğin metni (talep, e-posta, ilan,
 - **Senaryo:** Çok dilli trafik → Router'ın alfabe tespitine güven ama kendi dillerinde smoke test yaz; olumsuzlama ve boolean etiket tuzağını (#377) kendi promptlarınla doğrula. Portekizce yönlendirme regresyonu gibi dil bazlı kırılmalar sürümle gelebiliyor.
 
 ## Alternatifler
-- **Jev (TypeSafe)** — sıfır kurulumda ve geniş seçenek setinde daha iyi (bağımsız testte 0,907'ye karşı 0,686 classic encoder için; Banking77 0,870'e karşı 0,425); kapalı, API, veri ABD'de kalıyor.
-- **Küçük LLM + kısıtlı çözümleme (Qwen2.5-1.5B PCD 0,605)** — çok adımlı akıl yürütme ve esneklik gerektiğinde; yavaş, üretimde halüsinasyon riski, kalibrasyon yok. vegaml modu da aynı ailenin içinden dondurulmuş okuyucu seçtiriyor.
-- **Kendi ModernBERT/DeBERTa + sınıflandırma başlığı** — tam kontrol ve en iyi maliyet/performans; ML mühendisliği ve bakımı sana kalır.
-- **SetFit / embedding + kNN** — az etiketle hızlı sınıflandırma; tipli çok soru, olasılık kalibrasyonu ve router yok.
-- **LLM-as-judge API (GPT/Claude)** — sıfır kurulum ve geniş kapsam; yavaş, pahalı, deterministik değil ve aynı soruya farklı cevap verebilir.
+
+- **[kev](https://star-signal.winternai.workers.dev/repos/kev/)** — Qwen tabanlı, kendi cihazında çalıştırıp eğitebileceğin açık kaynak karar (decision) modeli ailesi.
+- **[vegaml](https://star-signal.winternai.workers.dev/repos/vegaml/)** — Donmuş bir dil modeli + küçük bir fizik motoruyla, önceden tiplenmiş kararlar üreten Python kütüphanesi.
 
 ## Karar özeti
 - ✅ **Kullan:** Etiketli verin ve en az bir T4 sınıfı GPU'n varsa; yüksek hacimli, dar ve yapılandırılmış kararları (triyaj, yönlendirme, puanlama, spam/phishing) kendi altyapında, token ücreti ödemeden ve olasılık + "emin değilim" çıktısıyla almak istiyorsan. Fine-tune ve kalibrasyon için birkaç mühendislik günü ayırabiliyorsan.

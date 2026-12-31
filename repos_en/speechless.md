@@ -53,12 +53,6 @@ Track names and dates separately. One wrong word out of a hundred can still chan
 
 **Scope.** We inspected [README.md](https://github.com/andytyler/speechless/blob/4daee8985574f964437d9e2fedc8a8fbed4e52a6/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance.
 
-## Alternatives
-Compare correction time against macOS Dictation when speech is possible. MacWhisper uses existing audio, so different input information complicates direct error comparisons.
-
-- **macOS Dictation** — for speaking aloud without facing a camera.
-- **MacWhisper** — for transcribing existing audio recordings.
-
 ## Verdict summary
 - ✅ **Use:** If you want to draft short English messages quietly on an Apple silicon Mac and can review the output.
 - ❌ **Skip:** If you need Turkish dictation, Intel Mac support or a transcript without review, or cannot grant camera access.

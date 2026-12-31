@@ -57,13 +57,6 @@ The collection is not one ready film engine. Because examples may carry their ow
 - **Scenario:** Adding sound → **How to use:** Write frame numbers for visual events first, then place short sounds from that list. Do not assume sound stays correct when the edit changes.
 - **Scenario:** Team review → **How to use:** Write the one feeling you want before looking at frames. Judge three styles against that sentence instead of selecting only technical display.
 
-## Alternatives
-- **cpp-motion-guide** — If you want to learn camera movement first.
-- **Blender** — If you want to edit scenes in a visual interface.
-- **hyperframes** — If making motion text and product videos in HTML suits you better.
-- **Manim** — If math and teaching graphics matter more than a 3D film look.
-- **Three.js** — If a short scene must be interactive on a web page.
-
 ## Verdict summary
 - ✅ **Use:** If you will make a C++ short film with an agent and want to start from code for a finished look.
 - ❌ **Skip:** If you use only Windows, do not want to compile code, or need a long-form editor.

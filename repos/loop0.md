@@ -39,11 +39,7 @@ LOOPØ (loop0), WHOOP tarzı kapalı bilek bantlarının aksine ham veriyi sizde
 - **Senaryo:** Ham veriyle kendi analizin → **Nasıl kullanılır:** SDK (Python/JS/Dart) ile Bluetooth'tan bağlanıp 512 MB NAND'daki ham sinyali indirin; puanlar uygulamadan değil, açık formüllü skor kodundan üretilir
 - **Senaryo:** PCB üretimi → **Nasıl kullanılır:** EasyEDA projesini (`Loop0.epro2`) içe aktarın; her kart için Gerber/BOM/konum dosyalarını üreticinin sınırlarına göre doğrulayın (JLCPCB/PCBWay kuralları repoda belirtilmiş), ilk üretimde toleransları üreticiyle netleştirin
 
-## Alternatifler
-- **WHOOP 5.0** — Hazır, su geçirmezliği ve pil ömrü kanıtlı, üyelikli bir ürün istiyorsanız; ham veri vermez, puana kilitlenir
-- **Garmin / Polar / Oura** — Tıbbi olmayan ama olgun uyku/iyileşme puanları ve mobil ekosistemi yeterliyse; ham sinyal ve açık kartlar yok
-- **bitalino / Biotester gibi araştırma kitleri** — Hemen kullanıma hazır ECG/EMG araştırma donanımı istiyorsanız; bileklik formu ve 23 günlük kayıt yok
-- **Kendin yap ESP32/nRF tabanlı nabız sensörü projeleri** — Daha basit ve ucuz prototip yeterliyse; ECG, deri sıcaklığı ve bu seviyede belgeli üretim paketi yok
+Ham kayıtları karşılaştırırken bilekliğin takıldığı kolu, kayıt başlangıcını ve hareketli bölümleri not edin. Dosyadaki zaman damgaları arasında boşluk olup olmadığını inceleyin. Sensörün veri göndermediği aralıkları sıfır ölçüm gibi çizmek grafikte yanıltıcı düşüşler oluşturur.
 
 ## Karar özeti
 - ✅ **Kullan:** Ham nabız/ECG/hareket verinizi puanlara değil kendi analizinize ayırmak, baskı/üretim dosyaları dahil açık bir bilek bandını kendiniz üretmek ya da üzerine yazılım/SDK geliştirmek istiyorsanız.

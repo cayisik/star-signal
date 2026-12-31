@@ -49,10 +49,8 @@
 İlgili kaynak — [bin/lintapple.ts](https://github.com/gholtzap/lintapple/blob/51a45863b960376aa54323d021bde0a206566e0d/bin/lintapple.ts).
 
 ## Alternatifler
-- **axe-core / Lighthouse CI** — erişilebilirlik ve performans odaklı; tasarım sistemi kuralların yoksa önce bunlar
-- **ESLint (jsx-a11y) / Stylelint** — kod seviyesinde statik denetim; render edilmiş UI'ı ölçmez ama daha hızlı ve ucuz
-- **Chromatic / Percy / Playwright toHaveScreenshot** — görsel regresyon (piksel karşılaştırma); "değişti mi" sorusuna cevap verir, "kurala uygun mu"ya değil
-- **Elle design review** — öznel kalite (hiyerarşi, estetik) için hâlâ gerekli; lintapple onun yerine değil, ondan önce çalışır
+
+- **[impeccable](https://star-signal.winternai.workers.dev/repos/impeccable/)** — Var olan bir arayüzün görsel hiyerarşisini inceletmek ve sorunları ayrı komutlarla düzeltmek istiyorsanız.
 
 ## Karar özeti
 - ✅ **Kullan:** AI/agent'larla frontend üretiyorsan ve ölçülebilir UI kalite kapısı istiyorsan; design system kuralların JSON'da ifade edilebiliyorsa; Playwright/CI altyapın varsa; erken benimseyiciysen (v0.1.x toleransı)

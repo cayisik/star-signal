@@ -40,11 +40,7 @@ In DSH, any tool call that crosses the sandbox boundary normally falls through t
 - **Scenario:** Noisy denials → **How to use:** Inspect recent decisions with `/auto-review status`; if you keep seeing `fallback(timeout)`, lower `reviewerTimeoutMs` to 30,000 and set `fallbackPolicy: delegate`.
 - **Scenario:** Auditing → **How to use:** Monitor the `autoReview` projection in the Web panel; check whether `autoReview/verdict` events are being written to the session log, and if not, review host version compatibility.
 
-## Alternatives
-- **Built-in DSH approval flow** — If you simply don't want to click every command, keeping the tool on `human` with a tight allow-list is enough.
-- **dsh-permission-rules** — If you want rule-based, model-free allow/deny decisions (a separate plugin by the same author).
-- **Andy8647/dsh-auto-approval** — A two-state classifier on `tools/pre-execute`; simpler, but does not pass denial reasons back to the agent.
-- **Human approval (no plugin)** — The safest path for irreversible production tasks.
+List the operations that require human judgment before enabling automatic review. In a test profile, compare a read request with a proposed change to a temporary file. Record what happens if the second model is unavailable. Keep human approval for decisions whose origin and reasoning you cannot trace. Measure how long unanswered requests wait.
 
 ## Verdict summary
 - ✅ **Use it if:** You want to speed up routine commands in long, unattended runs while keeping a fail-closed safety net; decisions need to be auditable from the session log; you are aiming for zero API cost with a local model.

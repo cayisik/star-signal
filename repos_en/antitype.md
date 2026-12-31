@@ -61,11 +61,7 @@ Interrupt a spoken request and time both the avatar falling silent and desktop w
 
 **Scope.** We inspected [README.md](https://github.com/dominikbraun/antitype/blob/65582c621203494d7992ea0baf300fd8b4ef4f97/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance.
 
-## Alternatives
-A single shortcut may need no avatar latency. LiveKit Agents offers custom call infrastructure. Evaluate Antitype for delegated work while away from the screen.
-
-- **LiveKit Agents** — to design your own call flow.
-- **macOS Shortcuts** — for predefined local tasks.
+During an avatar call, mute the microphone and disconnect the phone. Check the state of ongoing actions on the Mac separately.
 
 ## Verdict summary
 - ✅ **Use:** If you want to prototype an agent you can follow over a video call on an Apple silicon Mac.

@@ -44,11 +44,10 @@ A system that automatically scans a watchlist of A-shares (A股), Hong Kong, US,
 - **Scenario:** Team usage → **How to use:** Store secrets in GitHub Secrets, disable Actions on forks, and route webhook URLs to a dedicated channel.
 
 ## Alternatives
-- **OpenBB (ODP)** — data integration layer; if you want to code your own analysis, with no prebuilt LLM dashboard.
-- **Vibe-Trading / TradingAgents** — deep research and backtesting with LLM agents; one-off analysis rather than daily automated pushes.
-- **tick-stock-panel** — self-hosted strategy/backtest/monitoring workbench for A-shares; systematic trading rather than analysis.
-- **freqtrade** — real execution and backtesting on the crypto side; no stock coverage.
-- **Your own cron + yfinance + LLM script** — fewer layers and more control if you only care about a single market.
+
+- **[trader-skill](https://star-signal.winternai.workers.dev/en/repos/trader-skill/)** — 11 Claude skills for investor copycatting, screening, and pre-trade risk calculation using public data.
+- **[TradingAgents](https://star-signal.winternai.workers.dev/en/repos/TradingAgents/)** — Compare stock assessments produced by language model agents with different responsibilities.
+- **[tick-stock-panel](https://star-signal.winternai.workers.dev/en/repos/tick-stock-panel/)** — A self-hosted, single-Docker workbench for A股 strategy development, backtesting, monitoring, and factor mining.
 
 ## Verdict summary
 - ✅ **Use:** You follow Chinese/Asian markets and want an automated, multi-channel summary every morning, and you value serverless setup (Actions) and LLM provider flexibility.

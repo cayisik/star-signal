@@ -41,13 +41,6 @@ Claude Code, Codex, Cursor gibi ajanlara pazarlama işini yaptıran bir beceri (
 - **Senaryo:** Türkçe pazarlama çıktısı → **Nasıl kullanılır:** Beceriyi açtıktan sonra çıktı dilini ve pazarı açıkça söyle ("Türkçe, TR pazarı, KOBİ"); örnekleri ve şablonları Türkçeleştirmesini iste. E-posta/SMS için izin ve İYS kontrolünü ayrı adım olarak ekle, paketin kendi mevzuat varsayımına güvenme.
 - **Senaryo:** Sürüm takibi → **Nasıl kullanılır:** Kurulu becerinin `SKILL.md` frontmatter'ındaki `metadata.version` ile repodaki `VERSIONS.md` satırını karşılaştır; plugin kurulumunda `codex plugin marketplace upgrade` / `/plugin` menüsünden güncelle. Güncellemeden sonra tetikleme davranışı değişebilir; kritik bir iş akışında sürümü sabitle.
 
-## Alternatifler
-- **claude-seo** ([yerel analiz](claude-seo.md)) — yalnız teknik SEO/GEO denetimi; 26 alt beceri ve 19 ajan, pazarlama genişliği yok ama SEO derinliği daha fazla.
-- **content-skills** ([yerel analiz](content-skills.md)) — içerik ve kısa video üretimi; strateji, ölçüm ve reklam tarafı yok.
-- **agent-skills** ([yerel analiz](agent-skills.md)) — genel beceri kataloğu; pazarlama özelinde derinlik beklemeyin.
-- **Kendi dar becerin** — tek bir iş akışın varsa (sadece landing page CRO gibi) 15 KB'lık beceri yerine 1–2 sayfalık kendi kontrol listen daha ucuz ve daha isabetli.
-- **Sadece prompt + framework** — bütçe/bağlam yoksa, CRO ve kopya çerçevelerini tek bir sistem promptuna kopyalamak paketin %80'ini verir; araç bağlantısı ve çok becerili yönlendirme olmaz.
-
 ## Karar özeti
 - ✅ **Kullan:** Pazarlama işini ajanla yürütüyorsan ve kapsamlı, test edilmiş, gerçek hesaplara bağlanabilen bir çerçeve istiyorsan; İngilizce içerikle çalışıyorsan; beceri paketlerini seçerek kurmayı biliyorsan.
 - ❌ **Kullanma:** 53 becerinin tamamını tek seferde kurup bağlamı şişirmeyi planlıyorsan; Türkçe ve TR mevzuatına hazır uyum bekliyorsan; üreticinin kendi eval skorlarını garanti sayacaksan; ücretli partner listesinden tamamen bağımsız, nötr bir öneri listesi arıyorsan.

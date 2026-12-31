@@ -43,11 +43,10 @@ Claude Code, Cursor, Codex, Windsurf gibi ajanların çıktısı olan web sayfal
 - **Değerlendirme listesi olarak kullan:** Üretilen HTML'i skill'in sonundaki checklist'e (headline, CTA, sayfa sırası, erişilebilirlik, motion) göre geçir; kör testte modelin kendi başına da iyi olduğu yerlerde bir kazancı olmadığını unutma, tasarım değil tutarlılık garantisi olarak gör.
 
 ## Alternatifler
-- **elayadesign/redesign-skill** — var olan siteyi baştan yazmadan iyileştirmek istiyorsan (aynı yazarın kardeş repoyu)
-- **Leonxlnx/taste-skill** — bu skill'in motion ve içerik gerçekçiliği fikirlerini ödünç aldığı kaynak; farklı bir estetik tat arıyorsan
-- **emilkowalski/skills** — ürün içi etkileşim (hover, menü, toast) motion'ı için; bu repo yalnız showcase animasyonu kapsar
-- **figma'nın resmi skill'leri (`figma-use`, `figma-generate-design`, `figma-generate-library`)** — Figma'da sadece doğru API kullanımı yetiyorsa; `figma-designer` bunların üstüne tasarım görüşü ekler
-- **Düz `CLAUDE.md` / brand guide** — kendi tasarım sisteminiz hazırsa ve tek bir yazarın zevkini dayatmasını istemiyorsan
+
+- **[juliobsz-skills](https://star-signal.winternai.workers.dev/repos/juliobsz-skills/)** — Tek satırlık brief'ten ödül seviyesinde web sitesi üreten bir agent skill'i.
+- **[scroll-craft](https://star-signal.winternai.workers.dev/repos/scroll-craft/)** — AI ajanlarına özgün, scroll odaklı web sayfaları tasarlatan skill.
+- **[hallmark](https://star-signal.winternai.workers.dev/repos/hallmark/)** — Ekran tasarlarken hazır temalar arasından seçim yapmak ve sonucu tarayıcıda kurallara göre denetlemek istiyorsanız.
 
 ## Karar özeti
 - ✅ **Kullan:** Tek kişilik ekip olarak sıfırdan sade, Tailwind tabanlı bir landing page üretiyorsan ve ajanın font/boşluk/motion değerlerini kendisinin uydurmasını istemiyorsan; MIT + tek dosya + kanıtlanmış kurulum kolaylığı yeterliyse; çıktıyı yayına almadan önce kopya ve gerçekliği sen denetleyeceksen.

@@ -58,13 +58,6 @@ Kuralın özü "önce yaz, sonra kod" olsa da her fikir aynı ağırlığı iste
 - **Senaryo:** Sadece gerekli belge → **Nasıl kullanılır:** Bir ekran değişecekse ürün, veri ve arayüz belgesinin ilgili yerini okut. Bütün 21 ajan belgesini her sohbetin başına koymak hem para hem dikkat harcar.
 - **Senaryo:** Yeni gelen → **Nasıl kullanılır:** Projeyi bilmeyen birine belge dizinini ver ve on dakikada amacı anlatmasını iste. Anlatamıyorsa daha fazla belge yerine giriş bölümünü kısalt.
 
-## Alternatifler
-- **spec-kit** — Tanım, plan ve görev için daha yaygın bir ajan akışı istiyorsan.
-- **OpenSpec** — Var olan projede değişiklik önerilerini küçük belgelerle yöneteceksen.
-- **ADR** — Yalnız önemli mimari kararların nedenini saklayacaksan.
-- **BMAD Method** — Ürün, mimari ve geliştirme için ayrı ajan rollerini denemek istiyorsan.
-- **Task Master** — Hazır ürün belgesini görevlere bölüp takip etmek yeterliyse.
-
 ## Karar özeti
 - ✅ **Kullan:** Birkaç haftalık projede kapsamı ve ajan görevlerini onaylı belgelerle yönetmek istiyorsan.
 - ❌ **Kullanma:** Küçük düzeltme yapıyorsan veya belgeleri okuyup güncel tutacak kimse yoksa.

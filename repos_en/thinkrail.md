@@ -55,13 +55,6 @@ An agent-first IDE released by JetBrains as an incubator project. At its core is
 
 Related source — [architecture.md](https://github.com/JetBrains/thinkrail/blob/b4e666aede90871c673cd7bc0fd9453296a72ee0/architecture.md).
 
-## Alternatives
-- **Cursor / Windsurf** — mature agent-IDE experience; commercial, not JetBrains.
-- **VS Code + Copilot / Continue** — adding agents while preserving existing habits.
-- **Zed** — performance-focused editor with growing agent support.
-- **Claude Code / Codex CLI** — terminal-based agents; no IDE layer, lighter weight.
-- **JetBrains AI Assistant / Junie** — official agent plugin inside the same IDE; does not require switching to ThinkRail.
-
 ## Verdict summary
 - ✅ **Use:** You want to try an agent-first IDE experience early, stay within the JetBrains ecosystem, and explore the living specs approach; or you're experimenting on a side project.
 - ❌ **Skip:** You plan to put it at the center of critical production workflows; you require maturity, SLAs, and a low issue count; or you can't accept the risk of incubator projects being discontinued.

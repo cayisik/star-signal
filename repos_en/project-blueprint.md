@@ -58,13 +58,6 @@ The main rule is to write before coding, but every idea does not need equal deta
 - **Scenario:** Only needed pages → **How to use:** For one screen, give the related product, data and interface parts. Loading all 21 agent documents into every chat costs money and attention.
 - **Scenario:** New person → **How to use:** Give the document index to someone unfamiliar and ask for the purpose in ten minutes. If they cannot explain it, shorten the opening instead of adding pages.
 
-## Alternatives
-- **spec-kit** — If you want a more common agent flow for specification, plan and tasks.
-- **OpenSpec** — If you will manage changes to an existing project with small documents.
-- **ADR** — If you only need reasons for major architecture decisions.
-- **BMAD Method** — If you want separate agent roles for product, architecture and development.
-- **Task Master** — If splitting a ready product document into tracked tasks is enough.
-
 ## Verdict summary
 - ✅ **Use:** If you want approved documents to guide scope and agent tasks over several weeks.
 - ❌ **Skip:** If you are making a small fix or nobody will read and update the documents.

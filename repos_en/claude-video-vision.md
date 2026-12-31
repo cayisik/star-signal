@@ -43,10 +43,8 @@ A Claude Code plugin and MCP server: when you run `/watch-video file.mp4 "questi
 - **Scenario:** Using the Gemini backend today → **How to use:** Until PR #84 ships, use `video_configure` to set `audio_model` to a pre-Gemini 3 model that accepts `thinkingBudget: 0` and test it on a short video; if errors persist, choose `local` with `whisper_engine: cpp`
 
 ## Alternatives
-- **Scarlet** — if you want to cut and publish video rather than watch and analyze it
-- **Gemini (native video understanding)** — if you would rather hand the whole video to a model in one call for a summary or answer instead of sampled frames; trade-off is cloud submission and length limits
-- **NotebookLM** — if you want YouTube/lecture/podcast sources turned into a Q&A knowledge base; trade-off is cloud dependence instead of local files and a Claude workflow
-- **Rolling your own ffmpeg + Whisper pipeline** — if you do not want a plugin: extract frames and transcripts yourself and feed them to the model; flexible, but the glue work is yours
+
+- **[rea-video](https://star-signal.winternai.workers.dev/en/repos/rea-video/)** — agent skill that analyzes a video frame by frame to reverse-engineer how each scene was made (filmed / AI / code) and how to reproduce it.
 
 ## Verdict summary
 - ✅ **Use:** If you want to show a video to Claude Code and ask questions about it — bug recordings, tutorials, YouTube summaries — and will set the cost/privacy balance yourself via backend choice; local whisper.cpp looks like the smoothest path today.

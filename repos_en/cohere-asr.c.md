@@ -58,11 +58,8 @@ The author, antirez, also created Redis, but a known name does not mean this new
 - **Scenario:** Adding to software → **How to use:** Begin with a separate command and read JSON. Your main app can stay open if it crashes; consider linking C code later.
 
 ## Alternatives
-- **whisper.cpp** — If you want broad language support and common local use.
-- **faster-whisper** — If you transcribe in batches with Python.
-- **MacWhisper** — If you want a ready Mac interface without building.
-- **NVIDIA NeMo** — If you want to train or adapt speech models on an NVIDIA card.
-- **Vosk** — If simple offline recognition on a small device is enough.
+
+- **[crisperwhisper-turkce-kelime-zamani](https://star-signal.winternai.workers.dev/en/repos/crisperwhisper-turkce-kelime-zamani/)** — Word-level timestamped, verbatim Turkish STT on a 4 GB GPU.
 
 ## Verdict summary
 - ✅ **Use:** If you can build it and need fast local transcription of WAV in a supported language.

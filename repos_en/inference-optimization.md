@@ -58,13 +58,6 @@ Read files on the web or as Markdown. A local browser builds SQLite search from 
 - **Scenario:** Keeping quality → **How to use:** Compare short, long and multilingual answers blindly. Do not mark a gain successful if equal speed comes with less correct answers.
 - **Scenario:** Old links → **How to use:** Open sources used by your team every three months. Find the original paper version or commit instead of moving to a new page with a similar title.
 
-## Alternatives
-- **pretrain-index** — If you want pretraining techniques rather than model serving.
-- **vLLM documentation** — If you will set up and tune one engine.
-- **Nsight Systems** — If you will measure where time goes in your own workload.
-- **vLLM Performance Dashboard** — If you want published measurements for selected vLLM settings.
-- **MLPerf Inference** — If you need broad hardware comparison under standard conditions.
-
 ## Verdict summary
 - ✅ **Use:** If you want to see the source of a speed technique and the conditions where it fails.
 - ❌ **Skip:** If you expect a package that speeds up a model automatically or a guaranteed gain on your hardware.

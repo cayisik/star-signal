@@ -55,11 +55,8 @@ There is a playful side: basketballs bounce, paint runs down walls and glowing b
 - **Scenario:** Publishing → **How to use:** Make a static folder with `npm run build` and check photo rights. Visitors download both picture and maps.
 
 ## Alternatives
-- **blender-anything** — If you want a more measured, editable scene from video.
-- **Meshroom** — If you have many photos of the same object.
-- **Blender** — If you will build all geometry by hand.
-- **Depth Anything** — If you first need to make a depth map on your computer.
-- **Immersity AI** — If a short moving image from a photo is enough without preparing maps.
+
+- **[open-scenes](https://star-signal.winternai.workers.dev/en/repos/open-scenes/)** — interactive WebGPU scenes from a single image.
 
 ## Verdict summary
 - ✅ **Use:** If you want interactive light and small camera moves from one photo.

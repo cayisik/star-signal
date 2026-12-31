@@ -60,11 +60,6 @@ Related source — [src/tokens.css](https://github.com/Seokwoooo/lucian-uxui-pro
 
 **Scope.** We inspected [README.md](https://github.com/Seokwoooo/lucian-uxui-prompt/blob/8749838ddc0987a0f7356ba9e2968fe419e7e06a/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance.
 
-## Alternatives
-- shadcn/ui — when you want a React/Tailwind-based component source ready to integrate into a production app.
-- DaisyUI or Flowbite — when you need ready-made, more structured component classes with Tailwind.
-- CodePen or UIverse — when you want to explore a broader pool of community examples; licensing and accessibility should be checked per example.
-
 ## Verdict summary
 - ✅ **Use:** Exploring design ideas, testing interactive examples, and adapting starter code into an existing project.
 - ❌ **Skip:** You're looking for a tested, framework-specific, version-guaranteed production component library or a ready-made enterprise design system.

@@ -42,11 +42,7 @@ Adds an "optimize" button next to the input box in the DSH web UI. When clicked,
 - **Scenario:** Windows → **How to use:** Install from the release `y1x1n-dsh-prompt-optimizer-<version>.tgz` file rather than a directory: `dsh plugin --profile web add ./<file>.tgz`.
 - **Scenario:** DSH upgrades → **How to use:** Check the `engines.dsh` range and the README compatibility table first; upgrade the plugin alongside rc jumps rather than expecting to test them separately.
 
-## Alternatives
-- **Hand-written / supervisor prompts** — For one-off tasks a plugin is unnecessary; writing your own rules in `CLAUDE.md`/`AGENTS.md` is enough.
-- **Archive's humanizer** — Narrower in scope if you only want to "humanize" phrasing.
-- **Optimizing prompts in the main model** — Sending a normal message like "improve this text"; cheaper than the button flow, though without the undo/paste workflow.
-- **promptfoo / your own eval set** — If your real goal is "measuring prompt quality," build an eval pipeline instead of one-off rewrites.
+Compare the suggestion with your original draft, paying particular attention to dates, negations and filenames that must remain unchanged.
 
 ## Verdict summary
 - ✅ **Use it if:** You are a daily DSH user who wants to quickly tighten messy prompts and see where details are missing, without complex setup.

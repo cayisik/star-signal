@@ -40,11 +40,7 @@ Blood Native, yeni derlenen dil Blood ile yazdığınız telefon uygulamaların�
 - **Senaryo:** Hız ölçümü → **Nasıl kullanılır:** Rakamları release build'de ve `examples/bench` ile tekrarlayın; geliştirme JS yolu yavaşsa bunun beklenen davranış olduğunu bilin
 - **Senaryo:** Release derleme → **Nasıl kullanılır:** Kendi kopyanız için Mac'te `npx expo run:ios`, Android'de `npx expo run:android`; gerçek telefonda denemeden yayınlamayın
 
-## Alternatifler
-- **React Native (Expo)** — olgun ekosistem, binlerce kütüphane ve gerçek cihaz desteği istiyorsan; karşılığında JS motoru ve React render yolu hız tavanını belirler
-- **Flutter** — tek kod tabanından iOS/Android/web'i olgun araç zinciriyle istiyorsan; kendi render motoru vardır, native görünüm hissi Blood Native'deki kadar doğrudan değildir
-- **SwiftUI / Jetpack Compose** — her platformda en native deneyimi ayrı yazmak kabulse; iki kod tabanı bakımı gerekir
-- **ng-native (Coralogix)** — Angular'dan Fabric'e native görünüm çizme yaklaşımını TypeScript/Angular ile istiyorsan; Blood dili öğrenmek gerekmez ama Blood'un hızı da yoktur
+Form ekranını iki platformda da açın. Klavye görünürken metin alanının odağını ve geri dönüldüğünde formun içeriğini kontrol edin.
 
 ## Karar özeti
 - ✅ **Kullan:** Blood dilini öğrenip Expo ile gerçek native görünümlü, React'siz ve hafif release build'li telefon uygulaması denemek istiyorsan; simülatörde başlayıp alfa riskini göze alacaksan.

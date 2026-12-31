@@ -40,14 +40,11 @@ Converts PDFs and document images into agent-ready structures: Markdown or JSON 
 - **Scenario:** Custom layout model → **How to use:** Replace the `layout_analysis` module; preserve the coordinate/reading-order contract; validate output against OXR's JSON schema.
 - **Scenario:** Data privacy → **How to use:** In local/Docker setups, documents never leave the device; do not send sensitive documents to the free API.
 
+Pick a two-column sample containing a footnote, table and formula. Inspect paragraph order in Markdown and check that cells belong to the right rows in JSON. Compare minus signs and superscripts against the original. Plain text review can easily miss those errors.
+
 ## Alternatives
-- **olmOCR / olmOCR-2** — open, strong PDF→Markdown; the baseline OXR benchmarks against.
-- **MinerU** — popular in the Chinese ecosystem, layout + table + formula; similar use case.
-- **Docling (IBM)** — open-source document parsing; broad format support, layout model.
-- **Marker** — fast PDF→Markdown; GPU/CPU options.
-- **Azure Document Intelligence / Google Document AI** — managed, SLA-backed; data goes to the cloud, paid.
-- **Unstructured / LlamaParse** — RAG-focused parsing services; easy integration, commercial.
-- **Tesseract + table tools** — classic OCR; weak layout/semantic support.
+
+- **[anydoc](https://star-signal.winternai.workers.dev/en/repos/anydoc/)** — Firecrawl's fast Rust library for converting office documents and PDFs into a single Markdown output.
 
 ## Verdict summary
 - ✅ **Use:** If you have Linux + NVIDIA (≥24 GB), want to convert table/formula-heavy documents into Markdown/JSON, want to swap in your own layout model, accept the license terms, and are in a research/evaluation phase.

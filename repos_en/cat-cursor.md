@@ -45,10 +45,7 @@ Cat Cursor replaces the system pointer on Mac (macOS 14+, Apple Silicon/Intel) a
 
 Related source — [Languages/check.py](https://github.com/brocketdesign/cat-cursor/blob/320436985a25f86e9e4518ab54f4dce4d7f83117/Languages/check.py).
 
-## Alternatives
-- **Cursor-customization apps such as Cursorful/Cursor Lab** — if you only want pointer shape/color changes with a mature product behind them; animated cats and toys are not part of those
-- **Pointer-effect tools such as click highlighters** — if presentation-focused effects like click rings come first
-- **Loading your own .cur/.ani themes through the OS** — if you want only a new look with zero extra-app risk
+Move between displays with different scaling factors and check that the visible pointer tip matches the actual click point.
 
 ## Verdict summary
 - ✅ **Use:** If you want to liven up a Mac or Windows desktop, make your own cute character/pointer, or brighten your screen recordings — as a lightweight, offline toy that asks for no permissions.

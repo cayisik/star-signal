@@ -55,11 +55,8 @@ Two files matter. `.avatar.json` is the editable project, while `.vrm` enters a 
 - **Scenario:** License list → **How to use:** Record source and permission for outside hair, logo and texture. Using Mazat does not turn them into MIT files.
 
 ## Alternatives
-- **VRoid Studio** — If you will draw anime hair and faces in more detail.
-- **humanoit** — If you want realistic bodies, clothing patterns and broader output.
-- **Blender** — If you will build original character geometry by hand.
-- **CharMorph** — If you want open source human shapes and editing inside Blender.
-- **MakeHuman** — If a more realistic base body in a free tool matters.
+
+- **[humanoit](https://star-signal.winternai.workers.dev/en/repos/humanoit/)** — 3D character creation, hair grooming and garment design in a browser.
 
 ## Verdict summary
 - ✅ **Use:** If you want a quick, editable VRM character in one of three ready game styles.

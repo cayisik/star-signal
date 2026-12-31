@@ -49,10 +49,9 @@ DSH'nin yerleşik `workflow` aracı "bu seferlik birkaç işi paralel koştur" d
 İlgili kaynak — [compatibility.json](https://github.com/omdsh-dev/dsh_workflow/blob/2c4d263ead8f3931721f46b7f4349cdc06764949/compatibility.json).
 
 ## Alternatifler
-- **DSH yerleşik `workflow` aracı** — tek seferlik paralel iş için yeterli; kurulum ve uyum riski yok.
-- **KodaX** — bu eklentinin davranış referansı; DSH dışında kendi workflow ürününü arıyorsan.
-- **DSH `subagents`/`jobs` API'si** — birkaç kez tekrarlanmayan işlerde script yazmak daha ucuz.
-- **Makefile/CI** — akış "kod" olarak yeterliyse, ajan orkestrasyonu gerekmiyorsa.
+
+- **[DS-Bot](https://star-signal.winternai.workers.dev/repos/DS-Bot/)** — DeepSeek Harness üzerinde kalıcı botlardan oluşan ekip: ana bot, bot-arası mesajlar ve grup sohbetleri.
+- **[dsh-web](https://star-signal.winternai.workers.dev/repos/dsh-web/)** — DSH Web GUI'yi görev panosu, cron otomasyonu, ajan takımları ve CDP tarayıcı görünümüyle kurumsallaştıran eklenti ailesi.
 
 ## Karar özeti
 - ✅ **Kullan:** DSH'yi eski bir rc hattına sabitleyip tekrarlayan çoklu ajan akışlarını denetlenebilir hale getirmek istiyorsan ve kodu okuyup bakımını üstleneceksen.

@@ -62,10 +62,10 @@ Name a test file with its extension, then describe it indirectly. With two simil
 **Scope.** We inspected [README.md](https://github.com/OnlyTerp/TerpPilot/blob/868e5c9f139a14e0fa427b77ea7c229f93ea30f1/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [CHANGELOG.md](https://github.com/OnlyTerp/TerpPilot/blob/868e5c9f139a14e0fa427b77ea7c229f93ea30f1/CHANGELOG.md), [CONTRIBUTING.md](https://github.com/OnlyTerp/TerpPilot/blob/868e5c9f139a14e0fa427b77ea7c229f93ea30f1/CONTRIBUTING.md) and [SECURITY.md](https://github.com/OnlyTerp/TerpPilot/blob/868e5c9f139a14e0fa427b77ea7c229f93ea30f1/SECURITY.md).
 
 ## Alternatives
-Talon suits a fixed vocabulary and Voice Access basic controls. Try three phrasings for one goal to assess TerpPilot's flexibility without writing new rules.
 
-- **Windows Voice Access** — for basic Windows control.
-- **Talon** — for building a custom voice vocabulary.
+- **[echo](https://star-signal.winternai.workers.dev/en/repos/echo/)** — a Windows desktop agent that operates apps through voice or text commands.
+- **[wingmode](https://star-signal.winternai.workers.dev/en/repos/wingmode/)** — Use it on Windows for spoken commands with screen context and manual confirmation of lasting changes.
+- **[OpenUltron](https://star-signal.winternai.workers.dev/en/repos/OpenUltron/)** — Voice assistance and screen control for Windows and Android.
 
 ## Verdict summary
 - ✅ **Use:** If you want dictation and app control together on Windows.

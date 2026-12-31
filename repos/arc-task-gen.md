@@ -40,13 +40,6 @@ ARC-AGI-1'in 400 soruluk açık değerlendirme seti web kazıma ile eğitim veri
 - **Çözülebilirliği insanla doğrula:** Her partiden en az 20-30 görevi `separated/` veya `visualize_tasks.py` ile elle çöz; çözülemeyen oranı yüksekse model değiştir veya filtre/stratejiyi sıkılaştır. Bu adımı atlama — README de açıkça uyarıyor.
 - **Dağılım eşleşmesini kendi verinizle yeniden hesapla:** Alan/satır/kolon yanında renk sayısı, test çifti = 1 oranı gibi (`sanity_check.json`'da) metrikleri de raporla; yalnızca ortalamaya değil medyana da bak.
 
-## Alternatifler
-- **fchollet/ARC-AGI orijinal seti** — sadece standart referans setini kullanacaksan (kirlenme riskini kabul ediyorsan) bu repoya gerek yok
-- **ARC-AGI-2 / ARC Prize yeni setleri** — statik ama resmi zorluk seviyeli yeni benchmark istiyorsan
-- **ARC-AGI-1 public training set üzerinden kendi artırım/filtre hattını yazmak** — LLM maliyeti istemiyorsan, yalnızca geometrik dönüşüm ve benzersizlik kanıtıyla yetiniyorsan
-- **arc-agi-gym / program generation araştırma kodları** — kural tabanlı, programatik gen doğrulamalı görev üretimi arıyorsan (bu repo LLM'e bağımlı ve doğrulama yapmıyor)
-- **Kendi eval harness'ınızdaki sabit değerlendirme setleri** — yeni sentetik set yerine standart, bakımlı bir set yeterliyse
-
 ## Karar özeti
 - ✅ **Kullan:** ARC-AGI-1'deki model skorunun ezbere mi dayandığını ayırt etmek istiyorsan, OpenAI uyumlu bir model/LLM bütçen varsa, çıktıları insanla örnekleyerek doğrulamayı ve seti özel tutmayı kabul ediyorsan, standart ARC formatını zaten kullanan bir değerlendirme düzeneğin varsa.
 - ❌ **Kullanma:** Bakımı düzenli sürdürülen, release'li, testli/CI'lı bir proje arıyorsan; tamamen programatik doğrulanmış (her görevin çözülebilirliği kanıtlı) sentetik set şartsa; LLM API maliyeti/bağımlılığı istemiyorsan; yalnızca tek seferlik bir benchmark setiyle işin bittiyse.

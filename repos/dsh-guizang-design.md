@@ -41,13 +41,6 @@
 - **Güvenlik:** #1 kapanana kadar eklentiyi güvenilmeyen makinelerde veya başkalarının erişebildiği bir DSH örneğinde çalıştırma; DSH'yi yalnızca `127.0.0.1` üzerinde tut, ters proxy ile dışarı açma.
 - **Üslup dosyası:** "DSH konuşmalarımdan öğren" yalnızca 30+ karakterlik, senin yazdığın mesajları topluyor. Konuşma geçmişin azsa önce "yazdığım makalelerle tamamla" yolunu kullan ve üretilen her özelliği kanıtıyla birlikte gözden geçir.
 
-## Alternatifler
-- **Bağımsız skill repoları** (`guizang-ppt-skill`, `guizang-social-card-skill`, `guizang-pages-skill`, `Humanizer-zh`) — sadece bir çıktı türü lazımsa, eklentinin yükünü ve AGPL kapsamını almadan aynı kaliteyi kullanırsın.
-- **`anthropic-frontend-design` skill'i** — web arayüzü/landing page estetiği için; PPT ve kart üretimi yok, ama lisans ve bağımlılık yükü daha hafif.
-- **Marp / reveal.js** — sunumu kod olarak, kendi tema ve CI hattında üretmek istiyorsan; tasarım sistemi hazır gelmez.
-- **Canva / Figma** — tasarımı insan gözüyle son kez elden geçirmek ve ekip onayı gerektiğinde; otomasyon ve ajan entegrasyonu yok.
-- **dsh-media-desk** — asıl ihtiyaç video/sosyal medya üretim hattıysa; guizang tasarım çıktısına odaklanır.
-
 ## Karar özeti
 - ✅ **Kullan:** Çince (veya Çince estetiğine yakın) içerik üretiyorsan, PPT/kart/web çıktılarında tutarlı ve "AI kokmayan" bir görsel dil istiyorsan, AGPL kısıtı senin için sorun değilse.
 - ❌ **Kullanma:** Ticari/dağıtılan bir üründe AGPL riski istemiyorsan; yerel HTTP uçlarının kimlik doğrulaması olmadan açık kalması senin için kabul edilemezse; Node/Playwright/Chrome kurulum yükünü taşımak istemiyorsan; ya da Türkçe/İngilizce içerikte Çince kurallarına bağlı kalmak istemiyorsan.

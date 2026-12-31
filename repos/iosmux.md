@@ -40,12 +40,6 @@ iosmux, Linux makinesinden (varsa uzaktaki Mac ile) Apple uygulamalarını derle
 - **Senaryo:** Kırık UI akışını küçültmek → **Nasıl kullanılır:** Arızalı TOML/JSON akışını `iosmux shrink` ile 1-minimal örneğe indir, küçülmüş akışı CI'da JUnit XML ile koştur; sırrı `type --secret` ile loglardan gizle
 - **Senaryo:** Gönderim öncesi görsel QA → **Nasıl kullanılır:** Yeni ekran görüntüsünü Figma bazıyla `iosmux diff` et, HIG denetimini ve soğuk açılış TTID/TTFD profilini `--json` ile raporla; imza adımında `ship` kuru koşusunu önce gör
 
-## Alternatifler
-- **idb (Meta iOS Development Bridge)** — yalnızca macOS'ta köklü iOS simülatör/cihaz otomasyonu istiyorsan; Linux şeridi ve MCP ajan profili yok
-- **go-ios / agent-iphone tek başına** — yalnızca fiziksel iPhone USB kontrolü yeterliyse; derleme, kira, QA, Mission Control katmanlarını kendin kurarsın
-- **Maestro / Appium** — UI test akışlarına odaklanıyorsan; simülatör filosu, uzak xcodebuild ve imzalama hattı yok
-- **x86sim tek başına** — yalnızca Linux x86 VM'siz simülatör istiyorsan; iosmux'un çok şeritli birleştirme ve kilit koruması yok
-
 ## Karar özeti
 - ✅ **Kullan:** Linux'tan kodlama ajanlarıyla iOS geliştirmek, tek komutluk döngü ve MCP kapısı istiyorsan; kira/kilit korumalarıyla paralel ajan koşturacaksan ve dış araç bağımlılıklarını üstleniyorsan.
 - ❌ **Kullanma:** Tek kişilik v0.17.x tempo riskini taşıyamayacaksan; yalnız macOS'ta Xcode kullanıyorsan; GPL/PolyForm parçalarının filo lisansını incelemeden kurumsal dağıtıma çıkacaksan; ya da küçük bir araç seti yeterliyse.

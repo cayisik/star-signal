@@ -46,12 +46,6 @@ A Next.js 16-based web studio pitched as an open-source alternative to Higgsfiel
 
 Related source — [next.config.ts](https://github.com/wide-trace/open-higgsfield/blob/b16a0efe4d7e2707b56f8ccb02387fd2a9d2eddf/next.config.ts).
 
-## Alternatives
-- **synvia-corp/Open-Higgsfield** — a more comprehensive MIT-licensed fork claiming 240+ models, CLI + MCP, and local GPU execution if licensing and model count are priorities
-- **ComfyUI** — if you want generation to run completely on a local GPU with no external platform keys
-- **Official Higgsfield** — if an end-to-end managed experience on its own infrastructure and subscription model is enough
-- **Open WebUI / your own Next.js UI** — if you just want a thin client wrapping a single provider's API
-
 ## Verdict summary
 - ✅ **Use:** If you want ready-made, polished Next.js code for a multi-model generation UI; if you want to test the hosted version or pair it with a gateway whose `HF_API_BASE_URL` you know; if you're okay with the license ambiguity.
 - ❌ **Skip:** If you want to run generation locally without paying an external platform or needing API keys; if you're planning a commercial product or fork (no license); if you expect active maintenance, releases, and bug fixes.

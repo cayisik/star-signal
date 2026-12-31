@@ -49,13 +49,6 @@ Aurelio, kayıtlarını senin bilgisayarında (tek bir SQLite dosyasında) tutan
 
 İlgili kaynak — [backend/pyproject.toml](https://github.com/LosaLosSantos/aurelio-finance/blob/5c4d41bc6106746c5e9075d3c7895abb54391eec/backend/pyproject.toml).
 
-## Alternatifler
-- **Ghostfolio** — olgun, self-hosted portföy takibi; AI sohbet ve harcama takibi istemiyorsan
-- **Wealthfolio** — masaüstü (Tauri) portföy uygulaması; daha basit kurulum, AI'sız yerel deneyim
-- **Portfolio Performance** — ücretsiz masaüstü araç; Avrupa ETF analizinde kanıtlanmış, self-host gerektirmez
-- **Firefly III / Actual Budget** — asıl ihtiyaç günlük bütçe/harcama takibiyse
-- **Finary (ticari)** — kurulumla uğraşmadan barındırılan "net worth + AI" deneyimi istiyorsan
-
 ## Karar özeti
 - ✅ **Kullan:** Verin yerelde kalsın isteyen, net değer + ETF/portföy odaklı, AI danışmanı merak eden ve erken benimsemeye/geri bildirim vermeye açık teknik kullanıcılar; demo ve kişisel deneme için ideal.
 - ❌ **Kullanma:** Kalıcı finans kaydını tek araca emanet etmek isteyenler (çok genç, sürüm yok), AI dahil her şeyin lokal kalmasını isteyenler (AI buluta kayıt gönderir), asıl ihtiyacı bütçe takibi olanlar (Firefly III/Actual Budget), kurulumla uğraşmak istemeyenler.

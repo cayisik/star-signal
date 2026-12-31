@@ -43,11 +43,9 @@ A personal experiment that rewrites the four commands of the official (Rust) Fir
 - **Scenario:** Safe installation → **How to use:** verify the binary against `SHA256SUMS` before running it. If macOS blocks the ad-hoc-signed binary, build from source instead (Clang 16+; download and read the Blood installer script before running it).
 
 ## Alternatives
-- **Official Firecrawl Local (Rust)** — the supported release: JavaScript rendering, PDFs, and search included; the right choice for real work.
-- **Firecrawl Cloud** — for bot-protected or hard pages and managed scale; costs credits.
-- **`scrapling`** (in archive) — when you need adaptive, JS-heavy scraping from Python.
-- **`playwright-cli` / `playwright-mcp`** (in archive) — for interactive pages that need a real browser.
-- **`Agent-Reach`** (in archive) — search+read fallback without setting up a scraper.
+
+- **[scrapling](https://star-signal.winternai.workers.dev/en/repos/scrapling/)** — An all-in-one Python web scraping framework with self-healing selectors, scaling from single requests to full crawls.
+- **[RustXNG](https://star-signal.winternai.workers.dev/en/repos/RustXNG/)** — Self-hosted Rust server for metasearch and web page extraction.
 
 ## Verdict summary
 - ✅ **Use:** You're curious about the Blood language, want to benchmark speed on static pages, or want to try a lightweight alternative to official Local (with `FIRECRAWL_CLOUD=off`).

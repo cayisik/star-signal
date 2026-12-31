@@ -54,13 +54,6 @@ Work happens mainly in the terminal. Levels are JSON, rules are Rust and art is 
 - **Scenario:** Speed → **How to use:** Measure an empty field, crowded forest and rain separately. Do not mistake a 2 ms drawing result for full frame time.
 - **Scenario:** Agent task → **How to use:** Change one rule and take a mid-game screenshot. Compare later work with an old copy of the same JSON level.
 
-## Alternatives
-- **Godot** — If you want a visual editor and broad platforms.
-- **Bevy** — If you will do more general game development in Rust.
-- **pixelfx** — If you only need pixel effects.
-- **LÖVE** — If you want small 2D games in Lua without learning Rust.
-- **GameMaker** — If building a pixel game quickly in a visual editor matters.
-
 ## Verdict summary
 - ✅ **Use:** If a code-focused team wants an original rotating pixel world and automated game tests.
 - ❌ **Skip:** If you need assured mobile support, a drag-and-drop editor or a mature production engine.

@@ -40,12 +40,12 @@ DSH için "proaktif çağrışımsal hafıza" iddiasındaki bir eklenti. Modelin
 - **Senaryo:** Gürültüyü azaltma → **Nasıl kullanılır:** Ayarlardan proaktif hatırlamayı kıs, `injectBudgetChars` 8000 → 4000, `recentDaysInjected: 1`; devir eşiğini 0.75'te bırak (host 0.80'de sıkıştırır).
 - **Senaryo:** Denetim → **Nasıl kullanılır:** Recall review sekmesinde H (harmful) işaretlenen teslimatları haftalık gözden geçir; `Scan dirty tokens` ile tara.
 
+Projeye özgü bir terimi iki ayrı çalışma alanında farklı anlamlarda kullanın. Yeni oturum açıp terimin anlamını sorun. Yanıtın doğru dizindeki geçmişe dayandığını ve diğer projenin bilgisini taşımadığını kontrol edin.
+
 ## Alternatifler
-- **dsh-memento** — küçük, onay kapılı, SQLite tabanlı, anlamsal arama iddiası olmayan hafıza istiyorsan.
-- **CLAUDE.md / AGENTS.md + elle not** — otomatik hatırlama istemiyorsan en şeffaf ve en ucuz yol.
-- **agentmemory / mem0** — DSH dışında, çok ajanlı ortak hafıza gerekiyorsa.
-- **DSH'nin kendi oturum özeti/compact mekanizması** — yalnızca bağlam taşması sorununu çözmek istiyorsan.
-- **Resmî uzun vadeli hafıza** — README'nin kendisi bu özelliğin yolda olduğunu söylüyor.
+
+- **[dsh-memento](https://star-signal.winternai.workers.dev/repos/dsh-memento/)** — DSH oturumları arasında taşınacak bilgileri onaylamak, bellek bütçesini sınırlamak ve kayıtları yerel SQLite veritabanında denetlemek istiyorsanız.
+- **[dsh-memory](https://star-signal.winternai.workers.dev/repos/dsh-memory/)** — DSH konuşmalarından çıkarılan bilgileri birbirine bağlı Markdown dosyalarında okuyup değişiklikleri elle denetlemek istiyorsanız.
 
 ## Karar özeti
 - ✅ **Kullan:** Yedekli profilde test etmeyi göze alıyorsan; uzun soluklu, tek makineli projelerde bağlam sürekliliği kritikse; yerel ve ücretsiz semantik erişim istiyorsan.

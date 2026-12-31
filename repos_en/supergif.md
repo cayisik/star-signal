@@ -54,13 +54,6 @@ This does not change GIF itself. People receive a normal file without a special 
 - **Scenario:** Disk → **How to use:** Leave several gigabytes before a one-minute clip. Check for temporary files if work stops.
 - **Scenario:** Delivery → **How to use:** View on light and dark pages. Offer a still image because constant motion can distract even when the file is small.
 
-## Alternatives
-- **gifski** — If you want a more established, quality-focused tool.
-- **WebP / AVIF** — If the target site accepts modern animated formats.
-- **MP4** — If you need sound, a small file or longer video.
-- **gifsicle** — If you want to cut, shrink and quickly improve an existing GIF.
-- **LICEcap** — If recording a short screen area directly as GIF is enough.
-
 ## Verdict summary
 - ✅ **Use:** If GIF is required and you want to reduce a short clip through real comparisons.
 - ❌ **Skip:** If video formats are allowed, recordings are long, or you need a ready Windows install.

@@ -46,13 +46,7 @@ Tinycast is a single-shortcut command palette for macOS: it launches apps, searc
 
 Related source — [Package.swift](https://github.com/abue-ammar/tinycast/blob/13909294168d6b45c63fd1c87a3b911052e7b95b/Package.swift).
 
-## Alternatives
-- **Raycast** — if you need a mature ecosystem, complete extension support, and team features (assuming account/telemetry and cloud dependency are acceptable)
-- **Alfred** — for classic desktop power users relying on years of polish, powerful workflows, and a one-time Powerpack purchase
-- **Maccy / Ice / Loop** — lightweight single-purpose tools if you only want clipboard history, menu bar management, or window management
-- **tinycast-cn (fork)** — for users relying on CJK IMEs (Chinese/Japanese) or needing Chinese app-name search
-- **redcast (fork)** — community fork for those who want more features beyond Tinycast's tight scope (does not track upstream)
-- **Spotlight (macOS 26)** — requires no extra install if basic app/file search is enough
+Identify apps to exclude before using clipboard history. Copy a harmless test string and check whether it appears in search.
 
 ## Verdict summary
 - ✅ **Use if:** You have a macOS 26+ Apple silicon Mac, want a free, open-source, telemetry-free local alternative to Raycast/Alfred, and want clipboard history, window management, and snippets in a single palette.

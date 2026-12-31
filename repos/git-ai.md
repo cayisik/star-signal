@@ -48,12 +48,8 @@ Klasik Git, saatlerce çalışıp tek push yapan insanlar için tasarlandı; bin
 İlgili kaynak — [Makefile](https://github.com/feder-cr/git-ai/blob/a17ad0f7f489ddcfd08c0ecde7e4bd975cb2c2b6/Makefile).
 
 ## Alternatifler
-- **Klasik Git + merge queue (GitHub/GitLab)** — olgun, tanıdık; yüksek eşzamanlı ajan yükünde darboğaz.
-- **Gerrit** — sunucu merkezli review/landing; ajan dostu değil.
-- **Jujutsu (jj)** — istemci tarafı modern VCS; sunucu/ajan ölçeği farklı.
-- **Sapling** — Meta'nın ölçekli VCS'i; kendi ekosistemi.
-- **Scion (Anthropic, kapalı)** — tasarımın kaynağı; kamuya açık değil.
-- **Pijul / Darcs** — yama tabanlı VCS; ajan altyapısı değil.
+
+- **[git-mq](https://star-signal.winternai.workers.dev/repos/git-mq/)** — Paralel Git çalışmalarını test ederek ana dala sırayla alır.
 
 ## Karar özeti
 - ✅ **Kullan:** Onlarca/yüzlerce ajanı aynı dalda çalıştırıyorsan; sunucu merkezli landing ve çakışma çözümü arıyorsan; ajan kimlik/politika yönetimi istiyorsan; lisansı hukukla netleştirebiliyorsan; erken aşama riskini kabul ediyorsan.

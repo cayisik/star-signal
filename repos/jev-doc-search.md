@@ -55,13 +55,11 @@
 
 İlgili kaynak — [page_search.py](https://github.com/VectifyAI/jev-doc-search/blob/7b1008c437c8c9a88da8a427a76052fb0454977a/page_search.py).
 
+Basılı sayfa numarasıyla PDF sırasının farklı olduğu bir belgeden bilinen bir cümleyi arayın. Bağlantının doğru sayfayı açtığını kontrol edin.
+
 ## Alternatifler
 
-- **PageIndex tek başına / pageindex-mcp (39k yıldız, MIT)** — ağaç indekslemeyi isteyip Jev yerine kendi LLM'inle arama yapacaksan
-- **LlamaIndex / LangChain + vektör DB** — çok sayıda dokümanlı korpus aramasında standart ve olgun çözüm
-- **Uzun bağlamlı LLM'e doğrudan "dokümanı oku" vermek** — belge bağlam penceresine sığıyorsa altyapısız en basit yol
-- **Mafin 2.5 (VectifyAI bulut ürünü, FinanceBench'te %98.7)** — kod yazmadan, ücretli ama üretime hazır finansal belge soru-cevap
-- **Klasik BM25/anahtar kelime araması** — tam eşleşme yeterliyse en hızlı ve en şeffaf seçenek
+- **[WeKnora](https://star-signal.winternai.workers.dev/repos/WeKnora/)** — Tencent'in üç modlu açık kaynak LLM bilgi platformu: dokümanları sorgulanabilir RAG'e, otonom ajana ve kendi kendini güncelleyen Wiki'ye çevirir.
 
 ## Karar özeti
 

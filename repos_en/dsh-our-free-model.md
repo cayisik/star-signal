@@ -40,12 +40,6 @@ Our Free Model (OFM) is a local model gateway that runs as a DeepSeek Harness (D
 - **Tune token budgets:** Because reasoning and response share the output budget, some models can stall silently for 60–70s and return empty replies; raise single-call output above 16K or switch to a model card with `reasoning: false`.
 - **Don't wait for update prompts:** v3.2.1 fixes the v3.2.0/3.1.5 main-process freeze; if it hangs, kill the process and relaunch on the latest release.
 
-## Alternatives
-- **9Router / OmniRoute** — if you want a standalone multi-provider local proxy and MCP routing rather than DSH-embedded free routes
-- **Official provider APIs (OpenRouter, Groq, Cerebras, etc.) directly** — if privacy, quotas, and SLAs must stay under your own contract; OFM can also aggregate these directly
-- **OpenCode / Kilo's own official clients** — if accessing the free pools through official client shapes without an intermediary is enough
-- **Mature self-hosted gateways like LiteLLM** — if you're working in production with sensitive data and need an auditable, contract-backed routing layer
-
 ## Verdict summary
 - ✅ **Use:** If you use DSH and want quick experimentation with keyless free models, unified subscription quotas, and multi-tool routing via a single local API—for non-sensitive code, in an isolated profile, with a fallback chain backed by your own API keys.
 - ❌ **Skip:** For production, customer data, or trade secrets; if you treat the free tier as a permanent primary backend; if you'd be sending confidential content over EAC; if corporate license compliance requires a clean MIT/SPDX verification; or if a signed, officially supported macOS build is mandatory.

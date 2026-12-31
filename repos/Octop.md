@@ -42,11 +42,9 @@ Octop, Tencent Cloud'un açık kaynak yaptığı ve kendi makinesinde çalışt�
 - **Bilgi tabanı ve plugin hijyeni:** Paylaşılan bilgi tabanına eklenecek sayfalarda sır/URL token'ı olmasın; üçüncü taraf plugin ve connector'ları yalnızca kaynağına güvendiğin mağazadan kur.
 
 ## Alternatifler
-- **Open WebUI** — sadece çok kullanıcılı sohbet arayüzü + bilgi tabanı istiyorsan; daha olgun, çok daha büyük topluluk, ama IM köprüsü/uzak masaüstü/ACP yok
-- **LibreChat** — MIT lisanslı, çok sağlayıcılı ekip sohbeti ve agent/MCP yeterliyse; daha dar kapsam, daha öngörülebilir kurulum
-- **Dify / Langflow** — AI uygulaması/akışı tasarlamak istiyorsan; Octop asistan platformu, bunlar görsel builder
-- **n8n + AI nodları** — ağırlıklı olarak zamanlanmış iş ve IM otomasyonu istiyorsan, ajanı ayrı bir serviste tutarak
-- **Düz script + Claude Code / OpenCode** — tek kullanıcı, tek makine ve hızlı deneme yeterliyse; platform kurmadan aynı iş çıkar
+
+- **[botstack](https://star-signal.winternai.workers.dev/repos/botstack/)** — tek komutla kendi Vercel hesabına web, Slack, Telegram ve iMessage'da çalışan kalıcı yapay zekâ botları kuran iskelet.
+- **[goose](https://star-signal.winternai.workers.dev/repos/goose/)** — tek ajanla kod, araştırma, yazma ve otomasyonu model bağımsız çalıştıran genel amaçlı AI ajanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Ev/küçük ekip içinde kendi sunucunda çok kullanıcılı, çok kanallı (IM + web + cron) AI asistanı istiyorsan; ACP ile kodlama ajanlarını tek panele bağlamak ve MIT lisansıyla esnek kullanmak istiyorsan; beta riskini kabul edip düzenli güncelleme yapacaksan.

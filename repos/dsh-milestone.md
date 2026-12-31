@@ -51,11 +51,6 @@ DSH web arayüzünün sağına, her kullanıcı mesajı için bir nokta çizen b
 
 İlgili kaynak — [ROADMAP.md](https://github.com/SnowCrescenter-tech/dsh-milestone/blob/3bdd8d1327f30b64a1119aeb62c752ef1e12c713/ROADMAP.md).
 
-## Alternatifler
-- DSH'nin yerleşik oturum içi araması — birkaç düzine mesajlık kısa oturumlarda eklentiye gerek yok.
-- `dsh-better-sidebar` gibi gezinme eklentileri — ihtiyaç oturum düzeyinde gezinmekse daha uygun.
-- Oturum günlüklerini `jq`/`grep` ile taramak — tek seferlik "hangi oturumda geçmişti" sorusu için en hafif yol.
-
 ## Karar özeti
 - ✅ **Kullan:** Düzenli olarak 50+ turluk oturumlar açıyorsan ve TTFT/token verisini tur bazında görmek istiyorsan.
 - ✅ **Kullan:** Oturum içi tam metin arama, kalıcı yer imi ve `#msg=` bağlantısı iş akışının parçasıysa.

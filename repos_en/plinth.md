@@ -54,13 +54,6 @@ Apps connect to `127.0.0.1:17870` when a model runs. The address stays when its 
 - **Scenario:** Network sharing → **How to use:** Use only a trusted home network, a long random key and no open router port. Turn it off afterward.
 - **Scenario:** Reporting faults → **How to use:** Include card, driver, model, engine version and context length. "The model is slow" cannot be reproduced.
 
-## Alternatives
-- **LM Studio** — If you want macOS or a more mature desktop model tool.
-- **Ollama** — If simple commands and a common local API are enough.
-- **llama.cpp** — If you will manage every setting yourself.
-- **Jan** — If you want an open local chat app on three systems including Mac.
-- **KoboldCpp** — If one program with writing and game interfaces for GGUF is enough.
-
 ## Verdict summary
 - ✅ **Use:** If you want to narrow choices before a large model download on Windows or Linux.
 - ❌ **Skip:** If you use a Mac, require a signed installer or expect estimated speed to be guaranteed.

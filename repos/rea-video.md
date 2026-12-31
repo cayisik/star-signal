@@ -42,12 +42,8 @@ rea-video bir video üretici değil, bir "video otopsisi" aracı. Videoyu sahnel
 - **Güvenlik/uyum:** Görüntü modeli açıkken kareler üçüncü tarafa gider; hassas ekran görüntülerinde kapalı tut. Başkasının videosunun birebir kopyasını yayınlama; çıktıyı teknik öğrenme ve kendi hakkına sahip olduğun malzemeyle yeniden yapım için kullan.
 
 ## Alternatifler
-- **Hypit** — hızlı bir "benzerini üret" sonucu yeterliyse; analiz/plan derdi yoksa tercih et (rea-video üretim yapmaz)
-- **capsule-cinema** — rea-video'nun planını gerçek videoya dönüştürüp sahne sahne yeniden üretmek istediğinde tamamlayıcı
-- **PySceneDetect** — sadece kesme/sahne sınırı lazımsa; daha olgun, ücretsiz ve test edilmiş, ama AI/çekim ayrımı yapmaz
-- **video-deconstruct** — amaç yapım analizi değil, anlatısal "yönetmen gibi" bölüm/replik/çekim listesi çıkarmaksa
-- **Lokal video değerlendiriciler (ör. Harness bc skill'i)** — tek seferlik gözle izleyip yorum istiyorsan ajanın kendi görme yeteneği yeterli olabilir
-- **REA (morluto/rea)** — yazılım/URL gibi metin-dışı "neyden yapılmış" çıkarımı yapmak istediğinde, video değil
+
+- **[claude-video-vision](https://star-signal.winternai.workers.dev/repos/claude-video-vision/)** — Claude Code'a ffmpeg kareleri ve zaman damgalı ses dökümüyle video izleme yeteneği veren algı katmanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Bir referans videonun yapım reçetesini (kaç kamera, hangi sahneler AI/kod/çekim, altyazı/ritim/ses dökümü) çıkarıp bütçeli bir yeniden üretim planı yapmak istiyorsan; elinde orijinal video varsa veya ücretli bir görüntü modeli veya ajanın kareleri görmesi sağlanabiliyorsa; ekibinde Claude Code/Codex gibi ajanlar çalışıyorsa.

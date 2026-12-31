@@ -59,11 +59,10 @@ browser-harness covered only a browser; this version adds the desktop. One docum
 - **Scenario:** Helper app → **How to use:** Read `desktop/macos/build.sh` before building. Check that the name in Mac permissions is the program you made.
 
 ## Alternatives
-- **Playwright** — If you need repeatable, reviewable tests on web pages only.
-- **cua** — If you want the agent in an environment apart from your Mac.
-- **Apple Shortcuts** — If you have small Mac tasks with fixed steps.
-- **Playwright MCP** — If an agent only needs a controlled browser.
-- **Hammerspoon** — If you want Mac automation with Lua and no agent.
+
+- **[DeskDive](https://star-signal.winternai.workers.dev/en/repos/DeskDive/)** — A Rust tool giving agents access to the screen, mouse and keyboard.
+- **[playwright-cli](https://star-signal.winternai.workers.dev/en/repos/playwright-cli/)** — Playwright browser control CLI for coding agents.
+- **[playwright-mcp](https://star-signal.winternai.workers.dev/en/repos/playwright-mcp/)** — Playwright browser automation over MCP.
 
 ## Verdict summary
 - ✅ **Use:** If you will supervise work across Chrome and native apps in a separate Mac account.

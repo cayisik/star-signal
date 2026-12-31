@@ -51,11 +51,8 @@ Popost, bir sosyal medya bağlantısındaki video veya görsel gönderinin yapı
 - **Senaryo:** Ürün tanıtımı → **Nasıl kullanılır:** Referans bağlantısının yanında kendi ürün fotoğraflarını da ver; yoksa ajan ürünü uydurabilir. İlk sonucu logo ve ambalaj yazısı için büyüterek kontrol et.
 
 ## Alternatifler
-- **video-shotcraft** — Taklit değil, ürününün gerçek ekran görüntülerinden tanıtım filmi istiyorsan.
-- **hypit** — Viral videoları kelimeye bağlı, yeniden çalıştırılabilir iş akışlarına çevirmek istiyorsan.
-- **Remotion** — Videoyu baştan sona React koduyla kendin yazacaksan.
-- **Canva** — Ajan ve komut satırı olmadan kartları elle tasarlamak istiyorsan.
-- **hyperframes** — Referans taklidi yerine HTML ile kendi sahnelerini kuracaksan.
+
+- **[hypit](https://star-signal.winternai.workers.dev/repos/hypit/)** — viral videoları AI kodlama ajanlarıyla klonlayıp kelimeye çıpalı, yeniden çalıştırılabilir video iş akışlarına çeviren SVML video sistemi.
 
 ## Karar özeti
 - ✅ **Kullan:** Beğendiğin bir gönderi biçimini kendi içeriğine hızla uyarlamak, sonucu da kod ve katman olarak düzenlemeye devam etmek istiyorsan.

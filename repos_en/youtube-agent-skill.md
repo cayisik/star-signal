@@ -40,11 +40,9 @@
 - **Trust/limits:** Manually verify generated scripts and numbers before publishing; after setup, verify the tools work with two real invocations such as `python3 skills/yt-script/hookscore.py --hook "..."` and `python3 skills/yt-edit/deadair.py`.
 
 ## Alternatives
-- **Practically, your own fork** — clone the 6 tools and SKILL.md files above under `~/.claude/skills/` if you don't want to rely on upstream maintenance
-- **Direct Claude/ChatGPT prompts for short-form/hook writing** — if you don't want dependencies or file management, moving the same 21 formulas into your `CLAUDE.md` is enough
-- **YouTube Studio's built-in analytics + `/yt-retention`'s CSV** — if Studio suffices outside the retention curve, the tool only reads exports anyway; no extra metrics needed
-- **n8n / Make + YouTube Data API** — if you actually want automated publishing and scheduling; this repo intentionally refuses to publish
-- **Other Claude skill packs (e.g., superpowers, agent-skills)** — if you want coding/software workflows in addition to YouTube content
+
+- **[claude-youtube](https://star-signal.winternai.workers.dev/en/repos/claude-youtube/)** — a 14-command skill pack that turns Claude Code into a YouTube growth consultant.
+- **[hook-kutuphanesi](https://star-signal.winternai.workers.dev/en/repos/hook-kutuphanesi/)** — A guide to choosing among 82 Turkish opening patterns for X posts, YouTube titles and short videos.
 
 ## Verdict summary
 - ✅ **Use:** You are a creator growing a YouTube channel and want to speed up scripting, packaging, retention analysis, and edit prep with Claude Code; you want an MIT-licensed, free, zero-dependency toolkit; and you are willing to maintain your own fork for extra features.

@@ -50,11 +50,7 @@ Sunucudaki bir Markdown dosyasını (`~/Desktop/DSH-便條紙.md`) DeepSeek Harn
 
 İlgili kaynak — [AGENT-PROTOCOL.md](https://github.com/alanpaul1969/dsh-agent-sticky-note/blob/a14269b50751a58c7089ef2438b0d8432950122a/AGENT-PROTOCOL.md).
 
-## Alternatifler
-- **Ajanın kendi Todo paneli (`todo_write`)** — sadece bekleyen kararları görmek yeterliyse ve uzaktan erişim zaten DSH GUI'sinden yapılıyorsa, ayrı eklenti ve dosya taşımadan iş görür (ama oturum bazlıdır, global pano değildir).
-- **dsh-hud** — durum panelinde git/MCP/model/token gibi telemetri görmek istiyorsan; serbest metin not tahtası yerine durum göstergesi.
-- **Senkron klasördeki düz Markdown dosyası** (Obsidian, iCloud vb.) — notu zaten bir ajan yazıyorsa senkron bir görüntüleyici yeterli olabilir; ama DSH içinde tek bakışta görünmez.
-- **Masaüstü yapışkan not uygulamaları (macOS Stickies vb.)** — notu ajan değil sen yazıyorsan ve uzaktan erişim derdi yoksa daha basit.
+İki açık oturumda ayrı kararlar bekletin. Her nota tıkladığınızda doğru konuşmaya döndüğünüzü ve yanıtlanan kararın listeden kalktığını kontrol edin.
 
 ## Karar özeti
 - ✅ **Kullan:** Ajanın arka plan işleri veya headless worker'ları senden karar bekliyorsa, GUI'ye uzaktan (Tailscale) bağlanıp "ne bekliyor?" sorusunu tek sekmede görmek istiyorsan ve küçük, denetlenebilir, salt okunur bir eklenti yeterliyse.

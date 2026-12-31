@@ -50,14 +50,6 @@ AirDrop, Apple cihazlarının AWDL adlı Wi-Fi bağlantısı üzerinden konuştu
 
 İlgili kaynak — [docs/conformance.md](https://github.com/t4t5/owly/blob/b611c3024924cf9fa20a048dfeaaafd3ce1e39c2/docs/conformance.md).
 
-## Alternatifler
-- **LocalSend** — platformlar arası, uygulama tabanlı paylaşım; AirDrop protokolü değil, iPhone'da uygulama ister.
-- **KDE Connect / GSConnect** — Linux↔Android/iPhone; dosya transferi ve bildirim, AirDrop değil.
-- **Snapdrop / PairDrop** — tarayıcı üzerinden eşler arası transfer; hesap gerekmez, büyük dosyalarda sınırlı.
-- **Warpinator** — Linux mint ağı; Apple cihaz desteği yok.
-- **Syncthing** — sürekli senkron; anlık AirDrop deneyimi değil.
-- **USB / iCloud Drive** — en basit ve desteklenen yol; kablo/hesap gerektirir.
-
 ## Karar özeti
 - ✅ **Kullan:** Linux masaüstün ve iPhone'un varsa; kartın desteklenen listede ise; AirDrop benzeri hızlı, hesapsız transfer istiyorsan; Omdrop/CLI ile bar entegrasyonu arıyorsan.
 - ❌ **Kullanma:** Wi-Fi kartın listede değilse; kesintisiz Wi-Fi şartsa (exclusive mod); kurumsal/güvenlik hassas makinede root servisi istemiyorsan; Android/Windows/macOS desteği bekliyorsan; kararlı, garantili bir protokol uygulaması arıyorsan.

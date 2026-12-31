@@ -41,11 +41,7 @@ A freshly booted iOS simulator spawns ~180 background services such as Siri, Spo
 - **Scenario:** Testing a single feature like payments or the Photos picker → **How to use:** If you want to avoid a reboot, temporarily re-enable with `simslim enable <udid> icloud,photos`, then `simslim disable` afterward; add `--save dev.json` if you want it persisted.
 - **Scenario:** Planning memory budgets → **How to use:** Trust `simslim measure <udid>` output on your own machine rather than the README table; pin the host macOS/Xcode version (iOS 26 is preferred; iOS 27 can range between 3–13 GB).
 
-## Alternatives
-- **xcrun simctl (stock tooling)** — If you don't want to install another tool and reducing your simulator count is acceptable; it cannot disable services, so it won't yield the same savings.
-- **Beefier hardware / larger hosted CI runners** — If you'd rather solve memory constraints directly with money; unlike simslim, it doesn't lower per-simulator cost, it only raises the ceiling.
-- **Cloud device farms (BrowserStack, Sauce Labs, Firebase Test Lab, etc.)** — If you need a real-device matrix or fully managed infrastructure; you give up local Mac speed and control.
-- **mobai-ci (same team)** — If you want a ready-made simulator preparation step on GitHub Actions; a complementary layer that wraps simslim, not an alternative.
+Repeat a failing test on a clean simulator running the same OS version. Record dependencies on disabled services.
 
 ## Verdict summary
 - ✅ **Use:** If you run many simulators concurrently on a Mac (agents, parallel UI tests, CI) and your tests do not depend on the disabled services.

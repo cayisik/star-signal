@@ -57,13 +57,6 @@ The sample has two errors and seven warnings. Fixing them moves its score from 7
 - **Scenario:** Pull request → **How to use:** Use `--base origin/main` to inspect changed work. Keep old problems on another list instead of making one contributor clean all history.
 - **Scenario:** Cache → **How to use:** Read `doctor` before running `clean`. Removing a large build cache frees space but also explains why the next build may be slower.
 
-## Alternatives
-- **golangci-lint** — If you want many rule choices and a mature Go checker.
-- **go vet** — If basic checks supplied with Go are enough.
-- **Staticcheck** — If you want strong static review without an agent flow.
-- **Revive** — If you want more flexible style and behavior rules for Go.
-- **govulncheck** — If you mainly need known security faults in used modules.
-
 ## Verdict summary
 - ✅ **Use:** If agents write your Go code and you want the same checks on every change.
 - ❌ **Skip:** If golangci-lint, race tests and security scans already run regularly in CI.

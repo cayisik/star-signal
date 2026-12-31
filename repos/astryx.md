@@ -40,11 +40,11 @@ Astryx, Meta'nın sekiz yıldır şirket içinde kullandığı (13.000+ uygulama
 - **Senaryo:** Sürüm disiplini → **Nasıl kullanılır:** Sürümü pinleyin; her yükseltmede sürüm notlarındaki "Know before you upgrade" listesini okuyun ve `astryx upgrade --from <eski> --apply` codemod'unu çalıştırın; `lab`, `charts`, `vega` ve `@canary` etiketini üretime koymayın
 - **Senaryo:** Ajan iş akışı → **Nasıl kullanılır:** Claude Code kullanıyorsanız `init`'ten önce boş bir `CLAUDE.md` oluşturun; ajan referansı için MCP sunucusu yerine kurulu sürüme bağlı CLI'ı (`astryx docs`, `astryx component --list`) kullanın; a11y rolü değişen sürümlerden sonra testlerinizi yenileyin
 
+Koyu temaya geçtikten sonra form alanlarının hata, odak ve devre dışı durumlarını ayrı ayrı inceleyin.
+
 ## Alternatifler
-- **shadcn/ui** — Kaynağı projeye kopyalanan, Tailwind merkezli sade bir set istiyorsanız ve React 19 zorunluluğu ya da tema CLI karmaşası çekmek istemiyorsanız
-- **MUI (Material UI)** — Kurumsal destek, geniş ekosistem ve olgun 1.x+ API istiyorsanız; React 19'la uyumlu ama Material görünümünden çıkmak daha zahmetli
-- **Ant Design** — Veri yoğun admin panelleri ve hazır enterprise bileşenler (Table, Form) öncelikliyse
-- **Radix UI / React Aria + Tailwind** — Erişilebilir primitifleri kendi tasarımına göre sıfırdan kurmak ve tam kontrol istiyorsanız
+
+- **[liquid-glass](https://star-signal.winternai.workers.dev/repos/liquid-glass/)** — React için ışığı kıran cam efektli denetimler.
 
 ## Karar özeti
 - ✅ **Kullan:** React 19'a geçebiliyorsanız, ajanların UI yazacağı yeni bir uygulama kuruyorsanız ya da 150+ erişilebilir bileşeni olan, MIT lisanslı, CSS değişkenleriyle kolay temalanan ve aktif geliştirilen bir tasarım sistemi arıyorsanız.

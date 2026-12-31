@@ -50,11 +50,12 @@ Bir videoyu HTML dosyası olarak yazarsın; elementlere `data-start`, `data-dura
 İlgili kaynak — [DESIGN.md](https://github.com/heygen-com/hyperframes/blob/5f22c7d692a1ab2b87de4f9c2e947c8c8fa002ec/DESIGN.md).
 
 ## Alternatifler
-- **Remotion** — React ekibiysen, olgun ekosistem (Remotion Lambda, şablonlar, tutorial'lar) ve JSX tabanlı geliştirme istiyorsan HyperFrames yerine onu seç (not: kaynak-erişimli ticari lisans)
-- **Revideo / Motion Canvas** — TypeScript kodu ile tamamen ücretsiz, açık kaynak video/motion graphics istiyorsan
-- **After Effects (+ Bodymovin/Templater)** — tasarımcı eliyle sinematik kalite ve manuel kontrol gerektiren işlerde
-- **FFmpeg / MoviePy script'leri** — basit birleştirme/kırpma pipeline'ları için framework'e hiç gerek yok
-- **HeyGen (SaaS)** — avatar, dublaj ve yayınlama gereken pazarlama videolarında; HyperFrames ise render katmanı olarak yanında kullanılabilir
+
+- **[bloodshot](https://star-signal.winternai.workers.dev/repos/bloodshot/)** — tıklamak yerine kodla film yazdığınız, Blood dilinde tek ~5 MB'lık yerel ikili dosyaya derlenen kod-öncelikli film stüdyosu.
+- **[motionscript](https://star-signal.winternai.workers.dev/repos/motionscript/)** — JavaScript ve TypeScript sahnelerini videoya dönüştüren komut satırı aracı.
+- **[motionmaxxing](https://star-signal.winternai.workers.dev/repos/motionmaxxing/)** — Bir kodlama ajanıyla hareketli grafik hazırlarken sahne düzeni ve animasyon zamanlaması konusunda tasarım rehberliği arıyorsanız.
+- **[openfilm](https://star-signal.winternai.workers.dev/repos/openfilm/)** — kodlama ajanını video ajanına çeviren, filmi HTML sayfaları ve düzenlenebilir film.html olarak yazan açık kaynak araç.
+- **[cinecode](https://star-signal.winternai.workers.dev/repos/cinecode/)** — Bir filmi sahne sahne kodlamak ve her karenin nasıl çizildiğini ajanla birlikte değiştirmek isteyenler için uygun.
 
 ## Karar özeti
 - ✅ **Kullan:** HTML/CSS bilen ekiplerle; ajanlarla otomatik/ölçekli video üretiminde; CI'da deterministik motion graphics'te; marka videolarını kod olarak versiyonlamak istediğinde

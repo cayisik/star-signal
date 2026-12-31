@@ -40,12 +40,7 @@ A framework that lets code generate a candidate solution, a "world model" (JEPA-
 - **Scenario:** Porting to a new domain (e.g., security, data analysis) → **How to use:** Follow the stage interfaces in `docs/workflow.md` and use an existing adapter (e.g., `tasks/reaction_optimization`) as a template; produce evidence in smoke/evaluate mode first, then target full-loop numbers.
 - **Scenario:** Reaction/chemistry optimization → **How to use:** Map `tasks/reaction_optimization/infer.py` to your own experimental setup's condition space; design comparative experiments against Bayesian optimization under the same experiment budget.
 
-## Alternatives
-- **JEPA-Anything** — use this if you only want the predictive world model infrastructure without the full RSI loop
-- **ScienceBuddy / other Gen-Verse repos** — if you are looking for a more compact self-improvement workflow focused on scientific agents
-- **RLAnything / classic RL agents** — if you prefer reward-based RL over a world model for GUI tasks (compared in the paper, where RSI-Anything comes out ahead)
-- **DSPy / GEPA / OpenEvolve-style tools** — if you want to improve prompts and programs through evolutionary/automated optimization without a world model
-- **ReasonFlux-Coder / Qwen2.5-Coder + test-driven best-of-n** — if you only need code repair, the full framework is unnecessary overhead
+Save predicted candidate rankings before measuring results. Evaluate a few low-ranked candidates as well to estimate the risk of discarding a good solution early.
 
 ## Verdict summary
 - ✅ **Use:** You are researching RSI, world models, and prediction-guided agents; want to reproduce the paper; want to write a domain adapter to test the same loop in your own field; or are designing scientific optimization loops with expensive feedback (chemistry, laboratory workflows).

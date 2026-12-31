@@ -59,13 +59,6 @@ A calendar, contact and chat example finds links without a model. Scanned pages,
 - **Scenario:** Search trial → **How to use:** Ask ten questions through plain document search and the graph. If accuracy does not improve, do not keep the graph only because it looks advanced.
 - **Scenario:** Maintenance → **How to use:** Keep a human approval list for bad links and decide which manual corrections survive when the document is processed again.
 
-## Alternatives
-- **OpenRefine** — If you want to clean messy tables under human control.
-- **Neo4j** — If you will store and query relations you already have.
-- **WeKnora** — If you want a more complete app for asking questions of documents.
-- **LlamaIndex** — If you will assemble an app that talks to documents in Python.
-- **Microsoft GraphRAG** — If you want relation summaries across documents for questions and answers.
-
 ## Verdict summary
 - ✅ **Use:** If you want to gather different documents in one graph and see the source of every fact.
 - ❌ **Skip:** If you expect complete relations without human checks, proven Turkish performance, or a ready knowledge portal.

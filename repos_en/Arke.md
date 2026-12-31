@@ -41,13 +41,7 @@ Arke is an open-source file manager aiming to replace Windows File Explorer on W
 - **Indexed search:** Enable the search service in Settings if you run full-disk searches often; the MFT journal is fast on local NTFS/ReFS volumes, while network shares have daily rescan limits (2M items, skipping snapshot folders).
 - **Update discipline:** Don't test release candidates (rc) on your daily work machine; upgrade from stable to stable, and if something breaks, let Arke auto-rollback to the previous version (or add an antivirus exclusion and retry if blocked).
 
-## Alternatives
-- **Windows File Explorer** — if zero setup, full OS integration, and stability outweigh speed and you want minimal friction
-- **Files** — if you want a more mature, community-backed alternative with broad plugin and cloud integration (where Arke's missing tags and deep integrations already live)
-- **Everything (voidtools)** — if blazing-fast filename search alone is enough; Arke's search syntax was inspired by it
-- **Total Commander / Directory Opus / XYplorer** — if you want dual-pane, keyboard-heavy commercial classics refined over decades
-- **File Pilot** — another contender in the next-gen speed race; closed source, but benchmarked directly against Arke in its tables
-- **Nautilus / Dolphin / Thunar (Linux)** — if native Linux file managers suffice once on Linux, where Arke is preview-only
+Try moving files between two test folders containing identically named files. Check which version survives a conflict.
 
 ## Verdict summary
 - ✅ **Use:** You're tired of Windows 10/11 File Explorer lagging and freezing; responsiveness in huge or slow folders matters to you; you accept the risks of an early 0.x tool and can keep up with updates; and you want telemetry-free, AGPL-licensed, auditable open source.

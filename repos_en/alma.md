@@ -41,10 +41,10 @@ Alma is the desktop (macOS/Windows/Linux) and phone (iPhone/Android) GUI client 
 - **Scenario:** Building from source → **How to use:** Needs Go, Node 22+ and pnpm 10; run `pnpm install`, `pnpm build:server`, then `go run .` inside `desktop-native` — the server starts as a child process on port 23001+
 
 ## Alternatives
-- **herdr's own terminal** — if raw panes are enough; no chats, grouping or phone answering
-- **Happy-style phone clients** — if you only want to answer agents from your phone; no multi-provider agent of its own, memory or Remote Screen
-- **General chat UIs such as Open WebUI / LibreChat** — if you need no herdr integration; they do not turn panes into chats or sort who is waiting
-- **T3 Code** — if watching agents in one panel is enough; no bot rooms, phone pairing or editable memory
+
+- **[cindy](https://star-signal.winternai.workers.dev/en/repos/cindy/)** — Open-source desktop and mobile client for Claude Code, Codex and Pi.
+- **[t3code](https://star-signal.winternai.workers.dev/en/repos/t3code/)** — control panel to manage coding agents like Claude Code / Codex from a single UI on any device.
+- **[orca](https://star-signal.winternai.workers.dev/en/repos/orca/)** — An open-source agent IDE for running and managing multiple coding agents in parallel.
 
 ## Verdict summary
 - ✅ **Use:** If you run several Claude Code/Codex/pi agents in herdr at once and want whoever needs your approval on top and answerable from your phone — or a multi-provider agent of your own with editable memory on your own keys.

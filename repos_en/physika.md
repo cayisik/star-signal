@@ -56,13 +56,6 @@ Python mode may not need a Blender file. Build objects with meter sizes, calcula
 - **Scenario:** Repeating → **How to use:** Write start break, time range and version beside files. If a new setting differs, check whether object scale changed before blaming the engine.
 - **Scenario:** Film delivery → **How to use:** Open first and last frames without the extension. Fix missing textures, broken parts and collision frames before creating images.
 
-## Alternatives
-- **Blender Rigid Body** — If built-in tools handle a few simple collisions.
-- **Houdini** — If you need node-based effects control in a large production.
-- **Bullet / Rapier** — If you want real-time rigid body physics in a game.
-- **RBDLab** — If you want more visual controls for Blender breakage scenes.
-- **PhysX** — If you need instant collision and rigid-body physics in a game engine.
-
 ## Verdict summary
 - ✅ **Use:** If you want to try complex fracture or soft body scenes in Blender quickly and check results by eye.
 - ❌ **Skip:** If you need engineering accuracy, real-time game physics, or exact support for every Blender setting.

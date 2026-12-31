@@ -47,10 +47,8 @@ Freehand reverses the usual "many tools + long rule prompt + auto-compaction" ap
 Related source — [SUPPORT.md](https://github.com/microsoft/FreeHand/blob/0a88f41e7122cc23be9a9f427f999850f8e4ae7f/SUPPORT.md).
 
 ## Alternatives
-- **Claude Code / Codex / Gemini CLI** — if you work with weak or mid-tier models and want confirmation steps and a mature toolset
-- **OpenCode / Pi** — open-source, multi-provider, and broader community; useful for independently benchmarking Freehand's claim
-- **mini-swe-agent** — if a much smaller bash-only baseline is enough (the reference Freehand benchmarks against)
-- **DeepSeek Harness / your own wrapper** — if you already have a harness and want to test cost reductions yourself by trimming the prompt and tool count
+
+- **[a0lite](https://star-signal.winternai.workers.dev/en/repos/a0lite/)** — A terminal agent built on the Python standard library.
 
 ## Verdict summary
 - ✅ **Use:** You have long, expensive coding tasks with frontier models (Opus 5.5, GPT-6-astra, Gemini 4 Carbon) and want to test reducing token costs inside a controlled container; or you want to experiment with the minimal-harness concept for research/benchmarking.

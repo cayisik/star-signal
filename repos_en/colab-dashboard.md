@@ -40,13 +40,6 @@ It turns Google Colab GPUs (T4, L4, A100, H100, G4) into an OpenAI- and Anthropi
 - **Scenario:** Keeping cost under control → **How to use:** Check the CU history charts and the Machines page regularly; stop external notebooks from the same list. Know that cancelling the tray "Stop all VMs/Quit" prompt keeps work going — quitting alone does not stop remote VMs.
 - **Scenario:** Giving agents GPU work over MCP → **How to use:** Copy the `mcp_config.json` snippet from the MCP page; enable manual approval mode (`require_approval`) for sensitive setups and watch the audit log. Verify tokens are redacted before exporting diagnostics.
 
-## Alternatives
-- **stdevMac/colab-forge** — a similar Tauri tray app with a 17-tool MCP server and LoRA training included. Choose this if you also need training or a broader MCP tool set.
-- **google-colab-cli (official) + manual notebook/SSH tunnel** — direct Colab without the gateway layer. The simplest path for occasional single-notebook work; no API serving or auto-wake.
-- **ColabLLM / colabinet / velaia/colab-llm** — lightweight, LLM-only solutions based on vLLM, ExLlama, or llama.cpp. Choose these if chat inference alone is enough and you do not need a four-service panel.
-- **RunPod / Vast.ai / Modal** — rented GPUs without Colab CU unpredictability. Choose these over Colab for always-on production services or SLA needs.
-- **Local Ollama / llama.cpp** — if your model fits locally, none of the Colab complexity, CU cost, or privacy tradeoffs apply.
-
 ## Verdict summary
 - ✅ **Use:** When you have Colab CUs and want to serve a local GPU model to Claude Code/Codex/Open WebUI, or try Turkish TTS, image generation, and Blender rendering from one panel with cost monitoring.
 - ❌ **Skip:** If you expect a ready macOS installer, need a production/critical service, do not want to pay Colab CU costs, or a lightweight vLLM solution is enough for single-model inference.

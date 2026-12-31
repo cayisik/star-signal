@@ -42,11 +42,8 @@ Magnitude, açık ağırlıklı LLM'leri (özellikle ultra seyrek MoE'leri) GPU 
 - **Senaryo:** Güncelleme disiplini → **Nasıl kullanılır:** Sürümü sabitle (0.3.x patch'leri hızlı çıkıyor), güncellemeden önce açık issue'ları donanımına göre tara ve llama.cpp/Ollama'yı yedek yol olarak kurulu tut.
 
 ## Alternatifler
-- **llama.cpp** — En geniş GGUF/model/donanım kapsamı ve bayrak denetimi; olgun, topluluk kanıtı güçlü ve yeni donanımda sık sık daha hızlı. Her modeli tek tek ayarlamak istediğinde Magnitude yerine bunu seç.
-- **Ollama** — En basit "model adı ver, çalışsın" deneyimi ve geniş model kitaplığı; kernel ayarı, MoE SSD akışı veya ajan yapılandırma otomatiği yok. Kurulum kolaylığı ve kararlılık öncelikse.
-- **LM Studio** — İnsanın sohbet ettiği GUI odaklı yerel çalıştırıcı; geniş model tarama ve grafik arayüz. Ajan trafiği yerine masaüstünde deneme yapıyorsan.
-- **MLX / mlx-lm** — Apple Silicon'da yeni M serisi çiplerde ham hız ve olgun Apple kernel'leri; ajan entegrasyonu ve çok platform desteği yok. Mac'in tam performansını istiyorsan.
-- **vLLM / SGLang** — Çok kullanıcılı, yüksek eşzamanlı üretim sunucusu; Magnitude tek kullanıcı ve tek makine için. Sunucu ölçeğinde servis gerekiyorsa.
+
+- **[Edge0](https://star-signal.winternai.workers.dev/repos/Edge0/)** — SSD'den ağırlık akıtarak 145B/120B seyrek MoE modellerini tek tüketici GPU'sunda veya 64 GB Mac'te çalıştıran çıkarım motoru.
 
 ## Karar özeti
 - ✅ **Kullan:** Apple Silicon (tercihen 16 GB+) veya Ampere+ NVIDIA / Vulkan 1.3 GPU'lu tek kullanıcılı iş istasyonunda kodlama ajanlarını (OpenCode, Pi, Claude Code, Codex, Cline) yerel modellerle çalıştırmak istiyorsan; VRAM'e sığmayan MoE'leri RAM/SSD akışıyla denemek, tek tıkla ajan bağlamak ve Apache-2.0 ile verinin makinede kalmasını önemsiyorsan. Sürüm sabitlemeyi ve gerekirse llama.cpp'ye dönmeyi kabul ediyorsan.

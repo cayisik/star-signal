@@ -53,12 +53,7 @@ Adaptive kart aygıtın ışık, termostat veya sensör olduğunu anlayıp uygun
 - **Senaryo:** Tema paylaşımı → **Nasıl kullanılır:** Dosyayı başka profile yükle, koyu ve açık görünümde metin kontrastını kontrol et. Kendi kamera resmini tema içine koyma.
 - **Senaryo:** Geri dönüş → **Nasıl kullanılır:** Eski Home Assistant panosunu bir ay sakla. Paketi güncellemeden önce Halcyon sürümünü yaz ve sorunlu kartın ekran görüntüsünü al.
 
-## Alternatifler
-- **Mushroom** — Küçük, yaygın ve sade kartları kendin dizeceksen.
-- **Bubble Card** — Telefonda açılır pencereli gezinme istiyorsan.
-- **Yerleşik Home Assistant kartları** — En az ek parçayla uzun ömürlü pano gerekiyorsa.
-- **Dwains Dashboard** — Alan ve aygıtlardan kendiliğinden oluşan başka bir pano karşılaştırmak istiyorsan.
-- **Minimalist** — Uzun süredir kullanılan sade tasarım yaklaşımı ve YAML yeterliyse.
+Aynı odayı gösteren panoyu hem dar bir telefon ekranında hem duvara takılı tablette açın. Uzun cihaz adlarının hangi düğmeyle ilişkili olduğu okunuyor mu kontrol edin. Bir lambayı geçici olarak çevrimdışı bırakın. Kartın erişilemeyen aygıtı kapalı lambadan ayırt edebildiğine bakın. Gece temasında parlaklığı düşürüp uyarı işaretlerinin yalnızca renk farkına bağlı kalmadan seçilebildiğini sınayın. Test sonunda lambayı tekrar bağlayıp panonun güncellendiğini doğrulayın.
 
 ## Karar özeti
 - ✅ **Kullan:** Home Assistant'ın güncel ve YAML yazmadan bütünlüklü bir panel istiyorsan.

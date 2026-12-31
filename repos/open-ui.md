@@ -59,11 +59,7 @@ Kaydı kare kare izlerken parmağın ilk temasından sonraki geri bildirimi, ge�
 
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/21ar/open-ui/blob/0893fb620189901d166da397217be5c59f8223b1/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık.
 
-## Alternatifler
-Mobbin bir uygulamadaki ekranların genel sırasını anlamak için, Open UI tek bir geçişte değişen ayrıntıları okumak için değerlendirilebilir. Storybook ise bu gözlemlerden çıkardığınız kendi bileşeninizin çalışan durumlarını saklamak için uygundur. Ekibe teslim ederken örnek videoyla uyguladığınız bileşenin hangi davranışlarda ayrıldığını belirtin.
-
-- **Mobbin** — tüm ekran akışlarını incelemek için.
-- **Storybook** — kendi çalışan bileşenlerinizi belgelemek için.
+Bir etkileşimi incelerken kullanıcının ilk dokunuşunu, bekleme sırasında görünen durumu ve işlemin bittiğini gösteren işareti ayrı kaydedin. Geri dönüş yolunun da videoda göründüğüne bakın.
 
 ## Karar özeti
 - ✅ **Kullan:** Bir hareketi uygulamadan önce gerçek ürünlerdeki örneklerini karşılaştırmak istiyorsan.

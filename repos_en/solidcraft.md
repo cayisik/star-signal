@@ -40,13 +40,7 @@ SolidCraft is an open-source CAD application offering a Fusion 360-style paramet
 - **Precision part verification:** Before trusting the kernel on critical parts, open the exported STEP in FreeCAD or another tool to compare volume, center of mass, and bounding box; keep FreeCAD as your primary tool for drafted/mold parts.
 - **Print-ready jobs:** Model in SolidCraft for single parts + 3D printing → send directly to the slicer; if CAM, FEM, or formal drawings are needed, export STEP and finish the job in FreeCAD (history will be lost).
 
-## Alternatives
-- **FreeCAD** — if you need a mature geometry kernel, CAM/FEM/TechDraw, and a 20-year ecosystem; currently safer for production work
-- **Onshape / Fusion 360** — if cloud collaboration, mature assemblies, and official support are mandatory (closed-source/subscription)
-- **CadQuery / build123d** — if Python-only, headless parametric CAD and automation are sufficient
-- **OpenSCAD** — if simple, code-based, deterministic modeling and STL output are enough (no complex surfaces/fillets)
-- **SolveSpace** — if you want an ultra-lightweight, constrained-sketch-focused desktop parametric modeler
-- **Plasticity** — if you want a freeform/design-focused commercial yet affordable alternative
+Sketch a bracket and dimension two hole centers from the edges. Change the width and observe which edge each hole follows. Increase thickness and check that fillets and holes still rebuild. Return to the first sketch in the timeline and restore an earlier dimension. Compare the outer dimensions and hole spacing with the initial part. This reveals which lines or faces later operations depend on.
 
 ## Verdict summary
 - ✅ **Use if:** You want to learn free, open-source parametric CAD or model parts/enclosures for 3D printing; you want to experiment with CAD automation via AI agents or scripts; MIT/Apache licensing and a single-file portable design format matter to you.

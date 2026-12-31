@@ -56,11 +56,9 @@ Sesle konuşma yerelde yazıya döner. Sonraki yanıt için Claude, Gemini, Olla
 - **Senaryo:** Uzaklaştırma → **Nasıl kullanılır:** Uygulamayı Çöp'e taşımadan Claude kancalarını kaldır. Erişilebilirlik ve ekran izinlerini Sistem Ayarları'ndan ayrıca temizle.
 
 ## Alternatifler
-- **herdr** — Ajanları terminal bölmelerinde yönetmek istiyorsan.
-- **benson** — Asıl amacın sesle bilgisayar kontrolüyse.
-- **macOS Dikte** — Yalnız konuşmayı yazıya çevireceksen.
-- **claude-squad** — Birkaç kod ajanı oturumunu yalnız terminalden yönetmek istiyorsan.
-- **Slack** — Ajan sorularını tek kişinin çentiği yerine ekip kanalına taşıman gerekiyorsa.
+
+- **[Glint](https://star-signal.winternai.workers.dev/repos/Glint/)** — macOS çentiğinde (notch) AI kota durumu ve arka plan ajan aktivitesi gösteren yerel uygulama.
+- **[patchbay](https://star-signal.winternai.workers.dev/repos/patchbay/)** — Claude Code, Codex ve OpenCode oturumlarını canlı gösteren yerel panel.
 
 ## Karar özeti
 - ✅ **Kullan:** Mac'te birkaç kodlama ajanını görünür tutmak ve basit sesli yardım denemek istiyorsan.

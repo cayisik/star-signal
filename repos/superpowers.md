@@ -48,11 +48,11 @@ Superpowers, kodlama ajanına (Claude Code, Codex, Cursor, OpenCode, Gemini CLI 
 
 ## Alternatifler
 
-- **OpenSpec / spec-driven geliştirme araçları** — önce yazılı spec isteyip ajan akışından bağımsız hafif bir sözleşme istediğinde; TDD ve review zorlaması istemiyorsan.
-- **BMAD-METHOD veya özel şirket içi prompt runner** — süreci tamamen kendi ci ve ticket sisteminize gömmek, topluluk marketplace'ine bağımlı kalmamak istediğinde.
-- **Ham Claude Code/Codex oturumu (CLAUDE.md + AGENTS.md)** — düşük token bütçesi ve maksimum hız istiyorsan; süreç disiplinini zaten kendi dosyalarınla kurduysan.
-- **Aider + git commit akışı veya kendi test-first runner'ınız** — model-bağımsız, deterministik red/green döngüsünü repoda kendi araçlarınla kurduğunda.
-- **GitHub Copilot Workspace / Devin gibi uçtan uca ajan platformları** — kurulumdan çok yönetilen bir çözüm ve SLA istediğinde.
+- **[101-percent-of-astra-6.3](https://star-signal.winternai.workers.dev/repos/101-percent-of-astra-6.3/)** — Codex için 16 beceri ve ayrı bir Astra profili.
+- **[agent-skills](https://star-signal.winternai.workers.dev/repos/agent-skills/)** — AI kodlama ajanları için yazılım yaşam döngüsü becerileri.
+- **[ECC](https://star-signal.winternai.workers.dev/repos/ECC/)** — Ajan becerilerini, oturum belleğini ve güvenlik kontrollerini bir arada yapılandırmak isteyen ekipler için uygun.
+- **[aegis](https://star-signal.winternai.workers.dev/repos/aegis/)** — kodlama ajanlarına mimari farkındalık ve kanıta dayalı "bitti" disiplini kazandıran metod paketi.
+- **[skills](https://star-signal.winternai.workers.dev/repos/skills/)** — mühendislik ve iş akışları için küçük, uyarlanabilir agent skills.
 
 ## Karar özeti
 

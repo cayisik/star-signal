@@ -47,13 +47,7 @@ Puter ekibinin "dünyanın yazılımını sıfırdan yeniden yazıp açık kayna
 
 İlgili kaynak — [dev/puter-localhost.mjs](https://github.com/HeyPuter/everything/blob/29453aee8ca22aa6128d7eb7a5e91353de000631/dev/puter-localhost.mjs).
 
-## Alternatifler
-- **HeyPuter/puter** — uygulamaların üzerinde çalıştığı bulut işletim sistemi/platformu; Everything uygulamalarını kendi altyapında barındırmak istiyorsan
-- **Nextcloud / OnlyOffice / Collabora** — ofis ve işbirliği tarafında olgun, kendini kanıtlamış self-hosted alternatif
-- **AppFlowy / AFFiNE** — Notion/Miro benzeri açık kaynak çalışma alanı tek uygulama olarak yeterliyse
-- **GIMP / Krita / Inkscape / Penpot / Kdenlive** — fotoğraf, vektör, tasarım ve video için on yıllardır olgunlaşmış araçlar; "Photoshop alternatifi" için Everything'dense bunlar daha güvenli
-- **LibreCAD / FreeCAD / OpenSCAD** — CAD tarafında topluluk desteği ve olgunluk isteyenler için
-- **Sadece kendi uygulamanı yazmak** — tek bir iş ihtiyacı varsa 50 uygulamalı monorepo yerine hedefli bir kütüphane daha mantıklı
+Paketten kullanacağınız üç uygulamayı seçip her birinin kendi deposundaki son sürümü ve lisansı kontrol edin. Bir uygulamanın açılmasıyla mevcut dosyalarınızı sorunsuz içe aktarması arasındaki farkı örnek belgelerle sınayın.
 
 ## Karar özeti
 - ✅ **Kullan:** MIT lisanslı, tarayıcı tabanlı ofis/üretkenlik uygulamalarının kaynağını incelemek, çatallamak veya prototip için başlangıç noktası aramak istiyorsan; Puter ekosistemine yatırım yapıyorsan; genç ve hareketli bir projeye katkı vermek istiyorsan.

@@ -49,12 +49,8 @@ PdfCraft, Adobe Acrobat'ın ücretsiz ve açık kaynak alternatifi olarak konuml
 İlgili kaynak — [ACCESSIBILITY.md](https://github.com/storytold/pdfcraft/blob/58b865115e42fe941dddc5390461ee21bd1e87f5/ACCESSIBILITY.md).
 
 ## Alternatifler
-- **Okular / Evince** — sadece güvenilir görüntüleme ve not alma yeterliyse, olgun ve oturmuş araçlar
-- **LibreOffice Draw** — basit PDF düzenleme ve ofis belgesi→PDF dönüşümü gerekiyorsa
-- **Stirling-PDF** — sunucu/self-hosted toplu PDF işlemleri (birleştirme, bölme, OCR) istiyorsan
-- **Sumatra PDF** — Windows'ta hafif, olgun ve büyük dosyalarda kanıtlanmış okuyucu
-- **qpdf / pdfcpu** — komut satırında yalnızca güvenilir sayfa/şifre işlemleri için
-- **Adobe Acrobat / PDF Expert** — mevcut metin düzenleme, OCR, XFA formları ve kurumsal imza şartsa
+
+- **[darkline](https://star-signal.winternai.workers.dev/repos/darkline/)** — Rust ile yazılmış, ücretsiz ve yerel öncelikli PDF okuyucu/düzenleyici; CLI ve MCP sunucusuyla otomasyona da açık.
 
 ## Karar özeti
 - ✅ **Kullan:** Ücretsiz, yerel, açık kaynak PDF okuma/düzenleme/redaksiyon ve ajan entegrasyonu arıyorsan; riskli olmayan günlük işleri yedekli dosyalarda yapacaksan; Linux/FreeBSD'de Acrobat alternatifi istiyorsan.

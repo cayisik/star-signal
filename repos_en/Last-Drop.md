@@ -40,11 +40,7 @@ Last-Drop is a humour-meets-physics project that shows why post-toilet dribble (
 - **Scenario:** Changing the model for your own study → **How to use:** Base yourself on the trips in `data/`, challenge the parameter assumptions (muscle strength, 20% anchor) against `docs/MODEL.md`, and rerun the full 20,754 runs with `./study out`
 - **Scenario:** You want the charts' sources → **How to use:** Install the pip dependencies and run `python3 figures/make.py` to redraw them; check the font licences separately under `figures/fonts`
 
-## Alternatives
-- **NHS RDaSH urethral-milking guidance** — if you want the real, clinically approved technique steps; no simulation needed
-- **NICE QS45 quality statement** — if you want to see "should be taught" in England's official health guidance and the trial behind it
-- **Pelvic floor exercises (the 1997 trial and follow-up literature)** — if you want the long-term fix; the sweep empties the buffer, the exercises train the muscle
-- **General SPH/fluid-box simulations (e.g. OpenFOAM tutorials)** — if you want to take the U-bend physics seriously and build your own geometry; trade-off is no joke or game layer
+Check which geometry and fluid properties stay fixed. Vary one parameter and compare the distribution of residual volume. Keep simulated samples separate from counts of human participants.
 
 ## Verdict summary
 - ✅ **Use:** If you want to watch and play a funny-looking physics joke that opens its numbers to audit, see the real NHS/NICE-backed technique, and rerun the simulation with your own parameters.

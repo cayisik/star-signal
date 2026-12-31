@@ -54,10 +54,7 @@ Gerekli mi? Sorun gerçek ama küçük: uzun prompt yazan için 336px can sıkı
 
 İlgili kaynak — [lib/client.js](https://github.com/13071301808/dsh-composer-expand/blob/952037f4ed033cf0e8d677c3d90d2d3aa6c2163a/lib/client.js).
 
-## Alternatifler
-- **Yerleşik DSH composer'ı** — nadiren uzun yazıyorsan 336px + kaydırma yeterli.
-- **Harici editör + yapıştırma** — çok uzun taslaklarda VS Code vb. içinde yazmak daha rahat.
-- **Dosyaya yazıp `@dosya` ile referans** — metin kalıcı olsun istiyorsan daha doğru yol.
+Uzun bir taslakta görünümü daraltıp yeniden açın. İmleç konumunun ve gönderilmemiş metnin korunduğunu kontrol edin.
 
 ## Karar özeti
 - ✅ **Kullan:** Sık sık uzun prompt yazıyorsan ve Enter'ın göndermemesi işine geliyorsa.

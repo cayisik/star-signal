@@ -47,10 +47,8 @@ Freehand, kodlama ajanlarına (Codex, Claude Code, OpenCode vb.) alıştığım�
 İlgili kaynak — [SUPPORT.md](https://github.com/microsoft/FreeHand/blob/0a88f41e7122cc23be9a9f427f999850f8e4ae7f/SUPPORT.md).
 
 ## Alternatifler
-- **Claude Code / Codex / Gemini CLI** — zayıf veya orta modellerle çalışıyorsanız, onay adımları ve olgun araç seti istiyorsanız
-- **OpenCode / Pi** — açık kaynak, çoklu sağlayıcı ve daha geniş topluluk; Freehand'in iddiasını bağımsız testte kıyaslamak için
-- **mini-swe-agent** — sadece bash tabanlı, çok daha küçük bir baseline yeterliyse (Freehand'in kıyasladığı referans)
-- **DeepSeek Harness / kendi kurduğunuz sarmalayıcı** — zaten bir harness'iniz varsa prompt ve araç sayısını kısaltarak maliyet düşüşünü kendiniz test etmek için
+
+- **[a0lite](https://star-signal.winternai.workers.dev/repos/a0lite/)** — Python standart kütüphanesiyle çalışan terminal ajanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Frontier model (Opus 5.5, GPT-6-astra, Gemini 4 Carbon) ile uzun ve pahalı kodlama görevleriniz varsa, token maliyetini düşürmek için kontrollü bir container'da denemek istiyorsanız; minimal harness fikrini araştırma/benchmark için kurcalayacaksanız.

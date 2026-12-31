@@ -41,10 +41,8 @@ Smooth, Windows 11'de görev çubuğunun (taskbar), Başlat menüsünün, Alt+Ta
 - **Senaryo:** Güncellemeyi yönetme → **Nasıl kullanılır:** Hapın sürüm haberini tıklayıp "yenilikler"i okuyun, *Update now* deyin; otomatik kontrolü istemiyorsanız *Settings → About*'taki anahtarı kapatın
 
 ## Alternatifler
-- **Seelen UI / komorebi vb. döşeme yöneticileri** — Windows'u karo (tiling — pencereleri yan yana dizme) düzeninde ve çok masaüstlü istiyorsan; Smooth Başlat/pano/hızlı ayar bütününü vermez
-- **PowerToys** — resmi, imzalı ve olgun bir araç seti yeterliyse; görev çubuğunu değiştirmez, yalnızca ayrı güç araçları ekler
-- **Stardock Fences / ObjectDock** — yalnızca masaüstü simge düzeni ya da macOS dock görünümü istiyorsan; Smooth'un pano, hap ve AI limit halkaları yok
-- **Windows'un kendi görev çubuğu** — düzen ve kararlılık her şeyden önceyse; `--try` sizde aynı hissi bırakmazsa geri dönüş `smooth --restore` kadar kolay
+
+- **[PixelPerch](https://star-signal.winternai.workers.dev/repos/PixelPerch/)** — Windows için açılır bilgi paneli ve isteğe bağlı görev çubuğu.
 
 ## Karar özeti
 - ✅ **Kullan:** Windows 11'de görev çubuğu, Başlat, pano ve hızlı ayarları tek hafif çubukta toplamak istiyorsan; önce `--try` ile denemeyi, tuşları teker teker Windows'a iade edebilmeyi ve AI limit halkalarını seviyorsan.

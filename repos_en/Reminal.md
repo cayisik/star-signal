@@ -41,12 +41,9 @@ reminal is a tool launched on a machine with a single command. Running it genera
 - **Scenario:** Quick file transfer between two machines → Use the one-time code output by `reminal copy rapor.pdf` on the other machine with `reminal paste <kod>`; no cloud drive or account needed.
 
 ## Alternatives
-- **Tailscale/ZeroTier + SSH** — More mature for persistent, audited private networks, though without a browser client, desktop streaming, or QR workflow.
-- **tmate** — Lighter weight if you only need instant terminal sharing (pair programming, support); no desktop, port, or file sharing.
-- **ttyd / wetty / sshx** — If you want to self-host a browser terminal; sshx focuses on collaboration, while ttyd is simplest when you manage the proxy yourself.
-- **RustDesk / Sunshine+Moonlight / AnyDesk** — More mature and performant than reminal when smooth full-desktop control is the primary need.
-- **ngrok / Cloudflare Tunnel** — Dedicated tools are more capable if port exposure is your only need.
-- **Apache Guacamole** — When you need an enterprise, multi-user, audited RDP/VNC/SSH browser gateway.
+
+- **[kuku-remote](https://star-signal.winternai.workers.dev/en/repos/kuku-remote/)** — remote desktop access with persistent terminal sessions.
+- **[tailremote](https://star-signal.winternai.workers.dev/en/repos/tailremote/)** — a 0.5 MB native remote desktop server that opens your desktop in any browser over Tailscale or LAN.
 
 ## Verdict summary
 - ✅ **Use it:** Quick access to your own machine from a phone or another device, closed-lid macOS servers, multi-machine agent monitoring and control, temporary PIN-protected terminal/file sharing, and personal or internal enterprise use (unmodified).

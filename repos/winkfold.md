@@ -58,13 +58,6 @@ Fotoğraf adresi verildiğinde önce fotoğraf gösterilir. Adres boşsa veya y�
 - **Senaryo:** Tasarım kararı → **Nasıl kullanılır:** Tek pakette kal ve renk paletini markaya göre sınırla. Aynı listede posta pulu, piksel ve çiçek görünce kullanıcı bunların farklı hesap türleri olduğunu sanabilir.
 - **Senaryo:** Güvenlik kuralı → **Nasıl kullanılır:** Sıkı içerik politikası varsa önce dokusuz pakette dene. Yalnız bir gezegen avatarı için bütün sitede `data:` görsellerine izin verme.
 
-## Alternatifler
-- **DiceBear** — Çok farklı çizim tarzı ve dış servis seçeneği istiyorsan.
-- **boring-avatars** — Daha küçük, soyut şekiller yetiyorsa.
-- **visi** — Kullanıcı değil, yapay zekâ ajanının durumunu göstereceksen.
-- **Multiavatar** — Kimlikten üretilen çok sayıda farklı karakter istiyorsan.
-- **Avvvatars** — Daha yalın harf ve biçim avatarı yeterliyse.
-
 ## Karar özeti
 - ✅ **Kullan:** Fotoğrafsız kullanıcılara tutarlı ve sevimli avatar vermek istiyorsan.
 - ❌ **Kullanma:** Her kullanıcıda benzersiz görsel, resmî kurumsal ton veya güvenlik amaçlı kimlik gerekiyorsa.

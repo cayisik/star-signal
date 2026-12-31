@@ -40,12 +40,6 @@ Naimer Keyboard lets you type with ten keys without leaving the home row (the mi
 - **Scenario:** Getting names spelled right → **How to use:** Decide the macOS contacts question deliberately; if you decline, type those names letter by letter with each letter's own key
 - **Scenario:** Stuck at install → **How to use:** If macOS refuses the DMG, go to System Settings > Privacy & Security and choose "Open Anyway"; make sure about 3 GB is free (the model is 1.3 GB) and a U.S./ABC layout is selected
 
-## Alternatives
-- **Standard QWERTY plus macOS Dictation** — if speaking English on the same Mac is enough; you lose Naimer's privacy and touch-typing discipline, but there is nothing to learn
-- **Colemak / Dvorak layouts** — if you want less finger travel while keeping a full key layout; there is no model decoding like Naimer's, and every letter keeps its own key
-- **Karabiner-Elements key remapping** — if you want your own layout or one-hand mode everywhere in macOS; Naimer brings the ready model and correction flow, Karabiner only remaps
-- **An ergonomic split external keyboard** — if physical comfort is the real problem; Naimer shrinks the layout in software to ten keys, but wrist support and key feel live in hardware
-
 ## Verdict summary
 - ✅ **Use:** If you type English on an Apple silicon Mac, are willing to pay the learning time for ten-key home-row typing, and value that nothing leaves your Mac.
 - ❌ **Skip:** If you need commercial use (PolyForm Noncommercial plus Llama terms); if you type Turkish or a non-U.S. layout; if you expect a signed installer; or if you would make this single-developer v1.0.x your work machine's only keyboard.

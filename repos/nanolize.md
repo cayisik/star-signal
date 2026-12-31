@@ -57,13 +57,6 @@ Burada "nano" küçük yapay zekâ modeli anlamına gelmez. Amaç, aynı işi da
 - **Senaryo:** Test hazırlığı → **Nasıl kullanılır:** Yeniden yazmadan önce gerçek kullanıcı akışından beş örnek çıktı kaydet. Yeni kod yalnız birim testini geçiyor, bu çıktıları bozuyorsa sadeleştirmeyi kabul etme.
 - **Senaryo:** Küme kullanımı → **Nasıl kullanılır:** Paylaşılan klasördeki dosya izinlerini ajanlardan önce gözden geçir; `site.json` içeriğini depoya koyma ve ücretli `supply` komutundan önce tahmini oku.
 
-## Alternatifler
-- **ponytail** — Ajanın az kod yazması için yalnız hafif bir beceri istiyorsan.
-- **cinecode** — Küme kurmadan kodla kısa film yapmak istiyorsan.
-- **Elle yeniden düzenleme** — Testleri zayıf ve kritik bir projede her adımı görmek istiyorsan.
-- **repomix** — Kodu değiştirmeden yalnız ajana verilecek bağlamı küçültmek istiyorsan.
-- **knip** — JavaScript projesinde kullanılmayan dosya ve bağımlılıkları bulman yetiyorsa.
-
 ## Karar özeti
 - ✅ **Kullan:** Testleri iyi olan bir projeyi ölçülü biçimde küçültmek veya ajana daha sade kod alışkanlığı vermek istiyorsan.
 - ❌ **Kullanma:** Testin yoksa, tek dizüstüyle film düzenini kuracaksan veya ajan harcamasını sınırlayamıyorsan.

@@ -61,11 +61,7 @@ For illustration, eight milliseconds of setup plus two of computation become nin
 
 **Scope.** We inspected [README.md](https://github.com/RNA4219/NemoSand/blob/7a3903452055d2e687830d4bf6d5c79ad57c23a6/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [CHANGELOG.md](https://github.com/RNA4219/NemoSand/blob/7a3903452055d2e687830d4bf6d5c79ad57c23a6/CHANGELOG.md).
 
-## Alternatives
-Haystack supports updating documents and llama.cpp a single-model baseline. NemoSand investigates transferred conditional memory. Keep the objectives distinct.
-
-- **llama.cpp** — for standard inference with a single GGUF model.
-- **Haystack** — for retrieving information from searchable documents.
+Keep evaluation texts fixed while changing the memory table and count examples with no match separately.
 
 ## Verdict summary
 - ✅ **Use:** If you have the hardware to run controlled experiments on model memory transfer.

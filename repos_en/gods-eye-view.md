@@ -38,14 +38,6 @@ It looks like a spy satellite simulator, but the data is real: on a Cesium/WebGL
 - **Shareable scene:** Serialize the target you are tracking into a URL in one click and send it to someone else; the live target is a handoff, not a "bookmark." Anyone opening the link sees the same layers
 - **With agents:** Connect the MCP server to your agent's context; let the agent query the globe and add findings to the Director canvas. Keep in mind that local MCP and ChatGPT OAuth voice are unavailable under Docker (voice requires an OpenAI key)
 
-## Alternatives
-- **CesiumJS** — if you want to build this kind of globe yourself as a library rather than a pre-packaged feed bundle
-- **Kepler.gl** — if exploring your own geospatial datasets is your primary job (rather than built-in live feeds)
-- **NASA Worldview** — if you want scientific satellite imagery focus without an intelligence cockpit UI
-- **Flightradar24 / ADS-B Exchange** — if aircraft tracking alone is enough; Flightradar24 is closed/freemium, whereas this is multi-layered and self-hosted
-- **Windy** — if you only want a weather globe and don't need the rest of the OSINT layers
-- **Google Earth** — if a pretty globe is enough; lacks live OSINT layers (transponders, AIS, camera networks)
-
 ## Verdict summary
 - ✅ **Use:** If you want to monitor public flight/ship/satellite/camera/earthquake/weather feeds on a single explorable globe, record presentation/demo tours, let agents query the live picture via MCP, or inspect each layer as a separate module to add your own source; and if keyless local startup and very active development matter to you.
 - ❌ **Skip:** As a sole source for navigation, emergency response, medical/investment, or safety-critical decisions; if you plan to embed bundled data into a commercial product assuming it is MIT-licensed (TeleGeography data is non-commercial CC BY-NC-SA, and ODbL terms apply); if you need a stable API or long-term feed guarantees in a pre-1.0 project; or if smooth 3D performance in a GPU-less/embedded browser is mandatory.

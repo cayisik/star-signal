@@ -40,12 +40,7 @@ Manim Community Edition'ın (3Blue1Brown'un matematik animasyonlarının arkası
 - **Senaryo:** Performans kararı → **Nasıl kullanılır:** Hız iddialarını kendi sahnelerin ve kendi makinenle ölç (`benchmarks/` klasörü sahneleri içerir); Windows'ta uzun filmlerde yazılım GPU maliyetine hazır ol
 - **Senaryo:** Web'de interaktif animasyon → **Nasıl kullanılır:** `npm install manimgx` ile sahneyi tarayıcıda çalıştır (Pyodide + WebGPU); render sunucusu olmadan sayfaya göm; WebGPU'suz tarayıcılar için fallback planla
 
-## Alternatifler
-- **Manim CE (manim)** — olgun, devasa topluluk, tam LaTeX ve eklenti desteği; özel LaTeX paketin/eklentin varsa ve hız kritik değilse
-- **ManimGL (3b1b/manim)** — Sanderson'un sürümü, deneysel özellikler; 3b1b iş akışına birebir yakınlık istiyorsan
-- **Motion Canvas** — tarayıcıda TS/JS tabanlı animasyon; Python istemiyorsan
-- **Remotion** — React ile video üretimi; web teknolojileri ekosisteminde kalmak istiyorsan
-- **Blender (Python API)** — genel amaçlı 3D; matematik-anlatım odaklı değil ve ağır kurulum
+Geçişi sınamak için metin, matematik formülü ve kamera hareketi içeren kısa bir Manim sahnesi seçin. İki motorda aynı kare hızını ve çözünürlüğü kullanın. İlk kareyi, dönüşümün ortasını ve son kareyi üst üste getirerek harf konumlarını ve çizgileri karşılaştırın. İlk çalışmada yazı tipi yüklemeye giden süreyi sonraki ölçümlerden ayırın.
 
 ## Karar özeti
 - ✅ **Kullan:** Agent'larla hızlı açıklayıcı video üretiyorsan; LaTeX/FFmpeg kurulumu istemiyorsan; mevcut ManimCE kod tabanın varsa ve hız istiyorsan; tarayıcıda/CI'da animasyon render etmen gerekiyorsa; 2D+3D karışık matematik görselleştirmeleri yapıyorsan

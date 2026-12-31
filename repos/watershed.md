@@ -54,13 +54,6 @@ Kaynakta yaklaşık 3.503 Python ve 3.325 gölgelendirici satırı bulunur. Bu s
 - **Senaryo:** Sinema düzeni → **Nasıl kullanılır:** Kar, göl ve deniz için ayrı renk kararı al ama aynı ufuk ve akış yönünü koru. Sekiz sahnenin farklı filmler gibi durmasını önle.
 - **Senaryo:** Yayın kontrolü → **Nasıl kullanılır:** Orijinal filmi paylaşırken kaynak bağlantısı ve müzik hakkını yaz. Kendi filmin için projenin kodu veya ses dosyası kullanılmışsa izin belgesini ayrı sakla.
 
-## Alternatifler
-- **mote** — MIT lisanslı arazi kodunu etkileşimli incelemek istiyorsan.
-- **cpp-3d-styles** — Yeniden kullanıma açık kısa film örnekleri arıyorsan.
-- **Blender** — Benzer sahneyi elle ve kendi varlıklarınla kuracaksan.
-- **Unreal Landmass** — Etkileşimli dağ ve su sahnesini görsel oyun motorunda hazırlamak istiyorsan.
-- **Nuke** — Ham katmanlardan son renk, sis ve birleştirme için profesyonel yazılım gerekiyorsa.
-
 ## Karar özeti
 - ✅ **Kullan:** Bitmiş filmi izlemek ve üretim fikirlerini öğrenmek istiyorsan.
 - ❌ **Kullanma:** Kaynağı izinsiz kopyalayıp ticari projede kullanacaksan veya hızlı, küçük bir şablon arıyorsan.

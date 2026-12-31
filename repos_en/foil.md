@@ -54,13 +54,6 @@ It need not unwrap again each time. Rearrange pieces, improve area inside fixed 
 - **Scenario:** Shared atlas → **How to use:** Match pixel density first so a small screw does not take as much space as a wall.
 - **Scenario:** Acceptance → **How to use:** Save `diagnose` output and a preview. After a model changes, check whether overlaps grew instead of reading only "finished".
 
-## Alternatives
-- **xatlas** — If you want a common atlas library in a C++ project.
-- **Blender UV Editor** — If you will manage important character seams by hand.
-- **RizomUV** — If you want a detailed, paid production tool.
-- **UVPackmaster** — If fast, dense placement of existing pieces in Blender is your main need.
-- **Ministry of Flat** — If you will compare another automatic unwrap method for hard-surface models.
-
 ## Verdict summary
 - ✅ **Use:** If you will add automatic but correctable UV preparation to Blender, Rust or a browser workflow.
 - ❌ **Skip:** If you will never check character seams or expect packing alone to repair broken UVs.

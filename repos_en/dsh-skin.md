@@ -52,9 +52,9 @@ Related source — [lib/client.js](https://github.com/KinGao294/dsh-skin/blob/0a
 **Scope.** We inspected [README.md](https://github.com/KinGao294/dsh-skin/blob/0a571a27adcc5f780b7b72386c9c294243eec5b3/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance.
 
 ## Alternatives
-- `dsh-theme-plugin` — more flexible color/token customization, no wallpaper or mascot; appears less coupled to the newer DSH line.
-- DSH's built-in theme setting (system / light / dark) — zero risk, three options.
-- `dsh-anthropic-fonts` — narrower scope if you only want to change typography.
+
+- **[dsh-theme-plugin](https://star-signal.winternai.workers.dev/en/repos/dsh-theme-plugin/)** — Theme studio for the DSH web UI with 5 built-in palettes and 70+ derived tokens.
+- **[dsh-wallpaper-engine](https://star-signal.winternai.workers.dev/en/repos/dsh-wallpaper-engine/)** — Plugin that brings Wallpaper Engine wallpapers behind the DeepSeek Harness chat interface.
 
 ## Verdict summary
 - ✅ **Use if:** You run `dsh web` on a fixed port, don't mind applying PR #20, and like the preset palettes.

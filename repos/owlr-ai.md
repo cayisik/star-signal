@@ -58,11 +58,8 @@ owlr üç farklı soruya cevap verir: ajan şu an hangi dosyada, hangi parçalar
 - **Senaryo:** Ekip kullanımı → **Nasıl kullanılır:** Önce iki farklı ajanla aynı küçük değişikliği yap. İsim, imleç ve son değişiklik kaydının karışmadığını gördükten sonra herkesin editörüne kur; eksik görünen dosyayı her zaman Git farkından doğrula.
 
 ## Alternatifler
-- **atlas** — Claude Code değişikliklerini ayrı bir etkileşimli sayfada görmek istiyorsan.
-- **GitLens** — Satır sahibi ve commit geçmişi daha önemliyse.
-- **VS Code Git görünümü** — Yalnız son farkı okumak yetiyorsa.
-- **dependency-cruiser** — JavaScript projesinde bağımlılık kurallarını ve grafiğini otomatik denetleyeceksen.
-- **Sourcegraph** — Ajan hareketi değil, büyük kod tabanında sembol ve çağrı araması istiyorsan.
+
+- **[atlas](https://star-signal.winternai.workers.dev/repos/atlas/)** — Claude Code içinde kodun ve değişikliklerin etkileşimli haritası.
 
 ## Karar özeti
 - ✅ **Kullan:** Ajanın kodu nasıl okuduğunu ve mimariyi nasıl değiştirdiğini editörde izlemek istiyorsan.

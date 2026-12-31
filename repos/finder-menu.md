@@ -41,12 +41,7 @@ macOS Finder'a kurulan bir Finder Sync uzantısı + küçük yardımcı uygulama
 - **Senaryo:** Sorun giderme → **Nasıl kullanılır:** Menü görünmüyorsa ⌥ basılı tutup Dock'taki Finder'a sağ tık → Relaunch; System Settings → Login Items & Extensions → Finder extensions'ta açık olduğunu doğrula
 - **Senaryo:** Cloud klasörlerinde ihtiyaç → **Nasıl kullanılır:** iCloud/Dropbox/OneDrive klasörlerinde menünün çıkmayacağını baştan kabul et (issue #29); o klasörler için Automator Service veya alternatif uygulama kullan
 
-## Alternatifler
-- **New File Menu (App Store, ücretsiz)** — notarize, App Store güveni; yalnız yeni dosya odaklı ve forumlarda "bir süre sonra çalışmayı bırakıyor" şikayetleri var
-- **rightNova** — 16 dosya tipi + başlangıç içerikleri (HTML5 iskeleti, Python `__main__` vb.); menü çubuğunda yaşar, sandbox'lı
-- **Automator Services (native)** — üçüncü parti uygulama istemeyenler için; ücretsiz ama Services alt menüsü dolambaçlı
-- **Service Station** — kendi script'lerini/AppleScript'lerini sağ tık menüsüne eklemek isteyen power user'lar için
-- **Keyboard Maestro / Raycast** — tek araç yerine geniş otomasyon platformu istiyorsan (Raycast'ta Easy New File eklentisi var)
+Finder’da klasörün boş alanına tıklamakla seçili bir dosyaya tıklamak farklı hedefler üretebilir. Yeni dosya komutunu önce boş bir klasörde, ardından aynı isimli bir belgenin bulunduğu yerde deneyin. Var olan belgenin değişmediğini kontrol edin. Terminal açma komutunu adında boşluk ve Türkçe karakter bulunan bir klasörde çalıştırın. Açılan pencerede `pwd` çıktısını Finder yoluyla karşılaştırın. Birden fazla sekme kullanıyorsanız komutu arka plandaki sekmenin dizininde çalıştırmadığınızı da böylece görebilirsiniz. Harici diskteki izinleri ayrıca sınayın.
 
 ## Karar özeti
 - ✅ **Kullan:** Mac'te günlük geliştirici akışın varsa ve Finder'da terminal/editor açma + dosya oluşturma sık işin halindeyse; okunabilir, ağsız, küçük bir aracı tercih ediyorsan; Homebrew kullanıyorsan

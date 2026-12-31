@@ -54,13 +54,6 @@ Sohbetin üstündeki model adına dokununca beş seçenek görünür. Her kart i
 - **Senaryo:** Köprüler → **Nasıl kullanılır:** Önce boş bir test takvimi bağla. Eklenen olayı ve onay penceresini gördükten sonra gerçek hesabı düşün; kullanmadığında erişimi Google tarafından da kaldır.
 - **Senaryo:** Çökme → **Nasıl kullanılır:** Sorun yaşarsan model adı, telefon, iOS sürümü ve boş alanı yaz. Özel sohbet ekranını hata kaydına koyma; aynı davranışı uydurma soruyla yeniden üret.
 
-## Alternatifler
-- **PocketPal AI** — Çok sayıda GGUF modeliyle daha sade deneme istiyorsan.
-- **MLX Swift** — Yerel modeli kendi uygulamana ekleyeceksen.
-- **Bulut sohbet uygulaması** — Depolama azsa ve en iyi yanıt daha önemliyse.
-- **Locally AI** — Hazır App Store uygulamasıyla küçük modelleri denemek yeterliyse.
-- **LLM Farm** — Birçok GGUF ayarını elle değiştirmek ve karşılaştırmak istiyorsan.
-
 ## Karar özeti
 - ✅ **Kullan:** Güncel iPhone'unda bol yer varsa ve internetsiz modelleri denemek istiyorsan.
 - ❌ **Kullanma:** Eski veya dolu telefon kullanıyorsan, hatasız uzun kod ya da oturmuş App Store uygulaması bekliyorsan.

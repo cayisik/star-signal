@@ -59,11 +59,8 @@ The timeline has normal Git commits and Claude turns. The latter show work not c
 - **Scenario:** Review question → **How to use:** Do not only ask a box to "explain this". Ask something testable, such as which record is undone when a payment fails in that path.
 
 ## Alternatives
-- **owlr-ai** — If you want to watch an agent live in the editor and use different agents.
-- **Mermaid** — If a small diagram maintained by hand is enough.
-- **OpenTelemetry** — If you want to measure which calls really happen in production.
-- **Sourcegraph** — If you want symbol and call search in a large repo without Claude.
-- **dependency-cruiser** — If you will check JavaScript dependencies automatically with rules and graphs.
+
+- **[owlr-ai](https://star-signal.winternai.workers.dev/en/repos/owlr-ai/)** — an editor extension that maps coding agent activity.
 
 ## Verdict summary
 - ✅ **Use:** If you use Claude Code and want to study a large project and its recent changes on a map.

@@ -40,12 +40,6 @@ Project Genesis is an artificial life platform built around a single creator int
 - **Scenario:** You want to use organisms in 3D → **How to use:** Take the GLB/STL files under `assets/models`, noting each body grows from 24 genes (19 body + 5 steering) and evolved bodies come from archived descendants through the same pipeline
 - **Scenario:** You want to take a negative result seriously → **How to use:** Read the signalling (Voices) and flocking outcomes as "the instrument could have seen it, and didn't"; note the hand-wired 0.5 controls and the need for group-level selection
 
-## Alternatives
-- **NetLogo** — if you want a mature, documented agent-based modelling environment used for years; trade-off is no live film/visualisation spectacle
-- **Mesa (Python)** — if you want to build and test your own evolution/agent model in code; no 3D morphogenesis pipeline
-- **The Avida/Tierra tradition** — if you want the classic digital-evolution platforms and peer-reviewed literature; do not expect cinematic universe presentation
-- **GAMA Platform** — if you want multi-agent geographic/social simulations with visualisation; no GPT-ADA creator layer
-
 ## Verdict summary
 - ✅ **Use:** If you want to watch live evolution in the browser, inspect the evidence behind the five questions and the frozen-rule experiments, and study the creator-loop idea.
 - ❌ **Skip:** If you want to embed or redistribute code from an unlicensed repo; if you need independently peer-reviewed scientific evidence; or if you would carry this three-day, single-maintainer risk into production work.

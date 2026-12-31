@@ -60,11 +60,6 @@ Galerideki örnek öğeyi kendi uygulamanızdaki üst kapsayıcıya yerleştirin
 
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/Seokwoooo/lucian-uxui-prompt/blob/8749838ddc0987a0f7356ba9e2968fe419e7e06a/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık.
 
-## Alternatifler
-- shadcn/ui — React/Tailwind tabanlı, üretim uygulamasına entegre edilebilir bileşen kaynağı istediğinde.
-- DaisyUI veya Flowbite — Tailwind ile hazır ve daha yapılandırılmış bileşen sınıfları gerektiğinde.
-- CodePen veya UIverse — daha geniş topluluk örnekleri arasında keşif yapmak istediğinde; lisans ve erişilebilirlik her örnek için ayrıca incelenmeli.
-
 ## Karar özeti
 - ✅ **Kullan:** Tasarım fikri keşfetmek, etkileşimli örnekleri denemek ve başlangıç kodunu mevcut projeye uyarlamak için.
 - ❌ **Kullanma:** Test edilmiş, framework’e özgü, sürüm garantili üretim bileşen kütüphanesi veya hazır kurumsal tasarım sistemi arıyorsan.

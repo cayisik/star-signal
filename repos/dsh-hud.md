@@ -57,9 +57,8 @@ Composer araç çubuğuna bir gösterge düğmesi ekliyor; tıklanınca resmi sa
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/a903067276-rgb/dsh-hud/blob/4e059e7cc798c9f9ee3437f56f59106c72e1893b/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [docs/install.md](https://github.com/a903067276-rgb/dsh-hud/blob/4e059e7cc798c9f9ee3437f56f59106c72e1893b/docs/install.md).
 
 ## Alternatifler
-- **`git status` / `lazygit`** — yalnız git durumu gerekiyorsa terminalde daha hafif ve tam yetkili.
-- **DSH'nin yerleşik oturum/bağlam göstergeleri** — token ve bağlam için ekstra katman istemiyorsan.
-- **Sağlayıcı konsolu** — bakiye takibi için API anahtarını eklentiye vermeden tek kaynak.
+
+- **[dsh-context](https://star-signal.winternai.workers.dev/repos/dsh-context/)** — DSH oturumlarının bağlam penceresini görselleştiren ve yöneten eklenti.
 
 ## Karar özeti
 - ✅ **Kullan:** macOS'ta çok repolu workspace'te çalışıyorsan, git durumu ile token/bağlamı tek bakışta görmek istiyorsan.

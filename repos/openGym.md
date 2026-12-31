@@ -41,10 +41,7 @@ Spor salonu antrenmanlarını planlamak, setleri kaydetmek ve ilerlemeyi (1RM, k
 - **AI koç isteğe bağlı:** Varsayılan kurulumda hiçbir AI servisi çağrılmaz. Kullanmayacaksan `COACH_DISABLED=1` bırak; kullanacaksan `docs/AI_COACH.md`'deki adımlarla yalnız kendi sağlayıcı anahtarını gir. MCP sunucusu Docker imajına dahil değil, ayrıca kurulur.
 - **Gizlilik ayarı:** `AUDIT_IP=off` (varsayılan) ve `ALLOW_GUEST=0` bırak; dışa açık olmayan HTTPS ile kullan; `INTEGRATIONS_ALLOW_LAN` yalnız Home Assistant webhook'u istiyorsan aç.
 
-## Alternatifler
-- **Hevy / Strong** — self-host kurulumuyla uğraşmadan olgun mobil uygulama ve geniş entegrasyon istiyorsan (abonelik, veri bulutda).
-- **wger** — Django tabanlı, veritabanı destekli, çok kullanıcılı ve daha "klasik sunucu" mimarili açık kaynak takipçi tercih ediyorsan.
-- **FitNotes** — sadece Android'de, tamamen çevrimdışı ve çok hafif bir kayıt defteri yeterliyse (openGym'in içe aktarma kaynaklarından biri).
+Geçmiş kayıtları taşırken aynı hareketin kilogram ve libre cinsinden yazılmış iki örneğini kontrol edin. Isınma setleriyle çalışma setlerini ayrı işaretleyin. İlk haftanın toplam hacmini elle hesaplayıp uygulamanın gösterdiği değerle karşılaştırın. Yinelenen satırları ayıklayın.
 
 ## Karar özeti
 - ✅ **Kullan:** Verilerin kendi ev sunucunda kalsın istiyorsan, kapsamlı antrenman kaydı + ilerleme analizi arıyorsan, Docker/HTTPS kurabiliyorsan ve düzenli sürüm veren topluluk destekli bir projeysen.

@@ -41,13 +41,6 @@ A reference library that consolidates three separate Japanese AI drawing referen
 - **API keys and cost:** Keys stay in the browser, but ChatGPT Plus / Google AI Pro subscriptions do not cover API usage. For a few quick tests, downloading the collage and using it in your own tool is cheaper.
 - **Corporate/copyright:** If deploying, read the original site's (pose/costume/portrait.pages.dev) redistribution ban; restrict `PROXY_ALLOWED_ORIGINS` on your own server and do not publicly host the 1.1 GB image archive.
 
-## Alternatives
-- **Original Japanese sites (ギア / @giaaibusi)** — if you don't want to rely on translations and want the most up-to-date, copyright-primary source
-- **CharaDB (たき AI)** — if you only need anime outfit references and want to search all 440 sets by tag
-- **artokun/ComfyUI_PoseGenerator** — the community's standalone ComfyUI port; if you only want the ComfyUI node without pulling the 1.1 GB repo (linked in #47)
-- **ControlNet OpenPose / DWPose or 3D pose tools (Magic Poser, DesignDoll)** — if you want to pose angles yourself and generate free of copyright constraints
-- **Civitai / local reference boards (PureRef)** — if you want to curate references to your own taste
-
 ## Verdict summary
 - ✅ **Use:** You're an individual creator in AI character/illustration generation who wants separate control over pose, outfit, and portrait; you already have a ComfyUI + ControlNet Depth workflow and want to plug in a large, ready-made Chinese-labeled reference library; and downloading ~1.1 GB and accepting the licensing risk isn't an issue for you.
 - ❌ **Skip:** You need licensing guarantees for a commercial product/distribution (images are outside MIT, redistribution is prohibited); you'd be placing a repo containing 18+ content on a corporate or shared machine; disk/bandwidth is limited or you only want a lightweight ComfyUI node (look at the standalone port); or you expect generation quality from the tool itself (this is a reference + prompt helper, not a model).

@@ -58,11 +58,8 @@ Yazar antirez, Redis'in de geliştiricisidir; ancak tanınmış bir ad yeni proj
 - **Senaryo:** Yazılıma ekleme → **Nasıl kullanılır:** Önce ayrı komut olarak çalıştır ve JSON sonucunu oku. Program çökse bile ana uygulaman açık kalsın; C kodunu doğrudan bağlamayı sonra düşün.
 
 ## Alternatifler
-- **whisper.cpp** — Türkçe dahil geniş dil desteği ve yaygın yerel kullanım istiyorsan.
-- **faster-whisper** — Python ile toplu çeviri yapacaksan.
-- **MacWhisper** — Mac'te derleme yapmadan hazır arayüz istiyorsan.
-- **NVIDIA NeMo** — NVIDIA kartla konuşma modelini eğitmek veya uyarlamak istiyorsan.
-- **Vosk** — Küçük cihazda çevrimdışı ve basit ses tanıma yeterliyse.
+
+- **[crisperwhisper-turkce-kelime-zamani](https://star-signal.winternai.workers.dev/repos/crisperwhisper-turkce-kelime-zamani/)** — 4 GB GPU'da kelime kelime zaman damgalı, "ne söylendiyse onu yazan" Türkçe STT.
 
 ## Karar özeti
 - ✅ **Kullan:** Desteklenen dildeki WAV kaydını yerelde hızlı çevirecek ve programı derleyebileceksen.

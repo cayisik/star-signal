@@ -41,10 +41,8 @@ Smooth is a single native Rust program that replaces the Windows 11 taskbar, Sta
 - **Scenario:** Managing updates → **How to use:** Click the pill's version notice, read what is new and choose Update now; if you want no automatic checking, turn off the switch under *Settings → About*
 
 ## Alternatives
-- **Seelen UI / komorebi-style tiling managers** — if you want Windows in a tiled layout with multiple desktops; they do not offer Smooth's Start, clipboard and quick-settings whole
-- **PowerToys** — if a signed, mature official toolkit is enough; it does not replace the taskbar, it only adds separate power utilities
-- **Stardock Fences / ObjectDock** — if you only want desktop icon organization or a macOS-dock look; no clipboard pill or AI-limit rings
-- **Windows' own taskbar** — if layout stability comes before everything; if `--try` does not convince you, getting back is as easy as `smooth --restore`
+
+- **[PixelPerch](https://star-signal.winternai.workers.dev/en/repos/PixelPerch/)** — A pop-out Windows panel and optional taskbar replacement.
 
 ## Verdict summary
 - ✅ **Use:** If on Windows 11 you want the taskbar, Start, clipboard and Quick Settings folded into one light bar — provided you start with `--try`, can hand keys back to Windows one by one, and like the AI-limit rings.

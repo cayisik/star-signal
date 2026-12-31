@@ -43,12 +43,10 @@ Your notes remain Markdown files inside your Obsidian vault; in every session, t
 - **Scenario:** Hooks broke after an update → **How to use:** Check the version with `beyin.py update --check`, open a new session after updating; if `doctor` reports `"never_seen"`, approve the client's hook trust prompt (the installer cannot do this for you).
 
 ## Alternatives
-- **Basic Memory** — exposes Obsidian notes to tools over MCP; if you prefer English docs and a smaller scope.
-- **claude-mem** — plugin locked to Claude Code that summarizes session logs; for quick trials without multi-client setup overhead.
-- **Mem0 / OpenMemory** — cloud or self-hosted vector-based memory; when semantic search and multilingual matching are critical and staying local is not mandatory.
-- **Letta (MemGPT)** — if you want to embed memory management into your own agent; when you want a framework rather than ready-made client integrations.
-- **Khoj** — self-hosted document Q&A; if you want an Obsidian-independent setup with a web UI.
-- **None (`CLAUDE.md` + organized notes)** — if you only run a few sessions per week, hook permissions and release churn may outweigh the benefit.
+
+- **[agentmemory](https://star-signal.winternai.workers.dev/en/repos/agentmemory/)** — local memory server providing persistent cross-session memory for AI coding agents.
+- **[claude-mem](https://star-signal.winternai.workers.dev/en/repos/claude-mem/)** — memory system that records agent sessions, compresses them with AI, and injects relevant context into subsequent sessions.
+- **[cera](https://star-signal.winternai.workers.dev/en/repos/cera/)** — local-first shared memory for MCP agents with a compact project map, searchable archive and task handoffs.
 
 ## Verdict summary
 - ✅ **Use:** If you use Obsidian, rely on Claude Code/Codex daily, require notes to remain local Markdown files, work in Turkish, and value "remembering with citations" over semantic search quality.

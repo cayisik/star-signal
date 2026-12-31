@@ -40,14 +40,11 @@ PDF ve doküman görüntülerini ajanların kullanabileceği yapıya çeviriyor:
 - **Senaryo:** Kendi layout modeliniz → **Nasıl kullanılır:** `layout_analysis` modülünü değiştirin; koordinat/okuma sırası sözleşmesini koruyun; çıktıyı OXR'ın JSON şemasıyla doğrulayın.
 - **Senaryo:** Veri gizliliği → **Nasıl kullanılır:** Yerel/Docker kurulumda belgeler cihazdan çıkmaz; ücretsiz API'ye hassas belge göndermeyin.
 
+İki sütunlu bir sayfada dipnot, tablo ve formül içeren küçük bir örnek seçin. Markdown çıktısında paragraf sırasına, JSON çıktısında ise tablo hücrelerinin doğru satıra bağlanıp bağlanmadığına bakın. Formüldeki eksi işaretini ve üst simgeleri özgün belgeyle karşılaştırın. Bu hatalar düz metni okurken kolayca gözden kaçabilir.
+
 ## Alternatifler
-- **olmOCR / olmOCR-2** — açık, güçlü PDF→Markdown; OXR'ın kıyasladığı temel.
-- **MinerU** — Çin ekosisteminde yaygın, layout+tablo+formül; benzer kullanım.
-- **Docling (IBM)** — açık kaynak doküman ayrıştırma; geniş format desteği, layout modeli.
-- **Marker** — hızlı PDF→Markdown; GPU/CPU seçenekleri.
-- **Azure Document Intelligence / Google Document AI** — yönetilen, SLA'lı; veri buluta gider, ücretli.
-- **Unstructured / LlamaParse** — RAG odaklı ayrıştırma servisleri; kolay entegrasyon, ticari.
-- **Tesseract + tablo araçları** — klasik OCR; layout/anlam desteği zayıf.
+
+- **[anydoc](https://star-signal.winternai.workers.dev/repos/anydoc/)** — Firecrawl'ın ofis belgelerini ve PDF'leri tek bir Markdown çıktısına çeviren hızlı Rust kütüphanesi.
 
 ## Karar özeti
 - ✅ **Kullan:** Linux + NVIDIA (≥24 GB) varsa; tablo/formül ağırlıklı belgeleri Markdown/JSON'a çevirmek istiyorsan; layout modelini değiştirmek istiyorsan; lisans koşullarını kabul ediyorsan; araştırma/deneme aşamasındaysan.

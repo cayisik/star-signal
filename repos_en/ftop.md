@@ -40,12 +40,7 @@ A native system monitor for Apple Silicon Macs: a single glass panel you can pla
 - **Scenario:** Corporate/strict environment → **How to use:** Set More → Updates to "Never check" (ftop makes zero network calls) or "Tell me" for prompted updates; install manually via the notarized release zip
 - **Scenario:** Configuration management → **How to use:** Track settings in dotfiles via `~/.config/ftop/config.json5` (commented JSON); the settings panel and file stay in two-way sync
 
-## Alternatives
-- **Activity Monitor (built-in)** — free and comprehensive; sufficient if you don't need a floating panel or aesthetics
-- **btop / htop (terminal)** — cross-platform, history graphs and deeper detail; if you prefer staying in the terminal
-- **mactop (Go)** — Apple Silicon terminal monitor; extra metrics like ANE/SoC power, though terminal-only and has reports of high CPU usage
-- **Stats (exelban/stats, open source)** — menu-bar-focused with far more metrics/plugins; if you want a menu bar solution and don't need a floating panel
-- **iStat Menus (commercial)** — broadest feature set including sensors/fans/disks; if you want a paid, all-in-one suite
+Record idle readings before examining a build’s power consumption. Build the same project twice, once from scratch and once after editing a single file. For each run, record peak power, elapsed time and how long the temperature takes to return to baseline. A short spike alone cannot establish total energy use. Keep display brightness constant when comparing battery and mains power. Check the process list for background indexing that could affect the result.
 
 ## Verdict summary
 - ✅ **Use:** You have an Apple Silicon Mac and want an on-desktop "who's eating what" view during local model runs/builds; lightweight footprint and aesthetics matter; you want a menu bar + panel combo; you are an early adopter

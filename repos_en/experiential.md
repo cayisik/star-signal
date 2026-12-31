@@ -48,13 +48,6 @@ Experiential is an open-source gateway and router that serves hosted, BYOK (brin
 
 Related source — [SETUP.md](https://github.com/experientiallabs/experiential/blob/dccd8caa641b2895cf07761c4cba275e799fe8f7/SETUP.md).
 
-## Alternatives
-- **LiteLLM** — mature Python proxy/routing layer known for broad provider coverage and enterprise features, if stability and community track record come first
-- **OpenRouter** — if you don't want to self-host and instant access to many providers via one API is enough
-- **Portkey / Helicone** — if observability, logging, and guardrails matter more than a bare gateway
-- **Vercel AI Gateway / Cloudflare AI Gateway** — if you want a managed gateway on your cloud provider's infrastructure
-- **Langfuse** — if your primary need is tracing/telemetry and prompt management rather than training a router
-
 ## Verdict summary
 - ✅ **Use:** If you want to consolidate multiple providers and agents behind one OpenAI-compatible endpoint, enforce identity/budget controls, and experiment with training a cost-optimal router from your own traffic—and Apache-2.0 self-hosting with fast iteration works for you.
 - ❌ **Skip:** If you need a mature, stable API with low issue volume on a production critical path; if a simple proxy is all you need (LiteLLM is the safer pick); if Windows or Intel Mac support is required for the desktop app/capture; or if you don't want data flowing to a VC-backed platform.

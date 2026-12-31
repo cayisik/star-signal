@@ -39,10 +39,10 @@ Just tell Claude Code or Codex "make a promo video for my product": the skill ca
 - **Vertical format:** If you want 9:16, state it clearly in your first message and ask the agent to log its modifications → since the official path is horizontal, every shot gets adapted; budget disk space and render time ahead of time.
 
 ## Alternatives
-- **remotion-dev/skills** — Remotion's official skill set: lighter and rule-driven, if you'd rather direct the video yourself than use pre-built shot recipes
-- **video-talkcraft** — the narrated sibling in the same family: if you want to feed in a script + voiceover and lock every motion beat to speech
-- **OpenMontage** — general Remotion-based video production framework: broader video workflows instead of product promos (similar headless render gotchas)
-- **HyperFrames / direct manual Remotion** — if you don't want an agent skill and prefer assembling frames yourself
+
+- **[explainroo](https://star-signal.winternai.workers.dev/en/repos/explainroo/)** — Coding agent workflow for generating narrated explainer videos and product demos using local tools.
+- **[openfilm](https://star-signal.winternai.workers.dev/en/repos/openfilm/)** — Open-source tool that turns a coding agent into a video agent, authoring films as HTML pages and an editable film.html.
+- **[viral-hook-launch](https://star-signal.winternai.workers.dev/en/repos/viral-hook-launch/)** — Create a seven-second product launch clip from a website URL.
 
 ## Verdict summary
 - ✅ **Use if:** You use Claude Code/Codex and want a crisp, on-brand launch/promo video from real product pages; having editable source code alongside the video and picking shots by name is valuable to you.

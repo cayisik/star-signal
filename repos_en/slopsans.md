@@ -61,11 +61,7 @@ Take a sample of your writing and count marks that actually trigger edits. Separ
 
 **Scope.** We inspected [README.md](https://github.com/context-dot-dev/slopsans/blob/af4222c3fc2cca9315d18497eb586ce90ff28d8c/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance.
 
-## Alternatives
-Vale leaves a review record. Slop Sans offers live cues. Keep style preferences separate from grammar findings when adding LanguageTool.
-
-- **LanguageTool** — for spelling and grammar checks.
-- **Vale** — for enforcing team style rules in CI.
+Compare highlighted phrases in two fonts. Paste the content as plain text to check which words actually changed.
 
 ## Verdict summary
 - ✅ **Use:** If you want to spot clichés while drafting in English.

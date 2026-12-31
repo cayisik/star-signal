@@ -42,12 +42,8 @@ Compositor is a native photo and image compositing editor for macOS users who do
 - **Performance testing:** Benchmark memory usage on your own Mac for large-radius brushes and 350 MB+ layered PSDs (a community test reported Metal buffers jumping from 45 MB to 380 MB on a 1500px soft brush); split large jobs into layer groups for export.
 
 ## Alternatives
-- **GIMP 3.x** — if cross-platform support (Windows/Linux/Intel Mac), 25+ years of maturity, and Python plugins matter (UI is further from Photoshop)
-- **Krita** — cross-platform, if digital painting/illustration and a huge brush engine are your focus
-- **Photopea** — if you need PSD-heavy editing in the browser without installing anything or needing macOS 26 (web-based, ad-supported, memory limits on huge files)
-- **Adobe Photoshop / Affinity Photo** — if CMYK prepress, smart objects, full PSD round-tripping, and professional support are non-negotiable
-- **Pixelmator Pro** — for Mac users willing to pay for guaranteed maintenance and a mature toolset
-- **CompositorWindows / Composa / CompositorLX** — unofficial community ports if you want to experiment on Windows/Linux, knowing they are unsupported
+
+- **[photocraft](https://star-signal.winternai.workers.dev/en/repos/photocraft/)** — open-source photo editor written from scratch in pure Rust, preserving Photoshop's layout and PSD files.
 
 ## Verdict summary
 - ✅ **Use:** You're on an Apple silicon Mac + macOS 26, your work is screen/RGB compositing and retouching, you're used to Photoshop shortcuts, and you want a free, open-source app with AI agent integration—and you're willing to test your PSD archive and transition gradually.

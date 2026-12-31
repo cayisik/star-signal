@@ -54,12 +54,12 @@ Finishing setup does not prove recording began. Trust the project extension in P
 - **Scenario:** Sharing → **How to use:** Do not send the full database. Export related events, clean paths and customer data, and have another person read them.
 - **Scenario:** Cleaning → **How to use:** Keep the report and scope after a project, then delete raw `.atel` data on a set date. Remember trash and backup copies.
 
+Edit identically named files in two projects. Check that session search results point to the right working directory.
+
 ## Alternatives
-- **claude-show-your-work** — If you will turn a Claude session into a record for people.
-- **Langfuse** — If you want team dashboards and application tracing.
-- **Git history** — If committed file changes are enough.
-- **Datasette** — If you want to filter and share SQLite records in a browser.
-- **OpenTelemetry** — If several applications should use one standard monitoring form.
+
+- **[claude-mem](https://star-signal.winternai.workers.dev/en/repos/claude-mem/)** — memory system that records agent sessions, compresses them with AI, and injects relevant context into subsequent sessions.
+- **[agentmemory](https://star-signal.winternai.workers.dev/en/repos/agentmemory/)** — local memory server providing persistent cross-session memory for AI coding agents.
 
 ## Verdict summary
 - ✅ **Use:** If you will inspect Pi, omp or Codex sessions locally and manage sensitive data yourself.

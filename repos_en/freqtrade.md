@@ -49,13 +49,8 @@ A Python-based crypto trading bot developed since 2017. You can write a strategy
 - **Scenario:** Upgrading → **How to use:** Read release notes (parameter access and Python version changed); test on testnet/dry-run first and back up `user_data`.
 
 ## Alternatives
-- **NautilusTrader** — high-performance, event-driven, multi-asset execution; if you want to move beyond crypto.
-- **Hummingbot** — focused on market making and liquidity mining; order-book strategies unlike freqtrade.
-- **Jesse** — crypto-focused backtest and live trading framework with a cleaner API.
-- **OctoBot** — lower code overhead for users who prefer a visual interface.
-- **backtrader / vectorbt** — libraries rather than bots; if you want to build your own infrastructure.
-- **Vibe-Trading / TradingAgents** — research and decision layer with LLM agents; sensible to layer signals on top while leaving execution to freqtrade.
-- **Superalgos** — visual strategy design; for those who want to experiment without writing code.
+
+- **[Vibe-Trading](https://star-signal.winternai.workers.dev/en/repos/Vibe-Trading/)** — open-source trading workspace for natural-language research, backtesting, and (optionally) broker-connected autonomous trading.
 
 ## Verdict summary
 - ✅ **Use:** You want to develop a crypto strategy, validate it with backtesting/dry-run, and then go live with small capital; you know Python and GPL-3.0 is not an issue for you.

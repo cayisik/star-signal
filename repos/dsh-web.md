@@ -44,12 +44,9 @@ DeepSeek Harness'ın web arayüzünü çatallamadan, resmi Cordis bundle/profile
 - **Senaryo:** Ajan bağlamı → **Nasıl kullanılır:** Repoyu komple verme; ilgili paketin `README.zh.md` + `docs/plugins.md` dosyasını ver, gerisini `dsh --profile web --dump-config` çıktısıyla doğrula.
 
 ## Alternatifler
-- **Tek tek `@linxin666/dsh-*` paketleri** — yalnızca bir bildirim/tema/panel istiyorsan aile kurmak gereksiz ağırlık ve mobilde çakışma riski.
-- **dsh-remote-mobile (IceApriler)** — amacın sadece telefondan güvenli erişimse (QR, RSA şifreleme, brute-force koruması) ve agrega paketinin yüzen girişlerini istemiyorsan.
-- **deepseek-harness-relay (sorsama)** — sadece güvenli uzaktan erişim rölesi yeterliyse; dsh-web'in geniş yetki yüzeyini açmak zorunda kalmazsın.
-- **dsh-TUI** — terminalde uzun oturum sürüyorsan; pano ve telefon köprüsü yerine klavye hızı önemliyse.
-- **GitHub Issues + Actions** — zamanlanmış ajan işini Harness dışında tutmak istiyorsan; Host'a bağımlılık olmaz.
-- **Arşivdeki dsh-agent-conductor / DS-Bot** — çoklu ajan orkestrasyonu için daha dar kapsamlı, tek amaçlı eklentiler.
+
+- **[DS-Bot](https://star-signal.winternai.workers.dev/repos/DS-Bot/)** — DeepSeek Harness üzerinde kalıcı botlardan oluşan ekip: ana bot, bot-arası mesajlar ve grup sohbetleri.
+- **[dsh-workflow](https://star-signal.winternai.workers.dev/repos/dsh-workflow/)** — DSH'nin tek seferlik çoklu ajan çağrısını kalıcı ve yönetilebilir iş akışlarına çeviren orkestrasyon katmanı.
 
 ## Karar özeti
 - ✅ **Kullan:** DSH'yi gün boyu açık bir iş istasyonuna çevirmek istiyorsan (zamanlanmış kartlar, alt görev ağacı, Issue→PR, telefon/SSH erişimi) ve kurulumun ilk seferdeki sürtünmesini kabul ediyorsan; günlük sürüm hattını takip edebileceksen.

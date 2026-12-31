@@ -53,12 +53,7 @@ Different patterns for each eye can suggest depth. It is not a three-dimensional
 - **Scenario:** Reporting → **How to use:** Include full code, drive version, speed and two photos. "It failed" does not tell another user which setting to change.
 - **Scenario:** Exhibit → **How to use:** Do not ask visitors to shake a disc. A slow turntable under fixed light gives a safer repeated view.
 
-## Alternatives
-- **LightScribe** — If you want labels with old compatible burners and special discs.
-- **Laser engraving** — If you need a permanent, repeatable surface image.
-- **Ready-made diffraction film** — If showing the light effect is enough.
-- **DiscJuggler** — If you study special disc data tools rather than image patterns.
-- **Lenticular printing** — If a view-dependent image should work on a large poster.
+Inspect detail near the center hole and outer edge in the preview. Keep the light fixed while photographing the same disc from different angles to compare how reflection affects legibility. Use the same exposure for each shot.
 
 ## Verdict summary
 - ✅ **Use:** If you have a compatible burner and accept spending several discs on trials.

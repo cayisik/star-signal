@@ -41,10 +41,8 @@ Pectin runs macOS directly on a Raspberry Pi 5, Compute Module 5 (CM5) or Raspbe
 - **Scenario:** Malum or Pectin → **How to use:** Choose Pectin for ready defaults and simplicity, Malum if you want to tune everything yourself; since each runs from its own drive, you can try both in turn
 
 ## Alternatives
-- **Project Malum (Cam396)** — if you want the same goal with more options and tuning your way; it trades Pectin's simple defaults for deep tinkering, and the two projects share code
-- **A real Mac mini / second-hand Apple silicon Mac** — if macOS is your daily workhorse; you skip Pectin's experimental driver and partial-Metal issues at a much higher price
-- **A macOS virtual machine (UTM/Parallels on Apple silicon)** — if you already own a Mac; no Pi hardware toys like GPIO, dual HDMI or fan control, but a mature, reversible install
-- **Asahi Linux (Linux on Apple silicon)** — if your curiosity runs the other way; a Linux experience on Apple hardware instead of a macOS desktop on a Pi
+
+- **[MacOS-on-Raspberry-Pi](https://star-signal.winternai.workers.dev/en/repos/MacOS-on-Raspberry-Pi/)** — a macOS user-space experiment on Raspberry Pi 5.
 
 ## Verdict summary
 - ✅ **Use:** If you want to try real macOS on a Pi 5/CM5/500+ on a separate spare drive with an easy way back, enjoy dual displays, Metal and GPIO hardware playthings, or prefer the simpler of the two sibling projects.

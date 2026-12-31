@@ -62,10 +62,8 @@ Bir iletiye yerel etiket ekleyip bağlantı yokken görünümünü değiştirin.
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/exlee/inboxctl/blob/d32a85819bff8e7f31c42aee7be50e239b9dd7eb/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [CONTRIBUTING.md](https://github.com/exlee/inboxctl/blob/d32a85819bff8e7f31c42aee7be50e239b9dd7eb/CONTRIBUTING.md).
 
 ## Alternatifler
-Apple Mail ile aynı test hesabını açıp ilk eşitlemeyi ve sonraki aramaları ayrı ölçün. Thunderbird seçiminin önemli olduğu durum aynı klasör düzeninin farklı işletim sistemlerinde kullanılabilmesidir. Inboxctl tarafındaki klavye akışının yararını değerlendirirken bir sorgudan doğru iletiye kaç adımda ulaştığınıza bakın.
 
-- **Thunderbird** — birden çok masaüstü işletim sistemi için.
-- **Apple Mail** — macOS ile gelen istemciyi tercih ediyorsanız.
+- **[hyperbox](https://star-signal.winternai.workers.dev/repos/hyperbox/)** — Rust ve Qt Quick ile yazılmış, tarayıcı kullanmadan GPU'da posta çizen yerel öncelikli hızlı e-posta istemcisi.
 
 ## Karar özeti
 - ✅ **Kullan:** Mac’te yoğun bildirim trafiğini klavye ve kurallarla yönetiyorsan.

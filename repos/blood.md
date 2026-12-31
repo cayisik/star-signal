@@ -56,11 +56,7 @@ Ağ hizmeti örneğini değerlendirirken eşzamanlı gelen iki isteğin aynı ya
 
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/anomalyco/blood/blob/fe57e413108e68fa00392980d12d3f9b0defc03b/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [.github/SECURITY.md](https://github.com/anomalyco/blood/blob/fe57e413108e68fa00392980d12d3f9b0defc03b/.github/SECURITY.md) ve [CONTRIBUTING.md](https://github.com/anomalyco/blood/blob/fe57e413108e68fa00392980d12d3f9b0defc03b/CONTRIBUTING.md).
 
-## Alternatifler
-Yerleşik bir servisi taşımayı düşünüyorsanız önce küçük bir uç noktadaki hata dönüşlerini ve dağıtım paketini karşılaştırın. Go ile Rust için ekipte zaten bulunan derleme ve gözlem araçlarının maliyeti düşüktür. Blood için aynı işlevi yazma süresine hata ayıklayıcı ve paketleme desteğini araştırma süresini de ekleyin.
-
-- **Rust** — kararlı bir araç zinciriyle sahiplik denetimi için.
-- **Go** — çöp toplamalı ağ servisleri için.
+Aynı küçük programı yerel hedef ve WebAssembly için derleyin. Boş girdi, Türkçe karakterler ve sınır değerleriyle iki sürümün çıktısını karşılaştırın. Fark varsa derleyici sürümünü ve hedefi hata kaydına ekleyin.
 
 ## Karar özeti
 - ✅ **Kullan:** Yeni bir dilin test araçlarını küçük bir prototipte denemek istiyorsan.

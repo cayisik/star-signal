@@ -54,13 +54,6 @@ Bu yaklaşım GIF biçimini değiştirmez. Alıcı özel oynatıcı kurmaz, norm
 - **Senaryo:** Disk → **Nasıl kullanılır:** Bir dakikalık klipten önce en az birkaç gigabayt boş yer bırak. İş kesilirse geçici dosyanın kaldığını sistem klasöründe kontrol et.
 - **Senaryo:** Son teslim → **Nasıl kullanılır:** Hem açık hem koyu sayfada göster. Dosya küçük olsa bile dikkat dağıtan sürekli hareket için kullanıcıya durağan görsel seçeneği bırak.
 
-## Alternatifler
-- **gifski** — Daha yerleşik ve kalite odaklı araç istiyorsan.
-- **WebP / AVIF** — Hedef site hareketli modern biçimleri kabul ediyorsa.
-- **MP4** — Ses, küçük dosya veya uzun video gerekiyorsa.
-- **gifsicle** — Var olan GIF'i kesmek, küçültmek ve hızla iyileştirmek istiyorsan.
-- **LICEcap** — Kodlama ayarı düşünmeden kısa ekran kaydını doğrudan GIF yapmak yeterliyse.
-
 ## Karar özeti
 - ✅ **Kullan:** GIF kullanmak zorundaysan ve kısa klipte dosya boyutunu gerçek örnekle düşürmek istiyorsan.
 - ❌ **Kullanma:** Video biçimi serbestse, uzun kayıt yapacaksan veya Windows'ta hazır kurulum gerekiyorsa.

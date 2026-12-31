@@ -55,13 +55,6 @@ Bir raporda "işlev doğrulandı" sözünden önce bu yolun adı bulunmalıdır.
 - **Senaryo:** C işi → **Nasıl kullanılır:** Tanımsız davranışla işaretli tamsayı taşması gibi kapsam dışı konuyu ayrı test et. "Cert geçti" cümlesinin yanında bu listeyi göster.
 - **Senaryo:** Rapor teslimi → **Nasıl kullanılır:** İspat dosyasını, ledger kaydını, varsayımları ve gerçek programdaki tekrarını birlikte paylaş. Yalnız yeşil sonuç ekranı yeterli kanıt değildir.
 
-## Alternatifler
-- **anneal** — Özellikle Rust ve `unsafe` kodu için ispat istiyorsan.
-- **Hypothesis** — Python'da rastgele girdilerle hızlı test yetiyorsa.
-- **Frama-C** — Olgun bir C doğrulama ortamı ve sözleşme dili arıyorsan.
-- **Crosshair** — Python sözleşmelerinde küçük karşı örnek aramak yeterliyse.
-- **CBMC** — C programında sınırları belirlenmiş hata kontrolünü daha doğrudan araçla yapacaksan.
-
 ## Karar özeti
 - ✅ **Kullan:** Net tanımlı bir davranışta gizli hata arıyor ve ispatın sınırlarını okuyabiliyorsan.
 - ❌ **Kullanma:** Bütün uygulamaya otomatik güvenlik mührü, hızlı C ispatı veya tartışmasız standart lisans gerekiyorsa.

@@ -44,13 +44,6 @@ A Windows setup that runs Z-Image-Turbo (6.6 GB Q8_0 GGUF) at full quality and 7
 - **Scenario:** Batch generation → **How to use:** One image at a time (a second job causes OOM/slowdowns), set up an overnight queue, move each output out of `outputs/`; do not use the machine for other work.
 - **Scenario:** Different GPU → **How to use:** Don't try adapting the scripts; invoke `sd-cli` directly (`docs/OTHER_GPUS.md` §3) or build for your architecture using `docs/BUILD.md`.
 
-## Alternatives
-- **stable-diffusion.cpp (upstream `sd-cli`)** — Linux, AMD/Vulkan, Metal; unpatched and slower, but not tied to a single platform.
-- **ComfyUI + GGUF** — node-based workflow, LoRA/ControlNet; VRAM management on 4 GB is manual and not as thoroughly benchmarked as this repo.
-- **Draw Things (macOS/iOS)** — Z-Image Turbo 6-bit on Apple Silicon; the replacement path on macOS (issue #4).
-- **wan22-pascal-4gb** — video model by the same author; if you are generating video.
-- **Cloud GPUs (RunPod, Replicate, fal)** — speed and scale; no local privacy or zero cost.
-
 ## Verdict summary
 - ✅ **Use:** You have a Windows laptop with a 4 GB Pascal GPU (1050 Ti class) + 16 GB RAM, 3–4 minutes per image is acceptable, and local/free generation with measured, reproducible output matters.
 - ❌ **Skip:** You target non-Windows/non-NVIDIA platforms (macOS, Linux, AMD); you need second-level generation speed; you plan to use the machine for other tasks while running; you want a production SLA or long-term support; or you don't want to deal with C++/CUDA builds for a different GPU.

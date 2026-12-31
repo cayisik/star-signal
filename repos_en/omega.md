@@ -56,14 +56,6 @@ Daily use starts in the terminal. `omega setup` asks for a provider and model, `
 - **Scenario:** Memory → **How to use:** Ask for one personal fact in two sessions, delete it, then check that it does not return in a third.
 - **Scenario:** Studio → **How to use:** Do not expose its local address to the internet; add sign-in and encryption before remote viewing.
 
-## Alternatives
-- **LangGraph** — If you want a more common framework where you draw state transitions explicitly.
-- **Temporal** — If you need mature durable workflows independent of AI.
-- **A model SDK directly** — If one request and a few tools solve the problem.
-- **Mastra** — If you want a more compact set of agent and workflow tools in TypeScript.
-- **CrewAI** — If you will write role-based agent teams in Python.
-- **Inngest** — If you need event-driven, retried background jobs rather than an agent framework.
-
 ## Verdict summary
 - ✅ **Use:** If you are building TypeScript agents that run for days, wake on events and share a budget.
 - ❌ **Skip:** If a single model call is enough, Windows is your main environment, or you want an API that stays unchanged for months.

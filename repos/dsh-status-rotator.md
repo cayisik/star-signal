@@ -50,12 +50,6 @@ DSH Web'de bir tur çalışırken görünen "Deep diving…" / "深度求索中�
 
 İlgili kaynak — [CHANGELOG.md](https://github.com/01Virex/dsh-status-rotator/blob/dd5d1ed86015d5a8cbd1db2f939ec411f65ddf85/CHANGELOG.md).
 
-## Alternatifler
-- **DSH varsayılan durum satırı** — sıfır risk, sıfır bakım; işlevsel olarak hiçbir şey kaybetmezsin.
-- **dsh-whale-sway** — yalnızca kuyruk animasyonu istiyorsan; README'nin referans verdiği eklenti.
-- **Tema/görünüm eklentileri** — tüm arayüz görünümünü değiştirmek istiyorsan.
-- **Kendi küçük CSS'in** — tek seferlik renk/font değişikliği için 7,9 MB'lık eklenti fazla.
-
 ## Karar özeti
 - ✅ **Kullan:** Kişisel DSH Web'de görsel çeşitlilik ve mizah istiyorsan; animasyon maliyetini sorun etmiyorsan.
 - ❌ **Kullanma:** Düşük güçlü/uzak masaüstünde çalışıyorsan; DSH'yi sık yükseltiyorsan; durum satırından işlevsel bilgi bekliyorsan.

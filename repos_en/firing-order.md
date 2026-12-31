@@ -40,12 +40,6 @@ Firing Order is a terminal toy/simulator (at least 80×24) where you rev an engi
 - **Scenario:** Embedding it in your game → **How to use:** Include the file with `FIRING_ORDER_NO_APP`, construct the engine off the audio thread, call `warmStart` once, then write `rpm/gas` atomics from your car and call `hold` + `studio.render` per callback (no locks, no allocation)
 - **Scenario:** Pedals do not all work in your terminal → **How to use:** Switch to a key-release-reporting terminal on Linux/macOS (kitty/Ghostty/foot, or WezTerm with `enable_kitty_keyboard = true`); otherwise understand why launch control is unavailable
 
-## Alternatives
-- **Recorded engine sample packs / sound mods** — if you want ready-made, realistic engine audio for a game video; no live-simulation parameter control
-- **Vehicle sims such as BeamNG.drive or Assetto Corsa** — if you want full car physics and tracks; no single-file embeddable engine-sound core
-- **Your own DSP synthesis (e.g. Faust-based)** — if you must facet engine sound entirely into your own pipeline; you pay the cost of building firing-order/exhaust physics from scratch
-- **Loop/sample-based engine-sound engines** — if you want a fast prototype with WAV loops; no live behaviours like misfiring combustion
-
 ## Verdict summary
 - ✅ **Use:** If you want to rev from the terminal with a real driving feel, render WAVs, or embed the single-file C++ engine sound in your game — and experiment with new engines by parameter.
 - ❌ **Skip:** If you expect a signed, corporately supported product; if you need sound taste proven by objective tests; or if you cannot accept the small terminal/gamepad friction.

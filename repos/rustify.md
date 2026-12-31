@@ -54,11 +54,8 @@ Taşıma tarafında eski programın cevabı kaydedilir. Ajan ayrı bir kopyada R
 - **Senaryo:** İnceleme → **Nasıl kullanılır:** Rust kodunda `unwrap`, sabit yol ve yutulan hata ara. Testte çıkmayan bozuk giriş canlı sistemde programı kapatabilir.
 
 ## Alternatifler
-- **hyperfine** — Taşımadan önce yalnız iki komutun hızını karşılaştıracaksan.
-- **Criterion.rs** — Hazır Rust işlevini ayrıntılı ölçeceksen.
-- **Elle küçük geçiş** — Yavaş tek işlevi kendi testlerinle taşıman daha kolaysa.
-- **PyO3** — Bütün Python programını değil, yalnız yavaş işlevi Rust modülü yapmak istiyorsan.
-- **py-spy** — Taşıma niyetin olmadan çalışan Python sürecinin nerede zaman harcadığını göreceksen.
+
+- **[rust-anything](https://star-signal.winternai.workers.dev/repos/rust-anything/)** — Mevcut uygulamanın davranışını kaydedip Rust portunu aynı çağrılarla karşılaştıran migrasyon doğrulama aracı.
 
 ## Karar özeti
 - ✅ **Kullan:** Açık davranış örnekleri olan küçük bir programı Rust'a taşımadan ölçmek ve sonra sınamak istiyorsan.

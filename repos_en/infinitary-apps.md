@@ -59,11 +59,10 @@ This can reduce watching ten agents. Yet if the coordinator's plan is wrong, all
 - **Scenario:** Recovery → **How to use:** Close and reopen the app during a task. Check that branch, agent session and card return to the same job before starting long automation.
 
 ## Alternatives
-- **orca** — If you want to manage agents in separate worktrees more directly.
-- **herdr** — If watching several agents in terminal panes is enough.
-- **Codex CLI / Claude Code** — If you work with one agent on one task.
-- **Vibe Kanban** — If you want visible task cards and more manual control of agents.
-- **Claude Code subagents** — If work should begin in one session with fewer apps.
+
+- **[cindy](https://star-signal.winternai.workers.dev/en/repos/cindy/)** — Open-source desktop and mobile client for Claude Code, Codex and Pi.
+- **[t3code](https://star-signal.winternai.workers.dev/en/repos/t3code/)** — control panel to manage coding agents like Claude Code / Codex from a single UI on any device.
+- **[orca](https://star-signal.winternai.workers.dev/en/repos/orca/)** — An open-source agent IDE for running and managing multiple coding agents in parallel.
 
 ## Verdict summary
 - ✅ **Use:** If you want to gather many agent tasks in one place and step in only at decision points.

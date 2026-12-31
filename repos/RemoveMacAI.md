@@ -40,11 +40,7 @@ macOS 27, Apple Intelligence'ı kapatmak için tek bir ana anahtar sunmuyor ve i
 - **Denemeden önce geri dönüş planı:** Kapatmak istediğiniz özellikleri (`--keep` listesi) önceden belirleyin; bir sorun çıkarsa `removemacai revert` veya uygulamada "Undo Everything" ile her şeyi geri alın.
 - **Xcode/disk bakımı rutini:** Büyük Xcode güncellemelerinden sonra `removemacai clean` ile kullanılamayan simülatörleri ve cihaz destek dosyalarını temizleyin; bu işlemler Trash'e değil doğrudan silindiği için önce çıktıyı okuyun.
 
-## Alternatifler
-- **pared (4evy)** — RemoveMacAI'nin altında yatan orijinal araç. Nix/nix-darwin/Home Manager entegrasyonu istiyorsanız veya daha az katmanlı bir çözüm arıyorsanız bunu seçin (235 yıldız, aynı model silme yöntemi).
-- **Elle System Settings + `defaults write`** — Sadece birkaç ayar kapatacak, üçüncü parti araç istemeyen ve terminale hâkim kullanıcılar için yeterli.
-- **OnyX / DevCleaner / CleanMyMac** — AI modelleri özelinde değil genel disk temizliği için; RemoveMacAI'nin AI kaldırma yeteneğini sağlamazlar, birlikte kullanılabilirler.
-- **AppCleaner / Pearl** — Apple'ın izin verdiği opsiyonel uygulamaları (GarageBand, iMovie vs.) silmek için daha odaklı araçlar; RemoveMacAI bunu zaten yapıyor ama tek başına app uninstaller arıyorsanız gereksiz.
+Diskteki kazanımı hesaplarken işlem öncesi ve sonrası aynı depolama göstergesini kullanın. İlk ölçümün ardından Mac’i yeniden başlatın ve birkaç gün sonra model dosyalarının geri gelip gelmediğini kontrol edin. Dil ayarlarını değiştirdiğinizde veya sistem güncellemesi kurduğunuzda ölçümü tekrarlayın. Günlük kullandığınız yazma araçlarını da deneyin. Hangi işlevlerden vazgeçtiğinizi ve gerçekten boş kalan alanı birlikte kaydedin. Bu kayıt sonraki sürümde karar vermeyi kolaylaştırır.
 
 ## Karar özeti
 - ✅ **Kullan:** Apple Silicon + macOS 27 kullanıyorsan, disk alanı kısıtlıysa veya Apple Intelligence'ı istemiyorsan; geri alınabilirlik ve SIP'in açık kalması senin için önemliyse; Mac yöneticisiysen ve MDM profili üretmek istiyorsan.

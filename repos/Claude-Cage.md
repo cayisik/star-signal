@@ -41,13 +41,6 @@ Claude Code ve Claude Desktop'ı ana bilgisayardan ayrı, hafif bir Debian 13 sa
 - **Eklentilerde en az yetki:** Host eklentileri izin beyanı ve onay penceresiyle gelir; yalnız ihtiyaç duyduğun eklentiyi kur, "her zaman izin ver" seçeneğini ve MCP araç izinlerini bilinçli seç.
 - **Güncelleme öncesi durdur ve yedek al:** Kalıcı diskteki çalışma ve oturum verileri sanal disktedir; güncellemeden önce görevleri kaydet ve varsa çalışan ajanları durdur. Linux'ta güncellemenin elle kurulum gerektirdiğini unutma.
 
-## Alternatifler
-- **agent-vm (sylvinus)** — Cage'in çıkış yaptığı daha yalın taban; yalnız Claude Code + temel dosya izolasyonu yeterliyse ve ağ/parmak izi yönetimi istemiyorsan.
-- **zbateson/claude-cage** — dosya sistemi izolasyonu, git filtresi ve iptables tabanlı izin listesi/engel listesi yeterliyse (sudo gerektirmez, daha hafif).
-- **jcdentonintheflesh/claude-cage** — Docker tabanlı, tek klasöre kilitleyen basit sandbox istiyorsan.
-- **Düz Lima / Docker + devcontainer** — zaten bu altyapıyı biliyor, ağ, parmak izi ve mobil yönetimi kendin kurmak istiyorsan.
-- **Anthropic'in resmi sandbox/izin mekanizmaları** — platform kısıtlamasız, resmî destekli ve basit bir sınır yeterliyse; Cage'in proxy ve hesap yönetimi katmanına ihtiyacın yoksa.
-
 ## Karar özeti
 - ✅ **Kullan:** Claude Code/Desktop'u ana makineden ağır biçimde ayırmak, farklı çıkış IP'si ve parmak izi kullanmak, birden çok Claude aboneliğini tek yerden yönetmek veya telefondan oturumu sürdürmek istiyorsan; hazır proxy düğümün varsa ve 0.2.x sürümlerinin kırılganlığını göze alıyorsan.
 - ❌ **Kullanma:** Proxy/hesap yönetimi istemiyor, yalnızca basit dosya sandbox'ı arıyorsan; üretim ortamında kararlı, API'si oturmuş ve düşük issue yükü olan bir araç şartsa; her projeyi ayrı güvenlik sınırıyla izole etmeyi zorunlu tutuyorsan (aynı yapılandırmada projeler aynı VM'i paylaşır).

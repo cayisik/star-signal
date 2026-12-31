@@ -54,13 +54,6 @@ Sunucu tek bir Go programı ve tek veri klasörüdür. Kullanıcı adı ve parol
 - **Senaryo:** Kopma testi → **Nasıl kullanılır:** Yorum gönderirken ağı kısa süre kes, sonra yeniden bağlan. Aynı mesajın iki kez işlendiğini görürsen #10'u izleyip kritik otomasyonu beklet.
 - **Senaryo:** Lisans netliği → **Nasıl kullanılır:** Yalnız kendi içinde değerlendirsen bile yazardan izin durumunu sor. Müşteriye kurulu ürün gibi vermeden önce yazılı lisans şart olsun.
 
-## Alternatifler
-- **HedgeDoc** — Ortak Markdown belgesi yetiyorsa.
-- **Excalidraw** — Hızlı ortak çizim istiyorsan.
-- **html-canvas** — Yalnız HTML taslaklarına yerel yorum bırakacaksan.
-- **AFFiNE** — Belge ve beyaz tahtayı kullanıcı hesaplarıyla kendi sunucunda birleştirmek istiyorsan.
-- **CryptPad** — Uçtan uca şifreli ortak belgeler öncelikliyse.
-
 ## Karar özeti
 - ✅ **Kullan:** Ekip Tailscale kullanıyor, ajan çıktısını kişisel ağda birlikte düzeltmek istiyor ve lisans durumunu netleştirebiliyorsa.
 - ❌ **Kullanma:** Açık lisanslı ürün bileşeni, herkese açık müşteri bağlantısı veya Windows sunucusu gerekiyorsa.

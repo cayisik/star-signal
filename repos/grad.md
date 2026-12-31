@@ -55,13 +55,6 @@ Buradaki temel karar "eğitebilir miyim?" değil, "eğitmem gerekiyor mu?" olmal
 - **Senaryo:** Bütçe → **Nasıl kullanılır:** Plan çıktısını ve gerçek harcamayı ayrı yaz. İşe küçük üst sınırla başla, sonra yalnız ölçülen iyileşme maliyeti karşılıyorsa büyüt.
 - **Senaryo:** Yayın sonrası → **Nasıl kullanılır:** Eski sürümü açık tut. Önce trafiğin küçük bölümünde yeni modeli sına ve yanlış yanıtların nedenini incele.
 
-## Alternatifler
-- **TRL** — Python'da eğitim döngüsünü kendin yönetmek istiyorsan.
-- **Axolotl** — Yapılandırma dosyasıyla yaygın bir ince ayar aracı arıyorsan.
-- **Hazır modele iyi istem** — Etiketli verin azsa veya iş sık değişiyorsa.
-- **OpenRouter** — Eğitim yapmadan birkaç hazır modeli ortak API'den karşılaştıracaksan.
-- **Hugging Face AutoTrain** — Eğitim altyapısını kendin kurmadan tanıdık bir hizmet arıyorsan.
-
 ## Karar özeti
 - ✅ **Kullan:** Tekrarlanan dar bir işin, temiz örneklerin ve ölçülebilir başarı ölçütün varsa.
 - ❌ **Kullanma:** Yalnız hazır model kullanacaksan, veri hazır değilse veya beta değişikliklerini kaldıramayacaksan.

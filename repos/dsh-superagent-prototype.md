@@ -38,12 +38,7 @@ DeepSeek Harness (DSH) için bir eklenti paketi (bundle) olarak yayınlanmış d
 - **Kademeli açma:** Önce `observe` modunda bir hafta çalıştır, panelden "would accept" kayıtlarını incele, sonra `auto`ya geç; otomatik merge'ü küçük PR'lar ve baş commit'i kapsayan onay şartıyla sınırlı tut.
 - **Güncelleme öncesi:** Sürüm etiketi olmadığı için commit hash'ini sabitle; `stateDir` yedeği al; profil oluşturma komutunu yükseltmede çalıştırma (mevcut `cordis.patch.yml`'yi siler).
 
-## Alternatifler
-- **Claude Code / Codex + GitHub Actions** — tek depoda proaktif ajan yerine olay tetiklemeli, olgun ve denetlenebilir otomasyon istiyorsan
-- **OpenHands / SWE-agent** — açık issue'yu doğrudan PR'a çeviren, topluluk desteği ve sürüm geçmişi olan ajanlar arıyorsan
-- **GitHub Copilot coding agent** — yönetilen, kendi altyapı derdi olmayan ve izin modeli hazır çözüm yeterliyse
-- **Kendi router+worker orkestrasyonun (LangGraph, OpenAI Agents SDK vb.)** — yalnızca fikri (observe modu, politika sürümleme, tek router) alıp kendi yığınında uygulamak istiyorsan
-- **Düz DSH / DSH harness** — sadece tek seferlik kodlama oturumları yetiyorsa, superagent katmanına gerek yoksa
+Deneme deposunda aynı görevi iki farklı kullanıcıdan gelen yorumlarla sınayın. Ajanın yalnızca yetkili istekte işe başladığını ve yinelenen bildirimin ikinci bir değişiklik üretmediğini kontrol edin. İzinleri daralttıktan sonra eski görevin yeniden çalıştırılmasında hangi kuralın uygulandığını da kaydedin.
 
 ## Karar özeti
 - ✅ **Kullan:** Super-agent tasarımını (router/worker, dikkat bütçesi, observe→auto yetkilendirme) öğrenmek veya kendi ajanına örnek almak istiyorsan; riski düşük bir deneme deposunda, ayrı OS hesabı ve ayrı GitHub ajan hesabıyla deney yapmaya hazırsan.

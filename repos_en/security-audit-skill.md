@@ -53,9 +53,8 @@ Related source — [SECURITY.md](https://github.com/cloudflare/security-audit-sk
 **Scope.** We inspected [README.md](https://github.com/cloudflare/security-audit-skill/blob/ff8913ca900023b4b50b7d0db54fb9c321d7d29f/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [CONTRIBUTING.md](https://github.com/cloudflare/security-audit-skill/blob/ff8913ca900023b4b50b7d0db54fb9c321d7d29f/CONTRIBUTING.md) and [SECURITY.md](https://github.com/cloudflare/security-audit-skill/blob/ff8913ca900023b4b50b7d0db54fb9c321d7d29f/SECURITY.md).
 
 ## Alternatives
-- CodeQL — when you need reproducible static analysis and CI integration across supported languages.
-- Semgrep — when you need fast, customizable, rule-based code scanning.
-- OWASP ZAP — when you want to dynamically test a running web application; not a replacement for source code auditing.
+
+- **[codex-security](https://star-signal.winternai.workers.dev/en/repos/codex-security/)** — OpenAI's open-source CLI + TypeScript SDK that finds, validates, and fixes vulnerabilities in a codebase.
 
 ## Verdict summary
 - ✅ **Use:** You want an agent-assisted, documented-scope, human-supervised code review, and can meet the sandboxing and cost requirements.

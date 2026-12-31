@@ -54,13 +54,6 @@ Aracın her zaman UV'yi baştan açması gerekmez. Var olan parçaların yerini 
 - **Senaryo:** Ortak atlas → **Nasıl kullanılır:** Nesneleri aynı piksel yoğunluğuna getir. Küçük bir vidanın büyük duvar kadar doku alanı kullanmasını önle.
 - **Senaryo:** Kabul testi → **Nasıl kullanılır:** `diagnose` sonucunu ve küçük önizleme görüntüsünü sakla. Model değişince yalnız "işlem bitti" yerine çakışan yüz sayısının artıp artmadığını denetle.
 
-## Alternatifler
-- **xatlas** — C++ projesinde yaygın bir atlas kitaplığı istiyorsan.
-- **Blender UV Editor** — Önemli karakterde dikişleri elle yöneteceksen.
-- **RizomUV** — Ücretli, ayrıntılı bir üretim aracı arıyorsan.
-- **UVPackmaster** — Blender'da açılmış parçaları hızlı ve yoğun yerleştirmek asıl ihtiyacınsa.
-- **Ministry of Flat** — Sert yüzeyli modellerde başka bir otomatik açma yöntemini karşılaştıracaksan.
-
 ## Karar özeti
 - ✅ **Kullan:** Blender, Rust veya tarayıcı akışına otomatik ama düzeltilebilir UV hazırlama ekleyeceksen.
 - ❌ **Kullanma:** Karakter dikişlerini hiç kontrol etmeyecek veya yalnız paketlemeyle bozuk UV'nin düzelmesini bekleyeceksen.

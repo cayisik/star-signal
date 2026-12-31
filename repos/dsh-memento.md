@@ -47,11 +47,9 @@ DeepSeek Harness oturumları arasında hatırlanması gereken olguları tutan bi
 İlgili kaynak — [PRIVACY.md](https://github.com/PerryLink/dsh-memento/blob/8d936894fd177e8d85893007e5f72ebc4ff9103f/PRIVACY.md).
 
 ## Alternatifler
-- **CLAUDE.md / AGENTS.md** — tek repoda insan eliyle düzenlenen düz metin yeterliyse; sıfır bağımlılık ve tam şeffaflık.
-- **dsh-mnemon / @openviking/dsh-memory-plugin** — hosted mem0/Honcho veya Volcengine tarafı; bulut hafızası istiyorsan (README'nin kendi karşılaştırması).
-- **Resmî MCP memory sunucuları** — DSH dışındaki istemcilerle ortak hafıza gerekiyorsa.
-- **dsh-auto-memory** — el yazımı olmadan otomatik, model tabanlı hatırlama istiyorsan (daha büyük ve daha iddialı).
-- **Düz SQLite + kendi script'in** — hafıza şemasını ve yaşam döngüsünü tamamen kontrol etmek istiyorsan.
+
+- **[dsh-auto-memory](https://star-signal.winternai.workers.dev/repos/dsh-auto-memory/)** — DSH içinde konuşmayı izleyip geçmiş bilgileri gerektiğinde otomatik olarak geri getiren bir bellek katmanı arıyorsanız.
+- **[dsh-memory](https://star-signal.winternai.workers.dev/repos/dsh-memory/)** — DSH konuşmalarından çıkarılan bilgileri birbirine bağlı Markdown dosyalarında okuyup değişiklikleri elle denetlemek istiyorsanız.
 
 ## Karar özeti
 - ✅ **Kullan:** Yerel, denetlenebilir ve sınırlı hafıza istiyorsan; yazmaların insan onayından geçmesini şart koşuyorsan; `CLAUDE.md`/`AGENTS.md` alışkanlığını DSH'ye taşımak istiyorsan.

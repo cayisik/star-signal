@@ -55,11 +55,9 @@ Ekip bir kez belge ve uygulama bağlar, sonra farklı kişiler aynı asistandan 
 - **Senaryo:** Bağlantı yönetimi → **Nasıl kullanılır:** Her uygulama anahtarına ayrı sahip ve bitiş tarihi ekle. Yeni bağlantı üretimde ilk kez değil, okunur test kanalında çalışsın.
 
 ## Alternatifler
-- **n8n** — Adımları belli, daha kolay denetlenen otomasyon istiyorsan.
-- **Slack Workflow Builder** — Slack içinde basit form ve hatırlatma yetiyorsa.
-- **omega** — Kendi ajan ekibini TypeScript ile geliştireceksen.
-- **Dust** — Hazır ekip araçları ve bilgi kaynaklarıyla yönetilen bir asistan istiyorsan.
-- **Zapier** — Adımları belirli form, tablo ve mesaj otomasyonları yeterliyse.
+
+- **[qm](https://star-signal.winternai.workers.dev/repos/qm/)** — Y Combinator'ın Slack ve web üzerinden ekipça çalışan çok kişilikli (multiplayer) ajan altyapısı.
+- **[SoduWork](https://star-signal.winternai.workers.dev/repos/SoduWork/)** — Ekip taleplerini farklı kodlama ajanlarına dağıtmak ve her işi bağımsız incelemeden sonra insan onayına göndermek için ortak bir çalışma alanı sağlar.
 
 ## Karar özeti
 - ✅ **Kullan:** Tek ekip için ortak belgelerle çalışan yardımcı istiyor ve Vercel tabanlı üretimi kabul ediyorsan.

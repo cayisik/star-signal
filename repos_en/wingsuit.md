@@ -57,10 +57,9 @@ Compare bolding the first two rows with bolding headings. An explanatory row can
 **Scope.** We inspected [README.md](https://github.com/loperdev/wingsuit/blob/df6657e54c181a479e6945fe6b60652af55022ee/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [CONTRIBUTING.md](https://github.com/loperdev/wingsuit/blob/df6657e54c181a479e6945fe6b60652af55022ee/CONTRIBUTING.md), [PRIVACY.md](https://github.com/loperdev/wingsuit/blob/df6657e54c181a479e6945fe6b60652af55022ee/PRIVACY.md) and [SECURITY.md](https://github.com/loperdev/wingsuit/blob/df6657e54c181a479e6945fe6b60652af55022ee/SECURITY.md).
 
 ## Alternatives
-Shortcuts makes fixed file moves easy to inspect. Document edits phrased differently each time benefit from interpretation. Reserve the assistant for commands whose meaning varies.
 
-- **Voice Control** — to select buttons directly by voice.
-- **Shortcuts** — to repeat a fixed sequence.
+- **[dardo](https://star-signal.winternai.workers.dev/en/repos/dardo/)** — Run voice commands on a Mac through your existing Claude Code subscription.
+- **[open-voice-cursor](https://star-signal.winternai.workers.dev/en/repos/open-voice-cursor/)** — voice control for the Mac mouse and keyboard.
 
 ## Verdict summary
 - ✅ **Use:** If you want to start and review multi-step Mac tasks by voice.

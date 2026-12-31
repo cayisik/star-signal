@@ -62,10 +62,10 @@ Place the secondary display to the left of the primary, where coordinates can be
 **Scope.** We inspected [README.md](https://github.com/deegolol/echo/blob/7b57c7d4aa9463981968cca895da0ef5b35f9e6d/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance.
 
 ## Alternatives
-Power Automate Desktop suits stable window sequences and AutoHotkey repeated keystrokes. Evaluate Echo when order and phrasing change.
 
-- **Power Automate Desktop** — for Windows workflows with predefined steps.
-- **AutoHotkey** — for fixed shortcuts and macros.
+- **[TerpPilot](https://star-signal.winternai.workers.dev/en/repos/TerpPilot/)** — a voice assistant for controlling Windows apps.
+- **[wingmode](https://star-signal.winternai.workers.dev/en/repos/wingmode/)** — Use it on Windows for spoken commands with screen context and manual confirmation of lasting changes.
+- **[OpenUltron](https://star-signal.winternai.workers.dev/en/repos/OpenUltron/)** — Voice assistance and screen control for Windows and Android.
 
 ## Verdict summary
 - ✅ **Use:** If you can supervise short tasks across Windows apps and check the result.

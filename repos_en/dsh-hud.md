@@ -57,9 +57,8 @@ Related source — [docs/architecture.md](https://github.com/a903067276-rgb/dsh-
 **Scope.** We inspected [README.md](https://github.com/a903067276-rgb/dsh-hud/blob/4e059e7cc798c9f9ee3437f56f59106c72e1893b/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [docs/install.md](https://github.com/a903067276-rgb/dsh-hud/blob/4e059e7cc798c9f9ee3437f56f59106c72e1893b/docs/install.md).
 
 ## Alternatives
-- **`git status` / `lazygit`** — lighter and full-featured in the terminal if you only need git status.
-- **DSH's built-in session/context indicators** — if you don't want an extra layer just for tokens and context.
-- **Provider console** — a single source for checking balance without passing your API key to a plugin.
+
+- **[dsh-context](https://star-signal.winternai.workers.dev/en/repos/dsh-context/)** — Plugin for visualizing and managing the context window of DSH sessions.
 
 ## Verdict summary
 - ✅ **Use:** You work in a multi-repo workspace on macOS and want to see git status alongside token/context usage at a glance.

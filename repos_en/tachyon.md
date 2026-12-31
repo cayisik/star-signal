@@ -54,13 +54,6 @@ Data comes from OpenStreetMap. Official address records are added for six Europe
 - **Scenario:** Backup path → **How to use:** Do not block a form when results are empty. Let people choose a map point and type their address.
 - **Scenario:** Capacity → **How to use:** Run ten minutes of typing suggestions on your machine before buying from README numbers. Record memory and slowest answers.
 
-## Alternatives
-- **Photon** — If Java/OpenSearch is fine and you want the original API.
-- **Nominatim** — If you want a more established OpenStreetMap address search.
-- **Google Maps API** — If you prefer a paid, managed service with wide coverage.
-- **Pelias** — If a team will combine several data sources with its own rules.
-- **LocationIQ** — If you want a ready Nominatim-like service without managing a server.
-
 ## Verdict summary
 - ✅ **Use:** If you can run address search on your own server with few resources and test it for your country.
 - ❌ **Skip:** If you need proven Turkish house numbers from day one, live map updates or a service guarantee.

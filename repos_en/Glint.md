@@ -42,11 +42,9 @@ Glint is a compact indicator app that sits in the notch (the black camera cutout
 - **Scenario:** Updating from source → **How to use:** Run `./script/build_and_run.sh --install` with Xcode 26+; remove the old copy first (installation halts if an existing copy is found), and clean up and reattach agent hooks via "Görevler → Bağlantıyı kaldır".
 
 ## Alternatives
-- **NotchAgent** (MIT, Mac App Store + DMG) — Claude Code + Codex only; includes burn-rate estimation, hourly rhythm chart, and per-model health indicator. Lacks a Turkish UI and agent approval light.
-- **notch-limits** (SwiftUI) — Simultaneous monitoring of multiple Claude/Codex accounts (personal Max + work Team), pace prediction ("hits limit at 16:20 at this rate"), and "best account right now" label. Covers Glint's multi-account gap.
-- **QuotaBar** — 21 providers, notarized DMG, menu bar/notch/screen edge/desktop cards; widest coverage. Heavier, lacks Glint's minimalist local focus.
-- **notchmeter** — 8 assistants (Claude, Codex, Cursor, Gemini, Antigravity, Copilot, Kimi, OpenCode), cost card, and actionable recommendations (switch model, wait, etc.).
-- **codex-island** — Up to 2 providers chosen from Claude/Codex/Grok/Antigravity/Copilot; chart styles and annual usage history. The two-provider cap is narrower than Glint's 4.
+
+- **[notchling](https://star-signal.winternai.workers.dev/en/repos/notchling/)** — Mac desktop assistant that tracks coding sessions above your workspace.
+- **[patchbay](https://star-signal.winternai.workers.dev/en/repos/patchbay/)** — a local dashboard for live Claude Code, Codex and OpenCode sessions.
 
 ## Verdict summary
 - ✅ **Use it:** Worth trying if you want a Turkish UI, local privacy, and an agent approval light in the notch; the Claude/Codex/Antigravity/Grok quartet is enough; and you're okay with the initial launch warning step.

@@ -57,13 +57,6 @@ People with an account sign in through OAuth in a browser. CI without one uses a
 - **Scenario:** Device choice → **How to use:** Begin with an emulator for text or button faults. Move to a phone for camera, notices, fingerprint and real speed, and label where each result came from.
 - **Scenario:** Recording privacy → **How to use:** Check video for email, notices and customer names before adding it to a public bug report.
 
-## Alternatives
-- **Maestro** — If you want written mobile tests on your phone or emulator.
-- **Appium** — If you will build broad automation around your own devices.
-- **BrowserStack** — If you want a common cloud device service not centered on agents.
-- **Firebase Test Lab** — If you want Android and iOS test packages on devices hosted by Google.
-- **AWS Device Farm** — If device tests should join an existing AWS setup.
-
 ## Verdict summary
 - ✅ **Use:** If your agent must test devices you do not own and cloud use is acceptable.
 - ❌ **Skip:** If builds cannot leave your company or you count on free real phones.

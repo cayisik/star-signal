@@ -58,11 +58,10 @@ The independent source count in research is useful. Still, six sites copying one
 - **Scenario:** Choosing sources → **How to use:** Test whether search stops when one engine fails. Disable an important source by hand and check that missing results are clearly reported; silent empty output is hardest to notice.
 
 ## Alternatives
-- **SearXNG** — If you want a longer-established, browser-focused metasearch.
-- **Trafilatura** — If you will only extract text from pages whose address you know.
-- **Meilisearch** — If you will search your own content rather than the web.
-- **Firecrawl** — If you want a managed service for page collection and extraction.
-- **Tavily** — If an agent search API without your own server is enough.
+
+- **[firecrawl-blood](https://star-signal.winternai.workers.dev/en/repos/firecrawl-blood/)** — A 3 MB experimental local scraper: Firecrawl Local's scrape/crawl/map/serve commands rebuilt in Blood.
+- **[scrapling](https://star-signal.winternai.workers.dev/en/repos/scrapling/)** — An all-in-one Python web scraping framework with self-healing selectors, scaling from single requests to full crawls.
+- **[webxtract](https://star-signal.winternai.workers.dev/en/repos/webxtract/)** — a JavaScript library for extracting article text and metadata from raw HTML.
 
 ## Verdict summary
 - ✅ **Use:** If you want to give an agent or app a search and page reading service you run yourself.

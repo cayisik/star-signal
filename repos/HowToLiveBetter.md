@@ -40,12 +40,6 @@
 - **Aile için acil hazırlık yapıyorsan:** Bölüm 13 (acil durumda önce ne yap) ve bölüm 35 (büyük afet hazırlığı) ile ev ilaçları bölümü 34'ü birlikte oku, `selfcheck.html` ve `docs/家庭应急装备清单.md` ile eksik listesini çıkar; sonra kendi şehrinin resmî uyarı kanallarını ekle
 - **Paylaşırken güncelliğe dikkat et:** PDF/EPUB her gün değişir, eski kopyayı "en son sürüm" diye dağıtma; paylaşımda repo bağlantısını ve "CC BY 4.0, yazarı: Liu Yuhang" atfını ekle, ücretli PDF satışı yapan duyurulara kanma
 
-## Alternatifler
-- **geekan/HowToLiveLonger** — yalnızca uzun ömür ve sağlık isteyen, programcıya yönelik daha yaşlı bir öncül (2022); para/hukuk/evlilik gibi konular gerekince bu kitap tercih edilmeli
-- **Cochrane, WHO ve ülke resmî kılavuzları (Türkiye'de Sağlık Bakanlığı/SGK)** — tıbbi bir kararda bu repo yerine birincil klinik kılavuz ve yerel mevzuat esas alınmalı; bu kitap orada yalnızca soru sormak için bir başlangıç noktasıdır
-- **Topluluk çevirileri (İngilizce/Rusça/vb. `其他语言.md`)** — Çince okuyamıyorsan geçici çözüm olabilir, ancak çevirilerin geride kaldığı ve resmî metnin Çince olduğu unutulmamalı
-- **Guomai Kültür resmî elektronik kitap sürümü (WeChat Reading)** — ücretli/platform sürümü isteyenler için; sözlük ve tarama işlevi gerekmiyorsa ücretsiz repo sürümü daha günceldir
-
 ## Karar özeti
 - ✅ **Kullan:** Çince okuyabiliyorsan ve özellikle Çin'de yaşıyor/çalışıyorsan; bir sağlık, para veya hukuk sorusunda önce kanıtı ve maliyeti görmek istiyorsan; aynı kalıbı başka ülke için yerelleştirmek ya da yapay zekâ becerisine kaynak kitabı yapmak istiyorsan.
 - ❌ **Kullanma:** Türkiye mevzuatına doğrudan uygulanacak bir rehber arıyorsan; doktora/avukata gitmeden ilaç, takviye veya dava kararı almak istiyorsan; eski bir PDF kopyasını güncel sanıyorsan ya da "tüm listeyi eksiksiz yapacağım" diyerek kendini görev baskısına sokuyorsan.

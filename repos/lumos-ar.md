@@ -54,12 +54,7 @@ Dört hareket bir küçük hikâye oluşturur. Lambaya elini uzatırsın, avucun
 - **Senaryo:** Güvenlik → **Nasıl kullanılır:** Ev anahtarını APK içine koyma. Yerel köprüde yalnız seçili lambalara izin veren küçük bir hizmet kullan.
 - **Senaryo:** Erişim → **Nasıl kullanılır:** Aynı eylemi iri panel düğmesiyle de sun. Bir elini kullanamayan kişinin iki el gerektiren renk patlatmaya mecbur kalmasını önle.
 
-## Alternatifler
-- **Home Assistant** — Gerçek lambaları bugün panelden yöneteceksen.
-- **Unity XR Interaction Toolkit** — Daha genel el etkileşimi geliştireceksen.
-- **Meta XR SDK örnekleri** — Quest için resmî başlangıç arıyorsan.
-- **OpenXR SDK örnekleri** — Belirli ışık fikri yerine temel el ve oda izlemeyi öğrenmek istiyorsan.
-- **Godot XR Tools** — Aynı etkileşimi daha görsel bir oyun motorunda kurmak yeterliyse.
+Eliniz bir lambanın önünden geçerken ışığın hangi anda diğer lambaya geçtiğini ve takip kesildiğinde nerede kaldığını gözleyin.
 
 ## Karar özeti
 - ✅ **Kullan:** Quest 3'te özgün el hareketi tasarlıyor ve C++ kodunu değiştirebiliyorsan.

@@ -54,11 +54,11 @@ Tanıtımda Google Sheets'teki sayılardan Excalidraw akış şeması yapılıyo
 - **Senaryo:** İndirme → **Nasıl kullanılır:** GitHub özetini karşılaştır, uygulama adını ve kaynağını kontrol et. Uyarıyı kapatmak için bütün Windows korumasını devre dışı bırakma.
 
 ## Alternatifler
-- **cua** — Ajanı kendi bilgisayarın yerine ayrı bir ortamda çalıştıracaksan.
-- **ui-harness** — Mac ve Chrome'u kullandığın ajana MCP ile bağlayacaksan.
-- **Playwright** — Yalnız belirli web adımlarını tekrarlayacaksan.
-- **opensky** — Hazır yerel model kurulumu ve imzalı Mac/Windows paketi daha önemliyse.
-- **benson** — Sesle beceri kaydetme ve sonradan zamanlama istiyorsan.
+
+- **[airglide](https://star-signal.winternai.workers.dev/repos/airglide/)** — Sesle veya yazıyla masaüstü uygulamalarını yöneten asistan.
+- **[freefall](https://star-signal.winternai.workers.dev/repos/freefall/)** — Sesli komutlarla masaüstünde işlem yapan ekran ajanı.
+- **[benson](https://star-signal.winternai.workers.dev/repos/benson/)** — Sesli komutla ekrandaki uygulamaları yöneten masaüstü asistanı.
+- **[opensky](https://star-signal.winternai.workers.dev/repos/opensky/)** — Sesle veya yazıyla masaüstü uygulamalarını kontrol eden asistan.
 
 ## Karar özeti
 - ✅ **Kullan:** Sesli bilgisayar yardımcısını önce Dry run ve düşük riskli işlerle denemek istiyorsan.

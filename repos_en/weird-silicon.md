@@ -65,12 +65,7 @@ Identify which part of the conventional implementation is replaced. If preparati
 
 **Scope.** We inspected [README.md](https://github.com/alesha-pro/weird-silicon/blob/ebcce89e15776bab8c2f66d53dfe10059afea678/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance.
 
-## Alternatives
-Use a standard implementation on identical data as a reference. This research asks whether an operation can run in an unusual host. Standard format and deployment support may matter more when shipping updates.
-
-
-- **PyTorch** — For conventional model training.
-- **ONNX Runtime** — For embedding inference in applications.
+Include both input conversion and the time to read results back when measuring the total runtime of each experiment.
 
 ## Verdict summary
 

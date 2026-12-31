@@ -39,12 +39,7 @@ HGhub is a general-purpose video player that hosts no content: the app ships emp
 - **Upgrades:** during v0.0.x, read the changelog rather than relying blindly on auto-updates; keep the previous version's installer handy as a rollback plan if something breaks (plugin update failures also support falling back to the last working version).
 - **Commercial/internal company use:** do not use due to the license; evaluate strictly for personal use/personal research, and separately check the terms of service of any legal content sources.
 
-## Alternatives
-- **Kodi / Jellyfin client** — if you want your own media server or an official/mature plugin ecosystem (Plex, YouTube, etc.)
-- **Stremio** — similar philosophy with content addons, more mature and cross-platform; differs in licensing and distribution
-- **mpv / VLC / IINA** — if a simple, stable, openly licensed player that plays URLs/files directly without plugins is enough
-- **yt-dlp + mpv** — if pulling content from specific platforms suffices; no UI, but battle-tested
-- **Android TV Box / IPTV players** — if TV/IPTV is the focus (TV support in HGhub is still at the feature-request stage)
+Open the same file locally before trying it through your authorized source plugin. Record subtitle selection, seeking and resume behavior separately to isolate source-specific playback problems.
 
 ## Verdict summary
 - ✅ **Use:** You want to watch movies/series/live streams in a single player on Windows/Android for personal use with your own JS plugins (or trusted sources); you accept early-stage and breaking-change risks; or you aim to contribute to a Tauri/Rust + plugin architecture or write your own plugin.

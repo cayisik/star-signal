@@ -58,11 +58,8 @@ This is most useful when an agent would choose a design alone from a three-line 
 - **Scenario:** Updating → **How to use:** Do not expect a new feature before restarting an agent. After replacing the binary, confirm its MCP client connects to the new version.
 
 ## Alternatives
-- **html-canvas** — If you want to mark up HTML drafts more freely.
-- **Figma** — If a team needs detailed design in a shared file.
-- **Storybook** — If you will inspect every state of real components.
-- **Penpot** — If a team wants to edit an open source design file by hand.
-- **Excalidraw** — If rough boxes and paths are enough without a coding agent.
+
+- **[html-canvas](https://star-signal.winternai.workers.dev/en/repos/html-canvas/)** — a local board for comparing and annotating interactive HTML prototypes.
 
 ## Verdict summary
 - ✅ **Use:** If you want an agent to show concrete interface options before it codes.

@@ -58,13 +58,6 @@ Repo yatırım tavsiyesi değil, yanlış sonucu fark etmeye yarayan bir çalı�
 - **Senaryo:** Gerçek portföy → **Nasıl kullanılır:** Raporu tek başına kullanma. Komisyon, fiyat farkı, gecikme ve ulaşılabilir işlem miktarını eklediğin ayrı geri testi göstermeden sermaye artırma.
 - **Senaryo:** Ders sunumu → **Nasıl kullanılır:** Önce rastgele üretilmiş 50 getiri dizisi içinden en iyisini seç. Sonra öğrencilere deneme sayısını açıklayıp kararın neden değişmesi gerektiğini sor.
 
-## Alternatifler
-- **QuantStats** — Hazır performans raporu ve grafik istiyorsan.
-- **Backtrader** — Stratejiyi geçmiş veriyle simüle etmek istiyorsan.
-- **freqtrade** — Kripto için çalışan bot altyapısı arıyorsan.
-- **vectorbt** — Çok sayıda strateji değişkenini hızlı simüle etmek istiyorsan.
-- **QuantLib** — Opsiyon ve sabit getirili ürünlerde kapsamlı, köklü hesap kitaplığı arıyorsan.
-
 ## Karar özeti
 - ✅ **Kullan:** Risk ve strateji matematiğini kodla öğrenmek, sonuçlarını da sorgulayarak kullanmak istiyorsan.
 - ❌ **Kullanma:** Gerçek para kararını tek komuta bağlayacaksan veya hazır al-sat botu arıyorsan.

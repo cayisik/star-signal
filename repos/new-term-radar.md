@@ -54,11 +54,6 @@ Günlük olarak yeni AI model, ürün, araç ve repo adlarını X, Hugging Face,
 
 İlgili kaynak — [config.example.json](https://github.com/zhuyansen/new-term-radar/blob/370ef41d97e49361c36765960f7b4bc3e4a8b902/config.example.json).
 
-## Alternatifler
-- **Google Trends / Search Console** — kendi siten veya terimlerin birinci taraf arama verisini kontrol etmek için.
-- **Glimpse, Exploding Topics** — daha hazır trend keşif arayüzü ve kürasyon arıyorsan.
-- **claude-code-aso-skill** — App Store/Google Play metadata taslaklarına odaklanıyorsan; bu repo yeni AI terimlerini keşfetmeye odaklı.
-
 ## Karar özeti
 - ✅ **Kullan:** AI içerik/ürün keşfinde erken sinyalleri bir araya getiren deneysel bir radar istiyorsan; sağlayıcı maliyetlerini ve doğruluğu kendin izle.
 - ❌ **Kullanma:** Kesin arama hacmi, garantili erken uyarı veya dış API maliyeti/bağımlılığı olmayan bir çözüm bekliyorsan.

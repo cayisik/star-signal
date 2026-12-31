@@ -57,11 +57,8 @@ Hareketin okunurluğunu değerlendirmek için önce ses ve açıklamaları kapat
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/lovisdotio/motion2code/blob/0f003288997604487df04c1b7a0586900d3e36bb/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık.
 
 ## Alternatifler
-Bir videoyu incelemeden sıfırdan bir hareket tasarlıyorsanız GSAP rehberi yeterli olabilir. Motion2Code için ayırt edici ölçüt, karşılaştırma karesinde saptanan kaymanın hangi kod değişikliğiyle giderildiğini izleyebilmektir. Son teslim React tabanlı bir video hattına girecekse Remotion ile aktarım maliyetini de hesaba katın.
 
-- **GreenSock GSAP Skills** — belirli bir videoyu yeniden kurmadan genel GSAP animasyon becerisi için.
-- **Remotion** — React ile programatik video üretimi ve veri temelli sahneler için.
-- **Lottie/After Effects** — tasarımcı kontrollü vektör animasyonlarını uygulamalara taşımak için.
+- **[hypit](https://star-signal.winternai.workers.dev/repos/hypit/)** — viral videoları AI kodlama ajanlarıyla klonlayıp kelimeye çıpalı, yeniden çalıştırılabilir video iş akışlarına çeviren SVML video sistemi.
 
 ## Karar özeti
 - ✅ **Kullan:** Kısa, düz şekilli motion tasarımını düzenlenebilir web koduna çevirmek ve çıktıyı kaynak karelerle doğrulamak istiyorsan.

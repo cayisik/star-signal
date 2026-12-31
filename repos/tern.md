@@ -58,11 +58,8 @@ Tern'i klasik terminalden ayıran asıl nokta kalıcılıktır. Pencere, telefon
 - **Senaryo:** Takım kullanımı → **Nasıl kullanılır:** Ortak komut düzenini betikte tut, ama kişisel eklenti ve anahtarları ortak depoya koyma; yeni ekip üyesinde boş bir hesapla dene.
 
 ## Alternatifler
-- **tmux** — Yalnız sunucuda, her yerde çalışan metin tabanlı oturum istiyorsan.
-- **WezTerm** — Lua ile ayarlanan olgun bir terminal arıyorsan.
-- **cmux** — Mac'te ajan oturumlarına odaklı terminal yetiyorsa.
-- **Zellij** — Terminal içinde paneller ve eklentiler yetiyor, grafik uygulama istemiyorsan.
-- **Ghostty** — Hızlı ve sade masaüstü terminali, düzenleyici ve sohbetten daha önemliyse.
+
+- **[cmux](https://star-signal.winternai.workers.dev/repos/cmux/)** — AI kodlama ajanları için Ghostty tabanlı macOS terminali.
 
 ## Karar özeti
 - ✅ **Kullan:** Terminal, dosya ve ajanları kalıcı bir çalışma alanında birleştirip farklı cihazlardan açmak istiyorsan.

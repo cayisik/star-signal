@@ -42,11 +42,8 @@
 - **Senaryo:** Güvenli kayıt → repoyu geçici kopyada veya konteynerde aç, `--sandbox` kullan, hassas veriyle `--save-cases` çalıştırma; gerçek veritabanı yerine test veritabanına yönlendir.
 
 ## Alternatifler
-- **PyO3 + maturin / napi-rs / C FFI elle yazımı** — tek bir sınır (boundary) için yeterliyse; kayıt-oynatma altyapısı istemiyorsan daha az bağımlılık
-- **Cython / Numba** — kazanç yalnız Python içinde kalacaksa ve Rust yazmaya değmeyecekse
-- **Kodu doğrudan yeniden yazım/transpilasyon araçları** — bir dilin sözdizimini çeviren araçlar (ör. ts2rust tarzı jeneratörler) — kod çevirisi + eski testlerin mevcut olduğu küçük projelerde daha doğrudan olabilir; davranış doğrulaması yine sana kalır
-- **Kendi altın-dosya/regression testlerin + `cargo test`** — ekip zaten kapsamlı entegrasyon testlerine sahipse ve yeni araç öğrenmek istemiyorsan; rust-anything'in kaydı bu testlerin üstüne eklenir
-- **Profile aracın (perf, py-spy, Clinic.js) tek başına** — yalnız "hızlanır mı" sorusu için; port etmeyeceksen
+
+- **[rustify](https://star-signal.winternai.workers.dev/repos/rustify/)** — Rust’a taşınan kodu özgün programla karşılaştıran Mac uygulaması.
 
 ## Karar özeti
 - ✅ **Kullan:** Ölçülmüş bir darboğazı parça parça Rust'a taşıyorsan, gerçek çağıran girdilerini toplayabiliyorsan ve ajan üretimi koda "davranış aynı mı" kanıtı arayan bir ekip/kapı istiyorsan; özellikle JS/TS/Python/Go/Ruby/Java'da birim düzeyi portta.

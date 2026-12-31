@@ -61,11 +61,7 @@ NemoSand tarafında bellek satırını bulma süresiyle o satırın model sonucu
 
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/RNA4219/NemoSand/blob/7a3903452055d2e687830d4bf6d5c79ad57c23a6/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [CHANGELOG.md](https://github.com/RNA4219/NemoSand/blob/7a3903452055d2e687830d4bf6d5c79ad57c23a6/CHANGELOG.md).
 
-## Alternatifler
-Bir belgeyi güncel tutmak istiyorsanız Haystack ile yönetilen arama dizini kaynağı değiştirmeyi kolaylaştırabilir. Tek modelin taban hızını anlamak için llama.cpp daha sade bir karşılaştırmadır. NemoSand’in araştırdığı soru farklı modelin koşullu belleğinden taşınan bilginin katkısıdır. Deney sonuçlarını değerlendirirken bu üç hedefi ayrı tutun.
-
-- **llama.cpp** — tek bir GGUF modeliyle standart çıkarım için.
-- **Haystack** — bilgiyi aranabilir belgelerden getirmek için.
+Bellek tablosunu değiştirirken değerlendirme metinlerini sabit tutun ve eşleşme bulunmayan örnekleri ayrıca sayın.
 
 ## Karar özeti
 - ✅ **Kullan:** Model belleği aktarımını kontrollü deneylerle araştıracak donanımın varsa.

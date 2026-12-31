@@ -59,11 +59,10 @@ The side profile opens with `codex -p astra`. It selects medium effort but does 
 - **Scenario:** Testing a skill → **How to use:** Prepare a small faulty file. Run the same request with and without the skill, compare blindly and do not favor a longer, neater answer.
 
 ## Alternatives
-- **superpowers** — If you want a broader working method for different agents.
-- **Your own AGENTS.md** — If a few project rules are enough.
-- **andrej-karpathy-skills** — If you want a smaller set of coding rules.
-- **OpenAI Codex documentation** — If you want present commands and limits directly without a third-party package.
-- **agent-skills** — If you need tasks that work across several agents rather than one model.
+
+- **[agent-skills](https://star-signal.winternai.workers.dev/en/repos/agent-skills/)** — software lifecycle skills for AI coding agents.
+- **[ECC](https://star-signal.winternai.workers.dev/en/repos/ECC/)** — Configure agent skills, session memory and security checks together.
+- **[superpowers](https://star-signal.winternai.workers.dev/en/repos/superpowers/)** — For teams that want to clarify requirements, write tests first and implement a plan in stages with a coding agent.
 
 ## Verdict summary
 - ✅ **Use:** If you use Codex with Astra and want to make task briefs and result checks routine.

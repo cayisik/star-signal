@@ -51,10 +51,8 @@ In long DSH sessions, it splits completed work into named tasks and collapses th
 Related source — [client/taskfold-client.mjs](https://github.com/yindf/taskfold/blob/25288a518194596e7bb3c46f54dd5462f99fd032/client/taskfold-client.mjs).
 
 ## Alternatives
-- **DSH built-in auto-compaction** — if you want zero user intervention; pressure-driven and automatic.
-- **Built-in todo list** — if you only need planning/tracking; does not shrink context.
-- **`/compact` + new session** — lowest-tech option, but breaks continuity across tasks.
-- **dsh-memento** — persistent memory across sessions; taskfold is scoped to in-session context.
+
+- **[dsh-context](https://star-signal.winternai.workers.dev/en/repos/dsh-context/)** — Plugin for visualizing and managing the context window of DSH sessions.
 
 ## Verdict summary
 - ✅ **Use:** If you run long coding sessions, can get the agent to reliably open and close tasks, and care about token costs.

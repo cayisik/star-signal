@@ -39,12 +39,7 @@ ui-skills, kodlama ajanlarına (Claude Code, Cursor, Codex...) arayüz kurallar�
 - **Senaryo:** Kurumsal projede tekrarlanabilir ajan kurulumu → **Nasıl kullanılır:** Becerileri repoyu fork'layıp commit SHA'ya pinleyin veya ekip içi bir markdown deposuna kopyalayın; `npx ui-skills`'ı üretim ajanlarına doğrudan açık bırakmayın, dizin JSON'unu iç ağdan servis edin
 - **Senaryo:** Siteyi/dizini kendi barındırmak → **Nasıl kullanılır:** Astro + Cloudflare Workers/D1 gerektirir; `src/data/registry.ts`'e kayıt ekleyip `npm run digests && npm run check:skills` çalıştırın, `npm run check` ile tüm hattı doğrulayın
 
-## Alternatifler
-- **ibelick/skills** — Yazarın kendi 9-14 becerisi burada yaşıyor; yalnız baseline-ui, improve-ui gibi çekirdek becerileri istiyorsanız site/CLI bağımlılığı olmadan doğrudan buradan kurun
-- **skills.sh / `npx skills add`** (Vercel ekosistemi) — Dizin sitesi yerine becerileri doğrudan GitHub depolarından, sürüm pinleyerek kurmak istiyorsanız; ui-skills de zaten bu CLI'ı öneriyor
-- **emilkowalski/skills, anthropics/skills** — Motion/animasyon veya genel ajan becerileri gibi tek bir uzmanlıkta derinleşmek istiyorsanız; ui-skills'in dizinlediği kaynakların orijinalleri
-- **skillcritic / verifyaiskills gibi inceleme siteleri** — Bir beceriyi kurmadan önce güvenlik ve ölçülmüş katkı raporu okumak istiyorsanız; ui-skills yalnız listeler
-- **shadcn/ui, 21st.dev** — İhtiyaç beceri metni değil, doğrudan hazır React bileşeni/kodu ise
+Bir beceriyi eklemeden önce örnek çıktısının kullandığınız bileşen kütüphanesine uyduğunu ve hangi dosyalara yazdığını küçük bir deneme projesinde kontrol edin.
 
 ## Karar özeti
 - ✅ **Kullan:** Ajanlarınızla arayüz kalitesini düzenli denetlemek istiyorsanız (React/Tailwind ekibi), beceri dizinini keşfetmek veya ajanınıza MCP ile bağlamak istiyorsanız; self-host edilebilir, MIT lisanslı, ajan-okunur bir dizin/CLI istiyorsanız

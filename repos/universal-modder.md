@@ -41,12 +41,7 @@ universal-modder, Claude Code, Codex, Cursor, Gemini CLI, Copilot ve OpenCode gi
 - **Uzun modlarda maliyet kontrolü:** 3 ajanlı ekibi (`mod-orchestrator`) sadece çok adımlı işlerde aç; küçük işlerde tek oturum + `mod-game-worker` kullan.
 - **Yayın öncesi:** `um publish check` çalıştır, `knowledge/` notunu `um kb check` + `um kb pr` ile gönder; oyun dosyası ve decompile çıktısı içermediğinden emin ol.
 
-## Alternatifler
-- **Elle Nexus/Thunderstore/Workshop + motor SDK'sı** — tek, iyi bilinen bir oyun için resmi araçlar ve topluluk dokümantasyonu yeterliyse
-- **Ghidra / ILSpy / Cpp2IL / Cheat Engine doğrudan** — sadece tersine mühendislik veya tek dosya formatı çözmek istiyorsan, ajan katmanına gerek yok
-- **Unity/Unreal/Godot resmi editör + BepInEx/ModLoader** — yeni içerik eklemekten çok mevcut oyunu genişletmek istiyorsan
-- **Sadece varlık üretimi için fal MCP / ComfyUI / Blender** — modlama akışı değil, sadece sprite/3D/ses üretimi gerekiyorsa
-- **remotion-dev/skills veya HyperFrames** — yalnızca mod tanıtım videosu/medya üretimi istiyorsan
+Kendi oyununuzda deneyeceğiniz bir değişiklik için özgün kayıt dosyalarını ayrı yerde saklayın. Tek bir görsel varlığı değiştirip oyunu çevrimdışı açın. Değişikliği kaldırdığınızda önceki kaydın yüklenebildiğini ve görüntünün eski hâline döndüğünü doğrulayın.
 
 ## Karar özeti
 - ✅ **Kullan:** Sahip olduğun tek oyunculu PC oyunlarını AI ajanıyla denemek, mevcut modu taşımak veya motor tersine mühendisliği notu çıkarmak istiyorsan; fal/ComfyUI maliyetini kabul ediyor ve kurulum öncesi kodu inceleyeceksen.

@@ -41,11 +41,9 @@ Hypit, Claude Code ve Codex gibi kodlama ajanlarına video üretimi için bir di
 - **Senaryo:** Ticari kullanım öncesi kontrol → **Nasıl kullanılır:** Lisans metninin barındırma/yeniden satış şartlarını ve referans materyalin haklarını projeden ayrı bir kontrol listesiyle gözden geçirin
 
 ## Alternatifler
-- **Remotion** — React'te kare kare tam programatik kontrol istiyorsanız; klonlama ve kelime zamanlamasını kendiniz kurarsınız
-- **HyperFrames (HeyGen)** — HTML/CSS/GSAP ile saniyeye çıpalı, görsel özgürlüğü yüksek motion graphics ve piksel düzeyinde yeniden üretimlerde; Hypit'in yerel render katmanının da dayandığı motorun kaynağı olarak incelendi
-- **Arcads / Higgsfield** — ajan kurulumu ve SVML öğrenmeden, barındırılan AI reklam platformu içinde çalışmak istiyorsanız
-- **OpenMontage** — ajan sürücülü ama adlandırılmış pipeline'larla (explainer, belgesel montaj vb.) ve ücretsiz stok/arşiv görüntü yoluyla ilerlemek istiyorsanız
-- **Manuel kurgu araçları (CapCut/Premiere vb.)** — tek seferlik, ince zamanlama kararları içeren işlerde zaman çizelgesi üzerinde çalışmak hâlâ daha doğrudan
+
+- **[popost](https://star-signal.winternai.workers.dev/repos/popost/)** — Sosyal medya bağlantılarından düzenlenebilir video ve görsel projeleri oluşturan ajan becerisi.
+- **[motion2code](https://star-signal.winternai.workers.dev/repos/motion2code/)** — motion tasarım videolarını karşılaştırmalı doğrulamayla SVG/GSAP koduna dönüştüren ajan becerisi.
 
 ## Karar özeti
 - ✅ **Kullan:** Zaten Claude Code/Codex kullanan, kısa formatlı videoyu düzenli üreten ve aynı yapının sunucu/ürün/dil varyantlarını çıkarmak isteyen ekipler için; düzenlenebilir, yeniden çalıştırılabilir proje ve kelimeye çıpalı revizyon kazancı arıyorsanız.

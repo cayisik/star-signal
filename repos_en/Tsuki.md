@@ -57,13 +57,6 @@ The main example is Qwen4-35B-A3B and asks for 32 GB of system memory. Ready ker
 - **Scenario:** First night → **How to use:** Do not train just before a workday. Try on a free day and check in the morning that the server opens and the old model answers.
 - **Scenario:** Memory comparison → **How to use:** Add the same fact as a short prompt note first. If it works, prefer this readable and removable path over changing a model nightly.
 
-## Alternatives
-- **Memory file or RAG** — If personal facts can be supplied without changing model weights.
-- **Unsloth** — If you will start training yourself and choose the dataset.
-- **Axolotl** — If you need different models and training settings.
-- **LLaMA-Factory** — If you want ready training paths and an interface for several models.
-- **Letta** — If you will study long agent memory without changing model weights.
-
 ## Verdict summary
 - ✅ **Use:** If you have a suitable NVIDIA machine and will study continual learning as a backed-up experiment.
 - ❌ **Skip:** If you would risk your only daily model, private chats or an uninterrupted server.

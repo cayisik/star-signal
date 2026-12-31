@@ -40,12 +40,6 @@ dsh-purge Community is a local plugin (`dsh-purge-community`) installed into the
 - **Scenario:** Testing on a machine with sensitive data → **How to use:** Keep red-team/drill tools and the `unrestricted` preset in a separate, authorized, isolated environment; leave auto-update on "check only" and review recent actions on each release via `purge-community audit --limit 20`.
 - **Scenario:** Something breaks after an install or upgrade → **How to use:** Select the pre-operation `backup_id` under Purge → 状态 → 本机备份 to revert; if needed, run `purge-community rollback <id>` and clean up backup disk usage with `usage`/`prune`.
 
-## Alternatives
-- **Original dsh-purge (YuJunZhiXue)** — closed source after 1.1.71, so unsuitable if you want new features; only an option if staying on an older version suffices and you don't trust the community fork
-- **dsh-purge-plus (JeffKeeping)** — if you want to try a different community fork
-- **Official DSH settings / plain files like `AGENTS.md`** — lowest-risk path if prompt and rule customization without patching host files is enough
-- **Official DSH plugin store and CLI** — if you want to stick strictly to officially signed/supported plugins (dsh-purge is unofficial)
-
 ## Verdict summary
 - ✅ **Use:** If you use DeepSeek Harness Desktop/Web heavily and want fewer repetitive approval loops plus backup/rollback-safe prompt and preset management; if you're ready to track DSH versions and run `selfcheck`/`diagnose` after updates; and if any jailbreak/red-team drills are run in an authorized, isolated environment.
 - ❌ **Skip:** If corporate security policy or terms of service prohibit bypass/jailbreak tools; if you want a stable, zero-maintenance setup on Windows; if you won't allow patching DSH's host files; or if an officially supported, signed plugin trust chain is required.

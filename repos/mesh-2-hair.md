@@ -55,13 +55,6 @@ Sonraki adımda büyük saç tutamları ile yüz kılları ayrı yöntemle kurul
 - **Senaryo:** Performans → **Nasıl kullanılır:** Aynı kamerada gerçek tel, azaltılmış tel ve kart seçeneklerini karşılaştır. Görünüm farkı seçilmiyorsa en hafifini kullan.
 - **Senaryo:** Lisans ayrımı → **Nasıl kullanılır:** Sadece ana MIT koduna bakıp ürün hazırlama. Kullandığın görsel düzenleyici alt modülünün GPL koşulunu ayrıca kontrol et.
 
-## Alternatifler
-- **humanoit** — Karakterin yüzü ve giysisiyle birlikte saç tasarlayacaksan.
-- **Blender Hair Curves** — Saçı baştan ve elle yapacaksan.
-- **Maya XGen** — Maya tabanlı üretim hattın varsa.
-- **Unreal MetaHuman Creator** — Hazır ve denenmiş gerçekçi saç kitaplığından başlamak istiyorsan.
-- **Ornatrix** — Maya içinde film saçı yapan ekip düzenin hazırsa.
-
 ## Karar özeti
 - ✅ **Kullan:** Üretilmiş bir büstten saçı ayırıp elle düzeltmeye zaman ayırabiliyorsan.
 - ❌ **Kullanma:** Maskesiz tek tuş dönüşüm, hatasız üretim çıktısı veya düşük donanım desteği gerekiyorsa.

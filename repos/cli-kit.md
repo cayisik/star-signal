@@ -40,12 +40,6 @@ cli-kit, terminal arayüzünüz için hazır görsel öğeler sunar: 44 yükleni
 - **Senaryo:** Kendi terminal fontunuzu zorlamadan kullanma → **Nasıl kullanılır:** Yalnızca metin lazımsa `bar(style, oran)` çıktısını kendiniz yazdırın (`\r` ile aynı satır); `spinners.json`'dan kareleri alıp başka dilde aynı görüntüyü üretin
 - **Senaryo:** İlk deneme → **Nasıl kullanılır:** Repoyu klonlayıp `python3 cli_kit.py` (ya da `node bars.js`) ile hepsini izleyin; beğendiğiniz stili projeye tek dosya kopyalayarak taşıyın, önce eğlence parçalarını eklemeyin
 
-## Alternatifler
-- **tqdm** — Python'da standart, olgun ve her yerde kurulu ilerleme çubuğu yeterliyse; ajan spinner'ları, kartlar ve Node/Rust paritesi cli-kit'te
-- **indicatif / spinoff (Rust), ora (Node)** — tek dilde derinleşmiş olgun spinner kitaplığı istiyorsan; üç dilde aynı kareler ve ajan durum setleri cli-kit'te
-- **Rich (Python)** — terminalde tablo, panel ve zengin biçimlendirme bütünü istiyorsan; cli-kit tek amaçlı görsel öğe koleksiyonu olarak daha hafif
-- **halo / cli-spinners (Node ekosistemi)** — yalnızca spinner kare listesi lazımsa; ilerleme çubukları, grafikler ve ajan kartları cli-kit'te
-
 ## Karar özeti
 - ✅ **Kullan:** Ajan CLI'sı ya da betiklerinize düşünme/izin/bitirme durumlarını gösteren hazır, üç dilde tutarlı spinner ve çubuklar eklemek istiyorsanız; log ve CI'da kendiliğinden kapanması sizin için yeterliyse.
 - ❌ **Kullanma:** PyPI/npm'de kayıtlı, sürümlü ve uzun süredir bakılan bir pakete kurulumu kilitlemek zorundaysanız; tek kişilik, 5 günlük bir repoyu kritik üretim CLI'ının tek görsel katmanı yapacaksanız; ya da Rust paritesi şartsa (birçok parça Rust'ta yok).

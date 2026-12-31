@@ -60,10 +60,9 @@ Compare one agent with two helpers. Use elapsed time between the initial request
 **Scope.** We inspected [README.md](https://github.com/ktataa/patchbay/blob/de3b907cd4d4eb16c33ad1e52fe92d1767823785/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance.
 
 ## Alternatives
-Use tmux for direct terminal interaction and Patchbay for cross-tool visibility. One task may produce several model calls in Langfuse.
 
-- **tmux** — For controlling multiple terminals directly.
-- **Langfuse** — For team review of model calls inside an application.
+- **[Glint](https://star-signal.winternai.workers.dev/en/repos/Glint/)** — Native macOS app that displays AI quota status and background agent activity in the notch.
+- **[notchling](https://star-signal.winternai.workers.dev/en/repos/notchling/)** — Mac desktop assistant that tracks coding sessions above your workspace.
 
 ## Verdict summary
 - ✅ **Use:** If you want one view of local agents and pending approvals.

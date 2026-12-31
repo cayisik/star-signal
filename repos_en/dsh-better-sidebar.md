@@ -39,12 +39,6 @@ Extends DSH's right sidebar with a file tree, an editable code editor, a git pan
 - **Scenario:** Adding a tab from your own plugin → **How to use:** Trigger type augmentation with `import type {} from 'dsh-better-sidebar'`, declare `export const inject = ['betterSidebar']`, and return `ctx.effect(() => ctx.betterSidebar.registerTab({ id: 'my-plugin:db', title: 'Database', component: … }))`. The service exists **only on the browser side**; the host side uses `/sidebar/api/*` routes.
 - **Scenario:** Running on a sensitive machine → **How to use:** Treat `fs` routes as unscoped (use a separate OS user or container), keep the HTML sandbox enabled, and disable it only for trusted content.
 
-## Alternatives
-- **DSH's built-in right panel** (file preview, terminal, browser) — If read-only inspection is enough, with zero version-pinning hassle.
-- **dsh-file-review-tab / dsh-sidebar-qa / dsh-sidenote** — Lighter plugins focused on a single job such as diff review, select-and-ask, or note-taking.
-- **VS Code / Cursor + DSH terminal** — When you already have an editor and git GUI.
-- **git + ripgrep + tmux** — Zero plugin overhead if you only need search and history without a panel.
-
 ## Verdict summary
 - ✅ **Use it if:** You spend most of your day in DSH and want files + git + terminal + side chat in one panel; you can pin your host version; you want to add tabs to your own plugin.
 - ❌ **Skip it if:** You plan to install with `@latest` on the DSH 0.2.1 line; you would run it without filesystem boundaries on a multi-user or sensitive machine; you only check a file once a month and don't want this much surface area.

@@ -54,13 +54,6 @@ Model çalışınca uygulamalar `127.0.0.1:17870` adresine bağlanır. Arkadaki 
 - **Senaryo:** Ağ paylaşımı → **Nasıl kullanılır:** Yalnız güvenilen ev ağında aç, rastgele uzun anahtar koy ve yönlendiricide dışarı port açma. İşin bitince kapat.
 - **Senaryo:** Hata bildirimi → **Nasıl kullanılır:** Kart, sürücü, model adı, motor sürümü ve bağlam uzunluğunu birlikte yaz. "Model yavaş" sözü aynı sorunu yeniden kurmaya yetmez.
 
-## Alternatifler
-- **LM Studio** — macOS veya daha olgun masaüstü model aracı istiyorsan.
-- **Ollama** — Basit komut ve yaygın yerel API yetiyorsa.
-- **llama.cpp** — Bütün ayarları kendin yöneteceksen.
-- **Jan** — Açık kaynak yerel sohbet uygulamasını Mac dahil üç sistemde kullanmak istiyorsan.
-- **KoboldCpp** — GGUF modelini tek dosyalık programla ve oyun/yazı arayüzüyle çalıştırmak yeterliyse.
-
 ## Karar özeti
 - ✅ **Kullan:** Windows veya Linux'ta büyük model indirmeden önce seçenekleri daraltmak istiyorsan.
 - ❌ **Kullanma:** Mac kullanıyorsan, imzalı kurulum şartsa veya tahmini hızın garanti olmasını bekliyorsan.

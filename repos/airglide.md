@@ -56,11 +56,12 @@ Mac'te arayüz izinleri erişilebilirlikten gelir. Windows'ta benzer pencere bil
 - **Senaryo:** Kendi listen → **Nasıl kullanılır:** Haftada sık yaptığın on komutu yaz. İkisi bile model gerektiriyorsa süre ve ücretini hesapla, kalanları klavye kısayoluyla karşılaştır.
 
 ## Alternatifler
-- **opensky** — İmzalı paket ve daha sık bakım istiyorsan.
-- **Raycast** — Mac'te klavyeyle hızlı komut yetiyorsa.
-- **Power Automate Desktop** — Windows'ta aynı adımları güvenilir biçimde tekrarlayacaksan.
-- **FlaUI** — Windows arayüzünü kodla yazılmış bir deneyle otomatik kontrol edeceksen.
-- **AutoHotkey** — Windows'ta her seferinde aynı metin veya kısayolu çalıştırman yeterliyse.
+
+- **[benson](https://star-signal.winternai.workers.dev/repos/benson/)** — Sesli komutla ekrandaki uygulamaları yöneten masaüstü asistanı.
+- **[hover](https://star-signal.winternai.workers.dev/repos/hover/)** — Sesli veya yazılı komutlarla masaüstünü yöneten kayan kontrol çubuğu.
+- **[opensky](https://star-signal.winternai.workers.dev/repos/opensky/)** — Sesle veya yazıyla masaüstü uygulamalarını kontrol eden asistan.
+- **[opendive](https://star-signal.winternai.workers.dev/repos/opendive/)** — Ses veya metinle uygulamalar arasında çalışan masaüstü ajanı.
+- **[freefall](https://star-signal.winternai.workers.dev/repos/freefall/)** — Sesli komutlarla masaüstünde işlem yapan ekran ajanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Basit masaüstü komutlarını model kotası harcamadan sesle yapmak istiyorsan.

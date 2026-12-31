@@ -43,11 +43,8 @@ Sosyal medyada 10–35 milyon izlenen "yumurta kafa" animasyonlu hikâye Shorts'
 - **Kurumsal kullanımda:** `referans/` klasörünü ve örnek `voice.wav` dosyasını dağıtımdan çıkarın, kendi sesinizi/hikâyenizi kullanın; repoyu fork'layıp sürüme sabitleyin, çünkü yazar tek kişi ve API'ler değişebilir.
 
 ## Alternatifler
-- **Remotion** — React ile zaman çizelgesi, tarayıcıda önizleme, olgun npm ekosistemi ve 60 fps istiyorsanız; bu stilin 3B sahnesini ve ışık/gölge düzenini yine kendiniz kurarsınız.
-- **HyperFrames** — HTML/CSS sahneyi videoya çeviren bir boru hattı; tipografi/2B motion ağırlıklı işlerde daha hızlı, ama yumurta kafalı 3B ışık, hale ve gerçek gölge için elle iş çıkarır.
-- **Motion Canvas** — TypeScript + sahne grafiği + canlı önizleme GUI'si isteyenler için; karakter/asset kütüphanesi ve hazır stil kitabı yok.
-- **Blender (EEVEE/Freestyle) + ffmpeg** — gerçek 3B karakter, rig, fizik ve daha iyi ışık gerekiyorsa; ağırdır ve kod değil DCC iş akışıdır.
-- **CapCut / After Effects şablonu** — kod istemiyorsanız ve tek videoda hız önemliyse; tekrar üretilebilirlik ve kelimeye kilitli senkron yoktur.
+
+- **[stickman-video-director](https://star-signal.winternai.workers.dev/repos/stickman-video-director/)** — AI ajanına tek mesajla çubuk adam (stickman) anlatım videosu çektiren Agent Skill.
 
 ## Karar özeti
 - ✅ **Kullan:** Dikey hikâye Shorts'unu uçtan uca kodla, tek makinede ve servis ücreti ödemeden üretmek istiyorsanız; Claude/Codex gibi bir ajanla çalışacaksanız; ölçülmüş bir görsel dil ve konuşmaya kilitli zaman çizelgesi arıyorsanız. Önce örnek videoyu render edip kendi makinenizdeki süreyi ve görünümü doğrulayın.

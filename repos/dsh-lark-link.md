@@ -49,10 +49,8 @@ DSH oturumlarını Feishu/Lark botu üzerinden kullanmayı sağlayan bir köprü
 İlgili kaynak — [CHANGELOG.md](https://github.com/amlyczz/dsh-lark-link/blob/855418ace55073d5ffbd154e1659aa5c44b9c26f/CHANGELOG.md).
 
 ## Alternatifler
-- **DSH Web GUI + Tailscale/Cloudflare Tunnel** — veri kendi altyapında kalsın istiyorsan.
-- **Feishu özel bot webhook'u** — sadece tek yönlü bildirim yeterliyse.
-- **Başka bir DSH IM köprüsü** — kurum Slack/Teams kullanıyorsa.
-- **SSH/tmux** — terminal erişimi yeterliyse bot kurulumu gereksiz.
+
+- **[dsh-im](https://star-signal.winternai.workers.dev/repos/dsh-im/)** — DSH oturumlarını 13 sohbet kanalına köprüleyen, ajanı telefondan kullanmayı sağlayan eklenti.
 
 ## Karar özeti
 - ✅ **Kullan:** Feishu kullanan ekipte, ayrı bot ve kısıtlı izinlerle telefondan ajan erişimi istiyorsan.

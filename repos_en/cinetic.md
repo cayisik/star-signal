@@ -43,12 +43,10 @@ A motion design skill installed inside your coding agent (Claude Code, Codex). Y
 - **Scenario:** Existing Remotion project → **How to use:** v3 Studio works with any renderer, but don't break legacy projects; keep the v2 kit (`cinetic` skill) for existing setups and use Studio for new films.
 
 ## Alternatives
-- **Remotion (direct)** — if you have a React team and want to embed video into product code; lacks agent direction and built-in approval/tempo checks.
-- **HyperFrames** — if you generate video from pages/HTML; turns an HTML scene into video rather than directing from a brief.
-- **cinecode** — if you want a fast single-`film.html` pipeline with approval gates and Turkish as a first-class citizen; better suited to ongoing series production (long jobs with `STATE.md`).
-- **Manim / Motion Canvas** — programmatic precision for math/technical animation; you assemble story, audio, and attribution workflows yourself.
-- **After Effects + templates** — still the safest pipeline when deadlines and predictable quality are non-negotiable.
-- **Runway / Kling / Sora** — when photorealistic people and imagery are required; Cinetic deliberately avoids this.
+
+- **[cinecode](https://star-signal.winternai.workers.dev/en/repos/cinecode/)** — Choose this to build a film scene by scene and edit the code that draws each frame.
+- **[openfilm](https://star-signal.winternai.workers.dev/en/repos/openfilm/)** — Open-source tool that turns a coding agent into a video agent, authoring films as HTML pages and an editable film.html.
+- **[motionmaxxing](https://star-signal.winternai.workers.dev/en/repos/motionmaxxing/)** — Use this for layout and animation timing guidance when building motion graphics with a coding agent.
 
 ## Verdict summary
 - ✅ **Use if:** Claude Code/Codex is your daily driver; you make code-generated, editable launch/explainer films; you want pacing, audio, and attribution discipline out of the box; you prefer editing code over regenerating the whole film when a word or palette changes.

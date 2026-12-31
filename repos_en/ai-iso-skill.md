@@ -47,11 +47,11 @@ A skill (capability file) built for Claude Code and Claude.ai. Once installed, y
 
 Related source — [examples/pocket-calculator.html](https://github.com/MrBongoC/ai-iso-skill/blob/44b4da7714148eef547cc1b102e433472dfe3531/examples/pocket-calculator.html).
 
+Preview the figure at print size. Check where fine lines merge and which part each numbered label points to. When reducing the width, check whether labels extend beyond the figure.
+
 ## Alternatives
-- **wheresryan22/anatomy** — the heavy-duty, active version of the same "Fig N hairline" style; if you want WebGL shaders, 3D, documentation explainers, and real maintenance (the most popular in this style; previously analyzed separately: `repos/anatomy.md`)
-- **mehh/isometric-objects (gist)** — a free single-file skill in the same style; works in Claude Code, Cursor, and Codex, supporting seamless loops and mp4 recording
-- **0xDarkMatter/claude-mods → isometric-ops** — if you need game assets, tilemaps, pixel art, or a Blender pipeline
-- **Direct use without a skill** — for a one-off small illustration, asking Claude to "draw an isometric SVG" can be enough; no setup needed, though consistency will be lower
+
+- **[anatomy](https://star-signal.winternai.workers.dev/en/repos/anatomy/)** — Turn a one-line description into an interactive isometric machine diagram when readers need to explore relationships between moving parts.
 
 ## Verdict summary
 - ✅ **Use:** If you want an interactive, clean technical illustration shareable as a single HTML file; and you use Claude Code and want setup done in 2 commands.

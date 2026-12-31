@@ -43,12 +43,10 @@ Kodlama ajanınızın (Claude Code, Codex) içine kurulan bir motion design (har
 - **Senaryo:** Mevcut Remotion projesi → **Nasıl kullanılır:** v3 Studio her renderer'la çalışır ama eski projeyi bozmayın; v2 kitini (`cinetic` skill) sürdürün, yeni filmlerde Studio isteyin.
 
 ## Alternatifler
-- **Remotion (doğrudan)** — React ekibiniz var ve videoyu ürün kodunuza gömmek istiyorsanız; ajan yönlendirmesi ve hazır onay/tempo incelemesi yok.
-- **HyperFrames** — Sayfadan/HTML'den video üretiyorsanız; brief'ten yönetmenlik yerine HTML sahnesini makineye çevirir.
-- **cinecode** — Tek `film.html` ile hızlı, onay kapılı, Türkçe birinci sınıf hat istiyorsanız; sürekli seri üretimde (STATE.md'li uzun işler) daha uygun.
-- **Manim / Motion Canvas** — Matematik/teknik animasyonda programatik kesinlik; hikaye, ses ve kredi akışını siz kurarsınız.
-- **After Effects + şablon** — Teslim tarihi ve öngörülebilir kalite garanti ise hâlâ en güvenli üretim hattı.
-- **Runway / Kling / Sora** — Gerçekçi insan ve fotoğrafik görüntü gerekiyorsa; Cinetic bunu bilerek yapmıyor.
+
+- **[cinecode](https://star-signal.winternai.workers.dev/repos/cinecode/)** — Bir filmi sahne sahne kodlamak ve her karenin nasıl çizildiğini ajanla birlikte değiştirmek isteyenler için uygun.
+- **[openfilm](https://star-signal.winternai.workers.dev/repos/openfilm/)** — kodlama ajanını video ajanına çeviren, filmi HTML sayfaları ve düzenlenebilir film.html olarak yazan açık kaynak araç.
+- **[motionmaxxing](https://star-signal.winternai.workers.dev/repos/motionmaxxing/)** — Bir kodlama ajanıyla hareketli grafik hazırlarken sahne düzeni ve animasyon zamanlaması konusunda tasarım rehberliği arıyorsanız.
 
 ## Karar özeti
 - ✅ **Kullan:** Claude Code/Codex günlük aracınızsa; kodla üretilen, düzenlenebilir lansman/açıklayıcı film yapıyorsanız; tempo, ses ve kredi disiplinini hazır istiyorsanız; bir kelime/palette değişiminde filmi yeniden üretmek yerine kodu editlemek istiyorsanız.

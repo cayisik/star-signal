@@ -40,11 +40,7 @@ DSH'de sandbox sınırını aşan her araç çağrısı normalde insan onayına 
 - **Senaryo:** Gürültülü retler → **Nasıl kullanılır:** `/auto-review status` ile son kararları oku; sürekli `fallback(timeout)` varsa `reviewerTimeoutMs` değerini 30.000'e çek ve `fallbackPolicy: delegate` yap.
 - **Senaryo:** Denetim → **Nasıl kullanılır:** Web panelindeki `autoReview` projeksiyonunu izle; oturum kaydında `autoReview/verdict` olayları yazılıyor mu bak, yoksa host sürüm uyumunu gözden geçir.
 
-## Alternatifler
-- **Yerleşik DSH onay akışı** — "her komuta tıklamak istemiyorum" diyorsan, aracı `human` bırakıp dar izin listesi yeterli.
-- **dsh-permission-rules** — kural tabanlı, modelsiz izin/ret kararı istiyorsan (aynı yazarın ayrı eklentisi).
-- **Andy8647/dsh-auto-approval** — `tools/pre-execute` üzerinde iki durumlu sınıflandırıcı; daha basit ama red gerekçesini ajana vermiyor.
-- **İnsan onayı (eklenti yok)** — geri dönüşü olmayan üretim işlerinde en güvenli yol.
+Otomatik incelemeyi açmadan önce insanın karar vermesini istediğiniz işlem türlerini yazın. Deneme profilinde bir okuma isteğini ve geçici bir dosyada değişiklik önerisini karşılaştırın. İkinci model yanıt vermediğinde isteğin nasıl sonuçlandığını kaydedin. Kararın kim tarafından ve hangi gerekçeyle alındığı sonradan anlaşılamıyorsa insan onayını koruyun. Yanıtsız isteklerin bekleme sürelerini de ölçün.
 
 ## Karar özeti
 - ✅ **Kullan:** Uzun, gözetimsiz koşularda rutin komutları hızlandırırken fail-closed bir güvenlik ağı istiyorsan; kararların oturum kaydından denetlenmesi gerekiyorsa; yerel modelle sıfır API maliyeti hedefliyorsan.

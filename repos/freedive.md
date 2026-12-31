@@ -57,11 +57,11 @@ Telefonu tek elle kullanırken uygulamanın erişilebilir durdurma noktasını b
 
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/LarryWg/freedive/blob/231a5fb9155ac2b49ae3afd0502310d77be811e8/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [.github/CONTRIBUTING.md](https://github.com/LarryWg/freedive/blob/231a5fb9155ac2b49ae3afd0502310d77be811e8/.github/CONTRIBUTING.md), [.github/SECURITY.md](https://github.com/LarryWg/freedive/blob/231a5fb9155ac2b49ae3afd0502310d77be811e8/.github/SECURITY.md) ve [docs/ROADMAP.md](https://github.com/LarryWg/freedive/blob/231a5fb9155ac2b49ae3afd0502310d77be811e8/docs/ROADMAP.md).
 
-## Alternatifler
-Her akşam belirli bir saatte aynı işlemi yapmak Tasker için doğal bir kullanım alanıdır. Ekrandaki belirli düğmeyi seçmek Voice Access ile çözülebilir. Freedive için daha ayırt edici deneme, başlangıç sayfası değişse bile aynı hedefe ne kadar az ek yönlendirmeyle ulaşabildiğidir.
+Ekranı döndürdükten sonra asistanın yeni düzendeki düğmeyi bulduğunu deneme formunda kontrol edin.
 
-- **Voice Access** — Ekrandaki düğmeleri doğrudan sesle seçmek için.
-- **Tasker** — Sabit tetikleyicilerle tekrarlanan görevler için.
+## Alternatifler
+
+- **[artemis](https://star-signal.winternai.workers.dev/repos/artemis/)** — doğal dil talimatlarını gerçek Android cihazlarda çalışan otomasyona çeviren Google ajanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Android’de modelini kendin seçip uygulama adımlarını denetlemek istiyorsan.

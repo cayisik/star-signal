@@ -50,12 +50,9 @@ A set of agent skills built for Claude Code and Codex that manages the PR lifecy
 Related source — [skills/file-pr/SKILL.md](https://github.com/t3dotgg/tstack/blob/b4260d887cf22bd26617cdf86847138577d46414/skills/file-pr/SKILL.md).
 
 ## Alternatives
-- **Built-in Claude Code / Codex PR capabilities** — official and safer, though less autonomous.
-- **GitHub Copilot coding agent** — issue→PR automation hosted on its own infrastructure.
-- **Cursor background agents** — background execution without this PR workflow or `council`.
-- **OpenHands / SWE-agent** — agent execution frameworks; PR lifecycle skills are separate.
-- **Danger / GitHub Actions** — deterministic PR checks without relying on an agent.
-- **Custom in-house skills** — exact fit for your team's rules, with maintenance on you.
+
+- **[agent-skills](https://star-signal.winternai.workers.dev/en/repos/agent-skills/)** — software lifecycle skills for AI coding agents.
+- **[skills](https://star-signal.winternai.workers.dev/en/repos/skills/)** — small, adaptable agent skills for engineering and workflows.
 
 ## Verdict summary
 - ✅ **Use:** If you want PR automation with Claude Code/Codex, like the multi-model review concept, plan to use it in low-risk repos with protected branches and a human gate, and intend to adapt the skills as a starting point.

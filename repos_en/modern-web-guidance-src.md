@@ -40,11 +40,7 @@ Modern Web Guidance is a skill and CLI set that gives coding agents expert-curat
 - **Offline/stable setup:** Cache the guides at a fixed version and run with `npx --offline`; use the cloned repo so the team shares the same guide set. Use `npx modern-web-guidance@latest update` to update.
 - **Contributing:** Follow `GOVERNANCE.md`, `CONTRIBUTING.md` and `guides/CONTRIBUTING.md`; test a new guide with eval scenarios/grading and verify results on the Eval Dashboard. Per the license, keep CC-BY 4.0 attribution when sharing `guides/` content.
 
-## Alternatives
-- **MDN / web.dev / Web Platform Baseline** — When you need an authoritative reference a human reads and decides on; no automatic injection into agent context and no token-efficient patterns.
-- **Context7 or similar docs MCP servers** — When you need current API docs specific to library/framework versions; they don't provide platform-level modern patterns and accessibility guidance.
-- **Baseline status CLI / browserslist / eslint-plugin-compat** — When you only want browser compatibility checks or lint integration; no narrative guidance or agent steering.
-- **The agent's own web search** — When you need up-to-date/news-like information; it is not curated, verified, deterministic or offline.
+Before adopting a browser feature, ask the agent for a small example page with fallback content. Open it in the oldest browser version your audience uses. Check whether links remain keyboard-accessible, forms submit and text stays readable without the feature. Repeat on a narrow screen with enlarged type. Record browser name and version in the project notes. When support changes, use the working example to decide which fallback to retire. Pay particular attention to focus order.
 
 ## Verdict summary
 - ✅ **Use:** When you have a coding agent building web UIs and want it to produce modern platform APIs instead of legacy patterns; when you have a Node 22+ environment and can configure telemetry.

@@ -57,13 +57,6 @@ Rapor üç soruya cevap verecek biçimde düşünülmüş: hangi kural ispatland
 - **Senaryo:** Araç seçimi → **Nasıl kullanılır:** Aynı küçük `unsafe` işlevi Miri testi, Kani denetimi ve Anneal ile incele. Hangi hatayı hangisinin yakaladığını yazmadan bütün depoya yayma.
 - **Senaryo:** Alfa sürüm → **Nasıl kullanılır:** Araç güncellemesini ayrı dalda yap, eski raporla yeni varsayım listesini yan yana koy ve yalnız fark açıklanınca birleştir.
 
-## Alternatifler
-- **Kani** — Lean yazmadan sınırlı model denetimi istiyorsan.
-- **Verus** — Şartnameyi Rust kodunun içinde yazmak istiyorsan.
-- **Miri** — Çalışan testlerdeki tanımsız davranışı bulmak yetiyorsa.
-- **Creusot** — Rust işlevlerine ön ve son koşul yazıp başka bir ispat altyapısı kullanmak istiyorsan.
-- **Prusti** — Rust doğrulamasını daha eski bir akademik araçla karşılaştıracaksan.
-
 ## Karar özeti
 - ✅ **Kullan:** Lean bilen bir ekipte küçük ve kritik bir Rust işlevini derinlemesine inceliyorsan.
 - ❌ **Kullanma:** Otomatik güvenlik onayı, hızlı kurulum veya tüm Rust özelliklerini kapsayan olgun bir araç arıyorsan.

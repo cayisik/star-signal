@@ -56,10 +56,11 @@ cmux, Ghostty’nin terminal render motorunu kullanan yerel macOS terminal uygul
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/manaflow-ai/cmux/blob/80801f653fd928f7f154e7702548d808d4c270b8/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [CHANGELOG.md](https://github.com/manaflow-ai/cmux/blob/80801f653fd928f7f154e7702548d808d4c270b8/CHANGELOG.md), [CONTRIBUTING.md](https://github.com/manaflow-ai/cmux/blob/80801f653fd928f7f154e7702548d808d4c270b8/CONTRIBUTING.md) ve [SECURITY.md](https://github.com/manaflow-ai/cmux/blob/80801f653fd928f7f154e7702548d808d4c270b8/SECURITY.md).
 
 ## Alternatifler
-- **Ghostty** — dikey agent bildirimleri ve gömülü otomasyon olmadan hızlı, sade terminal için.
-- **WezTerm** — macOS yanında Linux/Windows desteği ve yapılandırılabilir terminal için.
-- **tmux** — SSH/uzak Linux makinelerinde terminal oturumlarını sürdürmek için.
-- **iTerm2** — macOS’ta olgun, geleneksel terminal ve split iş akışları için.
+
+- **[harp](https://star-signal.winternai.workers.dev/repos/harp/)** — Claude Code ve Codex oturumlarını tek kenar çubuğunda izleyen macOS terminali.
+- **[omux](https://star-signal.winternai.workers.dev/repos/omux/)** — Mac'te Claude Code ve Codex oturumlarını filo halinde yöneten yerel terminal.
+- **[herdr](https://star-signal.winternai.workers.dev/repos/herdr/)** — kodlama ajanlarının içinde yaşadığı terminal çalışma ortamı.
+- **[tern](https://star-signal.winternai.workers.dev/repos/tern/)** — Terminal oturumlarını ve proje dosyalarını aynı pencerede tutar.
 
 ## Karar özeti
 - ✅ **Kullan:** macOS’ta birden fazla AI kodlama ajanını ayrı panellerde çalıştırıyor ve bildirim/CLI otomasyonu istiyorsan.

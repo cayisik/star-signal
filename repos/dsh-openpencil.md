@@ -42,13 +42,6 @@ DeepSeek Harness ile OpenPencil'i (açık kaynak, Rust ile yazılmış AI-native
 - **Windows:** #10 birleşene kadar Windows'ta `openpencil_render` çağrısına güvenme; önizleme için PNG üretimini macOS/Linux tarafında yap ya da yamayı yerel olarak uygula.
 - **Var olan tuval:** Takip düzenlemeleri için yönetilen editörün açık olması gerekiyor; `create`/`edit` sonuçları editörde "Save" denene kadar kaydedilmiyor — kullanıcıya bunu açıkça söyle.
 
-## Alternatifler
-- **Figma + Figma skill/MCP** — tasarım zaten Figma'da yaşıyorsa ve ekip orada çalışıyorsa; `.op` ekosistemi ve yerel daemon yükü olmadan aynı işi yapar.
-- **dsh-guizang-design** — çıktı sunum, sosyal kart veya web sayfasıysa; kod (HTML/CSS) tabanlı üretim, vektör tuval düzenlemesi sunmaz ama kurulumu daha hafif.
-- **dsh-mermaid** — yalnızca diyagram/akış şeması gerekiyorsa; tasarım dosyası ve editör olmadan sohbette çizer.
-- **Doğrudan OpenPencil masaüstü** — ajan entegrasyonu istemiyorsan, tasarımı elle yapacaksan eklenti gereksiz katman.
-- **Görsel üretim modelleri** — tek seferlik konsept görsel yeterliyse, düzenlenebilir dosya derdi olmadan daha hızlı sonuç alırsın.
-
 ## Karar özeti
 - ✅ **Kullan:** DSH içinde tekrar eden UI/ürün tasarımı üretiyorsan, çıktının düzenlenebilir dosya olması şartsa, güçlü bir model ve Node 24.11+ ortamın varsa, ön sürüm riskini kabul ediyorsan.
 - ❌ **Kullanma:** Kararlı API ve garanti edilmiş davranış istiyorsan; zayıf/hızlı modellerle çalışıyorsan; Windows'ta render'a ihtiyacın varsa (düzeltme henüz birleşmedi); ya da sadece birkaç kez sunum/kart üreteceksen — o iş için fazla ağır.

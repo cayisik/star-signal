@@ -39,11 +39,9 @@ Claude Code, Codex ve `SKILL.md` uyumlu ajanlar için hazırlanmış bir "beceri
 - **Sürdürülebilir üretim:** Üretilen klipleri/sahneleri depoda sürümle ve `scrub-engine.js` dosyasını projeye kopyalayıp sabitle; harici CLI şemaları değişirse tek noktadan yamala, yeniden üretime mecbur kalma.
 
 ## Alternatifler
-- **ScrollyVideo.js** — videoyu zaten kendin çektiysen/ürettiysen; sadece scroll-scrub oynatıcı yeterli, dikiş ve prompt hattına gerek yok
-- **GSAP ScrollTrigger + görüntü dizisi / Three.js** — gerçek etkileşim, sürekli kontrol veya mobilde hafif kare dizisi istiyorsan; ağır video yüklemesi olmadan benzer etki
-- **Framer / Webflow / basit açılış sayfası şablonu** — bütçe kısıtlı, sık güncellenen standart kurumsal siteye yeter; bu araç "tankla sinek avlamak" olur
-- **Doğrudan AI video araçları (Higgsfield, Seedance, Kling) + elle kurgu** — sadece bir-iki video değeri istiyorsan, ajan becerisi ve yapılandırılmış boru hattı fazlalık
-- **Geleneksel motion/3D stüdyo** — marka kritik, özgün ve yüksek kaliteli prodüksiyon gerektiren işlerde; scroll-world prototip hızlandırıcıdır, stüdyonun yerini tutmaz
+
+- **[scroll-craft](https://star-signal.winternai.workers.dev/repos/scroll-craft/)** — AI ajanlarına özgün, scroll odaklı web sayfaları tasarlatan skill.
+- **[juliobsz-skills](https://star-signal.winternai.workers.dev/repos/juliobsz-skills/)** — Tek satırlık brief'ten ödül seviyesinde web sitesi üreten bir agent skill'i.
 
 ## Karar özeti
 - ✅ **Kullan:** Fiziki sahnesi olan marka için etkileyici bir açılış sayfası prototipi istiyorsan, AI görüntü/video üretim bütçesi (en az onlarca dolar) ve bekleme süresi sorun değilse; Claude Code/Codex ile kurup kare hizalı dikiş ve maliyet kapısı prosedürünü doğrudan devralmak istiyorsan.

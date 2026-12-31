@@ -50,11 +50,6 @@ Injects a single `<style>` tag into `document.head` to override DSH's typography
 
 Related source — [cordis.patch.yml](https://github.com/Isilsolme/dsh-anthropic-fonts/blob/5968f0f78eaa49689f111ec734a1ccad987f293d/cordis.patch.yml).
 
-## Alternatives
-- DSH 0.2's built-in "Settings → Appearance" font fields — No plugin needed if entering your own licensed font is enough.
-- Open-licensed fonts such as Inter / Source Serif 4 / JetBrains Mono — Similar look without proprietary file risks.
-- `dsh-theme-plugin` or `dsh-skin` — If you want to change the color palette along with fonts.
-
 ## Verdict summary
 - ✅ **Use:** On a personal machine, if you believe you have the right to use Anthropic's fonts and only want the typography changed.
 - ✅ **Use:** If you're on DSH 0.2, keep the font fields empty, and want serif body + mono code styling.

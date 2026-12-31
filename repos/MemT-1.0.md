@@ -49,10 +49,7 @@ MemT-1.0, geçmiş konuşmayı her sorguda yeniden bağlama eklemek yerine model
 
 İlgili kaynak — [inference/pyproject.toml](https://github.com/MemTensor/MemT-1.0/blob/30b971de00afcd6190bca3ed935117e64e3d6dff/inference/pyproject.toml).
 
-## Alternatifler
-- RAG / metinsel bellek sistemleri — hangi geçmiş pasajın yanıtı desteklediğini göstermek ve ayrıntı sadakatini korumak daha önemliyse.
-- Mem0 veya Graphiti — mevcut bir temel modelin yanına ayrı bellek altyapısı eklemek istendiğinde.
-- Uzun bağlamlı genel amaçlı modeller — özel model sunucusu ve GPU altyapısı kurmadan prototip yapmak istediğinde.
+Konuşmanın başında verilen bir bilgiyi ortada değiştirin. Son yanıtta hangi sürümün kullanıldığını farklı konuşma uzunluklarında sınayın.
 
 ## Karar özeti
 - ✅ **Kullan:** Model içinde evrilen belleği araştırmak, kontrollü benchmark yapmak veya GPU’lu deney ortamında prototip kurmak için; makale iddialarını bağımsızca ölç.

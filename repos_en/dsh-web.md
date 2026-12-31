@@ -43,10 +43,9 @@ A monorepo that extends DeepSeek Harness's web UI via the official profile mecha
 - **Scenario:** Agent context → **How to use:** Don't feed the entire repo; pass the relevant package's `README.zh.md` + `docs/plugins.md`, and verify the rest with `dsh --dump-config` output.
 
 ## Alternatives
-- **DSH's individual plugins** — if you only want a notification or theme, installing the full suite is unnecessary weight.
-- **dsh-TUI** — if you run long sessions in the terminal and value keyboard speed over a task board and phone bridge.
-- **GitHub Issues + Actions** — if you want scheduled agent work kept outside Harness with no Host dependency.
-- **Archived dsh-agent-conductor / DS-Bot** — narrower, single-purpose plugins for multi-agent orchestration.
+
+- **[DS-Bot](https://star-signal.winternai.workers.dev/en/repos/DS-Bot/)** — Persistent bot teams on DeepSeek Harness: main bot, inter-bot messaging, and group chats.
+- **[dsh-workflow](https://star-signal.winternai.workers.dev/en/repos/dsh-workflow/)** — Orchestration layer turning DSH's one-off multi-agent calls into persistent, manageable workflows.
 
 ## Verdict summary
 - ✅ **Use:** If you want to turn DSH into an always-on workstation (scheduled cards, subtask trees, Issue→PR, phone/SSH access) and are willing to accept the initial setup friction.

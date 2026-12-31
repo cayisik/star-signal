@@ -54,13 +54,6 @@ Komutlar kısa işlere bölünmüş: `compile` Markdown'ı çevirir, `check` dos
 - **Senaryo:** Form süreci → **Nasıl kullanılır:** Alan adlarını küçük bir listede tut, eksik alanla da dene. `fill` geçersiz dosya oluşturacaksa yazmayı reddeder; betiğinin bu hatayı gerçekten yakaladığını sına.
 - **Senaryo:** Sürüm sabitleme → **Nasıl kullanılır:** Yayınlanmış paket olmadığı için kullandığın commit'i yaz. Alt modülü de aynı noktada tut, yoksa tanım ile araç farklı kurala göre çalışabilir.
 
-## Alternatifler
-- **Pandoc** — Word, HTML ve çok sayıda biçim arasında çeviri yapacaksan.
-- **Typst** — Güçlü sayfa tasarımı ve matematik istiyorsan.
-- **WeasyPrint** — Belgen zaten HTML ve CSS ise.
-- **Quarto** — Kod, grafik ve atıf içeren raporu birçok biçimde yayımlayacaksan.
-- **Prince** — HTML'den profesyonel baskı için ticari destek istiyorsan.
-
 ## Karar özeti
 - ✅ **Kullan:** Metin ile sayfa yerleşiminin birlikte saklanıp denetlenmesi senin için önemliyse.
 - ❌ **Kullanma:** Herkesin tanıdığı düzenlenebilir biçim, olgun matematik veya bütün diller için hazır yazı tipi gerekiyorsa.

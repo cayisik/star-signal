@@ -59,11 +59,7 @@ Gözlemler saniyede on kez geliyorsa birbirini izleyen örnekler arasında yakla
 
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/houlong-xiong/Harmonic-Reasoning/blob/e7fad6c82ab7f6182faee17579b5ec255ea7ae16/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [CONTRIBUTING.md](https://github.com/houlong-xiong/Harmonic-Reasoning/blob/e7fad6c82ab7f6182faee17579b5ec255ea7ae16/CONTRIBUTING.md).
 
-## Alternatifler
-Kayıt toplama aşamasında LeRobot ile yönetilen bir veri kümesini önce temel politikayla değerlendirin. Aynı gözlem sırası ve başlangıç durumu korunursa openpi ile yapılan karşılaştırma yeni yöntemin katkısını daha açık gösterir. Kameranın örnekleme sıklığını değiştirdiğiniz denemeyi ayrı raporlayın.
-
-- **openpi** — temel π₀ ve π₀.₅ deneyleri için.
-- **LeRobot** — robot verisi toplama ve oynatma için.
+Kayıtlı kamera dizisini yeniden oynatırken her gözlemin zaman damgasını ilgili hareket tahminiyle eşleştirin. Gecikme arttıkça hangi hareketin eski görüntüye dayandığını işaretleyin.
 
 ## Karar özeti
 - ✅ **Kullan:** Robot hareket ederken planı güncellemenin etkisini araştırıyorsan.

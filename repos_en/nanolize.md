@@ -57,13 +57,6 @@ The three paths are independent. The lightest copies one `SKILL.md` file into an
 - **Scenario:** Preparing tests → **How to use:** Save five outputs from real user flows before rewriting. Reject simplification if new code passes unit tests but breaks these outputs.
 - **Scenario:** Cluster use → **How to use:** Review shared folder permissions before agents run, keep `site.json` out of the repo and read the estimate before the paid `supply` command.
 
-## Alternatives
-- **ponytail** — If you only want a light skill that makes an agent write less code.
-- **cinecode** — If you want to make a short film in code without a cluster.
-- **Manual refactoring** — If you want to see every step in a critical project with weak tests.
-- **repomix** — If you only want smaller agent context without changing code.
-- **knip** — If finding unused files and dependencies in JavaScript is enough.
-
 ## Verdict summary
 - ✅ **Use:** If you want to shrink a well-tested project in a measured way or teach an agent leaner habits.
 - ❌ **Skip:** If you have no tests, plan to run the film setup on one laptop, or cannot limit agent spending.

@@ -40,12 +40,7 @@ Disables system ads, search/negative-screen recommendations, news feeds, and mar
 - **Unsupported model:** Instead of trying an existing recipe, follow the brand checklist under `docs/清单/` manually; for a permanent fix, write a recipe with `docs/04-给新机型写脚本.md` and submit a PR.
 - **After a system update:** Run `check` first to read current state; recipe steps may be silently skipped, so read back and verify critical settings (ad tracking, notification channels).
 
-## Alternatives
-- **Universal Android Debloater Next Generation (UAD-ng)** — if you want to remove/disable bloatware system packages via rootless ADB; however, it won't find Chinese ROM settings-menu ad toggles for you
-- **Canta / Shizuku-based debloat apps** — if disabling packages directly on the phone without a PC is enough; provides no ad-toggle or notification-channel recipes
-- **Manual checklists inside the repo (`docs/清单/`)** — if you don't trust automation and want to inspect/approve every setting yourself
-- **Manual ADB commands** — if you only need to turn off a few specific settings; zero maintenance or recipe dependency
-- **Official brand settings / "disable ad recommendations" options** — not worth installing a tool for a few taps on a single device
+Keep the list of disabled packages with the phone model and system version. Restart and test notifications, the dialer and the update menu. Use the record to trace a missing feature back to a change.
 
 ## Verdict summary
 - ✅ **Use:** You have a Chinese-edition Xiaomi/OPPO/vivo/Honor etc. phone and your model has a verified entry in the recipe list; you want to batch-disable system ads and marketing notifications reversibly without rooting; and Chinese docs/UI aren't a barrier for you.

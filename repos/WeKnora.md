@@ -40,13 +40,11 @@ WeChat ekibinden çıkan, açık kaynaklı bir LLM bilgi platformu. Yüklediğin
 - **Senaryo:** Slack/Telegram'dan dokümana soru sorulacak → **Nasıl kullanılır:** IM kanallarını workspace bazında yapılandırın, kanal başına cevap dilini ve kapsamını ayarlayın; hassas KB'leri @mention kapsamıyla sınırlayın.
 - **Senaryo:** Düşük kaynaklı lokalde deneme veya chunk kalitesiyle iterasyon → **Nasıl kullanılır:** Tek ikili "Lite" modla başlayın (SQLite); üretimde chunk düzenleme + sürüm geri alma özelliğini kullanın ama reparse maliyetli olduğundan ayar değişikliklerini toplu deneyin.
 
+Bilgi tabanına aynı belgenin iki tarihli sürümünü ekleyin. İki sürümde farklı yanıtı olan bir soru hazırlayın. Önce tarih vermeden, sonra belirli bir tarihi yazarak sorun. Yanıtta gösterilen sayfayı açıp rakamın gerçekten oradan geldiğini kontrol edin. Eski sürümü dizinden kaldırdığınızda aynı sorguyu tekrarlayın. Artık erişilemeyen bir dosyaya yönlendiren atıfları ve güncelliğini yitirmiş yanıtları ayrı kaydedin. Erişim yetkileri farklı kullanıcılarla da deneyin.
+
 ## Alternatifler
-- **RAGFlow** — Tek öncelik karmaşık PDF/tarama/şablonların en doğru şekilde okunmasıysa; ayrıca İngilizce dokümantasyon önemliyse
-- **Dify** — Doküman yönetiminden çok görsel iş akışıyla AI uygulaması kurmak istiyorsanız (WeKnora iş akışı düzenleme sunmaz)
-- **FastGPT** — Hızlı teslim edilecek hafif, Çince dostu KB + workflow ise (2 çekirdek/2GB ile koşar)
-- **AnythingLLM** — Kişisel/küçük ekip, tek konteynerlik sıfır zahmetli çözüm yetiyorsa
-- **Onyx** — Slack/Google Workspace/Confluence gibi Batılı SaaS bağlayıcıları ağırlıklı kurumsal arama gerekiyorsa
-- **LightRAG** — Sadece hafif bir GraphRAG kütüphanesi arıyorsanız
+
+- **[jev-doc-search](https://star-signal.winternai.workers.dev/repos/jev-doc-search/)** — Uzun PDF'lerde sorunun cevabının bulunduğu sayfayı bulan, vektör veritabanı kullanmayan açık kaynak örnek proje.
 
 ## Karar özeti
 - ✅ **Kullan:** Çok departmanlı kurumsal bilgi tabanı kuran teknik ekipler; WeChat/Feishu/WeCom ekosisteminde olanlar; RAG + ajan + otomatik wiki'yi tek çatıda isteyenler; bilgi tabanını MCP ile AI araçlarına sunmak isteyenler; Docker/K8s ve DevOps kapasitesi olan ekipler

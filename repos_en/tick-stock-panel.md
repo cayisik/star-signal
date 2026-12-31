@@ -43,13 +43,12 @@ A self-hosted quantitative trading workbench focused on the Chinese A股 market.
 - **Scenario:** AI assistant → **How to use:** Never run generated strategy code without reading it; verify backtests with your own results rather than trusting the assistant's claims.
 - **Scenario:** Upgrading → **How to use:** Read the release notes and move to another pinned tag; test new releases on a separate volume/port first.
 
+When reviewing historical results, identify what data was available on each trading day. Exclude statements released later. Check how suspended shares and missing prices were handled on sample dates.
+
 ## Alternatives
-- **Qlib (Microsoft)** — mature, multi-market factor/backtest infrastructure including A股; no UI or AI assistant.
-- **Vibe-Trading (HKUDS)** — multi-market platform + broker connectors; higher LLM cost and complexity.
-- **freqtrade** — real execution on the crypto side; no A股 coverage.
-- **backtrader / vectorbt** — libraries; more flexible if you want to build your own workbench, but much more work.
-- **聚宽 / 米筐 (JoinQuant, RiceQuant)** — cloud-based A股 quant platforms; if you don't want self-hosting.
-- **daily_stock_analysis** — daily LLM analysis and push alerts rather than strategies; summaries instead of systematic trading.
+
+- **[daily_stock_analysis](https://star-signal.winternai.workers.dev/en/repos/daily_stock_analysis/)** — Multi-market LLM stock analysis system that pushes daily decision dashboards to chat and email channels.
+- **[Vibe-Trading](https://star-signal.winternai.workers.dev/en/repos/Vibe-Trading/)** — open-source trading workspace for natural-language research, backtesting, and (optionally) broker-connected autonomous trading.
 
 ## Verdict summary
 - ✅ **Use:** You want to build and backtest quantitative strategies for A股, screen factors, and monitor them via a single self-hosted service; and you can navigate Chinese documentation.

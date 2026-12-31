@@ -40,12 +40,11 @@ Coqui TTS (🐸TTS), metni doğal konuşmaya çeviren derin öğrenme modellerin
 - **Senaryo:** Güncel sürümde kalmak → **Nasıl kullanılır:** Yeni işte orijinal repoyu değil bakımı süren `idiap/coqui-ai-TTS` fork'unu (`pip install coqui-tts`) değerlendir; API ve model adları büyük ölçüde aynı
 
 ## Alternatifler
-- **idiap/coqui-ai-TTS (`coqui-tts`)** — aynı API/model setini güncel Python ve PyTorch ile, hata düzeltmeleriyle kullanmak istiyorsan; yeni işlerde ilk tercihin bu olmalı
-- **F5-TTS** — sıfır-shot (kayıt metniyle) klonlamada daha yeni ve hızlı bir mimari istiyorsan; lisansı CC-BY-NC, ticari kullanım yok
-- **Piper** — CPU'da çevrimdışı, hızlı ve hafif ses sentezi yeterliyse; ses klonlama yok, doğallık daha düşük
-- **Kokoro-82M** — Apache-2.0 ile hızlı, hafif sentez istiyorsan; klonlama yok
-- **Fish Speech / Chatterbox** — daha doğal ifade ve duygu kontrolüyle klonlama istiyorsan; lisans ve donanım şartlarını ayrıca oku
-- **ElevenLabs gibi bulut servisler** — sıfır kurulum, en yüksek doğallık ve destek istiyorsan; karşılığında maliyet, gizlilik ve çevrimdışı çalışamama var
+
+- **[caramel-2](https://star-signal.winternai.workers.dev/repos/caramel-2/)** — Apple Silicon üzerinde çevrimdışı İngilizce konuşma üreten ses modeli.
+- **[voicebox](https://star-signal.winternai.workers.dev/repos/voicebox/)** — kendi makinenizde ses klonlama, TTS, dikte, STT ve ajan seslendirmesini birleştiren yerel AI ses stüdyosu.
+- **[voicestudio](https://star-signal.winternai.workers.dev/repos/voicestudio/)** — Bir masaüstü uygulamasında yerel ses klonlama, ses tasarımı, dublaj ve sesli kitap üretimini birlikte kullanmak istiyorsanız.
+- **[voxcpm2-turkce-ses-tasarimi](https://star-signal.winternai.workers.dev/repos/voxcpm2-turkce-ses-tasarimi/)** — 4 GB ekran kartında çalışan, tarifle ses tasarlayan Türkçe TTS aracı.
 
 ## Karar özeti
 - ✅ **Kullan:** Python 3.9–3.11 ortamı kurabiliyorsan, hazır modeli/araştırmayı hemen denemek, kişisel veya akademik XTTS klonlama ve eski Coqui pipeline'larını aynen çalıştırmak istiyorsan.

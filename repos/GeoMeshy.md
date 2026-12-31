@@ -56,11 +56,9 @@ Model, küçük şekiller ve yumuşak birleşimlerden oluşur. Örneğin gövdey
 - **Senaryo:** Ajan incelemesi → **Nasıl kullanılır:** Önce MCP'yi salt okunur aç ve "bu parçayı nasıl düzelteceksin?" sor. Yazma izni verdikten sonra yalnız değişen betiği `git diff` ile kabul et.
 
 ## Alternatifler
-- **bob** — Daha geniş malzeme, fizik ve CAD çıktısı deneyeceksen.
-- **Blender** — Modeli elle ve fırçayla şekillendireceksen.
-- **OpenSCAD** — Ölçülü mekanik parça yapacaksan.
-- **Blockbench** — Voxel ve sade oyun karakterini elle hazırlayacaksan.
-- **Rapier** — Kapı ve kasanın fizik çarpışmasını oyunun içinde hesaplamak istiyorsan.
+
+- **[bob](https://star-signal.winternai.workers.dev/repos/bob/)** — Ajanların betikle 3B model üretip denetlemesini sağlayan motor.
+- **[sculta](https://star-signal.winternai.workers.dev/repos/sculta/)** — AI ajanları için saf Rust, CLI/MCP üzerinden çalışan hafif ve headless 3D modelleme motoru.
 
 ## Karar özeti
 - ✅ **Kullan:** Ajanla, kodu incelenebilir ve tekrar üretilebilir oyun nesneleri hazırlamak istiyorsan.

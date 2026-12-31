@@ -44,12 +44,8 @@ An 11-part "app cloning" pipeline written for Claude Code: `/replica-recon` maps
 - **Scenario:** Maintenance → **How to use:** Since the repo isn't updated, fork it; apply the fixes for #18 and #10 yourself or inspect open PRs, and pin a version.
 
 ## Alternatives
-- **Building your own product from scratch** (Claude Code + standard spec) — no legal risk, slower but clean.
-- **v0 / Lovable / Bolt** — Fast UI prototyping; your own design rather than a clone.
-- **ShipFast / create-t3-app** — SaaS boilerplate for auth, payments, and landing pages; no cloning.
-- **Open-source clones (Cal.com, Documenso, Plausible)** — Use in accordance with their licenses; ready-made and mature.
-- **AppFollow / G2 / Sensor Tower** — Review and market analysis; the manual counterpart to `replica-entrepreneur`.
-- **Trademark/patent attorney** — Mandatory step for commercial cloning; tools are no substitute.
+
+- **[craft-anything](https://star-signal.winternai.workers.dev/en/repos/craft-anything/)** — Use the desktop app, CLI or MCP interface to study observable behavior and implement features independently.
 
 ## Verdict summary
 - ✅ **Use it:** You build fast MVPs/prototypes with Claude Code, want to learn an app's flows to build your own niche product, like the recon/parity/rebranding discipline, knowingly accept the legal risks, or want to study the skill architecture as an example.

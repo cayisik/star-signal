@@ -43,15 +43,7 @@ DeepSeek'in kendi büyük ölçekli servisini çalıştıran çıkarım motorunu
 - **Senaryo:** Maliyet planı → **Nasıl kullanılır:** 38$/GPU-saat DeepSeek'in doluluğu ve off-peak fiyatı; kendi doluluk oranınla yeniden hesapla, doğrudan çarpan olarak kullanma.
 - **Senaryo:** Uyum → **Nasıl kullanılır:** ABD federal/NDAA kapsamındaysan hukuk ekibiyle doğrula; AB dışı barındırma ve yerel düzenlemeleri kontrol et.
 
-## Alternatifler
-- **vLLM** — genel amaçlı, H100/A100 dahil geniş donanım, OpenAI uyumlu sunucu; çoğu ekip için doğru başlangıç.
-- **SGLang** — yüksek performanslı servis, RadixAttention, geniş model desteği.
-- **TensorRT-LLM** — NVIDIA'da maksimum performans; Blackwell desteği var.
-- **LMDeploy** — verimli servis, Çin ekosisteminde yaygın.
-- **HF TGI** — kurumsal, geniş model desteği.
-- **llama.cpp** — CPU/consumer GPU, kuantize, küçük ölçek.
-- **MindIE (Huawei)** — Ascend için resmî servis yığını; DeepInfer'a alternatif/tamamlayıcı.
-- **DeepGEMM / FlashMLA / DeepEP** — yalnızca kernel optimizasyonu istiyorsanız.
+Küme kapasitesini hesaplarken kısa sohbet isteklerini uzun belge sorgularından ayırın. Aynı anda kaç isteğin işlendiğini, ilk belirtecin gelme süresini ve sonraki belirteçler arasındaki gecikmeyi ayrı kaydedin. Önbelleğin dolu olduğu ikinci turu ilk çalışmayla karıştırmayın. Bir sunucu eklediğinizde toplam üretim hızı artsa bile en yavaş yanıtların ne kadar beklediğini kontrol edin. Her ölçümde kullanılan hızlandırıcı sayısını ve giriş uzunluğunu belirtin.
 
 ## Karar özeti
 - ✅ **Kullan:** SM100/GB200 veya Ascend 950 kümen varsa, V4.1-Flash'ı servis edeceksen ve KV cache/router/LB'yi yazacak ekibin varsa; performans araştırması için referans arıyorsan.

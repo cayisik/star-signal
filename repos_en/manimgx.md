@@ -40,12 +40,7 @@ An animation engine compatible with the API of Manim Community Edition (the comm
 - **Scenario:** Performance decision → **How to use:** Measure speedup claims with your own scenes on your own hardware (the `benchmarks/` folder contains the scenes); be prepared for software GPU cost on Windows for long films
 - **Scenario:** Interactive animation on the web → **How to use:** Run the scene in the browser with `npm install manimgx` (Pyodide + WebGPU); embed on the page without a render server; plan a fallback for browsers without WebGPU
 
-## Alternatives
-- **Manim CE (manim)** — mature, huge community, full LaTeX and plugin support; if you rely on custom LaTeX packages/plugins and speed isn't critical
-- **ManimGL (3b1b/manim)** — Sanderson's version with experimental features; if you want close parity with the 3b1b workflow
-- **Motion Canvas** — TS/JS-based animation in the browser; if you don't want Python
-- **Remotion** — video generation with React; if you want to stay in the web tech ecosystem
-- **Blender (Python API)** — general-purpose 3D; not math-explainer focused and heavy setup
+To test migration, pick a short Manim scene with text, a formula and camera motion. Match frame rate and resolution in both engines. Overlay frames from the start, midpoint and end of a transformation to compare glyphs and lines. Separate first-run font loading from later timings.
 
 ## Verdict summary
 - ✅ **Use:** If you're generating fast explainer videos with agents; don't want to install LaTeX/FFmpeg; have an existing ManimCE codebase and want speed; need to render animations in the browser or CI; or are building mixed 2D+3D math visualizations

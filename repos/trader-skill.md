@@ -47,12 +47,10 @@ Claude için 11 ayrı beceri ve saf Python aracından oluşan bir yatırım ara�
 - **Senaryo:** Haber/alarm otomasyonu → **Nasıl kullanılır:** `trader-news` ve `trader-alerts`'ı zamanlanmış görevle çalıştır; eksik/gecikmiş veri gördüğünde işlem yapma kuralı koy.
 
 ## Alternatifler
-- **day-trader-skill (aynı yazar)** — gün içi işlem, giriş/çıkış zamanlaması ve zaman makinesi istiyorsan; bu paket yatırım araştırması, o paket gün içi.
-- **Vibe-Trading (HKUDS)** — çok pazarlı veri, backtest ve broker konnektörü olan tam platform; LLM maliyetini göze alıyorsan.
-- **TradingAgents (TauricResearch)** — çok ajanlı tartışma/temellendirme akışı; araştırma raporu üretmek için.
-- **SEC EDGAR + House Clerk doğrudan** — veriyi beceri paketi olmadan birincil kaynaktan doğrulamak istiyorsan.
-- **OpenBB / Portfolio Visualizer** — veri terminali veya geçmiş portföy analizi; emir akışı yok.
-- **Microsoft Qlib** — nicel backtest ve faktör araştırması; Claude skill'i değil altyapı arıyorsan.
+
+- **[daily_stock_analysis](https://star-signal.winternai.workers.dev/repos/daily_stock_analysis/)** — LLM ile çok pazarlı hisse analizi yapıp her gün karar panosunu kanallara iten sistem.
+- **[TradingAgents](https://star-signal.winternai.workers.dev/repos/TradingAgents/)** — Bir hisseyi farklı görevler üstlenen dil modeli ajanlarına inceletip görüşlerini karşılaştırmak istiyorsanız.
+- **[day-trader-skill](https://star-signal.winternai.workers.dev/repos/day-trader-skill/)** — Claude için 11 parçalı gün içi işlem araç seti (tarayıcı, giriş zamanlayıcı, risk kapısı, "zaman makinesi").
 
 ## Karar özeti
 - ✅ **Kullan:** ABD piyasalarına dair kamuya açık verileri düzenlemek, 13F/Kongre akışını takip etmek ve emir öncesi bütçe-risk hesabı yapmak istiyorsan; paper modda ve sonuçları doğrulayarak başlayacaksan.

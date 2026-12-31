@@ -46,11 +46,7 @@ Reyk is Noah Burney's typeface family (typeface — the lettering design) whose 
 
 Related source — [OFL.txt](https://github.com/nwah/Reyk/blob/a515c412cb86fc5ba0f924ed69aeec65b7b2f5bd/OFL.txt).
 
-## Alternatives
-- **Inter** — if you want a mature, battle-tested neutral sans everywhere; variable axes and a Google Fonts presence, but less character than Reyk
-- **Roboto Flex / the Google Fonts variable family** — if you need multi-axis (weight+width) flexibility and corporate backing; Reyk's slant axis is not standard there
-- **Geist Sans** — if you want modern UI typography with a package ecosystem; Reyk's large x-height reads more editorial
-- **IBM Plex Sans** — if you need a corporate superfamily with a long support history; Reyk is still a single-designer scaffold
+Preview a Turkish table containing dotted capital İ, dotless lowercase ı and adjacent numbers at small sizes.
 
 ## Verdict summary
 - ✅ **Use:** If you like the large x-height's small-size legibility and want variable weight/slant freedom under OFL-1.1 — download v1.000 and try it.

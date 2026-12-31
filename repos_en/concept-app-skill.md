@@ -48,14 +48,6 @@ The skill has seven steps, each ending with something you can show: write the id
 - **Scenario:** Showing an idea to a client or team → **How to use:** Hand over the playable HTML along with the video; try the smallest, largest and wrong choices by hand, and state clearly that it is a concept.
 - **Scenario:** Using it with an agent other than Claude → **How to use:** SKILL.md is plain Markdown, so it can be given to Codex or Cursor as instructions; the README covers only Claude Code, so test it yourself elsewhere.
 
-## Alternatives
-- **open-ui** — If you want to study interactions in real apps for inspiration rather than produce new screens.
-- **emilkowalski-skills** — If you are looking for broader rules to raise animation and interface quality in a real product.
-- **hyperframes** — If your main need is producing video from HTML with ready-made tools.
-- **video-shotcraft** — If you will make a promo film from real screenshots of an existing product.
-- **cinecode** — If you want a short film or ad made in code, with sound, rather than a phone screen.
-- **tastelab** — If you want to compare several drafts of the same interface side by side.
-
 ## Verdict summary
 - ✅ **Use:** If you want to make shareable, single-interaction concept screens and a short working order is enough for you, and you will supply the recording tool and visuals yourself.
 - ❌ **Skip:** If you expect ready-made templates and one-command video, a publishable mobile app, or a guarantee of the quality shown in the examples.

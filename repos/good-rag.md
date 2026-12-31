@@ -41,10 +41,8 @@ Good Rag, yazınızı değiştirmeden paragrafın satır kırılımlarını, har
 - **Senaryo:** Dil kuralı yanlış görünüyorsa → **Nasıl kullanılır:** Metin, sütun genişliği ve ekran görüntüsüyle issue açın; kural `src/engine.js` içindeki `SMALL` listesindedir, kendi diliniz için düzeltme önerin
 
 ## Alternatifler
-- **CSS `text-wrap: balance` / `text-pretty`** — tarayıcının kendi dengeleme ayarları yeterliyse; rag işaretleme, panel ve bake akışı Good Rag'de
-- **Knuth-Plass / TeX satır kırma algoritmaları** — akademik düzeyde optimal kırılım istiyorsan; Good Rag'ın tarayıcıda çalışan, panel ve bake'li ürün hali hazır
-- **hyphenopoly / CSS `hyphens`** — sorun yalnızca heceleme ise; Good Rag hecelemeyi yalnızca gerçek boşluğu kapatmak için ve denetimli kullanır
-- ** Elle satır kırma (`<br>`)** — içerik sabitse ve her genişlikte aynı kırılım önemliyse; Good Rag elle kırılmış paragrafları tek paragraf sayıp yine de dengelemeye çalışır
+
+- **[fast-justify](https://star-signal.winternai.workers.dev/repos/fast-justify/)** — Web metnini paragrafın tamamını hesaba katarak iki yana yaslayan TypeScript kitaplığı.
 
 ## Karar özeti
 - ✅ **Kullan:** Paragraflarınızda kısa son satır ve kötü sarkma görüyor, kelime silmeden doğal kenarı koruyarak denge istiyorsanız; geliştirmede panel, üretimde bake ile sıfır çalışma-anı kodu sizin için uygunsa.

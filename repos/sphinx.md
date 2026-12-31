@@ -53,11 +53,6 @@ Sphinx, Git hook’u olarak push öncesi değişiklikle ilgili bir yapay zekâ g
 
 İlgili kaynak — [WORKFLOW.md](https://github.com/parthh01/sphinx/blob/ca3cd7bb3fa033cf97bcb94e16b1f91557af1e25/WORKFLOW.md).
 
-## Alternatifler
-- GitHub pull request review / CODEOWNERS — sunucu tarafı ekip incelemesi ve merge yönetişimi için.
-- Git hooks + test/lint komutları — model sağlayıcısına kod göndermeden deterministik kontroller için.
-- Aider/Codex/Claude Code açıklama ve test akışları — ayrı global push hook’u kurmadan değişikliği konuşarak anlamak için.
-
 ## Karar özeti
 - ✅ **Kullan:** Ajan destekli geliştirmede push öncesi öğrenme/öz-farkındalık adımı istiyor ve kodun model sağlayıcısına gönderilmesini kabul ediyorsan.
 - ❌ **Kullanma:** Kesin güvenlik doğrulaması, sıfır maliyet, kodun makineden çıkmaması veya push’un asla bloke olmaması gerekiyorsa.

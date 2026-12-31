@@ -40,10 +40,8 @@ OpenFactory, Claude Code, Codex, Grok Build, Antigravity/Gemini CLI ve OpenCode 
 - **Senaryo:** Kuralı kendi ekibine göre değiştirme → **Nasıl kullanılır:** Ajanınıza söyleyin ("ödeme işine güvenlik gözden geçireni ekle"); değişiklik kodda değil `factory/` sayfalarında olur, sonra `openfactory .` ile dokuz satırı denetleyin, bozulursa `openfactory fix`
 
 ## Alternatifler
-- **Doğrudan Claude Code / Codex / OpenCode** — Tek ajan ve tek hesapla işiniz bitiyorsa; çoklu plan devri, fabrika rolleri ve ikinci gözden geçiren akışı yok
-- **Orca / Herdr gibi çoklu ajan panoları** — Paralel oturumları görsel/MS terminal düzenleriyle yönetmek öncelikliyse; fabrika standardı ve dokuz satır denetimi yok
-- **Agently Rooms (aynı şirketin ürünü)** — Terminalsiz, yazılım dışı (satış/destek/pazarlama) işler ve tüm şirketin ortak hafızası istiyorsanız; repoya kurmanız gerekmez
-- **CrewAI / LangGraph türü ajan çerçeveleri** — Kodu kendi uygulamanıza gömmek ve akışı programatik yönetmek istiyorsanız; hazır "yap-incele-onayla" fabrika dosyaları vermez
+
+- **[orca](https://star-signal.winternai.workers.dev/repos/orca/)** — birden fazla kodlama ajanını paralel çalıştırıp yönetmeye yarayan açık kaynak ajan IDE'si.
 
 ## Karar özeti
 - ✅ **Kullan:** Zaten ödediğiniz Claude/Codex/Grok planlarını tek terminalde toplayıp "biri yapsın, diğeri incelesin, riskli kararı ben vereyim" disiplinini düz dosya kurallarıyla projenize kurmak istiyorsanız.

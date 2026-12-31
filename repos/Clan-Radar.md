@@ -54,13 +54,6 @@ Her oturum için kimin görüneceği seçilebilir. Çocuk hesabı izlenebilir am
 - **Senaryo:** Kayıt süresi → **Nasıl kullanılır:** Gerekmiyorsa 30 günden kısa geçmiş tut. Büyük kurulumda #223'teki açılış sorununu da düşünerek veritabanı boyutunu izle.
 - **Senaryo:** Ayrılma planı → **Nasıl kullanılır:** Aile üyesi vazgeçtiğinde telefon bağlantısını, eski kayıtlarını ve hesap yetkisini birlikte kaldır. Yalnız harita simgesini gizlemek yeterli değildir.
 
-## Alternatifler
-- **Home Assistant Companion** — Basit eve geliş otomasyonu yetiyorsa.
-- **Apple Find My** — Bütün aile Apple cihaz kullanıyorsa.
-- **Google Haritalar konum paylaşımı** — Sunucu yönetmeden geçici paylaşım istiyorsan.
-- **Traccar** — Aile yerine araç veya cihaz takibini kendi sunucunda yöneteceksen.
-- **Life360** — Sunucu bakımı istemeyen, ticari aile uygulaması arıyorsan ve veri koşullarını kabul ediyorsan.
-
 ## Karar özeti
 - ✅ **Kullan:** Aile açıkça onaylıyor, Home Assistant'ı düzenli yedekliyor ve konum kaydını kendi yönetmek istiyorsa.
 - ❌ **Kullanma:** Gizli takip, kesin kaza uyarısı veya bakım istemeyen bir hizmet arıyorsan.

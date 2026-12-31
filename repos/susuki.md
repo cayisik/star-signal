@@ -54,13 +54,6 @@ Asıl çalışma biçimi komut satırıdır. Bölüm JSON, oyun kuralı Rust, ç
 - **Senaryo:** Hız → **Nasıl kullanılır:** Boş alan, kalabalık orman ve yağmuru ayrı ölç. 2 milisaniyelik geliştirici sonucunu işlemci, ses ve kendi oyun kuralların dahil kare süresi sanma.
 - **Senaryo:** Ajan görevi → **Nasıl kullanılır:** Yalnız bir kural değiştirt ve ekran görüntüsünü oyun ortasında al. Sonraki işi aynı JSON bölümünün eski kopyasıyla kıyasla.
 
-## Alternatifler
-- **Godot** — Görsel düzenleyici ve geniş platform desteği istiyorsan.
-- **Bevy** — Rust ile daha genel oyun geliştirme yapacaksan.
-- **pixelfx** — Yalnız piksel efekti gerekiyorsa.
-- **LÖVE** — Lua ile küçük 2B oyun yapmak ve Rust öğrenmemek istiyorsan.
-- **GameMaker** — Görsel düzenleyiciyle piksel oyununu daha hızlı kurmak önemliyse.
-
 ## Karar özeti
 - ✅ **Kullan:** Kodla çalışan ekipte özgün, dönen piksel dünyası ve otomatik oyun testi istiyorsan.
 - ❌ **Kullanma:** Mobilde kesin destek, sürükle-bırak düzenleyici veya olgun üretim motoru gerekiyorsa.

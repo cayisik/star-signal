@@ -38,12 +38,7 @@ An experimental agent published as a DeepSeek Harness (DSH) plugin bundle: it wa
 - **Roll out gradually:** Run in `observe` mode for a week, inspect "would accept" logs in the dashboard, then switch to `auto`; restrict auto-merge to small PRs with approval tied to the head commit.
 - **Before updating:** Because there are no release tags, pin the commit hash; back up `stateDir`; and don't re-run the profile creation command during upgrades (it overwrites existing `cordis.patch.yml`).
 
-## Alternatives
-- **Claude Code / Codex + GitHub Actions** — if you want mature, auditable, event-triggered automation on a single repo instead of a proactive agent
-- **OpenHands / SWE-agent** — if you want agents with community support and release history that turn open issues directly into PRs
-- **GitHub Copilot coding agent** — if a managed solution with zero infra overhead and a built-in permission model is enough
-- **Your own router+worker orchestration (LangGraph, OpenAI Agents SDK, etc.)** — if you only want to borrow the concepts (observe mode, policy versioning, single router) and implement them in your own stack
-- **Plain DSH / DSH harness** — if one-off coding sessions are enough and you don't need the superagent layer
+Test the same task with comments from two users in a test repository. Verify that only the authorized request starts work and a repeated notification does not produce another change. After reducing permissions, record which rule applies when retrying the earlier task.
 
 ## Verdict summary
 - ✅ **Use:** If you want to study super-agent design (router/worker, attention budgets, observe→auto authorization) or borrow patterns for your own agent; and you're ready to experiment on a low-risk test repo with a separate OS account and a separate GitHub bot account.

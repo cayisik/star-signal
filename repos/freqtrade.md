@@ -49,13 +49,8 @@
 - **Senaryo:** Güncelleme → **Nasıl kullanılır:** Sürüm notlarını oku (parametre erişimi ve Python sürümü değişti); önce testnet/dry-run'da çalıştır, `user_data` yedeği al.
 
 ## Alternatifler
-- **NautilusTrader** — yüksek performanslı, olay tabanlı, çok varlıklı execution; kripto dışına çıkmak istiyorsan.
-- **Hummingbot** — market making ve likidite madenciliği odaklı; freqtrade'in tersine emir defteri stratejileri.
-- **Jesse** — daha temiz API'li, kripto odaklı backtest ve canlı işlem çerçevesi.
-- **OctoBot** — görsel arayüz sevenler için daha düşük kod yükü.
-- **backtrader / vectorbt** — bot değil kütüphane; kendi altyapını kurmak istiyorsan.
-- **Vibe-Trading / TradingAgents** — LLM ajanlarıyla araştırma ve karar katmanı; yürütmeyi freqtrade'e bırakıp üstüne sinyal eklemek mantıklı.
-- **Superalgos** — görsel strateji tasarımı; kod yazmadan denemek isteyenler için.
+
+- **[Vibe-Trading](https://star-signal.winternai.workers.dev/repos/Vibe-Trading/)** — doğal dille araştırma, backtest ve (istersen) broker'a bağlı otonom işlem yapan açık kaynak trading çalışma alanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Kripto stratejisi geliştirip backtest/dry-run ile ölçmek, sonra küçük sermayeyle canlıya geçmek istiyorsan; Python biliyorsan ve GPL-3.0 senin için sorun değilse.

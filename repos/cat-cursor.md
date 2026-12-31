@@ -45,10 +45,7 @@ Cat Cursor, Mac (macOS 14+, Apple Silicon/Intel) ve Windows 10/11'de sistem imle
 
 İlgili kaynak — [Languages/check.py](https://github.com/brocketdesign/cat-cursor/blob/320436985a25f86e9e4518ab54f4dce4d7f83117/Languages/check.py).
 
-## Alternatifler
-- **Cursorful / Cursor Lab gibi imleç özelleştirme uygulamaları** — Yalnızca imleç şekli/rengi değiştirmek ve olgun ürün desteği istiyorsanız; animasyonlu kedi ve oyuncaklar onlarda yok
-- **Mouse Actions / pointer efekt araçları** — Tık halkası, vurgulama gibi sunum odaklı efektler öncelikliyse
-- **Kendi imleç temalarınızı .cur/.ani ile işletim sisteminden yüklemek** — Sıfır uygulama riskiyle yalnızca görünüm değiştirmek istiyorsanız
+Ölçekleri farklı iki ekran arasında geçiş yaparak imlecin görünen ucu ile gerçek tıklama noktasının çakıştığını sınayın.
 
 ## Karar özeti
 - ✅ **Kullan:** Mac veya Windows'ta masaüstüne eğlence katmak, kendi sevimli karakterinizi/imlecinizi yapmak ya da ekran kayıtlarınızı canlandırmak istiyorsanız; izin istemeyen, çevrimdışı çalışan hafif bir oyuncak olarak.

@@ -59,13 +59,6 @@ Komut tamamlanmadan güvenli ilk hareket başlayabilir. Uygulamayı açmak gibi 
 - **Senaryo:** Sesli kontrol → **Nasıl kullanılır:** Komutun başında uygulama adını, sonunda duracağı ekranı söyle. "Mesajı hazırla ama gönderme" ifadesini yazılı deneyip ajanın hangi sözcüğe kadar anladığını ayrıca kontrol et.
 - **Senaryo:** Sürüm geçişi → **Nasıl kullanılır:** Uygulama ile yardımcıyı birlikte güncelle. Eski çalışan yardımcı yeni ses uygulamasına bağlı görünse bile düzelen yazma sorununu içermeyebilir.
 
-## Alternatifler
-- **Apple Sesle Denetim** — Yapay zekâya ekran göndermeden sesli kullanım istiyorsan.
-- **Kestirmeler** — Aynı adımları her seferinde güvenilir yapacaksan.
-- **droidpod** — Ajanı Android telefonda çalıştırman mümkünse.
-- **Appium** — iPhone uygulamasını sesle değil, kuralları belli testle denemek istiyorsan.
-- **OpenUltron** — Android telefonda benzer sesli kullanım için iOS imzasıyla uğraşmak istemiyorsan.
-
 ## Karar özeti
 - ✅ **Kullan:** Xcode biliyor, yedek iPhone'da mobil ajanı gözetim altında denemek istiyorsan.
 - ❌ **Kullanma:** Ana telefonunda kullanacaksan, App Store kolaylığı bekliyorsan veya ekran içeriği dışarı çıkamıyorsa.

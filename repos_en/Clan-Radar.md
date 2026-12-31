@@ -54,13 +54,6 @@ Each sign-in may see different people. Children can be tracked without changing 
 - **Scenario:** Record length → **How to use:** Keep less than 30 days if possible. Watch database size and the startup issue in #223 on larger systems.
 - **Scenario:** Leaving → **How to use:** Remove phone link, old records and account access together when someone withdraws. Hiding a map icon is not enough.
 
-## Alternatives
-- **Home Assistant Companion** — If a simple arrival automation is enough.
-- **Apple Find My** — If the whole family uses Apple devices.
-- **Google Maps location sharing** — If you want temporary sharing without a server.
-- **Traccar** — If you will manage vehicle or device tracking on your server rather than family sharing.
-- **Life360** — If you want a commercial family app without server care and accept its data terms.
-
 ## Verdict summary
 - ✅ **Use:** If the family clearly agrees, backs up Home Assistant and wants to manage its location history.
 - ❌ **Skip:** If you want secret tracking, certain crash alerts or a service without upkeep.

@@ -41,11 +41,8 @@ XERJ is a local-first search engine packaged as a single Rust binary offering BM
 - **Security:** Never use `--insecure` if exposing to a team or shared host; start with auth enabled, pass `XERJ_API_KEY` from `admin.key`, and issue per-namespace scoped keys. Set `XERJ_DISABLE_FEEDBACK=true` if you don't want automated field-report PRs
 
 ## Alternatives
-- **Elasticsearch / OpenSearch** — if clustering, replication, failover, and fast reads under heavy writes are mandatory
-- **ripgrep + Zoekt / Sourcegraph** — if code search alone is enough and you don't want extra daemons or indexing overhead
-- **Qdrant / pgvector + separate embedder** — if pure vector serving and production-scale semantic search are the priority
-- **Dedicated memory tools like agentmemory / Mem0** — if you only need agent memory rather than a full search engine
-- **Plain grep / a good symbol index** — cheapest option on small single-person repos where the model already knows the codebase
+
+- **[context-mode](https://star-signal.winternai.workers.dev/en/repos/context-mode/)** — Local search over tool output for coding agents.
 
 ## Verdict summary
 - ✅ **Use if:** You want to cut agent token costs on private/niche/unmemorized code, combine ES-compatible hybrid search + agent memory in a single binary on one machine, and pilot it by pinning a version despite the RC churn.

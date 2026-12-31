@@ -40,12 +40,7 @@
 - **Hafıza:** İlk kullanımda rıza sorulduğunda gerçek ad/telefon/şirket gibi kimlik bilgilerini değil takma ad kullan; rızayı sonradan geri çekmek veya kaydı silmek için ilgili komutu kullan.
 - **Güvenlik:** Şiddet, takip, tehdit, intihar düşüncesi veya hukuki ihtilaf varsa skill'in genel flört tavsiyesi yerine profesyonel/kriz hattı yönlendirmesini takip et; çıktı tıbbi/hukuki tavsiye değildir.
 
-## Alternatifler
-- **Claude/Codex'in kendi genel sohbeti** — basit "ne cevap yazsam" soruları için ek yapı istemiyorsan
-- **Agentmemory / CLAUDE.md tabanlı hafıza skill'leri** — hafıza katmanı zaten varsa; goutoujunshi'yi sadece ilişki bilgi tabanı olarak Markdown kaynağı yap
-- **Terapist / çift terapisinin birebir seansı** — ruh sağlığı, travma veya ayrılık krizi ciddi boyuttaysa; bu araç bunun yerine geçmez
-- **ChatLab veya benzeri sohbet analiz araçları** — sadece mesaj istatistikleri/konuşmacı analizi gerekiyorsa; altyapı olarak zaten opsiyonel entegre
-- **Türkçe yerel bir ilişki asistanı / kendi SYSTEM PROMPT'un** — dil ve kültür uyumu önemliyse Çince bilgi tabanı yerine
+Bir konuşmayı değerlendirirken tarafların adlarını ve ayırt edici ayrıntıları çıkarın. Önce yalnızca kendi gözlemlediğiniz davranışı yazın. Ardından modelin karşı tarafın niyeti hakkında eklediği yorumları işaretleyin. Bu yorumlardan hangisinin doğrudan konuşmada karşılığı olduğunu kontrol edin. Önerilen yanıtı göndermeden önce karşı tarafın niyetini peşinen kabul eden ifadeleri açık bir soruya dönüştürün. Özel yazışmaları paylaşmadan da kurgusal bir örnekle üslubu sınayabilirsiniz.
 
 ## Karar özeti
 - ✅ **Kullan:** Çince biliyorsan ve Codex/Claude/OpenCode gibi bir ajana günlük ilişki sorularında yapılandırılmış, gerekçeli ve etik sınırları belirli bir danışma akışı eklemek istiyorsan; özellikle Çin bağlamında ilişki/hukuk bilgisi ve rızalı yerel hafıza işine yarayacaksa; MIT lisansı ve offline çalışma önemliyse.

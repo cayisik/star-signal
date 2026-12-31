@@ -37,11 +37,7 @@ Madison is an open-source AI agent (agent — software that plans and acts on yo
 - **Scenario:** Routine boundaries → **How to use:** Limit scheduled routines to the sites you named at setup; in self-hosting, enable command/file-write powers only deliberately (docs/user/self-hosting.md)
 - **Scenario:** Agent-assisted install → **How to use:** Paste the ready-made prompt with AGENTS.md steps into Claude Code/Codex/Gemini CLI; choose the ad account and enter keys yourself — never tell the agent to place your keys
 
-## Alternatives
-- **Build your own agent on the Zernio Ads API** — if you want Madison's watch/approve flow bent to your needs; one API covers Google, Meta and more, with a small example in `docs/internals/building-on-zernio.md`
-- **Google Performance Max / Meta Advantage+ (built-in automation)** — if you trust the platforms' own automation; no approval screen or company brain, and you submit to platform budget rules
-- **The Zernio cloud (app.madison.sh)** — if you want no install; Zernio login plus your own model key, with the vendor running the infrastructure
-- **General chat agents (Claude/Codex) + CSV exports** — if a monthly report is enough; routine watching and the stage/approve screen become your own job
+Match the ad account time zone to the report period. Comparing a partial day with the entire previous day can create an apparent drop in spending. Record how late conversions arrive. For each recommendation, identify the account, campaign and dates it covers. Recheck selected accounts before a bulk change.
 
 ## Verdict summary
 - ✅ **Use:** If you want an open-source agent that watches your Google/Meta ads, proposes changes without ever changing ads unapproved, and writes copy from your company brain — self-hosted in Docker or in the cloud — accepting Zernio and model bills.

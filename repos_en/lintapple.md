@@ -49,10 +49,8 @@ A linter that opens your running web app in a headless browser (Playwright), mea
 Related source — [bin/lintapple.ts](https://github.com/gholtzap/lintapple/blob/51a45863b960376aa54323d021bde0a206566e0d/bin/lintapple.ts).
 
 ## Alternatives
-- **axe-core / Lighthouse CI** — focused on accessibility and performance; start here first if you don't have design system rules
-- **ESLint (jsx-a11y) / Stylelint** — static checks at the code level; don't measure rendered UI, but faster and cheaper
-- **Chromatic / Percy / Playwright toHaveScreenshot** — visual regression (pixel comparison); answers "did it change?" rather than "does it follow the rules?"
-- **Manual design review** — still necessary for subjective quality (hierarchy, aesthetics); lintapple runs before it, not instead of it
+
+- **[impeccable](https://star-signal.winternai.workers.dev/en/repos/impeccable/)** — Audit the visual hierarchy of an existing interface and apply targeted corrections with separate commands.
 
 ## Verdict summary
 - ✅ **Use:** You build frontends with AI/agents and want a measurable UI quality gate; your design system rules can be expressed in JSON; you have Playwright/CI infrastructure; you're an early adopter (v0.1.x tolerance)

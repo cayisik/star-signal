@@ -57,13 +57,6 @@ Hesabı olan kişi tarayıcıda OAuth ile giriş yapar. CI gibi tarayıcısız y
 - **Senaryo:** Cihaz seçimi → **Nasıl kullanılır:** Yazı veya düğme hatasında emülatörle başla. Kamera, bildirim, parmak izi ve gerçek hız gibi konularda telefona geç; hangi sonucun hangi cihazdan geldiğini raporda ayır.
 - **Senaryo:** Kayıt gizliliği → **Nasıl kullanılır:** Videoyu herkese açık hata kaydına koymadan önce e-posta, bildirim ve müşteri adı görünüp görünmediğini kontrol et.
 
-## Alternatifler
-- **Maestro** — Kendi telefonun veya emülatöründe yazılı mobil testler istiyorsan.
-- **Appium** — Kendi cihaz havuzunla geniş otomasyon kuracaksan.
-- **BrowserStack** — Ajan odaklı olmayan, yaygın bir bulut cihaz hizmeti arıyorsan.
-- **Firebase Test Lab** — Android ve iOS test paketini Google altyapısındaki cihazlarda çalıştırmak istiyorsan.
-- **AWS Device Farm** — Cihaz testini var olan AWS düzenine bağlayacaksan.
-
 ## Karar özeti
 - ✅ **Kullan:** Ajanın elinde bulunmayan cihazlarda uygulama denemesi gerekiyor ve bulut kullanımı uygunsa.
 - ❌ **Kullanma:** Derleme dışarı çıkamıyorsa veya ücretsiz gerçek telefonu kesin kabul ediyorsan.

@@ -40,12 +40,7 @@ Turnitout, "AI kullanmadan" (100% kural tabanlı) metinleri yeniden yazarak AI d
 - **Kod yorumlarında seçici kullanın:** Üretim kodunda otomatik yorum değişimini küçük bir dalda deneyip diff'i inceleyin; "kod mantığı korunur" iddiası bağımsız test edilmedi.
 - **Etik sınırı baştan çizin:** Aracı ödev/tezde AI izini gizlemek için değil, yalnızca kendi yazdığınız metni üslup olarak çeşitlendirmek veya ön kontrol amacıyla kullanın.
 
-## Alternatifler
-- **QuillBot / paraphraser araçları** — yalnızca metni yeniden ifade etmek istiyorsanız, olgun ve yaygın arayüz (ücretli kademeleri var)
-- **Undetectable AI / StealthGPT** — ticari "humanizer" denemek istiyorsanız; onlar da bağımsız garanti vermez
-- **Kendi kural/sözlük betiğiniz (açık kaynak)** — kaynak kodu denetlenebilir ve self-host edilebilir yerel bir çözüm istiyorsanız
-- **İnsan editörlüğü / yeniden yazım** — gerçek ve kalıcı çözüm; akademik dürüstlük riskini ortadan kaldırır
-- **Dilbilgisi/üslup araçları (LanguageTool vb.)** — metni "insanlaştırmak" değil, hataları ve tekrarı temizlemek amacındaysanız
+Yeniden yazımın metne etkisini anlamak için içerisinde doğrudan alıntı, yüzde, özel isim ve olumsuz bir hüküm bulunan kendi paragrafınızı seçin. Özgün metinle çıktıyı cümle cümle karşılaştırın. Özellikle bir bulgunun kesinlik derecesini sınırlayan sözcüklerin korunup korunmadığına bakın. “Olabilir” sözcüğünün kaybolması araştırma sonucunun anlamını değiştirebilir. Alıntının hangi kaynağa ait olduğu belirsizleşirse o bölümü özgün belgeye dönerek düzeltin. Taslağın önceki sürümlerini saklamak, daha sonra hangi değişikliği neden kabul ettiğinizi açıklamayı kolaylaştırır. Kamuya açık bir web aracına yayımlanmamış araştırma verilerini veya kişisel bilgileri göndermeden önce hizmetin veri saklama koşullarını inceleyin.
 
 ## Karar özeti
 - ✅ **Kullan:** Yalnızca web arayüzünde, kamuya açık veya önemsiz metinlerde ücretsiz bir "benzerlik/AI skoru düşürme" denemesi yapmak istiyorsan; kapalı kaynak ve doğrulanmamış iddiaları göze alıyorsan; DOCX/LaTeX/kod yorumu gibi format koruması iddialarını kendi dosyalarında test edeceksen.

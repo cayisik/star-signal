@@ -55,13 +55,6 @@ You can also use it for important settings after login, such as changing an admi
 - **Scenario:** Request limit → **How to use:** Send only a few requests per user each minute. Repeated alerts make accidental approval more likely.
 - **Scenario:** Security pilot → **How to use:** Have an independent specialist inspect pairing, signatures and revoked devices. Try a small user group before real money.
 
-## Alternatives
-- **WebAuthn / passkeys** — If you want a phishing-resistant standard for web sign-in.
-- **TOTP** — If an offline, common second step is enough.
-- **Duo** — If you need company support, management and audits.
-- **YubiKey** — If you want a physical key with stronger protection against fake sign-in pages.
-- **Authelia** — If central second-step protection for apps on your server is enough.
-
 ## Verdict summary
 - ✅ **Use:** If your security team can assess a pilot that shows action details on a second device.
 - ❌ **Skip:** If you need bank-level protection, standards compliance, or a ready recovery and support process today.

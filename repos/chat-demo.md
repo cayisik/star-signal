@@ -42,14 +42,6 @@ DeepSeek'in kendi API'si için yayımladığı resmî web sohbet istemcisi. Uygu
 - **Senaryo:** Ekip içi kullanım → anahtarı tarayıcıya verme; senin anahtarını tutan ince bir proxy yaz ve `apiOrigin`i oraya çevir. Aksi hâlde anahtar her kullanıcının diskinde durur.
 - **Senaryo:** Fork'a bağımlılık → commit SHA'sına pinle ve `main`i kendi diff'inle takip et; 2 commit'lik geçmişte "küçük değişiklik" diye bir şey yok.
 
-## Alternatifler
-- **Open WebUI** — çok kullanıcılı, sunucu tarafı, RAG ve araç eklentileri; kendi altyapını kurmaya razıysan.
-- **LibreChat** — takım kullanımı, çoklu model ve agent özellikleri; kurumsal ihtiyaç varsa.
-- **LobeChat / Chatbox** — çok sağlayıcılı, masaüstü/mobil istemciler; sağlayıcı bağımsızlığı istiyorsan.
-- **NextChat** — hafif, tek sayfa, çok sağlayıcılı; hızlı kurulum ve geniş model desteği için.
-- **Vercel AI Chatbot / AI SDK** — Next.js tabanlı, kendi front-end'ini modern stack'te kurmak istiyorsan.
-- **anthropics/claude-quickstarts** — resmî API entegrasyon örnekleri; sohbet arayüzü değil, protokol örnekleri arıyorsan.
-
 ## Karar özeti
 - ✅ **Kullan:** DeepSeek API'siyle sohbet arayüzü yazacaksan referans olarak, protokolü ve ürün detaylarını öğrenmek için, iç ekipte hızlı bir statik demo gerekiyorsa. MIT olduğu için fork + uyarlama serbest; anahtarı proxy'ye almayı baştan planla.
 - ❌ **Kullanma:** Müşteriye/üretime açık bir ürün olarak (anahtar istemcide, test yok, tek kişilik bakım); sağlayıcıdan bağımsız bir istemci arıyorsan; çok kullanıcılı/yetkilendirmeli kurumsal kullanım için; SLA, güvenlik denetimi veya erişilebilirlik beyanı bekliyorsan.

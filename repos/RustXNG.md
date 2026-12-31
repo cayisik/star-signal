@@ -58,11 +58,10 @@ Araştırma çıktısındaki "bağımsız kaynak" sayısı yararlıdır. Yine de
 - **Senaryo:** Kaynak seçimi → **Nasıl kullanılır:** Tek bir motor hata verince aramanın durup durmadığını sına. Sonra kritik kaynağı elle kapatıp eksik yanıtın kullanıcıya açıkça bildirildiğini kontrol et; sessiz boş sonuç en zor fark edilen sorundur.
 
 ## Alternatifler
-- **SearXNG** — Daha uzun geçmişli, tarayıcı odaklı bir meta arama istiyorsan.
-- **Trafilatura** — Adresini bildiğin sayfadan yalnız metin çıkaracaksan.
-- **Meilisearch** — Web'i değil kendi içeriğini aratacaksan.
-- **Firecrawl** — Sayfa toplama ve metin çıkarmayı yönetilen bir hizmete bırakmak istiyorsan.
-- **Tavily** — Kendi sunucunu çalıştırmadan ajan arama API'si kullanman yeterliyse.
+
+- **[firecrawl-blood](https://star-signal.winternai.workers.dev/repos/firecrawl-blood/)** — Firecrawl Local'in scrape/crawl/map/serve komutlarının Blood dilinde yeniden yazımı olan 3 MB'lık deneysel yerel kazıyıcı.
+- **[scrapling](https://star-signal.winternai.workers.dev/repos/scrapling/)** — tek istekten tam ölçekli taramaya kadar her şeyi tek Python kütüphanesinde toplayan, kendini onaran seçicileri olan kazıma çerçevesi.
+- **[webxtract](https://star-signal.winternai.workers.dev/repos/webxtract/)** — ham HTML’den makale metni ve üstveri çıkaran JavaScript kütüphanesi.
 
 ## Karar özeti
 - ✅ **Kullan:** Ajanına veya uygulamana kendi yönettiğin arama ve sayfa okuma hizmeti vermek istiyorsan.

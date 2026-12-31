@@ -55,11 +55,7 @@ Caldera görüntüleyicisinde bakır yüzeyin çekiç izlerini incelerken aynı 
 
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/gokayfem/caldera/blob/fdb4531883a0b3e6bc83e0d16bfedba756676626/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık.
 
-## Alternatifler
-Farklı çevrelerden hazır taramalar arıyorsanız Poly Haven daha geniş bir başlangıç sunar. Tamamen yeni bir yüzeyin üretim kurallarını görsel olarak düzenlemek için Substance 3D Designer düşünülebilir. Caldera ise aynı görüntüden türetilmiş birden fazla yüzeyin aynı ışıkta nasıl göründüğünü birlikte incelemek için anlamlıdır.
-
-- **Poly Haven** — Daha geniş bir taranmış yüzey arşivi için.
-- **Substance 3D Designer** — Düğüm tabanlı bir editörde kendi malzemelerinizi kurmak için.
+Malzemeleri karşılaştırırken ışığı, kamera açısını ve nesnenin boyutunu sabitleyin. Özellikle ıslak taşta yansımanın nerede kesildiğine ve geniş yüzeylerde dokunun tekrarına bakın. Yakın planda derz genişliğini de kontrol edin.
 
 ## Karar özeti
 - ✅ **Kullan:** Blender sahnen için uyumlu yüzeyler arıyorsan veya GLSL ile doku üretimini öğreniyorsan.

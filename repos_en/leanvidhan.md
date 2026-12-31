@@ -54,12 +54,7 @@ You can also write an imagined amendment. The tool shows which references would 
 - **Scenario:** Teaching → **How to use:** Have students predict one article change, show broken references and discuss social effects separately.
 - **Scenario:** Repeating → **How to use:** Fix data commit and Lean version. Match 710 edits and PDF hashes before using later numbers.
 
-## Alternatives
-- **India Code** — If you need current official law.
-- **Git** — If word differences between two documents are enough.
-- **A legal expert** — If you will decide on rights, a case or duties.
-- **Akoma Ntoso** — If laws should live in standard machine-readable XML.
-- **Catala** — If you want to program legal rules involving calculations such as taxes or benefits.
+When examining an article, verify adoption and effective dates separately against the source text.
 
 ## Verdict summary
 - ✅ **Use:** If you are researching the text history of India's Constitution and formal checking.

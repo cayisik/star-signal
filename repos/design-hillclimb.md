@@ -55,11 +55,8 @@ Yeni ekranın kalması için iki şart vardır: hakemlerin çoğu onu seçmeli v
 - **Senaryo:** Bitiş → **Nasıl kullanılır:** Klavye, büyütme, uzun metin ve gerçek görev denemesini tamamla. Hakem puanı yükselirken kullanıcı daha yavaşsa eski ekranı tercih et.
 
 ## Alternatifler
-- **impeccable** — Ajanın bilinen tasarım hatalarını daha az çağrıyla bulmasını istiyorsan.
-- **axe-core** — Erişilebilirlik için tekrarlanabilir denetim arıyorsan.
-- **Kullanıcı testi** — Tasarımın gerçekten işe yarayıp yaramadığını öğreneceksen.
-- **UserTesting** — Model yerine gerçek kişilerin sesli geri bildirimini toplamak istiyorsan.
-- **Percy** — Beğeni değil, sürümler arasında istenmeyen görsel farkı yakalamak gerekiyorsa.
+
+- **[impeccable](https://star-signal.winternai.workers.dev/repos/impeccable/)** — Var olan bir arayüzün görsel hiyerarşisini inceletmek ve sorunları ayrı komutlarla düzeltmek istiyorsanız.
 
 ## Karar özeti
 - ✅ **Kullan:** Tek önemli ekranı bütçeli biçimde farklı modellerin eleştirisiyle geliştireceksen.

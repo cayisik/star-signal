@@ -43,12 +43,8 @@ Word, PowerPoint, Excel (eski `.doc`/`.xls`/`.ppt` dahil), OpenDocument, RTF, EP
 - **Excel çıktısını doğrula:** Sayı biçimi ve tarih regresyonları nedeniyle finans tablolarını altın örneklerle karşılaştır; sürümü `package.json`/`Cargo.toml`/`requirements` içinde sabitle ve yükseltmede testleri çalıştır.
 
 ## Alternatifler
-- **MarkItDown (Microsoft)** — ses, görsel, YouTube, HTML gibi ofis dışı girdiler ve Python ekosistemi öncelikliyse
-- **Docling / Unstructured** — taranmış arşiv, iki sütunlu makale, form gibi düzen anlaması (layout + OCR modelleri) gereken belgelerde
-- **LibreOffice (headless) / Pandoc** — biçimleri zaten biliyorsan ve yavaşlık sorun değilse; kurulum bağımlılığı ağırdır
-- **Mammoth** — yalnızca `.docx` → HTML/Markdown dönüşümü yeterliyse
-- **pdf-inspector (Firecrawl)** — sadece PDF üzerinde sayfa bazlı OCR sınıflandırma meta verisi istiyorsan (anydoc zaten içeride kullanıyor)
-- **Firecrawl Parse (bulut)** — kendi altyapını işletmeden OCR dahil yönetilen dönüştürme istiyorsan (ücretli, veri dışarı çıkar)
+
+- **[OXR](https://star-signal.winternai.workers.dev/repos/OXR/)** — 1,3B parametreli, RSI döngüsüyle eğitilmiş açık kaynak doküman ayrıştırma modeli (Markdown/JSON + layout koordinatları).
 
 ## Karar özeti
 - ✅ **Kullan:** Karışık ofis belgelerini hızlı ve tutarlı Markdown'a çevirmen gerekiyorsa; Rust/Node/Python/WASM'den en az biri iş akışındaysa; OCR gerektirmeyen yapısal belgelerde deterministik, CPU-only bir çözüm istiyorsan; ajanlara belge okuma yeteneği eklemek istiyorsan.

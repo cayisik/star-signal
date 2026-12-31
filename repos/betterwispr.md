@@ -45,11 +45,10 @@ BetterWispr ile Mac’te ⌥ Space tuşlarını basılı tutup konuşursunuz. Tu
 **Uygulama örneği.** Önce sürüm numaranızı kontrol edin. Eski ücretsiz kurulumu korumakla 0.2’ye geçmek farklı kararlardır. Güncel depoda yalnız README bulunduğu için yeni sürümün uygulama kodunu buradan denetleyemezsiniz.
 
 ## Alternatifler
-- **Handy** (MIT, ~33 bin yıldız, macOS+Windows+Linux) — Windows/Linux da gerekiyorsa veya en olgun açık kaynak dikte aracı isteniyorsa
-- **VoiceInk** (GPL-3.0, macOS, kaynak ücretsiz / derlenmiş $25) — daha cilalı hazır uygulama, uygulama başına modlar istiyorsanız
-- **superwhisper** ($8.49/ay veya $249.99 ömür boyu) — iPhone/Windows desteği, hazır ve ticari destekli deneyim isteniyorsa
-- **Wispr Flow** (bulut, abonelik) — mobil + masaüstü tek hesap, MCP entegrasyonu ve ticari destek gerekiyorsa
-- **MacWhisper** — dikte değil, öncelikle dosya/medya transkripti ve toplantı arşivi için
+
+- **[notype](https://star-signal.winternai.workers.dev/repos/notype/)** — Mac’te konuşmayı düzenleyip etkin metin alanına yazan dikte uygulaması.
+- **[openhoot](https://star-signal.winternai.workers.dev/repos/openhoot/)** — Mac’te İngilizce ve Çince çevrimdışı dikte.
+- **[Psyflow](https://star-signal.winternai.workers.dev/repos/Psyflow/)** — Mac'te cihaz üstünde (~130 ms) çalışan, sesiniz Mac'inizden ayrılmayan bulut kalitesinde sıfır güven (zero trust) dikte uygulaması.
 
 ## Karar özeti
 - ✅ **Kullan:** Mac’te yerel dikte ve toplantı notu istiyorsanız ve cihaz başına tek seferlik ücreti kabul ediyorsanız.

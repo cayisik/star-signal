@@ -53,12 +53,7 @@ Linux dünyası kapalı kutu gibi kalmaz. Metin ve resim iki sistem arasında ko
 - **Senaryo:** Yedek → **Nasıl kullanılır:** Makineyi kapatıp diski dışa al, sonra başka bir kütüphane kaydı olarak açmayı dene. Yalnız dosyanın kopyalanması yedeğin çalıştığını kanıtlamaz.
 - **Senaryo:** Sorun ayırma → **Nasıl kullanılır:** ⌃⌥⌘F ile kare bilgisini aç. Yalnız video sırasında işlemci yükseliyorsa grafik sürücüsünü değil video çözmeyi ara.
 
-## Alternatifler
-- **UTM** — Farklı işletim sistemleri ve ayrıntılı sanal makine ayarı istiyorsan.
-- **OrbStack** — Masaüstü yerine Linux terminali ve konteyner yeterliyse.
-- **Asahi Linux** — Destekleyen Mac'te Linux'u doğrudan donanımda çalıştırmak istiyorsan.
-- **Parallels Desktop** — Ücretli destek ve Windows ile Linux'u aynı üründe kullanmak istiyorsan.
-- **Lima** — Tam ekran masaüstü gerekmeden komutla yönetilen Linux makinesi yeterliyse.
+Linux masaüstüne geçtikten sonra klavye düzenini, pencere değiştirme kısayollarını ve tam ekrandan çıkış tuşlarını deneyin. Özellikle Türkçe klavyede terminalde sık kullanılan köşeli parantezlerin doğru yazıldığını kontrol edin. Sanal makine açıkken Mac’i uykuya alın. Uyandırdıktan sonra ağ bağlantısının geri geldiğini ve açık dosyaların değişmediğini doğrulayın. Bellek kullanımını ölçerken ana sistemde çalışan uygulamaları kaydedin. Sanal makineye ayrılan bellekle Mac’teki toplam bellek baskısını ayrı değerlendirin. Harici ekranı çıkarıp takmayı da deneyin.
 
 ## Karar özeti
 - ✅ **Kullan:** macOS 26 kullanan Apple silicon Mac'te Linux masaüstüne hızlı geçiş istiyorsan.

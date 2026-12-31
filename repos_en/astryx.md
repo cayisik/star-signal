@@ -40,11 +40,11 @@ Astryx is the open source beta of the design system Meta has used internally for
 - **Scenario:** Release discipline → **How to use:** Pin the version; on every upgrade read the "Know before you upgrade" list in the release notes and run the `astryx upgrade --from <old> --apply` codemod; keep `lab`, `charts`, `vega` and the `@canary` tag out of production
 - **Scenario:** Agent workflow → **How to use:** If you use Claude Code, create an empty `CLAUDE.md` before `init`; use the version-pinned CLI (`astryx docs`, `astryx component --list`) rather than the MCP server as the agent reference, and refresh tests after releases that change a11y roles
 
+After switching to dark mode, inspect error, focus and disabled states on form controls separately.
+
 ## Alternatives
-- **shadcn/ui** — If you want a lean, Tailwind-centric set whose source lives in your project, without the React 19 requirement or theme CLI overhead
-- **MUI (Material UI)** — If you want corporate support, a broad ecosystem and a mature 1.x+ API; it supports React 19 but stepping away from the Material look takes more effort
-- **Ant Design** — If data-dense admin panels and ready enterprise components (Table, Form) are the priority
-- **Radix UI / React Aria + Tailwind** — If you want to build accessible primitives from scratch around your own design and keep full control
+
+- **[liquid-glass](https://star-signal.winternai.workers.dev/en/repos/liquid-glass/)** — Refractive glass controls for React.
 
 ## Verdict summary
 - ✅ **Use:** If you can move to React 19 and are starting a new app where agents will write the UI, or you want an MIT-licensed, actively maintained design system with 150+ accessible components, easy CSS-variable theming and strong agent tooling.

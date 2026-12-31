@@ -41,10 +41,10 @@ Alma, herdr (ajanların pane'lerde koştuğu çalışma zamanı) üzerinde çal�
 - **Senaryo:** Kaynaktan derleme → **Nasıl kullanılır:** Go + Node 22 + pnpm 10 gerekir; `pnpm install`, `pnpm build:server`, sonra `desktop-native` içinde `go run .` — sunucu 23001+ portundan çocuk süreç olarak kalkar
 
 ## Alternatifler
-- **herdr'ün kendi terminali** — pane'leri ham terminalde görmek yeterliyse; sohbet, gruplama ve telefon cevaplama yok
-- **Happy / benzer telefon istemcileri** — yalnızca telefondan ajan cevaplama istiyorsan; çok sağlayıcılı kendi ajanı, bellek ve Remote Screen yok
-- **Open WebUI / LibreChat gibi genel sohbet arayüzleri** — herdr entegrasyonu gerekmiyorsa; pane'leri sohbete çevirmez, "kim bekliyor" sıralaması yapmaz
-- **T3 Code** — ajanları tek panelden izlemek yeterliyse; Alma'nın bot odaları, telefon eşlemesi ve düzenlenebilir belleği yok
+
+- **[cindy](https://star-signal.winternai.workers.dev/repos/cindy/)** — Claude Code, Codex ve Pi'yi masaüstü ve telefonda tek çalışma alanında birleştiren açık kaynak AI ajan istemcisi.
+- **[t3code](https://star-signal.winternai.workers.dev/repos/t3code/)** — Claude Code, Codex ve diğer kodlama ajanlarını her cihazdan yöneten açık kaynak kontrol düzlemi.
+- **[orca](https://star-signal.winternai.workers.dev/repos/orca/)** — birden fazla kodlama ajanını paralel çalıştırıp yönetmeye yarayan açık kaynak ajan IDE'si.
 
 ## Karar özeti
 - ✅ **Kullan:** herdr'da birden çok Claude Code/Codex/pi ajanını aynı anda çalıştırıyor, kimin onayınızı beklediğini tepeden görmek ve telefondan cevaplamak istiyorsan; ayrıca kendi anahtarlarınla çok sağlayıcılı, belleği düzenlenebilir bir ajanın olsun istiyorsan.

@@ -58,10 +58,10 @@ Email capitalization and punctuation can damage file paths. Dictate a folder, hy
 **Scope.** We inspected [README.md](https://github.com/nishant-Tiwari24/notype/blob/234cc5c4ae2fe78ba1b13cc97df4c16553cc6a88/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [CHANGELOG.md](https://github.com/nishant-Tiwari24/notype/blob/234cc5c4ae2fe78ba1b13cc97df4c16553cc6a88/CHANGELOG.md) and [CONTRIBUTING.md](https://github.com/nishant-Tiwari24/notype/blob/234cc5c4ae2fe78ba1b13cc97df4c16553cc6a88/CONTRIBUTING.md).
 
 ## Alternatives
-MacWhisper fits prerecorded material. Compare live input against macOS Dictation, subtracting the time needed to repair overcorrected names.
 
-- **macOS Dictation** — for dictation without configuring a separate provider.
-- **MacWhisper** — for transcribing saved audio files.
+- **[betterwispr](https://star-signal.winternai.workers.dev/en/repos/betterwispr/)** — Local dictation and meeting notes for macOS, paid since 0.2.
+- **[openhoot](https://star-signal.winternai.workers.dev/en/repos/openhoot/)** — Offline English and Chinese dictation for Mac.
+- **[Psyflow](https://star-signal.winternai.workers.dev/en/repos/Psyflow/)** — zero-trust dictation for Mac that runs on-device at cloud-grade accuracy in ~130 ms, free and open source.
 
 ## Verdict summary
 - ✅ **Use:** If you want cross-app Mac dictation with a provider of your choice.

@@ -51,11 +51,8 @@ The flow has three parts. You install the skill with one command (`npm install -
 - **Scenario:** Product promo → **How to use:** Give your own product photos beside the reference link, or the agent may invent the product. Zoom into logos and packaging text in the first result.
 
 ## Alternatives
-- **video-shotcraft** — If you want a promo film from real screenshots of your product rather than a remake.
-- **hypit** — If you want to turn viral videos into word-anchored, rerunnable workflows.
-- **Remotion** — If you will write the whole video yourself in React code.
-- **Canva** — If you want to design cards by hand without an agent or command line.
-- **hyperframes** — If you will build your own scenes in HTML instead of copying a reference.
+
+- **[hypit](https://star-signal.winternai.workers.dev/en/repos/hypit/)** — SVML video system that clones viral videos with AI coding agents into word-anchored, re-runnable video workflows.
 
 ## Verdict summary
 - ✅ **Use:** If you want to adapt a post format you like to your own content quickly and keep editing the result as code and layers.

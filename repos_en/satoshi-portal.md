@@ -59,11 +59,7 @@ Move the opening paragraph to the end. If the assessment changes, examine which 
 
 **Scope.** We inspected [README.md](https://github.com/JusticeGate/satoshi-portal/blob/a7e4e20556443fb29b0529ff52bc5e22c694f75c/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [SECURITY.md](https://github.com/JusticeGate/satoshi-portal/blob/a7e4e20556443fb29b0529ff52bc5e22c694f75c/SECURITY.md).
 
-## Alternatives
-Use published archives for quotations and Ollama for model comparisons. The portal adds period atmosphere. Make sure students distinguish presentation from evidence.
-
-- **Satoshi Nakamoto Institute** — for consulting published writings directly.
-- **Ollama** — to choose your own local chat model.
+Label archived answers separately from model improvisations. Verify historical claims and quotations against original correspondence from the period.
 
 ## Verdict summary
 - ✅ **Use:** If you want to explore Bitcoin history through fictional dialogue.

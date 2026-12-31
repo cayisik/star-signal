@@ -48,12 +48,10 @@ TradingAgents, gerçek bir trading firmasının iş bölümünü taklit eden ço
 İlgili kaynak — [docs/configuration.md](https://github.com/TauricResearch/TradingAgents/blob/d25ed9596a620534371509bad36966af32d732e0/docs/configuration.md).
 
 ## Alternatifler
-- **FinRobot (AI4Finance)** — kurumsal finansal analiz raporu ve geniş veri entegrasyonu istiyorsan.
-- **OpenBB** — ajan değil, veri ve araştırma platformu; TradingAgents'a veri sağlamak veya elle analiz için.
-- **Microsoft Qlib** — LLM'siz, kanıtlanmış nicel backtest altyapısı; ciddi strateji ölçümü hedefse.
-- **FinGPT** — model eğitme/fine-tune odaklıysan, framework değil model arıyorsan.
-- **LangGraph / CrewAI** — mimariyi örnek alıp kendi dar kapsamlı ajanını kurmak istiyorsan.
-- **TradingView + Pine** — sadece teknik sinyal yeterliyse; ajan karmaşıklığına gerek yok.
+
+- **[daily_stock_analysis](https://star-signal.winternai.workers.dev/repos/daily_stock_analysis/)** — LLM ile çok pazarlı hisse analizi yapıp her gün karar panosunu kanallara iten sistem.
+- **[trader-skill](https://star-signal.winternai.workers.dev/repos/trader-skill/)** — halka açık verilerle yatırımcı taklidi, tarama ve emir öncesi risk hesabı yapan 11 Claude skill'i.
+- **[Vibe-Trading](https://star-signal.winternai.workers.dev/repos/Vibe-Trading/)** — doğal dille araştırma, backtest ve (istersen) broker'a bağlı otonom işlem yapan açık kaynak trading çalışma alanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Çok ajanlı finans mimarisini öğrenmek, araştırma/prototip yapmak, tek hisse için gerekçeli ikinci görüş almak veya point-in-time disiplinli bir backtest iskeleti aramak istiyorsan.

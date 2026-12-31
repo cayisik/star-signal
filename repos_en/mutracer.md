@@ -48,12 +48,6 @@ MuTracer is an open-source engine that takes a Three.js scene and renders it in 
 
 Related source — [docs/bvh.md](https://github.com/pissang/mutracer/blob/5c8b44ca349bd5b2978eef6d99696a3056f935b3/docs/bvh.md).
 
-## Alternatives
-- three-gpu-pathtracer — if you want a wavefront (default) or megakernel WebGPU tracer in the three.js/TSL ecosystem; its API is also unstable and pinning three-mesh-bvh is recommended.
-- Rayzee — if you want a near-real-time WebGPU tracer with OIDN + NRD, temporal history, and more mature regression testing; it is also single-developer.
-- ThreeRT — if you want 60 fps real-time path tracing with hardware ray tracing (games/editors); prioritizes fluidity over static frame quality.
-- Blender Cycles / pbrt — offline, production-grade rendering when browser interactivity is not needed.
-
 ## Verdict summary
 - ✅ **Use:** If you want interactive or converged OpenPBR/MaterialX-quality path tracing from a Three.js scene in the browser, and you accept WebGPU as the baseline.
 - ❌ **Skip:** If you require a long-term stable API, multi-developer support, an open project accepting PRs, trouble-free WebGL execution, or real-time 60 fps.

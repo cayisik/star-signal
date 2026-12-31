@@ -41,12 +41,12 @@ t3code kendi ajanını üretmez; makinede zaten kurulu ve giriş yapılmış aja
 - **Senaryo:** Sürüm kırılganlığı → nightly yerine stable (`v0.1.x`) kanalında kal; bir provider (Antigravity/Grok vb.) güncellemesi işini durduruyorsa provider sürümünü sabitle, "güncel kalmak" için körlemesine güncelleme.
 
 ## Alternatifler
-- **Codex masaüstü uygulaması / Claude Desktop** — tek sağlayıcıda kalmak ve resmi desteği önemsemek yeterliyse; t3code'un çoklu ajan ve mobil katmanına ihtiyaç yoksa.
-- **Conductor / Cursor** — yerel, tek kullanıcı, masaüstü odaklı çoklu-worktree akışı istiyorsan; mobil/uzak kontrol derdi yoksa.
-- **orca** — birden fazla ajanı paralel worktree'de yöneten açık kaynak ajan IDE'si; CLI/otomasyon odaklı akışı t3code'un GUI'sine tercih ediyorsan.
-- **herdr** — terminalde kalmak istiyorsan; ajanları pane olarak host edip durum rozetleriyle izler, GUI katmanı yok.
-- **omux** — macOS'ta kalmak, SwiftUI ile yerel hissiyat ve oturum başına worktree + PR paneli istiyorsan; Windows/Linux/mobil yok.
-- **Vibe Kanban / Omnara benzeri panolar** — sadece "hangi ajan ne durumda" görünürlüğü istiyorsan; t3code'un sağladığı kontrol düzleminin tamamına gerek yoksa.
+
+- **[alma](https://star-signal.winternai.workers.dev/repos/alma/)** — herdr'da koşan kod ajanlarını sohbet gibi gösteren ve kendisi de çok sağlayıcılı ajan olan masaüstü + telefon istemcisi (harness — ajan iskeleti).
+- **[cindy](https://star-signal.winternai.workers.dev/repos/cindy/)** — Claude Code, Codex ve Pi'yi masaüstü ve telefonda tek çalışma alanında birleştiren açık kaynak AI ajan istemcisi.
+- **[bento](https://star-signal.winternai.workers.dev/repos/bento/)** — Paralel kodlama ajanlarını ayrı Git çalışma dizinlerinde yöneten geliştirme ortamı.
+- **[orca](https://star-signal.winternai.workers.dev/repos/orca/)** — birden fazla kodlama ajanını paralel çalıştırıp yönetmeye yarayan açık kaynak ajan IDE'si.
+- **[infinitary-apps](https://star-signal.winternai.workers.dev/repos/infinitary-apps/)** — Birden çok yapay zekâ ajanını yöneten masaüstü uygulaması.
 
 ## Karar özeti
 - ✅ **Kullan:** Birden çok kodlama ajanını (özellikle Claude Code + Codex) tek yerden yönetiyorsan, uzaktan/telefondan onay akışı istiyorsan, git worktree + PR döngüsünü ajanlarla birleştirmek istiyorsan, MIT lisansı ve fork edilebilirlik senin için önemliyse.

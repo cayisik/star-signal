@@ -40,10 +40,8 @@ viral-hook-launch is an agent skill (skill — a ready-made work recipe added to
 - **Scenario:** Posting with a warning → **How to use:** Add a flashing-sensitivity note to your post because the first second cuts fast between light and dark, and make films only for products you own
 
 ## Alternatives
-- **Writing your own Remotion scenes** — if you want full control over every scene and timing; one ready template arrives here, and the Remotion licence condition still applies
-- **Hand-made production (After Effects/Premiere)** — if you want full control including a brand film and music rights; speed and automation do not exist there, and the cost is far larger
-- **HyperFrames / film-with-code tools** — if you want a general product-film narrative; one cut pattern (logo centre, thirty scenes) is ready here
-- **Template social-video tools (Canva etc.)** — if you want fast variety by drag and drop; site-reading brand extraction and the 7-second cut order do not exist there
+
+- **[video-shotcraft](https://star-signal.winternai.workers.dev/en/repos/video-shotcraft/)** — an agent skill for Claude Code and Codex that builds editable product promo videos from real screenshots using Remotion.
 
 ## Verdict summary
 - ✅ **Use:** If you want, for your own product's site, to prompt an agent and receive a 7-second fast-cut launch film — accepting the `brand.json` correction step and adding your own sound to a silent film.

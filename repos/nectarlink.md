@@ -39,12 +39,7 @@ NectarLink, Android telefonun bildirimlerini, mesajlarını, aramalarını, pano
 - **Bağlantı sorunları:** Önce Connection Doctor'ı çalıştır; aynı Wi-Fi/Tailscale/USB ve yerel ağ güvenlik duvarı izinlerini kontrol et. Yönlendirici doğrudan bağlantıyı engelliyorsa USB veya Tailscale'e geç.
 - **Nix kullanıcıları:** `nix run github:thtbee/nectarlink/v0.1.7` ile sürüm etiketini sabitle ve Cachix ikilileri için flake onayını ver; kaynak derlemede Linux ekran kodlaması için FFmpeg geliştirme kütüphanelerini, webcam için `v4l2loopback`'i kur.
 
-## Alternatifler
-- **Microsoft Phone Link** — yalnızca Windows + Android yetiyorsa ve mağaza onaylı resmi dağıtım istiyorsan; özellik seti daha dar.
-- **KDE Connect** — bildirim, pano, dosya ve medya kontrolü yeterliyse; daha olgun ve hafif, ancak uygulama penceresi/ekran yansıtma sunmuyor.
-- **LocalSend** — sadece güvenilir dosya/metin paylaşımı istiyorsan; hesap ve eşleştirme yok, iOS dahil tüm platformlarda çalışır.
-- **scrcpy** — öncelik yalnızca ekran yansıtma ve ADB ile telefon kontrolü ise; bildirim/dosya/pano entegrasyonu sunmaz.
-- **iPhone kullanıcıları** — NectarLink yalnızca Android'i desteklediğinden Phone Link (iOS) veya LocalSend'e yönelmeli.
+İlk eşleştirmeyi yaparken yalnızca dosya aktarımını deneyin. Ardından pano ve bildirim erişimini ayrı ayrı açarak bilgisayarda hangi bilgilerin göründüğünü inceleyin. Telefon kilitliyken gelen bir deneme mesajının metni masaüstünde okunabiliyor mu kontrol edin. Ortak bir bilgisayardan ayrılırken eşleştirmeyi kaldırın ve sonraki bağlantıda yeniden izin istenip istenmediğini sınayın. İndirilen dosyaların yerel kopyalarını ayrıca gözden geçirin.
 
 ## Karar özeti
 - ✅ **Kullan:** Android + Windows/Linux (macOS önizleme) arasında kapsamlı, yerel ve hesapsız entegrasyon istiyorsan; imzasız kurulum/mağaza dışı APK uyarılarını ve genç proje riskini kabul ediyorsan; hızlı gelişen, açık kaynaklı bir araç denemeye hazırsan.

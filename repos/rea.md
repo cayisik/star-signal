@@ -49,11 +49,6 @@ Yerel bir MCP sunucusu ve CLI. Kodlama agent'ını (Claude Code, Codex, Cursor, 
 
 İlgili kaynak — [DISCLAIMER.md](https://github.com/morluto/rea/blob/5f796b4ed683bc20ab0b9c9623f4417a6a57a0d2/DISCLAIMER.md).
 
-## Alternatifler
-- **GhidraMCP / GhydraMCP / ida-pro-mcp / radare2-mcp** — tek motor (Ghidra/IDA/radare2) kullanıyorsan ve JS/Electron grafiği istemiyorsan daha hafif ve odaklı
-- **Manuel araçlar** — Basit incelemelerde ek bir MCP sunucusu gerektirmez.
-- **Ticari araçlar (IDA Pro, Binary Ninja + kendi script'lerin)** — kurumsal destek ve olgunluk istiyorsan; REA zaten bunları sarmalayıcı olarak kullanır
-
 ## Karar özeti
 - ✅ **Kullan:** Electron/JS uygulama incelemesi veya güvenlik analizi yapıyorsan; agent'ınla Ghidra/Hopper'ı tekrarlı workflow'a bağlamak istiyorsan; "şu özellik nasıl çalışıyor" sorusuna kanıtlı ve denetlenebilir cevap arıyorsan; yalnızca kendi/yetkili olduğun yazılımları analiz edeceksen
 - ❌ **Kullanma:** "Tek tıkla app kırma" bekliyorsan ve RE bilgin yoksa; token bütçen darsa (araç listesi bağlamı yer); Windows'ta native derin analiz yapacaksan (P0/read-only); yetkin olmayan üçüncü parti yazılımları analiz edeceksen (hukuki risk); kararlı API istiyorsan (kırıcı değişim sık)

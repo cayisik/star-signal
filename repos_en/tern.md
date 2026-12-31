@@ -58,11 +58,8 @@ Persistence is what separates Tern from an ordinary terminal. Window, phone and 
 - **Scenario:** Team use → **How to use:** Keep a shared command layout in a script but leave personal plugins and keys out of the repo; test with an empty account for a new member.
 
 ## Alternatives
-- **tmux** — If you want text sessions that run on any server.
-- **WezTerm** — If you want a mature terminal configured in Lua.
-- **cmux** — If a Mac terminal focused on agent sessions is enough.
-- **Zellij** — If panes and plugins inside a terminal are enough and you do not want a graphical app.
-- **Ghostty** — If a fast, simple desktop terminal matters more than an editor and chat.
+
+- **[cmux](https://star-signal.winternai.workers.dev/en/repos/cmux/)** — Ghostty-based macOS terminal for AI coding agents.
 
 ## Verdict summary
 - ✅ **Use:** If you want terminal, files and agents in one persistent workspace you can open from different devices.

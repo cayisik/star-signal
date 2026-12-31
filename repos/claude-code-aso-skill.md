@@ -55,11 +55,6 @@ Bu repo, iOS App Store ve Google Play için ASO (mağaza araması ve sayfa dön�
 
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/alirezarezvani/claude-code-aso-skill/blob/94148561f173a917b45f8fd125e3025fa25cba85/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [.claude/INSTALL.md](https://github.com/alirezarezvani/claude-code-aso-skill/blob/94148561f173a917b45f8fd125e3025fa25cba85/.claude/INSTALL.md), [.github/CONTRIBUTING.md](https://github.com/alirezarezvani/claude-code-aso-skill/blob/94148561f173a917b45f8fd125e3025fa25cba85/.github/CONTRIBUTING.md) ve [.github/SECURITY.md](https://github.com/alirezarezvani/claude-code-aso-skill/blob/94148561f173a917b45f8fd125e3025fa25cba85/.github/SECURITY.md).
 
-## Alternatifler
-- AppTweak veya Sensor Tower — ücretli, daha kapsamlı ASO ve rekabet verisi gerektiğinde.
-- App Store Connect ve Google Play Console — kendi uygulamanın birinci taraf performans verisini doğrulamak için.
-- Manuel ASO araştırması + Claude — daha kontrollü, adım adım çalışma istediğinde.
-
 ## Karar özeti
 - ✅ **Kullan:** Claude ekosisteminde ASO taslakları ve iş listeleri üretmek istiyorsan; çıktıları mağaza verileriyle doğrula.
 - ❌ **Kullanma:** Kesin arama hacmi/sıralama ölçümü veya profesyonel ücretli ASO platformuna eşdeğer pazar verisi bekliyorsan.

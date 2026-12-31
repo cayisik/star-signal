@@ -54,13 +54,6 @@ Checks do not rely only on sight. The tool measures how many pixels a planted fo
 - **Scenario:** Voice cost → **How to use:** Use a short part while testing. Avoid repeated ElevenLabs calls before text is approved and keep a date with audio.
 - **Scenario:** Story check → **How to use:** Link each claim to a source for history or news. Do not add people or quotes to a real event for drama.
 
-## Alternatives
-- **cinecode** — If you want broader staged production from ads to films.
-- **stickman-video-director** — If simple storytelling with stick figures is enough.
-- **Blender** — If you will control characters and camera by hand.
-- **Remotion** — If you want 2D scenes timed to speech in React code.
-- **Manim** — If you are making lessons and math rather than character stories.
-
 ## Verdict summary
 - ✅ **Use:** If you want to make short narrated 3D videos in code on Windows and check each shot.
 - ❌ **Skip:** If you need a long film, trouble-free Mac support, free voice or a visual timeline.

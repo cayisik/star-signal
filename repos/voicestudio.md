@@ -44,12 +44,10 @@ Sesi buluta göndermeden, kendi bilgisayarında konuşma üreten bir masaüstü 
 - **Senaryo:** Kararsız kurulum/sürüm → **Nasıl kullanılır:** Kararlı sürümde kal (`v0.5.8`), beta'yı ayrı makinede dene; backend çökerse Settings → About → Run self-check (`/system/diagnose`) çıktısını issue'ya ekle — bakım ekibi hata ayıklamayı bu çıktı üzerinden yürütüyor.
 
 ## Alternatifler
-- **ElevenLabs** — bulut, ticari, en yüksek doğallık ve hazır ses kütüphanesi; veri dışarı çıkar, abonelik ücretli.
-- **Coqui XTTS v2** — yerel, çok dilli klonlama, hafif ve olgun; tek başına TTS, dublaj/dikte/sesli kitap hattı yok.
-- **F5-TTS / GPT-SoVITS** — açık kaynak, güçlü klonlama ve topluluk; kurulumu elle, birleşik arayüz ve dublaj akışı yok.
-- **Kokoro / Piper** — CPU'da çok hızlı ve küçük; gerçek klonlama, dublaj ve ses tasarımı yok.
-- **VoxCPM2 Türkçe** ([yerel analiz](voxcpm2-turkce-ses-tasarimi.md)) — 4 GB kartta Türkçe odaklı ses tasarımı; kapsamı tek iş, VoiceStudio'nun çoklu motor/hat esnekliği yok.
-- **macOS'ta dikte için betterwispr** ([yerel analiz](betterwispr.md)) — yalnız dikte; VoiceStudio'nun dikte widget'ı yeterliyse ayrı araç gerekmez.
+
+- **[TTS](https://star-signal.winternai.workers.dev/repos/TTS/)** — metni konuşmaya çeviren, XTTS ile ses klonlayan ve çok sayıda hazır modeli olan derin öğrenme araç seti.
+- **[voicebox](https://star-signal.winternai.workers.dev/repos/voicebox/)** — kendi makinenizde ses klonlama, TTS, dikte, STT ve ajan seslendirmesini birleştiren yerel AI ses stüdyosu.
+- **[voxcpm2-turkce-ses-tasarimi](https://star-signal.winternai.workers.dev/repos/voxcpm2-turkce-ses-tasarimi/)** — 4 GB ekran kartında çalışan, tarifle ses tasarlayan Türkçe TTS aracı.
 
 ## Karar özeti
 - ✅ **Kullan:** Sesin makineden çıkmaması gerekiyorsa, klonlama + dublaj + dikte + sesli kitabı tek arayüzde istiyorsan, elinde Apple Silicon veya NVIDIA'lı bir makine varsa, motorları deneyerek kendi kalite/hız dengesini kurmak istiyorsan.

@@ -48,11 +48,6 @@ Her API yanıtındaki `usage` alanını (giriş, cacheRead, cacheWrite, çıkı�
 
 İlgili kaynak — [lib/client.js](https://github.com/Phant0Meow/dsh-meow-cachebilling/blob/20cda6217c1e85a98cc36e0f93854375cfbb02c9/lib/client.js).
 
-## Alternatifler
-- Sağlayıcının kendi konsolu ve faturası — kesin tutar gerekiyorsa tek doğru kaynak; tur bazında kırılım vermez.
-- `dsh-plugin` etiketindeki diğer faturalama eklentileri — README'ye göre önbellek kalemini ayrı göstermiyorlar.
-- LiteLLM gibi bir proxy'nin maliyet takibi — birden çok sağlayıcıyı tek geçitten kullanıyorsan daha uygun.
-
 ## Karar özeti
 - ✅ **Kullan:** Önbellek maliyetini görüp "pencereyi ne zaman kapatayım" kararını vermek istiyorsan ve fiyat listesini güncel tutmayı üstlenebiliyorsan.
 - ✅ **Kullan:** Üçüncü taraf aktarıcıyla çalışıp kaba bir büyüklük sırası tahmini yeterliyse.

@@ -40,10 +40,8 @@ OpenFactory brings coding agents such as Claude Code, Codex, Grok Build, Antigra
 - **Scenario:** Tailoring rules to your team → **How to use:** Tell your agent ("add a security reviewer for payments"); the change lands in `factory/` pages, not code — then audit the nine rows with `openfactory .` and repair with `openfactory fix` if needed
 
 ## Alternatives
-- **Claude Code / Codex / OpenCode directly** — if a single agent and single account are enough; no multi-plan handover, factory roles or second-reviewer loop
-- **Multi-agent boards like Orca/Herdr** — if managing parallel sessions in visual/terminal layouts comes first; no factory standard or nine-row audit
-- **Agently Rooms (same company's product)** — if you want terminal-free, non-software work (sales/support/marketing) and one shared memory for the whole company; nothing to install in a repo
-- **Agent frameworks like CrewAI/LangGraph** — if you want to embed agents in your own app and drive flows programmatically; they do not ship ready build–check–review factory files
+
+- **[orca](https://star-signal.winternai.workers.dev/en/repos/orca/)** — An open-source agent IDE for running and managing multiple coding agents in parallel.
 
 ## Verdict summary
 - ✅ **Use:** If you want to gather the Claude/Codex/Grok plans you already pay for in one terminal and install "one builds, another reviews, I call the risky shots" discipline in your project as plain files.

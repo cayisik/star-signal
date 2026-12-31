@@ -41,13 +41,6 @@ Kimi K3'ün 1,56 TB'lık (2,78T parametre) resmî checkpoint'ini, Mixture-of-Exp
 - **Depolamayı ciddiye al:** Checkpoint'i iyi bir NVMe üzerinde, aynı fiziksel diskte başka yoğun yük yokken tut; 1,7 TB boş yer ve yüksek rastgele okuma hızı (RAID 0 önerisi topluluktan) olmadan denemeye başlama.
 - **Kaynak/atıf:** README'deki mimari anlatımı ve `docs/data/` ölçümlerini kendi yazınızda kullanacaksan Apache-2.0 notunu koru; güvenlik açığı bildirimini özel kanal üzerinden isteyen issue'yu (#116) ciddiye al.
 
-## Alternatifler
-- **llama.cpp / Colibri** — GPU/CPU karışık çalıştırma, GGUF niceleme ve geniş model desteğiyle günlük kullanım istiyorsan; aynı K3 için hazır ve daha hızlı
-- **vLLM / SGLang / Hugging Face** — 32×H100 gibi gerçek GPU kümesiyle saatte binlerce token servisi istiyorsan (K3'ün orijinal yolu)
-- **AirLLM / Turbo-Fieldfare / sparse_transformers** — tek amaç 8 GB'lık cihazda büyük model "kıvılcımı" ise; daha olgun kütüphane ve Python ekosistemi
-- **Hosted Kimi K3 API'si** — ara sıra soru soracaksan; elektrik + 1,7 TB diskten ucuza gelir, gün/saat beklemesi yok
-- **waste (sqliteai)** — MacBook'ta daha yüksek hızda (0,5+ tok/sn) deneme yapmak istediğini bildiren topluluk alternatifi; bu repo ise C99 portu ve eğitsel derinliği için
-
 ## Karar özeti
 - ✅ **Kullan:** Modelin belleğe nasıl sığdırıldığını bayt düzeyinde öğrenmek istiyorsan; elinde 8 GB+ RAM ve ~1,7 TB NVMe varsa ve "yavaş da olsa çevrimdışı bir dev model" arka planda çalışsın istiyorsan; kendi C/AVX2/NEON çıkarım portun için doğrulanmış referans ve test kapısı arıyorsan.
 - ❌ **Kullanma:** Etkileşimli sohbet, ajan/araç kullanımı veya üretim servisi istiyorsan (HTTP, araç, vision, chunked prefill yok; 0,03-0,18 tok/sn); diski olmayan ya da 1,7 TB boş yer bulamayan bir makinedeysen; GPU ile hızlı yerel K3 arıyorsan (Colibri / GPU vLLM); sadece "uçmazsa" diye bakacak, öğrenmeye zaman ayırmayacak bir kullanıcıysan.

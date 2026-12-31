@@ -54,12 +54,6 @@ Bir sonraki turda metnin sırasını değiştirmeden yalnız başlığını veya
 
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/cloudspannerecosystem/spannercg/blob/74ada9f2c3754b084ad21ba70c4278d1cb7e2ecc/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [CHANGELOG.md](https://github.com/cloudspannerecosystem/spannercg/blob/74ada9f2c3754b084ad21ba70c4278d1cb7e2ecc/CHANGELOG.md) ve [CONTRIBUTING.md](https://github.com/cloudspannerecosystem/spannercg/blob/74ada9f2c3754b084ad21ba70c4278d1cb7e2ecc/CONTRIBUTING.md).
 
-## Alternatifler
-Yerel referans aramasını küçük bir kontrol kümesi olarak kullanın. Aynı çağrı zincirini iki depoya böldüğünüzde ortak grafiğin hangi ek bağlantıları yakaladığını gözleyin. CodeGraph ve SpannerCG arasındaki kararınızda bu kazanımı veri yenileme ve paylaşılan altyapı gideriyle birlikte değerlendirin.
-
-- **CodeGraph** — SpannerCG'nin türetildiği projeyi yerel kod keşfi için değerlendirin.
-- **Editörün referans araması** — yalnızca açık projedeki bir sembolün kullanımlarını arıyorsanız daha az kurulum gerektirir.
-
 ## Karar özeti
 - ✅ **Kullan:** Birden fazla ekibin ajanları aynı kod tabanlarını sorguluyorsa ve ortak indeksi güncel tutacak bir ekibin varsa.
 - ❌ **Kullanma:** Tek bir yerel repoda çalışıyorsan veya ihtiyaç duyduğun dilde derleyici doğrulaması bulunmuyorsa.

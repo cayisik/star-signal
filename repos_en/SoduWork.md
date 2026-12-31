@@ -42,12 +42,9 @@ Instead of replacing coding agent harnesses (Pi, OpenCode, DeepSeek Harness, Qwe
 - **License pre-check:** If your org uses Claude/Claude Code, do not use the current release; if MIT is required, pin to a tagged release prior to 2026-12-21 (v1.14.2) and verify with legal. MITNC's flow-down clause also binds derivatives and redistribution.
 
 ## Alternatives
-- **Pi / OpenCode / Codex (standalone)** — if you're a solo developer and don't need a governance layer with ticket pools, reviews, and audits
-- **n8n / Dify / Flowise** — if you want to build low-code agent/automation workflows with visual nodes
-- **LangGraph / CrewAI** — if you want to embed multi-agent orchestration inside your own code
-- **Temporal / Windmill** — if a durable, long-running workflow engine is the priority
-- **Plane / Linear / GitHub Issues** — if ticket–approval–audit tracking is all you need and you want to keep the agent layer separate
-- **OpenHands / Claude Code** — if single-agent autonomous coding is enough (if choosing Claude Code, SoduWork's license isn't compatible anyway)
+
+- **[openwaka](https://star-signal.winternai.workers.dev/en/repos/openwaka/)** — A team chat assistant that works with shared files and apps.
+- **[qm](https://star-signal.winternai.workers.dev/en/repos/qm/)** — Y Combinator's self-hosted multiplayer agent infrastructure for teams across Slack and the web.
 
 ## Verdict summary
 - ✅ **Use if:** You're a small team or agency looking to run multiple harnesses/models under one roof with an "acceptance criteria → independent AI review → human approval" flow and plugin-based knowledge sharing; you want a self-hosted, auditable layer and run a non-Anthropic/Claude model stack.

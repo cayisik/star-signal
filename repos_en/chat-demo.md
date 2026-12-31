@@ -42,14 +42,6 @@ DeepSeek's official web chat client published for its own API. There is no appli
 - **Scenario:** Internal team use → never give the key to the browser; write a thin proxy that holds your key and point `apiOrigin` there. Otherwise the key sits on every user's disk.
 - **Scenario:** Depending on a fork → pin to a commit SHA and track `main` via your own diffs; in a 2-commit history, there's no such thing as a "small change."
 
-## Alternatives
-- **Open WebUI** — multi-user, server-side, with RAG and tool plugins, if you're willing to host your own infrastructure.
-- **LibreChat** — team usage, multi-model and agent features, for enterprise needs.
-- **LobeChat / Chatbox** — multi-provider desktop/mobile clients, if you want provider independence.
-- **NextChat** — lightweight, single-page, multi-provider, for quick setup and broad model support.
-- **Vercel AI Chatbot / AI SDK** — Next.js-based, if you want to build your own front-end on a modern stack.
-- **anthropics/claude-quickstarts** — official API integration examples, if you're looking for protocol samples rather than a chat UI.
-
 ## Verdict summary
 - ✅ **Use it if:** You want a reference before building a DeepSeek API chat UI, want to study the wire protocol and product details, or need a quick static demo for an internal team. Since it's MIT, you're free to fork and adapt it—just plan to move the API key behind a proxy from day one.
 - ❌ **Skip it if:** You need a customer-facing or production product (key sits on the client, no tests, single-maintainer), a provider-agnostic client, multi-user enterprise auth/permissions, or an SLA, security audit, or accessibility statement.

@@ -58,13 +58,6 @@ Disk Weather sounds like a forecast but describes disk use, not possible hardwar
 - **Scenario:** Large archive → **How to use:** Measure memory on a folder of 10,000 files before a full drive. Millions remain an open question, so do not stretch a small result.
 - **Scenario:** Quarantine → **How to use:** Open programs that used moved files and look for missing-file messages. A file unused for a week is not always unwanted.
 
-## Alternatives
-- **WizTree** — If you want to find large files quickly on NTFS.
-- **WinDirStat** — If a long-used open source disk map is enough.
-- **dupeGuru** — If you only need to separate duplicate files.
-- **SpaceSniffer** — If a boxed disk map and quick review on Windows are enough.
-- **TreeSize Free** — If you prefer folder sizes in a familiar ordered list.
-
 ## Verdict summary
 - ✅ **Use:** If you want to track disk growth on Windows and approve each move.
 - ❌ **Skip:** If you need a signed installer, one-click permanent cleaning or scans after exit.

@@ -40,12 +40,6 @@ Project Genesis, tek bir yaratıcı zekâ (GPT-ADA) fikri üzerine kurulu yapay 
 - **Senaryo:** Organizmaları 3B olarak kullanmak istiyorsun → **Nasıl kullanılır:** `assets/models` altındaki GLB/STL dosyalarını al, bedenin 24 genin (19 gövde + 5 yön) ürünü olduğunu ve evrimleşmiş bedenlerin arşiv soyundan aynı hatta büyütüldüğünü not et
 - **Senaryo:** Negatif sonucu ciddiye almak istiyorsun → **Nasıl kullanılır:** Sinyal (Voices) ve sürüleşme sonuçlarını "araç görebilirdi, görmedi" diye oku; el kablolu 0,5'lik kontrolleri ve grup seçilimi ihtiyacını ayrıca not et
 
-## Alternatifler
-- **NetLogo** — olgun, dokümante, yıllardır kullanılan ajan tabanlı modelleme ortamı istiyorsan; karşılığında canlı film/görselleştirme şöleni yok
-- **Mesa (Python)** — kodla kendi evrim/ajan modelini kurmak ve test etmek istiyorsan; 3B морфogenez hattı yok
-- **Avida/Tierra geleneği** — dijital evrimin klasik platformlarını ve hakemli literatürünü istiyorsan; sinematik evren sunumu bekleme
-- **GAMA Platform** — çok ajanlı coğrafi/sosyal simülasyonlar ve görselleştirme istiyorsan; GPT-ADA yaratıcı katmanı yok
-
 ## Karar özeti
 - ✅ **Kullan:** Tarayıcıda canlı evrim izlemek, beş sorunun kanıtına ve dondurulmuş kural deneylerine bakmak ve yaratıcı-döngüsü fikrini incelemek istiyorsan.
 - ❌ **Kullanma:** Lisanssız repodan kod gömmek ya da yeniden dağıtmak istiyorsan; bağımsız hakemli bilimsel kanıt arıyorsan; ya da tek kişilik üç günlük bakım riskini kurumsal işinde taşıyacaksan.

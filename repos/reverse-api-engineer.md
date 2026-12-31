@@ -38,13 +38,6 @@ Bir site ve hedef veriyorsun ("Apple'ın kariyer sayfasından tüm işleri çek"
 - **Üretim servisine gömme (ör. FastAPI kazıyıcı):** üretilen istemciyi doğrudan işleyiciye koyma; engelleyici çağrıyı `asyncio.to_thread` ile sar, Pydantic v2 sınırıyla (`extra="ignore"`) doğrula. Yeniden deneme ve token yenilemeyi kendi katmanında ekle.
 - **Ajanla otomasyon:** `npx skills add kalil0321/reverse-api-engineer` ile beceriyi kur; uzun yakalamayı `--json-stream` ile arka planda başlat, ikinci yakalama açma, bitince `run <run_id> --json` ile çıktının gerçek veri içerdiğini doğrula.
 
-## Alternatifler
-- **DevTools + elle cURL / mitmproxy HAR analizi** — tam kontrol ve model maliyeti yok; tek seferlik ya da gizli işte hukuk riski de düşük, ama saatler sürer. Hız kazanmak istemiyorsan bu.
-- **Spectral** — aynı fikrin MCP aracı üreten hâli; ajanın doğrudan çağıracağı araçlar lazımsa o, hazır kod istemcisi lazımsa rae.
-- **Scrapling / elle Playwright** — uç noktaları zaten biliyorsan üretim kazıyıcısı bunlar; rae keşif aşaması, kazıma boru hattı değil.
-- **browser-use / agent-browser tek başına** — çok adımlı tarayıcı görevi otomasyonu için; rae'nin `agent-browser` sağlayıcısı zaten bunu kullanıyor, işin görev değil uç nokta çıkarmaksa rae üstüne biner.
-- **Resmî API/SDK** — varken her zaman önce o; rae'nin kendi becerisi bile "resmî API işi görüyorsa atla" diyor.
-
 ## Karar özeti
 - ✅ **Kullan:** resmî API'si olmayan ya da yetmeyen bir siteden prototip/iç toplama yapacaksanız; Claude Code/Codex/OpenCode zaten günlük aracınızsa; HAR'lı yakalamayla aynı trafiği tekrar tekrar üretmek istiyorsanız; hassas sitede yalıtılmış yerel modla çalışacaksanız.
 - ❌ **Kullanma:** resmî API/SDK işi görüyorsa; sitenin şartları otomatik çıkarmayı yasaklıyorsa ya da kişisel veri toplayacaksanız; bot tespiti güçlü ve captcha/2FA'lı sitelerde yardımsız hat bekliyorsanız; Intel Mac/32-bit Windows'ta, başında kimse olmadan Chrome onayıyla ya da model bütçesi olmadan çalıştıracaksanız; üretilen kodu incelemeden üretime almayı düşünüyorsanız.

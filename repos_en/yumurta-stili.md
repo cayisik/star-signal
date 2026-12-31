@@ -43,11 +43,8 @@ An agent skill and rendering engine built to reproduce—by **measuring**—the 
 - **For enterprise/commercial use:** strip the `referans/` directory and sample `voice.wav` from distribution and use your own voiceover/story; fork the repo and pin to a specific version, as it has a single author and APIs may change.
 
 ## Alternatives
-- **Remotion** — if you want a React-based timeline, browser preview, a mature npm ecosystem, and 60 fps; you still have to build this style's 3D scene and lighting/shadow setup yourself.
-- **HyperFrames** — a pipeline that turns HTML/CSS scenes into video; faster for typography/2D motion-heavy work, though egg-head 3D lighting, halos, and real shadows require manual effort.
-- **Motion Canvas** — for those wanting TypeScript + a scene graph + a live preview GUI; lacks a character/asset library and a ready-made style guide.
-- **Blender (EEVEE/Freestyle) + ffmpeg** — if you need true 3D characters, rigging, physics, and better lighting; heavier and a DCC workflow rather than code.
-- **CapCut / After Effects templates** — if you want no-code speed on a one-off video; lacks reproducibility and word-locked sync.
+
+- **[stickman-video-director](https://star-signal.winternai.workers.dev/en/repos/stickman-video-director/)** — an Agent Skill that lets an AI agent produce stickman explainer videos from a single prompt.
 
 ## Verdict summary
 - ✅ **Use:** You want to generate vertical story Shorts end-to-end from code on a single machine with no service fees; you will work with an agent like Claude/Codex; you want a measured visual language and a speech-locked timeline. Render the sample video first to verify render time and visual output on your machine.

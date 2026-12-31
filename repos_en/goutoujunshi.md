@@ -40,12 +40,7 @@ Known in China as "狗头军师" (Goutoujunshi), this is a relationship advisor 
 - **Memory:** When prompted for consent on first use, use a nickname instead of real names, phone numbers, or company names; use the corresponding command to revoke consent or delete records later.
 - **Safety:** If abuse, stalking, threats, suicidal ideation, or legal disputes are involved, follow professional/crisis-line referrals instead of the skill's general dating advice; outputs are not medical or legal advice.
 
-## Alternatives
-- **General Claude/Codex chat** — if you do not want extra structure for simple "what should I reply" questions
-- **Agentmemory / CLAUDE.md-based memory skills** — if you already have a memory layer; use goutoujunshi purely as a Markdown relationship knowledge base
-- **One-on-one therapist / couples therapy** — if mental health, trauma, or a breakup crisis is serious; this tool does not replace professional care
-- **ChatLab or similar chat analysis tools** — if you only need message statistics/speaker analysis (already optionally integrated as infrastructure)
-- **A local relationship assistant in your language / your own SYSTEM PROMPT** — if language and cultural alignment matter more than a Chinese knowledge base
+Remove names and identifying details before reviewing a conversation. Start with behavior you observed directly. Mark interpretations the model adds about the other person’s intentions and check which ones the conversation supports. Before sending a suggested reply, turn assumptions about intent into open questions. A fictional example can help you evaluate tone without sharing private messages.
 
 ## Verdict summary
 - ✅ **Use:** You speak Chinese and want to add a structured, reasoned, and ethically bounded advisory workflow for daily relationship questions to an agent like Codex/Claude/OpenCode; especially if China-context relationship/legal knowledge and consent-based local memory are useful, and MIT licensing and offline operation matter.

@@ -43,11 +43,11 @@ Cera keeps a "tablet" per project (`~/.cera/tablets/*.md`): a short active secti
 - **Scenario:** Sensitive data and backup → **How to use:** Pause writers for `cera backup` and trial-restore into a new home; for encryption use a new home plus a separate key file outside both homes, keep a separate key backup, and plan for the plaintext original to remain
 
 ## Alternatives
-- **agentmemory** — if you want automatic hook-based capture, a viewer/audit trail and a mature community; trade-off is a daemon with ports and a much larger tool surface
-- **claude-mem** — if a lightweight Claude Code-only solution is enough; multi-agent MCP sharing is Cera's job
-- **@modelcontextprotocol/server-memory** — if the official single-file knowledge-graph memory is enough; trade-off is no brief, handoff or thermal map, in exchange for simplicity
-- **Mem0 / Letta** — if you want an app-embedded cloud/managed memory API; trade-off is no local file audit or MCP tablet flow
-- **Plain Markdown (CLAUDE.md / AGENTS.md)** — if one agent plus one repo is enough with zero dependencies and full auditability; Cera only pays off with multi-agent repeated startups
+
+- **[agentmemory](https://star-signal.winternai.workers.dev/en/repos/agentmemory/)** — local memory server providing persistent cross-session memory for AI coding agents.
+- **[claude-mem](https://star-signal.winternai.workers.dev/en/repos/claude-mem/)** — memory system that records agent sessions, compresses them with AI, and injects relevant context into subsequent sessions.
+- **[avenoxbeyin](https://star-signal.winternai.workers.dev/en/repos/avenoxbeyin/)** — A "second brain" that turns an Obsidian vault into cited persistent memory for Claude Code / Codex.
+- **[openwiki](https://star-signal.winternai.workers.dev/en/repos/openwiki/)** — CLI that generates a source-grounded, self-updating Markdown wiki for agents from your codebase.
 
 ## Verdict summary
 - ✅ **Use:** If you rotate several MCP agents on one machine over the same project, re-explaining context each session costs real tokens/time, and you will start with a pilot watched via `doctor`/console — wanting lightweight, local, four-tool shared memory.

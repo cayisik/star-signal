@@ -57,13 +57,6 @@ Read results more like a controlled measurement trial than decorative drawing. T
 - **Scenario:** Accuracy report → **How to use:** Choose three lengths that were not used for setup. Give meters and percent error for each, and do not hide the largest miss behind an average.
 - **Scenario:** Large place → **How to use:** Divide a courtyard into short parts, keep shared fixed objects in each video and do not process the rest until the first two agree.
 
-## Alternatives
-- **RealityScan** — If you want a real surface mesh from many photos.
-- **Gaussian splatting** — If realistic walkthroughs are enough without editable geometry.
-- **Sweet Home 3D** — If you want to measure a plan by hand and furnish it quickly.
-- **Polycam** — If quick phone LiDAR scanning and sharing matter more than scripts.
-- **COLMAP** — If you want an open camera and point solution and will make Blender objects yourself.
-
 ## Verdict summary
 - ✅ **Use:** If you want to turn a room or facade into an editable Blender model and see the measurement error.
 - ❌ **Skip:** If you need manufacturing dimensions, one-click results, or places full of trees and reflections.

@@ -58,11 +58,11 @@ Kurulum mikrofonu sınar, bağlanacağın modeli seçtirir ve üç kısa istekle
 - **Senaryo:** Kamera veya ekran ekleme → **Nasıl kullanılır:** Çok ekranlı masada tek ekranı seç, paylaşılmayan ekranda parola yöneticisini tut ve seçimin yeniden başlatınca sürdüğünü varsayma.
 
 ## Alternatifler
-- **benson** — Benzer işi beceri kaydetme ve zamanlama özellikleriyle istiyorsan.
-- **macOS Sesle Denetim** — Yapay zekâsız, sabit komutlar yetiyorsa.
-- **AutoHotkey** — Windows'ta her seferinde aynı çalışan kısayollar gerekiyorsa.
-- **opendive** — Dry run ve Guide gibi açık denetim kiplerini karşılaştırmak istiyorsan.
-- **ui-harness** — Sohbet uygulaması yerine kullandığın kod ajanına Mac denetimi ekleyeceksen.
+
+- **[airglide](https://star-signal.winternai.workers.dev/repos/airglide/)** — Sesle veya yazıyla masaüstü uygulamalarını yöneten asistan.
+- **[benson](https://star-signal.winternai.workers.dev/repos/benson/)** — Sesli komutla ekrandaki uygulamaları yöneten masaüstü asistanı.
+- **[hover](https://star-signal.winternai.workers.dev/repos/hover/)** — Sesli veya yazılı komutlarla masaüstünü yöneten kayan kontrol çubuğu.
+- **[opendive](https://star-signal.winternai.workers.dev/repos/opendive/)** — Ses veya metinle uygulamalar arasında çalışan masaüstü ajanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Masaüstünü sesle yönlendirmek ve modeli yerel ya da bulut olarak kendin seçmek istiyorsan.

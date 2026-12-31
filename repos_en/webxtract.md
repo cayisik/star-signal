@@ -56,11 +56,11 @@ Preserve the original HTML and a reader-facing reference with paragraphs, notes 
 
 **Scope.** We inspected [README.md](https://github.com/taehnkim/webxtract/blob/36afdcec9cd31b28c79ef80b6c661b3932c643bb/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance.
 
-## Alternatives
-Playwright and Webxtract can be consecutive stages. If the initial HTML lacks the article, load it in an authorized browser first. Give Readability and Webxtract the same captured material.
+Compare the extracted title, subheadings and last paragraph with the source page. Check that related links stayed outside the article body.
 
-- **Mozilla Readability** — for a reader view from an existing DOM.
-- **Playwright** — when loading content requires JavaScript execution.
+## Alternatives
+
+- **[RustXNG](https://star-signal.winternai.workers.dev/en/repos/RustXNG/)** — Self-hosted Rust server for metasearch and web page extraction.
 
 ## Verdict summary
 - ✅ **Use:** If you want to convert stored article HTML to text locally.

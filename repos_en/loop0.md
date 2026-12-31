@@ -39,11 +39,7 @@ LOOPØ (loop0) is an open-source wrist-band project that keeps the raw data with
 - **Scenario:** Your own analysis of raw data → **How to use:** Connect over Bluetooth with the Python/JS/Dart SDK and download the raw signals from the 512 MB NAND; scores come from the open-formula code, not from a black-box app
 - **Scenario:** PCB production → **How to use:** Import the EasyEDA project (`Loop0.epro2`); verify each board's Gerbers/BOM/positions against the manufacturer's published limits (JLCPCB/PCBWay rules are noted in the repo) and settle tolerances with the maker on the first run
 
-## Alternatives
-- **WHOOP 5.0** — if you want a ready product with proven water resistance and battery life; it requires membership and gives scores, not raw signals
-- **Garmin / Polar / Oura** — if mature (non-medical) sleep/recovery scores and a phone ecosystem are enough; no raw signals or open boards
-- **Research kits such as bitalino/Biotester** — if you want ready-to-use ECG/EMG research hardware now; no wrist-band form or 23-day recording
-- **DIY ESP32/nRF pulse-sensor projects** — if a simpler, cheaper prototype suffices; no ECG, skin temperature or this level of documented production package
+Record the wrist, start time and movement intervals when comparing raw recordings. Check for gaps between timestamps. Plotting missing sensor samples as zero can introduce misleading dips.
 
 ## Verdict summary
 - ✅ **Use:** If you want your raw pulse/ECG/motion data for your own analysis instead of scores, to build an open wrist band yourselves — production files included — or to develop software/SDK on top of it.

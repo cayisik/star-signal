@@ -49,10 +49,8 @@ A bridge for interacting with DSH sessions via a Feishu/Lark bot. Running `/lark
 Related source — [CHANGELOG.md](https://github.com/amlyczz/dsh-lark-link/blob/855418ace55073d5ffbd154e1659aa5c44b9c26f/CHANGELOG.md).
 
 ## Alternatives
-- **DSH Web GUI + Tailscale/Cloudflare Tunnel** — if you want data to stay on your own infrastructure.
-- **Feishu custom bot webhook** — if one-way notifications are all you need.
-- **Another DSH IM bridge** — if your organization uses Slack or Teams.
-- **SSH/tmux** — bot setup is unnecessary if terminal access suffices.
+
+- **[dsh-im](https://star-signal.winternai.workers.dev/en/repos/dsh-im/)** — Plugin that bridges DSH sessions across 13 chat channels, enabling agent control from your phone.
 
 ## Verdict summary
 - ✅ **Use:** You are on a team using Feishu and want mobile agent access with a dedicated bot and restricted permissions.

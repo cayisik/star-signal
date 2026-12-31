@@ -60,10 +60,10 @@ README’deki okunmamış e-postaları gösterme örneğini dört yapay iletiyle
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/promptadvisers/hover/blob/d206b8885c66fbb0f6a7468f5b367b16f4877ecc/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [CHANGELOG.md](https://github.com/promptadvisers/hover/blob/d206b8885c66fbb0f6a7468f5b367b16f4877ecc/CHANGELOG.md), [CONTRIBUTING.md](https://github.com/promptadvisers/hover/blob/d206b8885c66fbb0f6a7468f5b367b16f4877ecc/CONTRIBUTING.md) ve [SECURITY.md](https://github.com/promptadvisers/hover/blob/d206b8885c66fbb0f6a7468f5b367b16f4877ecc/SECURITY.md).
 
 ## Alternatifler
-Bir düğmenin adını söyleyip o düğmeye basmakla bir pencerenin içeriğini yorumlatmak farklı işlerdir. Birincisi için sistemin sesli denetimini, ikincisi için Hover veya Skyfall gibi araçları karşılaştırın. Cihazınızın desteklediği model ve pencerenin dışarıya gönderilmesine izin verilip verilmediği seçimi değiştirebilir.
 
-- **Skyfall** — uyumlu Mac’te modelin yerel çalışması zorunluysa.
-- **Voice Control** — Mac’te sabit ses komutları yeterliyse.
+- **[airglide](https://star-signal.winternai.workers.dev/repos/airglide/)** — Sesle veya yazıyla masaüstü uygulamalarını yöneten asistan.
+- **[benson](https://star-signal.winternai.workers.dev/repos/benson/)** — Sesli komutla ekrandaki uygulamaları yöneten masaüstü asistanı.
+- **[opensky](https://star-signal.winternai.workers.dev/repos/opensky/)** — Sesle veya yazıyla masaüstü uygulamalarını kontrol eden asistan.
 
 ## Karar özeti
 - ✅ **Kullan:** Mac’te modelini seçip masaüstü komutlarını gözetim altında çalıştırmak istiyorsan.

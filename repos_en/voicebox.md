@@ -42,12 +42,10 @@ jamiepine/voicebox is a fully local voice I/O studio aiming to replace both Elev
 - **Scenario:** Safe and sustainable use → **How to use:** Keep the API on 127.0.0.1; if you use a reverse proxy/LAN/Docker port mapping, read the 0.7 security note. Check open issues and the changelog before upgrading, keep the previous release binary for critical work; when cloning voices, use only your own voice or voices with written consent.
 
 ## Alternatives
-- **VoiceStudio (debpalash/VoiceStudio)** — the same local ElevenLabs-alternative claim; stands out with 20+ TTS/9+ ASR engines and dubbing/translation, AGPL-3.0 and Electron. If you want to try more engines or need dubbing, and GPL/AGPL is acceptable.
-- **ElevenLabs** — the most polished cloud voice quality and low latency; if you don't want GPU/disk management and uploading audio to the cloud is fine.
-- **WisprFlow** — dictation only; if you want mature cross-platform auto-paste and no TTS/cloning.
-- **Coqui TTS / XTTS** — single-engine, library/CLI-focused voice cloning; if you don't want a desktop UI, dictation or MCP.
-- **Kokoro** — a lightweight 82M fast CPU TTS; if you only need quick speech from preset voices.
-- **OpenAI TTS API** — quick integration without infrastructure; if privacy and local operation aren't requirements.
+
+- **[TTS](https://star-signal.winternai.workers.dev/en/repos/TTS/)** — deep-learning text-to-speech toolkit with XTTS voice cloning and a large zoo of pretrained models.
+- **[voicestudio](https://star-signal.winternai.workers.dev/en/repos/voicestudio/)** — Choose this for local voice cloning, voice design, dubbing and audiobook production in a single desktop app.
+- **[voxcpm2-turkce-ses-tasarimi](https://star-signal.winternai.workers.dev/en/repos/voxcpm2-turkce-ses-tasarimi/)** — Turkish TTS tool that designs voices from prompts and runs on a 4 GB GPU.
 
 ## Verdict summary
 - ✅ **Use:** If you want cloning, TTS, dictation, STT and audiobooks in one app without audio leaving your machine; if you have a desktop with Apple Silicon or an NVIDIA/AMD GPU; if you want to give agents like Claude Code/Cursor a voice (MCP) or run an OpenAI-compatible local TTS endpoint; if you can use a large, fast-growing but single-developer project for non-commercial work or with a reviewed licence.

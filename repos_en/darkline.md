@@ -41,10 +41,8 @@ Darkline is a free, open-source, local-first PDF reader and editor written in Ru
 - **Scenario:** Safe install → **How to use:** Use the Homebrew cask (`brew install --cask darkline`) or the checksum-verified script (`curl -fsSL https://anoma.ly/release/darkline/cli/stable/install-sh | sh`); if GPU rendering looks wrong, drop to CPU tiles with `READER_GPU=0`
 
 ## Alternatives
-- **SumatraPDF / Evince / Okular** — if a lightweight reader is enough; in-place editing, permanent redaction and PAdES signing are not as deep as Darkline's
-- **Adobe Acrobat** — if the full subscription professional PDF chain (form design, centralized signing) is mandatory; it breaks Darkline's no-account, no-upload principle and costs money
-- **Stirling-PDF** — if server-side batch PDF tools (merge, compress) suffice; no desktop editing or CLI/MCP surface, and documents go to the server
-- **Page tools like PDF Arranger / Sejda** — if you only need page editing and reordering; text editing, OCR and signing stay shallow next to Darkline
+
+- **[pdfcraft](https://star-signal.winternai.workers.dev/en/repos/pdfcraft/)** — open-source PDF reader and editor written from scratch in pure Rust.
 
 ## Verdict summary
 - ✅ **Use:** If you want account-less, upload-less, AI-less PDF work that keeps documents on your device — with real in-place editing, permanent redaction, PAdES signing and CLI/MCP automation, especially for sensitive documents or agent-assisted document work.

@@ -54,13 +54,6 @@ Kimodo iki parçadan oluşur: yazdığın cümleyi sayılara çeviren metin kodl
 - **Senaryo:** Lisans dosyası → **Nasıl kullanılır:** Ticari kullanımdan önce adaptör, Qwen ve Kimodo ağırlıklarının lisansını ayrı satırlara yaz. README'deki Apache beyanı üç parçanın tamamını kapsamaz.
 - **Senaryo:** Tekrarlanabilirlik → **Nasıl kullanılır:** Kimodo commit'ini, model sürümünü, istemi ve tohumu GLB'nin yanında sakla. Repo tek günlük olduğundan çalışan ortamını da dışa aktar.
 
-## Alternatifler
-- **Mixamo** — Hazır ve denenmiş hareket seçmek yetiyorsa.
-- **mov2rig** — Videodaki gerçek hareketi karaktere aktaracaksan.
-- **Kimodo ile Llama 3** — Bellek yeterliyse ve özgün ayarı istiyorsan.
-- **HY-Motion** — Başka bir açık metinden harekete modeli karşılaştırmak istiyorsan.
-- **Cascadeur** — Kısa hareketi elle, fizik yardımıyla düzeltmek istiyorsan.
-
 ## Karar özeti
 - ✅ **Kullan:** NVIDIA kartında bellek az olduğu için Kimodo kullanamıyor ve kısa hareket denemesi yapıyorsan.
 - ❌ **Kullanma:** Temiz ayak teması, uzun sahne, iskeletsiz model veya bakım garantisi gerekiyorsa.

@@ -51,8 +51,8 @@ Zero Breach is a local scanner that checks published indicators associated with 
 Related source — [COVERAGE-UPGRADE.md](https://github.com/interplains/zero-breach/blob/1c7e9b6df81ea45982ec7d0f4fb607ffbbd55e00/COVERAGE-UPGRADE.md).
 
 ## Alternatives
-- Access Now Digital Security Helpline or Amnesty International Security Lab — when expert support is needed instead of self-scanning for suspected targeted spyware.
-- General-purpose endpoint protection and forensic analysis tools — when broader malware coverage or enterprise incident response is required; no single product should be assumed to substitute for this tool's narrow campaign scope.
+
+- **[Zero-Breach-Toolkit](https://star-signal.winternai.workers.dev/en/repos/Zero-Breach-Toolkit/)** — Open-source scanner checking computers and phone backups for known commercial spyware traces (Pegasus, Predator, Graphite, Candiru).
 
 ## Verdict summary
 - ✅ **Use:** As a supplementary, scoped triage check for local traces of a specific campaign, paired with download verification and expert review.

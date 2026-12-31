@@ -55,11 +55,7 @@ Compare frontal lighting for color and grazing light for surface defects. Inspec
 
 **Scope.** We inspected [README.md](https://github.com/gokayfem/caldera/blob/fdb4531883a0b3e6bc83e0d16bfedba756676626/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance.
 
-## Alternatives
-Poly Haven offers variety and Substance 3D Designer visual authorship. Caldera lends itself to comparing related surfaces from a single source under common lighting.
-
-- **Poly Haven** — For a wider collection of scanned surfaces.
-- **Substance 3D Designer** — For building custom materials in a node editor.
+Keep lighting, camera angle and object size fixed when comparing materials. Inspect reflection boundaries on wet stone and texture repetition across broad surfaces. In close-ups, check grout width too.
 
 ## Verdict summary
 - ✅ **Use:** If you want coordinated surfaces for Blender or want to study GLSL texture generation.

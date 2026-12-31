@@ -58,10 +58,11 @@ Changing captions does not move the narration. Identify the visual cue for a lon
 **Scope.** We inspected [README.md](https://github.com/doorlessai/explainer-video/blob/be559f988bb6f46134d199ba865d2df65f42a708/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [docs/CHANGELOG.md](https://github.com/doorlessai/explainer-video/blob/be559f988bb6f46134d199ba865d2df65f42a708/docs/CHANGELOG.md) and [docs/CONTRIBUTING.md](https://github.com/doorlessai/explainer-video/blob/be559f988bb6f46134d199ba865d2df65f42a708/docs/CONTRIBUTING.md).
 
 ## Alternatives
-Manim suits explicit mathematical transformations. Remotion can reuse existing React components. This workflow suits narration driving both speech and scene order. Decide whether data, voiceover or components change most often.
 
-- **Manim** — for mathematical animation.
-- **Remotion** — for authoring video components in React.
+- **[cinecode](https://star-signal.winternai.workers.dev/en/repos/cinecode/)** — Choose this to build a film scene by scene and edit the code that draws each frame.
+- **[explainroo](https://star-signal.winternai.workers.dev/en/repos/explainroo/)** — Coding agent workflow for generating narrated explainer videos and product demos using local tools.
+- **[stickman-video-director](https://star-signal.winternai.workers.dev/en/repos/stickman-video-director/)** — an Agent Skill that lets an AI agent produce stickman explainer videos from a single prompt.
+- **[true-story-video](https://star-signal.winternai.workers.dev/en/repos/true-story-video/)** — An agent skill for editing short documentaries from primary sources.
 
 ## Verdict summary
 - ✅ **Use:** If you make short videos with frequently updated charts.

@@ -54,13 +54,6 @@ The most common report says measuring succeeds only on the maker's computer. PR 
 - **Scenario:** Changing code → **How to use:** Do not copy a sensor index to another model blindly. Print all three channels for dark and white screens and see that they really move.
 - **Scenario:** Product decision → **How to use:** Measure fabric in daylight and with a calibrated device too. For ordering paint, treat nocamera only as a rough start.
 
-## Alternatives
-- **A phone camera and color card** — If a more common route to an approximate color is enough.
-- **Digital Color Meter** — If you want the color of a pixel on screen.
-- **A spectrophotometer** — If paint or print needs reliable measurement.
-- **Adobe Capture** — If a rough color from a phone camera is enough.
-- **Datacolor** — If paint or print needs a certain measuring device and record.
-
 ## Verdict summary
 - ✅ **Use:** If the sensor idea interests you and you are ready to adapt the code to your MacBook.
 - ❌ **Skip:** If you expect reliable results on first run or will use them for design, paint or print decisions.

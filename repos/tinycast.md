@@ -46,13 +46,7 @@ Tinycast, macOS'ta tek kısayolla açılan komut paletidir: uygulama başlatır,
 
 İlgili kaynak — [Package.swift](https://github.com/abue-ammar/tinycast/blob/13909294168d6b45c63fd1c87a3b911052e7b95b/Package.swift).
 
-## Alternatifler
-- **Raycast** — olgun ekosistem, eksiksiz uzantı desteği ve takım özellikleri gerekiyorsa (hesap/telemetri ve bulut bağımlılığı kabul edilebilirse)
-- **Alfred** — yıllardır oturmuş, güçlü workflow'lar ve Powerpack satın alımıyla klasik masaüstü kullanıcısı için
-- **Maccy / Ice / Loop** — sadece pano geçmişi, menü çubuğu veya pencere yönetimi istiyorsan tek işlik hafif araçlar
-- **tinycast-cn (fork)** — Çince/Japonca gibi IME kullanan veya Çince uygulama adı araması gereken kullanıcılar için
-- **redcast (fork)** — Tinycast'in kapsamını beğenmeyip daha fazla özellik isteyenler için topluluk fork'u (upstream'i takip etmiyor)
-- **Spotlight (macOS 26)** — yalnızca temel uygulama/dosya arama yetiyorsa ek kurulum gerektirmez
+Pano geçmişini kullanmadan önce dışarıda kalmasını istediğiniz uygulamaları belirleyin. Zararsız bir deneme metni kopyalayıp arama sonuçlarında görünüp görünmediğine bakın.
 
 ## Karar özeti
 - ✅ **Kullan:** macOS 26+ Apple silicon bir Mac'in varsa, Raycast/Alfred'e ücretsiz + açık kaynak + telemetrisiz yerel bir alternatif arıyorsan ve pano geçmişi/pencere yönetimi/snippet'i tek paletten istiyorsan.

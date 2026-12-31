@@ -40,13 +40,6 @@ ARC-AGI-1's 400-question public evaluation set has ended up in training data via
 - **Verify solvability with humans:** Manually solve at least 20–30 tasks per batch using `separated/` or `visualize_tasks.py`; if the unsolvable rate is high, swap models or tighten filters/strategies. Don't skip this step—the README explicitly warns about it.
 - **Recompute distribution fit on your own data:** Alongside area/rows/columns, report metrics like color count and test-pair = 1 ratio (in `sanity_check.json`); check the median as well as the mean.
 
-## Alternatives
-- **fchollet/ARC-AGI original set** — no need for this repo if you only want the standard reference set (and accept the contamination risk)
-- **ARC-AGI-2 / new ARC Prize sets** — if you want a static, officially difficulty-graded new benchmark
-- **Writing your own augmentation/filter pipeline over the ARC-AGI-1 public training set** — if you don't want LLM costs and geometric transforms plus uniqueness proofs suffice
-- **arc-agi-gym / program-generation research codebases** — if you want rule-based task generation with programmatic verification (this repo relies on LLMs and performs no verification)
-- **Fixed evaluation sets in your own eval harness** — if a standard, maintained set suffices instead of a new synthetic set
-
 ## Verdict summary
 - ✅ **Use:** You want to distinguish whether a model's ARC-AGI-1 score relies on memorization, you have budget for an OpenAI-compatible model/LLM, you're willing to spot-check outputs with humans and keep the set private, and you already have an evaluation harness using the standard ARC format.
 - ❌ **Skip:** You're looking for a regularly maintained project with releases, tests, and CI; a fully programmatically verified synthetic set (with solvability proven for every task) is mandatory; you don't want LLM API costs/dependencies; or a one-off static benchmark set already meets your needs.

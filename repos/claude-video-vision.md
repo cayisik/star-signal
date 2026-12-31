@@ -43,10 +43,8 @@ Claude Code plugin'i ve MCP sunucusu: `/watch-video dosya.mp4 "soru"` dediğiniz
 - **Senaryo:** Gemini backend'ini şimdi kullanmak → **Nasıl kullanılır:** PR #84 yayınlanana kadar `video_configure` ile `audio_model`i Gemini 3 öncesi, `thinkingBudget: 0` kabul eden bir modele çevirip kısa bir videoda deneyin; hata sürerse `local` + `whisper_engine: cpp` seçin
 
 ## Alternatifler
-- **Scarlet** — videoyu izlemek/analiz etmek değil, kesip yayınlamak istiyorsanız
-- **Gemini (native video anlama)** — kare örneklemesi yerine tüm videoyu modele verip tek çağrıda özet/soru istiyorsanız; buluta gönderim ve uzunluk limitleri karşılığında
-- **NotebookLM** — YouTube/ders/podcast kaynaklarını soru-cevap arşivine çevirmek istiyorsanız; yerel dosya ve Claude akışı karşılığında bulut bağımlılığı
-- **ffmpeg + Whisper'ı kendiniz bağlamak** — plugin istemiyorsanız: kareleri siz çıkarıp dökümü siz üretip modele yollarsınız; esnek ama uyarlama işi size kalır
+
+- **[rea-video](https://star-signal.winternai.workers.dev/repos/rea-video/)** — video'yu kare kare analiz edip her sahnenin nasıl yapıldığını (çekim / AI / kod) ve nasıl yeniden üretileceğini çıkaran ajan becerisi.
 
 ## Karar özeti
 - ✅ **Kullan:** Claude Code içinde videoyu gösterip soru sormak istiyorsanız — hata kaydı, tutorial, YouTube özeti — ve maliyet/gizlilik dengesini backend seçimiyle kendiniz ayarlayacaksanız; bugün en sorunsuz görünen yol yerel whisper.cpp.

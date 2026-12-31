@@ -39,11 +39,7 @@ Codex / ChatGPT masaüstü uygulamasının arayüzüne duvar kağıdı, renk ve 
 - **Güncelleme sonrası kontrol:** Codex veya Dream Skin güncellemesinden sonra Verify/Restore self-check çalıştır; sorun varsa issue şablonuyla OS, Codex ve Dream Skin sürümünü + sansürlenmiş ekran görüntüsü ekle.
 - **Kurumsal makinede kullanma:** Yönetilen cihaz, politika kısıtı veya imza zorunluluğu varsa hiç kurma; kişisel cihazda tut.
 
-## Alternatifler
-- **Stok Codex / koyu-açık tema** — Sadece okunabilirlik ve sıfır bakım yeterliyse, hiç risk almadan devam et
-- **Codex Skin Manager** — Dosya tabanlı, deterministik ve piksel hassasiyetli tema yönetimi istiyorsan (Dream Skin'in "niyetle" çalışması yerine)
-- **Kendi userscript/CSS enjeksiyonun** — Tema sözleşmesine bağlı kalmadan tam kontrol istiyorsan, ancak güncelleme kırılmalarını kendin yamalarsın
-- **dsh-skin** — Codex değil DeepSeek Harness masaüstü arayüzü için benzer görünüm kişiselleştirme arıyorsan
+Tema değişikliğini sınamak için bir kod farkı, bir hata bildirimi ve uzun bir sohbet açın. Açık ve koyu görünümde silinen satırların arka plandan ayrıldığını kontrol edin. Uygulama güncellendiğinde aynı ekranları yeniden karşılaştırın. Özelleştirmeyi geri aldığınızda sohbet geçmişinin ve seçili proje dizininin korunduğunu da doğrulayın. Kod bloklarında seçili metnin okunabilirliğine de bakın.
 
 ## Karar özeti
 - ✅ **Kullan:** Kişisel Mac/Windows makinesinde Codex Desktop'ı görsel olarak kişiselleştirmek istiyorsan; loopback CDP'nin yerel riskini kabul ediyor ve imzasız paket onayıyla uğraşabiliyorsan; hazır tema galerisi ve tek tıkla geri alma önemsiyorsan.

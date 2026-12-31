@@ -40,13 +40,6 @@ OpenReply is an open-source, self-hosted ManyChat alternative that sends a priva
 - **Scenario:** Version and backup discipline → **How to use:** Since there's no release, pin the commit SHA you deploy; follow or test in your own fork PRs like #146 (magic-link scanners), #153 and #154 (DM/webhook records); set up a PostgreSQL backup and a worker restart policy.
 - **Scenario:** Testing the follow gate separately → **How to use:** If you enable `requireFollow`, try the scenarios with accounts that follow and don't follow; check the logs for silent drops like #152.
 
-## Alternatives
-- **ManyChat** — if you want zero infrastructure and support; free for 25 people, $17–$199/month plans (~$14–$139 billed yearly)
-- **Zernio** — if you don't want to set up your own Meta app but still want to run OpenReply on your own server (paid connection provider)
-- **n8n / Make + Meta webhook** — if a single comment→DM flow is enough; queue, follow gate, and admin panel become your job
-- **instagram-comment-to-dm (original fork)** — if a simpler, single-feature starting point is enough and you don't want OpenReply's extra surface
-- **Chatfuel / SendPulse** — if you want a multi-channel hosted bot and templates; not open source and requires a subscription
-
 ## Verdict summary
 - ✅ **Use:** If you know how to run PostgreSQL/Redis/a worker, want to escape ManyChat's per-person subscription, and want comment→DM, follow gate, click tracking, and an inbox over the official Meta API — a self-hosted MIT solution is enough.
 - ❌ **Skip:** If you need zero maintenance, a ready hosted service, and support; if you don't want a Meta app/App Review or paid Zernio; if you expect a versioned, stable product with guaranteed upkeep; or if setting up infrastructure for a few small campaigns is too much.

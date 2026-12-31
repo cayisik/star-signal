@@ -45,16 +45,6 @@ DHH'nin "omakase" Linux dağıtımı: Arch tabanlı, Hyprland tiling pencereleri
 - **Senaryo:** Özelleştirme → **Nasıl kullanılır:** Temaları `omarchy theme`/manual 06, hotkey'leri manual 07'den öğrenin; Lua/Hyprland config'e küçük dokunuşlarla başlayın; omakase dışına çıkacaksanız Arch bilgisi gerekir.
 - **Senaryo:** Sorun bildirimi → **Nasıl kullanılır:** Önce issue/Discord'da arayın; donanım bilgisiyle (model, çekirdek, `omarchy` sürümü) ve `omarchy` loglarıyla bildirin.
 
-## Alternatifler
-- **macOS'ta kalmak** — Apple Silicon'da en az sürtünme; Linux deneyimi için VM.
-- **Asahi Linux** — Apple Silicon'da saf Linux; Omarchy'nin masaüstü katmanı yok.
-- **Arch + Hyprland (elle/archinstall)** — tam kontrol, omakase yok; çok daha fazla kurulum işi.
-- **CachyOS / EndeavourOS** — Arch tabanlı, daha kolay kurulum; hazır masaüstü/tema seti yok.
-- **NixOS + omarchy-nix portu** — deklaratif ve geri alınabilir; Omarchy'nin birebir kopyası değil.
-- **Fedora/Ubuntu (GNOME/KDE)** — daha geniş donanım/destek, daha az estetik ve tiling.
-- **Pop!_OS / Windows + WSL** — daha tanıdık; Hyprland/Quickshell deneyimi yok.
-- **Steam Deck + deckarchy** — oyun odaklı taşınabilir varyant.
-
 ## Karar özeti
 - ✅ **Kullan:** Linux'ta estetik, tutarlı ve hazır bir günlük sürücü istiyorsan; Hyprland/Arch öğrenmeye hevesliysen; Intel Mac'i değerlendirmek veya M1–M3 Mac'te macOS yanında denemek istiyorsan (pre-release riskini kabul ederek); ajan çağı araçlarını tek panelde istiyorsan.
 - ❌ **Kullanma:** M4 veya sonrası bir Mac'teysen (destek yok); tek makineni riske atamıyorsan/yedek almayacaksan; Secure Boot'u kapatmak istemiyorsan; kurumsal destek/SLA ve uzun vadeli tek sağlayıcı garantisi arıyorsan; tiling/Wayland öğrenmeye vaktin yoksa; ajanlara geniş otonomi vermek istemiyorsan.

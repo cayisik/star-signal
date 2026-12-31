@@ -42,11 +42,9 @@ Octop is an open-source, self-hosted AI assistant platform released by Tencent C
 - **Knowledge base & plugin hygiene:** Keep secrets and URL tokens out of pages added to shared knowledge bases; install third-party plugins and connectors only from trusted stores.
 
 ## Alternatives
-- **Open WebUI** — if you only want a multi-user chat UI + knowledge base; more mature with a much larger community, though without IM bridges/remote desktop/ACP
-- **LibreChat** — if MIT-licensed, multi-provider team chat and agents/MCP are enough; narrower scope and more predictable setup
-- **Dify / Langflow** — if you want to design AI apps/workflows; Octop is an assistant platform, whereas these are visual builders
-- **n8n + AI nodes** — if your focus is scheduled jobs and IM automation while keeping the agent in a separate service
-- **Plain scripts + Claude Code / OpenCode** — if single-user, single-machine, quick experimentation is enough without standing up a full platform
+
+- **[botstack](https://star-signal.winternai.workers.dev/en/repos/botstack/)** — deploy your own always-on AI bots to Vercel with one command, chatting on web, Slack, Telegram and iMessage.
+- **[goose](https://star-signal.winternai.workers.dev/en/repos/goose/)** — general-purpose AI agent that does coding, research, writing and automation model-agnostically with one agent.
 
 ## Verdict summary
 - ✅ **Use:** If you want a self-hosted, multi-user, multi-channel (IM + web + cron) AI assistant for a home or small team; if you want to wire coding agents into a single dashboard via ACP with MIT-licensed flexibility; if you accept beta risk and plan to update regularly.

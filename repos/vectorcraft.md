@@ -40,13 +40,6 @@ VectorCraft, Adobe Illustrator'ın düzenini, araçlarını, panellerini ve kıs
 - **Riskli işleri ayır:** Baskıya gidecek CMYK iş, karmaşık `.ai` girişi ve eski script bağımlılığı hâlâ Illustrator/Affinity'de kalsın; VectorCraft'ı SVG/PDF işleri, ekran görselleri, figürler ve ajan denemeleri için kullan.
 - **Platform seçimi:** Windows/macOS'ta sorunsuz çalışır; Linux'ta tablet olmadan ve Wayland'da sürükle-bırak gerekiyorsa Preferences › Linux Display Server'ı X11 (XWayland) yap; Flatpak pano sorunu yaşarsan 0.25+ sürüm kullan.
 
-## Alternatifler
-- **Inkscape** — olgun, yıllardır oturmuş, SVG ikonik standart; Illustrator alışkanlığı yerine yeni akış öğrenmeye razı ve uzun soluklu proje istiyorsan
-- **Affinity Designer** — baskıya hazır çıktı, CMYK ve profesyonel iş yükü için (Türkiye'de lisans fiyatına dikkat; 2025'ten beri ücretsiz sürüm seçenekleri var)
-- **Adobe Illustrator** — müşteriyle `.ai` alışverişi, JSX script'leri, 3D/Materials ve Firefly zorunluysa; $22.99/ay
-- **Penpot / Figma** — ekran arayüzü ve ekip işbirliği odaklıysa
-- **Graphite** — düğüm tabanlı (prosedürel) yeni nesil vektör yaklaşımı ilgini çekiyorsa (hâlâ aday sürümde)
-
 ## Karar özeti
 - ✅ **Kullan:** Ücretsiz, Illustrator'a alışkın olduğun arayüzde SVG/PDF tabanlı poster, ikon, şema, figür üretmek istiyorsan; Linux'ta yerel çalışan Illustrator benzeri bir editör arıyorsan; bir ajanın MCP ile canlı vektör editörünü sürmesini denemek veya CLI'dan toplu dışa aktarma yapmak istiyorsan.
 - ❌ **Kullanma:** Müşterilerle `.ai` dosyası round-trip edeceksen, baskı öncesi CMYK/renk yönetimi kritikse, JSX script'lerine veya tam 3D/Materials desteğine bağlıysan; sıfır sürprizli, oturmuş bir yazılım ve düşük issue yükü arıyorsan; sadece tarayıcıda MCP destekli ajan çizimi bekliyorsan.

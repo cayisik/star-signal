@@ -59,13 +59,6 @@ A safe first action may begin before a sentence ends. Opening an app can start w
 - **Scenario:** Voice control → **How to use:** Name the app at the start and the stopping screen at the end. Test "prepare but do not send" in writing first and see which words the agent understands.
 - **Scenario:** Changing versions → **How to use:** Update the app and helper together. An old connected helper may still miss a repaired typing problem.
 
-## Alternatives
-- **Apple Voice Control** — If you want voice use without sending the screen to AI.
-- **Shortcuts** — If you need the same steps done reliably every time.
-- **droidpod** — If you can run the agent on an Android phone.
-- **Appium** — If you want an iPhone test with fixed rules rather than voice.
-- **OpenUltron** — If you prefer similar voice use on Android without iOS signing.
-
 ## Verdict summary
 - ✅ **Use:** If you know Xcode and want to try a mobile agent under supervision on a spare iPhone.
 - ❌ **Skip:** If you would use it on your main phone, expect App Store ease, or screen content cannot leave the device.

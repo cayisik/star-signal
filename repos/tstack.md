@@ -50,12 +50,9 @@ Claude Code ve Codex için hazırlanmış, PR yaşam döngüsünü uçtan uca y�
 İlgili kaynak — [skills/file-pr/SKILL.md](https://github.com/t3dotgg/tstack/blob/b4260d887cf22bd26617cdf86847138577d46414/skills/file-pr/SKILL.md).
 
 ## Alternatifler
-- **Claude Code / Codex yerleşik PR yetenekleri** — resmî, daha güvenli; bu kadar otonom değil.
-- **GitHub Copilot coding agent** — issue→PR otomasyonu; kendi altyapısında.
-- **Cursor background agents** — arka plan ajanı; PR akışı ve council yok.
-- **OpenHands / SWE-agent** — ajan yürütme; PR yaşam döngüsü becerileri ayrı.
-- **Danger / GitHub Actions** — deterministik PR kontrolleri; ajana bağlı değil.
-- **Kendi yazdığın skill'ler** — ekip kurallarına tam uyum; bakım sende.
+
+- **[agent-skills](https://star-signal.winternai.workers.dev/repos/agent-skills/)** — AI kodlama ajanları için yazılım yaşam döngüsü becerileri.
+- **[skills](https://star-signal.winternai.workers.dev/repos/skills/)** — mühendislik ve iş akışları için küçük, uyarlanabilir agent skills.
 
 ## Karar özeti
 - ✅ **Kullan:** Claude Code/Codex ile PR otomasyonu istiyorsan; çoklu-model review fikrini seviyorsan; düşük riskli repolarda, korumalı dallarla ve insan kapısıyla kullanacaksan; becerileri başlangıç noktası olarak uyarlayacaksan.

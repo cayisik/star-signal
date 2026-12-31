@@ -43,12 +43,8 @@ Converts Word, PowerPoint, Excel (including legacy `.doc`/`.xls`/`.ppt`), OpenDo
 - **Validate Excel output:** Check financial tables against golden samples due to number-format and date regressions; pin versions in `package.json`/`Cargo.toml`/`requirements` and run tests before upgrading.
 
 ## Alternatives
-- **MarkItDown (Microsoft)** — if non-office inputs like audio, images, YouTube, and HTML or the Python ecosystem are your priority
-- **Docling / Unstructured** — for scanned archives, two-column papers, and forms requiring layout understanding (layout + OCR models)
-- **LibreOffice (headless) / Pandoc** — if you already know the formats and slowness isn't an issue; carries heavy install dependencies
-- **Mammoth** — if `.docx` → HTML/Markdown conversion is all you need
-- **pdf-inspector (Firecrawl)** — if you only want page-level OCR classification metadata on PDFs (anydoc already uses it internally)
-- **Firecrawl Parse (cloud)** — if you want managed conversion including OCR without running infrastructure (paid, data leaves your network)
+
+- **[OXR](https://star-signal.winternai.workers.dev/en/repos/OXR/)** — 1.3B-parameter open-source document parsing model trained with an RSI loop (Markdown/JSON + layout coordinates).
 
 ## Verdict summary
 - ✅ **Use:** You need to convert mixed office documents into fast, consistent Markdown; at least one of Rust, Node, Python, or WASM is in your stack; you want a deterministic, CPU-only solution for structured documents without OCR; or you want to give agents document-reading capabilities.

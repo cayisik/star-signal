@@ -46,13 +46,6 @@ Filee is an open-source (C#/.NET + Avalonia) desktop utility that converts files
 
 Related source — [Directory.Build.props](https://github.com/KnifeLemon/Filee/blob/671d5198494758aca3a8f6aef5afd86541afb247/Directory.Build.props).
 
-## Alternatives
-- **HandBrake** — if video quality/compression optimization alone is the priority (narrower, mature)
-- **calibre** — if e-book conversion and library management are needed
-- **LibreOffice / Pandoc / FFmpeg** — established, scriptable tools for individual formats; if you want pandoc/CLI flexibility for documents
-- **XnConvert** — if batch image conversion alone is enough
-- **Cloud converters (CloudConvert, etc.)** — for one-off jobs on mobile/restricted devices; choose Filee when privacy is critical
-
 ## Verdict summary
 - ✅ **Use:** If you convert files frequently and want privacy without opening heavy apps; if you need to convert office formats like DOCX/PDF/HWP without installing Office; and if you're on Windows or Linux.
 - ❌ **Skip:** If you require a stable, notarized macOS build (currently in preview); if you expect a full drag-gesture experience on Linux Wayland; if you don't want to rely on a brand-new, fast-changing project for critical workflows; or if a mature, single-purpose tool for one format is enough.

@@ -41,12 +41,7 @@ A Finder Sync extension + small helper app installed into macOS Finder. When you
 - **Scenario:** Troubleshooting → **How to use:** If the menu doesn't appear, hold ⌥ and right-click Finder in the Dock → Relaunch; verify it is enabled under System Settings → Login Items & Extensions → Finder extensions
 - **Scenario:** Need in cloud folders → **How to use:** Accept upfront that the menu won't appear in iCloud/Dropbox/OneDrive folders (issue #29); use an Automator Service or an alternative app for those folders
 
-## Alternatives
-- **New File Menu (App Store, free)** — notarized, App Store trust; focused only on new files, and forums report it "stops working after a while"
-- **rightNova** — 16 file types + starter contents (HTML5 boilerplate, Python `__main__`, etc.); lives in the menu bar, sandboxed
-- **Automator Services (native)** — for those who don't want third-party apps; free, but buried under the Services submenu
-- **Service Station** — for power users who want to add their own scripts/AppleScripts to the context menu
-- **Keyboard Maestro / Raycast** — if you want a broader automation platform instead of a single-purpose tool (Raycast has the Easy New File extension)
+Clicking empty space in Finder can target a different location than clicking a selected file. Try creating a file in an empty folder and then in a folder containing a document with that name. Verify the original is intact. Open a terminal in a folder whose name contains spaces and Turkish characters. Compare the output of `pwd` with the Finder path. With multiple tabs this also reveals whether the command used a background tab’s directory. Test permissions on an external drive separately.
 
 ## Verdict summary
 - ✅ **Use:** You have a daily developer workflow on Mac and frequently open terminals/editors or create files in Finder; you prefer a readable, network-free, small tool; you use Homebrew

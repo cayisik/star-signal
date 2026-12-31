@@ -39,12 +39,6 @@ Chronos estimates when an audio or video recording began by matching the electri
 - **Scenario:** Learning with the examples first → **How to use:** Run `./chronos --example film --data examples/mini.grid` and `--example pub`; in the wall-light example, notice the roughly 15-second offset from the camera filename time
 - **Scenario:** Not forcing a short noisy clip → **How to use:** Do not trust 15-30 second clips or heavy crowd noise; if Chronos withholds a time, report it as undatable instead of demanding a date
 
-## Alternatives
-- **RouteKey (the sibling tool)** — if you need where a GPS-free driving video was filmed, from OpenStreetMap road geometry; Chronos recovers when, RouteKey recovers where, and together they give the full OSINT picture
-- **Manual spectrogram (frequency-graph) work in Audacity** — if you want to see the hum with your own eyes; slow and tiring, but exactly which trace matched which record stays fully in your hands
-- **Commercial forensic audio tools** — if you need a chain of custody (the tracked record of evidence) and vendor support; trade Chronos's free local running for paid, closed tools
-- **Metadata and camera-log inspection** — if the recording's own timestamp tags are trustworthy; Chronos deliberately ignores them, because it exists to catch recordings whose tags were changed
-
 ## Verdict summary
 - ✅ **Use:** If you want to estimate when an uninterrupted 2-3 minute recording with original sound or steady light began, keeping the recording on your computer and knowing the success rates in advance.
 - ❌ **Skip:** If your clip is 15-30 seconds, crowd-noisy or ordinary phone footage; if your region and month have no reference archive; if you would treat a match as proof of authenticity; or if you expect a painless install off macOS.

@@ -40,12 +40,7 @@ As you take screenshots on macOS, instead of dropping onto the desktop, images l
 - **Multi-monitor** → If you want to use the line on a secondary display too, target that screen from the menu bar and set photo size to "small"; toggle the line-hiding behavior during fullscreen apps (presentations/games) from the "Bring the line down" setting as needed.
 - **Contributing / translations** → Translations live in `.lproj` folders under `Sources/Tendedero/Resources`; run `swift scripts/check-strings.swift` to check for missing strings before opening a PR. Building from source: `scripts/build-app.sh` (Xcode is not required; builds with ad-hoc signing).
 
-## Alternatives
-- **macOS built-in floating thumbnail + desktop** — if you don't want to install any tool and only need quick access to the latest screenshot.
-- **CleanShot X / Shottr / Xnip** — for true "management" needs like annotation, scrolling capture, OCR, and cloud sharing; alongside Tendedero rather than instead of it.
-- **Yoink / Dropover** — for those who want a general "temporary shelf" for all kinds of files/content, not just images.
-- **Paste / Maccy** — if the need is clipboard history rather than desktop decluttering.
-- **Clothesline (C#/WPF port)** — for those who want the same "clothesline" concept on Windows.
+Capture three screenshots of the same app in succession. Drag the second into a document and check that the image is embedded. Remove it from the strip and reopen the document to see whether it depended on a file link. On multiple displays, check where the strip appears.
 
 ## Verdict summary
 - ✅ **Use:** You take lots of screenshots and don't want your desktop piling up; quickly dragging an image into a chat or file is part of your workflow; you want a free, local, privacy-friendly, and notarized tool.

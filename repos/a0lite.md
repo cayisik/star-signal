@@ -55,11 +55,11 @@ Eklentiler küçük Python dosyalarıdır ve çekirdekteki işlevi sarabilir. Ö
 - **Senaryo:** Kendi ölçümün → **Nasıl kullanılır:** On gerçek görevi aynı modelle ve sırayı değiştirerek iki ajanda çalıştır. Başarı, düzeltme süresi ve toplam ücret olmadan yalnız token azalmasına karar verme.
 
 ## Alternatifler
-- **ponytail** — Var olan ajanına yalnız daha az kod yazma alışkanlığı ekleyeceksen.
-- **fcode** — Yalıtımlı komut, masaüstü ve geri alma istiyorsan.
-- **Aider** — Git odaklı ve daha yerleşik kod düzenleme arıyorsan.
-- **mini-swe-agent** — Araştırma için çok küçük, terminal odaklı bir kod ajanı istiyorsan.
-- **Pi** — Daha geniş araç ve eklenti topluluğuna sahip hafif bir terminal ajanı arıyorsan.
+
+- **[FreeHand](https://star-signal.winternai.workers.dev/repos/FreeHand/)** — modele tek bash aracı, ~200 kelimelik prompt ve kendi bağlam yönetimini bırakan minimal ajan harness'i.
+- **[deepseek-harness](https://star-signal.winternai.workers.dev/repos/deepseek-harness/)** — Model, araçlar, oturum kaydı ve hatta ajan döngüsünün bile eklenti (plugin) olduğu, tamamen bileştirilebilir açık kaynaklı bir ajan çalışma zamanı.
+- **[goose](https://star-signal.winternai.workers.dev/repos/goose/)** — tek ajanla kod, araştırma, yazma ve otomasyonu model bağımsız çalıştıran genel amaçlı AI ajanı.
+- **[fcode](https://star-signal.winternai.workers.dev/repos/fcode/)** — Terminal ve masaüstünde aynı kodlama oturumunu sürdüren Rust aracı.
 
 ## Karar özeti
 - ✅ **Kullan:** Okuyabileceğin küçük bir terminal ajanını kendi işine göre değiştirmek istiyorsan.

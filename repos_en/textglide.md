@@ -40,12 +40,6 @@ textglide is a free, open-source add-on that takes over text selection in PDF.js
 - **Scenario:** Staying secure → **How to use:** Use PDF.js 6.2.108 or newer (5.6.83-6.2.107 has GHSA-hq66-cqwq-w95j); the tests ran on 6.5 and, for older installs, 5.7
 - **Scenario:** Highlights and theming → **How to use:** Use `renderHighlightSvg` for saved highlights in the same shape, set colors through `--textglide-color`/`--textglide-opacity`, and enable `marginMarkers: true` for a thin margin bar
 
-## Alternatives
-- **PDF.js's built-in text layer** — if you want no extra dependency; you accept patchwork boxes on equations, drags that stop at blank space, and messy copy
-- **react-pdf** — if you want PDF viewing as React components; text selection still rides on the PDF.js layer, and textglide can sit on top via overlayHost
-- **PDFium-based viewers** — if you need out-of-browser or server-side PDF processing; textglide is browser-only and PDF.js-specific
-- **Your own selection logic** — if simple single-column, equation-free documents are all you render; you build column handling, blank-space-proof drags and clean-copy rules yourself
-
 ## Verdict summary
 - ✅ **Use:** If text selection in your PDF.js viewer breaks on equations, columns or blank space and you want clean paragraph copy from a 31 KB dependency-free add-on — on PDF.js 6.2.108+.
 - ❌ **Skip:** If you require Firefox or real-device touch handles in production; expect selection in scanned (non-OCR) PDFs; or would leave a single-contributor 0.1.x package alone in a critical product.

@@ -46,12 +46,9 @@ DeepSeek Harness (DSH) için yazılmış bir eklenti: DSH'yi "bot ekibine" çevi
 - **Senaryo:** Katkı → **Nasıl kullanılır:** `AGENTS.md`, `CONTRIBUTING.md` ve `SECURITY_MODEL.md`'yi oku; `ds-bot/` altında testleri çalıştır; büyük değişiklikte issue aç.
 
 ## Alternatifler
-- **DSH'nin kendi subagent/workflow'u** — tek oturum içinde paralel iş; kalıcı bot ekibi ve grup hafızası yok.
-- **Claude Code subagents / agent teams** — Claude ekosisteminde benzer ekip fikri; DSH'ye bağlı değil.
-- **CrewAI / AutoGen / LangGraph** — kodla çoklu-ajan orkestrasyonu; daha fazla kontrol, daha fazla kurulum.
-- **MetaGPT / ChatDev** — rol tabanlı yazılım ekibi simülasyonu; üretim aracından çok araştırma.
-- **OpenMausBot / Hermes Bot Mode** — benzer grup/@mention desenleri; DS-Bot bunlardan fikir almış.
-- **Cursor background agents / Codex cloud tasks** — bulut tabanlı arka plan ajanları; yerel veri ve Office desteği yok.
+
+- **[dsh-workflow](https://star-signal.winternai.workers.dev/repos/dsh-workflow/)** — DSH'nin tek seferlik çoklu ajan çağrısını kalıcı ve yönetilebilir iş akışlarına çeviren orkestrasyon katmanı.
+- **[dsh-web](https://star-signal.winternai.workers.dev/repos/dsh-web/)** — DSH Web GUI'yi görev panosu, cron otomasyonu, ajan takımları ve CDP tarayıcı görünümüyle kurumsallaştıran eklenti ailesi.
 
 ## Karar özeti
 - ✅ **Kullan:** DSH kullanıyorsan ve kalıcı bot ekibi/grup sohbeti istiyorsan; Windows'ta kurulum kolaylığı önemliyse; Office üretimi ve MCP yeteneklerini botlara dağıtmak istiyorsan; 0.2 preview olduğunu bilerek geri bildirim vereceksen.

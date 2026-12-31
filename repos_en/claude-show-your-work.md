@@ -47,12 +47,7 @@ Displays images and screen recordings produced by Claude Code directly inside th
 
 Related source — [PRIVACY.md](https://github.com/iamumeransari/claude-show-your-work/blob/af6e50f4fea69b02f1d598823a2f3df8adc9517a/PRIVACY.md).
 
-## Alternatives
-- **Playwright Trace Viewer / HTML report** — if browser-based QA is preferred: mature and persistent, though not in the terminal
-- **iTerm2 imgcat** — if you use iTerm2 and only need to display images (this plugin doesn't work in iTerm2)
-- **kitty icat / chafa / viu** — quick image previews in the terminal without Claude integration
-- **Anthropic's built-in support (pending)** — claude-code issue #2266; if native support lands, part of this plugin may become redundant
-- **Manual workflow (OS screenshot + Preview)** — simple zero-setup option, but no QA automation
+Before sharing the preview, check the edges for private notifications and open project names.
 
 ## Verdict summary
 - ✅ **Use:** If you run Claude Code in a terminal supporting the kitty protocol (Ghostty, kitty, WezTerm, Warp) and want to inspect UI/QA work without leaving the terminal (especially in frontend + Playwright workflows)

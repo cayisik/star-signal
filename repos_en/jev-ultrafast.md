@@ -41,12 +41,12 @@ Important note: according to the README, this idea has now been folded into the 
 - **Adapting to your own scenario:** Test with `examples/run.py --url ... --goal '...'`; tie success to your own verification script (e.g., route/date checks like `examples/flights.py`) rather than trusting the agent saying `DONE`.
 - **Before going to production:** Review the 214 open issues and out-of-scope controls (shadow DOM, iframe, canvas, upload); add post-click state verification and memory/content checks on critical flows.
 
+Change a filter after enumerating page elements. Refresh the list before relying on a previous number to identify the same item.
+
 ## Alternatives
-- **browser-use (built-in ultrafast mode)** — The official continuation of this repo; primary choice for new projects
-- **UMBR-A/BLUE-WIZARD** — A completely local / API-key-free open-source Jev alternative using the same wire format
-- **dennisonbertram/jev-browser** — If you want the same "numbered control table" idea as a standalone library (slower: median 10.1 s)
-- **Playwright / Stagehand + LLM** — If you want to build your own decision logic with full control and broad browser coverage
-- **Browser Use Cloud `bu-ultrafast`** — If you want to proceed with a hosted service without managing infrastructure and browsers
+
+- **[playwright-cli](https://star-signal.winternai.workers.dev/en/repos/playwright-cli/)** — Playwright browser control CLI for coding agents.
+- **[playwright-mcp](https://star-signal.winternai.workers.dev/en/repos/playwright-mcp/)** — Playwright browser automation over MCP.
 
 ## Verdict summary
 - ✅ **Use:** For new products, Browser Use's built-in ultrafast mode; also this repo to study, fork, or prototype narrow single-step form/search flows using the System One / "select, don't write" approach.

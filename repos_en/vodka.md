@@ -40,14 +40,6 @@ VODKA is a standalone Windows x64 compatibility layer forked from `larp` (LarpCi
 - **Manage first-launch wait times:** Pre-translate shaders with `.\vodka.exe prepare-shaders 'F:\Games\Xbox Series Title' --pipelines`; for portable setups, place an empty `vodka-portable.txt` next to `vodka-launcher.exe` and confirm active `LARP_DATA_DIR`/`LARP_CACHE_DIR` paths with `vodka.exe config`.
 - **Mod hygiene:** Copy `.dll`/`.asi` mods into the `mods` folder from trusted sources only, toggle them while the game is closed, and disable mods with `LARP_NO_MODS=1` while troubleshooting. Keep the experimental Linux path (Proton/umu or Wine) in a separate prefix.
 
-## Alternatives
-- **LarpCity (`larpcity/larp`)** — upstream project; if you don't need VODKA's performance/UX additions or want a more mature path on AMD
-- **CNF-larp-GTA-6 (`roystonfernz21`)** — VODKA's source base; if plain console-like behavior and community fixes are enough
-- **Community Enhanced larp (`gamingwithhomie/larp`)** — for users wanting screen effects, save recovery, and stability patches
-- **`vodka-rdna` / `justr4mzi/vodka-amd`** — to pull forward experimental fixes on AMD Radeon cards (still experimental)
-- **Darner (TrustNo1)** — the base for VODKA's keyboard-mouse/aiming and benchmarks; if input/performance focus alone is enough
-- **Waiting for the official PC release** — the only real option if zero legal and stability risk is required
-
 ## Verdict summary
 - ✅ **Use if:** You own an Xbox Series copy of the game, have an RTX Windows PC (ideally 3070+ / 8 GB+), and are an enthusiast familiar with D3D12/SM6.6; you want to try the latest performance, ultrawide/HDR, and turnkey launcher experience; you're willing to track issues via logs/overlay and roll back when needed.
 - ❌ **Skip if:** You cannot legally supply a console copy of the game or have concerns about licensing terms; you want a stable experience on AMD Radeon or Linux (experimental); you want a long-lived/stable game setup despite a single maintainer and 2,000+ open issues; you aren't willing to deal with weekly breaking updates and shader recompilation.

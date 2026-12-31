@@ -39,11 +39,9 @@ Ryze AI'nın yayınladığı 8 adet Claude "skill" (SKILL.md talimat dosyası): 
 - **Kendi bağlayıcınızla karma:** Becerileri yalnızca talimat olarak tutup kendi DataForSEO/GSC MCP sunucunuzla eşleştirmek teknik olarak mümkün; böylece Ryze aboneliğine bağlı kalmazsınız.
 
 ## Alternatifler
-- **google-search-console MCP / GA4 resmi veya açık kaynak MCP sunucuları** — kendi Google kimliğinizle doğrudan, aracı abonelik olmadan çalışmak istiyorsanız
-- **claude-seo (AgriciDaniel)** — MCP bağlayıcısına/aboneliğe bağlı kalmadan daha geniş SEO denetim talimatları ve araçları arıyorsanız
-- **DataForSEO MCP + kendi anahtarınız** — anahtar kelime/backlink/SERP verisini kendi API hesabınızla, aracı markajı olmadan çekmek istiyorsanız
-- **Semrush / Ahrefs** — hazır arayüz, rakip takibi ve ekiple paylaşım öncelikliyse (daha pahalı, Claude içine gömülü değil)
-- **Ryze AI'nın diğer repoları** (`ryze-ai-agent-seo-skills`, `ryze-ai-agent-google-search-console-mcp`) — aynı sağlayıcıdan yalnızca Search Console odaklı daha dar beceri seti yeterliyse
+
+- **[claude-seo](https://star-signal.winternai.workers.dev/repos/claude-seo/)** — Claude Code içinde 26 alt-skill ve 19 ajanla teknik SEO, GEO/AEO ve site denetimi.
+- **[geo-check](https://star-signal.winternai.workers.dev/repos/geo-check/)** — Siteyi arama motorları ve yapay zekâ botları için puanlayan, bağımlılıksız denetim aracı.
 
 ## Karar özeti
 - ✅ **Kullan:** Claude Code ile SEO/GEO analizi yapıyorsan ve Ryze ekosistemine (veya deneme planına) zaten erişimin varsa; ya da becerileri yalnızca Markdown talimatı olarak kendi göstergelerinizle/CSV çıktılarınızla kullanmak istiyorsan. Hazır, okunabilir ve MIT lisanslı akış şablonları arıyorsan.

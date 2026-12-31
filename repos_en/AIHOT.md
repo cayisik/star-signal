@@ -43,13 +43,6 @@ AIHOT is the engine behind the aihot.news AI news site operated by Chinese creat
 - **Brand cleanup:** Before going live, replace `site/site.ts` (name, vertical vocabulary, publish hours), `site/brand/`, `site/pages/`, `mcpPrefix`, and share images with your own brand; otherwise you violate the MIT brand exception.
 - **Agent handoff:** Instruct Claude Code/Codex: "Read AGENTS.md and docs/customize.md, adapt the site to vertical X, then run `npm run typecheck`, `npm test`, `node scripts/smoke.ts`"; `industry/prompts/selection-score.md` is where you'll spend the most time.
 
-## Alternatives
-- **Feedly / Inoreader / Google News** — if you only want tracking and reading without LLM costs or selection calibration
-- **NewsNow** — if you just want a personal "a little bit of everything" trending feed; not AIHOT's target audience
-- **GPT Researcher** — if a one-off deep research report suffices and you don't need a continuously publishing site framework
-- **n8n / Dify + RSS + LLM** — if a low-code, small daily digest flow is enough and you don't want full site/SSR/Admin overhead
-- **Custom Node/Python script + static site** — if you want 3–5 sources, uniform summaries, and low maintenance without AIHOT's 4 containers and calibration loop
-
 ## Verdict summary
 - ✅ **Use:** You're a content/intel team publishing regularly in a vertical; you have the source list and domain sense of "what matters"; you can cover LLM API costs, operate Docker/PostgreSQL, and invest effort in score calibration; and you want a single-source publishing layer that agents can read too.
 - ❌ **Skip:** You're looking for a zero-maintenance news reader app; you don't want LLM costs or key dependencies; you don't want to deal with Chinese UI/docs; you expect a versioned, guaranteed library with regular upstream releases; or statically summarizing just 3–5 RSS feeds is enough.

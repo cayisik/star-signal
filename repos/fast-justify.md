@@ -59,11 +59,8 @@ Son satır bilerek bütün genişliğe yayılmaz. Bir veya iki sözcük kalan sa
 - **Senaryo:** Düzenlenebilir metin → **Nasıl kullanılır:** Kullanıcı yazarken her tuşta bütün sayfayı hesaplama. Düzenleme bitince veya kısa bir duraklamadan sonra yalnız değişen paragrafı yenile.
 
 ## Alternatifler
-- **CSS `text-wrap: pretty`** — Normal web sayfasında daha iyi satır sonu yeterliyse.
-- **Pretext** — Metin ölçme ve satır düzeni için daha geniş bir yol istiyorsan.
-- **Typst** — Amacın doğrudan düzgün PDF belgesi hazırlamaksa.
-- **tex-linebreak** — JavaScript'te aynı satır kırma fikrinin başka uygulamasını sınamak istiyorsan.
-- **Hyphenopoly** — Asıl ihtiyacın yalnız birçok dilde heceleme eklemekse.
+
+- **[good-rag](https://star-signal.winternai.workers.dev/repos/good-rag/)** — Web ve baskıda kelimeleri silmeden satır sonlarını dengeleyen, kötü sarkmaları kırmızı işaretleyen dizgi (typesetting — metni satıra dizme) aracı.
 
 ## Karar özeti
 - ✅ **Kullan:** Kendi metin çizim sistemini yazıyor ve soldan sağa paragrafı dengeli yaslamak istiyorsan.

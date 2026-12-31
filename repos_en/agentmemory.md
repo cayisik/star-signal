@@ -39,13 +39,14 @@ Coding agents (Claude Code, Cursor, Codex, Gemini CLI, OpenCode, Copilot CLI, et
 - **Training the agent to use memory:** Install the 17 native skills into the agent's directory via `npx skills add rohitg00/agentmemory -y` so the agent knows when to call remember/recall.
 - **Security and data location:** v0.9.30+ manual REST calls require `-H "Authorization: Bearer $(cat ~/.agentmemory/secret)"`. Keep data outside the repo with `--data-dir` or `AGENTMEMORY_DATA_DIR`; pass the same directory on every restart.
 
+Test how decisions change across sessions. Save the old test command in one session and replace it in another. Start a fresh session and check which command it recommends and which record it cites.
+
 ## Alternatives
-- **Mem0** — if you want a mature, app-embedded memory API (with cloud/managed options)
-- **Letta / MemGPT** — if you want to embed memory into a full agent runtime where the agent manages its own memory (high lock-in)
-- **claude-mem** — if a lightweight solution for Claude Code only is sufficient
-- **Zep / Graphiti** — if a temporal knowledge graph (validity window for every fact) is the priority
-- **Plain Markdown (CLAUDE.md / AGENTS.md)** — if you want a dependency-free, fully auditable solution; tied for the highest score in an independent benchmark
-- **Byterover / Honcho / deja-vu** — if you prefer lightweight markdown+LLM memory, user-identity-oriented memory, or single-binary transcript indexing, respectively
+
+- **[claude-mem](https://star-signal.winternai.workers.dev/en/repos/claude-mem/)** — memory system that records agent sessions, compresses them with AI, and injects relevant context into subsequent sessions.
+- **[avenoxbeyin](https://star-signal.winternai.workers.dev/en/repos/avenoxbeyin/)** — A "second brain" that turns an Obsidian vault into cited persistent memory for Claude Code / Codex.
+- **[cera](https://star-signal.winternai.workers.dev/en/repos/cera/)** — local-first shared memory for MCP agents with a compact project map, searchable archive and task handoffs.
+- **[atel](https://star-signal.winternai.workers.dev/en/repos/atel/)** — Project-local SQLite logs for coding agents.
 
 ## Verdict summary
 - ✅ **Use:** If you use multiple coding agents and cross-session context loss slows down your daily workflow; if you want local-first, auditable, zero-cost memory; and if you care about inspecting what is remembered via viewer/audit.

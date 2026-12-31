@@ -41,13 +41,7 @@ Arke, Windows 10/11 için Windows Gezgini'nin (File Explorer) yerine geçmeyi he
 - **İndeksli arama:** Tam disk aramasını sık kullanacaksan Ayarlar'dan arama servisini aç; NTFS/ReFS yerel disklerde MFT günlüğü hızlıdır, ağ paylaşımlarında günlük yeniden tarama sınırlarına (2 milyon öğe, anlık görüntü klasörlerini atlama) dikkat et.
 - **Güncelleme disiplini:** Sürüm adaylarıyla (rc) günlük iş makinende deneme; kararlı sürümden kararlı sürüme geç ve sorun çıkarsa Arke'nin otomatik önceki sürüme dönme davranışını bekle (antivirüs engellediyse istisna ekleyip tekrar dene).
 
-## Alternatifler
-- **Windows Gezgini** — sıfır kurulum, sistem entegrasyonu ve kararlılık önemliyse; sorun yaşamaktan çekiniyorsan
-- **Files** — daha olgun, topluluk destekli, eklenti ve bulut entegrasyonu geniş bir alternatif istiyorsan (Arke'nin eksik dediği etiket/derin entegrasyon tam orada)
-- **Everything (voidtools)** — yalnızca ışık hızında dosya adı araması yeterliyse; Arke'nin arama sözdizimi zaten ondan esinlenmiş
-- **Total Commander / Directory Opus / XYplorer** — çift panelli, klavye ağırlıklı, on yıllardır olgunlaşmış ticari klasikler istiyorsan
-- **File Pilot** — aynı yeni nesil hız yarışında alternatif, kapalı kaynak ama Arke'nin ölçümlerinde kıyaslandığı araç
-- **Nautilus/Dolphin/Thunar (Linux)** — Linux'a geçince yerel dosya yöneticisi yeterliyse; Arke Linux'ta yalnızca önizleme
+Toplu taşımayı önce aynı adlı dosyalar içeren iki deneme klasöründe sınayın. Çakışma halinde hangi sürümün korunduğunu kontrol edin.
 
 ## Karar özeti
 - ✅ **Kullan:** Windows 10/11'de Gezgini'nin yavaşlığından ve donmasından sıkıldıysan; büyük/yavaş klasörlerde akıcılığı önemsiyorsan; yeni bir 0.x aracın riskini kabul edip güncellemeleri takip edebiliyorsan; telemetrisiz, AGPL'li, denetlenebilir açık kaynak istiyorsan.

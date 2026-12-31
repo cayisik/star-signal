@@ -41,13 +41,6 @@ Adds 10 vision tools and the `vision-skills` skill to text-only models in DeepSe
 - **Scenario:** UI reconstruction → **How to use:** Build a `/vision-skills` loop of `vision_glance` → `vision_crop`/`vision_trace` → `vision_html_screenshot` → `vision_pixel_diff`, measuring the diff on each pass.
 - **Scenario:** Windows → **How to use:** Pick a writable workspace and leave `storageDir` blank; install Chrome/Chromium/Edge for HTML rendering.
 
-## Alternatives
-- **DSH's built-in `read_image` tool + vision-capable model** — if your model is already multimodal, there's no need for the plugin, Python runtime, or an extra provider.
-- **agent-vision-toolkit (upstream)** — the same visual workflow for non-DSH agents/CLIs; lacks DSH Settings/Artifacts integration.
-- **Tesseract or PaddleOCR** — completely local OCR; no data leaves the machine, but no semantic Q&A or UI restoration.
-- **Playwright + pixelmatch** — deterministic screenshots and pixel diffs; zero model cost, no visual interpretation.
-- **Direct provider API (OpenAI/Anthropic/Gemini)** — fewer layers and full control, though DSH tool/skill integration must be wired manually.
-
 ## Verdict summary
 - ✅ **Use if:** You need visual Q&A, OCR, UI restoration, or GUI coordinates with a text-only DSH model; your DSH version is on the supported list and you've chosen your vision provider intentionally.
 - ❌ **Skip if:** You don't want confidential screenshots sent to the default free service; you're running DSH 0.2.1-rc.5 or an unlisted rc; you expect zero setup and zero cost.

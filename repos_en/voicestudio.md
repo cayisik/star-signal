@@ -44,12 +44,10 @@ A desktop application that generates speech on your own computer without sending
 - **Scenario:** Unstable setup/version → **How to use:** Stay on the stable release (`v0.5.8`) and test betas on a separate machine; if the backend crashes, attach the output of Settings → About → Run self-check (`/system/diagnose`) to the issue — maintainers debug from this output.
 
 ## Alternatives
-- **ElevenLabs** — cloud, commercial, highest naturalness and ready-made voice library; data leaves your machine, paid subscription.
-- **Coqui XTTS v2** — local, multilingual cloning, lightweight and mature; standalone TTS, no dubbing/dictation/audiobook pipeline.
-- **F5-TTS / GPT-SoVITS** — open-source, strong cloning and community; manual setup, no unified UI or dubbing workflow.
-- **Kokoro / Piper** — very fast and small on CPU; no true cloning, dubbing, or voice design.
-- **VoxCPM2 Turkish** ([local analysis](voxcpm2-turkce-ses-tasarimi.md)) — Turkish-focused voice design on a 4 GB card; single-purpose scope, lacks VoiceStudio's multi-engine/pipeline flexibility.
-- **betterwispr for dictation on macOS** ([local analysis](betterwispr.md)) — dictation only; if VoiceStudio's dictation widget suffices, a separate tool is unnecessary.
+
+- **[TTS](https://star-signal.winternai.workers.dev/en/repos/TTS/)** — deep-learning text-to-speech toolkit with XTTS voice cloning and a large zoo of pretrained models.
+- **[voicebox](https://star-signal.winternai.workers.dev/en/repos/voicebox/)** — a local AI voice studio combining voice cloning, TTS, dictation, STT and agent voice output on your own machine.
+- **[voxcpm2-turkce-ses-tasarimi](https://star-signal.winternai.workers.dev/en/repos/voxcpm2-turkce-ses-tasarimi/)** — Turkish TTS tool that designs voices from prompts and runs on a 4 GB GPU.
 
 ## Verdict summary
 - ✅ **Use:** If audio must never leave your machine, if you want cloning + dubbing + dictation + audiobooks in a single interface, if you have an Apple Silicon or NVIDIA machine, and if you want to experiment with engines to dial in your own quality/speed balance.

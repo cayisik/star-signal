@@ -41,11 +41,8 @@ OpenWiki, bir kod deposunu (ya da kişisel bilgi kaynaklarınızı) kodlama ajan
 - **Çoklu depo ve kişisel kullanım:** `~/dev` gibi ortak üst dizinden `openwiki link` ile workspace kur, ajanla `openwiki_search` üzerinden arat. Kişisel wiki için `openwiki personal --init` sonrası `openwiki auth <kaynak>` + `openwiki ingest all`; durumu `OPENWIKI_CONFIG_DIR` ile yedeklenebilir bir dizine taşı.
 
 ## Alternatifler
-- **DeepWiki (Cognition)** — sıfır kurulumla web üzerinden repo wiki'si yeterliyse; kendi deponuza yazılı, kanıta bağlı çıktı istemiyorsanız
-- **repomix / gitingest** — amaç wiki değil, ajan prompt'una tek seferlik bağlam paketi yığmak/sıkıştırmaksa
-- **Düz `AGENTS.md` / `CLAUDE.md` + ajan skill'i** — bağımlılık, token maliyeti ve bakım yükü istemiyorsanız; HN'deki "ince sarmalayıcı" eleştirisinin savunduğu yol
-- **Aider repo map / Sourcegraph** — yalnızca sembol/grafik tabanlı kod erişimi veya kurumsal kod arama gerekiyorsa
-- **Mintlify / Docusaurus + elle yazılmış docs** — çıktı insan dokümantasyonu olacaksa ve ajanın otomatik güncellemesi istenmiyorsa
+
+- **[cera](https://star-signal.winternai.workers.dev/repos/cera/)** — MCP ajanlarına kısa proje haritası, arşiv araması ve görev devri sunan yerel ortak bellek katmanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Kodlama ajanlarınız (Claude Code, Codex, OpenCode vb.) büyük/çok depolu bir kod tabanında bağlamı sık kaybediyorsa; ajanın kendi model oturumunu kullanıp ek maliyet/hesap yönetimi istemiyorsanız; wiki'nin git'te düz Markdown olarak kalmasını, kanıta bağlanmasını ve CI'da güncellenmesini önemsiyorsanız.

@@ -57,12 +57,6 @@ Yakın çekimde kapak kenarındaki küçük yuvarlatmalar ışığın biçimini 
 
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/Mdx2025/prisma-render/blob/0a71834a10b4bb33f41b75ec307cea1378454b02/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [CHANGELOG.md](https://github.com/Mdx2025/prisma-render/blob/0a71834a10b4bb33f41b75ec307cea1378454b02/CHANGELOG.md) ve [docs/testing.md](https://github.com/Mdx2025/prisma-render/blob/0a71834a10b4bb33f41b75ec307cea1378454b02/docs/testing.md).
 
-## Alternatifler
-Ürünün ölçüsü imalat açısından belirleyiciyse OpenSCAD gibi araçlarda boyutlandırmayı korumak önemlidir. Kamera hareketini gözle düzenlemek için Blender daha geniş bir çalışma alanı verir. Prisma ile karşılaştırırken aynı ürün ailesi için bir renk değişikliğinin kaç sahne dosyasına dokunduğunu ölçün.
-
-- **Blender** — görsel modelleme ve kapsamlı animasyon araçları için.
-- **OpenSCAD** — ölçü odaklı katı modelleme öncelikliyse.
-
 ## Karar özeti
 - ✅ **Kullan:** Tek bir ürün tanımından işlemcide farklı katalog görselleri üretmek istiyorsan.
 - ❌ **Kullanma:** Gerçek zamanlı GPU görüntüleme veya yerleşik metinden model üretimi gerekiyorsa.

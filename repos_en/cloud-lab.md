@@ -59,13 +59,6 @@ The engine does not move a photo card. For each screen point it samples cloud de
 - **Scenario:** Adding to a page → **How to use:** Stop drawing when a tab is hidden and continue afterward. A cloud running unseen reduces battery life without helping anyone.
 - **Scenario:** Updating → **How to use:** Do not copy PR #7 directly into a live site. Record both versions with one camera, see brightness and flicker differences and note the patch you use.
 
-## Alternatives
-- **Three.js Sky** — If atmosphere and sun alone are enough.
-- **Blender Cycles** — If you need high-quality clouds that are not real time.
-- **A ready video or image** — If the user will not move the camera.
-- **@takram/three-clouds** — If you want Three.js clouds in a large earth and atmosphere scene.
-- **Spline** — If publishing a small 3D web scene without code is enough.
-
 ## Verdict summary
 - ✅ **Use:** If you want to build an interactive cloud scene in a browser or learn volumetric rendering.
 - ❌ **Skip:** If weak phones are your main target, you need weather simulation, or want assured maintenance.

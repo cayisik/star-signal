@@ -60,10 +60,9 @@ Open a detail controller from a list. On return, check scroll offset, selection 
 **Scope.** We inspected [README.md](https://github.com/ktiays/UiUi/blob/02fb4205e49ebdb05eb595f1b6b293a667ec7e55/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance.
 
 ## Alternatives
-Count existing QML components in migration estimates. SwiftUI benefits Apple-only work. UiUi's gallery is useful when sharing C++ view logic across hosts.
 
-- **Qt Quick** — for QML desktop interfaces.
-- **SwiftUI** — for Swift development on Apple platforms alone.
+- **[rune](https://star-signal.winternai.workers.dev/en/repos/rune/)** — Anomaly's GPU-based native Rust UI framework with its own renderer, text stack, and springs.
+- **[ZeroKit](https://star-signal.winternai.workers.dev/en/repos/ZeroKit/)** — A Swift library for drawing macOS and iOS interfaces directly with Metal.
 
 ## Verdict summary
 - ✅ **Use:** If your C++ team wants to share UIKit-style interactions with Android and the web.

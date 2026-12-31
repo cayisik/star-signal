@@ -58,13 +58,6 @@ III koleksiyonundaki beş saldırı Crownfall, Razor Noon, Slipstitch, Split Sec
 - **Senaryo:** İlk kullanım → **Nasıl kullanılır:** Saldırı oyunda ilk kez açılırken takılıyorsa önceden hazırlama adımını yükleme ekranında çağır. İkinci saldırının akıcı olması ilk takılmayı gizlemesin.
 - **Senaryo:** Vuruş verisi → **Nasıl kullanılır:** Dışa aktarılan işareti oyunun hasar kuralına bağla, süreyi elle ikinci yerde tekrar yazma. Efekt değişince iki kaynağın birbirinden ayrılmasını önlersin.
 
-## Alternatifler
-- **three.quarks** — Three.js içinde genel parçacık sistemi istiyorsan.
-- **Unity VFX Graph** — Unity'de görsel düzenleyiciyle çalışıyorsan.
-- **Effekseer** — Farklı oyun motorlarına efekt taşıyacaksan.
-- **VFX-JS** — Oyun saldırısı değil, web sayfasındaki öğelere küçük gölgelendirici efekti istiyorsan.
-- **Babylon.js Particle Editor** — Parçacığı görsel ayarlarla ve başka web motorunda hazırlamak yeterliyse.
-
 ## Karar özeti
 - ✅ **Kullan:** Three.js biliyor ve saldırı zamanlamasını gerçek kod üzerinden uyarlamak istiyorsan.
 - ❌ **Kullanma:** Hazır karakter, bölüm ve uzun süreli bakım içeren oyun paketi arıyorsan.

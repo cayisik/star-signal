@@ -40,12 +40,7 @@ Turnitout is a tool claiming to lower scores on AI detectors (Turnitin, GPTZero,
 - **Use selectively on code comments:** Test automated comment rewriting on a small branch of production code and review the diff; the "code logic preserved" claim is not independently tested.
 - **Draw the ethical line upfront:** Use it only to vary phrasing in text you wrote yourself or for pre-checks, not to hide AI usage in graded coursework or theses.
 
-## Alternatives
-- **QuillBot / paraphrasing tools** — mature, widely used UI if you just want text paraphrasing (has paid tiers)
-- **Undetectable AI / StealthGPT** — if you want to try commercial "humanizers"; they also offer no independent guarantees
-- **Your own rule/dictionary script (open source)** — if you want a local solution with auditable source code and self-hosting
-- **Human editing / rewriting** — the real, lasting solution; eliminates academic integrity risk
-- **Grammar/style tools (LanguageTool, etc.)** — if your goal is fixing errors and repetition rather than "humanizing" text
+Choose a paragraph of your own containing a direct quote, a percentage, a proper name and a negative statement. Compare the rewrite sentence by sentence. Check that qualifiers limiting the certainty of a finding survive. Losing the word “may” can change the meaning of a research result. If attribution becomes unclear, restore it from the original document. Keeping earlier drafts makes it easier to explain why you accepted a change. Check retention terms before submitting unpublished research or personal information to a public web service.
 
 ## Verdict summary
 - ✅ **Use:** You only want to run a free "lower similarity/AI score" experiment via the web UI on public or non-sensitive text; you accept closed-source code and unverified claims; or you want to test its format-preservation claims (DOCX/LaTeX/code comments) on your own files.

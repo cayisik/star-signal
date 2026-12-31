@@ -40,13 +40,11 @@ ARTEMIS translates natural-language instructions—such as "Open Settings and te
 - **Profile selection:** Use `--profile flash` (fast, cheap) for routine deterministic flows; use `--profile pro` with `--verification-level final` for multi-step flows requiring verification.
 - **Device hygiene:** Track the helper on test devices with `artemis helper status`; if you don't want it installed, set `ARTEMIS_HELPER_AUTO_INSTALL=false` in `.env` (and optionally `ARTEMIS_HIERARCHY_BACKEND=uiautomator`). Use test accounts instead of real user accounts.
 
+On a test device, observe whether automation pauses when a permission dialog appears and which button receives the next tap.
+
 ## Alternatives
-- **Appium** — if you want to keep an existing Selenium/Appium-based, deterministic, battle-tested test infrastructure
-- **Maestro** — if simple, fast, free YAML-based mobile UI flows are enough (zero LLM cost)
-- **mobile-use** — if you want to try the open-source mobile agent framework directly, parts of which ARTEMIS already vendors under `third_party/`
-- **UiAutomator2 / Espresso** — if you only write deterministic, LLM-free tests using Android's native test APIs
-- **DroidRun** — if you want to compare an alternative open-source project exposing Android to agents
-- **AndroidWorld** — not a competitor, a benchmark: for evaluating your own agent on the same tasks as ARTEMIS
+
+- **[freedive](https://star-signal.winternai.workers.dev/en/repos/freedive/)** — an Android assistant that follows voice or text instructions inside apps.
 
 ## Verdict summary
 - ✅ **Use:** You want natural-language automation and exploratory testing on real Android devices; you want to give IDE agents like Claude Code, Codex, or Antigravity phone access via MCP; you're looking for an Apache-2.0, Google-backed starting point; and you can absorb API key costs.

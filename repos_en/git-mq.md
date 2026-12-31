@@ -59,11 +59,8 @@ The project says queue control adds about 40 milliseconds. That is not test time
 - **Scenario:** Weekly summary → **How to use:** Use `git mq stats` for waiting, failures and quarantine. If quarantine grows, repair the test that breaks most often before adding another agent.
 
 ## Alternatives
-- **GitHub Merge Queue** — If your team uses GitHub and its plan supports it.
-- **Mergify** — If you want cloud rules and queue management.
-- **bors-ng** — If you want to study a tested self-hosted merge approach.
-- **GitLab Merge Trains** — If your team uses GitLab and leaves the order to a server.
-- **Trunk Merge** — If a managed queue for several PRs is enough.
+
+- **[git-ai](https://star-signal.winternai.workers.dev/en/repos/git-ai/)** — Server-centric Git for hundreds of coding agents: CAS landing, changeset log, and agent identities.
 
 ## Verdict summary
 - ✅ **Use:** If you test and merge changes from several trusted agents on your own machine.

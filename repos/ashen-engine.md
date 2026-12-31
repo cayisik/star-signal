@@ -42,14 +42,6 @@ Ashen Engine, adım adım kod yazmadan "izleyici ne görsün?" sorusuyla 3D film
 - **Senaryo:** Sistem uygun değilse → **Nasıl kullanılır:** Python 3.14 yoksa `recover_python.ps1` yalnız PowerShell 7 + kullanıcı onayıyla kullanılabilir; OpenGL 3.3 doğrulanamıyorsa render zorlamayın, API ve sahne planlamasıyla sınırlı kalın; yönetici yetkisi, PATH veya sürücü değiştirmeyin.
 - **Senaryo:** Kurumsal/paylaşım öncesi hak kontrolü → **Nasıl kullanılır:** `NOTICES.md` + `WHAT_CAN_I_DO.md`'deki atıf örneklerini kopyala; değiştirdiğin dosyaları işaretle, görselleri CC BY 4.0 atfıyla paylaş, USGS arazi verisi ve harici bağımlılık lisanslarını ayrı taşı.
 
-## Alternatifler
-- **Blender (Python/bpy + CLI)** — Olgun, ücretsiz, doku/hacim/fizik/parçacık dahil çok daha geniş render yelpazesi ve geniş topluluk; ajanla salt kod üretimi yerine sahne dosyası arka plan render'ı yeterliyse bunu seç
-- **Three.js / React Three Fiber + headless Chromium** — Tarayıcı tabanlı 3D sahneleri kodla üretip ekran görüntüsü/ekran kaydı almak istiyorsan; platform bağımsız çalışır
-- **Manim / Motion Canvas** — Animasyon ve matematiksel/teknik anlatım videoları öncelikliyse; sinematik 3D ışık/gölge yerine 2D/vektörel anlatım güçlü
-- **POV-Ray / Mitsuba 3** — Fizik tabanlı offline render ve araştırma kalitesi istiyorsan; Python API ve prosedürel sahne desteği var ama ajan rehberi/GUI yok
-- **Godot / Unity headless** — Oyun motoru seviyesinde gerçek zamanlı 3D ve araç zinciri gerekiyorsa; kurulum daha ağır, ama topluluk ve olgunluk çok daha yüksek
-- **Kendi OpenGL/Python betiğin** — İhtiyaç tek bir sahne/çıktıysa ve motorun sınırlı API'siyle yetinmek istemiyorsan; çekirdek ~600 satır, referans olarak okunabilir
-
 ## Karar özeti
 - ✅ **Kullan:** Windows x64 + Python 3.14 + OpenGL 3.3 ortamın varsa, yerel bir kodlama ajanıyla 5–8 saniyelik prosedürel 3D klipler üretmeyi denemek, küçük bir OpenGL render çekirdeğini okumak/öğrenmek ya da "ajanın izin alarak kurulum ve film üretme" akışına örnek bakmak istiyorsan.
 - ❌ **Kullanma:** Üretim kalitesinde, bakım garantili, çok platformlu bir render altyapısı arıyorsan; macOS/Linux'ta çalışması gerekiyorsa; sesli, doku/hacim/fizik destekli karmaşık sahneler planlıyorsan; iki günlük tek kişilik, rc sürümü kritik işe emanet etmek istemiyorsan.

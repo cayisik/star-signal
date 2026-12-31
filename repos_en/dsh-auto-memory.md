@@ -40,12 +40,12 @@ A plugin for DSH claiming "proactive associative memory." Without waiting for th
 - **Scenario:** Reducing noise → **How to use:** Dial down proactive recall in settings, lower `injectBudgetChars` 8000 → 4000, set `recentDaysInjected: 1`; keep the handoff threshold at 0.75 (host compacts at 0.80).
 - **Scenario:** Auditing → **How to use:** Review deliveries marked H (harmful) in the Recall review tab weekly; scan with `Scan dirty tokens`.
 
+Use the same term with different meanings in two workspaces. Start a new session and ask for its meaning. Check that the answer draws on the right directory’s history without leaking details from the other project.
+
 ## Alternatives
-- **dsh-memento** — If you want a small, approval-gated, SQLite-backed memory with no semantic search claims.
-- **CLAUDE.md / AGENTS.md + manual notes** — The most transparent and cheapest path if you don't want automatic recall.
-- **agentmemory / mem0** — If you need shared multi-agent memory outside DSH.
-- **DSH's own session summary/compact mechanism** — If you only want to solve context overflow.
-- **Official long-term memory** — The README itself notes that this feature is on the way.
+
+- **[dsh-memento](https://star-signal.winternai.workers.dev/en/repos/dsh-memento/)** — Choose this to approve what moves between DSH sessions, limit the memory budget and audit records in local SQLite storage.
+- **[dsh-memory](https://star-signal.winternai.workers.dev/en/repos/dsh-memory/)** — Review information extracted from DSH sessions as linked Markdown files you can inspect by hand.
 
 ## Verdict summary
 - ✅ **Use:** If you're willing to test in a backed-up profile, context continuity across long-running single-machine projects is critical, and you want local, free semantic retrieval.

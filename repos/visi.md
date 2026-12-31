@@ -54,13 +54,6 @@ Uygulaman zaten bildiği olayları avatara iletir. Uzun iş 0,6 saniyeyi geçers
 - **Senaryo:** Performans → **Nasıl kullanılır:** Aynı sayfada tek canlı avatar kullan. Mesaj geçmişindeki eski avatarları durağan görsele çevir ve düşük güçlü telefonda ısıyı ölç.
 - **Senaryo:** Kullanıcı testi → **Nasıl kullanılır:** Beş kişiye yazısız "dinliyor" ve "düşünüyor" kayıtlarını göster. Ayırt edemiyorlarsa animasyonu artırmak yerine açık yazıyı kalıcı yap.
 
-## Alternatifler
-- **Rive** — Karakter ve geçişleri görsel araçta tasarlayacaksan.
-- **Lottie** — Hazır, sabit bir animasyon yetiyorsa.
-- **Basit durum yazısı** — En açık, hafif ve erişilebilir çözüm gerekiyorsa.
-- **Ready Player Me** — Soyut yüz değil, insan benzeri 3B karakter gerekiyorsa.
-- **winkfold** — Ajan durumu değil, kullanıcılar için kararlı avatar lazımsa.
-
 ## Karar özeti
 - ✅ **Kullan:** React ajanının durumunu metne ek olarak sevimli mimiklerle göstermek istiyorsan.
 - ❌ **Kullanma:** Tüm arayüz çatılarını desteklemen, WebGL'siz çalışman veya ciddi kurumsal ton kullanman gerekiyorsa.

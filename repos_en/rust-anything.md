@@ -42,11 +42,8 @@
 - **Scenario:** Safe recording → open the repo in a temporary copy or container, use `--sandbox`, never run `--save-cases` with sensitive data, and point at a test database rather than production.
 
 ## Alternatives
-- **Hand-written PyO3 + maturin / napi-rs / C FFI** — fewer dependencies if you only need a single boundary and don't want record-replay infrastructure
-- **Cython / Numba** — if the gains stay within Python and writing Rust isn't worth it
-- **Direct code-rewriting/transpilation tools** — tools that translate language syntax (e.g., ts2rust-style generators) can be more direct in small projects with existing tests; behavioral verification still falls on you
-- **Your own golden-file/regression tests + `cargo test`** — if the team already has thorough integration tests and doesn't want to learn a new tool; `rust-anything`'s recording layers on top of those tests
-- **Profilers alone (`perf`, `py-spy`, `Clinic.js`)** — if you only want to answer "will it speed up?" without porting
+
+- **[rustify](https://star-signal.winternai.workers.dev/en/repos/rustify/)** — a Mac app for comparing Rust ports with the original program.
 
 ## Verdict summary
 - ✅ **Use:** You're incrementally porting a measured bottleneck to Rust, can collect real caller inputs, and want a team gate proving behavioral parity for agent-written code—especially for unit-level ports in JS/TS/Python/Go/Ruby/Java.

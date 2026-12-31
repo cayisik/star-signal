@@ -57,11 +57,7 @@ Check clock source and timezone when timestamps differ. Adding overlapping durat
 
 **Scope.** We inspected [README.md](https://github.com/samiahraf/proxy-server/blob/b268b7419313b83d1b26f473ab478b2e54b5b63d/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance.
 
-## Alternatives
-For your own services, Uptime Kuma supports direct alert ownership and Blackbox Exporter fits existing metrics. Changing third-party lists complicate service-level comparisons.
-
-- **Uptime Kuma** — for outage alerts on your own services.
-- **Prometheus Blackbox Exporter** — for monitoring approved endpoints in an existing metrics system.
+Read availability alongside the check timestamp and data source. A past success establishes neither current availability nor the confidentiality of traffic sent through the service.
 
 ## Verdict summary
 - ✅ **Use:** If you study list quality and reachability measurements in an authorized lab.

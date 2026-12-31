@@ -42,10 +42,8 @@ A skill that places a single prompt (`skills/ponytail/SKILL.md`) identically acr
 - **Scenario:** Test balance → **How to use:** Don't leave the ladder on its own; ponytail's "one test for branching logic" rule only really holds if the repo enforces lint + tests. Without a test pipeline, "less code" quietly turns into "untested code."
 
 ## Alternatives
-- **andrej-karpathy-skills (in the archive)** — similar "keep it simple" philosophy, with less persona and fewer benchmark claims.
-- **superpowers / TDD-focused skills** — if you want test-first discipline; ponytail limits testing to "risky logic."
-- **Your own `AGENTS.md` rule list** — a 5–10 line "search first, then write" rule delivers much the same effect in most projects without carrying a 13 MB repo.
-- **CodeRabbit / human review for code inspection** — if the real need is "catching what breaks in a diff," tools independent of an agent persona are more reliable.
+
+- **[andrej-karpathy-skills](https://star-signal.winternai.workers.dev/en/repos/andrej-karpathy-skills/)** — A single `CLAUDE.md` file derived from Karpathy's observations on LLM coding.
 
 ## Verdict summary
 - ✅ **Use:** If you work in a codebase where the agent constantly produces unnecessary abstractions/libraries; if you want to back cost and token savings with something measured; if you use Claude Code (for the status band).

@@ -52,11 +52,7 @@ Ollaya runs non-text-generating decision models (models that perform classificat
 
 Related source — [Dockerfile](https://github.com/ollaya-dev/ollaya/blob/1fe5027dd5e01855527b75f73b44c499f6e998dc/Dockerfile).
 
-## Alternatives
-- **Ollama** — for serving general-purpose text-generating LLMs locally when you do not need dedicated decision-model benchmarks/labels.
-- **TypeSafe Jev** — if you want a managed Jev service instead of open models and self-hosting.
-- **ONNX Runtime / llama.cpp** — if you want to build your own model loading and API layer for lower-level control.
-- **Rule-based classifiers** — if you do not want model download/runtime infrastructure for a small number of deterministic rules.
+Reorder the client options and verify that the response maps to the correct label. Check how empty input is handled.
 
 ## Verdict summary
 - ✅ **Use:** If you want to make fast, structured decisions for agents or applications using local/self-hosted open models, or try out a Jev-compatible endpoint.

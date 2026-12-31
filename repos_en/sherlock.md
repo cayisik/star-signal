@@ -43,13 +43,7 @@ Checks a given username against profile URLs across hundreds of sites to answer 
 - **Scenario:** Embedding in your own tool → **How to use:** Pass `site_data` to `from sherlock_project.sherlock import sherlock` and handle `QueryStatus` results; mock the network in tests with `requests_mock`/fixtures and isolate live tests with `@pytest.mark.online`.
 - **Scenario:** Adding a new site → **How to use:** Add an entry to `sherlock_project/resources/data.json` with `url`, `urlMain`, `errorType`, and `username_claimed`; validate with `pytest tests/test_manifest.py` and `--site YeniSite test`, then open a PR.
 
-## Alternatives
-- **Maigret** (39.9k ⭐, MIT, very active) — 5,900 sites, tag/country filters, Tor/I2P, HTML/PDF/GraphML reports, and AI analysis. Choose this over Sherlock if you need depth, reporting, and an up-to-date site list.
-- **Blackbird** (10k ⭐, unlicensed) — username + email across 600+ platforms, AI profiling, PDF/CSV. Good if you want speed and ready-made reports, though the lack of a license creates legal ambiguity for commercial/enterprise use.
-- **WhatsMyName** (3k ⭐) — site dataset + simple verifier. Useful if you don't trust Sherlock's list or want data for your own tool.
-- **social-analyzer** (24.5k ⭐, JS, AGPL) — web UI and API. Good if you want a ready-made service, though the AGPL license imposes distribution restrictions.
-- **holehe** (15.6k ⭐) — checks accounts registered to an email address; a different job. For email-focused rather than username-focused checks, keeping in mind it has been quiet since 2024.
-- **Manual search / Google dorking** — for a handful of targets, the most accurate, lowest-noise, and most defensible approach.
+The same username on multiple sites does not establish common ownership. Separate uncertain matches from confirmed results.
 
 ## Verdict summary
 - ✅ **Use:** For fast initial scans, auditing your own account footprint, training/demos, embedding into a Python pipeline, and projects requiring an MIT license—as long as you're willing to verify results manually.

@@ -46,13 +46,8 @@ Paralı casus yazılımların (Pegasus, Predator, Graphite, Candiru/DevilsTongue
 - **Senaryo:** Güncelleme → **Nasıl kullanılır:** Taramadan önce `--update` ile indikatörleri tazele (ağ kullanır, tarama sırasında değil); `--no-version-check` ile sürüm kontrolünü kapatabilirsin.
 
 ## Alternatifler
-- **MVT (Mobile Verification Toolkit, Amnesty)** — iPhone/Android adli IOC taramasında referans; CLI, daha derin, uzman kullanımına uygun.
-- **AndroidQF** — Android koleksiyon aracı; Zero Breach Toolkit'in Android tarafının ön koşulu.
-- **iMazing Spyware Detector** — iPhone için ticari, kullanıcı dostu; MVT tabanlı.
-- **Objective-See araçları (KnockKnock, TaskExplorer, BlockBlock)** — macOS kalıcılık ve yürütme incelemesi; IOC taraması değil.
-- **Kaspersky KVRT / Malwarebytes / Defender** — genel zararlı yazılım; paralı casus yazılım izlerine özel değil.
-- **iVerify / Lookout** — mobil tehdit savunması; kurumsal abonelik.
-- **Access Now Helpline / Amnesty Security Lab** — insan desteği ve adli yönlendirme; her durumda ilk başvuru.
+
+- **[zero-breach](https://star-signal.winternai.workers.dev/repos/zero-breach/)** — AdFection/Candiru izleri için yerel ve salt-okunur tarama aracı.
 
 ## Karar özeti
 - ✅ **Kullan:** Gazeteci/aktivist/STK çalışanıysan; Windows/macOS/Linux'ta bilinen izleri hızlıca kontrol etmek istiyorsan; AndroidQF/iPhone yedeğin varsa; teknik bilgisi olmayan birine anlaşılır rapor vermek istiyorsan; sonucu uzman değerlendirmesiyle birlikte okuyacaksan.

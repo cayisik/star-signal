@@ -54,12 +54,6 @@ Change the heading or surrounding description without reordering the material. L
 
 **Scope.** We inspected [README.md](https://github.com/cloudspannerecosystem/spannercg/blob/74ada9f2c3754b084ad21ba70c4278d1cb7e2ecc/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [CHANGELOG.md](https://github.com/cloudspannerecosystem/spannercg/blob/74ada9f2c3754b084ad21ba70c4278d1cb7e2ecc/CHANGELOG.md) and [CONTRIBUTING.md](https://github.com/cloudspannerecosystem/spannercg/blob/74ada9f2c3754b084ad21ba70c4278d1cb7e2ecc/CONTRIBUTING.md).
 
-## Alternatives
-Use local references as a control. Split a call chain across repositories and weigh added graph edges against refresh and infrastructure costs.
-
-- **CodeGraph** — evaluate the upstream project for local code exploration.
-- **Find References in your editor** — requires less setup for a symbol in the current project.
-
 ## Verdict summary
 - ✅ **Use:** If agents across teams query the same codebases and someone can maintain the shared index.
 - ❌ **Skip:** If you work in one local repository or need compiler verification for a language that lacks it.

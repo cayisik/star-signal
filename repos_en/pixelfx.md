@@ -41,13 +41,6 @@ pixelfx delivers game effects—fire, explosions, sword slashes, ice, lightning,
 - **Claude Code integration:** `/plugin marketplace add patch-gg/pixelfx` + `/plugin install pixelfx@pixelfx`; search existing effects first with `node tools/list.mjs <keyword>`, as most requests are solved by palette/seed/scale tweaks; for new effects, have the skill generate 3–5 drafts and only bring the chosen one into your game.
 - **Acting with your own character:** Read `windup`, `recovery`, `hits[].t`, and `freeze` from `meta.pixelfx.act` in the JSON; align your character animation start to these timings and freeze the game for `freeze` seconds on impact.
 
-## Alternatives
-- **Sprite Fusion Pixel Art VFX** — 25 MIT effects in the same frame format + an MCP server; if you want fewer but mature effects closer to the original source
-- **Pixelbolt** — commercial/competing tool for agent-assisted effect generation; outperformed pixelfx in some benchmark blocks (vendor's own test)
-- **itch.io / Kenney / Humble pixel VFX packs** — for those wanting fixed sprite sheets with no AI or code
-- **Custom shaders/particle systems (Godot GPUParticles, Unity VFX Graph)** — if you need in-engine real-time effects fully under your control
-- **Hand-written canvas/JS effect code** — if a 244-effect library and Node toolchain are overkill for one or two effects
-
 ## Verdict summary
 - ✅ **Use if:** You want fast, varied, recolorable VFX for a pixel art browser game; you want to generate effects with Claude Code/an agent using the existing 244 effects as reference; an MIT license and engine-agnostic sprite sheet export matter to you; you're eager to read the codebase and write your own effects.
 - ❌ **Skip if:** You need long-term maintenance/API stability and regular release promises; you immediately need sprite sheet export with the premultiplied alpha bug fixed (PR #17 is unmerged); an official Godot/Unity port or npm package is a must; you just want a ready-made asset pack without an AI subscription or visual iteration.

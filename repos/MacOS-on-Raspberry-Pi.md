@@ -55,11 +55,8 @@ Görüntü tarafı ayrıca zordur. Pi'nin grafik birimi macOS'un beklediği büt
 - **Senaryo:** Geri alma → **Nasıl kullanılır:** Kurulumdan önce diskin tam görüntüsünü al. Takas ve systemd değişikliğini yazıp deney bitince kartı temiz sistemle yeniden hazırla.
 
 ## Alternatifler
-- **Raspberry Pi OS** — Pi'yi günlük masaüstü olarak kullanacaksan.
-- **iDroid** — Yalnız temel uyumluluk katmanını inceleyeceksen.
-- **Mac mini** — Desteklenen macOS ve Apple hizmetleri gerekiyorsa.
-- **Asahi Linux** — Tersi yönde, Mac donanımında desteklenen Linux kullanacaksan.
-- **Darling** — Linux'ta macOS programı uyumluluğunu Pi'ye bağlı olmadan araştıracaksan.
+
+- **[pectin](https://star-signal.winternai.workers.dev/repos/pectin/)** — macOS'u Raspberry Pi 5, Compute Module 5 ve Pi 500+'ta sanallaştırmasız, Metal hızlandırmalı çalıştıran deneysel proje.
 
 ## Karar özeti
 - ✅ **Kullan:** İşletim sistemi uyumluluğunu araştırıyor ve bozulabilecek ayrı bir Pi 5 ayırabiliyorsan.

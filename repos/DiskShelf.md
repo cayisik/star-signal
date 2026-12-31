@@ -58,13 +58,6 @@ Disk Weather adı hava durumu gibi görünse de disk doluluk eğilimini gösteri
 - **Senaryo:** Büyük arşiv → **Nasıl kullanılır:** Bütün diski taramadan önce 10 bin dosyalı klasörde bellek kullanımını ölç. Milyonlarca dosya sorusu açık olduğu için küçük klasör sonucunu bütün diske taşıma.
 - **Senaryo:** Karantina → **Nasıl kullanılır:** Taşınan dosyayla çalışan programı aç ve eksik dosya uyarısı olup olmadığını gör. Bir hafta kullanılmayan her dosya gereksiz değildir.
 
-## Alternatifler
-- **WizTree** — NTFS diskte büyük dosyayı hızlı bulmak istiyorsan.
-- **WinDirStat** — Uzun süredir kullanılan açık kaynak disk haritası yeterliyse.
-- **dupeGuru** — Asıl işin yalnız kopya dosyaları ayırmaksa.
-- **SpaceSniffer** — Windows'ta yalnız kutulu disk haritası ve hızlı inceleme yeterliyse.
-- **TreeSize Free** — Klasör boyutlarını daha bilinen ve düzenli bir listede görmek istiyorsan.
-
 ## Karar özeti
 - ✅ **Kullan:** Windows'ta alan artışını izleyip taşıma işlerini tek tek onaylamak istiyorsan.
 - ❌ **Kullanma:** İmzalı kurulum, tek tuşla kalıcı temizlik veya uygulama kapalıyken tarama gerekiyorsa.

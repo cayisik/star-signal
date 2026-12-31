@@ -45,12 +45,6 @@ A React/Ink-based interface that runs DeepSeek Harness (DSH) sessions in the ter
 - **Scenario:** Windows / untrusted repo → **How to use:** After running the exe installer, switch the profile off the `danger-full-access` + `never` defaults; pick a narrower preset with `/permission` and use Plan mode via `Shift+Tab`.
 - **Scenario:** tmux / SSH → **How to use:** Set `set -g allow-passthrough on` (for OSC notifications) and `set -g focus-events on` (for focus reporting); use `DSH_TUI_FORCE_EXTENDED_KEYS=1` for terminals outside the allowlist, or `DSH_TUI_DISABLE_EXTENDED_KEYS=1` on conflicts.
 
-## Alternatives
-- **DSH's built-in web UI (`dsh web`)** — if you want visual diffs, panel layouts, and browser convenience without carrying the TUI's terminal compatibility burden.
-- **Claude Code / Codex CLI** — if you only work with a single provider, dsh-TUI's backend abstraction and profile layer add unnecessary complexity.
-- **tmux + `dsh --profile dsh-tui`** — if you only want session persistence and remote-connection resilience, fewer moving parts suffice.
-- **OpenCode / Aider** — mature terminal coding agents if you don't want to be tied to DSH.
-
 ## Verdict summary
 - ✅ **Use:** If you have an SSH/terminal-heavy workflow, run long sessions, switch between DSH + Claude + Codex and can pin versions, or want to run on Windows without installing Node.
 - ❌ **Skip:** If you plan to move to the DSH `0.3.x` line (peer pins still stop at 0.2.x); don't want to deal with terminal compatibility; would open an untrusted repo with default `danger-full-access` permissions; or rely on the LiangShen preset long term.

@@ -47,12 +47,7 @@ AWS Emulator, 200'den fazla AWS servisinin API'sine yerel olarak cevap veren bir
 
 İlgili kaynak — [Cargo.toml](https://github.com/aws/aws-emulator/blob/91f0f5360c5cb9ecd578e122f5ae585c0f6ed45e/Cargo.toml).
 
-## Alternatifler
-- **LocalStack** — daha olgun, geniş topluluklu ve IAM'a daha yakın davranan emülatör (ücretli kademeleri var) istiyorsan
-- **Moto** — Python testlerinde hafif, kütüphane olarak import edilen sahte AWS istiyorsan
-- **fakecloud** — açık kaynak, LocalStack alternatifi hafif emülatör tercih ediyorsan
-- **Gerçek AWS sandbox hesabı (ephemeral stack)** — IAM, cross-region ve üretim davranışını birebir test etmen gerekiyorsa
-- **AWS'nin kendi test aracı olarak `aws-emulator` + gerçek AWS'yi birlikte kullanmak** — hem hızlı lokalde döngü hem sürüm öncesi gerçek bulut doğrulaması istiyorsan
+Testte kullanılan servis adreslerini kaydedin ve gerçek bulut hesabına istek gitmediğini ağ günlüklerinden doğrulayın.
 
 ## Karar özeti
 - ✅ **Kullan:** Ücretsiz, hesapsız lokalde/CI'da sık deneme yapmak istiyorsan; kullandığın servislerin sadakat skorları iyiyse; Rust'ta embedded izole testler arıyorsan; lisans kısıtı olmayan, resmî AWS desteği olan bir araç istiyorsan.

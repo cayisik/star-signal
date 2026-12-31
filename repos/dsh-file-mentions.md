@@ -52,11 +52,6 @@ Bir isim karışıklığını düzeltmek gerekiyor: **`@dosya` ile bahsetme bu e
 
 İlgili kaynak — [docs/architecture.md](https://github.com/a903067276-rgb/dsh-file-mentions/blob/42adaa70e5afcb94607338ba9c590f12fa28ade7/docs/architecture.md).
 
-## Alternatifler
-- **DSH'nin resmi `@` dosya referansı + markdown linkleri** — composer'dan dosya seçmek ve yan panelde açmak yeterliyse.
-- **Editörde `cmd+click`** — dosya zaten editörde açıksa sohbetten açmaya gerek yok.
-- **Terminalde `open` / `xdg-open`** — ara sıra dosya açmak için eklenti kurmaya değmiyorsa.
-
 ## Karar özeti
 - ✅ **Kullan:** macOS'ta ajan yanıtlarındaki dosya yollarını sık açıyorsan ve resmi linklerin kapsamadığı çıplak yolları tıklamak istiyorsan.
 - ❌ **Kullanma:** Yalnız `@` tamamlaması bekliyorsan (o zaten resmi); büyük metin dosyalarıyla sık çalışıp DOM tabanlı eklentilere güvenmiyorsan.

@@ -48,10 +48,10 @@ Grok Build (`grok`), SpaceXAI'nin terminal tabanlı yapay zekâ kodlama ajanıd�
 İlgili kaynak — [SOURCE_REV](https://github.com/xai-org/grok-build/blob/2bdd1d6a6369de0e8c68132ea4539e9abd9e14a8/SOURCE_REV).
 
 ## Alternatifler
-- **Claude Code** — en zor işler ve en yüksek benchmark puanları önceliğinse (kapalı kaynak, $20/ay'dan başlar)
-- **Codex CLI** — komut sandbox'ı varsayılan açık, maliyet/görev düşük ve ChatGPT planın zaten varsa (o da Apache-2.0 açık kaynak)
-- **OpenCode** — çok sağlayıcılı, tamamen açık kaynak bir TUI istiyorsan
-- **Cursor** — artık Grok Build'in masaüstü uygulaması; editör içinde ajan deneyimi istiyorsan
+
+- **[jcode](https://star-signal.winternai.workers.dev/repos/jcode/)** — Rust ile yazılmış, kaynak verimliliğine odaklı terminal AI coding agent harness'ı.
+- **[lumo-code](https://star-signal.winternai.workers.dev/repos/lumo-code/)** — Terminalde veri maskeleme ve değişiklik inceleme sunan kod ajanı.
+- **[SakanaCode](https://star-signal.winternai.workers.dev/repos/SakanaCode/)** — Terminalde çalışan ve Rust uygulamalarına gömülebilen kodlama ajanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Açık kaynaklı, incelenebilir bir terminal ajanı istiyorsan; Claude Code/Codex ayarlarını ve oturumlarını taşımak istiyorsan; kendi modelinle yerel-first çalıştırmak veya $8'lık giriş planıyla denemek istiyorsan.

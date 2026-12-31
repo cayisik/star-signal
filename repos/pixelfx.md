@@ -41,13 +41,6 @@ pixelfx, oyunlarda kullanılan ateş, patlama, kılıç darbesi, buz, yıldırı
 - **Claude Code entegrasyonu:** `/plugin marketplace add patch-gg/pixelfx` + `/plugin install pixelfx@pixelfx`; önce `node tools/list.mjs <kelime>` ile mevcut efekti ara, çoğu istek palet/seed/ölçek değişikliğiyle çözülür; yeni efektte skill'e 3-5 taslak isteyip yalnızca seçtiğini oyuna al.
 - **Kendi karakterinle acting:** JSON'daki `meta.pixelfx.act` alanından `windup`, `recovery`, `hits[].t` ve `freeze` değerlerini oku; kendi karakter animasyonunu bu sürelerle başlat, temas anında oyunu `freeze` saniye dondur.
 
-## Alternatifler
-- **Sprite Fusion Pixel Art VFX** — aynı kare formatında 25 MIT efekt + MCP sunucusu; daha az ama olgun ve orijinal kaynağa yakın kalmak istiyorsan
-- **Pixelbolt** — ajan destekli efekt üretimi için ticari/rakip araç; kıyaslamada bazı bloklarda pixelfx'ten önde çıktı (satıcının kendi testi)
-- **itch.io / Kenney / Humble pixel VFX paketleri** — AI veya kod istemeden sabit sprite sheet'lerle çalışmak isteyenler için
-- **Özel Shader/partikül sistemi (Godot GPUParticles, Unity VFX Graph)** — motor içi gerçek zamanlı, tamamen kendi kontrolünde efektler gerekiyorsa
-- **Elle yazılmış canvas/JS efekt kodu** — tek-iki efekt için 244'lük kütüphane ve Node araç zinciri fazlaysa
-
 ## Karar özeti
 - ✅ **Kullan:** Pixel art tarayıcı oyununda hızlıca çeşitli ve yeniden renklendirilebilir VFX istiyorsan; Claude Code/ajanla efekt üretip mevcut 244 efektten referans almak istiyorsan; MIT lisans ve motor bağımsız sprite sheet export önemliyse; kod tabanını okuyup kendi efektini yazmaya hevesliysen.
 - ❌ **Kullanma:** Uzun süreli bakım/API stabilitesi ve düzenli sürüm sözü arıyorsan; premultiplied alpha hatası düzeltilmiş bir sprite sheet export'una hemen ihtiyacın varsa (PR #17 birleşmemiş); resmi Godot/Unity portu veya npm paketi şartsa; AI aboneliği ve görsel iterasyon olmadan salt hazır asset paketi istiyorsan.

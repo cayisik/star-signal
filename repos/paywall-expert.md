@@ -40,12 +40,6 @@ Paywall Expert, Claude Code (ve Codex/Cursor gibi ajanlar) içinde çalışan bi
 - **Senaryo:** Aynı fikri ikinci kez test etme riski → **Nasıl kullanılır:** Yeni test öncesi `/paywall-expert log` ile geçmiş kararlarınıza bakın; log aynı klasörde saklanır
 - **Senaryo:** App Store reddini önleme → **Nasıl kullanılır:** Yayın öncesi `/paywall-expert apple` koşturun, ama kural denetimi 23 Aralık 2026 tarihli — güncel kuralları ayrıca doğrulayın
 
-## Alternatifler
-- **Adapty'nin kendi SDK/analitik araçları** — paywall'u kodla sunup deneyleri uygulama içinden koşturacaksan; bu beceri karar hesabı yapar, sunum katmanı değildir
-- **RevenueCat Deneyler / paywall araçları** — çok platformlu (iOS+Android) deney ve satın alma altyapısı tek yerden istiyorsan; kıyas verisi ve HOLD disiplini onlarda hazır gelmez
-- **StoreKit/App Store Connect analitiği** — yalnızca Apple'ın resmî sayıları yeterliyse; ama başabaş ve gereken örneklem hesabını kendiniz yapmanız gerekir
-- **Kendi hesap tablonuz** — veriniz hassassa ajana hiç gitmesin istiyorsan; anlamlılık ve örneklem hesabını elle kurarsınız
-
 ## Karar özeti
 - ✅ **Kullan:** Abonelik uygulamanın fiyat/paywall testine dönüşüme değil net gelire bakarak, hesaplayıcıyla ve HOLD disipliniyle karar vermek istiyorsan; App Store odaklı çalışıyorsan.
 - ❌ **Kullanma:** Google Play ağırlıklı çalışıyorsan (kıyas verisi App Store); sürüm almış olgun bir araç, çok katkıcılı bakım ya da güncel App Review kuralı garantisi bekliyorsan; girdi sayılarından emin değilsen ve hesabı modele sezgisel düzeltmesini bırakacaksan.

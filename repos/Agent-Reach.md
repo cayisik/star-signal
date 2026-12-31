@@ -50,11 +50,6 @@ Agent Reach, tek bir CLI ve agent skill üzerinden web araması/okuması ile You
 
 İlgili kaynak — [agent_reach/cli.py](https://github.com/Panniantong/Agent-Reach/blob/6b0b283ef90c6078ba1e49d84bfd8b1b24b05722/agent_reach/cli.py).
 
-## Alternatifler
-- **Resmî platform API’leri** — izinli, kararlı ve yüksek hacimli veri erişimi gerekiyorsa; bazıları ücretli veya erişim kısıtlı olabilir.
-- **yt-dlp** — YouTube/Bilibili gibi desteklenen kaynaklardan video/altyazı indirmek için daha dar kapsamlı araç.
-- **Playwright MCP / Playwright CLI** — özel web akışlarını tarayıcıdan keşfetmek için; platforma özgü adaptörler Agent Reach kadar hazır değil.
-
 ## Karar özeti
 - ✅ **Kullan:** Birden çok platformdan araştırma amaçlı veri okumayı tek yerel araçla denemek ve her sonucu ayrıca doğrulamak istiyorsan.
 - ❌ **Kullanma:** Kesintisiz/garantili erişim, tüm yorumların eksiksiz alınması, sıfır maliyet veya platform kurallarından bağımsız scraping bekliyorsan.

@@ -55,13 +55,6 @@ Açık Metrica veya SkillCorner verisiyle başlayabilir, bağlantı kesilirse se
 - **Senaryo:** Eksik konum → **Nasıl kullanılır:** Soluk halka çıkan süreyi ayrı işaretle. Oyuncunun gerçekten hızlandığını mı, yoksa takip sisteminin aradaki yeri tahmin ettiğini mi sor.
 - **Senaryo:** Paylaşım → **Nasıl kullanılır:** MP4 yanına veri kaynağı, zaman aralığı ve lisansını yaz. Başka kulüp verisi içeriyorsa dosyayı göndermeden önce maç koordinatlarının kaldığını kontrol et.
 
-## Alternatifler
-- **mplsoccer** — Python'da durağan saha grafiği yapacaksan.
-- **kloppy** — Farklı takip verilerini ortak biçimde okumak istiyorsan.
-- **Profesyonel analiz yazılımı** — Etiketli video, oyuncu bulma ve ekip çalışması gerekiyorsa.
-- **TacticalPad** — Hazır antrenman çizimi ve kulüp taktik panosu, takip verisinden önemliyse.
-- **StatsBomb 360** — Veri sağlayıcının kapsamlı oyuncu konumu ve olay kaydını satın alacaksan.
-
 ## Karar özeti
 - ✅ **Kullan:** Elinde takip koordinatları varsa ve takım hareketini anlaşılır tekrarla göstermek istiyorsan.
 - ❌ **Kullanma:** Yalnız maç videon varsa veya resmî pas ve topa sahip olma istatistiği gerekiyorsa.

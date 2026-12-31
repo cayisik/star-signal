@@ -41,12 +41,8 @@ treg is a tool registry and call proxy that aggregates external services needed 
 - **Check license boundaries upfront:** Free for your own team/internal network; if embedding into a product or SaaS sold to third parties, obtain written permission via `dev@treg.to`.
 
 ## Alternatives
-- **Direct provider APIs / official SDKs** — if you only need 1–2 services and already handle key management, an intermediary layer is unnecessary
-- **MCP servers and the `npx skills` ecosystem (Composio, Pipedream MCP, Zapier MCP)** — if turnkey integration management and OAuth flows are your priority; treg's differentiator is its pay-per-call data provider catalog
-- **A simple self-managed secret manager / gateway (1Password/Infisical + your own proxy)** — if you only want to expose team secrets to agents, a lightweight setup beats a 180 MB platform
-- **OpenRouter (for LLMs)** — if you need model routing; treg aggregates tools and data APIs, not models
-- **API gateways like LiteLLM Proxy / Kong** — if you want enterprise rate-limiting, billing, and observability over your own providers
-- **Direct DataForSEO, Apify, Hunter accounts** — cheaper and more predictable at high single-provider volume without intermediary markups or dependency
+
+- **[monid](https://star-signal.winternai.workers.dev/en/repos/monid/)** — Inspect provider connectors while using a shared balance across multiple paid services.
 
 ## Verdict summary
 - ✅ **Use:** You want agents to run one-off SEO, enrichment, ads, and scraping tasks on a pay-per-call basis without buying subscriptions; you want to consolidate multiple providers behind a single token/proxy and keep team keys centralized and auditable; the self-host license for internal team use meets your needs; and you are ready to keep up with a fast-moving, active project.

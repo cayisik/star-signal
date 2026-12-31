@@ -43,11 +43,9 @@ Kısa video üreticileri için yazılmış, SKILL.md standardına uyan yedi bece
 - **Senaryo:** Ekip kullanımı → **Nasıl kullanılır:** Becerileri repoya klonla, reklam bölümlerini çıkar, kendi marka sesi kurallarınla birleştir ve tek sürümü içeriden dağıt; `npx skills add` ile bırakırsan her ekip üyesi farklı sürüm çeker.
 
 ## Alternatifler
-- **Kendi prompt'un + haftalık analytics CSV** — kendi hesabının verisi, jenerik "viral pattern"den daha değerli; ölçüm zaten elindeyse bu repo gereksiz.
-- **`last30days-skill`** (arşivde) — "şu an ne tutuyor" sorusuna gerçek son 30 günün sinyalleriyle cevap veriyor; algoritma anlatısı yerine taze veri arıyorsan daha doğru araç.
-- **`marketingskills`** (arşivde) — 53 becerilük daha geniş pazarlama kütüphanesi; kısa video tek odağın değilse ve bakımı süren bir set istiyorsan.
-- **`humanizer`** (arşivde) — amaç daha çok üslup/metin doğallığıysa daha dar ve bakımı süren alternatif.
-- **Kendi SKILL.md setin** — 7 beceriden 2'sini (kanca + fikir) alıp kendi niş kurallarına göre yeniden yazmak; uzun vadede en sağlıklısı.
+
+- **[hook-kutuphanesi](https://star-signal.winternai.workers.dev/repos/hook-kutuphanesi/)** — X gönderileri, YouTube başlıkları ve kısa videolar için 82 Türkçe açılış kalıbı ve seçim rehberi.
+- **[instagram-agent-skill](https://star-signal.winternai.workers.dev/repos/instagram-agent-skill/)** — Reels için üç açılışı puanlayıp seçtiğiniz metni süreleri belirlenmiş sahnelere bölmek istediğinizde kullanın.
 
 ## Karar özeti
 - ✅ **Kullan:** Kısa video üretiyorsan ve elinde hazır bir "kanca/senaryo üret" akışı yoksa; İngilizce içerik ya da ABD platform mantığını öğrenmek istiyorsan; bedava, dosya tabanlı ve fork edilebilir bir başlangıç arıyorsan.

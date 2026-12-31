@@ -43,11 +43,9 @@ Claude Code'a kurulan 13 skill (`/ig-reel`, `/ig-viral`, `/ig-caption` … `/ig-
 - **Senaryo:** Humanizer sonrası → **Nasıl kullanılır:** `python3 skills/ig-human/humanize.py draft.txt --report` çıktısını mutlaka oku: sarkan "And!" ve handle/disclosure değişimi gibi kenar hataları geçebilir; `detect.py before.txt after.txt` ile farkı gör ama skoru garanti sanma — dış testte temizlenmiş taslak hâlâ FLAGGED kaldı.
 
 ## Alternatifler
-- **sergebulaev/instagram-skills** (~1.058★, MIT, aktif) — Claude Code + Codex istiyorsan veya Publora ile (üçüncü parti servis üzerinden) yayınlama opsiyonunu; Jake'in seti yazmakla sınırlı.
-- **postzen-dev/instagram-agent-skill** (~119★) — aynı setin PostZen bağlı hâli; gerçek yayın/yorum/DM/analytics istiyorsan, karşılığında servis hesabı + Business/Creator hesabı gerekir.
-- **Jakeschincariol/linkedin-agent-skill** (aynı yazar) — platform LinkedIn ise; 21 formüllü hook + aynı humanizer deseni.
-- **Meta Content Publishing API (resmî)** — otomatik yayın gerçekten şartsa doğru yol bu; Meta geliştirici uygulaması, bağlı Page ve uygulama onayı ister, hiçbir skill bunu sizin için veremez.
-- **Buffer / Later / Metricool gibi zamanlayıcılar** — işin yalnız planlama/zamanlama ise yazım skill'ine gerek yok; içerik üretimini ayrıca yaparsın.
+
+- **[content-skills](https://star-signal.winternai.workers.dev/repos/content-skills/)** — TikTok, Reels ve Shorts için kanca/senaryo/fikir yazdıran yedi parçalık ücretsiz agent skill paketi.
+- **[hook-kutuphanesi](https://star-signal.winternai.workers.dev/repos/hook-kutuphanesi/)** — X gönderileri, YouTube başlıkları ve kısa videolar için 82 Türkçe açılış kalıbı ve seçim rehberi.
 
 ## Karar özeti
 - ✅ **Kullan:** Claude Code'un var (ücretli plan), Reels/caption üreten tek kişilik bir hesabın var ve istediğin şey zayıf hook'u çekimden önce öldürmek, beat/caption lint'i ve swipe araştırması ise. voice.md'yi doldurup her çıktıyı kendin okuyarak basıyorsan değerli.

@@ -41,12 +41,8 @@ Rune, OpenCode ekibinin (Anomaly) Rust ile yazdığı native UI çatısıdır. m
 - **Katkı ve geri bildirim:** PR denemeyin; hatayı/isteği issue olarak, platform + GPU + yeniden üretim adımlarıyla açın, güvenlik açığını `SECURITY.md` üzerinden özel bildirin.
 
 ## Alternatifler
-- **GPUI (Zed)** — masaüstü odaklı, yayınlanmış sürüm/crates.io paketi ve Zed/Delta gibi yıllara dayanan üretim kanıtı istiyorsan; mobil/web kapsamı Rune kadar geniş değil
-- **egui** — olgun, stabil, araç/panel arayüzlerini hızlıca kurmak istiyorsan; native görünüm ve spring odaklı değil
-- **Iced** — Elm mimarisi ve daha oturmuş ekosistemle klasik masaüstü uygulaması istiyorsan
-- **Slint** — deklaratif DSL ve hafif gömülü hedefler istiyorsan (lisans GPL/ticari seçenekli)
-- **Makepad** — canlı shader/`script_mod!` tasarım döngüsü ve mobil kapsam istiyorsan
-- **Tauri / Electron** — web teknolojileriyle mevcut ekibi ve kütüphaneleri kullanmak yeterliyse
+
+- **[UiUi](https://star-signal.winternai.workers.dev/repos/UiUi/)** — UIKit’in arayüz modelini dört platforma taşıyan C++20 çatısı.
 
 ## Karar özeti
 - ✅ **Kullan:** Lisansta MIT istiyorsan ve ajanın UI üzerinde başsız PNG/ağaç doğrulamasıyla çalışacağı bir araç/prototip geliştiriyorsan; git pin yönetimini ve kırıcı değişiklik riskini şimdilik göze alabiliyorsan; Anomaly ekosistemine yakınsan.

@@ -57,13 +57,6 @@ Dışarıdan `.mid`, `.midi` veya `.kar` dosyasını pencereye bırakabilirsin. 
 - **Senaryo:** Ajan bağlantısı → **Nasıl kullanılır:** MCP üzerinden sekiz araç sunuluyor. Önce yalnız durum okuma ve kısa çalma isteğini dene, sonra kamera ile dışa aktarmayı ekle. Ajanın çaldığı sesi duyabilmek için tarayıcı sekmesini açık tut.
 - **Senaryo:** Kaydı karşılaştırma → **Nasıl kullanılır:** Aynı parçayı biri gerçek çalıştan, biri nota programından gelen iki MIDI ile dinle. Ses aynı olsa bile vuruş farkı, dosyanın kalitesini hemen gösterir.
 
-## Alternatifler
-- **Synthesia** — Bağlı piyanoyla etkileşimli ders istiyorsan.
-- **MuseScore** — Asıl ihtiyacın nota yazmak ve düzenlemekse.
-- **MIDIVisualizer** — Eller yerine düşen notalarla hızlı video yeterliyse.
-- **Piano From Above** — Basit düşen notaları bilgisayarda gerçek zamanlı göstermek yeterliyse.
-- **Pianoteq** — Görüntü değil, kendi MIDI klavyenle yüksek kaliteli piyano sesi istiyorsan.
-
 ## Karar özeti
 - ✅ **Kullan:** MIDI parçasını gerçeğe yakın el görüntüsüyle izlemek veya videoya çevirmek istiyorsan.
 - ❌ **Kullanma:** Doğru parmak eğitimi, canlı piyano veya MIDI çıkışı temel ihtiyacınsa.

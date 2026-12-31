@@ -55,9 +55,10 @@ Harp, açık kaynak Warp terminalinin gayriresmî bir fork’udur. Sekme çubuğ
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/dominikmartn/harp/blob/31eed50bae059afca03c0d4989c38af99c667ff1/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [CONTRIBUTING.md](https://github.com/dominikmartn/harp/blob/31eed50bae059afca03c0d4989c38af99c667ff1/CONTRIBUTING.md), [FAQ.md](https://github.com/dominikmartn/harp/blob/31eed50bae059afca03c0d4989c38af99c667ff1/FAQ.md) ve [SECURITY.md](https://github.com/dominikmartn/harp/blob/31eed50bae059afca03c0d4989c38af99c667ff1/SECURITY.md).
 
 ## Alternatifler
-- Warp — resmi ve üretici tarafından desteklenen Warp deneyimi öncelikliyse.
-- Ghostty veya iTerm2 + tmux — ajan farkındalığı yerine olgun terminal, oturum çoğullama ve upstream Warp bulut özelliklerinden bağımsızlık isteniyorsa; ajan durumlarını ayrıca yönetmek gerekir.
-- Zellij veya tmux — platformlar arası/uzak oturum çoğullama önemliyse; Harp’taki özel ajan kenar çubuğunun yerini doğrudan tutmaz.
+
+- **[cmux](https://star-signal.winternai.workers.dev/repos/cmux/)** — AI kodlama ajanları için Ghostty tabanlı macOS terminali.
+- **[omux](https://star-signal.winternai.workers.dev/repos/omux/)** — Mac'te Claude Code ve Codex oturumlarını filo halinde yöneten yerel terminal.
+- **[herdr](https://star-signal.winternai.workers.dev/repos/herdr/)** — kodlama ajanlarının içinde yaşadığı terminal çalışma ortamı.
 
 ## Karar özeti
 - ✅ **Kullan:** macOS’ta birden fazla Claude Code/Codex oturumunu tek görünümde yönetmek isteyen ve erken aşamadaki gayriresmî fork risklerini kabul eden kullanıcılar.

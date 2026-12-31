@@ -40,12 +40,6 @@ iosmux is a single MIT-licensed Rust binary — and MCP (Model Context Protocol,
 - **Scenario:** Shrinking a broken UI flow → **How to use:** Reduce the failing TOML/JSON flow with `iosmux shrink` to a 1-minimal reproducer and run it in CI with JUnit XML; keep secrets out of logs with `type --secret`
 - **Scenario:** Visual QA before shipping → **How to use:** Diff a fresh screenshot against the Figma baseline with `iosmux diff`, report HIG audits and cold-launch TTID/TTFD with `--json`, and preview the signing step with a `ship` dry run first
 
-## Alternatives
-- **idb (Meta's iOS Development Bridge)** — if you want established iOS simulator/device automation on macOS only; no Linux lane or MCP agent profile
-- **go-ios / agent-iphone alone** — if physical-iPhone USB control is all you need; you build the build, lease, QA and Mission Control layers yourself
-- **Maestro / Appium** — if your focus is UI test flows; no simulator fleet, remote xcodebuild or signing pipeline
-- **x86sim alone** — if you only want the VM-less Linux x86 simulator; no multi-lane unification or lock protection from iosmux
-
 ## Verdict summary
 - ✅ **Use:** If you develop iOS from Linux with coding agents and want the one-command loop plus an MCP door; if you will run parallel agents under lease/lock protection and accept the external-tool dependencies.
 - ❌ **Skip:** If you cannot carry the single-maintainer v0.17.x tempo risk; if you work in Xcode on macOS alone; if you would ship to production without reviewing the GPL/PolyForm fleet licences; or if a small toolset is enough.

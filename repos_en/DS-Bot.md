@@ -46,12 +46,9 @@ A plugin built for DeepSeek Harness (DSH) that turns DSH into a "bot team." You 
 - **Scenario:** Contributing → **How to use:** Read `AGENTS.md`, `CONTRIBUTING.md`, and `SECURITY_MODEL.md`; run tests under `ds-bot/`; open an issue before large changes.
 
 ## Alternatives
-- **DSH's built-in subagent/workflow** — parallel work within a single session; no persistent bot team or group memory.
-- **Claude Code subagents / agent teams** — similar team concept in the Claude ecosystem; not tied to DSH.
-- **CrewAI / AutoGen / LangGraph** — code-first multi-agent orchestration; more control, more setup.
-- **MetaGPT / ChatDev** — role-based software team simulation; more research-oriented than production tooling.
-- **OpenMausBot / Hermes Bot Mode** — similar group/`@mention` patterns that inspired DS-Bot.
-- **Cursor background agents / Codex cloud tasks** — cloud-based background agents; no local-first data or Office support.
+
+- **[dsh-workflow](https://star-signal.winternai.workers.dev/en/repos/dsh-workflow/)** — Orchestration layer turning DSH's one-off multi-agent calls into persistent, manageable workflows.
+- **[dsh-web](https://star-signal.winternai.workers.dev/en/repos/dsh-web/)** — Plugin suite turning the DSH Web GUI into a full workstation with a task board, cron automation, agent teams, and CDP browser view.
 
 ## Verdict summary
 - ✅ **Use if:** You use DSH and want a persistent bot team or group chats; easy Windows installation matters; you want to distribute Office generation and MCP capabilities across bots; you're willing to give feedback knowing it's a 0.2 preview.

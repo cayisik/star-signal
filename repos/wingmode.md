@@ -42,10 +42,10 @@ Wingmode, Windows 10/11'de sesle (Ctrl+Space) ya da yazarak verdiğiniz görevi 
 - **Senaryo:** Başka ajana ekran işi delege etme → **Nasıl kullanılır:** `wingmode mcp setup claude-code` ile MCP sunucusunu bağlayın; aynı onay kapısı geçerli kalır, ön izlemeyle başlayıp `wingmode log show --last` ile kim neyi onayladı kontrol edin
 
 ## Alternatifler
-- **OpenAI Skydive** — resmi, imzalı ve tüm ekranı canlı video izleyen deneyim istiyorsan; karşılığında ChatGPT Pro/Business Premium ücreti ve yalnızca OpenAI modelleri (macOS/Windows)
-- **Freefall** — Mac ağırlıklı çalışıyorsan; her adımda ekran görüntüsü + erişilebilirlik metni gönderir, Windows'ta terminal önizlemesiyle tek uygulama odaklı
-- **Opensky** — macOS/Linux/Windows üçünü birden ve imzalı kurulum (0.9.10) istiyorsan; karşılığında Electron ~179 MB ve kaydetilmiş iş akışı tekrarı Wingmode'da yok
-- **DeskDive** — en küçük indirme (~6 MB) ve terminalden ajan motoru yeterliyse; Wingmode'un onay kartları/parola karartma listesi gibi katmanları belgelenmiş değil
+
+- **[echo](https://star-signal.winternai.workers.dev/repos/echo/)** — Windows uygulamalarını sesli veya yazılı komutlarla yöneten masaüstü ajanı.
+- **[TerpPilot](https://star-signal.winternai.workers.dev/repos/TerpPilot/)** — Windows uygulamalarını sesle yöneten masaüstü asistanı.
+- **[OpenUltron](https://star-signal.winternai.workers.dev/repos/OpenUltron/)** — Windows ve Android için sesli asistan ve ekran kontrolü.
 
 ## Karar özeti
 - ✅ **Kullan:** Windows'ta kendi bulut anahtarın ya da yerel modelinle sesle ekran işi yaptırmak istiyorsan ve gönder/öde/sil onayının modelin değil gerçek basışının olmasını şart koşuyorsan; Preview'da başlayıp Live'a kontrollü geçeceksen.

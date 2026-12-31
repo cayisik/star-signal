@@ -54,12 +54,10 @@ omux, birden çok Claude Code / Codex oturumunu tek pencerede toplayan, SwiftUI 
 
 ## Alternatifler
 
-- **Muxy** (muxy-app/muxy, ~2,4B yıldız) — hafif terminal multiplexer'ı; omux 0.12.7'de ondan proje ve ayar taşıyan bir geçiş aracı ekledi, yani denemek tek yönlü değil. Daha olgun ama worktree/PR/diff akışı yok.
-- **cmux** — Aynı işi daha olgun, çoklu terminal/ajan sekmesi yaklaşımıyla yapıyorsan ve worktree/PR entegrasyonu şart değilse.
-- **tmux + git worktree betikleri** — Kendi düzenini kurmuş, arayüz yerine terminalde kalmak isteyenler için; ücretsiz ve taşınabilir, ama durum takibi ve diff incelemesini elle kurarsın.
-- **Claude Code'un VS Code uzantısı** — Bir-iki oturum, kodun yanında yeterliyse; filo yönetimi, worktree ve tarayıcı paneli yok.
-- **Orca / Herdr / Rex** — Aynı problemi çözen diğer yeni araçlar; macOS'a özgü yerel arayüz yerine farklı ergonomi arıyorsan.
-- **Claude Code'un kendi terminal akışı** — Tek oturumla çalışıyorsan ek uygulama gereksiz.
+- **[cmux](https://star-signal.winternai.workers.dev/repos/cmux/)** — AI kodlama ajanları için Ghostty tabanlı macOS terminali.
+- **[harp](https://star-signal.winternai.workers.dev/repos/harp/)** — Claude Code ve Codex oturumlarını tek kenar çubuğunda izleyen macOS terminali.
+- **[herdr](https://star-signal.winternai.workers.dev/repos/herdr/)** — kodlama ajanlarının içinde yaşadığı terminal çalışma ortamı.
+- **[orca](https://star-signal.winternai.workers.dev/repos/orca/)** — birden fazla kodlama ajanını paralel çalıştırıp yönetmeye yarayan açık kaynak ajan IDE'si.
 
 ## Karar özeti
 

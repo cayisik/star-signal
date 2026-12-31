@@ -42,12 +42,8 @@ OpenAI'nin Codex Security komut satırı aracı ve TypeScript SDK'sıdır: kod t
 - **Yamayı körüne merge etme:** `cs patch` çıktısını test/lint'ten geçir; `--mode multi-pass` daha çok token yakar, sadece kritik bulgularda kullan.
 
 ## Alternatifler
-- **Semgrep** — deterministik ve öngörülebilir maliyetli kural tabanlı tarama yeterliyse; 10 katkıcıya kadar ücretsiz katman var
-- **Snyk** — bağımlılık, konteyner ve açık kaynak riski öncelikliyse, olgun ticari destek istiyorsan
-- **GitHub Code Security / CodeQL** — public repolarda ücretsiz, GitHub PR akışına gömülü klasik SAST yeterliyse
-- **Claude Code Security** — Claude ekosisteminde çalışıyorsan benzer ajan tabanlı güvenlik taraması
-- **ZeroPath / Strix** — exploit doğrulamalı, farklı fiyat modeli arayan alternatifler
-- **Mevcut linter + elle güvenlik kontrolü** — AI tarama maliyetine girmeden temel kontroller yeterliyse
+
+- **[security-audit-skill](https://star-signal.winternai.workers.dev/repos/security-audit-skill/)** — kodlama ajanları için çok aşamalı güvenlik denetimi iş akışı.
 
 ## Karar özeti
 - ✅ **Kullan:** Kod tabanına ajan tabanlı bir güvenlik gözü eklemek istiyorsan ve tarama maliyetini ölçüp göze alabiliyorsan; tehdit modeli + doğrulanmış bulgu + yama önerisi akışını CLI/SDK/GitHub Action ile CI'a bağlamak işini kolaylaştırıyorsa; OpenAI/Codex ekosistemindeysen ve Apache-2.0 resmi bir araç arıyorsan.

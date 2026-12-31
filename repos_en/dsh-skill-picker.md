@@ -54,12 +54,6 @@ Adds a ⚡ button next to the DSH Web/Desktop input box; clicking it lists insta
 
 Related source — [docs/extensions.md](https://github.com/a735624258/dsh-skill-picker/blob/8568c0d7311d2c3e35ef964cd7cafaffe25084ed/docs/extensions.md).
 
-## Alternatives
-- **Official `/` completion** — enough if you have only a few skills and remember their names.
-- **Typing `/skill-name` manually** — zero risk, zero setup.
-- **DSH's official skills UI** — if you only need to view installed skills.
-- **Trimming/organizing skills into folders** — solves the root cause of clutter.
-
 ## Verdict summary
 - ✅ **Use if:** You install many skills, struggle to remember their names, and want shared pinning across mobile and desktop.
 - ❌ **Skip if:** You upgrade DSH very frequently; you use a custom skill directory; you want to run with minimal dependencies.

@@ -42,12 +42,12 @@ anti-slop is not a style guide, it's a filter: as an AI agent builds or edits UI
 - **Selective install in sensitive contexts:** Don't install all 7 skills into every repo; pick only those relevant to that project (e.g., only `antislop-code` for a backend repo), reducing the ~52 KB core load and trigger noise.
 
 ## Alternatives
-- **petergyang/no-ai-slop** (archived: `no-ai-slop`) — lighter choice if you only want to strip 20+ AI clichés from written prose without UI/code comment concerns
-- **heydamir/unslop** (archived: `unslop`) — if a single-piece "turn vibecoded UI into product-specific screens" skill for Claude Code/Codex/Antigravity suffices
-- **pbakaus/impeccable** — if you want a deeper design skill: 24 commands, a deterministic 62-rule slop detector, and an editing hook (still has a broad permission surface; security review needed)
-- **Nutlope/hallmark** — if you want from-scratch theme/aesthetic generation + real-browser linting (anti-slop doesn't generate direction, hallmark does)
-- **hardikpandya/stop-slop** — if a single skill doing five-dimension scoring for prose writing alone is enough
-- **Hand-written `CLAUDE.md`/`AGENTS.md` rules** — your own 10–15 item checklist if you want zero dependencies, token overhead, or broad `Bash` permissions
+
+- **[unslop](https://star-signal.winternai.workers.dev/en/repos/unslop/)** — Adapt a generic interface to the product’s actual content and usage.
+- **[hallmark](https://star-signal.winternai.workers.dev/en/repos/hallmark/)** — Pick a starting theme and check the resulting screen against design rules in the browser.
+- **[no-ai-slop](https://star-signal.winternai.workers.dev/en/repos/no-ai-slop/)** — Agent skill that strips 20+ AI writing clichés without flattening the author's voice.
+- **[humanizer](https://star-signal.winternai.workers.dev/en/repos/humanizer/)** — agent writing skill that cleans up formulaic AI phrasing.
+- **[impeccable](https://star-signal.winternai.workers.dev/en/repos/impeccable/)** — Audit the visual hierarchy of an existing interface and apply targeted corrections with separate commands.
 
 ## Verdict summary
 - ✅ **Use:** You continuously generate web UIs/landing pages/copy with an AI agent and "AI smell" keeps returning; you can already define your own design direction with `DESIGN.md`; you want an auditable delivery gate like a PASS/FAIL report; you want to cover 17+ agents with one install; and you don't mind starting with a single-file (`antislop.md`) trial.

@@ -56,9 +56,13 @@ Related source — [agents/code-reviewer.md](https://github.com/addyosmani/agent
 **Scope.** We inspected [README.md](https://github.com/addyosmani/agent-skills/blob/abeb209c43eb9fff62ab078d48c16d8d11d6257c/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [CONTRIBUTING.md](https://github.com/addyosmani/agent-skills/blob/abeb209c43eb9fff62ab078d48c16d8d11d6257c/CONTRIBUTING.md).
 
 ## Alternatives
-- **Superpowers (obra)** — for more sequential and autonomous, reasoning-heavy development workflows; making both frameworks primary routers at the same time can cause command and process conflicts.
-- **Matt Pocock skills** — for clarifying requirements via Q&A and a Claude Code-focused daily toolkit.
-- **In-house team skill collection** — when narrower scope and strict alignment with local standards are desired.
+
+- **[101-percent-of-astra-6.3](https://star-signal.winternai.workers.dev/en/repos/101-percent-of-astra-6.3/)** — 16 Codex skills and a separate Astra profile.
+- **[ECC](https://star-signal.winternai.workers.dev/en/repos/ECC/)** — Configure agent skills, session memory and security checks together.
+- **[superpowers](https://star-signal.winternai.workers.dev/en/repos/superpowers/)** — For teams that want to clarify requirements, write tests first and implement a plan in stages with a coding agent.
+- **[aegis](https://star-signal.winternai.workers.dev/en/repos/aegis/)** — method pack that gives coding agents architectural awareness and evidence-based "done" discipline.
+- **[skills](https://star-signal.winternai.workers.dev/en/repos/skills/)** — small, adaptable agent skills for engineering and workflows.
+- **[tstack](https://star-signal.winternai.workers.dev/en/repos/tstack/)** — Agent skills Theo Browne uses daily: PR creation, multi-model review, and autonomous merge.
 
 ## Verdict summary
 - ✅ **Use:** If you want to standardize testing, security, review, and shipping steps in agent-assisted development—pilot it, tailor it to your team, and pin to a release.

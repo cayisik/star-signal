@@ -44,15 +44,6 @@ Mermaid metnini SVG'ye çeviriyor; ama Mermaid.js'in kendisini kullanmıyor: ken
 - **Senaryo:** SSR → **Nasıl kullanılır:** Sunucuda `render()` ile SVG üretip tarayıcıda `mount()` ile hidrasyonu karşılaştırın; emoji/CJK içeren etiketlerde metin ölçümünü test edin (#124).
 - **Senaryo:** Sürüm yönetimi → **Nasıl kullanılır:** Pele'yi tam sürüme pinleyin, güncellemede `npm test` + görsel regresyon çalıştırın; Mermaid sözdizimi hedef sürümünü (12.1.0) not edin.
 
-## Alternatifler
-- **Mermaid.js** — tam ekosistem, eklentiler ve Mermaid ile birebir çıktı; daha büyük ve yavaş.
-- **D2** — farklı diyagram dili, Go tabanlı derleyici; layout ve tema modeli farklı.
-- **Graphviz** — güçlü otomatik layout; DOT dili, tarayıcı dostu değil.
-- **PlantUML** — UML odaklı, Java sunucu; kurumsal dokümantasyonda yaygın.
-- **Kroki** — çoklu diyagram servisi (Mermaid, Graphviz, PlantUML…); self-host edilebilir, ek servis.
-- **draw.io / Excalidraw** — elle çizim ve düzenleme; otomatik render değil.
-- **Cytoscape.js / vis-network** — interaktif ağ grafikleri; statik diyagram değil.
-
 ## Karar özeti
 - ✅ **Kullan:** Mermaid sözdizimini koruyup daha küçük/hızlı SVG ve CSS ile tema istiyorsan; kullanıcı girdili diyagramlarda güvenlik ve boyut sınırı önemliyse; kendi diyagram setinle görsel farkı test edebiliyorsan; sürüm pinleyip hızlı hareket eden bir 1.x projesini kabul ediyorsan.
 - ❌ **Kullanma:** Mermaid.js ile piksel düzeyinde aynı çıktı gerekiyorsa; Mermaid eklentilerine/directive'larına bağımlıysan; uzun vadeli API garantisi ve çok bakımcı istiyorsan; görsel regresyon testi kuramayacaksan; erişilebilirlik/etkileşim davranışının Mermaid ile aynı olması şartsa.

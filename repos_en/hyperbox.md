@@ -41,10 +41,8 @@ Hyperbox is a free, open-source email client for Linux, macOS and Windows, writt
 - **Scenario:** The undo reflex → **How to use:** Press Z immediately to bring back a thread you archived by mistake; in the "local first, server after" model most mistakes are fixed before they ever reach the server
 
 ## Alternatives
-- **Thunderbird** — if you want a mature, multi-platform client with a wide add-on ecosystem; it is Gecko-based, without Hyperbox's browserless speed or built-in booking links
-- **Mailspring** — if you want the familiar Electron experience across three platforms; it runs inside Chromium and its offline local-first model is not Hyperbox's
-- **Flectar Mail** — if you want another browserless native option; Blitz/Slint-based, without Hyperbox's calendar-plus-booking wholeness
-- **Superhuman** — if paid speed and shortcut polish are mandatory; it is closed, expensive and server-backed — Hyperbox is free, GPL and your mail stays on your device
+
+- **[inboxctl](https://star-signal.winternai.workers.dev/en/repos/inboxctl/)** — A keyboard-driven macOS email client with local search.
 
 ## Verdict summary
 - ✅ **Use:** If you want browserless speed, local-first mail and a one-key flow across Linux/macOS/Windows with several accounts in one window, a calendar and booking links — and you will invest in learning the shortcuts.

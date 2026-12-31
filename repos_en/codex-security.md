@@ -42,12 +42,8 @@ OpenAI's Codex Security command-line tool and TypeScript SDK: scans a codebase t
 - **Don't blind-merge patches:** Run `cs patch` output through tests/linting; `--mode multi-pass` burns more tokens, so use it only on critical findings.
 
 ## Alternatives
-- **Semgrep** — if deterministic, cost-predictable rule-based scanning suffices; free tier up to 10 contributors
-- **Snyk** — if dependency, container, and open-source risk are the priority and you want mature commercial support
-- **GitHub Code Security / CodeQL** — if classic SAST built into GitHub PR workflows (free on public repos) is enough
-- **Claude Code Security** — similar agentic security scanning if you work in the Claude ecosystem
-- **ZeroPath / Strix** — alternatives offering exploit validation and a different pricing model
-- **Existing linters + manual security review** — if baseline checks suffice without taking on AI scan costs
+
+- **[security-audit-skill](https://star-signal.winternai.workers.dev/en/repos/security-audit-skill/)** — a multi-stage security audit workflow for coding agents.
 
 ## Verdict summary
 - ✅ **Use:** You want to add an agentic security eye to your codebase and can measure and accept the scan cost; wiring threat model + validated findings + patch suggestions into CI via CLI/SDK/GitHub Action makes your workflow easier; or you're in the OpenAI/Codex ecosystem and want an official Apache-2.0 tool.

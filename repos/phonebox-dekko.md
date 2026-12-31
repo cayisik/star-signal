@@ -46,11 +46,7 @@ Dekko, çekmedeki eski iPhone, iPad ya da Android telefonu, bilgisayarınızın 
 
 İlgili kaynak — [config.example.json](https://github.com/Aryan-Techie/phonebox-dekko/blob/fbc3f0df92e64ea13c8704063e3d6dbdba9a12eb/config.example.json).
 
-## Alternatifler
-- **PhoneBox (tek başına)** — yalnızca telefon-bilgisayar bağlantısı ve ekran paylaşımı yetiyorsa; Dekko'nun panel sayfaları/ajan listesi katmanı yok
-- **Stream Deck (donanım)** — fiziksel düğmeler ve garantili destek istiyorsan; ücretli donanım ve yazılım bağımlılığı, eski telefon geri dönüşümü yok
-- **Touch Portal** — çok platformlu dokunmatik konsol ve geniş düğme eylemleri gerekiyorsa; hesap/ücret modeli ve Dekko'nun ajan/medya odaklı sayfaları yok
-- **Unified Remote /el yapımı kısayol uygulamaları** — yalnızca ses/fare kumandası yeterliyse; görev, söz ve bekleyen ajan göstergeleri kendi betiklerinize kalır
+Telefondaki paneli döndürün ve bilgisayarda etkin pencere değiştiğinde kısayolların doğru uygulamayı hedeflediğini kontrol edin.
 
 ## Karar özeti
 - ✅ **Kullan:** Çekmedeki eski telefon/tableti Mac, Windows ya da Linux'un yanında ücretsiz, hesapsız bir dokunmatik panele çevirmek; ajan oturumu, görev, medya ve kendi komut düğmelerini tek ekranda görmek ve PhoneBox 0.13'ü kurmak istiyorsan.

@@ -42,11 +42,8 @@ Magnitude is a local inference engine that runs open-weight LLMs (especially ult
 - **Scenario:** Update discipline → **How to use:** Pin the version (0.3.x patches ship fast), scan open issues against your hardware before updating, and keep llama.cpp/Ollama installed as a fallback.
 
 ## Alternatives
-- **llama.cpp** — Widest GGUF/model/hardware coverage and flag-level control; mature, strong community evidence, and often faster on new hardware. Choose it over Magnitude when you want to tune every model by hand.
-- **Ollama** — The simplest "give a model name, it runs" experience and a broad model library; no kernel tuning, MoE SSD streaming, or automatic agent configuration. Choose it when ease of setup and stability come first.
-- **LM Studio** — GUI-focused local runner for human chat; broad model browsing and a graphical interface. Choose it when you experiment on the desktop instead of serving agent traffic.
-- **MLX / mlx-lm** — Raw speed and mature Apple kernels on newer M-series chips; no agent integration or cross-platform support. Choose it when you want the Mac's full performance.
-- **vLLM / SGLang** — Multi-user, high-concurrency production server; Magnitude is for single-user, single-machine use. Choose it when you need server-scale serving.
+
+- **[Edge0](https://star-signal.winternai.workers.dev/en/repos/Edge0/)** — Inference engine that runs 145B/120B sparse MoE models on a single consumer GPU or 64 GB Mac by streaming weights from SSD.
 
 ## Verdict summary
 - ✅ **Use:** On a single-user workstation with Apple Silicon (ideally 16 GB+) or an Ampere+ NVIDIA / Vulkan 1.3 GPU when you want coding agents (OpenCode, Pi, Claude Code, Codex, Cline) on local models; when you want to try MoEs that do not fit in VRAM via RAM/SSD streaming, one-click agent connection, and data staying on the machine under Apache-2.0. Provided you accept pinning versions and falling back to llama.cpp when needed.

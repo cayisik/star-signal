@@ -55,13 +55,6 @@ Apps come in two forms. C apps are built and written with the full system. WebAs
 - **Scenario:** Link permission → **How to use:** Allow only media control for a remote. Do not join it to a server that controls files, terminal and the full computer.
 - **Scenario:** Sharing WASM → **How to use:** Name app version, size and needed figOS version. If the 0.x interface changes, tell users why an old app will not open.
 
-## Alternatives
-- **LVGL** — If you need interfaces across different boards and screen shapes.
-- **ESPHome** — If home automation sensors are the main job.
-- **ZSWatch** — If you want an open watch project with Bluetooth and phone notifications.
-- **Pebble** — If battery life and daily wrist use matter more than a custom desk controller.
-- **M5Unified** — If a small direct C++ app for one M5Stack board is enough.
-
 ## Verdict summary
 - ✅ **Use:** If you want to develop your own small interface on a supported round ESP32-S3 board.
 - ❌ **Skip:** If you need a daily smartwatch, phone notifications or an unchanging app interface.

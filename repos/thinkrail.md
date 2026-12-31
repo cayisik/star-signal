@@ -55,13 +55,6 @@ JetBrains'in incubator projesi olarak yayınladığı, ajan-öncelikli bir IDE. 
 
 İlgili kaynak — [architecture.md](https://github.com/JetBrains/thinkrail/blob/b4e666aede90871c673cd7bc0fd9453296a72ee0/architecture.md).
 
-## Alternatifler
-- **Cursor / Windsurf** — olgun ajan-IDE deneyimi; ticari, JetBrains değil.
-- **VS Code + Copilot / Continue** — mevcut alışkanlıkları koruyarak ajan eklemek.
-- **Zed** — performans odaklı editör, ajan desteği büyüyor.
-- **Claude Code / Codex CLI** — terminal tabanlı ajan; IDE katmanı yok, daha hafif.
-- **JetBrains AI Assistant / Junie** — aynı IDE içinde resmî ajan eklentisi; ThinkRail'e geçiş gerektirmez.
-
 ## Karar özeti
 - ✅ **Kullan:** Ajan-öncelikli IDE deneyimini erken denemek, JetBrains ekosisteminde kalmak ve living specs yaklaşımını görmek istiyorsan; yan projede deneme yapacaksan.
 - ❌ **Kullanma:** Kritik üretim iş akışının merkezine koyacaksan; olgunluk/SLA ve düşük issue sayısı arıyorsan; incubator projelerinin durdurulma riskini alamıyorsan.

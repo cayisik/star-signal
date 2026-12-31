@@ -60,11 +60,8 @@ Yönetim ekranı yalnız uygulama eklemekten ibaret değil: öne çıkarma, gizl
 - **Senaryo:** Güvenli başlangıç → **Nasıl kullanılır:** Yeni uygulamayı ayrı kullanıcı hesabında çalıştır. İnternet, kamera ve dosya erişimini neden istediğini not et; aynı anda birkaç yabancı uygulama kurma.
 
 ## Alternatifler
-- **F-Droid** — Android'de incelenen paket ve güncelleme istiyorsan.
-- **Flathub** — Linux'ta tek yerden Flatpak kurup güncelleyeceksen.
-- **rustyard** — Özellikle Rust ile yazılmış masaüstü araçları arıyorsan.
-- **AlternativeTo** — Yalnız GitHub sürümlerini değil, daha geniş yazılım önerilerini görmek istiyorsan.
-- **Homebrew** — Mac ve Linux'ta kurulum ile güncellemeyi katalogdan daha düzenli yöneteceksen.
+
+- **[rustyard](https://star-signal.winternai.workers.dev/repos/rustyard/)** — Kullandığınız yazılımlara Rust ile yazılmış alternatifler bulan uygulama mağazası.
 
 ## Karar özeti
 - ✅ **Kullan:** Farklı platformlardaki açık kaynak uygulamaları keşfetmek için tek bir başlangıç noktası istiyorsan.

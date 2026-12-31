@@ -40,12 +40,6 @@ Voice Disco · Codex edition is a local music studio that starts from an empty s
 - **Scenario:** Privacy → **How to use:** Turn continuous listening off around private conversation; use the local **H/V** takes when a recording must stay entirely on your computer
 - **Scenario:** Exporting → **How to use:** Before reloading the page, use **Save WAV** in the mixer to render one loop as 48 kHz stereo; a recorded vocal is included if playing, spoken directions are not captured
 
-## Alternatives
-- **Google's original Voice Disco demo** — if you want the official example of the same performance flow; it is not an independent project and you cannot make your own arrangement there
-- **Ableton Live with your own voice-control setup** — if you want a professional DAW with multi-track recording; there is no Codex score editing or reactive visuals
-- **Generative music services such as Suno/Udio** — if producing a full track from text is enough; there is no live microphone input, hand-edited score or local offline play
-- **A local DAW (Reaper) with a MIDI keyboard** — if you can play an instrument and want full control; there is no spoken direction or hum-to-notes conversion
-
 ## Verdict summary
 - ✅ **Use:** If you are on a desktop with Chrome and a signed-in Codex CLI and want to build a disco track live by speaking, humming and singing — keeping private takes local.
 - ❌ **Skip:** If you have no Codex account/plan or no Fast/Ultrafast access; must run on mobile or outside Chrome; or cannot accept nearby sounds going to your account while continuous listening is on.

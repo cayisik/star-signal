@@ -52,12 +52,7 @@ Depo yalnız Blender dosyası değildir. 12 kamerayı filmle yan yana gösteren 
 - **Senaryo:** Kendi binan → **Nasıl kullanılır:** On kilit tarih ve üç kamera seç. Bütün 144 yılı canlandırmak yerine görünür değişim olan anlarla başla.
 - **Senaryo:** Hak denetimi → **Nasıl kullanılır:** `CREDITS.md` içindeki model, doku, fotoğraf ve müziği ayrı satırlara ayır. Tek bir CC BY notunu bütün depoya uygulama.
 
-## Alternatifler
-- **Three.js** — Tarayıcıda etkileşimli mimari sahne istiyorsan.
-- **cinematic-city-blender** — Blender'da genel şehir sahnesi hazırlayacaksan.
-- **BlenderGIS** — Gerçek harita ve arazi verisiyle başlayacaksan.
-- **Heritage 3D arşivleri** — Kurgu film değil, ölçülmüş tarihî yapı verisi arıyorsan.
-- **SketchUp** — Yapım aşamalarını sade kütlelerle hızlı anlatmak yeterliyse.
+İnşaat aşamalarının değiştiği kareleri sabit bir kamera açısından karşılaştırın. Böylece kameranın hareketiyle yapıya eklenen yeni bölümleri ayırabilirsiniz.
 
 ## Karar özeti
 - ✅ **Kullan:** Büyük bir Blender filminin kodla nasıl parçalandığını öğrenmek istiyorsan.

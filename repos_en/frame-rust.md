@@ -58,13 +58,6 @@ Keep Wallpaper Engine beside this app for a first trial instead of deleting it. 
 - **Scenario:** Game test → **How to use:** Open the game you often play, confirm the wallpaper pauses and starts again afterward, and test borderless window mode separately.
 - **Scenario:** Second computer → **How to use:** Check for Wallpaper Engine and image rights there before moving a Workshop library; app settings alone do not carry scene files.
 
-## Alternatives
-- **Wallpaper Engine** — If you want the best compatibility with Workshop scenes.
-- **Lively Wallpaper** — If you want an older open-source choice for video and web backgrounds on Windows.
-- **Rainmeter** — If you only need desktop meters.
-- **ScreenPlay** — If you want another open source wallpaper app for Windows and Linux.
-- **PowerToys** — If you need window layout and system tools rather than moving backgrounds.
-
 ## Verdict summary
 - ✅ **Use:** If you want videos, Live2D and existing scenes in one free Windows app.
 - ❌ **Skip:** If every Workshop scene must match exactly or you need trouble-free Linux support.

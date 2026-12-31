@@ -41,13 +41,6 @@
 - **API anahtarı ve maliyet:** Anahtarlar tarayıcıda kalır, ancak ChatGPT Plus / Google AI Pro aboneliği API kullanımını kapsamaz. Birkaç deneme için kolajı indirip kendi aracında kullanmak daha ucuz.
 - **Kurumsal/telif:** Dağıtım yapacaksan orijinal sitenin (pose/costume/portrait.pages.dev) yeniden dağıtım yasağını oku; kendi sunucunda `PROXY_ALLOWED_ORIGINS` listesini kısıtla ve 1,1 GB'lık görsel arşivini herkese açık yayınlama.
 
-## Alternatifler
-- **Orijinal Japon siteleri (ギア / @giaaibusi)** — çeviriye güvenmek istemiyor, en güncel ve telif açısından birincil kaynağı kullanmak istiyorsan
-- **CharaDB (たき AI)** — yalnız anime kıyafet referansı lazımsa ve 440 setin tamamını etiketiyle arıyorsan
-- **artokun/ComfyUI_PoseGenerator** — topluluğun bağımsız ComfyUI uyarlaması; sadece ComfyUI düğümü istiyor, 1,1 GB depoyu çekmek istemiyorsan (#47'de bağlantılı)
-- **ControlNet OpenPose / DWPose veya 3D poz araçları (Magic Poser, DesignDoll)** — açıyı kendin kurgulamak ve teliften bağımsız üretmek istiyorsan
-- **Civitai / yerel referans panoları (PureRef)** — içerik seçkisini kendi zevkine göre kurmak istiyorsan
-
 ## Karar özeti
 - ✅ **Kullan:** AI karakter/illüstrasyon üretiminde poz, kıyafet ve portreyi ayrı ayrı kontrol etmek isteyen bireysel üreticiysen; ComfyUI + ControlNet Depth akışın varsa ve hazır, Çince etiketli geniş bir referans kütüphanesi eklemek istiyorsan; ~1,1 GB indirmek ve lisans riskini göze almak senin için sorun değilse.
 - ❌ **Kullanma:** Ticari ürün/dağıtım için lisans güvencesi arıyorsan (görseller MIT dışı, yeniden dağıtım yasak); 18+ içerik barındıran depoyu kurumsal veya paylaşımlı cihaza koyacaksan; disk/bant genişliği sınırlıysa ya da yalnız hafif bir ComfyUI düğümü istiyorsan (bağımsız uyarlamaya bak); üretim kalitesini araçtan bekliyorsan (bu bir referans + prompt yardımcısı, model değil).

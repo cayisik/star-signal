@@ -39,11 +39,7 @@ A skill and ready-made painting library that makes Claude Code "draw" scenes in 
 - **Scenario:** Installing into Claude Code → **How to use:** clone the repo to `~/.claude/skills/claude-drawing` and run `pip install -r requirements.txt`; since the repo is large, `git clone --depth 1` is enough.
 - **Scenario:** Adapting a style to a new scene → **How to use:** follow the `SKILL.md` loop: plan the composition, write the script, render, inspect the image, and run 2–4 passes against that style's failure-mode checklist.
 
-## Alternatives
-- **Image-generation models (Midjourney, DALL·E, FLUX, etc.)** — choose these for photorealism or freeform imagery not encoded in scripts; the trade-off is GPU/API cost and non-deterministic outputs.
-- **p5.js / Processing** — if you want vector output and full interactive code control; there is no built-in 83-style library, so you code everything from scratch.
-- **ai-iso-skill / anatomy (in this archive)** — if you only need one kind of drawing (isometric figures or mechanical diagrams), narrower skills carry less overhead; use this repo for a broad illustration suite.
-- **Your own Pillow scripts** — if a single simple shape/graphic is enough, an 83-module library is overkill; if you want style variety and stage recording, this repo gives you a ready-made system.
+Keep the palette fixed when rendering a scene in two styles. Check whether objects remain distinct at thumbnail size.
 
 ## Verdict summary
 - ✅ **Use if:** You want code-generated, style-locked, reproducible illustrations (covers, spot art, draw-on GIFs), want to run offline on CPU, and want the same seed to produce the exact same image.

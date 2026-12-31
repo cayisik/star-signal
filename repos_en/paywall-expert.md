@@ -40,12 +40,6 @@ Paywall Expert is a skill (a reusable instruction pack) that runs inside Claude 
 - **Scenario:** Avoiding a repeat test → **How to use:** Check `/paywall-expert log` before starting a new test; the log lives in the same folder on your machine
 - **Scenario:** Dodging an App Review rejection → **How to use:** Run `/paywall-expert apple` before submitting, but re-check the current rules yourself — the skill's check dates from 23 December 2026
 
-## Alternatives
-- **Adapty's own SDK/analytics** — if you want paywalls served and experiments run from inside the app; this skill makes the decision math, it is not a serving layer
-- **RevenueCat Experiments / paywall tooling** — if you need cross-platform (iOS + Android) experiments and purchase infrastructure in one place; their benchmarks and HOLD discipline are not built in
-- **StoreKit / App Store Connect analytics** — if Apple's official numbers alone are enough; you still compute break-even and required sample size yourself
-- **Your own spreadsheet** — if the data must never reach an agent; you set up significance and sample-size math by hand
-
 ## Verdict summary
 - ✅ **Use:** If you run a subscription app and want ship/hold/rollback pricing calls judged on net revenue by a calculator with a HOLD discipline, App Store first.
 - ❌ **Skip:** If you are Google Play-led (benchmarks are App Store), need a released, multi-maintainer tool with guaranteed current App Review rules, or cannot supply trustworthy input counts for the math.

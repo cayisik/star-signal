@@ -56,9 +56,13 @@ agent-skills, kodlama ajanlarına bir özelliği fikir aşamasından canlıya al
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/addyosmani/agent-skills/blob/abeb209c43eb9fff62ab078d48c16d8d11d6257c/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [CONTRIBUTING.md](https://github.com/addyosmani/agent-skills/blob/abeb209c43eb9fff62ab078d48c16d8d11d6257c/CONTRIBUTING.md).
 
 ## Alternatifler
-- **Superpowers (obra)** — daha sıralı ve özerk, reasoning-heavy geliştirme akışları için; iki çerçeveyi aynı anda ana yönlendirici yapmak komut ve süreç çakışması yaratabilir.
-- **Matt Pocock skills** — gereksinimleri soru-cevapla netleştirme ve Claude Code odaklı günlük araç seti için.
-- **Ekip içi skill koleksiyonu** — daha dar kapsam ve yerel standartlarla tam uyum isteniyorsa.
+
+- **[101-percent-of-astra-6.3](https://star-signal.winternai.workers.dev/repos/101-percent-of-astra-6.3/)** — Codex için 16 beceri ve ayrı bir Astra profili.
+- **[ECC](https://star-signal.winternai.workers.dev/repos/ECC/)** — Ajan becerilerini, oturum belleğini ve güvenlik kontrollerini bir arada yapılandırmak isteyen ekipler için uygun.
+- **[superpowers](https://star-signal.winternai.workers.dev/repos/superpowers/)** — Kodlama ajanıyla gereksinimleri netleştirmek, testleri uygulamadan önce yazmak ve planı adım adım hayata geçirmek isteyen ekipler için uygun.
+- **[aegis](https://star-signal.winternai.workers.dev/repos/aegis/)** — kodlama ajanlarına mimari farkındalık ve kanıta dayalı "bitti" disiplini kazandıran metod paketi.
+- **[skills](https://star-signal.winternai.workers.dev/repos/skills/)** — mühendislik ve iş akışları için küçük, uyarlanabilir agent skills.
+- **[tstack](https://star-signal.winternai.workers.dev/repos/tstack/)** — Theo Browne'un her gün kullandığı ajan becerileri: PR açma, çoklu-model review ve otonom merge.
 
 ## Karar özeti
 - ✅ **Kullan:** Ajanla geliştirme sürecinde test, güvenlik, review ve yayınlama adımlarını ortaklaştırmak istiyorsan; pilotta dene, ekibine göre uyarla ve sürüme sabitle.

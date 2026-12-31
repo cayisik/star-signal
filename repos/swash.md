@@ -54,13 +54,6 @@ Kullanım birinci şahıs oyununa benzer. Fare görüntünün içine tıklanınc
 - **Senaryo:** LFS kontrolü → **Nasıl kullanılır:** Klondan sonra taş dosyasının boyutuna bak. Birkaç yüz baytlık metin görüyorsan gerçek model inmemiştir.
 - **Senaryo:** Ses → **Nasıl kullanılır:** Tarayıcı ilk etkileşimden önce sesi engelleyebilir. "Sesi aç" düğmesini görünür tut ve ses olmadan da deneyimin anlaşılmasını sağla.
 
-## Alternatifler
-- **Three.js Water** — Yalnız hareketli su yüzeyi gerekiyorsa.
-- **watershed** — Etkileşimsiz doğa filmi görmek istiyorsan.
-- **Blender Mantaflow** — Çevrimdışı ve daha denetimli sıvı sahnesi hazırlayacaksan.
-- **WebGL Water** — Evan Wallace'ın daha küçük su yüzeyi örneğiyle temel yansımayı öğrenmek yetiyorsa.
-- **Taichi** — Su ve kum hesabını Python'dan araştırıp tarayıcı gösterisini ikinci plana bırakacaksan.
-
 ## Karar özeti
 - ✅ **Kullan:** WebGPU destekli cihazda kum, su ve sesi birlikte araştırmak istiyorsan.
 - ❌ **Kullanma:** Bütün tarayıcıları desteklemen veya bilimsel kıyı benzetimi yapman gerekiyorsa.

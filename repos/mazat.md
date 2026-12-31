@@ -55,11 +55,8 @@ Mazat, oyunlar için Chibi, Anime veya PS2 tarzında iskeletli karakter hazırla
 - **Senaryo:** Lisans listesi → **Nasıl kullanılır:** Dışarıdan eklenen saç, logo ve doku için kaynak ve izin yaz. Mazat ile üretmek, üçüncü taraf parçayı MIT lisansına dönüştürmez.
 
 ## Alternatifler
-- **VRoid Studio** — Anime saç ve yüzünü daha ayrıntılı çizeceksen.
-- **humanoit** — Gerçekçi beden, giysi kalıbı ve daha geniş çıktı istiyorsan.
-- **Blender** — Özgün karakter geometrisini elle kuracaksan.
-- **CharMorph** — Blender içinde açık kaynak insansı biçim ve karakter düzenlemek istiyorsan.
-- **MakeHuman** — Daha gerçekçi temel bedeni ücretsiz araçta hazırlayacaksan.
+
+- **[humanoit](https://star-signal.winternai.workers.dev/repos/humanoit/)** — Tarayıcıda 3B karakter, saç ve giysi tasarımı.
 
 ## Karar özeti
 - ✅ **Kullan:** Oyun için üç hazır tarzdan birinde hızlı ve düzenlenebilir VRM karakter istiyorsan.

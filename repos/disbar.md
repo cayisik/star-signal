@@ -58,13 +58,6 @@ Disbar'ı bir temizlik aracı olarak düşünmek hatalı olur. Rahatsız eden ek
 - **Senaryo:** Güvenilmez uygulama testi → **Nasıl kullanılır:** Listeye eklemediğin ikinci bir aracı çalıştırıp uyarısının gerçekten geldiğini gör. Yalnız tanıdığın pencere düzenleyicide deneme yapmak, "sadece bilinmeyenlerde göster" ayarının çalıştığını kanıtlamaz.
 - **Senaryo:** Geri dönüş → **Nasıl kullanılır:** Kaldırmadan önce hangi göstergeyi seçtiğini yaz. Menüdeki kaldırıcıdan sonra Sistem Ayarları'nda erişimi kapat ve eski işaretin geri geldiğini kontrol et.
 
-## Alternatifler
-- **macOS varsayılanı** — Her kullanımı açıkça görmek önceliğinse.
-- **İzni kaldırmak** — Uyarıyı çıkaran uygulamaya artık ihtiyacın yoksa.
-- **Ice** — Sorun güvenlik işareti değil, genel menü çubuğu kalabalığıysa.
-- **Hidden Bar** — Göstergeyi yok etmek değil, bütün menü simgelerinin sırasını düzenlemek istiyorsan.
-- **Bartender** — Uygulama yetkisine karışmadan menü çubuğu simgelerini düzenlemek için ücretli araç arıyorsan.
-
 ## Karar özeti
 - ✅ **Kullan:** Kişisel Mac'inde güvendiğin araçların tekrarlanan uyarısını azaltıp diğerlerini görünür tutacaksan.
 - ❌ **Kullanma:** Şirket yönetimindeki Mac kullanıyorsan veya güvenlik göstergelerinden hiçbirini kaçırmak istemiyorsan.

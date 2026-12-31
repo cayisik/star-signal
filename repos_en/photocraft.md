@@ -46,10 +46,8 @@ PhotoCraft is a "clean-room" rewrite of Adobe Photoshop: menus, shortcuts, panel
 Related source — [ACCESSIBILITY.md](https://github.com/storytold/photocraft/blob/6b06462afe9f6871aa33aaf60be83b26f4c0d745/ACCESSIBILITY.md).
 
 ## Alternatives
-- **GIMP / Krita** — if you want mature, reliable open-source editing for daily work (especially painting/RAW)
-- **Photopea** — if you want to work with PSDs in the browser with no install; mature for years, with an online subscription tier
-- **Affinity Photo** — professional, one-time-purchase Photoshop alternative (via Wine on Linux)
-- **Adobe Photoshop** — if Camera Raw, generative AI, plugin ecosystem, and pixel-for-pixel parity are non-negotiable
+
+- **[Compositor](https://star-signal.winternai.workers.dev/en/repos/Compositor/)** — Open-source, Photoshop-style layered image editor built for Apple silicon Macs.
 
 ## Verdict summary
 - ✅ **Use:** You want to try a free, offline editor with a Photoshop layout, inspect PSD structure, script batch basic edits via CLI/MCP, or contribute to a Rust/WASM editor architecture.

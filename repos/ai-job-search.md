@@ -50,12 +50,7 @@ Claude Code'u tam kapsamlı bir iş başvuru asistanına dönüştüren şablon 
 
 İlgili kaynak — [SETUP.md](https://github.com/ai-job-search-dev/ai-job-search/blob/6af107c30b3b57598b7fd68990655924734b337f/SETUP.md).
 
-## Alternatifler
-- **Standart AI sohbet + manuel düzenleme** — birkaç başvuru yapacaksan bu kurulum gereksiz
-- **Teal / Rezi gibi SaaS araçları** — kurulum istemeyen, tarayıcıdan çalışan; ama veriniz onlarda ve ücretli plan gerekebilir
-- **ResumeLM benzeri CV ajanları** — sadece CV/ön yazı üretir; tarama, takip, mülakat boyutu yok
-- **Kendi Claude Code skill'ini yazmak** — aynı fikrin tek kişilik, basit versiyonu; bakım tamamen size kalır
-- **Codex/Antigravity içinde kullanmak** — portal skill'leri hazır çalışır; tam workflow upstream'de desteklenmiyor, fork gerekir
+Aynı özgeçmişten iki farklı ilana başvuru hazırlarken çıktıları yan yana okuyun. Şirket adlarını, iş tarihlerini ve başarı rakamlarını asıl belgelerle karşılaştırın. İlanda istenen becerilerin yanlışlıkla geçmiş deneyim gibi yazılmadığından emin olun.
 
 ## Karar özeti
 - ✅ **Kullan:** Ciddi ve düzenli bir iş arama sürecindeysen, Claude Code aboneliğin varsa ve her başvuruyu ilana özel hazırlamak istiyorsan; ayrıca ajan tabanlı iş akışı mimarisini öğrenmek isteyenler için.

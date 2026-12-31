@@ -41,11 +41,10 @@ goose, kod önerisinin ötesine geçen açık kaynaklı bir AI ajanı: komut kur
 - **Senaryo:** Ekip dağıtımı → **Nasıl kullanılır:** "Custom distro" ile ön ayarlı sağlayıcı/eklenti/markalama tanımla; yeni kullanıcılar sıfırdan kurulum yerine hazır dağıtımı alsın.
 
 ## Alternatifler
-- **OpenCode** — Yalnız terminalde kod odaklı, hafif bir açık kaynak ajan istersen; kod dışı genel iş/masaüstü tarif ekosistemi goose kadar geniş değil.
-- **Claude Code** — Tek satıcıda en cilalı deneyim, onay kapıları ve maliyet raporu hazır istersen; model seçimi Claude ile sınırlı ve kapalı kaynak.
-- **Codex CLI** — OpenAI modeli + işletim sistemi düzeyinde sandbox ile güvenli kod koşumu istersen; OpenAI-merkezli, kod dışı kullanım goose gibi değil.
-- **OpenHands** — Birden çok ajanı tek panelden izlemek, Slack/GitHub tetiklemek, ekip planı (ücretli) almak istersen; en ağır seçenek.
-- **Aider / Cline** — Editör/terminal içinde her adım onaylı, çift programlama istersen; gömme (ACP) ve tarif zamanlama goose'un odağı değil.
+
+- **[a0lite](https://star-signal.winternai.workers.dev/repos/a0lite/)** — Python standart kütüphanesiyle çalışan terminal ajanı.
+- **[deepseek-harness](https://star-signal.winternai.workers.dev/repos/deepseek-harness/)** — Model, araçlar, oturum kaydı ve hatta ajan döngüsünün bile eklenti (plugin) olduğu, tamamen bileştirilebilir açık kaynaklı bir ajan çalışma zamanı.
+- **[Octop](https://star-signal.winternai.workers.dev/repos/Octop/)** — tek süreçte web konsolu, CLI, IM kanalları ve zamanlanmış görevleri çalıştıran çok kullanıcılı, kendi sunucunda barındırılan AI asistan platformu.
 
 ## Karar özeti
 - ✅ **Kullan:** Model bağımsız, kod + araştırma + otomasyonu tek ajanda toplamak, MCP eklentileri ve paylaşılabilir tarifler kullanmak, masaüstü/CLI/ACP üçünü birden almak veya kendi dağıtımını çıkarmak istiyorsan.

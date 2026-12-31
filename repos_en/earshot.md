@@ -42,13 +42,6 @@ earshot makes sounds for a coding agent and listens to what it made: the agent's
 - **Scenario:** Offline/privacy → **How to use:** Pre-download models with `earshot doctor --fetch`, then run with `EARSHOT_OFFLINE=1`; if the cache corrupts the tool errors instead of silently re-downloading
 - **Scenario:** Agent integration → **How to use:** Register the MCP server with `EARSHOT_THREADS=3` and raise the client timeout for the first model load; pass any LLM-critique API key via the environment, never a committed file
 
-## Alternatives
-- **music-skill** — if you want instrumental music (MIDI/stems/loops) rather than sound effects
-- **Freesound plus your ears** — if you want human selection from a recorded-sound library; trade-off is no agent integration or deterministic code output
-- **CLAP/AST directly** — a lower-level route; you build the measurement, verdict and catalogue layers yourself
-- **iZotope RX** — if you want professional audio repair with a GUI; trade-off is price, no agent-friendliness and no code output
-- **Sonic Pi / SuperCollider** — if you want code-based synthesis; trade-off is no ready catalogue, listening model or agent measurement layer
-
 ## Verdict summary
 - ✅ **Use:** If an agent-driven game, app or film workflow needs interface and foley sounds from plain words, sounds the catalogue lacks built from recorded parts, CPU-only local running, and measurable sync/fit checks automated.
 - ❌ **Skip:** If you expect it to work directly from non-English requests; if you expect the agent to make creative sound-design decisions (taste, brand tone, mood), need speech/singing/melodies or music composition (only three short loops), critical content above 14 kHz, or a GUI sound editor.

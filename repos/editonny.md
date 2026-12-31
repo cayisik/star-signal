@@ -52,9 +52,11 @@ editonny, Claude Code veya Codex’e doğal dille talimat vererek video düzenle
 İlgili kaynak — [PRODUCT.md](https://github.com/soumatheusgomes/editonny/blob/49714f2fba6eafb76b903376e1fe9f50b685506a/PRODUCT.md).
 
 ## Alternatifler
-- DaVinci Resolve — profesyonel, görsel arayüzlü ve manuel zaman çizelgesi kontrolü gerektiğinde.
-- Shotcut veya Kdenlive — açık kaynak masaüstü kurgu araçlarıyla geleneksel düzenleme tercih edildiğinde.
-- FFmpeg — arayüz veya ajan yerine betiklerle tekrarlanabilir dönüşüm/kesme işleri gerektiğinde.
+
+- **[Concat](https://star-signal.winternai.workers.dev/repos/Concat/)** — Kurguyu yerel bir zaman çizelgesinde yapıp bazı işlemleri MCP üzerinden ajana bırakmak istiyorsanız.
+- **[scarlet](https://star-signal.winternai.workers.dev/repos/scarlet/)** — sohbetle kurgu yapıp her değişikliği orijinaliyle karşılaştırmanı sağlayan açık kaynak AI video editörü.
+- **[toolkit-video-ia](https://star-signal.winternai.workers.dev/repos/toolkit-video-ia/)** — Claude Code'u yerel video editörüne çeviren, 106 hazır tarzı kopyalayıp uygulayan İspanyolca ajan kiti.
+- **[ffmpeg-skill](https://star-signal.winternai.workers.dev/repos/ffmpeg-skill/)** — kodlama ajanlarına yerel FFmpeg ile video kurgulama, altyazı ve platform çıktısı veren Agent Skill.
 
 ## Karar özeti
 - ✅ **Kullan:** Yerel işlemeyi tercih ediyor, Claude Code/Codex kullanıyor ve kurulum/çıktı kontrolünü kendin yapabiliyorsan.

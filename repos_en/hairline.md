@@ -49,14 +49,6 @@ Fine-line isometric figures designed for use as hero visuals or documentation ac
 
 Related source — [registry/build.mjs](https://github.com/lucasmarkes/hairline/blob/034f4bf9902c6adcf3cf39d82f85e6010cb4e094/registry/build.mjs).
 
-## Alternatives
-- **Rive** — interactive vector animation; designer-friendly, requires a runtime dependency.
-- **Lottie** — plays After Effects animations; file size and licensing considerations.
-- **Spline** — 3D scenes; heavier, WebGL-based.
-- **Aceternity/Magic UI** — prebuilt React animation components; generally flashier.
-- **Hand-coded CSS/SVG** — full control; time-consuming.
-- **Three.js** — true 3D; if you need more than this library's isometric illusion.
-
 ## Verdict summary
 - ✅ **Use it:** If you're looking for a lightweight, accessible, animated visual for landing pages/docs; using React/Next or vanilla DOM; the fine-line isometric aesthetic fits your brand; and zero dependencies matter.
 - ❌ **Skip it:** If you expect data/diagram storytelling; require long-term active maintenance (no commits in 3 weeks, single contributor); need the visual to render on SSR's first paint; or need non-5:4 aspect ratios or completely custom illustrations.

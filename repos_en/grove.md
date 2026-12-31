@@ -61,11 +61,7 @@ A receipt can establish which answer was recorded and when. It cannot make an er
 
 **Scope.** We inspected [README.md](https://github.com/charles-grove/grove/blob/955e48fa957c782dba23b58ce388c95695663fc1/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance.
 
-## Alternatives
-Document search can suffice for reference questions. With changing instructions, an external promptfoo evaluation set can catch regressions after Grove corrections.
-
-- **AnythingLLM** — when document chat is the priority.
-- **promptfoo** — for comparing prompts in automated tests.
+Keep near-duplicates of the same correction out of the evaluation set. Test revised instructions on a previously unseen task.
 
 ## Verdict summary
 - ✅ **Use:** If you want to track how corrections change tool instructions for recurring tasks.

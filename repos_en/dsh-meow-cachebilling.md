@@ -48,11 +48,6 @@ Reads the `usage` field (`input`, `cacheRead`, `cacheWrite`, `output`) from each
 
 Related source — [lib/client.js](https://github.com/Phant0Meow/dsh-meow-cachebilling/blob/20cda6217c1e85a98cc36e0f93854375cfbb02c9/lib/client.js).
 
-## Alternatives
-- The provider's own console and invoice — the only source of truth when exact amounts matter; lacks per-turn breakdowns.
-- Other billing plugins under the `dsh-plugin` tag — per the README, they do not break out the cache line item separately.
-- Cost tracking in a proxy such as LiteLLM — better suited when routing multiple providers through a single gateway.
-
 ## Verdict summary
 - ✅ **Use if:** You want to see cache costs to decide "when to close the window" and can commit to keeping the price table updated.
 - ✅ **Use if:** You work with a third-party relay and a rough order-of-magnitude estimate is enough.

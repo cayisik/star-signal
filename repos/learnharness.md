@@ -42,13 +42,6 @@ LearnHarness (Electron + Next.js) açık kaynak bir masaüstü uygulaması; bir 
 - **PDF/ders notu çalışması:** Notları pencereye sürükle veya ataçla; ajan slayt figürlerini kırpıp ok işaretli görsel anlatım üretebiliyor — kritik iddiaları orijinal PDF'ten karşılaştır.
 - **Geliştirme/plugin:** `npm ci && npm run plugins:setup && npm run dev` sonrası sistem prompt'larını düzenleyerek dene; kendi plugin'ini `docs/plugin-authoring.md` ve `examples/plugins/` şablonundan başlat, `npm test` fixture/fake provider'larla gerçek API anahtarı harcamaz.
 
-## Alternatifler
-- **Kendi prompt'unuz + ChatGPT/Claude/DeepSeek** — tek seferlik bir konuyu anlamak istiyorsan, grafik/oturum takibi gerekmiyorsa: kurulumsuz ve daha basit
-- **Khanmigo / Brilliant / Duolingo** — hazır ve küratörlü içerik/pedagoji istiyorsan; kendi modelini getirme ve yerel veri önemli değilse
-- **Anki** — adaptif öğretim yerine yalnızca aralıklı tekrar (spaced repetition) yeterliyse
-- **MasteryHarness / twig / lukemxlr/learnharness** — upstream'in bir sürümünü beğenmediysen veya Proxmox sunucu + iPad uyumu gibi kendi dağıtımını istiyorsan (Ayrı fork'lar, aynı AGPL)
-- **agentmemory / claude-mem** — aslında farklı iş: kodlama ajanına oturumlar arası hafıza istiyorsan; LearnHarness öğretmeyi hedefler.
-
 ## Karar özeti
 - ✅ **Kullan:** Zor bir konuyu "anlamadığın yerden" başlayan, oturumlar arası takip edilen, verisi ve anahtarı cihazında kalan bir öğretmen uygulaması istiyorsan; AGPL-3.0 senin için sorun değilse (kişisel/eğitim kullanımı); model seçimini serbest bırakan, hızlı gelişen ve plugin'le genişleyen bir araç arıyorsan.
 - ❌ **Kullanma:** Kapalı kaynak ticari ürüne gömeceksin (AGPL); plugin/dosya formatı stabilitesi, düşük issue yükü gibi olgunluk sinyalleri arıyorsan (2 aylık, 1.027 açık madde); Windows'ta imzasız kurulum/SmartScreen uyarısı istemiyorsan; tamamen çevrimdışı çalışma şartsa; ya da tek seferlik bir soruyu sormak için ağır bir dağıtım/agent kütüphanesi kurmak istemiyorsan.

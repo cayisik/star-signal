@@ -57,13 +57,6 @@ Bu nedenle sonucu, estetik bir çizimden çok kontrollü bir ölçüm denemesi g
 - **Senaryo:** Doğruluk raporu → **Nasıl kullanılır:** Kurulumda kullandığın karo dışında üç bağımsız uzunluk seç. Her birinin metre ve yüzde farkını yaz; yalnız ortalamayı söyleyip en büyük hatayı saklama.
 - **Senaryo:** Büyük mekân → **Nasıl kullanılır:** Avluyu kısa bölümlere ayır, her çekimde ortak sabit nesneler bırak ve ilk iki bölüm uyuşmadan geri kalanını işleme.
 
-## Alternatifler
-- **RealityScan** — Çok fotoğrafla gerçek yüzey ağı istiyorsan.
-- **Gaussian splatting** — Düzenlenebilir geometri yerine gerçekçi gezinme yetiyorsa.
-- **Sweet Home 3D** — Planı elle ölçüp hızlıca döşemek istiyorsan.
-- **Polycam** — Telefon LiDAR'ıyla hızlı tarama ve paylaşma, betikten daha önemliyse.
-- **COLMAP** — Kamera ve nokta bulutunu açık araçla çözmek, Blender nesnelerini kendin yapmak istiyorsan.
-
 ## Karar özeti
 - ✅ **Kullan:** Oda veya cepheyi düzenlenebilir Blender modeline çevirmek ve ölçü hatasını görmek istiyorsan.
 - ❌ **Kullanma:** İmalat ölçüsü, tek tıkla sonuç veya ağaçlı ve yansımalı mekân gerekiyorsa.

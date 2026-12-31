@@ -62,10 +62,8 @@ Compare visual targeting with accessibility information. A custom control may be
 **Scope.** We inspected [README.md](https://github.com/lymvista/DeskDive/blob/68349a83f7df0d822dd96dd9ac20d9a7d2ed553c/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [CONTRIBUTING.md](https://github.com/lymvista/DeskDive/blob/68349a83f7df0d822dd96dd9ac20d9a7d2ed553c/CONTRIBUTING.md) and [SECURITY.md](https://github.com/lymvista/DeskDive/blob/68349a83f7df0d822dd96dd9ac20d9a7d2ed553c/SECURITY.md).
 
 ## Alternatives
-Playwright gives a web form explicit selectors and waits. Crossing from a browser into native dialogs and desktop apps changes the task. Weigh cross-app frequency against misclick consequences.
 
-- Playwright — For repeatable browser tests.
-- Hammerspoon — For fixed macOS shortcuts.
+- **[ui-harness](https://star-signal.winternai.workers.dev/en/repos/ui-harness/)** — MCP control of Chrome and native Mac apps.
 
 ## Verdict summary
 - ✅ **Use:** You want to supervise a desktop agent.

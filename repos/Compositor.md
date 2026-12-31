@@ -42,12 +42,8 @@ Compositor, Adobe Photoshop'a ücret ödemek istemeyen ama GIMP'in arayüzüne a
 - **Performans testi:** Yüksek yarıçaplı fırça ve 350 MB üzeri katmanlı PSD'lerde bellek kullanımını kendi Mac'inde ölç (topluluk testi 1500px yumuşak fırçada Metal tamponlarının 45 MB'tan 380 MB'a çıktığını bildirdi); büyük işlerde katmanları gruplara ayırıp dışa aktar.
 
 ## Alternatifler
-- **GIMP 3.x** — Windows/Linux/Intel Mac dahil her yerde çalışsın, 25+ yıllık olgunluk ve Python eklentileri önemliyse (arayüzü Photoshop'a daha uzak)
-- **Krita** — dijital boyama/illüstrasyon ve geniş fırça seti öne çıkıyorsa, çapraz platform
-- **Photopea** — kurulum/macOS 26 şartı olmadan tarayıcıdan PSD ağırlıklı düzenleme gerekiyorsa (web, reklamlı, büyük dosyada bellek sınırı)
-- **Adobe Photoshop / Affinity Photo** — CMYK prepress, akıllı nesneler, tam PSD gidiş-dönüşü ve profesyonel destek şartsa
-- **Pixelmator Pro** — Mac'te garantili bakım ve olgun araç seti isteyen, ücret ödemeye razı kullanıcılar için
-- **CompositorWindows / Composa / CompositorLX** — resmi olmayan topluluk portları; Windows/Linux'ta denemek istersen ama desteklenmediklerini bilerek
+
+- **[photocraft](https://star-signal.winternai.workers.dev/repos/photocraft/)** — Photoshop'un düzenini ve PSD dosyalarını koruyan, sıfırdan saf Rust ile yazılmış açık kaynak fotoğraf düzenleyici.
 
 ## Karar özeti
 - ✅ **Kullan:** Apple silicon Mac + macOS 26 kullanıyorsan, işin ekran/RGB kompozisyon ve rötuşsa, Photoshop kısayollarına alışkınsan ve ücretsiz/açık kaynak + AI ajan entegrasyonu istiyorsan; PSD arşivini test edip kademeli geçiş yapacaksan.

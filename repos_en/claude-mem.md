@@ -53,10 +53,11 @@ Aims to solve cross-session context loss for agents. It captures what an agent d
 Related source — [bunfig.toml](https://github.com/thedotmack/claude-mem/blob/ebc64221d3ad6179044cc97aecfdda150b4bd7c3/bunfig.toml).
 
 ## Alternatives
-- **CLAUDE.md / AGENTS.md** — manually maintained context at the project root; zero dependencies, full control, not automatic.
-- **MCP memory servers** — memory over a standard protocol; vendor-agnostic.
-- **mem0 / Letta (MemGPT)** — memory-layer libraries; more controlled integration.
-- **Your own note files + grep** — simplest solution; agent context managed manually.
+
+- **[agentmemory](https://star-signal.winternai.workers.dev/en/repos/agentmemory/)** — local memory server providing persistent cross-session memory for AI coding agents.
+- **[avenoxbeyin](https://star-signal.winternai.workers.dev/en/repos/avenoxbeyin/)** — A "second brain" that turns an Obsidian vault into cited persistent memory for Claude Code / Codex.
+- **[cera](https://star-signal.winternai.workers.dev/en/repos/cera/)** — local-first shared memory for MCP agents with a compact project map, searchable archive and task handoffs.
+- **[atel](https://star-signal.winternai.workers.dev/en/repos/atel/)** — Project-local SQLite logs for coding agents.
 
 ## Verdict summary
 - ✅ **Use:** If you want cross-session continuity on long-running projects, can define your own privacy boundaries, and accept the extra token cost.

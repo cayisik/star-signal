@@ -57,13 +57,6 @@ Ana örnek Qwen4-35B-A3B modelidir ve 32 GB sistem belleği istenir. Hazır çek
 - **Senaryo:** İlk gece → **Nasıl kullanılır:** Eğitimi iş gününün hemen öncesine koyma. Boş bir günde çalıştır, sabah sunucunun açıldığını ve eski modelin cevap verdiğini kontrol et.
 - **Senaryo:** Hafıza karşılaştırması → **Nasıl kullanılır:** Aynı bilgiyi önce kısa not olarak isteme ekle. Not yeterliyse modeli her gece değiştirmek yerine bu daha okunur ve kolay silinir yolu seç.
 
-## Alternatifler
-- **Bellek dosyası veya RAG** — Kişisel bilgiyi modelin ağırlığını değiştirmeden vermek yeterliyse.
-- **Unsloth** — Eğitimi kendin başlatıp veri kümesini elle seçeceksen.
-- **Axolotl** — Farklı model ve eğitim ayarlarıyla çalışacaksan.
-- **LLaMA-Factory** — Farklı modellerde hazır eğitim akışı ve arayüz istiyorsan.
-- **Letta** — Model ağırlığını değiştirmeden uzun süreli ajan hafızası araştıracaksan.
-
 ## Karar özeti
 - ✅ **Kullan:** Uygun NVIDIA makinen var ve sürekli öğrenmeyi yedekli bir deney olarak inceleyeceksen.
 - ❌ **Kullanma:** Günlük kullandığın tek modeli, özel sohbetleri veya kesintisiz sunucuyu riske atacaksan.

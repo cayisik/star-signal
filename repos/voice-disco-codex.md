@@ -40,12 +40,6 @@ Voice Disco · Codex edition, boş bir partisyondan başlayıp konuşarak yön v
 - **Senaryo:** Gizlilik → **Nasıl kullanılır:** Özel konuşmalarda sürekli dinlemeyi kapatın; kaydı yalnızca bilgisayarda tutmak isterseniz **H/V** yerel kayıtlarını kullanın
 - **Senaryo:** Dışa aktarma → **Nasıl kullanılır:** Sayfayı yenilemeden önce mikserdeki **Save WAV** ile bir döngüyü 48 kHz stereo dışa aktarın; kayıtlı vokal çalıyorsa dahil edilir, konuşulan yönler kaydedilmez
 
-## Alternatifler
-- **Google'ın orijinal Voice Disco demosu** — aynı performans akışının resmi örneğini görmek istiyorsan; bağımsız proje değil, kendi düzenlemeni yapamazsın
-- **Ableton Live / Loopback ile kendi kurulumun** — profesyonel DAW'da sesle kontrol ve çok kanallı kayıt istiyorsan; Codex'in skor düzenleme ve reaktif görseli yoktur
-- **Suno/Udio gibi üretken müzik servisleri** — metinden tam parça üretmek yeterliyse; canlı mikrofon girdisi, elle partisyon düzenleme ve yerel çalışma yoktur
-- **Yerel DAW (Reaper) + MIDI klavye** — enstrüman çalmayı biliyorsan ve tam kontrol istiyorsan; konuşarak yön verme ve mırıldanmadan nota çevirme yoktur
-
 ## Karar özeti
 - ✅ **Kullan:** Masaüstünde Chrome + giriş yapmış Codex CLI ile konuşarak, mırıldanarak ve söyleyerek canlı bir disco parçası kurup kaydetmek istiyorsan; yerel kayıtlarla gizliliği koruyacaksan.
 - ❌ **Kullanma:** Codex hesabın/planın yoksa ya da Fast/Ultrafast erişimin yoksa; mobilde ya da Chrome dışında çalışman şartsa; sürekli dinlerken özel seslerin hesabına gitmesini göze alamıyorsan.

@@ -57,9 +57,10 @@ Matt Pocock’un kişisel iş akışlarından derlenmiş, kodlama ajanları içi
 İlgili kaynak — [SCOPE.md](https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/SCOPE.md).
 
 ## Alternatifler
-- **addyosmani/agent-skills** — güvenlik, performans, CI/CD ve release dahil daha geniş, aşamalı yaşam döngüsü çerçevesi istiyorsan.
-- **Superpowers (obra)** — daha disiplinli, uzun ve özerk kodlama akışı istiyorsan.
-- **Ekip içi skill’ler** — kişisel iş akışlarını değil, kurumun zorunlu süreçlerini standartlaştıracaksan.
+
+- **[agent-skills](https://star-signal.winternai.workers.dev/repos/agent-skills/)** — AI kodlama ajanları için yazılım yaşam döngüsü becerileri.
+- **[tstack](https://star-signal.winternai.workers.dev/repos/tstack/)** — Theo Browne'un her gün kullandığı ajan becerileri: PR açma, çoklu-model review ve otonom merge.
+- **[superpowers](https://star-signal.winternai.workers.dev/repos/superpowers/)** — Kodlama ajanıyla gereksinimleri netleştirmek, testleri uygulamadan önce yazmak ve planı adım adım hayata geçirmek isteyen ekipler için uygun.
 
 ## Karar özeti
 - ✅ **Kullan:** Gereksinimleri netleştirme ve TDD alışkanlıklarını ajan iş akışına eklemek, becerileri kendi ekibine göre uyarlamak istiyorsan.

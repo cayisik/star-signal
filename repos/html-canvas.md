@@ -56,11 +56,8 @@ Her HTML dosyası ayrı sürümdür. Küçük önizlemelerden birini çift tıkl
 - **Senaryo:** Son test → **Nasıl kullanılır:** Gerçek uygulama kodunu yazdıktan sonra seçilen düğmenin klavye kısayolunu tekrar dene. HTML taslağı bütün sunucu ve giriş davranışını temsil etmez.
 
 ## Alternatifler
-- **tastelab** — İngilizce arayüz ve ajanla soru-cevaplı seçim istiyorsan.
-- **Storybook** — Hazır bileşenlerin durumlarını inceleyeceksen.
-- **Figma** — Kod çalışmadan ortak görsel tasarım yapacaksan.
-- **Figma Make** — Ekipte paylaşılan bir tasarım dosyasından canlı ön taslak üretmek istiyorsan.
-- **Ladle** — Tarayıcıda gerçek React bileşenlerini küçük hikâyelerle denemek yeterliyse.
+
+- **[tastelab](https://star-signal.winternai.workers.dev/repos/tastelab/)** — Kodlama ajanıyla arayüz taslaklarını tarayıcıda karşılaştırma.
 
 ## Karar özeti
 - ✅ **Kullan:** Birkaç çalışan HTML seçeneğini yerelde karşılaştırıp ajanına net yorum vermek istiyorsan.

@@ -62,10 +62,8 @@ Apply a local label and move the message from another client on a test account. 
 **Scope.** We inspected [README.md](https://github.com/exlee/inboxctl/blob/d32a85819bff8e7f31c42aee7be50e239b9dd7eb/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [CONTRIBUTING.md](https://github.com/exlee/inboxctl/blob/d32a85819bff8e7f31c42aee7be50e239b9dd7eb/CONTRIBUTING.md).
 
 ## Alternatives
-Separate initial sync from later searches in Apple Mail. Thunderbird helps across operating systems. Count keystrokes to a specific message when judging inboxctl.
 
-- **Thunderbird** — for multiple desktop operating systems.
-- **Apple Mail** — if you prefer the built-in macOS client.
+- **[hyperbox](https://star-signal.winternai.workers.dev/en/repos/hyperbox/)** — local-first hyper-fast email client in Rust and Qt Quick that draws mail on the GPU with no browser inside.
 
 ## Verdict summary
 - ✅ **Use:** If you manage high notification volume on a Mac with keyboard commands and rules.

@@ -55,13 +55,6 @@ Uygulama iki biçimde hazırlanır. C uygulaması bütün sistemle birlikte derl
 - **Senaryo:** Link izni → **Nasıl kullanılır:** Kumanda için yalnız medya denetimine izin ver. Dosya, terminal veya bütün bilgisayarı yöneten geniş bir sunucuyu aynı ekrana bağlama.
 - **Senaryo:** WASM dağıtımı → **Nasıl kullanılır:** Uygulama sürümünü, boyutunu ve gereken figOS sürümünü başlığa ekle. 0.x arayüzü değişirse eski uygulamanın neden açılmadığını kullanıcıya söyle.
 
-## Alternatifler
-- **LVGL** — Farklı kart ve ekran biçimlerinde arayüz yapacaksan.
-- **ESPHome** — Ev otomasyonu sensörü ana işinse.
-- **ZSWatch** — Bluetooth ve telefon bildirimi bulunan açık saat projesi arıyorsan.
-- **Pebble** — Pil ömrü ve bilekte günlük kullanım, özel masa kontrolünden önemliyse.
-- **M5Unified** — Tek M5Stack kartında küçük ve doğrudan C++ uygulaması yetiyorsa.
-
 ## Karar özeti
 - ✅ **Kullan:** Desteklenen yuvarlak ESP32-S3 kartında kendi küçük arayüzünü geliştirmek istiyorsan.
 - ❌ **Kullanma:** Günlük akıllı saat, telefon bildirimi veya değişmeyen uygulama arayüzü gerekiyorsa.

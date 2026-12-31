@@ -54,12 +54,7 @@ Tek kişilik sürüm ayrı HTML olarak bilgisayarda açılabilir. İki kişilik 
 - **Senaryo:** Yerel oyun → **Nasıl kullanılır:** HTML dosyasını taşımadan yanındaki varlıkların da geldiğini kontrol et. İnterneti kapatıp yeni bir tarayıcı profilinde aç.
 - **Senaryo:** Kod öğrenme → **Nasıl kullanılır:** Önce tek araç sabitini değiştir ve eski dosyanın kopyasını tut. Yol geometrisini ilk günden değiştirmek, rakip ve kontrol sorunlarını birlikte doğurur.
 
-## Alternatifler
-- **SuperTuxKart** — Çok pist ve yerel ya da çevrimiçi yarış istiyorsan.
-- **Godot** — Kendi sürüş oyununu düzenleyiciyle kuracaksan.
-- **Three.js araç örneği** — Yalnız temel web sürüş fiziğini öğreneceksen.
-- **HexGL** — Tarayıcıda daha hızlı, bilim kurgu tarzı yarış denemek istiyorsan.
-- **Rapier** — Kendi web aracın için ayrı fizik motorunu incelemek yeterliyse.
+Hayalet araçla süre karşılaştırırken aynı aracı ve başlangıç noktasını kullanın. Viraja giriş ile çıkış arasındaki farkı ayrı inceleyin. Kare hızı düşen bölümleri de işaretleyin.
 
 ## Karar özeti
 - ✅ **Kullan:** Tarayıcıda sakin, tek rotalı sürüş ve açık oyun kaynağı istiyorsan.

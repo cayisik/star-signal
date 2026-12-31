@@ -50,11 +50,6 @@ Agent Reach brings together web search/reading and search/reading workflows acro
 
 Related source — [agent_reach/cli.py](https://github.com/Panniantong/Agent-Reach/blob/6b0b283ef90c6078ba1e49d84bfd8b1b24b05722/agent_reach/cli.py).
 
-## Alternatives
-- **Official platform APIs** — when authorized, stable, high-volume data access is required; some may be paid or access-restricted.
-- **yt-dlp** — narrower-scope tool for downloading video/subtitles from supported sources such as YouTube and Bilibili.
-- **Playwright MCP / Playwright CLI** — for exploring custom web flows via browser; platform-specific adapters are not as ready-made as Agent Reach.
-
 ## Verdict summary
 - ✅ **Use:** If you want to try reading research data from multiple platforms through a single local tool and independently verify every result.
 - ❌ **Skip:** If you expect uninterrupted/guaranteed access, complete retrieval of all comments, zero cost, or scraping independent of platform rules.

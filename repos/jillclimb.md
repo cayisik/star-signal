@@ -59,11 +59,7 @@ Küçük bir aralık örneğiyle başlayın. Başlangıcı dahil, sonu hariç bi
 
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/openai/jillclimb/blob/e5474ac9121e949be6c1de8c71cf2e58aa5415dc/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [CONTRIBUTING.md](https://github.com/openai/jillclimb/blob/e5474ac9121e949be6c1de8c71cf2e58aa5415dc/CONTRIBUTING.md) ve [SECURITY.md](https://github.com/openai/jillclimb/blob/e5474ac9121e949be6c1de8c71cf2e58aa5415dc/SECURITY.md).
 
-## Alternatifler
-Yalnız WebAssembly yükleyen bir uygulamada Wasmtime, C ile bütünleşen küçük bir JavaScript katmanında QuickJS doğal karşılaştırma noktalarıdır. Rust ana programınızın iki tür girdiyi de ele alması gerekiyorsa hata türlerinin ve bellek sahipliğinin iki sınırda nasıl taşındığını inceleyin. Başlangıçta yalnız tek bir sayısal dönüş değeri seçin.
-
-- **Wasmtime** — yalnızca Wasm çalıştırmak için.
-- **QuickJS** — küçük bir C tabanlı JavaScript motoru için.
+Kısa bir betikte boş dizi, eksik özellik ve tür dönüşümü sonuçlarını kullandığınız referans çalışma ortamıyla karşılaştırın.
 
 ## Karar özeti
 - ✅ **Kullan:** Rust içinde kaynak sınırları olan betik yürütmeyi prototiplemek istiyorsan.

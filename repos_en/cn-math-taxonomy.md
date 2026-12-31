@@ -41,13 +41,6 @@ Presents learning points, "know-this-first" (prerequisite) links between them, a
 - **Scenario: mapping a different textbook edition** → inspect variant files under `data/mappings/` (e.g., `hukeji-math-junior.json`, `beijing-math.json`), add your edition per `docs/edition-mappings.md`; don't invent new IDs, keep backward compatibility via `id-aliases.json`.
 - **Scenario: commercial product plans** → because of CC BY-NC 4.0, obtain written permission first via an issue or the email/X in the README; alternatively check openly licensed derivatives (verify their licenses yourself).
 
-## Alternatives
-- **sijie-yin/pure-math-taxonomy** — "clean" version derived from this repo focusing on math/Chinese/English/physics; if you want to start with smaller, simpler data (its description cites upstream as "MIT," whereas this repo's license is CC BY-NC 4.0—verify the derivative license before use)
-- **haojing8312/cn-k12-math-knowledge-graph** — more focused choice if you only want a Grade 1–9 Chinese math prerequisite graph with 3D navigation
-- **os-taxonomy (open K–12 curriculum graph)** — look here instead of this China-focused dataset if international curricula and English content are required
-- **Your own dataset + `validate.py` pattern** — if you want licensing/commercial use fully under your control: draw inspiration from this repo's topology validation rules and produce your own content
-- **Commercial curriculum services like Khan Academy / EdGraph** — for teams prioritizing ready APIs and teacher-vetted content who don't want to verify this repo's AI-generated data
-
 ## Verdict summary
 - ✅ **Use:** You're looking for knowledge graph/prerequisite data for Chinese K–12 content; you have a zero-budget technical team ready to do its own QA on JSON data; you're building non-commercial research, a prototype, an educational tool, or an LLM RAG context; and you want a transparent source with dated releases and validation scripts.
 - ❌ **Skip:** You're considering commercial use like a paid app/course (CC BY-NC 4.0, separate permission required); you plan to take a teacher-approved, ready-made question bank straight to production; you want ready-made Turkish/English curricula; you expect ready web/diagnostic app code (moved to a private repo); or you're looking for a low-star, lesser-known project—this one has 11K stars and high community interest.

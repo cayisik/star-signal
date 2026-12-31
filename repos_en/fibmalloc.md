@@ -52,12 +52,7 @@ Each thread has its own area and budget. When another thread returns memory, it 
 - **Scenario:** ARM → **How to use:** Test two values for the retention setting in #12 on your machine. Do not move the best x86 number to a server.
 - **Scenario:** Going back → **How to use:** Put the allocator behind a build option and keep another binary ready if live memory grows.
 
-## Alternatives
-- **mimalloc** — If you want wider system support, including Windows, and more mature use.
-- **jemalloc** — If long-running servers need detailed memory profiles.
-- **System malloc** — If measurement does not show allocation as a bottleneck.
-- **snmalloc** — If memory is often allocated in one thread and released in another.
-- **tcmalloc** — If large servers need detailed profiles and broad use.
+Create a workload in which different threads allocate and free memory. Measure peak usage on both sides and observe when the budget becomes available again.
 
 ## Verdict summary
 - ✅ **Use:** If you use C++23 on Linux or BSD and can compare it with your own workload.

@@ -54,12 +54,7 @@ Derinlik büyük dağın biçimini, normal harita ise küçük çıkıntıyı ta
 - **Senaryo:** Yedek → **Nasıl kullanılır:** Proje, `.r16`, maskeler ve model tarihini aynı ZIP içinde sakla. Tarayıcı profilini temizlemeden önce başka bilgisayarda açmayı dene.
 - **Senaryo:** Oyun sınavı → **Nasıl kullanılır:** Araziyi önce tek renkle içeri al. Fizik ve su doğruysa malzemeleri ekle; güzel doku, delik veya kayan kıyıyı saklamasın.
 
-## Alternatifler
-- **Gaea** — Kurallı ve ayrıntılı oyun arazisi hazırlayacaksan.
-- **mote** — Büyük prosedürel gezegen kodunu inceleyeceksen.
-- **QGIS** — Gerçek yükseklik ve coğrafi veri kullanacaksan.
-- **World Machine** — Yükseklik ve erozyonu düğümlerle Windows'ta ayrıntılı düzenlemek istiyorsan.
-- **Terrain3D** — Godot içinde araziyi doğrudan elle boyayıp düzenlemek yeterliyse.
+Eskizde kullandığınız renkleri küçük bir örnek alanda deneyin. Oluşan arazide yükselti geçişlerinin sınır çizgileriyle nasıl eşleştiğine bakın.
 
 ## Karar özeti
 - ✅ **Kullan:** Oyun arazisi fikrini renkli krokiden hızlıca denemek ve kaynak lisansını ayrıca netleştirmek istiyorsan.

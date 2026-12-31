@@ -53,11 +53,6 @@ Bu repo, Rorkai’nin `asc` komut satırı aracını kullanarak App Store Connec
 
 İlgili kaynak — [scripts/validate-plugin-packaging.py](https://github.com/rorkai/app-store-connect-cli-skills/blob/da95dd9813fc8f8b8f26d6f65a3213c6b3d7d68b/scripts/validate-plugin-packaging.py).
 
-## Alternatifler
-- **Fastlane** — Ruby tabanlı, olgun ve yaygın CI/CD lane’leri gerekiyorsa.
-- **App Store Connect API’yi doğrudan kullanmak** — özel, dar kapsamlı entegrasyon ve tam kontrol gerekiyorsa.
-- **`claude-code-aso-skill`** — mağaza metadata/anahtar kelime taslakları odaklıysen; bu repo ise gerçek App Store Connect operasyonlarını CLI ile yürütmeye daha yakın.
-
 ## Karar özeti
 - ✅ **Kullan:** `asc` CLI kullanan iOS/macOS ekibinde TestFlight, metadata, imzalama ve yayın işlerini ajanlarla tekrarlanabilir hale getirmek istiyorsan; işlemleri önce dry-run ile gözden geçir.
 - ❌ **Kullanma:** Apple hesap yetkilerini ajana vermek istemiyorsan, komut/plan incelemesi olmadan canlı değişiklik bekliyorsan veya yalnızca basit ASO metni üretmek istiyorsan.

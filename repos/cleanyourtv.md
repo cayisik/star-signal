@@ -41,14 +41,7 @@ Android TV ve Google TV'nin ADB köprüsünü kullanarak markanın reklam, telem
 - **Senaryo:** Firmware güncellemesi sonrası → **Nasıl kullanılır:** `check.py --fix` ile listeyi yeniden uygula, yeniden başlat ve Home'u kontrol et.
 - **Senaryo:** Bilgisayar/AI aboneliği yok → **Nasıl kullanılır:** cleanyour.tv/app altındaki bağımsız topluluk uygulamalarına veya TidyTV'ye bak; bunlar ayrı projeler, sorumluluk da onlarda.
 
-## Alternatifler
-- **TidyTV** — bilgisayar ve AI aboneliği yoksa telefonla çalışır; listeleri cleanyourtv'den alır.
-- **tv-detox** — daha küçük ve tek amaçlı prompt; kurulumu daha az parçalı.
-- **Universal Android Debloater (UAD)** — genel Android debloat aracı; TV'ye özel listeleri yok ama tanınmış ve olgun.
-- **Projectivy / AT4K / Kyu / FLauncher** — yalnızca launcher değiştirmek istiyorsan; Play Store'dan, ADB'siz.
-- **ADB AppControl** — Windows GUI'siyle manuel kontrol isteyenlere.
-- **Pi-hole / AdGuard DNS** — ağ seviyesinde reklam/tracker engelleme; TV'ye hiç dokunmaz.
-- **Google TV "Apps only mode"** — launcher'a dokunmadan ana ekranı sadeleştirmenin resmî yolu.
+Televizyonu yeniden başlatmadan önce açık olan giriş kaynağını ve varsayılan ana ekranı not edin. Yeniden açıldığında kumandanın ana ekran tuşunu, HDMI geçişini, ses ayarlarını ve kullandığınız yayın uygulamasını deneyin. Cihazı uykuya alıp yeniden uyandırın. Bazı sorunlar ancak başlatıcı yeniden yüklendiğinde ortaya çıktığı için bu iki denemeyi ayrı kaydedin.
 
 ## Karar özeti
 - ✅ **Kullan:** Android/Google TV sahibiysen, reklam ve telemetriden rahatsızsan, ADB'yi açıp kapatma disiplinin varsa ve olası bir fabrika sıfırlamasını göze alabiliyorsan; özellikle TV modelin `examples/` içinde hazırsa.

@@ -42,10 +42,8 @@ Tek bir prompt'u (`skills/ponytail/SKILL.md`) yirmiye yakın ajana aynı şekild
 - **Senaryo:** Test dengesi → **Nasıl kullanılır:** Merdiveni tek başına bırakma; depoda lint + test zorunluluğu varsa ponytail'in "dallanan mantığa bir test" kuralı gerçekten uygulanıyor. Test hattı yoksa "az kod" sessizce "testsiz kod"a dönüşür.
 
 ## Alternatifler
-- **Arşivdeki andrej-karpathy-skills** — benzer "sade yaz" felsefesi, daha az personası ve ölçüm iddiası var.
-- **superpowers / TDD odaklı beceriler** — test-önce disiplini istiyorsan; ponytail testi "riskli mantık" ile sınırlıyor.
-- **Kendi `AGENTS.md` kural listen** — 5–10 satırlık "önce ara, sonra yaz" kuralı çoğu projede aynı etkiyi verir, 13 MB repo taşımadan.
-- **Kod incelemesi için CodeRabbit / insan review** — asıl ihtiyaç "diff'te kırılan yeri bulmak" ise ajan personasından bağımsız araçlar daha güvenilir.
+
+- **[andrej-karpathy-skills](https://star-signal.winternai.workers.dev/repos/andrej-karpathy-skills/)** — Karpathy'nin LLM kodlama gözlemlerinden türetilmiş tek `CLAUDE.md` dosyası.
 
 ## Karar özeti
 - ✅ **Kullan:** Ajanın sürekli gereksiz soyutlama/kütüphane ürettiği bir kod tabanında çalışıyorsan; maliyet ve token tasarrufunu ölçülmüş bir şeyle desteklemek istiyorsan; Claude Code kullanıyorsan (bant için).

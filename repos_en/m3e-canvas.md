@@ -39,13 +39,7 @@ m3e-canvas is an entirely browser-based sketchpad tool that lets you drag and dr
 - **Backups:** At the end of every session, run Projects → Export all for a JSON backup; keep the JSON file alongside any "share link" since data lives in browser storage.
 - **Prompt quality:** Edit the prompt before copying; fill in each component's behavior note ("this button adds to cart") so the agent doesn't guess. Keep brief length in mind when choosing a model.
 
-## Alternatives
-- **Google Stitch / Figma Make** — if you want more visual, ready-made UI generation and team collaboration (with cloud lock-in and account requirements)
-- **Figma (with M3 kits)** — if real design files, developer handoff, and team collaboration are the primary needs
-- **matraic/m3e** — recommended in this repo's own README; provides Material 3 Expressive as Lit web components + React bindings if you want to build directly in code rather than sketch
-- **Beer CSS** — if you want Material Design 3 as a plain CSS framework
-- **Excalidraw / tldraw** — if Material-specific components aren't needed and quick wireframes/flowcharts suffice
-- **Hand-written prompt / Markdown spec** — if a dependency-free, purely text-based brief is enough
+Check component order and spacing in the generated prompt. Try a second version with longer text to compare button layout on a narrow screen.
 
 ## Verdict summary
 - ✅ **Use:** If you're describing a Material 3 (especially Expressive) Android/web app to an AI coding agent; if visually laying out screens and flows to turn into a prompt will speed up your workflow; if you want a lightweight, browser-based sketching tool with no setup or account required; if you want to involve an agent in the design process via MCP.

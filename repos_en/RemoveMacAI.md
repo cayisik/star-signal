@@ -40,11 +40,7 @@ macOS 27 does not offer a single master switch to turn off Apple Intelligence, a
 - **Plan your rollback before testing:** Decide beforehand which features to keep (`--keep` list); if anything goes wrong, revert everything with `removemacai revert` or "Undo Everything" in the app.
 - **Xcode/disk maintenance routine:** After major Xcode updates, clear out unusable simulators and device support files with `removemacai clean`; read the output first, as these items are deleted directly rather than moved to Trash.
 
-## Alternatives
-- **pared (4evy)** — The original tool underlying RemoveMacAI. Choose this if you want Nix/nix-darwin/Home Manager integration or a thinner solution (235 stars, same model deletion method).
-- **Manual System Settings + `defaults write`** — Sufficient for terminal-savvy users who only want to toggle a few settings without third-party tools.
-- **OnyX / DevCleaner / CleanMyMac** — For general disk cleanup rather than AI models specifically; they don't offer RemoveMacAI's AI removal capability, though they can be used alongside it.
-- **AppCleaner / Pearl** — More focused tools for removing Apple's optional apps (GarageBand, iMovie, etc.); RemoveMacAI already handles this, so unnecessary if you just want a standalone app uninstaller.
+Use the same storage indicator before and after cleanup. Restart the Mac after the first measurement and check a few days later whether model files returned. Repeat after changing language settings or installing an update. Try your usual writing tools. Record which features you gave up alongside the space that stayed free to guide your decision on the next version.
 
 ## Verdict summary
 - ✅ **Use it:** You run Apple Silicon + macOS 27, have limited disk space or don't want Apple Intelligence, value reversibility and keeping SIP enabled, or are a Mac admin looking to generate MDM profiles.

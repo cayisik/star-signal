@@ -57,11 +57,7 @@ Hold a button for a temporary hand tool in a drawing app. Switch windows before 
 
 **Scope.** We inspected [README.md](https://github.com/Dazfasta/hypermouse/blob/7611427e0a979ae1c0d2d9fafae456a20be64c5e/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [CHANGELOG.md](https://github.com/Dazfasta/hypermouse/blob/7611427e0a979ae1c0d2d9fafae456a20be64c5e/CHANGELOG.md) and [CONTRIBUTING.md](https://github.com/Dazfasta/hypermouse/blob/7611427e0a979ae1c0d2d9fafae456a20be64c5e/CONTRIBUTING.md).
 
-## Alternatives
-A portable hardware profile differs from desktop rules. When comparing Piper and Karabiner, decide whether behavior should vary across machines or across applications on one host.
-
-- **Karabiner-Elements** — for custom keyboard rules on Mac.
-- **Piper** — for hardware settings on supported Linux mice.
+Switch focus between a browser and a drawing app. Check which command the side button triggers immediately after each switch.
 
 ## Verdict summary
 - ✅ **Use:** If you want mouse bindings to follow the active application.

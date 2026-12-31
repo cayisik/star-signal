@@ -52,11 +52,6 @@ One naming confusion needs clearing up: **`@file` mentions are not what this plu
 
 Related source — [docs/architecture.md](https://github.com/a903067276-rgb/dsh-file-mentions/blob/42adaa70e5afcb94607338ba9c590f12fa28ade7/docs/architecture.md).
 
-## Alternatives
-- **DSH's official `@` file reference + markdown links** — if picking files from the composer and opening them in the side panel is sufficient.
-- **`cmd+click` in your editor** — if the file is already open in your editor, there's no need to open it from chat.
-- **`open` / `xdg-open` in the terminal** — if you only open files occasionally and it's not worth installing a plugin.
-
 ## Verdict summary
 - ✅ **Use:** You frequently open file paths from agent responses on macOS and want to click bare paths not covered by official links.
 - ❌ **Skip:** You only want `@` completion (that's already built-in); or you frequently work with large text files and don't trust DOM-based plugins.

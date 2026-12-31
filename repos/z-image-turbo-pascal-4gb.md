@@ -44,13 +44,6 @@ Z-Image-Turbo'yu (6,6 GB Q8_0 GGUF) 4 GB VRAM'li GTX 1050 Ti'de, 768x1344 çöz�
 - **Senaryo:** Toplu üretim → **Nasıl kullanılır:** Tek seferde tek görsel (ikinci iş OOM/yavaş), gece kuyruğu kur, her çıktıyı `outputs/` dışına taşı; makineyi başka iş için kullanma.
 - **Senaryo:** Kartım farklı → **Nasıl kullanılır:** Betikleri uyarlamaya çalışma; `sd-cli`yi doğrudan çağır (`docs/OTHER_GPUS.md` §3) ya da `docs/BUILD.md` ile kendi mimarin için derle.
 
-## Alternatifler
-- **stable-diffusion.cpp (upstream `sd-cli`)** — Linux, AMD/Vulkan, Metal; yamasız ve daha yavaş, ama tek platforma bağlı değil.
-- **ComfyUI + GGUF** — düğüm tabanlı iş akışı, LoRA/ControlNet; 4 GB'ta VRAM yönetimi elle, bu repo kadar ölçülmüş değil.
-- **Draw Things (macOS/iOS)** — Apple Silicon'da Z-Image Turbo 6-bit; macOS'ta bu reponun yerine geçen yol (issue #4).
-- **wan22-pascal-4gb** — aynı yazarın video modeli; video üretiyorsan.
-- **Bulut GPU (RunPod, Replicate, fal)** — hız ve ölçek; yerel gizlilik ve sıfır maliyet yok.
-
 ## Karar özeti
 - ✅ **Kullan:** Elinde 4 GB Pascal (1050 Ti sınıfı) + 16 GB RAM'li Windows laptop varsa, görsel başına 3–4 dakika kabul edilebilirse, yerel/ücretsiz üretim ve ölçülmüş/tekrarlanabilir çıktı önemliyse.
 - ❌ **Kullanma:** Windows/NVIDIA dışı bir hedefin varsa (macOS, Linux, AMD); saniyeler mertebesinde hız gerekiyorsa; makineyi çalışma sırasında başka iş için kullanacaksan; üretim SLA'sı/uzun vadeli destek istiyorsan; farklı kartta C++/CUDA derlemesiyle uğraşmak istemiyorsan.

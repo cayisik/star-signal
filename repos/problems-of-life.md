@@ -57,13 +57,6 @@ Kurulum için uv ya da Python 3.9 ve pipx yeter. Claude Code içinde eklenti ola
 - **Senaryo:** Küçük başlangıç → **Nasıl kullanılır:** Örneklerden birini aç, tek sayıyı değiştir ve hangi satırın reddedildiğini oku. Totum dilini öğrenmeden kendi büyük sorunu ajana yazdırma; doğru görünen iddianın ne söylediğini açıklayamayabilirsin.
 - **Senaryo:** Ödül ve token → **Nasıl kullanılır:** Bilimsel katkıyı değerlendirirken token fiyatını ayrı tut. Yayında olmayan sözleşmeden kazanç bekleyerek iş planı kurma.
 
-## Alternatifler
-- **Lean** — Daha olgun bir sistemle biçimsel matematik kanıtı yazacaksan.
-- **Jupyter** — Hesabı ve grafiği kendi yazdığın kodla inceleyeceksen.
-- **Zotero** — Makale toplama ve kaynakça düzenleme yeterliyse.
-- **Wolfram Alpha** — Bilinen formülü ve birimleri hızlıca hesaplamak yeterliyse.
-- **Elicit** — Hesap ispatından çok makale bulma ve karşılaştırma yapacaksan.
-
 ## Karar özeti
 - ✅ **Kullan:** Bilimsel cevapta hesaplanan, kaynaktan alınan ve bilinmeyen kısımları ayrı görmek istiyorsan.
 - ❌ **Kullanma:** Tıbbi karar, deneysel kanıt veya yatırım fikri arıyorsan.

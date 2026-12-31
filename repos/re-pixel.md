@@ -58,13 +58,6 @@ Fine detail gerçek yüzü geri getirmez; ona benzeyen yeni saç, dantel ve cilt
 - **Senaryo:** Baskı kontrolü → **Nasıl kullanılır:** Büyütülmüş görüntüyü yalnız ekranda yaklaştırma. Küçük kâğıtta aynı boyda bas, normal uzaklıktan bak ve sahte cilt dokusunun gerçekten fark edilip edilmediğini değerlendir.
 - **Senaryo:** Durdurma testi → **Nasıl kullanılır:** Uzun bir işi ortasında durdurup tekrar başlat. Eksik çıktı dosyasını tamamlanmış sanmamak için sonuç klasörünü ayrıca kontrol et.
 
-## Alternatifler
-- **Upscayl** — Az seçenekli, basit büyütme yetiyorsa.
-- **GIMP** — Hasarı elle ve denetimli onaracaksan.
-- **Topaz Photo AI** — Ücretli, destekli bir masaüstü ürünü tercih ediyorsan.
-- **Real-ESRGAN** — Tek modeli komut satırında çalıştırmak ve arayüzden kaçınmak istiyorsan.
-- **darktable** — Büyütme değil, RAW fotoğrafın renk ve ışık ayarı öncelikliyse.
-
 ## Karar özeti
 - ✅ **Kullan:** Fotoğrafları buluta göndermeden büyütmek ve farklı onarım modellerini denemek istiyorsan.
 - ❌ **Kullanma:** Tarihsel veya hukuki doğruluk gerekiyorsa, disk alanın azsa ya da model lisanslarıyla uğraşmak istemiyorsan.

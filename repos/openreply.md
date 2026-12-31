@@ -40,13 +40,6 @@ OpenReply, Instagram gönderi ve reel yorumlarında belirlediğin anahtar kelime
 - **Sürüm ve yedek disiplini:** Release olmadığı için dağıttığın commit SHA'sını pinle; #146 (sihirli link tarayıcıları), #153 ve #154 (DM/webhook kayıtları) gibi PR'ları takip et veya kendi fork'unda test et; PostgreSQL yedeği ve worker yeniden başlatma politikası kur.
 - **Takip kapısını ayrı test et:** `requireFollow` açacaksan takip eden ve etmeyen hesaplarla buton tıklama senaryolarını dene; #152 gibi sessiz düşüşleri loglardan kontrol et.
 
-## Alternatifler
-- **ManyChat** — sıfır altyapı ve destek istiyorsan; ücretsiz 25 kişi, $17–$199/ay planlar (yıllıkta ~$14–$139)
-- **Zernio** — kendi Meta uygulamasını kurmak istemiyor ama OpenReply'ı kendi sunucunda çalıştırmaya devam etmek istiyorsan (ücretli bağlantı sağlayıcı)
-- **n8n / Make + Meta webhook** — yalnızca tek bir yorum→DM akışı yeterliyse; yönetim paneli, kuyruk ve takip kapısı senin işin olur
-- **instagram-comment-to-dm (orijinal fork)** — daha sade, tek özellikli bir başlangıç yeterliyse ve OpenReply'ın ek yüzeyini istemiyorsan
-- **Chatfuel / SendPulse** — çok kanallı hosted bot ve şablon istiyorsan; açık kaynak değil ve abonelik gerekir
-
 ## Karar özeti
 - ✅ **Kullan:** PostgreSQL/Redis/worker işletmeyi biliyorsan, ManyChat'in kişi başı aboneliğinden kaçmak istiyorsan ve resmi Meta API ile yorum→DM, takip kapısı, tıklama takibi ve gelen kutusu arıyorsan; MIT lisanslı, kendi sunucunda çalışan bir çözüm yeterliyse.
 - ❌ **Kullanma:** Sıfır bakım, hazır hosted hizmet ve destek şart ise; Meta uygulaması/App Review veya ücretli Zernio istemiyorsan; sürümlü, stabil ve düzenli bakımı garantili bir ürün bekliyorsan; birkaç küçük kampanya için altyapı kurmak fazla geliyorsa.

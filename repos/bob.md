@@ -60,11 +60,9 @@ Bob hazır model kitaplığı değildir; sonuç, ajanın betiği ne kadar iyi ya
 - **Senaryo:** Uzun canlandırma → **Nasıl kullanılır:** Her onuncu kareyi hızlı kipte üret, çarpışma ve kamera yolunu düzelt, sonra bütün kareleri yüksek kalitede işle.
 
 ## Alternatifler
-- **OpenSCAD** — Parametrik mekanik parçalar ve oturmuş bir dil istiyorsan.
-- **Blender** — Elle modelleme ve tam sahne denetimi gerekiyorsa.
-- **sculta** — Ajanlar için başka bir Rust modelleme motorunu karşılaştırmak istiyorsan.
-- **CadQuery** — Python ile parametrik CAD ve STEP üretmek istiyorsan.
-- **build123d** — Modern Python sözdizimiyle mekanik parça tasarlayacaksan.
+
+- **[GeoMeshy](https://star-signal.winternai.workers.dev/repos/GeoMeshy/)** — kodla üç boyutlu oyun modelleri oluşturma.
+- **[sculta](https://star-signal.winternai.workers.dev/repos/sculta/)** — AI ajanları için saf Rust, CLI/MCP üzerinden çalışan hafif ve headless 3D modelleme motoru.
 
 ## Karar özeti
 - ✅ **Kullan:** Ajanın konuşarak tarif ettiğin parçaları üretip kendi geometri hatalarını düzeltmesini istiyorsan.

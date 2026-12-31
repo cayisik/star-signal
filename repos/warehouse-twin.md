@@ -58,13 +58,6 @@ Yeni depo oluşturma ekranı PDF, PNG veya JPG kat planından başlayabilir; eli
 - **Senaryo:** Geliştirme → **Nasıl kullanılır:** Kodu değiştireceksen Node.js 22.18 veya yenisi ile Python 3.11 hazırla. Yalnız hazır örneği izlemek için önce bütün geliştirme araçlarını kurmaya çalışma.
 - **Senaryo:** Yedek → **Nasıl kullanılır:** Tarayıcıda saklanan tekrarı yalnız orada bırakma. Tarayıcı verisini temizlemeden önce ZIP al ve başka profilde açıldığını kontrol et.
 
-## Alternatifler
-- **FlexSim** — Gelecekteki yerleşim ve iş yükünü simüle edeceksen.
-- **Grafana** — 3B plan olmadan canlı ölçü ve uyarı yeterliyse.
-- **Excel ısı haritası** — Küçük depoda tek seferlik yoğunluk analizi yapacaksan.
-- **AnyLogic** — Trafik, robot ve sipariş yoğunluğunu gelecekteki senaryoda modellemek istiyorsan.
-- **ThingsBoard** — 3B oynatma yerine canlı depo aygıtlarını panelde görmek yeterliyse.
-
 ## Karar özeti
 - ✅ **Kullan:** Hareket kayıtların var ve geçmiş akışı 3B plan üzerinde açıklamak istiyorsan.
 - ❌ **Kullanma:** Hazır canlı takip, kanıtlanmış verim artışı veya kritik depo kontrolü gerekiyorsa.

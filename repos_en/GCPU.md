@@ -54,13 +54,6 @@ Each agent has a file area in GPU memory. A copy shares files and separates only
 - **Scenario:** Refusal → **How to use:** Try two forbidden jobs such as `curl` and local compilation in GPU-only mode. They should clearly fail, not move silently to the host.
 - **Scenario:** Backup → **How to use:** Keep a normal model server and container ready in production trials. Test how all sessions close if the graph on the card stops.
 
-## Alternatives
-- **vLLM** — If you only need a language model server.
-- **Docker** — If you want all Linux tools and common isolation.
-- **A temporary remote virtual machine** — If separating agent work from the card matters more.
-- **SGLang** — If reusing earlier context in many-turn models is your main need.
-- **Firecracker** — If you want small, separate virtual machines for agent commands.
-
 ## Verdict summary
 - ✅ **Use:** If you have a suitable NVIDIA server and are researching the cost of short agent tasks.
 - ❌ **Skip:** If you need stable production service, a full Linux development environment or other graphics cards.

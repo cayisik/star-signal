@@ -60,11 +60,8 @@ Administration covers more than adding apps: it can feature, hide and review sub
 - **Scenario:** Safe first run → **How to use:** Use a separate user account for a new app. Note why it asks for network, camera or files and do not install several unfamiliar apps together.
 
 ## Alternatives
-- **F-Droid** — If you want reviewed packages and updates on Android.
-- **Flathub** — If you will install and update Flatpaks from one place on Linux.
-- **rustyard** — If you are looking specifically for desktop tools written in Rust.
-- **AlternativeTo** — If you want wider software suggestions than GitHub releases.
-- **Homebrew** — If you want more organized setup and updates on Mac and Linux.
+
+- **[rustyard](https://star-signal.winternai.workers.dev/en/repos/rustyard/)** — App store for finding Rust alternatives to familiar programs.
 
 ## Verdict summary
 - ✅ **Use:** If you want one starting point for discovering open-source apps on different platforms.

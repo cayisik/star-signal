@@ -51,11 +51,6 @@ Adds a strip on the right side of the DSH web UI that draws a dot for every user
 
 Related source — [ROADMAP.md](https://github.com/SnowCrescenter-tech/dsh-milestone/blob/3bdd8d1327f30b64a1119aeb62c752ef1e12c713/ROADMAP.md).
 
-## Alternatives
-- DSH's built-in in-session search — no plugin needed for short sessions of a few dozen messages.
-- Navigation plugins like `dsh-better-sidebar` — better suited if you need session-level navigation.
-- Scanning session logs with `jq`/`grep` — the lightest option for a one-off "which session had this" lookup.
-
 ## Verdict summary
 - ✅ **Use if:** You regularly open 50+ turn sessions and want per-turn TTFT/token visibility.
 - ✅ **Use if:** In-session full-text search, persistent bookmarks, and `#msg=` links are part of your workflow.

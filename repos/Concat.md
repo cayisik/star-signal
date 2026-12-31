@@ -46,10 +46,11 @@ Concat; macOS, Windows, Linux ve Android'de çalışan, filigran/üyelik/aboneli
 İlgili kaynak — [LICENSING.md](https://github.com/jub0t/Concat/blob/09ec953ff2f3f3659065399c3db1dceb04acd150/LICENSING.md).
 
 ## Alternatifler
-- **CapCut** — hazır şablonlar, stok içerik ve bulut akışı istiyorsan ve abonelik/filigran/gizlilik kaygısı taşımıyorsan
-- **Shotcut** — FFmpeg/MLT tabanlı, daha olgun ve taşradan bağımsız genel amaçlı editör istiyorsan
-- **Kdenlive** — KDE ekosisteminde olgun, geniş efekt kütüphaneli ücretsiz editör istiyorsan
-- **DaVinci Resolve (ücretsiz)** — profesyonel renk, ses ve çok kameralı iş akışı önceliğinse
+
+- **[editonny](https://star-signal.winternai.workers.dev/repos/editonny/)** — Claude Code ve Codex için yerel, konuşmayla yönetilen video düzenleme skill’i.
+- **[scarlet](https://star-signal.winternai.workers.dev/repos/scarlet/)** — sohbetle kurgu yapıp her değişikliği orijinaliyle karşılaştırmanı sağlayan açık kaynak AI video editörü.
+- **[toolkit-video-ia](https://star-signal.winternai.workers.dev/repos/toolkit-video-ia/)** — Claude Code'u yerel video editörüne çeviren, 106 hazır tarzı kopyalayıp uygulayan İspanyolca ajan kiti.
+- **[ffmpeg-skill](https://star-signal.winternai.workers.dev/repos/ffmpeg-skill/)** — kodlama ajanlarına yerel FFmpeg ile video kurgulama, altyazı ve platform çıktısı veren Agent Skill.
 
 ## Karar özeti
 - ✅ **Kullan:** Filigran, hesap ve abonelik olmadan, tamamen yerelde çalışan modern (altyazı, ses ayırma, klonlama) bir editöre ihtiyacın varsa; özellikle kısa dikey videolar ve MCP ile ajan destekli otomasyon için.

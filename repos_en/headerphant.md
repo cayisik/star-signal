@@ -54,13 +54,6 @@ The first file, `arena.h`, has an 80-line reference and is the easiest step. Net
 - **Scenario:** On Mac → **How to use:** Mount the folder in a Linux container and run the same script. Keep compiler warnings on and compare AddressSanitizer.
 - **Scenario:** Review → **How to use:** Open a finished module after a month. Find naming, overflow and half-finished setup errors yourself.
 
-## Alternatives
-- **Exercism C** — If you want shorter exercises and mentors.
-- **GLib** — If you want to use ready data structures rather than learn.
-- **CS50** — If you will learn C from zero through video lessons.
-- **Build Your Own X** — If you want to write larger things such as a database, Git or shell.
-- **Beej's Guide** — If you want guided C network programming.
-
 ## Verdict summary
 - ✅ **Use:** If you want to learn C memory and data structures through mistakes and tests.
 - ❌ **Skip:** If you want a safe library for production today or a very basic programming course.

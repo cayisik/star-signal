@@ -52,10 +52,8 @@
 İlgili kaynak — [data/videos.json](https://github.com/yihui-dev/awesome-opus5-5-videos/blob/100c705e2c724a3133ab9ed73326f15c6a2a769b/data/videos.json).
 
 ## Alternatifler
-- **athemeroy/awesome-opus-5-5-videos** — 1.000+ videoyu yöntem ve analiz dokümanlarıyla inceliyor; araştırma/rapor istiyorsan bunu seç.
-- **Skillry (skillry.dev)** — Orijinal ile remake'i yan yana izlemek ve tıklayarak denemek için repo yerine doğrudan siteyi kullan.
-- **X/Twitter arama + kendi arşivin** — En güncel ve lisansı en net içerik için; özellikle ticari kullanım planlıyorsan.
-- **gdl11/awesome-videos-prompt ve fork'lar** — Aynı içeriğin kopyaları; alternatif değil, arama sonucu gürültüsü.
+
+- **[opus-video-prompts](https://star-signal.winternai.workers.dev/repos/opus-video-prompts/)** — Claude Opus 5.5'in kodla video üretmesi için kopyala-yapıştır prompt ve vaka arşivi.
 
 ## Karar özeti
 - ✅ **Kullan:** Hızlı ilham, hazır prompt, kod tabanlı animasyon öğrenme ve kendi ajanın için ham veri seti arıyorsan.

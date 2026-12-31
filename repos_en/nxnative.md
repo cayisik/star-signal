@@ -42,11 +42,8 @@ nxnative is not an emulator: it processes Switch game files you own (`.nsp`, `.x
 - **Switch 2 games:** Pass the `.nup` file or a dump folder in `base/exefs|romfs` layout without `-k`; know the `--program 0` flag so you don't package the wrong program in a NUP that includes a Switch 1 Edition.
 
 ## Alternatives
-- **Ryujinx / other Switch emulators (Mac, PC)** — if broad game compatibility and up-to-date release tracking are the priority; nxnative only if you want speed/latency advantages on tested games and Apple devices
-- **MeloNX** — if an emulator-based solution on iPhone running with JIT and the GetMoreRam entitlement is desired (nxnative does not require JIT)
-- **MacNativeGames** — if a community-released path focused on Zelda on Mac alone is sufficient
-- **NX2Apple / Cartouche / nxnative Easy / NxNative Launcher** — if you don't want terminal/CLI and want a library view, guided builds, and save sync
-- **nx2android / Banana Native** — if you want to run games on an Android device (nxnative does not support Android)
+
+- **[NX2Apple](https://star-signal.winternai.workers.dev/en/repos/NX2Apple/)** — Point-and-click converter that runs your own Switch game copies as native apps on Apple silicon Macs, iPhones, and iPads.
 
 ## Verdict summary
 - ✅ **Use:** If you own an Apple silicon Mac and an iPhone 15 Pro+/M1+ iPad, dumped your games yourself, want a smoother native experience than an emulator on well-tested titles, and are open to trying Switch 2 games on Mac.

@@ -54,13 +54,6 @@ It is therefore safer to read this as a checklist than a ready solution. It usef
 - **Scenario:** Retention → **How to use:** If thirty-day deletion is your only concern, do not uninstall. Confirm the present setting in official docs and extend it yourself.
 - **Scenario:** After removal → **How to use:** Keep the first backup for at least a month. Reduce copies only after several sessions truly continue in a new setup.
 
-## Alternatives
-- **Time Machine** — If you want a restorable backup of a whole Mac.
-- **restic** — If you want regular, encrypted folder backups.
-- **Manual copying** — If you will move only conversations and settings.
-- **BorgBackup** — If you want encrypted, compressed folder backups with versions.
-- **chezmoi** — If managing settings across computers is enough without chats.
-
 ## Verdict summary
 - ✅ **Use:** If you will read the scripts, borrow only the backup idea and verify the result separately.
 - ❌ **Skip:** If this is your only copy, you expect a safe preview, or would run deletion without checking it.

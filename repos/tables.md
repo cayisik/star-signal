@@ -59,12 +59,6 @@ Bir para sütununda ondalık virgül kullandığınız bir CSV hazırlayın. İ�
 
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/taylorotwell/tables/blob/8199d594ddcd775beab45f95389e880dd60b7701/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık.
 
-## Alternatifler
-Ekip raporu en sonunda Excel makrolarıyla işlenecekse uyumluluğu ilk gün sınayın. Küçük bir yerel tabloyla başlayıp sonucu bir ajan üzerinden sorgulamak istediğinizde Tables daha dar bir deneme alanı sunar. Numbers ile karşılaştırırken veri giriş süresiyle sonuçları grafik olarak paylaşma süresini ayırın.
-
-- **Numbers** — Mac’te hazır grafik şablonları için.
-- **Excel** — Makrolu çalışma kitapları için.
-
 ## Karar özeti
 - ✅ **Kullan:** Mac’te küçük tabloları yerel olarak saklayıp ajanla düzenlemek istiyorsan.
 - ❌ **Kullanma:** Intel Mac kullanıyorsan veya Excel dosyalarını tüm özellikleriyle koruman gerekiyorsa.

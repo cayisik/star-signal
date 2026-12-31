@@ -40,12 +40,6 @@ Pirate Context Protocol (PCP) is an open protocol (protocol — rules of communi
 - **Scenario:** Sharing MCP data → **How to use:** Do a trusted read under **Applications → PCP → MCP**, select fields and save the mapping; remember the link carries a snapshot, not a live MCP call
 - **Scenario:** Link security → **How to use:** Treat a link as authority: create it narrow and short-lived, revoke links you will not use immediately, and count the GET-write/prefetch risk on sensitive actions
 
-## Alternatives
-- **MCP (Model Context Protocol)** — if you are a developer integrating tools/context into your own app and want JSON-RPC with schema-defined calls; handing authority to any link-opening agent is PCP's job
-- **OpenAPI/REST + API key** — if a classic, well-known HTTP contract on your own server is enough; PCP's link discovery and revocable bearer-link model are absent there
-- **ngrok / Cloudflare Tunnel** — if you only want to expose a local server to the internet; PCP adds the authority, discovery pages and action presentation layer
-- **Automations like Zapier/Make** — if you connect ready-made apps without code; PCP is for agent-directed access (the agent itself follows and writes) over your own data
-
 ## Verdict summary
 - ✅ **Use:** If you want to open read and bounded write access to your data to any web-enabled LLM over a single revocable link, with no plugin install — and you will use links narrowly and short-lived, treating them as authority.
 - ❌ **Skip:** If you cannot accept the GET-write and prefetch risk where sharing a link means sharing authority (payments, permanent deletion); if you expect a finished protocol (live two-way MCP bridge, completed LP modules); or if your agent cannot open links at all.

@@ -40,12 +40,11 @@ Coqui TTS (🐸TTS) is a Python library and training toolkit that packs deep-lea
 - **Scenario:** Staying on a maintained release → **How to use:** For new work evaluate the maintained `idiap/coqui-ai-TTS` fork (`pip install coqui-tts`) instead of the original repo; the API and model names are largely the same
 
 ## Alternatives
-- **idiap/coqui-ai-TTS (`coqui-tts`)** — if you want the same API/model set on current Python and PyTorch with bug fixes; this should be your first choice for new work
-- **F5-TTS** — if you want a newer, faster zero-shot (transcript-based) cloning architecture; its license is CC-BY-NC, no commercial use
-- **Piper** — if fast, light, offline CPU synthesis is enough; no voice cloning, lower naturalness
-- **Kokoro-82M** — if you want fast, light synthesis under Apache-2.0; no cloning
-- **Fish Speech / Chatterbox** — if you want cloning with more natural expression and emotion control; read their license and hardware requirements separately
-- **Cloud services like ElevenLabs** — if you want zero setup, top naturalness and support; in exchange for cost, privacy loss and no offline use
+
+- **[caramel-2](https://star-signal.winternai.workers.dev/en/repos/caramel-2/)** — An offline English speech model for Apple Silicon.
+- **[voicebox](https://star-signal.winternai.workers.dev/en/repos/voicebox/)** — a local AI voice studio combining voice cloning, TTS, dictation, STT and agent voice output on your own machine.
+- **[voicestudio](https://star-signal.winternai.workers.dev/en/repos/voicestudio/)** — Choose this for local voice cloning, voice design, dubbing and audiobook production in a single desktop app.
+- **[voxcpm2-turkce-ses-tasarimi](https://star-signal.winternai.workers.dev/en/repos/voxcpm2-turkce-ses-tasarimi/)** — Turkish TTS tool that designs voices from prompts and runs on a 4 GB GPU.
 
 ## Verdict summary
 - ✅ **Use:** If you can set up a Python 3.9–3.11 environment and want to try a ready model/research right away, do personal or academic XTTS cloning, or keep an existing Coqui pipeline running exactly as is.

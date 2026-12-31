@@ -56,11 +56,11 @@ Webxtract için bir yazar adı, hem başlıkta hem menüde geçen bir terim ve s
 
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/taehnkim/webxtract/blob/36afdcec9cd31b28c79ef80b6c661b3932c643bb/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık.
 
-## Alternatifler
-Playwright ile Webxtract aynı hattın ardışık parçaları olabilir. İlk HTML içinde makale yoksa önce sayfayı yetkili bir tarayıcı oturumunda yükleyin. Sonra elde ettiğiniz HTML kopyasını farklı çıkarıcılara verin. Readability ile karşılaştırmada iki aracın aynı anda alınmış aynı içeriği görmesi özellikle önemli.
+Makale metnini çıkarırken başlık, ara başlık ve son paragrafı kaynak sayfayla karşılaştırın. İlgili yazı bağlantılarının gövdeye karışmadığını doğrulayın.
 
-- **Mozilla Readability** — hazır DOM üzerinden okuyucu görünümü için.
-- **Playwright** — içeriği yüklemek için JavaScript çalıştırmak gerektiğinde.
+## Alternatifler
+
+- **[RustXNG](https://star-signal.winternai.workers.dev/repos/RustXNG/)** — Arama sonuçlarını birleştiren ve web sayfalarından metin çıkaran Rust sunucusu.
 
 ## Karar özeti
 - ✅ **Kullan:** Elindeki makale HTML’lerini yerel olarak metne dönüştürmek istiyorsan.

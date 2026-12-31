@@ -58,13 +58,6 @@ Dosyaları web sayfasından veya doğrudan Markdown'dan okuyabilirsin. Yerel tar
 - **Senaryo:** Kaliteyi koruma → **Nasıl kullanılır:** Hızlanan sistemin kısa, uzun ve çok dilli yanıtlarını eskiyle kör karşılaştır. Aynı hız kazancı için cevap doğruluğu düşüyorsa kaydı "başarılı" diye işaretleme.
 - **Senaryo:** Bağlantı eskimesi → **Nasıl kullanılır:** Üç ayda bir kullandığın kayıtların kaynak adresini aç. Sayfa taşınmışsa commit veya makale sürümünü bul, yalnız aynı başlıklı yeni belgeye geçme.
 
-## Alternatifler
-- **pretrain-index** — Model çalıştırma değil, ön eğitim teknikleri arıyorsan.
-- **vLLM belgeleri** — Tek bir motoru kurup ayarlayacaksan.
-- **Nsight Systems** — Kendi iş yükünde zamanın nereye gittiğini ölçeceksen.
-- **vLLM Performance Dashboard** — Belirli vLLM ayarlarını yayımlanmış ölçümle takip etmek istiyorsan.
-- **MLPerf Inference** — Geniş ve standart koşullu donanım karşılaştırması arıyorsan.
-
 ## Karar özeti
 - ✅ **Kullan:** Denemek istediğin hızlandırma tekniğinin kaynağını ve başarısız olduğu koşulları görmek istiyorsan.
 - ❌ **Kullanma:** Modeli otomatik hızlandıran paket veya kendi donanımında garantili hız oranı bekliyorsan.

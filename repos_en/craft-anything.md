@@ -41,10 +41,8 @@ When you point Craft Anything at a target (a website, desktop/mobile app, game, 
 - **Automate via CLI/MCP:** Connect it to your own agent with `craft-anything-cli setup`; have the agent run repeated inspections through the `mcp` server.
 
 ## Alternatives
-- **Claude Code / Codex (directly)** — if you just need code written and don't need an inspect+compare loop, skip the extra layer
-- **v0 / Lovable / Replit Agent** — if you only want a website clone and a browser-based hosted service suffices (closed source, subscription-based)
-- **Ghidra (standalone)** — if you only want reverse engineering/analysis and are handling the build phase yourself
-- **jadx / ILSpy, etc.** — if reading code for a single platform (Android/.NET) is enough without installing the whole engine
+
+- **[replica-skill](https://star-signal.winternai.workers.dev/en/repos/replica-skill/)** — 11 Claude skills that analyze an app and rebuild its features from scratch.
 
 ## Verdict summary
 - ✅ **Use:** If you want to understand how a site, app, or game works and build a clean-room replica using your own coding agent; if you want evidence-backed inspection and measured comparisons; or if you want to expose the inspection engine to your own agent via CLI/MCP.

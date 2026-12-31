@@ -49,10 +49,9 @@ DSH's built-in `workflow` tool essentially says "run a few tasks in parallel thi
 Related source — [compatibility.json](https://github.com/omdsh-dev/dsh_workflow/blob/2c4d263ead8f3931721f46b7f4349cdc06764949/compatibility.json).
 
 ## Alternatives
-- **DSH's built-in `workflow` tool** — sufficient for one-off parallel tasks, with no setup or compatibility risk.
-- **KodaX** — the behavioral reference for this plugin, if you're looking for a standalone workflow product outside DSH.
-- **DSH `subagents`/`jobs` API** — writing a script is cheaper for work that isn't repeated often.
-- **Makefile/CI** — if expressing the flow as code is enough and agent orchestration isn't needed.
+
+- **[DS-Bot](https://star-signal.winternai.workers.dev/en/repos/DS-Bot/)** — Persistent bot teams on DeepSeek Harness: main bot, inter-bot messaging, and group chats.
+- **[dsh-web](https://star-signal.winternai.workers.dev/en/repos/dsh-web/)** — Plugin suite turning the DSH Web GUI into a full workstation with a task board, cron automation, agent teams, and CDP browser view.
 
 ## Verdict summary
 - ✅ **Use:** If you can pin DSH to an older rc line to make recurring multi-agent workflows auditable, and are prepared to read the code and take over maintenance.

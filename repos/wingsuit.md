@@ -57,10 +57,9 @@ Bir elektronik tabloda “ilk iki satırı kalın yap” ile “başlıkları ka
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/loperdev/wingsuit/blob/df6657e54c181a479e6945fe6b60652af55022ee/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [CONTRIBUTING.md](https://github.com/loperdev/wingsuit/blob/df6657e54c181a479e6945fe6b60652af55022ee/CONTRIBUTING.md), [PRIVACY.md](https://github.com/loperdev/wingsuit/blob/df6657e54c181a479e6945fe6b60652af55022ee/PRIVACY.md) ve [SECURITY.md](https://github.com/loperdev/wingsuit/blob/df6657e54c181a479e6945fe6b60652af55022ee/SECURITY.md).
 
 ## Alternatifler
-Her sabah aynı dosyayı aynı yere taşımak için Kestirmeler daha kolay denetlenir. Her defasında farklı sözcüklerle anlatılan bir belge düzenlemesinde ise doğal dilin esnekliği değer kazanır. Haftalık tekrarlanan komutları listeleyin. Yalnız değişken yorum gerektirenleri asistana ayırmak hatayı azaltabilir.
 
-- **Voice Control** — düğmeleri doğrudan sesle seçmek için.
-- **Shortcuts** — her seferinde aynı adımları çalıştırmak için.
+- **[dardo](https://star-signal.winternai.workers.dev/repos/dardo/)** — Mac üzerindeki sesli işlemleri mevcut Claude Code aboneliğiniz üzerinden yürütmek istiyorsanız.
+- **[open-voice-cursor](https://star-signal.winternai.workers.dev/repos/open-voice-cursor/)** — Mac’te sesli komutlarla fare ve klavye kontrolü.
 
 ## Karar özeti
 - ✅ **Kullan:** Mac uygulamalarında çok adımlı işleri sesle başlatıp incelemek istiyorsan.

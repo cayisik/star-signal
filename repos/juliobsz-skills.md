@@ -53,10 +53,9 @@
 
 ## Alternatifler
 
-- **frontend-design skill'i (Anthropic/community)** — hafif tasarım yönlendirmesi yeterliyse, QA döngüsü ve script yükü istemiyorsanız
-- **v0.dev / Lovable / Bolt** — tarayıcıda anında sonuç isteyenler için; ama platforma bağımlısınız ve çıktı daha şablon kokar
-- **ui-ux-pro-max / julianromli/ai-skills** — tek skill yerine geniş "tasarım + frontend" koleksiyonu isteyenler için
-- **Skill'siz ham prompt** — tam kontrol ve sıfır kurulum; ama yapılandırılmış konsept/QA süreci olmadan jenerik sonuç riski yüksek
+- **[ai-design-skills](https://star-signal.winternai.workers.dev/repos/ai-design-skills/)** — AI kodlama ajanlarına Tailwind tabanlı, tek markalı landing page ve Figma tasarım kuralları öğreten hazır skill koleksiyonu.
+- **[scroll-craft](https://star-signal.winternai.workers.dev/repos/scroll-craft/)** — AI ajanlarına özgün, scroll odaklı web sayfaları tasarlatan skill.
+- **[scroll-world](https://star-signal.winternai.workers.dev/repos/scroll-world/)** — markayı scroll ile içine dalınan, kesintisiz AI üretimi 3D dünya açılış sayfasına çeviren ajan becerisi.
 
 ## Karar özeti
 

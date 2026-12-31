@@ -43,11 +43,6 @@ Several models divide the work. Mel-Band Roformer separates speech from backgrou
 - **Scenario:** Long interview → **How to use:** Import corrected subtitles into a project copy first. After revising a line, listen to neighboring lines and a previously approved section further away. Obtain the speaker's permission before cloning their voice.
 - **Scenario:** Sensitive material → **How to use:** Disable cloud options. Set `STUDIO_TELEMETRY=0` to disable statistics. Once the models have downloaded, export a complete sample video with the network disconnected.
 
-## Alternatives
-- **Subtitle Edit** — For manual control over subtitle timing, line breaks and reading speed.
-- **WhisperX** — For processing speaker assignments and word timestamps in your own Python application.
-- **DaVinci Resolve** — For mixing voices on separate tracks and editing footage frame by frame.
-
 ## Verdict summary
 - ✅ **Use:** If you have suitable hardware and want to adapt your own videos into Turkish locally, editing voices and captions together.
 - ❌ **Skip:** If you need a Turkish interface, Intel Mac support or one commercial license covering every model.

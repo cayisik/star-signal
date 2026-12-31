@@ -41,13 +41,6 @@ DeepSeek Harness'ta yalnızca metin kabul eden modellere 10 görsel araç ve `vi
 - **Senaryo:** UI yeniden kurma → **Nasıl kullanılır:** `/vision-skills` ile `vision_glance` → `vision_crop`/`vision_trace` → `vision_html_screenshot` → `vision_pixel_diff` döngüsünü kur; her geçişte farkı ölç.
 - **Senaryo:** Windows → **Nasıl kullanılır:** yazılabilir bir çalışma alanı seç, `storageDir` alanını boş bırak; HTML render için Chrome/Chromium/Edge kur.
 
-## Alternatifler
-- **DSH'nin yerleşik `read_image` aracı + görsel yetenekli model** — model zaten multimodal ise eklentiye, Python çalışma zamanına ve ek sağlayıcıya gerek yok.
-- **agent-vision-toolkit (upstream)** — DSH dışındaki ajanlar/CLI'lar için aynı görsel iş akışı; DSH Settings/Artifacts entegrasyonu yok.
-- **Tesseract veya PaddleOCR** — tamamen yerel OCR; veri dışarı çıkmaz ama semantik soru-cevap ve UI restorasyonu yok.
-- **Playwright + pixelmatch** — deterministik ekran görüntüsü ve piksel farkı; model maliyeti yok, görsel yorumlama yok.
-- **Doğrudan sağlayıcı API'si (OpenAI/Anthropic/Gemini)** — daha az katman ve tam kontrol; DSH araç/skill entegrasyonunu elle kurmak gerekir.
-
 ## Karar özeti
 - ✅ **Kullan:** Metin-only bir DSH modeliyle görsel soru-cevap, OCR, UI restorasyonu veya GUI koordinatı gerekiyorsa; DSH sürümü desteklenen listede ve sağlayıcı seçimini bilinçli yaptıysan.
 - ❌ **Kullanma:** Gizli ekran görüntülerini varsayılan ücretsiz servise göndermek istemiyorsan; DSH 0.2.1-rc.5 veya listede olmayan bir rc kullanıyorsan; sıfır kurulum ve sıfır maliyet bekliyorsan.

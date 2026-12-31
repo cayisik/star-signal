@@ -41,12 +41,6 @@ DeepSeek Harness'ın kenar çubuğuna bir "içerik masası" sayfası ekliyor: te
 - **Veri → kural:** Platformun kendi arka ucundan indirdiğin CSV'yi analiz sayfasına yapıştır; çıkan öneriyi tek tıkla yazma kuralına çevir, istersen DSH Skill olarak dışa aktarıp başka oturumlarda da kullan.
 - **Yedekleme:** Veri `~/.dsh/media-desk/` altında düz dosyalar; makine değiştirmeden önce bu klasörü kopyala. Masaüstü ve web sürümü aynı klasörü paylaştığı için iki tarafta ayrı veri oluşmaz.
 
-## Alternatifler
-- **dsh-guizang-design** — ihtiyacın tasarım çıktısıysa (web PPT, kart, sayfa düzeni); media-desk üretim akışı, guizang görsel kalite ve tasarım sistemi.
-- **Notion / Obsidian + DSH sohbeti** — sadece fikir ve takvim istiyorsan, üretimi sohbette elle yapmaya razıysan daha hafif ve kalıcı.
-- **Buffer / platformların kendi zamanlayıcıları** — otomatik yayın, ekip onayı ve çoklu hesap gerekiyorsa; media-desk bunları hiç yapmıyor.
-- **DSH sohbeti + genel görsel aracı** — ayda birkaç içerik üretiyorsan eklenti kurmadan aynı sonucu alırsın.
-
 ## Karar özeti
 - ✅ **Kullan:** Çin platformlarında (小红书/Douyin/Bilibili) düzenli içerik üretiyorsan, fikir–script–kapak–storyboard zincirini tek yerde tutmak ve veriyi yerelde saklamak istiyorsan.
 - ❌ **Kullanma:** Kararlı, sürümlenmiş bir API'ye ihtiyacın varsa; otomatik yayın veya ekip iş akışı arıyorsan; üçüncü tarafa ücretli veri aktarımı senin için sorun ise; ya da Çince dışı bir içerik hattında hazır şablonlardan medet umuyorsan.

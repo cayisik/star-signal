@@ -55,11 +55,9 @@ Version 0.3.0 also added coding agents. Ask by voice what Codex, Claude Code and
 - **Scenario:** Local model → **How to use:** Try Ollama only on reversible work such as "scroll down". Do not use it daily if it fails twice in five trials.
 
 ## Alternatives
-- **benson** — If you want approval before risky actions.
-- **opensky** — If you want a fully local option and approval for each click.
-- **macOS Voice Control** — If predictable commands without AI are enough.
-- **opendive** — If you want separate control modes such as Dry run that show a plan first.
-- **Talon** — If you want voice control from rules you write rather than AI.
+
+- **[dardo](https://star-signal.winternai.workers.dev/en/repos/dardo/)** — Run voice commands on a Mac through your existing Claude Code subscription.
+- **[wingsuit](https://star-signal.winternai.workers.dev/en/repos/wingsuit/)** — a voice assistant that operates Mac apps.
 
 ## Verdict summary
 - ✅ **Use:** If you want to try fast voice control of a Mac on harmless tasks while watching it.

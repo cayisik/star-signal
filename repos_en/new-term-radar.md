@@ -54,11 +54,6 @@ Daily searches X, Hugging Face, GitHub, and selected sitemaps for new AI model, 
 
 Related source — [config.example.json](https://github.com/zhuyansen/new-term-radar/blob/370ef41d97e49361c36765960f7b4bc3e4a8b902/config.example.json).
 
-## Alternatives
-- **Google Trends / Search Console** — for checking first-party search data on your own site or terms.
-- **Glimpse, Exploding Topics** — if you want a more turnkey trend-discovery interface and curation.
-- **claude-code-aso-skill** — if you are focusing on App Store/Google Play metadata drafts; this repo is focused on discovering new AI terms.
-
 ## Verdict summary
 - ✅ **Use:** If you want an experimental radar that aggregates early signals for AI content/product discovery; monitor provider costs and accuracy yourself.
 - ❌ **Skip:** If you expect exact search volumes, guaranteed early warning, or a solution without external API cost or dependency.

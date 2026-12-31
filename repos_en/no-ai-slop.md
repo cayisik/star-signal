@@ -40,12 +40,9 @@ An agent skill created by Peter Yang that teaches coding/chat agents like Claude
 - **Using with Turkish:** Update and test the pattern list in your own fork with Turkish equivalents (e.g., "bilmeniz gereken şu ki", "işin sırrı şurada"); don't run the English ruleset directly on Turkish prose.
 
 ## Alternatives
-- **humanizer (blader)** — ranked 1st (81/100) in Growth Method's ranking if you want stronger AI-trace removal; however, it alters claims more heavily (24)
-- **zero-slop / ce-noslop** — if preserving factual accuracy is critical (zero-slop scored 79/100 with 4 edits)
-- **avoid-ai-writing / the-antislop** — for deterministic code-based linting or CI; higher catch rate than no-ai-slop on RegisterBench
-- **unslop** — if you want to strip only blatant traces from legal/technical text while barely touching human prose
-- **stop-slop** — if you want an aggressive pass with strict, absolute rules ("kill adverbs", "no em dashes"); high risk of mangling human writing
-- **Plain human editing / your own short prompt** — if you just want clarity rather than AI-trace hunting; zero dependencies and zero maintenance
+
+- **[anti-slop](https://star-signal.winternai.workers.dev/en/repos/anti-slop/)** — Use one set of rules to flag generic patterns in both interface design and written copy.
+- **[humanizer](https://star-signal.winternai.workers.dev/en/repos/humanizer/)** — agent writing skill that cleans up formulaic AI phrasing.
 
 ## Verdict summary
 - ✅ **Use:** If you produce English content and want to reduce AI-isms in your drafts while preserving the author's voice; if you want a lightweight pre-publish filter for agent outputs; if an MIT-licensed, single-file, instant-install solution is enough.

@@ -59,11 +59,7 @@ At ten observations per second, samples arrive about a hundred milliseconds apar
 
 **Scope.** We inspected [README.md](https://github.com/houlong-xiong/Harmonic-Reasoning/blob/e7fad6c82ab7f6182faee17579b5ec255ea7ae16/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [CONTRIBUTING.md](https://github.com/houlong-xiong/Harmonic-Reasoning/blob/e7fad6c82ab7f6182faee17579b5ec255ea7ae16/CONTRIBUTING.md).
 
-## Alternatives
-Evaluate the dataset with a base policy first. Preserve observations and initial states for openpi comparisons. Report camera sampling changes separately.
-
-- **openpi** — for baseline π₀ and π₀.₅ experiments.
-- **LeRobot** — for collecting and replaying robot data.
+Replay a recorded camera sequence and match each observation timestamp with its motion prediction. Mark predictions based on stale frames as latency rises.
 
 ## Verdict summary
 - ✅ **Use:** If you are studying how replanning during motion affects robot behavior.

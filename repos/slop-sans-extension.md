@@ -39,11 +39,7 @@ Slop Sans Everywhere, tarayıcıdaki her web sayfasını Slop Sans yazıtipiyle 
 - **Senaryo:** Bir ifadenin gerçekten klişe olup olmadığını anlama → **Nasıl kullanılır:** Alt çizgiyi kanıt saymayın; ifadeyi kendi bağlamında okuyun, listede var diye metni silmek yerine cümleyi somutlaştırın
 - **Senaryo:** Yerel dosyada çalışmaması → **Nasıl kullanılır:** Eklenti kartının Details bölümünde "Allow access to file URLs" açın; Chrome sayfalarında ve Web Store'da eklenti zaten çalışamaz, bunu sorun saymayın
 
-## Alternatifler
-- **Slop Sans yazıtipi (context-dot-dev/slopsans)** — eklenti kurmadan kendi belgende aynı alt çizgileri istiyorsan; tarayıcıda her sayfayı boyamadığı için yalnızca hazırladığın belgelerde işe yarar
-- **Wikipedia "Signs of AI writing" listesi** — yalnızca bir metni elle denetlemek yeterliyse; kural listesi bu eklentinin de kaynağı, otomatik çizgi çizmez
-- **LanguageTool / yazım denetimi araçları** — dil bilgisi ve öneri istiyorsan; Slop Sans klişe kalıplarına odaklanır, bunlar genel düzeltme yapar ama "AI tadı"nı işaretlemez
-- **Tarayıcının kendi yazım denetimi** — yalnızca yanlış yazımları görmek yeterliyse; kırmızı dalga aynı renkte olduğu için eklentiyi kapatıp karışıklığı azaltabilirsiniz
+Kendi yazınızla alıntıları ayrı inceleyin. Altı çizilen bir ifadeyi değiştirirken doğrudan alıntının özgün biçimini koruyun. Uzantıyı kapatıp sayfayı yenileyerek işaretlerin kaynağını sayfanın kendi vurgularından ayırın.
 
 ## Karar özeti
 - ✅ **Kullan:** Kendi yazılarının ve başkalarının metinlerinin klişe kalıplarını gözle yakalamak istiyorsan, tarayıcıda geliştirici kipinde elle yüklemeyi göze alıyorsan ve alt çizgiyi kanıt değil uyarı sayacaksan.

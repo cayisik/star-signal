@@ -41,10 +41,10 @@ Psyflow, Mac'te tuşu basılı tutup konuşarak yazdıran açık kaynak dikte (d
 - **Senaryo:** Temizleme düzeyi seçimi → **Nasıl kullanılır:** Hukuki/mali metinde temizlemeyi "None/Light"ta tutun; sayısal güvenlik denetimi yapay zekâ yeniden yazımını reddeder ama nihai metni her zaman gözden geçirin
 
 ## Alternatifler
-- **Wispr Flow** — Windows/iPhone/Android ve ekip planları da gerekiyorsa; bulut tabanlı, Pro ~15 $/ay ve ücretsiz kotası sınırlı
-- **Superwhisper** — Mac'te bulut modelleri ve BYOK (kendi API anahtarı) seçenekleri istiyorsan; Pro özellikleri kilitli ve bulutlu modda ses cihazı terk eder
-- **Handy** — en yalın ücretsiz/açık (MIT) cihaz üstü dikte yeterliyse; Psyflow'un uygulama modları, sözlü düzeltme ve istatistikleri yok
-- **OpenAI Whisper / ElevenLabs Scribe** — canlı dikte yerine ses/dosya transkripsiyonu ve çok dil desteği gerekiyorsa; bulut maliyeti ve gizlilik ödünleşimi var
+
+- **[betterwispr](https://star-signal.winternai.workers.dev/repos/betterwispr/)** — macOS için yerel dikte ve toplantı notları, 0.2 sürümü ücretli.
+- **[notype](https://star-signal.winternai.workers.dev/repos/notype/)** — Mac’te konuşmayı düzenleyip etkin metin alanına yazan dikte uygulaması.
+- **[openhoot](https://star-signal.winternai.workers.dev/repos/openhoot/)** — Mac’te İngilizce ve Çince çevrimdışı dikte.
 
 ## Karar özeti
 - ✅ **Kullan:** Mac'te (M1+, macOS 14+) ücretsiz, cihaz üstü ve bulutsuz dikte istiyorsan; hassas metinleri asla buluta göndermeyeceksen ve kısa süreli Open Anyway adımını kabul ediyorsan.

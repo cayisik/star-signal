@@ -49,11 +49,6 @@ A local MCP server and CLI. It connects your coding agent (Claude Code, Codex, C
 
 Related source — [DISCLAIMER.md](https://github.com/morluto/rea/blob/5f796b4ed683bc20ab0b9c9623f4417a6a57a0d2/DISCLAIMER.md).
 
-## Alternatives
-- **GhidraMCP / GhydraMCP / ida-pro-mcp / radare2-mcp** — lighter and more focused if you use a single engine (Ghidra/IDA/radare2) and don't need the JS/Electron graph
-- **Manual tools** — Simple reviews may not need an additional MCP server.
-- **Commercial tools (IDA Pro, Binary Ninja + your own scripts)** — if you want enterprise support and maturity; REA wraps these anyway
-
 ## Verdict summary
 - ✅ **Use:** If you are inspecting Electron/JS apps or doing security analysis; if you want to wire Ghidra/Hopper into repeatable workflows with your agent; if you want evidence-backed, auditable answers to "how does this feature work"; if you only analyze software you own or are authorized to test
 - ❌ **Skip:** If you expect "one-click app cracking" and have no RE background; if your token budget is tight (the tool list eats context); if you need deep native analysis on Windows (P0/read-only); if you plan to analyze third-party software without authorization (legal risk); if you want a stable API (breaking changes are frequent)

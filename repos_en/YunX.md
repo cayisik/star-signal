@@ -41,13 +41,7 @@ YunX (云析) is a share-link resolver and download manager for Android. It reco
 - **APK updates:** Download only the latest release from `github.com/CYQawa/YunX/releases` and cross-check the version number in the app's "About" screen; third-party APK sites and "paid version" listings are fake.
 - **Tracking breakage:** When parsing breaks on a platform, update the app first; if the issue persists, search GitHub issues for "platform + error" and follow existing reports. Building yourself requires Android Studio + JDK 17 (minSdk 24, targetSdk 34).
 
-## Alternatives
-- **yt-dlp / gallery-dl** — If you only want to fetch videos and galleries; more mature, scriptable, cross-platform, and runs on PC (including X and Instagram). Does not resolve Chinese cloud drive shares.
-- **Gopeed / Motrix / Aria2** — If you already have direct download links or want a multi-connection general download manager; link resolution remains up to you.
-- **1DM+ / ADM** — If multi-connection downloads and browser link-grabbing on Android suffice; no cloud drive resolution.
-- **YunX-Desktop (tidain)** — If you want to download on a computer; offers a GitHub browser and higher thread limits.
-- **Official cloud/video apps and subscriptions** — If account safety is paramount (especially Baidu) or you need guaranteed high speeds; no ban risk, at the cost of fees and per-platform apps.
-- **Other open-source Chinese drive resolvers** — Smaller tools focused on a single drive (e.g., Quark only) may carry less maintenance overhead; differences in scope and support need testing.
+After opening a test link, check the filename, size and destination alongside available phone storage.
 
 ## Verdict summary
 - ✅ **Use:** You frequently use share links from Chinese cloud drives and video platforms on Android; you want an open-source, ad-free, free batch-download and preview workflow; and you plan to start with small, non-critical downloads using accounts other than Baidu.

@@ -39,12 +39,6 @@ Chronos, ses ve video kayıtlarının ne zaman başladığını, kayıttaki elek
 - **Senaryo:** Önce örneklerle öğrenme → **Nasıl kullanılır:** `./chronos --example film --data examples/mini.grid` ve `--example pub` ile hazır klipleri çalıştırın; duvar ışığı örneğinde dosya adından ~15 saniye sapmayı görün
 - **Senaryo:** Kısa gürültülü klipte ısrar etmeme → **Nasıl kullanılır:** 15-30 saniyelik ya da kalabalık gürültülü kayda güvenmeyin; Chronos zaman vermekten çekinirse bunu "tarihlenemiyor" diye raporlayın, zorla tarih uydurtmayın
 
-## Alternatifler
-- **RouteKey (kardeş araç)** — kaydın "nerede" çekildiğini GPS'siz videodan OpenStreetMap yol geometrisiyle çıkaracaksan; Chronos "ne zaman"ı, RouteKey "yer"i çözer, ikisini birlikte kullanmak tam OSINT resmi verir
-- **Audacity ile elle spektrum (grafik) inceleme** — uğultuyu kendi gözünle görmek istiyorsan; ağır ve yorucu ama hangi frekans izini neyle eşleştirdiğin tamamen elinde olur
-- **Ticari adli ses analizi araçları** — mahkeme zinciri (chain of custody — delil takip kaydı) ve destek sözü gerekiyorsa; Chronos'un yerel ve ücretsiz oluşunun karşılığında bu araçlar ücretli ve kapalıdır
-- **Dosya üstverisi (metadata) ve kamera kayıtları inceleme** — kaydın kendi tarih etiketi güvenilirse; Chronos üstveriyi bilerek kullanmaz, çünkü etiketi değiştirilmiş kayıtları yakalamak için vardır
-
 ## Karar özeti
 - ✅ **Kullan:** Kesintisiz 2-3 dakikalık, orijinal sesli ya da sabit ışıklı bir kaydın ne zaman başladığını, kaydı bilgisayarından çıkarmadan ve başarı oranlarını bilerek tahmin etmek istiyorsan.
 - ❌ **Kullanma:** Klibin 15-30 saniyelik, kalabalık gürültülü ya da sıradan telefon çekimi ise; bölge/ayın referans ölçümü arşivinde yoksa; eşleşmeyi kaydın gerçekliğinin kanıtı sayacaksan; ya da macOS dışında sorunsuz kurulum bekliyorsan.

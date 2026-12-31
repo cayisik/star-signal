@@ -40,13 +40,6 @@ Google Colab GPU'larını (T4, L4, A100, H100, G4) tek yerel portta (`:8765`) Op
 - **Senaryo:** Maliyeti unutmayıp kontrol etmek → **Nasıl kullanılır:** CU geçmişi grafiğini ve Machines sayfasını düzenli kontrol edin; uygulama dışından açtığınız not defterlerini de aynı listede görüp tek tuşla durdurun. Tepsi menüsü "Stop all VMs/Quit" onayında isteği iptal etmeyi bilin — quit etmek uzak VM'leri kapatmaz.
 - **Senaryo:** Ajanlara MCP üzerinden GPU işi yaptırmak → **Nasıl kullanılır:** MCP sayfasından `mcp_config.json` parçasını kopyalayın; hassas kurulumlarda manuel onay modunu (`require_approval`) açın ve denetim günlüğünü izleyin. Diagnostik dışa aktarırken token'ların maskelendiğini doğrulayın.
 
-## Alternatifler
-- **stdevMac/colab-forge** — benzer Tauri tepsi uygulaması, 17 araçlı MCP ve LoRA eğitimi dahil. Eğitim de gerekiyorsa ya da daha geniş MCP araç kümesi istiyorsanız bunu seçin.
-- **google-colab-cli (resmî) + manuel notebook/SSH tüneli** — geçit katmanı olmadan doğrudan Colab. Ara sıra tek notebook çalıştırıyorsanız en sade yol; API sunumu ve otomatik uyandırma yok.
-- **ColabLLM / colabinet / velaia/colab-llm** — yalnızca LLM çıkarımı odaklı, vLLM/ExLlama/llama.cpp tabanlı hafif çözümler. Sadece sohbet modeli yeterliyorsa ve dört servislik panel gerekmiyorsa bunu seçin.
-- **RunPod / Vast.ai / Modal** — Colab CU'sunun öngörülemezliği olmadan kiralanan GPU. Üretimde sürekli açık servis veya SLA gerekiyorsa Colab yerine bunları seçin.
-- **Yerel Ollama / llama.cpp** — modeliniz yerelde sığıyorsa Colab karmaşıklığı, CU maliyeti ve gizlilik ödünleşmesi olmadan çalışır.
-
 ## Karar özeti
 - ✅ **Kullan:** Colab CU'nuz varken Claude Code/Codex/Open WebUI'a yerel GPU modeli sunmak, Türkçe TTS/görüntü/Blender renderi tek panelden maliyet izlemeyle denemek istediğinizde.
 - ❌ **Kullanma:** macOS'ta hazır kurulum beklerken, üretim/kritik serviste, Colab CU ücreti ödemek istemediğinizde veya tek LLM çıkarımı için hafif bir vLLM çözümü yeterliyse.

@@ -46,12 +46,6 @@ Kurulum için Git, FFmpeg ve CUDA destekli PyTorch gerekiyor. Proje ekibi PyTorc
 - **Senaryo:** 4K çekimde bellek hatası alıyorsunuz. → **Nasıl kullanılır:** Diğer GPU uygulamalarını kapatın. Otomatik seçimin başarısız olduğu bölümü `--low_vram --hann_chunk 2 --hann_stride 1` ile tekrar deneyin. Tam çekime geçmeden kenarlardaki titreşimi inceleyin.
 - **Senaryo:** Kurgu ekibi doğrusal EXR dizisi istiyor. → **Nasıl kullanılır:** Doğrusal kaynak karelerini `--frame_dir_linear --frame_dir_fps 24 --output_format exr --outputs cutout` ile işleyin. Kare hızını kaynağa uyarlayın. Okuyucuda rengi alfayla önceden çarpılmamış olarak yorumlayın. Aksi halde yarı saydam kenarlar koyulaşabilir.
 
-## Alternatifler
-
-- **After Effects Keylight** — Perde eşit aydınlatılmışsa ve kenarları mevcut kompozisyon içinde elle ayarlamak istiyorsanız önce bunu deneyin.
-- **DaVinci Resolve Fusion Delta Keyer** — Renk düzeltme ve maske işlemlerini aynı Fusion projesinde tutmak isteyen ekipler için uygun.
-- **Resmî CorridorKey eklentisi** — Python ortamı yönetmek istemiyorsanız satın almadan önce kullandığınız kurgu programının ve donanımın desteğini kontrol edin.
-
 ## Karar özeti
 
 - ✅ **Kullan:** Uyumlu NVIDIA kartınız varsa ve saç veya hareket bulanıklığı içeren çekimlerde saydamlığı ve ön plan rengini ayrı düzeltmek istiyorsanız.

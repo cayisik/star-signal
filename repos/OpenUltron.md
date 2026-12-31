@@ -59,11 +59,10 @@ OpenUltron, Windows bilgisayarını veya Android telefonunu sesle kullanmanı sa
 - **Senaryo:** Ücretsiz sağlayıcı → **Nasıl kullanılır:** Bağlamadan önce saklama ve eğitim koşullarını oku, takvimindeki gerçek kişiler yerine uydurma kayıtlarla dene.
 
 ## Alternatifler
-- **opensky** — Windows veya Mac'te hazır, imzalı kurulum istiyorsan.
-- **Windows Voice Access** — Yapay zekâ olmadan masaüstü komutları yetiyorsa.
-- **Android Voice Access** — Telefonda öngörülebilir sesli gezinme gerekiyorsa.
-- **Home Assistant Assist** — Asıl amacın yerel sesle ev aygıtlarını yönetmekse.
-- **Tasker** — Android'de aynı sonucu veren kurallı otomasyon istiyorsan.
+
+- **[echo](https://star-signal.winternai.workers.dev/repos/echo/)** — Windows uygulamalarını sesli veya yazılı komutlarla yöneten masaüstü ajanı.
+- **[TerpPilot](https://star-signal.winternai.workers.dev/repos/TerpPilot/)** — Windows uygulamalarını sesle yöneten masaüstü asistanı.
+- **[wingmode](https://star-signal.winternai.workers.dev/repos/wingmode/)** — Windows masaüstünde sesli komutları ekran görüntüsüyle birlikte yorumlayan ve kalıcı işlemlerde kullanıcı onayı bekleyen bir asistan arıyorsanız.
 
 ## Karar özeti
 - ✅ **Kullan:** Windows ve Android'de aynı ücretsiz sesli asistanı denemek, ekran kontrolünü de gözetim altında kullanmak istiyorsan.

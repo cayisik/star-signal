@@ -53,10 +53,9 @@ Related source — [jury/SKILL.md](https://github.com/juliobsz/skills/blob/f8ffb
 
 ## Alternatives
 
-- **frontend-design skill (Anthropic/community)** — if lightweight design guidance is enough and you don't want the QA loop and script overhead
-- **v0.dev / Lovable / Bolt** — for people who want instant results in the browser, though you're tied to a platform and outputs tend to feel more templated
-- **ui-ux-pro-max / julianromli/ai-skills** — for those wanting a broad "design + frontend" collection rather than a single skill
-- **Raw prompt without a skill** — full control and zero setup, but high risk of generic results without a structured concept/QA process
+- **[ai-design-skills](https://star-signal.winternai.workers.dev/en/repos/ai-design-skills/)** — Pre-built skill collection teaching AI coding agents Tailwind-based, single-brand landing page and Figma design rules.
+- **[scroll-craft](https://star-signal.winternai.workers.dev/en/repos/scroll-craft/)** — A skill that teaches AI agents to design distinctive, scroll-driven web pages.
+- **[scroll-world](https://star-signal.winternai.workers.dev/en/repos/scroll-world/)** — an agent skill that turns a brand into a seamless, scroll-driven AI-generated 3D world landing page.
 
 ## Verdict summary
 

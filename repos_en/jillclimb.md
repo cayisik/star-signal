@@ -59,11 +59,7 @@ Try a half-open interval with equal endpoints. It should be empty. Increase the 
 
 **Scope.** We inspected [README.md](https://github.com/openai/jillclimb/blob/e5474ac9121e949be6c1de8c71cf2e58aa5415dc/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [CONTRIBUTING.md](https://github.com/openai/jillclimb/blob/e5474ac9121e949be6c1de8c71cf2e58aa5415dc/CONTRIBUTING.md) and [SECURITY.md](https://github.com/openai/jillclimb/blob/e5474ac9121e949be6c1de8c71cf2e58aa5415dc/SECURITY.md).
 
-## Alternatives
-Wasmtime suits a Wasm-only host and QuickJS a small C integration. For a Rust host with both inputs, compare errors and memory ownership at each boundary. Start with one numeric return.
-
-- **Wasmtime** — for Wasm-only workloads.
-- **QuickJS** — for a compact C-based JavaScript engine.
+Compare empty arrays, missing properties and type conversions in a short script against your reference runtime.
 
 ## Verdict summary
 - ✅ **Use:** If you are prototyping resource-limited scripting in Rust.

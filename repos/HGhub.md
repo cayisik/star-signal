@@ -39,12 +39,7 @@ HGhub, içerik barındırmayan genel amaçlı bir video oynatıcıdır: uygulama
 - **Sürüm güncellemesi:** v0.0.x döneminde otomatik güncellemeyi beklemek yerine changelog'u oku; hata olursa önceki sürüm dosyasıyla geri dönüş planı tut (eklenti güncelleme hatasında da son çalışan sürüme dönüş var).
 - **Ticari proje/şirket içi:** lisans nedeniyle kullanma; sadece kişisel/kişisel araştırma kullanımı için değerlendir, yasal içerik kaynaklarının kendi kullanım şartlarını ayrıca kontrol et.
 
-## Alternatifler
-- **Kodi / Jellyfin client** — kendi medya sunucun veya resmi/olgun eklenti ekosistemi (Plex, YouTube vb.) arıyorsan
-- **Stremio** — içerik eklentileri (addon) ile benzer felsefe, daha olgun ve çok platformlu; lisansı ve dağıtımı farklı
-- **mpv / VLC / IINA** — eklenti değil, doğrudan URL/dosya oynatan basit, stabil, açık lisanslı oynatıcı yeterliyse
-- **yt-dlp + mpv** — belirli platformlardan içerik çekmek yeterliyse; arayüzsüz ama kanıtlanmış
-- **Android TV Box / iptv player'lar** — TV/IPTV odaklıysa (HGhub'da TV desteği henüz istek aşamasında)
+Bir oynatma sorunu çıktığında aynı dosyayı önce yerel olarak açın. Sonra izinli kaynağınızın eklentisi üzerinden deneyin. Altyazı seçimi, ileri sarma ve kaldığınız yerden devam etme davranışlarını ayrı kaydederek sorunun kaynağa bağlı olup olmadığını ayırın.
 
 ## Karar özeti
 - ✅ **Kullan:** Kişisel kullanımda, kendi JS eklentilerinle (veya güvendiğin kaynaklarla) Windows/Android'de tek oynatıcıda film/dizi/canlı yayın izlemek istiyorsan; erken aşama ve kırıcı değişiklik riskini kabul ediyorsan; Tauri/Rust + eklenti mimarisiyle katkı vermeyi veya kendi eklentini yazmayı hedefliyorsan.

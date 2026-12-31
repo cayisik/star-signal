@@ -55,11 +55,8 @@ Dört ana çalışma alanı vardır: yüzü işaretçilerle çekiştirdiğin Scu
 - **Senaryo:** Anime karakter → **Nasıl kullanılır:** Şablonu açtıktan sonra beden ve yüzü ayrı ayrı uygula, ardından çizim ayarını ve görüntüleyiciyi seç; sırayı atlamak eksik görünüm bırakabilir.
 
 ## Alternatifler
-- **Blender** — Sahne, ışık, modelleme ve animasyonun tamamını tek ücretsiz araçta istiyorsan.
-- **MetaHuman Creator** — Unreal içinde fotogerçekçi insan üretmek ana işinse.
-- **Marvelous Designer** — Üretim kalitesinde kalıp ve kumaş çalışacaksan.
-- **mazat** — VRM karakterleri oyun için düzenlemek yetiyorsa.
-- **VRoid Studio** — Anime tarzı VRM karakteri daha oturmuş ve kolay bir araçla hazırlamak istiyorsan.
+
+- **[mazat](https://star-signal.winternai.workers.dev/repos/mazat/)** — oyunlar için iskeletli VRM karakter düzenleyicisi.
 
 ## Karar özeti
 - ✅ **Kullan:** Karakterin yüzünü, saçını ve kıyafetini birlikte denemek istiyor, genç bir aracın sık değişmesini kabul ediyorsan.

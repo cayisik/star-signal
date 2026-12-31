@@ -42,10 +42,10 @@ Scarlet is a Tauri 2 desktop AI video editor for macOS, Windows and Ubuntu (Rust
 - **Scenario:** Publishing or handoff → **How to use:** Check the export size estimate first and leave YouTube uploads at Private; if final color and finishing happen in a professional NLE, hand off the FCPXML/OTIO folder with the processed-audio WAVs
 
 ## Alternatives
-- **DaVinci Resolve / Final Cut / Premiere** — if color, effects and frame-level cutting are the main job and you want full manual control; Scarlet hands its timeline to these instead of replacing them
-- **Descript** — if you want the classic cloud, delete-the-text-to-cut workflow (direct transcript editing is feature request #1787 in Scarlet); trade-off is your files in the cloud
-- **CapCut** — if you want fast template/caption-driven vertical content with an easy cloud flow; trade-off is no agent-driven cut-and-review loop
-- **claude-video-vision** — if you want to watch and ask questions rather than cut and publish
+
+- **[Concat](https://star-signal.winternai.workers.dev/en/repos/Concat/)** — Edit on a local timeline and delegate selected operations to an agent via MCP.
+- **[editonny](https://star-signal.winternai.workers.dev/en/repos/editonny/)** — Local, conversation-driven video editing skill for Claude Code and Codex.
+- **[toolkit-video-ia](https://star-signal.winternai.workers.dev/en/repos/toolkit-video-ia/)** — a Spanish-language agent kit that turns Claude Code into a local video editor and copies/applies 106 ready-made styles.
 
 ## Verdict summary
 - ✅ **Use:** If you want conversational retake/filler/dead-air cuts on talking-head, podcast or lecture footage, with every change reviewed against the original before it sticks, on your own model plan.

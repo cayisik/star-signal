@@ -54,12 +54,7 @@ Sitede varsayımsal kanun değişikliği de yazabilirsin. Araç, "bu madde kald�
 - **Senaryo:** Öğretim → **Nasıl kullanılır:** Öğrencilere bir maddeyi elle değiştirip sonucu tahmin ettir. Sonra araçta kopan atıfları göster ve toplumsal etkisini ayrıca tartış.
 - **Senaryo:** Yeniden üretme → **Nasıl kullanılır:** Veri commit'i ile Lean sürümünü sabitle. Beklenen 710 düzenleme ve PDF özetleri eşleşmeden sonraki sayıları aktarma.
 
-## Alternatifler
-- **India Code** — Güncel resmî kanun metnini arayacaksan.
-- **Git** — Kendi iki belgenin kelime farkını görmek yetiyorsa.
-- **Hukuk uzmanı** — Bir hak, dava veya yükümlülük hakkında karar vereceksen.
-- **Akoma Ntoso** — Kanun metinlerini standart ve makine tarafından okunur XML yapısında saklayacaksan.
-- **Catala** — Vergi veya yardım gibi hesap içeren hukuk kuralını programlamak istiyorsan.
+Bir maddeyi incelerken değişikliğin kabul tarihi ile yürürlüğe giriş tarihini kaynak metinden ayrı ayrı kontrol edin.
 
 ## Karar özeti
 - ✅ **Kullan:** Hindistan Anayasası'nın metin geçmişini ve biçimsel denetim yöntemini araştırıyorsan.

@@ -45,12 +45,10 @@ VoxCPM2 (2B parametreli TTS modeli) üzerine kurulu, Türkçe odaklı bir ses ta
 - **Senaryo:** Yayına alma → **Nasıl kullanılır:** Her partiden örnek dinlet, cümleler arası ton tutarlılığını kontrol et; kritik seslendirmede insan (profesyonel) dinleme koy.
 
 ## Alternatifler
-- **ElevenLabs / Azure TTS** — bulut, ticari, yüksek doğallık; veri dışarı çıkar, ücretli.
-- **Coqui XTTS v2** — yerel, çok dilli, klonlama destekli; 4 GB hedefi ve Türkçe özelleştirmesi yok.
-- **Piper** — CPU'da çok hızlı, hafif; kalite ve ses tasarımı esnekliği daha düşük.
-- **F5-TTS / Fish Speech** — açık kaynak, güçlü klonlama; VRAM ihtiyacı daha yüksek.
-- **VoxCPM2 (upstream)** — yamasız sürüm; 4 GB'a sığmaz, ama resmî ve güncel.
-- **Kokoro / StyleTTS2** — hafif ve hızlı; Türkçe desteği ve tarifle ses tasarımı yok.
+
+- **[TTS](https://star-signal.winternai.workers.dev/repos/TTS/)** — metni konuşmaya çeviren, XTTS ile ses klonlayan ve çok sayıda hazır modeli olan derin öğrenme araç seti.
+- **[voicebox](https://star-signal.winternai.workers.dev/repos/voicebox/)** — kendi makinenizde ses klonlama, TTS, dikte, STT ve ajan seslendirmesini birleştiren yerel AI ses stüdyosu.
+- **[voicestudio](https://star-signal.winternai.workers.dev/repos/voicestudio/)** — Bir masaüstü uygulamasında yerel ses klonlama, ses tasarımı, dublaj ve sesli kitap üretimini birlikte kullanmak istiyorsanız.
 
 ## Karar özeti
 - ✅ **Kullan:** Türkçe seslendirme üretiyorsan, elinde 4 GB civarı NVIDIA kart varsa, yerel/offline çalışmak istiyorsan ve "tarifle ses tasarlama" akışı işine yarıyorsa.

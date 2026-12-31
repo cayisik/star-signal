@@ -41,10 +41,8 @@ Craft Anything bir hedefi (web sitesi, masaüstü/telefon uygulaması, oyun veya
 - **CLI/MCP ile otomasyon:** Kendi ajanınıza `craft-anything-cli setup` ile bağlayın; tekrarlı incelemeleri `mcp` sunucusu üzerinden ajana yaptırın.
 
 ## Alternatifler
-- **Claude Code / Codex (doğrudan)** — yalnızca kod yazdırmak yeterliyse; inceleme+karşılaştırma döngüsüne gerek yoksa katmansız çalışın
-- **v0 / Lovable / Replit Agent** — yalnızca web sitesi kopyası istiyorsanız ve tarayıcıda çalışan hazır hizmet yeterliyse (kapalı kaynak, abonelikli)
-- **Ghidra (tek başına)** — yalnızca tersine mühendislik/analiz yapacaksanız; inşa aşamasını siz üstleniyorsanız
-- **jadx / ILSpy vb.** — tekil platformda (Android/.NET) kod okuma yeterliyse, tüm motoru kurmadan
+
+- **[replica-skill](https://star-signal.winternai.workers.dev/repos/replica-skill/)** — Bir uygulamayı inceleyip özelliklerini sıfırdan yeniden kuran 11 Claude skill'i.
 
 ## Karar özeti
 - ✅ **Kullan:** Bir site/uygulama/oyunun nasıl çalıştığını anlamak ve clean-room kopyasını kendi kodlama ajanınla üretmek istiyorsan; incelemeyi kanıtlarla, karşılaştırmayı ölçerek yapmak istiyorsan; CLI/MCP üzerinden kendi ajanına inceleme motoru sunmak istiyorsan.

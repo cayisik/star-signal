@@ -56,10 +56,11 @@ Related source — [CHANGELOG.md](https://github.com/manaflow-ai/cmux/blob/80801
 **Scope.** We inspected [README.md](https://github.com/manaflow-ai/cmux/blob/80801f653fd928f7f154e7702548d808d4c270b8/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [CHANGELOG.md](https://github.com/manaflow-ai/cmux/blob/80801f653fd928f7f154e7702548d808d4c270b8/CHANGELOG.md), [CONTRIBUTING.md](https://github.com/manaflow-ai/cmux/blob/80801f653fd928f7f154e7702548d808d4c270b8/CONTRIBUTING.md) and [SECURITY.md](https://github.com/manaflow-ai/cmux/blob/80801f653fd928f7f154e7702548d808d4c270b8/SECURITY.md).
 
 ## Alternatives
-- **Ghostty** — for a fast, minimal terminal without vertical agent notifications and embedded automation.
-- **WezTerm** — for a configurable terminal with Linux/Windows support alongside macOS.
-- **tmux** — for persisting terminal sessions over SSH on remote Linux machines.
-- **iTerm2** — for mature, traditional terminal and split workflows on macOS.
+
+- **[harp](https://star-signal.winternai.workers.dev/en/repos/harp/)** — macOS terminal for monitoring Claude Code and Codex sessions in a single sidebar.
+- **[omux](https://star-signal.winternai.workers.dev/en/repos/omux/)** — native terminal for managing fleets of Claude Code and Codex sessions on Mac.
+- **[herdr](https://star-signal.winternai.workers.dev/en/repos/herdr/)** — terminal workspace where coding agents live.
+- **[tern](https://star-signal.winternai.workers.dev/en/repos/tern/)** — A persistent terminal workspace with built-in file viewers.
 
 ## Verdict summary
 - ✅ **Use:** You run multiple AI coding agents in separate panes on macOS and want notifications and CLI automation.

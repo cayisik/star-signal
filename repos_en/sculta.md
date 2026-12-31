@@ -37,11 +37,12 @@ Sculta is a single-binary modeling engine that lets AI agents produce watertight
 - **2D to 3D:** `sculta convert logo.svg --extrude 5 -o isaret.3mf` — hole nesting is automatic; for laser/CNC, use `sculta-cad convert parca.step --section 0 -o kesit.dxf`.
 - **Pin versions:** Lock installation to a specific release (e.g., v0.4.7) rather than tracking `main`; review the changelog on every upgrade.
 
+Record outer dimensions, hole diameter and center before generating a perforated part. Inspect it from two angles after cutting. Reopen the export in the destination application and check the units and whether the hole passes through.
+
 ## Alternatives
-- **Blender (headless `bpy` / Blender MCP)** — when sculpting, texturing, animation, full scenes, and true rendering are needed
-- **CadQuery / build123d (OpenCASCADE)** — when true NURBS B-rep, tight tolerances, and CAD fillets are critical
-- **OpenSCAD** — for human-written simple CSG and 3D-printed parts when an agent isn't needed
-- **FreeCAD** — for opening and editing STEP files, taking measurements, and pre-manufacturing checks
+
+- **[bob](https://star-signal.winternai.workers.dev/en/repos/bob/)** — A scriptable 3D engine with feedback for coding agents.
+- **[GeoMeshy](https://star-signal.winternai.workers.dev/en/repos/GeoMeshy/)** — building 3D game assets in code.
 
 ## Verdict summary
 - ✅ **Use:** An AI agent needs to generate many small, precisely dimensioned, watertight mechanical parts (flanges, brackets, enclosures) and self-correct from short text reports; GLB/STEP/3MF output in a lightweight serverless/edge environment is a must.

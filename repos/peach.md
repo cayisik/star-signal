@@ -41,13 +41,6 @@ Peach, kişisel video arşivini (yerel diskler, SMB paylaşımları, bağlı bul
 - **Sürüm sabitleme:** Üretimde `latest` yerine belirli etiketi (`longmeidao/peach:0.65.0` gibi) kullan; sürüm notlarını (CHANGELOG) okuyup iki-üç sürümde bir atla, hata bildirirken `/healthz` ve tanılama çıktısını ekle.
 - **Güvenlik ve gizlilik:** Arayüzü internete doğrudan açma; VPN/SSH tüneli veya kimlik doğrulamalı ters vekil kullan. AI asistanını ve bulut indirmeyi yalnızca gerekirse aç, ekran görüntülerinde demo verisi kullan.
 
-## Alternatifler
-- **Stash** — daha olgun, çok kullanıcılı ve genel amaçlı (sadece JAV değil) self-hosted medya kütüphanesi; GraphQL API ve eklenti ekosistemi istiyorsan
-- **Jellyfin / Plex / Emby** — kod tanıma ve kapak çekme değil, film/dizi izleme deneyimi ve istemci uygulamaları öncelikse
-- **Javinizer / MDCx / MetaTube / OpenAver** — sadece dosya adından metadata/kapak üreten araçlar yeterliyse (kütüphane ve oynatıcı istemiyorsan)
-- **Whisparr** — yetişkin içerik için *arr tarzı otomatik indirme/takip otomasyonu istiyorsan (kütüphane yönetimi değil)
-- **CloudDrive2 + dosya yöneticisi** — bulut disklerini sadece bağlayıp basit klasör gezintisi yeterliyse
-
 ## Karar özeti
 - ✅ **Kullan:** Yetişkin video arşivini kodlardan otomatik kataloglamak istiyorsan; NAS/Docker veya masaüstünde yerel-first, ücretsiz, AGPL lisanslı ve aktif geliştirilen bir çözüm arıyorsan; sık sürüm ve imzasız paket riskini yedek alarak göze alabiliyorsan.
 - ❌ **Kullanma:** Kararlı sürüm, düşük hata yükü ve uzun vadeli API/veri şeması garantisi şartsa; çok kullanıcılı, dışarıya açık bir medya sunucusu gerekiyorsa; 18+ içerik odaklı olmayan genel bir film/dizi kütüphanesi istiyorsan (Stash veya Jellyfin daha uygun).

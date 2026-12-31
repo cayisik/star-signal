@@ -43,14 +43,6 @@ Unlike general-purpose time-series models, Kronos is a decoder-only foundation m
 - **Scenario:** Backtesting → **How to use:** Treat the README's top-K example only as a starting point; add commissions, slippage, and position limits, and measure separately across regimes (2024 / H1 2025 / H2 2025) — community reports show performance collapsing across regime shifts.
 - **Scenario:** Production decisions → **How to use:** Never use the output as a standalone signal; feed it as an input into another feature/signal layer and cap position sizing with independent risk rules.
 
-## Alternatives
-- **Microsoft Qlib** — not an LLM/foundation model, but mature quant research and backtesting infrastructure; if you want a "system rather than a model."
-- **TimesFM / Chronos (Google, Amazon)** — general-purpose time-series foundation models; not specialized for financial K-lines, but better validated and actively maintained.
-- **PatchTST / iTransformer / TFT** — classic deep-learning forecasting models; smaller and more interpretable, without pretraining benefits.
-- **TradingAgents / Vibe-Trading** — not forecasting models, but LLM-agent research/backtesting platforms; if you want to build the decision workflow instead of the model.
-- **freqtrade / backtrader** — execution and backtesting infrastructure rather than signals; if you want to bring your own signal.
-- **FinGPT / FinBERT** — text (news, sentiment) side; if you're looking for NLP signals rather than price trajectories.
-
 ## Verdict summary
 - ✅ **Use:** You want to research a financial K-line foundation model, learn the tokenizer + autoregressive architecture, experiment with fine-tuning on your own data, or build a quick prototype with a small model (24.7M)—and you'll use the output with strict validation and backtesting discipline.
 - ❌ **Skip:** You expect ready-made buy/sell signals, guaranteed forecasts, or production capital management; you want active maintenance/updates and issue support; or you have no intention of testing the normalization/mean-reversion claim in #422 against your own data.

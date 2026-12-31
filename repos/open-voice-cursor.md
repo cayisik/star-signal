@@ -55,11 +55,9 @@ Open Voice Cursor, Mac'ini sesle veya yazıyla kullandıran bir menü çubuğu u
 - **Senaryo:** Yerel model → **Nasıl kullanılır:** Ollama'yı yalnız "aşağı kaydır" gibi geri alınabilir işte sına. Beş denemede iki hata yapıyorsa günlük işe geçirme.
 
 ## Alternatifler
-- **benson** — Riskli işlemden önce onay istiyorsan.
-- **opensky** — Tam yerel seçenek ve her tıklamada onay arıyorsan.
-- **macOS Sesle Denetim** — Yapay zekâsız, öngörülebilir komutlar yetiyorsa.
-- **opendive** — Önce planı gösteren Dry run gibi ayrı denetim kipleri istiyorsan.
-- **Talon** — Yapay zekâ yerine kendi yazdığın kurallarla bilgisayarı sesle kullanmak istiyorsan.
+
+- **[dardo](https://star-signal.winternai.workers.dev/repos/dardo/)** — Mac üzerindeki sesli işlemleri mevcut Claude Code aboneliğiniz üzerinden yürütmek istiyorsanız.
+- **[wingsuit](https://star-signal.winternai.workers.dev/repos/wingsuit/)** — Mac uygulamalarında sesli komutlarla işlem yapan yapay zekâ asistanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Mac'te hızlı sesli ekran kontrolünü zararsız işlerde, başında durarak denemek istiyorsan.

@@ -40,13 +40,11 @@ An open-source LLM knowledge platform from the WeChat team. It lets you use uplo
 - **Scenario:** Asking questions against docs from Slack/Telegram → **How to use:** Configure IM channels per workspace, set response language and scope per channel; restrict sensitive KBs to `@mention` scope.
 - **Scenario:** Testing locally with low resources or iterating on chunk quality → **How to use:** Start with the single-binary "Lite" mode (SQLite); in production use chunk editing + version rollback, but test setting changes in batches since reparse is expensive.
 
+Add two dated versions of a document. Ask a question whose answer changed, first without a date and then with a specific date. Open the cited page and check the figure. Remove the old version from the index and repeat. Record broken citations separately from outdated answers. Repeat with users who have different access rights.
+
 ## Alternatives
-- **RAGFlow** — When the top priority is parsing complex PDFs/scans/templates as accurately as possible; also when English documentation matters
-- **Dify** — When you want to build AI apps via visual workflows rather than document management (WeKnora does not offer workflow editing)
-- **FastGPT** — For a lightweight, Chinese-friendly KB + workflow that needs fast delivery (runs on 2 cores / 2 GB)
-- **AnythingLLM** — When a personal/small-team, single-container, zero-hassle solution is enough
-- **Onyx** — When enterprise search relies heavily on Western SaaS connectors like Slack/Google Workspace/Confluence
-- **LightRAG** — When you only need a lightweight GraphRAG library
+
+- **[jev-doc-search](https://star-signal.winternai.workers.dev/en/repos/jev-doc-search/)** — An open-source sample project that locates the page answering a question in long PDFs without using a vector database.
 
 ## Verdict summary
 - ✅ **Use:** Technical teams building a multi-department enterprise knowledge base; those in the WeChat/Feishu/WeCom ecosystem; teams wanting RAG + agent + auto-wiki under one roof; those wanting to expose a knowledge base to AI tools via MCP; teams with Docker/K8s and DevOps capacity

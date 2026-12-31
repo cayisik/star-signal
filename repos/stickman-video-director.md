@@ -42,11 +42,10 @@ Claude Code, Codex gibi dosya okuyup komut çalıştırabilen AI ajanlarına kur
 - **İçerik üretimi:** Kendi senaryonu ve sesini ekle; YouTube/TikTok'un yeniden kullanılan içerik politikası ve AI içerik etiketi kuralları için ajanın ürettiği ham çıktıyı olduğu gibi yüklemekten kaçın.
 
 ## Alternatifler
-- **doorlessai/explainer-video** — 3B Three.js/WebGL sahneler, veri görselleştirme veya repo tanıtım filmi istiyorsan (aynı ekibin kardeş projesi)
-- **Remotion / Manim** — Her kareyi elle kodlamayı, tam kontrolü ve tekrarlanabilirliği önemsiyorsan
-- **VideoScribe / Doodly** — Sadece tahta animasyonu için GUI'li, kod gerektirmeyen ticari araç istiyorsan
-- **InVideo AI / Autoshorts** — Hazır şablonlu, uçtan uca SaaS arayüzü ve abonelik yeterliyse
-- **Google Flow / Kling doğrudan** — Sadece A modu videoları üretilecekse, ajan skill'i ara katmanına gerek yoksa
+
+- **[explainer-video](https://star-signal.winternai.workers.dev/repos/explainer-video/)** — Kodla seslendirmeli açıklayıcı video hazırlayan ajan becerisi.
+- **[explainroo](https://star-signal.winternai.workers.dev/repos/explainroo/)** — yerel araçlarla anlatımlı video ve ürün demosu üreten kodlama ajanı iş akışı.
+- **[yumurta-stili](https://star-signal.winternai.workers.dev/repos/yumurta-stili/)** — 3B dünyada 2B yumurta kafalı karakterlerle, ölçülmüş stilde koddan dikey Shorts.
 
 ## Karar özeti
 - ✅ **Kullan:** Codex/Claude Code gibi güçlü bir kodlama ajanı kullanıyorsan, yüz göstermeyen kanal için düzenli çubuk adam anlatım videosu üretmek istiyorsan, video modeli kredisi ödemeden yerelde B stilinde çıktı almayı ve 20 stil denemeyi istiyorsan.

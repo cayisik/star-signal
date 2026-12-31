@@ -48,11 +48,8 @@ A desktop application (macOS, Windows, Linux) that stores your notes as plain Ma
 Related source — [REVIEW.md](https://github.com/refactoringhq/tolaria/blob/20fc80829318955900dab39c5e31248527a433a3/REVIEW.md).
 
 ## Alternatives
-- **Obsidian** — If you want a plugin ecosystem, mobile apps, and maturity, and don't mind installing a plugin for Git.
-- **Logseq** — If outline/block-based thinking and daily note workflows are your priority.
-- **Notion / Obsidian + AI plugins** — If you want team collaboration and out-of-the-box cloud sync (trading off data ownership).
-- **AppFlowy / Anytype** — If you want an open-source, local-first tool with a block-based "Notion alternative" interface.
-- **Just VS Code + Foam/Git** — If you don't want a separate app and already cover Tolaria's editor/UX layer editorially.
+
+- **[offidia](https://star-signal.winternai.workers.dev/en/repos/offidia/)** — a notebook that stores notes and their editor in one HTML file.
 
 ## Verdict summary
 - ✅ **Use:** You already work with Markdown + Git; you want to connect AI CLI agents to your notes; data ownership and offline use are critical to you; and you're looking for a fast, keyboard-first second brain on desktop.

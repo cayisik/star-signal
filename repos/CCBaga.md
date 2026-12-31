@@ -41,13 +41,7 @@
 - **Senaryo:** Windows/macOS kurulum → **Nasıl kullanılır:** Yalnızca resmî Releases'ten indir; Windows SmartScreen'de kaynağı doğrula; macOS'ta iki uygulamayı da Applications'a taşı.
 - **Senaryo:** Bakım → **Nasıl kullanılır:** Güncellemeden önce kimlik/profil yedeği al; sürüm notlarını oku, çünkü profil formatı değişebilir.
 
-## Alternatifler
-- **Resmî Claude uygulaması/CLI** — kimlik ve oturum yönetimini resmî yoldan yap; ToS riski yok.
-- **Ayrı kullanıcı profili / işletim sistemi kullanıcısı** — kimlik ve tarayıcıyı ayırmanın desteklenen yolu.
-- **Firefox Multi-Account Containers** — site bazlı oturum ayrımı; parmak izi döndürmez.
-- **Brave/Ghostery** — reklam ve izleme engelleme; kimlik yönetimi değil.
-- **1Password / pass** — kimlik bilgisi kasası; oturum/parmak izi yönetimi yok.
-- **Yasal danışman** — bölgesel erişim/hesap politikası için; araç bunun yerini tutmaz.
+Bu araçları değerlendirirken arşivin içinde hangi hesap bilgilerinin saklandığını ve arşive kimlerin erişebildiğini belirleyin. Özellikle paylaşılan bilgisayarlarda uygulamanın veri dizini otomatik yedeklemeye veya bulut eşitlemesine dahil olabilir. İncelemeyi gerçek hesap bilgisi taşımayan ayrı bir kullanıcı profilinde yapın. Uygulamayı kaldırınca hangi dosyaların geride kaldığını kontrol edin. Kurum cihazında oturum verilerinin başka bir uygulamaya aktarılmasına izin verilip verilmediğini de inceleyin. Yerel kopyayı silmenin önceden alınmış yedeklere etkisini ve açık oturumları kapatma yolunu ayrıca belgeleyin. Bir arşiv paylaşıldıysa erişim kayıtlarını gözden geçirin.
 
 ## Karar özeti
 - ✅ **Kullan:** Yalnızca kendi hesabın için yerel kimlik/ortam yönetimi yapıyorsan; ToS'u okuduysan ve riski kabul ediyorsan; macOS Apple Silicon veya Windows x64/Linux x86_64 kullanıyorsan.

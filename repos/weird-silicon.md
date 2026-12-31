@@ -65,12 +65,7 @@ Bir tekniği hızlandırıcı saymadan önce standart uygulamanın hangi bölüm
 
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/alesha-pro/weird-silicon/blob/ebcce89e15776bab8c2f66d53dfe10059afea678/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık.
 
-## Alternatifler
-PyTorch ve ONNX Runtime ile kıyaslarken aynı ağın aynı verideki çıktısını başlangıç kabul edin. Burada araştırma sorusu belirli bir işlemin beklenmedik bir ortamda ifade edilebilmesi. Bir uygulamaya yeni bir model sürümü dağıtmanın maliyetini hesaplarken standart çalışma zamanlarının sağladığı biçim ve araç desteği daha belirleyici olabilir.
-
-
-- **PyTorch** — Standart model eğitimi için.
-- **ONNX Runtime** — Uygulamalara model çıkarımı eklemek için.
+Her deneyi değerlendirirken veriyi dönüştürme ve sonucu geri okuma sürelerini toplam çalışma süresine dahil edin.
 
 ## Karar özeti
 

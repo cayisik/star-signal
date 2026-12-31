@@ -40,11 +40,7 @@ Tuvalet sonrası damlamanın ("last drop") neden silkeleyince geçmediğini, U b
 - **Senaryo:** Modeli değiştirip kendi çalışmanı yapıyorsun → **Nasıl kullanılır:** `data/` altındaki seferleri baz al, parametre varsayımlarını (kas gücü, %20 anchor) `docs/MODEL.md` ile sorgula; `./study out` ile tam 20.754 koşusunu tekrarla
 - **Senaryo:** Grafiklerin kaynağını istiyorsun → **Nasıl kullanılır:** `pip install` ile bağımlılıkları kurup `python3 figures/make.py` koştur; yazı tipi lisanslarını `figures/fonts` içinde ayrıca kontrol et
 
-## Alternatifler
-- **NHS RDaSH üretral sağma yönergesi** — gerçek, klinik onaylı teknik adımları istiyorsan; benzetime gerek bırakmaz
-- **NICE QS45 kalite beyanı** — İngiltere resmî sağlık kılavuzunda "öğretilmeli" diye geçmesini ve dayandığı denemeyi görmek istiyorsan
-- **Pelvik taban egzersizleri (1997 denemesi ve devamı literatür)** — uzun vadeli kalıcı çözüm istiyorsan; süpürme anlık boşaltır, egzersiz asıl kası eğitir
-- **Genel SPH/akışkan kutusu benzetimleri (ör. OpenFOAM öğreticileri)** — U-boru fiziğini ciddiye alıp kendi geometrini kurmak istiyorsan; karşılığında şaka ve oyun katmanı yok
+Simülasyon sonuçlarını okurken her denemede hangi geometri ve sıvı özelliklerinin sabit kaldığına bakın. Tek bir parametreyi değiştirdiğinizde kalan hacmin dağılımını karşılaştırın. Sanal örneklerin sayısını gerçek katılımcı sayısı olarak aktarmayın.
 
 ## Karar özeti
 - ✅ **Kullan:** Komik görünen ama sayılarını denetlemeye açan bir fizik şakasını izleyip oynamak, NHS/NICE kaynaklı gerçek tekniği görmek ve benzetimi kendi parametrelerinle yeniden koşturmak istiyorsan.

@@ -39,11 +39,9 @@ This is a "skill" package built for Claude Code, Codex, and `SKILL.md`-compatibl
 - **Sustainable production:** Version generated clips/scenes in your repo and copy/pin `scrub-engine.js` into the project; if external CLI schemas change, patch in one place instead of being forced to regenerate.
 
 ## Alternatives
-- **ScrollyVideo.js** — if you already shot/generated the video yourself and only need a scroll-scrub player without seams or a prompt pipeline
-- **GSAP ScrollTrigger + image sequences / Three.js** — if you want true interactivity, continuous control, or lighter frame sequences on mobile without heavy video payloads
-- **Framer / Webflow / simple landing page template** — sufficient for a budget-constrained, frequently updated standard corporate site; scroll-world would be using a sledgehammer to crack a nut
-- **Direct AI video tools (Higgsfield, Seedance, Kling) + manual editing** — if you only need one or two hero videos and don't need an agent skill or structured pipeline
-- **Traditional motion/3D studio** — for brand-critical, bespoke, high-craft productions; scroll-world is a prototype accelerator, not a studio replacement
+
+- **[scroll-craft](https://star-signal.winternai.workers.dev/en/repos/scroll-craft/)** — A skill that teaches AI agents to design distinctive, scroll-driven web pages.
+- **[juliobsz-skills](https://star-signal.winternai.workers.dev/en/repos/juliobsz-skills/)** — an agent skill that builds award-caliber websites from a one-line brief.
 
 ## Verdict summary
 - ✅ **Use if:** You want an impressive landing page prototype for a brand with physical spaces, and AI image/video generation budgets (at least tens of dollars) plus wait times aren't an issue; you want to set it up with Claude Code/Codex and adopt the frame-aligned seam and cost-gate workflow directly.

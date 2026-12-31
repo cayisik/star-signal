@@ -40,12 +40,6 @@ TalktoFit 3D Exercises, erkek ve kadın beden modelleri üzerinde 680 egzersizi 
 - **Senaryo:** Android uygulamasına ekleme → **Nasıl kullanılır:** Son sürümden `exercise-player.aar`'ı `libs`'e alın, Jetpack Compose projenizde `data` klasörünü `src/main/assets` altına koyun; listeyi ana iş parçacığında okumayın
 - **Senaryo:** Kendi ürününde kullanırken → **Nasıl kullanılır:** gym3d ekipmanlarını kullanıyorsanız lisans metnini lisans sayfanıza ekleyin, "TalktoFit" adını/logoı kendi markanız gibi kullanmayın; katalogdan yalnızca gereken klipleri kargolayın
 
-## Alternatifler
-- **Video egzersiz kütüphaneleri (hazır stok videolar)** — çekilmiş gerçek insan hareketi ve çekim kalitesi istiyorsan; döndürme, kas vurgulama ve hata geçişi videoda yok, dosya boyutu da kat kat büyük
-- **Hazır 3D avatar SDK'ları (ör. ticari karakter sistemleri)** — kendi avatarınız ve altında hazır motor istiyorsan; 680 hazır egzersiz kataloğu ve hata varyantları burada hazır gelir
-- **Motion capture (hareket yakalama) ile kendi çekimin** — bire bir gerçekçi hareket ve kendi koçunuz şartsa; kodla yazılmış ana poz sistemi burada çok daha hızlı ve ucuz
-- **ExerciseDB gibi 2D/GIF katalogları** — yalnızca görsel referans ve hafif ağırlık yeterliyse; 3D döndürme ve kas boyama yetenekleri burada yok
-
 ## Karar özeti
 - ✅ **Kullan:** Antrenman uygulamanızda video çekmek yerine 680 hazır egzersizi üç platformda canlı, döndürülebilir ve hatayla karşılaştırmalı göstermek istiyorsanız; v2.0.x'in gençliğini ve 300 MB veri boyutunu kabul ediyorsanız.
 - ❌ **Kullanma:** iOS 18 öncesi ya da Android 12/OpenGL ES 3 altı cihazları desteklemek zorundaysanız; ölçülebilir kas verisi ya da tıbbi doğruluk bekliyorsanız; TalktoFit markasını kendi ürününüzde kullanacaksanız; ya da emülatör dışı perfomans kanıtı olmadan kritik ürüne gömecekseniz.

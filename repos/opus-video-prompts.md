@@ -40,13 +40,11 @@ Opus 5.5'in video dosyası üretmediğini, bunun yerine HTML Canvas, p5.js, Thre
 - **Senaryo:** Şablon görünümlü çıktıdan kurtulmak → **Nasıl kullanılır:** Prompt'a yasak listesi ekle (partikül patlaması, RGB ayrışması, neon parlama, zıplayan easing) ve her karenin sadece zamana bağlı hesaplanmasını (`seek(t)`) şart koş; render öncesi kritik kareleri screenshot olarak kontrol ettir.
 - **Senaryo:** Gerçekçi görüntü gerekiyor → **Nasıl kullanılır:** Bu repoyu ana motor olarak değil, üst yazı/grafik katmanı için kullan; ana çekimleri Seedance, Runway veya Higgsfield gibi video modellerine ürettir, sonra FFmpeg ile birleştir.
 
+Aynı istemi iki kez çalıştırırken ilk denemede yalnızca konuyu, ikincisinde yalnızca görsel dili değiştirin. Örneğin bir ürün tanıtımında fiyat, ürün adı ve kapanış metni sabit kalsın. Her iki çıktıda da ürünün ilk kez göründüğü saniyeyi ve fiyatın ekranda ne kadar kaldığını not edin. Metni daha uzun bir ürün adıyla tekrar deneyin. Taşma olursa isteme satır sayısı ve güvenli kenar boşluğu ekleyin. Düzeltilmiş istemi örnek bir kare ve kullanılan ekran oranıyla birlikte saklayın. Böylece daha sonra dikey sürümü hazırlarken hangi yerleşim kararlarını yeniden vermeniz gerektiğini görebilirsiniz.
+
 ## Alternatifler
-- **opusvideo/awesome-claude-video** — 475 prompt ve oynatılabilir video galerisi istiyorsan; bu repodan daha geniş ama daha dağınık.
-- **YouMind prompt kütüphanesi** — web arayüzünde görsel galeri ve kaydetme özelliği istiyorsan.
-- **Remotion dokümanları ve agent skill'leri** — prompt değil, sürdürülebilir ve tekrar üretilebilir bir video hattı kuruyorsan.
-- **HyperFrames** — ajanın doğrudan HTML yazmasını ve Apache 2.0 lisansıyla takımca ücretsiz kullanmayı istiyorsan.
-- **Runway / Seedance / Veo / Sora** — insan, ürün ve sinematik görüntü gerekiyorsa; kodla üretim bunu yapamaz.
-- **Manim** — sadece matematik/fizik animasyonu yapacaksan, hazır ve daha olgun bir çerçeve.
+
+- **[awesome-opus5-5-videos](https://star-signal.winternai.workers.dev/repos/awesome-opus5-5-videos/)** — Bir video üretim komutunu sıfırdan yazmadan önce Claude Opus 5.5 ile hazırlanmış örnekleri ve kullanılan istemleri inceleyebilirsiniz.
 
 ## Karar özeti
 - ✅ **Kullan:** Claude Code + Opus 5.5 varsa, motion graphics / explainer / lirik video gibi kodla üretilebilir işler yapıyorsan ve hazır bir başlangıç prompt'u ile teknik yol haritası arıyorsan.

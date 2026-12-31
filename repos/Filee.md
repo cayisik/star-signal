@@ -46,13 +46,6 @@ Filee, internete yüklemeden bilgisayarında dosya dönüştüren açık kaynakl
 
 İlgili kaynak — [Directory.Build.props](https://github.com/KnifeLemon/Filee/blob/671d5198494758aca3a8f6aef5afd86541afb247/Directory.Build.props).
 
-## Alternatifler
-- **HandBrake** — yalnızca video kalite/sıkıştırma optimizasyonu öncelikliyse (daha dar, olgun)
-- **calibre** — e-kitap dönüşümü ve kütüphane yönetimi gerekiyorsa
-- **LibreOffice / Pandoc / FFmpeg** — tekil formatlar için betiklenebilir, köklü araçlar; belgede pandoc/komut satırı esnekliği istiyorsan
-- **XnConvert** — yalnızca toplu görüntü dönüşümü yeterliyse
-- **Bulut dönüştürücüler (CloudConvert vb.)** — mobil/cihaz kısıtlı, tek seferlik işlerde; gizlilik kritikse Filee'yi seç
-
 ## Karar özeti
 - ✅ **Kullan:** Dosyaları sık sık, gizliliği bozmadan ve uygulama açmadan çeviriyorsan; DOCX/PDF/HWP gibi ofis formatlarını Office kurmadan dönüştürmen gerekiyorsa; Windows veya Linux kullanıyorsan.
 - ❌ **Kullanma:** macOS'ta kararlı/notarize sürüm şartsa (şu an önizleme); Linux Wayland'da tam sürükle deneyimi bekliyorsan; çok yeni ve hızla değişen bir projeye kritik iş akışını emanet etmek istemiyorsan; yalnızca tek format için olgun, dar odaklı bir araç yeterliyse.

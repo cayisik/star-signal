@@ -42,14 +42,6 @@ Ashen Engine is a core built for making 3D films step by step from the question 
 - **Scenario:** When the system is unsuitable → **How to use:** If Python 3.14 is missing, `recover_python.ps1` may be used only with PowerShell 7 + user consent; if OpenGL 3.3 can't be verified, don't force rendering and stay with API/scene planning; don't change admin rights, PATH or drivers.
 - **Scenario:** Rights check before sharing/enterprise use → **How to use:** Copy the attribution examples from `NOTICES.md` + `WHAT_CAN_I_DO.md`; mark changed files prominently, share pictures with the CC BY 4.0 credit, and carry USGS terrain data and third-party dependency licences separately.
 
-## Alternatives
-- **Blender (Python/bpy + CLI)** — a mature, free option with far broader rendering (textures, volumes, physics, particles) and a large community; choose it if a scene-file background render fits better than agent-only code generation
-- **Three.js / React Three Fiber + headless Chromium** — if you want browser-based 3D scenes generated in code and captured as screenshots/video; runs cross-platform
-- **Manim / Motion Canvas** — if the priority is animation and mathematical/technical explainer videos; stronger at 2D/vector storytelling than cinematic 3D lighting/shadows
-- **POV-Ray / Mitsuba 3** — if you want physics-based offline rendering and research-grade quality; they have Python APIs and procedural scene support, but no agent guide/GUI
-- **Godot / Unity headless** — if you need game-engine-level real-time 3D and tooling; heavier setup, but much higher community and maturity
-- **Your own OpenGL/Python script** — if the need is one scene/output and you don't want the engine's limited API; the core is ~600 lines and readable as a reference
-
 ## Verdict summary
 - ✅ **Use:** If you have a Windows x64 + Python 3.14 + OpenGL 3.3 setup and want to try making 5–8-second procedural 3D clips with a local coding agent, read/learn from a small OpenGL render core, or see an example of "an agent setting up and making a film with permission."
 - ❌ **Skip:** If you need production-grade, maintenance-backed, cross-platform rendering infrastructure; it must run on macOS/Linux; you plan complex scenes with audio, textures, volumes or physics; or you don't want to trust a two-day-old, single-author rc release with critical work.

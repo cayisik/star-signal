@@ -59,11 +59,8 @@ Ana fikir, Windows'u bütünüyle değiştirmek değil, küçük bilgileri tek y
 - **Senaryo:** Performans → **Nasıl kullanılır:** İki farklı ekran kartın varsa monitörü sırayla ikisine bağla; bekleme sırasında işlemci ve hareket anında kart kullanımını kaydet.
 
 ## Alternatifler
-- **Flow Launcher** — Yalnız klavyeyle uygulama ve dosya aramak istiyorsan.
-- **Rainmeter** — Masaüstüne özelleştirilebilir göstergeler koyacaksan.
-- **PowerToys** — Microsoft'un sürdürdüğü daha yalın araçlar yetiyorsa.
-- **ExplorerPatcher** — Yalnız Windows 11 görev çubuğu ve Başlat davranışını değiştirmek istiyorsan.
-- **Seelen UI** — Pencere döşeme ve daha geniş masaüstü düzeni arıyorsan.
+
+- **[smooth](https://star-signal.winternai.workers.dev/repos/smooth/)** — Windows 11'in görev çubuğu, Başlat menüsü ve Alt+Tab'ını tek cam çubukta toplayan Rust masaüstü kabuğu (shell — masaüstü kabuğu).
 
 ## Karar özeti
 - ✅ **Kullan:** Windows'ta müzik, pano, not ve hızlı ayarları tek küçük panelde toplamak istiyorsan.

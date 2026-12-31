@@ -54,13 +54,6 @@ The tour has ten stops. Walk with `F`, hold `L` to move the sun and press `Y` fo
 - **Scenario:** Exhibit → **How to use:** Finish shader compilation before opening and keep the tab running. Have a short video backup instead of assuming visitors' computers will work.
 - **Scenario:** Product idea → **How to use:** Treat the community ocean and forest branch as another project. Do not assume main tests and maintenance apply to it.
 
-## Alternatives
-- **CesiumJS** — If you need real-world maps and coordinates.
-- **Three.js** — If you want a general 3D scene for different devices.
-- **terrabanana** — If terrain ideas from a colored sketch are enough.
-- **Outerra** — If you want to study large Earth terrain in a ready desktop engine.
-- **Babylon.js** — If you need wider browser game tools with WebGPU.
-
 ## Verdict summary
 - ✅ **Use:** If you want to learn or show new terrain rendering on a strong desktop.
 - ❌ **Skip:** If you need mobile visitors, real geography or ready game development tools.

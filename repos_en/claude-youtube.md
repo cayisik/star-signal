@@ -40,10 +40,8 @@ A YouTube content pack installed into Claude Code, where a single `SKILL.md` orc
 - **Safety:** Read `install.sh`/`uninstall.sh` before running them (the installer copies into `~/.claude/skills/youtube`, a different path than the README documents); transcripts need yt-dlp, and manual subtitles can be missed until PR #6 lands
 
 ## Alternatives
-- **Jakeschincariol/youtube-agent-skill** — if you want hook scoring and retention-CSV analysis with zero-dependency Python tools and no API key; this pack is broader on live API data and niche benchmarks, that one is lighter (and its maintenance looks stagnant; see its own analysis)
-- **vidIQ / TubeBuddy** — if you want live SEO scores, competitor, and keyword data inside YouTube instead of Claude Code; paid SaaS, not a prompt pack
-- **YouTube Studio analytics + your own Claude prompts** — if zero-install is enough; you carry the audit/script templates yourself
-- **n8n / Make + YouTube Data API** — this skill deliberately never publishes; use an automation stack if you truly need automatic uploads and scheduling
+
+- **[youtube-agent-skill](https://star-signal.winternai.workers.dev/en/repos/youtube-agent-skill/)** — 11 skills and 6 zero-dependency Python tools for Claude to run a YouTube channel.
 
 ## Verdict summary
 - ✅ **Use:** You are a creator who works in Claude Code and wants audits, ideas, scripts, SEO/metadata packages, and Shorts planning in one pack — and you are willing to trial it without APIs first, verify its money figures, and update it when the 1.0.0 PRs land.

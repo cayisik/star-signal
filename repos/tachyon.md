@@ -54,13 +54,6 @@ Veri OpenStreetMap kökenlidir. Altı Avrupa ülkesinde resmî adres kayıtları
 - **Senaryo:** Yedek yol → **Nasıl kullanılır:** Sonuç boş veya güven düşükse formu engelleme. Kullanıcıya haritadan nokta seçme ve adresi elle yazma imkânı bırak.
 - **Senaryo:** Kapasite → **Nasıl kullanılır:** README'deki istek sayısını satın alma kararına çevirmeden kendi makinede on dakika yazma sırasında öneri testi yap; bellek ve en yavaş yanıtı kaydet.
 
-## Alternatifler
-- **Photon** — Java/OpenSearch sorun değilse ve özgün API'yi istiyorsan.
-- **Nominatim** — Daha yerleşik OpenStreetMap adres araması arıyorsan.
-- **Google Maps API** — Ücretli ama yönetilen, geniş kapsamlı bir servis tercih ediyorsan.
-- **Pelias** — Birden çok veri kaynağını kendi kurallarınla birleştirecek ekip varsa.
-- **LocationIQ** — Kendi sunucunu yönetmeden Nominatim benzeri hazır servis istiyorsan.
-
 ## Karar özeti
 - ✅ **Kullan:** Adres aramayı kendi sunucunda düşük kaynakla çalıştırıp sonuçları ülken için sınayabiliyorsan.
 - ❌ **Kullanma:** İlk günden doğrulanmış Türkiye kapı numarası, anlık harita güncellemesi veya hizmet garantisi gerekiyorsa.

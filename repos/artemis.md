@@ -40,13 +40,11 @@ ARTEMIS, "Ayarlar'ı aç, pil seviyesini söyle" ya da "APK'yı kur, giriş yap�
 - **Profil seçimi:** Rutin ve deterministik akışlarda `--profile flash` (hızlı, ucuz); çok adımlı, doğrulama gerektiren akışlarda `--profile pro` ve `--verification-level final` kullan.
 - **Cihaz hijyeni:** Test cihazında `artemis helper status` ile yardımcıyı takip et; kurulum istemiyorsan `.env`e `ARTEMIS_HELPER_AUTO_INSTALL=false`, alternatif olarak `ARTEMIS_HIERARCHY_BACKEND=uiautomator` yaz. Gerçek kullanıcı hesapları yerine test hesabı kullan.
 
+Bir izin penceresi açıldığında otomasyonun durup durmadığını ve sonraki dokunuşun hangi düğmeye gittiğini deneme cihazında izleyin.
+
 ## Alternatifler
-- **Appium** — mevcut Selenium/Appium tabanlı, deterministik ve yıllardır olgun test altyapını sürdürmek istiyorsan
-- **Maestro** — YAML ile basit, hızlı ve ücretsiz mobil UI akışları yeterliyse (LLM maliyeti yok)
-- **mobile-use** — ARTEMIS'in bazı bölümlerini zaten `third_party/` altında kullandığı, açık kaynak mobil ajan çatısını doğrudan denemek istiyorsan
-- **UiAutomator2 / Espresso** — yalnızca Android'in kendi test API'leriyle kırılgan olmayan, LLM'siz testler yazacaksan
-- **DroidRun** — Android'i ajanlara açan alternatif bir açık kaynak projeyi karşılaştırmak istiyorsan
-- **AndroidWorld** — rakip değil, benchmark: kendi ajanını ARTEMIS ile aynı görevlerde ölçmek için
+
+- **[freedive](https://star-signal.winternai.workers.dev/repos/freedive/)** — Android uygulamalarında sesli veya yazılı talimatları adım adım uygulayan asistan.
 
 ## Karar özeti
 - ✅ **Kullan:** Gerçek Android cihazda doğal dilden otomasyon ve keşifsel test istiyorsan; Claude Code/Codex/Antigravity gibi IDE ajanlarına MCP ile telefon erişimi vermek istiyorsan; Apache-2.0 lisanslı, Google kaynaklı bir başlangıç noktası arıyorsan; API anahtarı maliyetini göze alabiliyorsan.

@@ -57,13 +57,6 @@ Arama ilk bölümde 888, ikinci bölümde 1.680 benzetim çalıştırır. Altı 
 - **Senaryo:** Sayıyı okuma → **Nasıl kullanılır:** "Yüzde 53 azaldı" cümlesini "120 denemede 17 yerine 8" diye yaz. Okuyan kişi hem farkı hem denemenin küçüklüğünü aynı anda görür.
 - **Senaryo:** Varsayım listesi → **Nasıl kullanılır:** Yüzey gerilimi ve sıvının koyuluğu önemsiz sayılmış. Küçük damla inceleyeceksen bu kararı olduğu gibi alma; küçük ölçekte etkileri artabilir.
 
-## Alternatifler
-- **OpenFOAM** — Üç boyutlu ve daha ayrıntılı akışkan çözümü gerekiyorsa.
-- **PySPH** — Parçacık tabanlı akışkan yöntemini Python ile öğrenmek istiyorsan.
-- **Gerçek su deneyi** — Tek amacın hangi kâğıt düzeninin işe yaradığını görmekse.
-- **DualSPHysics** — Üç boyutlu su ve hareketli katı cisim benzetimini araştırmak istiyorsan.
-- **COMSOL** — Laboratuvarda ölçümle doğrulanacak yüzey gerilimi ve çok fazlı akış gerekiyorsa.
-
 ## Karar özeti
 - ✅ **Kullan:** Basit simülasyonla tasarım taramasını ve sonuç sınırlarını öğrenmek istiyorsan.
 - ❌ **Kullanma:** Sağlık, ürün veya fiziksel sıçrama hakkında kanıtlanmış karar verecek veri arıyorsan.

@@ -42,12 +42,10 @@ Rakazo is an open-source, self-hosted alternative to hosted AI agents like Grok 
 - **Scenario:** Upgrading → **How to use:** Pin versions; follow `docs/self-host-upgrading.md`, check release notes for migrations or breaking changes; use specific tags instead of `latest` in production and back up first.
 
 ## Alternatives
-- **OpenClaw** — if you want a more mature ecosystem with full config-file control for a "computer-using agent" (also listed as an alternative in Rakazo's README)
-- **Hermes Agent** — if a lightweight, terminal/agent-focused setup with less service infrastructure is enough
-- **n8n / Activepieces** — if you only need scheduled automation and app integrations (workflows), and an agent's own computer and free-form chat aren't critical
-- **Dify / Langflow** — if you want to visually build your own LLM apps and RAG/chatbot flows; app development rather than a "teammate + desktop" model
-- **LibreChat / Open WebUI** — if a multi-model chat UI and team access are enough without heavy sandbox infrastructure
-- **Grok Bot / Lindy AI (hosted)** — if you don't want self-hosting and operational overhead and a monthly fee for a turnkey service works
+
+- **[openbot](https://star-signal.winternai.workers.dev/en/repos/openbot/)** — open-source, self-hosted "AI coworker" platform that gives every AI employee its own computer.
+- **[OpenDots](https://star-signal.winternai.workers.dev/en/repos/OpenDots/)** — Open-source skeleton for always-on AI coworkers with their own computers.
+- **[openmuse](https://star-signal.winternai.workers.dev/en/repos/openmuse/)** — self-hostable personal agent with its own browser, terminal, and files.
 
 ## Verdict summary
 - ✅ **Use if:** You're looking for an AI teammate platform that gives each bot its own browser/desktop/computer and memory while letting you choose your own models and sandboxes; you know how to operate Docker/VPS infrastructure; Apache-2.0 licensing and keeping data on your own servers matter; you can keep up with a fast-moving young project.

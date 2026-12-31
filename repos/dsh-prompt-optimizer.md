@@ -42,11 +42,7 @@ DSH web arayüzünde giriş kutusunun yanına bir "optimize" düğmesi ekliyor. 
 - **Senaryo:** Windows → **Nasıl kullanılır:** Dizinden değil, release'deki `y1x1n-dsh-prompt-optimizer-<sürüm>.tgz` dosyasından kur: `dsh plugin --profile web add ./<dosya>.tgz`.
 - **Senaryo:** DSH yükseltmesi → **Nasıl kullanılır:** Önce `engines.dsh` aralığını ve README'deki uyumluluk tablosunu kontrol et; rc atlarken eklentiyi de yükselt, ikisini ayrı ayrı test etmeyi bekleme.
 
-## Alternatifler
-- **Elle yazılan / süpervizör prompt** — tek seferlik işlerde eklenti kurmak gereksiz; `CLAUDE.md`/`AGENTS.md` içine kendi kurallarını yazmak yeter.
-- **Arşivdeki humanizer** — yalnızca üslup "insanileştirme" istiyorsan daha dar kapsamlı.
-- **Prompt optimizasyonunu ana modelde yapmak** — "şu metni iyileştir" diye normal bir mesaj atmak; düğme akışından daha ucuz, ama geri alma/yapıştırma akışı yok.
-- **promptfoo / kendi eval setin** — asıl derdin "prompt kalitesini ölçmek" ise, tek seferlik iyileştirme yerine ölçüm hattı kur.
+İlk taslakla öneriyi karşılaştırırken özellikle tarihlere, olumsuz ifadelere ve değiştirilmemesi gereken dosya adlarına bakın.
 
 ## Karar özeti
 - ✅ **Kullan:** Günlük DSH kullanıcısıysan ve dağınık yazdığın istekleri hızlıca toparlamak, bir de nerede eksik yazdığını görmek istiyorsan; karmaşık kurulum istemiyorsan.

@@ -45,12 +45,6 @@ An "edited copy" archive gathering 59 skills published by authors like Addy Osma
 - **Scenario:** Team / long-term usage → **How to use:** Fork this repo, keep only the skills you take in your own repo, add upstream as a second remote, and run `git log upstream -- skills/<name>` every quarter to check drift. Otherwise you'll silently run stale copies.
 - **Scenario:** Publishing your own skill pack → **How to use:** Copy the `SOURCE.md` + `THIRD-PARTY-NOTICES.md` structure verbatim, but also include the MIT copyright text inside each folder (the step this repo skipped).
 
-## Alternatives
-- **Original repos** (anthropics/skills, vercel-labs/agent-skills, shadcn-ui/ui, greensock/gsap-skills…) — always the first choice when freshness and license clarity matter; **9 upstreams from this collection already have dedicated reviews in the archive**: `impeccable`, `marketingskills`, `emilkowalski-skills`, `skills` (Matt Pocock), `anatomy`, `hairline`, `ECC`, `andrej-karpathy-skills`, `agent-skills`.
-- **skills.sh / `npx skills add`** — offers per-skill installation and update flows; cleaner if you don't want all 59 in one clone.
-- **Your own `SKILL.md` set** — pick 5–10 skills from this repo, trim the descriptions, and write the bodies to match your own rules; healthiest long-term option.
-- **`vercel-web-design-guidelines` / `frontend-design` (local)** — both skills are already installed on your machine; pulling them from this collection adds no value.
-
 ## Verdict summary
 - ✅ **Use:** If you want a quick "which skill do I need?" scan, a shorter version of bloated skill descriptions, an example of attribution/licensing structure, or inspiration from 6 subagent specs; as a one-off reading/porting reference.
 - ❌ **Skip:** If you need a versioned, up-to-date skill source for production; if you plan to install all 59 at once; if you are distributing commercially where full MIT copyright notices must be preserved; if you plan to run scripted skills like `impeccable` without reading them.

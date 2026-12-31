@@ -44,16 +44,6 @@ Bilgisayarındaki fotoğraf, PDF, belge, ses, video ve kodu **ne gösterdiklerin
 - **Senaryo:** Güncelleme/güvenlik → **Nasıl kullanılır:** Yalnızca GitHub Releases veya digup.arahim.dev'den indir; Windows'ta imzasız kurulumu kabul etmeden önce hash/kaynak doğrula; otomatik güncellemeyi kontrollü kullan.
 - **Senaryo:** Kaldırma/temizlik → **Nasıl kullanılır:** macOS'ta uygulamayı sil + `~/Library/Application Support/DigUp`; Linux'ta `sudo apt remove dig-up` + `~/.local/share/digup`; indeks ve model bu klasörlerde.
 
-## Alternatifler
-- **Spotlight / Windows Search** — dosya adı, metin ve metadata; kurulu ve hızlı, içerik/anlam araması yok.
-- **Everything (Windows)** — yalnızca dosya adı; anlık ama semantik değil.
-- **Recoll / DocFetcher** — tam metin içerik araması; görüntü/ses/video anlamı yok.
-- **DEVONthink (Mac)** — belge yönetimi + arama; ücretli, Mac-only.
-- **Immich / PhotoPrism** — fotoğraf arşivinde yüz/nesne/konum araması; self-hosted, video/ses/belge kapsamı dar.
-- **Copilot+ Recall (Windows)** — ekran anılarını arar; donanım şartı ve ciddi gizlilik tartışması.
-- **Rewind / Screenpipe** — ekran ve toplantı kaydı hatırlama; dosya indeksi değil.
-- **Khoj / özel AI arama** — belgeler üzerinde LLM destekli arama; kurulum ve model maliyeti daha yüksek.
-
 ## Karar özeti
 - ✅ **Kullan:** Apple Silicon Mac'in varsa ve fotoğraf/PDF/ses/video arşivinde içerik araması istiyorsan; buluta dosya çıkmaması kritikse; çok dilli arşivin varsa; açık kaynak ve beta toleransın varsa; kod aramasını da tek araçta istiyorsan.
 - ❌ **Kullanma:** Intel Mac'teysen; Windows'ta İngilizce dışı ağırlıklı çalışıyorsan (#186); büyük arşivi CPU-only makinede indeksleyeceksen; indeksin şifreli olması gerekiyorsa; kurumsal uyum/imzalı paket şartsa; kararlı sürüm ve düzenli bakım bekliyorsan (10 gündür commit yok, tek bakımcı).

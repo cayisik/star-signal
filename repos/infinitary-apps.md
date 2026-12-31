@@ -59,11 +59,10 @@ Bu düzen, on ajanı izlemeyi azaltabilir. Buna karşılık koordinatörün plan
 - **Senaryo:** Kurtarma → **Nasıl kullanılır:** Görev sürerken uygulamayı kapatıp aç. Dalın, ajan oturumunun ve kartın aynı işe geri döndüğünü görmeden uzun otomatik çalışmaya başlama.
 
 ## Alternatifler
-- **orca** — Ajanları ayrı çalışma ağaçlarında daha doğrudan yönetmek istiyorsan.
-- **herdr** — Terminal bölmeleriyle birden çok ajan izlemek yetiyorsa.
-- **Codex CLI / Claude Code** — Tek ajan ve tek görevle çalışıyorsan.
-- **Vibe Kanban** — Görevleri kart panosunda açıkça izleyip ajanları daha elle yönetmek istiyorsan.
-- **Claude Code alt ajanları** — İşlerin aynı oturumdan çıkması ve daha az uygulama kurmak yeterliyse.
+
+- **[cindy](https://star-signal.winternai.workers.dev/repos/cindy/)** — Claude Code, Codex ve Pi'yi masaüstü ve telefonda tek çalışma alanında birleştiren açık kaynak AI ajan istemcisi.
+- **[t3code](https://star-signal.winternai.workers.dev/repos/t3code/)** — Claude Code, Codex ve diğer kodlama ajanlarını her cihazdan yöneten açık kaynak kontrol düzlemi.
+- **[orca](https://star-signal.winternai.workers.dev/repos/orca/)** — birden fazla kodlama ajanını paralel çalıştırıp yönetmeye yarayan açık kaynak ajan IDE'si.
 
 ## Karar özeti
 - ✅ **Kullan:** Birçok ajan görevini tek yerde toplayıp yalnız karar noktalarında devreye girmek istiyorsan.

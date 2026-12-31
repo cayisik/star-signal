@@ -56,13 +56,6 @@ Python kipinde Blender dosyası gerekmeyebilir. `physika` ile ölçülerini metr
 - **Senaryo:** Tekrar → **Nasıl kullanılır:** Başlangıç kırığı, zaman aralığı ve sürümü dosya yanına yaz. Yeni ayarla farklı sonuç çıkarsa önce nesne ölçeğinin değişip değişmediğine bak.
 - **Senaryo:** Film teslimi → **Nasıl kullanılır:** Hesaplanan ilk ve son kareyi eklentisiz bilgisayarda aç. Görüntüye başlamadan önce eksik doku, bozuk parça ve çarpışma karelerini düzelt.
 
-## Alternatifler
-- **Blender Rigid Body** — Birkaç basit çarpışma yerleşik araçla çözülüyorsa.
-- **Houdini** — Büyük yapımda düğüm tabanlı efekt denetimi gerekiyorsa.
-- **Bullet / Rapier** — Oyun içinde gerçek zamanlı katı cisim fiziği istiyorsan.
-- **RBDLab** — Blender'da kırılma sahnelerini daha görsel ayarlarla kurmak istiyorsan.
-- **PhysX** — Oyun motoru içinde anlık çarpışma ve katı cisim fiziği gerekiyorsa.
-
 ## Karar özeti
 - ✅ **Kullan:** Blender'da karmaşık kırılma veya yumuşak cisim sahnelerini hızlıca denemek, sonuçları gözle doğrulamak istiyorsan.
 - ❌ **Kullanma:** Mühendislik doğruluğu, gerçek zamanlı oyun fiziği veya bütün Blender ayarlarının birebir desteği gerekiyorsa.

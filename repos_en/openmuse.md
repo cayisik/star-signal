@@ -48,13 +48,13 @@ OpenMuse is an open-source skeleton for a Meta Muse-style "personal agent" appli
 - **Gmail/Calendar:** Verify OAuth with a Google test user first; do not bypass the stored review flow for any send/modification; never auto-retry after an ambiguous external write.
 - **Privacy priority:** Wait for PR #94 to merge—or implement local thread persistence yourself—before connecting a real Gmail account; disable telemetry.
 
+Close the browser and restart the agent. Check which test site sessions, downloads and tabs carry over to the next task. Keep different users’ files separate.
+
 ## Alternatives
 
-- **Meta Muse** — if you want a polished experience with zero setup and don't mind your data staying with Meta.
-- **OpenBot** — if you only need the agent harness/computer layer; OpenMuse's disabled adapter aims to connect to this ecosystem.
-- **Browser Use / Playwright** — if you only need browser automation without the mobile app and task system.
-- **Open Interpreter / Claude Computer Use** — if terminal/computer control is enough, without a persistent task queue and approval receipts.
-- **CopilotKit (framework)** — if you want to build the product from scratch using CopilotKit as a library rather than OpenMuse as a template.
+- **[openbot](https://star-signal.winternai.workers.dev/en/repos/openbot/)** — open-source, self-hosted "AI coworker" platform that gives every AI employee its own computer.
+- **[OpenDots](https://star-signal.winternai.workers.dev/en/repos/OpenDots/)** — Open-source skeleton for always-on AI coworkers with their own computers.
+- **[rakazo](https://star-signal.winternai.workers.dev/en/repos/rakazo/)** — an open-source, self-hosted AI teammate platform that gives every bot its own computer and memory.
 
 ## Verdict summary
 

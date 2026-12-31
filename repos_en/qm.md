@@ -40,12 +40,12 @@ qm is a self-hosted agent infrastructure that lets teammates message an AI agent
 - **Scenario:** Adding custom internal tools → **How to use:** Package binaries into the sandbox via `sandbox/tools/<id>/tool.json` and `install.files`; import shared capabilities as git skill packs.
 - **Scenario:** Moving to production → **How to use:** Create a separate deployment repo with `--target aws|render|fly`; pin version tags, validate with `qm check` and `npm test`, and test upgrades in a single environment first.
 
+Have one member start a task in Slack and another review it on the web. Use dummy data to test message visibility and access to generated files. Recheck those permissions when the person who started the task leaves the team.
+
 ## Alternatives
-- **OpenCode / Codex / Claude Code** — if a local terminal coding agent for a single developer is enough (no multi-tenant Slack integration needed)
-- **Knot** — if you want hosted project rooms with zero infrastructure
-- **Block Buzz** — if you want a bundled team workspace + agent package from a single product
-- **AQ (aq.dev)** — if you want multi-tenant coding infrastructure for running Claude Code/Codex as a team
-- **LangGraph / CrewAI / your own Pi-based agent** — if you need full control and only a single workflow
+
+- **[openwaka](https://star-signal.winternai.workers.dev/en/repos/openwaka/)** — A team chat assistant that works with shared files and apps.
+- **[SoduWork](https://star-signal.winternai.workers.dev/en/repos/SoduWork/)** — Route team requests to different coding agents in a shared workspace, with independent review followed by human approval.
 
 ## Verdict summary
 - ✅ **Use:** A small or mid-sized team needs a shared, self-hosted, scope-isolated agent across Slack and the web; you want to keep your own model keys and data residency; you want enterprise-style features like cron/webhooks/MCP/skills under one roof.

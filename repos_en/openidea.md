@@ -39,13 +39,11 @@ OpenIDEA is a cross-platform (macOS, Windows, Linux) desktop IDE aiming to prese
 - **Scenario:** Developing plugins → **How to use:** Start with `openidea-plugin new`, accept that the WASM API is in preview and may break across upgrades; hold off on publishing production plugins for now.
 - **Scenario:** Enterprise/team use → **How to use:** Install as a secondary experiment rather than your primary IDE; pin versions, skip nightly builds, and review the license and third-party components list (`THIRD_PARTY_LICENSES.md`).
 
+Try your usual rename and go-to-definition shortcuts on a small project before opening a large one.
+
 ## Alternatives
-- **IntelliJ IDEA Community / Ultimate** — if maturity, deep analysis, and plugin ecosystem are required for Java/Kotlin and large enterprise projects
-- **VS Code / VSCodium** — if you want the broadest plugin ecosystem and mature stability (with an IntelliJ keymap extension)
-- **Zed** — if you want a Rust-based, performance-focused, and more established editor
-- **JetBrains Fleet / WEEP** — if you want a different JetBrains experience close to the IntelliJ flow
-- **Neovim / Helix** — if you want a keyboard-driven, lightweight, fully controlled terminal workflow
-- **CLion / PyCharm / GoLand** — if deep language-specific tooling and debuggers are the priority
+
+- **[rscode](https://star-signal.winternai.workers.dev/en/repos/rscode/)** — a native, Electron-free rewrite of Visual Studio Code in Rust.
 
 ## Verdict summary
 - ✅ **Use:** If you are used to IntelliJ shortcuts, want to try a lightweight/multi-tool-in-one-window setup, and are open to testing an experimental project on a small repo; or if you want to inspect a Rust/Tauri desktop IDE architecture or give early feedback.

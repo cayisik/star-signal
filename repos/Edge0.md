@@ -42,11 +42,8 @@ Edge0, seyrek (MoE) büyük dil modellerinin tüm ağırlıklarını belleğe s�
 - **Güncelleme disiplini:** Sürümler arası yapılandırma değiştiği için çalışan sürümü (tag/commit) sabitle; `ctest --preset cpu -L "L0|L1"` testlerini kendi derlemende çalıştır, açık issue'lardaki platform hatalarını (#322, #244) kendi donanımında doğrula.
 
 ## Alternatifler
-- **llama.cpp / Ollama** — model belleğe sığıyorsa (≤32B sınıfı) veya 35B altı yeterliyse: olgun, kolay kurulan, geniş donanım destekli seçim
-- **vLLM / SGLang** — sunucu sınıfı GPU'lar ve yüksek eşzamanlılık için; masaüstünde akıtma derdi yok
-- **Strata (Niko1221) / diğer GGML tabanlı motorlar** — Edge0'ın çatalının üzerine kurulduğu temel; Edge0'ın kendi modelleri ve latent MoE desteği gerekmiyorsa daha az katman
-- **MLX / MLX-LM (Apple Silicon)** — yalnızca Mac'te sığan modeller için; Edge0'ın Mac yolu da Metal/MLX tabanlı
-- **Qwen3.8-Flash-Next / Qwen3.8-27B doğrudan** — kalite taban çizgisi ve bağımsız testlerde 120B'ye yakın/üstün olduğu raporlanan daha küçük model
+
+- **[magnitude](https://star-signal.winternai.workers.dev/repos/magnitude/)** — modelleri GPU, RAM ve SSD arasında katmanlayıp sıradan Mac ve PC'lerde çalıştıran açık kaynak çıkarım motoru.
 
 ## Karar özeti
 - ✅ **Kullan:** 120B–145B sınıfı seyrek bir modeli elindeki tek 24 GB NVIDIA kartta veya 64 GB Apple Silicon Mac'te denemek istiyorsan; yerel/offline ajan ve araştırma amaçlı deney yapıyorsan; kırıcı değişiklikleri ve kendi derleme/ölçüm sorumluluğunu kabul ediyorsan.

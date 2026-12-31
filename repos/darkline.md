@@ -41,10 +41,8 @@ Darkline, Rust üzerinde ve Rune çerçevesiyle yazılmış ücretsiz, açık ka
 - **Senaryo:** Güvenli kurulum → **Nasıl kullanılır:** Homebrew cask (`brew install --cask darkline`) ya da checksum-doğrulanmış betiği (`curl -fsSL https://anoma.ly/release/darkline/cli/stable/install-sh | sh`) kullanın; GPU'da tuhaf görüntüleme olursa `READER_GPU=0` ile CPU karolarına düşün
 
 ## Alternatifler
-- **SumatraPDF / Evince / Okular** — yalnızca hafif okuyucu yeterliyse; yerinde düzenleme, kalıcı karartma ve PAdES imza Darkline kadar derin değil
-- **Adobe Acrobat** — abonelikle tam profesyonel PDF zinciri (form tasarımı, merkezî imza) şartsa; Darkline'ın hesap yok/yükleme yok ilkesini bozar ve ücretlidir
-- **Stirling-PDF** — sunucu tarafında toplu PDF araçları (birleştirme, sıkıştırma) yeterliyse; masaüstü düzenleme ve CLI/MCP yüzeyi yok, belge sunucuya gider
-- **PDF Arranger / Sejda gibi sayfa araçları** — yalnızca sayfa düzenleme/sıralama gerekiyorsa; metin düzenleme, OCR ve imza Darkline'ın yanında sığ kalır
+
+- **[pdfcraft](https://star-signal.winternai.workers.dev/repos/pdfcraft/)** — saf Rust ile sıfırdan yazılmış açık kaynak PDF okuyucu ve düzenleyici.
 
 ## Karar özeti
 - ✅ **Kullan:** Hesapsız, yüklemesiz ve AI'sız; belgeleriniz cihazda kalırken gerçek yerinde düzenleme, kalıcı karartma, PAdES imza ve CLI/MCP otomasyonu istiyorsan — özellikle hassas belgeler veya ajan destekli belge işleri için.

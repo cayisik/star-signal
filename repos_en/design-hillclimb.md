@@ -55,11 +55,8 @@ A new screen needs two things: most judges must choose it and no score may fall 
 - **Scenario:** Finishing → **How to use:** Test keyboard, zoom, long text and a real task. Prefer the old screen if model scores rise but people become slower.
 
 ## Alternatives
-- **impeccable** — If you want an agent to find known design faults with fewer calls.
-- **axe-core** — If you want repeatable accessibility checks.
-- **User testing** — If you need to learn whether the design really works.
-- **UserTesting** — If you want spoken feedback from real people instead of models.
-- **Percy** — If you need unexpected visual changes between versions rather than taste scores.
+
+- **[impeccable](https://star-signal.winternai.workers.dev/en/repos/impeccable/)** — Audit the visual hierarchy of an existing interface and apply targeted corrections with separate commands.
 
 ## Verdict summary
 - ✅ **Use:** If you will improve one important screen with model critiques and a fixed budget.

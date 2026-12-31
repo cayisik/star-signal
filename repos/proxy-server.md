@@ -57,11 +57,7 @@ Kayıtlar arasında bir zaman farkı varsa önce tarih dilimini ve kullanılan s
 
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/samiahraf/proxy-server/blob/b268b7419313b83d1b26f473ab478b2e54b5b63d/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık.
 
-## Alternatifler
-Kendi hizmetleriniz için bir kesinti bildirimi gerekiyorsa Uptime Kuma gibi bir izleyicide sorumlu kişi ve bildirim kanalı tanımlamak daha doğrudan olur. Blackbox Exporter mevcut ölçüm altyapısına uygundur. Buradaki listelerin üçüncü taraflarca değiştirilebilmesi uzun dönemli hizmet düzeyi ölçümünü belirsizleştirir.
-
-- **Uptime Kuma** — kendi hizmetleriniz için kesinti bildirimi istiyorsanız.
-- **Prometheus Blackbox Exporter** — onaylı uç noktaları mevcut izleme sistemine bağlamak için.
+Paneldeki erişilebilirlik sonucunu kontrol zamanı ve veri kaynağıyla birlikte okuyun. Eski bir başarılı kayıt, hizmetin bugün çalıştığını veya trafiği gizli tuttuğunu göstermez.
 
 ## Karar özeti
 - ✅ **Kullan:** İzinli bir laboratuvarda liste kalitesini ve erişilebilirlik ölçümlerini inceliyorsan.

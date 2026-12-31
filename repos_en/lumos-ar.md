@@ -54,12 +54,7 @@ Sample lamps are virtual with a 360 ms delay. Write the Java provider to use rea
 - **Scenario:** Safety → **How to use:** Do not put a home key inside the APK. Use a small local service that controls only chosen lamps.
 - **Scenario:** Access → **How to use:** Offer a large panel button for the same action. Do not require two hands from someone who can use only one.
 
-## Alternatives
-- **Home Assistant** — If you will manage real lamps from a panel today.
-- **Unity XR Interaction Toolkit** — If you will develop broader hand interactions.
-- **Meta XR SDK samples** — If you want an official Quest starting point.
-- **OpenXR SDK samples** — If you want basic hand and room tracking rather than one light idea.
-- **Godot XR Tools** — If a more visual game engine is enough for the same interaction.
+Watch when light transfers between lamps as your hand crosses one of them. Check where it remains if tracking drops.
 
 ## Verdict summary
 - ✅ **Use:** If you are designing original gestures on Quest 3 and can change C++ code.

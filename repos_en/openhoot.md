@@ -60,11 +60,10 @@ It can also record calls. With system sound included, your microphone is `You` a
 - **Scenario:** Other languages → **How to use:** Do not expect polish to rescue Turkish speech. Without that option, results may become unrelated English words.
 
 ## Alternatives
-- **macOS Dictation** — If you need another language and the built-in feature is enough.
-- **MacWhisper** — If you want to transcribe an existing audio file.
-- **VoiceInk** — If you want to compare another local dictation app on Mac.
-- **superwhisper** — If you want to compare Mac dictation modes and Turkish options.
-- **Handy** — If you want simple open-source dictation on several operating systems.
+
+- **[betterwispr](https://star-signal.winternai.workers.dev/en/repos/betterwispr/)** — Local dictation and meeting notes for macOS, paid since 0.2.
+- **[notype](https://star-signal.winternai.workers.dev/en/repos/notype/)** — Mac dictation that cleans up speech and inserts it into the active field.
+- **[Psyflow](https://star-signal.winternai.workers.dev/en/repos/Psyflow/)** — zero-trust dictation for Mac that runs on-device at cloud-grade accuracy in ~130 ms, free and open source.
 
 ## Verdict summary
 - ✅ **Use:** If you dictate English or Chinese on a Mac and will set privacy options first.

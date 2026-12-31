@@ -56,11 +56,8 @@ Four takes are made by default and the cleanest is chosen. This aims for quality
 - **Scenario:** Audio archive → **How to use:** Keep text, voice, tone, seed and model version beside each WAV. Recreating a character is then easier than from its filename.
 
 ## Alternatives
-- **VoxCPM2** — If you need Turkish or multilingual speech.
-- **Piper** — If light, fast speech on a weak device is enough.
-- **ElevenLabs** — If you want a large voice library and cloud service.
-- **Kokoro** — If you want to try faster speech with a smaller open English model.
-- **OpenVoice** — If you will research other languages and voice copying after checking its license.
+
+- **[TTS](https://star-signal.winternai.workers.dev/en/repos/TTS/)** — deep-learning text-to-speech toolkit with XTTS voice cloning and a large zoo of pretrained models.
 
 ## Verdict summary
 - ✅ **Use:** If you want short, natural English dialogue on an Apple silicon Mac.

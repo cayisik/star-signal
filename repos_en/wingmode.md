@@ -42,10 +42,10 @@ Wingmode is an open-source desktop agent for Windows 10/11 that does the task yo
 - **Scenario:** Delegating screen work to another agent → **How to use:** Connect the MCP server with `wingmode mcp setup claude-code`; the same approval gate applies, start in preview, and audit who approved what with `wingmode log show --last`
 
 ## Alternatives
-- **OpenAI Skydive** — if you want the official, signed experience that watches the whole desktop as live video; trade-off is ChatGPT Pro/Business Premium pricing and OpenAI models only (macOS/Windows)
-- **Freefall** — if you mainly work on Mac; it sends a screenshot plus accessibility text every step, and on Windows it is a terminal preview acting in one app
-- **Opensky** — if you need macOS/Linux/Windows together and a signed installer (0.9.10); trade-off is an Electron app (~179 MB), and its saved-workflow replay does not exist in Wingmode
-- **DeskDive** — if the smallest download (~6 MB) and a terminal agent engine are enough; Wingmode's confirmation cards and password-blackout list have no documented equivalent there
+
+- **[echo](https://star-signal.winternai.workers.dev/en/repos/echo/)** — a Windows desktop agent that operates apps through voice or text commands.
+- **[TerpPilot](https://star-signal.winternai.workers.dev/en/repos/TerpPilot/)** — a voice assistant for controlling Windows apps.
+- **[OpenUltron](https://star-signal.winternai.workers.dev/en/repos/OpenUltron/)** — Voice assistance and screen control for Windows and Android.
 
 ## Verdict summary
 - ✅ **Use:** If you are on Windows and want voice-driven screen tasks with your own cloud key or a local model, where send/pay/delete can only be approved by your own physical press — starting in Preview before going Live.

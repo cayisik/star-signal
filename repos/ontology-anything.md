@@ -59,13 +59,6 @@ Resmî takvim, kişi kartı ve sohbet dosyası örneği model çağırmadan ili�
 - **Senaryo:** Arama deneyi → **Nasıl kullanılır:** Aynı on soruyu düz belge aramasıyla ve graf ile sor. Yanıtın doğruluğu artmıyorsa sırf daha gelişmiş göründüğü için grafiği tutma.
 - **Senaryo:** Bakım → **Nasıl kullanılır:** Yanlış bağlantıları düzeltmek için ayrı bir insan onay listesi oluştur; aynı belge yeniden işlendiğinde hangi elle düzeltmenin korunacağını önceden yaz.
 
-## Alternatifler
-- **OpenRefine** — Dağınık tabloyu insan kontrolüyle temizlemek istiyorsan.
-- **Neo4j** — Hazır ilişkileri saklayıp sorgulayacaksan.
-- **WeKnora** — Belgelerle soru-cevap için daha tam bir uygulama arıyorsan.
-- **LlamaIndex** — Belgelerle konuşan uygulamayı Python'da kendin birleştireceksen.
-- **Microsoft GraphRAG** — Çok belgeli soru-cevapta ilişki özetlerini de kullanmak istiyorsan.
-
 ## Karar özeti
 - ✅ **Kullan:** Farklı belgeleri ortak bir grafikte toplayıp her bilginin kaynağını görmek istiyorsan.
 - ❌ **Kullanma:** İnsan kontrolü olmadan eksiksiz ilişki, doğrulanmış Türkçe başarı veya hazır bir bilgi portalı bekliyorsan.

@@ -53,12 +53,12 @@ Değişiklik yaptırırken `--worktree` seçersen araç mevcut, henüz commit ed
 - **Senaryo:** Yedek sırası → **Nasıl kullanılır:** Ucuz ajandan güçlü ajana otomatik geçişte üst harcamayı ayrıca belirle. Sınır doldu diye özel kod istemediğin sağlayıcıya gitmemeli.
 - **Senaryo:** Worktree kabulü → **Nasıl kullanılır:** `F6` farkında beklenen dosya sayısını ve silmeleri oku. `Apply` sonrasında testi ana klasörde bir kez daha çalıştır.
 
+İki terminalde aynı projeyi farklı dallarda açın. Oturum değiştirirken etkin dizini ve dal adını doğrulayın.
+
 ## Alternatifler
-- **tmux** — Birkaç terminali kendin yönetmek yeterliyse.
-- **Claude Code alt ajanları** — Bütün iş aynı araç içinde kalacaksa.
-- **Orca** — Ajan ve worktree yönetimi için görsel uygulama istiyorsan.
-- **Vibe Kanban** — Ajan işlerini terminal sohbeti yerine kartlarla yönetmek istiyorsan.
-- **claude-squad** — Birkaç oturumu ayrı worktree ve terminal bölmesinde tutman yeterliyse.
+
+- **[herdr](https://star-signal.winternai.workers.dev/repos/herdr/)** — kodlama ajanlarının içinde yaşadığı terminal çalışma ortamı.
+- **[orca](https://star-signal.winternai.workers.dev/repos/orca/)** — birden fazla kodlama ajanını paralel çalıştırıp yönetmeye yarayan açık kaynak ajan IDE'si.
 
 ## Karar özeti
 - ✅ **Kullan:** Kurulu birden fazla kodlama ajanın var ve küçük, denetlenen işler paslamak istiyorsan.

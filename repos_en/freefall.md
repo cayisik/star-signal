@@ -62,10 +62,10 @@ Observe the interval between saying stop and the final mouse event. Use two dist
 **Scope.** We inspected [README.md](https://github.com/walidboulanouar/freefall/blob/548a00995765f6f5c8c3d8b6a3b9ddf98026ba88/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [CONTRIBUTING.md](https://github.com/walidboulanouar/freefall/blob/548a00995765f6f5c8c3d8b6a3b9ddf98026ba88/CONTRIBUTING.md) and [SECURITY.md](https://github.com/walidboulanouar/freefall/blob/548a00995765f6f5c8c3d8b6a3b9ddf98026ba88/SECURITY.md).
 
 ## Alternatives
-Keyboard Maestro gives predictable steps. Freefall can reconsider shifting layouts. Test two window arrangements to price that flexibility against latency and permissions.
 
-- **macOS Voice Control** — for fixed navigation commands.
-- **Keyboard Maestro** — for repeatable Mac macros.
+- **[airglide](https://star-signal.winternai.workers.dev/en/repos/airglide/)** — A desktop assistant that controls apps by voice or text.
+- **[opendive](https://star-signal.winternai.workers.dev/en/repos/opendive/)** — A desktop agent that works across apps by voice or text.
+- **[benson](https://star-signal.winternai.workers.dev/en/repos/benson/)** — A voice assistant that operates apps on your screen.
 
 ## Verdict summary
 - ✅ **Use:** If you can supervise voice-driven tasks that depend on screen context.

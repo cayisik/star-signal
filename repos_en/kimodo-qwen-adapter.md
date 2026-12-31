@@ -54,13 +54,6 @@ There are two paths. `kimodo_glb.py` takes a rigged character and returns an ani
 - **Scenario:** License file → **How to use:** Write adapter, Qwen and Kimodo weight terms on separate lines before commercial use. The README's Apache statement does not cover all three.
 - **Scenario:** Repeating → **How to use:** Keep Kimodo commit, model version, prompt and seed beside GLB. Export the working environment too, since this repo had one day of activity.
 
-## Alternatives
-- **Mixamo** — If choosing tested ready motion is enough.
-- **mov2rig** — If you will transfer real movement from video.
-- **Kimodo with Llama 3** — If memory is sufficient and you want the original setup.
-- **HY-Motion** — If you want to compare another open text-to-motion model.
-- **Cascadeur** — If you want to correct a short motion by hand with physics help.
-
 ## Verdict summary
 - ✅ **Use:** If low NVIDIA memory prevents using Kimodo and you are testing short motions.
 - ❌ **Skip:** If you need clean foot contact, long scenes, unrigged models or assured maintenance.

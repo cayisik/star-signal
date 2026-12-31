@@ -41,12 +41,7 @@ universal-modder is an Agent Skills package + `um` CLI tool built so you can tel
 - **Control costs on long mods:** Enable the 3-agent team (`mod-orchestrator`) only for multi-step jobs; use a single session + `mod-game-worker` for small tasks.
 - **Before publishing:** Run `um publish check`, submit your `knowledge/` note with `um kb check` + `um kb pr`, and make sure no game files or decompile outputs are included.
 
-## Alternatives
-- **Manual Nexus/Thunderstore/Workshop + engine SDK** — if official tools and community docs suffice for a single well-known game
-- **Ghidra / ILSpy / Cpp2IL / Cheat Engine directly** — if you only need reverse engineering or decoding a single file format without an agent layer
-- **Official Unity/Unreal/Godot editor + BepInEx/ModLoader** — if you want to extend an existing game rather than generate new content
-- **fal MCP / ComfyUI / Blender for assets only** — if you only need sprite/3D/audio generation without the modding workflow
-- **remotion-dev/skills or HyperFrames** — if you only want to produce mod promo videos/media
+Back up saves before modifying a game you own. Change a single visual asset and launch offline. Remove the change and confirm that an earlier save loads and the original visual returns.
 
 ## Verdict summary
 - ✅ **Use:** You want to experiment with modding single-player PC games you own using an AI agent, port an existing mod, or extract engine reverse-engineering notes; and you accept fal/ComfyUI costs and are willing to audit the code before installing.

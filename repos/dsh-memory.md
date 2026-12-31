@@ -42,11 +42,9 @@ Lingshu, DSH oturumlarındaki konuşmaları düz markdown dosyalarından oluşan
 - **Senaryo:** DSH yükseltmesi → **Nasıl kullanılır:** yeniden başlat, `/lingshu` ve araç adlarını kontrol et; 0.9.9 öncesi `lingshu_*` çağrılarını taşı, sürümü sabitle.
 
 ## Alternatifler
-- **DSH oturum geçmişi + AGENTS.md** — yalnızca kalıcı kural/tercih; semantik arama ve katmanlı kapı yok.
-- **dsh-memento / dsh-auto-memory** — daha hafif DSH hafıza eklentileri; az yapılandırma, az denetim.
-- **mem0 / Zep** — LLM çıkarımlı, vektör tabanlı, genelde bulut; kolay kurulum, farklı gizlilik/maliyet.
-- **Basic Memory / Obsidian + MCP** — düz markdown notlar; deterministik yazma kapısı ve denetim yok.
-- **Kendi SQLite/vektör çözümün** — tam kontrol ve ölçek; bakım ve değerlendirme yükü sende.
+
+- **[dsh-auto-memory](https://star-signal.winternai.workers.dev/repos/dsh-auto-memory/)** — DSH içinde konuşmayı izleyip geçmiş bilgileri gerektiğinde otomatik olarak geri getiren bir bellek katmanı arıyorsanız.
+- **[dsh-memento](https://star-signal.winternai.workers.dev/repos/dsh-memento/)** — DSH oturumları arasında taşınacak bilgileri onaylamak, bellek bütçesini sınırlamak ve kayıtları yerel SQLite veritabanında denetlemek istiyorsanız.
 
 ## Karar özeti
 - ✅ **Kullan:** Yerel, denetlenebilir, düz metin hafıza; çok hostlu ajan düzeni; katmanlı izin ve "kanıtla yazma" disiplini.

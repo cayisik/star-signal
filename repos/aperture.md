@@ -53,12 +53,7 @@ Korumanın ilk aşaması tahmindir: kural "bu işi engellerdim" kararını yazar
 - **Senaryo:** Olay yanıtı → **Nasıl kullanılır:** Ajanı durdurma düğmesini ayda bir test et. Hangi yöneticinin basacağı ve yarım kalan işin nasıl temizleneceği belli olsun.
 - **Senaryo:** Sunucu bakımı → **Nasıl kullanılır:** Postgres yedeğini başka makinede geri aç ve silme süresinin çalıştığını gör. Güvenlik kaydını tutan sunucuya geliştiricilerden daha az kişi erişsin.
 
-## Alternatifler
-- **Langfuse** — Güvenlikten çok model çağrısı, hata ve maliyet izlemek istiyorsan.
-- **OpenTelemetry** — Var olan izleme sistemine kendi ajan kayıtlarını ekleyeceksen.
-- **Ajanın yerleşik izinleri** — Tek kişi veya küçük ekipte merkezi panel gerekmiyorsa.
-- **osquery** — Ajan eylemi değil, bilgisayar ve uygulama envanterini sorgulamak yeterliyse.
-- **Falco** — Linux sunucu ve konteyner davranışını kurallarla izlemek asıl ihtiyacınsa.
+Deneme cihazında kişisel veri içermeyen bir belge açın ve ajandan belgeyi başka bir klasöre kopyalamasını isteyin. Kayıtlarda işlemi başlatan uygulama, hedef yol ve zaman görünüyor mu kontrol edin. Ardından günlükleri kimlerin okuyabildiğine bakın.
 
 ## Karar özeti
 - ✅ **Kullan:** Birden fazla geliştiricinin ajan kullanımını kendi sunucunda ve kademeli kurallarla izleyeceksen.

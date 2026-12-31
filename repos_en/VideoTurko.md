@@ -49,12 +49,7 @@ Collects small memory/scheduling patches and run recipes for stable-diffusion.cp
 
 Related source — [ETHICS.md](https://github.com/alexturkey/VideoTurko/blob/4b7bbe4872db8d16bae31d144bf2e3fbac653c5d/ETHICS.md).
 
-## Alternatives
-- **stable-diffusion.cpp (upstream, leejet)** — has H3 support and a "running on 4 GB VRAM" wiki; more general with a wider community, but lacks this repo's patches/measurements/recipes.
-- **ComfyUI (+ H3 nodes)** — visual workflow and broad ecosystem; requires much more manual effort and tuning at 4 GB.
-- **unsloth/MiniMax-H3-GGUF** (Hugging Face) — if you want to try a different quantization better suited to your hardware.
-- **8+ GB card or GPU rental (RunPod, etc.)** — if you want faster and longer clips without fighting thin VRAM headroom.
-- **Open video models with more permissive licenses such as Wan 2.x** (with ComfyUI) — if MiniMax H3's territorial/output restrictions constrain you; quality and speed differ, compare before choosing.
+Vary resolution and frame count separately while recording peak video memory and time per frame.
 
 ## Verdict summary
 - ✅ **Use:** If you have a 4 GB NVIDIA card, want to try H3 locally on Windows, can comply with the license's territorial/publishing restrictions, and are okay with an experimental project.

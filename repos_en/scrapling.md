@@ -42,11 +42,9 @@ A web scraping framework that bundles fast HTTP requests, stealth browsers, powe
 - **Scenario:** RAG → **How to use:** Generate a Markdown corpus with `page.markdown()` for single pages or `ContentSpider` for whole sites; verify cleanliness against your own thresholds rather than indexing the output blindly.
 
 ## Alternatives
-- **Scrapy** — if you only want a crawl pipeline and mature ecosystem (middleware, item pipelines); though JS/stealth requires a separate Playwright plugin.
-- **Playwright (directly)** — if you are automating a single scenario across a few pages; a full crawling framework is overkill.
-- **Crawlee (Node/Python)** — if you are staying in the Node ecosystem; covers the non-Python side of what Scrapling offers.
-- **Agent Reach / playwright-mcp (in the archive)** — if the real need is simply "letting an agent read pages," a general-purpose browser tool works with less setup.
-- **BeautifulSoup + requests** — for one-off five-page jobs where Scrapling's dependency weight is unnecessary.
+
+- **[firecrawl-blood](https://star-signal.winternai.workers.dev/en/repos/firecrawl-blood/)** — A 3 MB experimental local scraper: Firecrawl Local's scrape/crawl/map/serve commands rebuilt in Blood.
+- **[RustXNG](https://star-signal.winternai.workers.dev/en/repos/RustXNG/)** — Self-hosted Rust server for metasearch and web page extraction.
 
 ## Verdict summary
 - ✅ **Use:** You have regular scraping workloads, target JS-heavy sites, and are tired of maintaining selectors; want to give an agent scraping capabilities; and stay within a Python stack.

@@ -57,10 +57,8 @@ Watch the factor of eight between bytes and bits. The reported 7,023 bytes per s
 **Scope.** We inspected [README.md](https://github.com/whstudio123/ChipCell/blob/fbc3e204266ee9d3fee23d5b139d02c8821dfa39/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [CONTRIBUTING.md](https://github.com/whstudio123/ChipCell/blob/fbc3e204266ee9d3fee23d5b139d02c8821dfa39/CONTRIBUTING.md) and [ROADMAP.md](https://github.com/whstudio123/ChipCell/blob/fbc3e204266ee9d3fee23d5b139d02c8821dfa39/ROADMAP.md).
 
 ## Alternatives
-Use ns-3 for repeatable classroom scenarios. ChipCell illustrates constraints on a single device. Separate simulated time from elapsed time before graphing both.
 
-- **ns-3** — for network simulation without RF transmission.
-- **srsRAN 4G** — for computer-based LTE labs.
+- **[NoModem](https://star-signal.winternai.workers.dev/en/repos/NoModem/)** — Experimental 4G and 5G research on ESP32-S3.
 
 ## Verdict summary
 - ✅ **Use:** If you want to study single-chip LTE through a documented experiment.

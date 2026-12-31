@@ -54,13 +54,6 @@ Commands do small jobs: `compile` converts Markdown, `check` verifies, `record` 
 - **Scenario:** Form process → **How to use:** Keep a small list of field names and try one missing. `fill` refuses to write an invalid file; confirm your script catches that error.
 - **Scenario:** Fixing a version → **How to use:** With no published package, record your commit. Keep the submodule at that point too, or tool and rules may differ.
 
-## Alternatives
-- **Pandoc** — If you convert among Word, HTML and many formats.
-- **Typst** — If you want strong page design and math.
-- **WeasyPrint** — If the document is already HTML and CSS.
-- **Quarto** — If reports with code, charts and citations need many formats.
-- **Prince** — If you want commercial support for professional printing from HTML.
-
 ## Verdict summary
 - ✅ **Use:** If keeping and checking text and page layout together matters to you.
 - ❌ **Skip:** If you need a familiar editable format, mature math, or ready fonts for every language.

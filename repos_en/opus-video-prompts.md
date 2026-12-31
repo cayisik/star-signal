@@ -40,13 +40,11 @@ Explains that Opus 5.5 does not generate video files directly, and instead codes
 - **Scenario:** Avoiding template-looking output → **How to use:** Add a ban list to the prompt (particle bursts, RGB split, neon glow, bouncy easing) and require every frame to be computed purely as a function of time (`seek(t)`); inspect screenshots of key frames before rendering.
 - **Scenario:** Realistic footage is required → **How to use:** Use this repo for text overlays/graphics layers rather than as the main engine; generate primary shots with video models like Seedance, Runway, or Higgsfield, then composite with FFmpeg.
 
+Make two variations of a baseline prompt, changing only the topic in one and only the visual style in the other. For a product demo, hold the price, name and closing copy constant when comparing styles. Record when the product first appears and how long the price stays visible. Try a longer product name. If it overflows, specify line count and safe margins in the prompt. Save the revised prompt with a sample frame and aspect ratio so you can revisit layout decisions for a vertical version.
+
 ## Alternatives
-- **opusvideo/awesome-claude-video** — if you want 475 prompts and a playable video gallery; broader than this repo, though messier.
-- **YouMind prompt library** — if you want a visual gallery and saving features in a web UI.
-- **Remotion docs and agent skills** — if you're building a maintainable, reproducible video pipeline rather than just collecting prompts.
-- **HyperFrames** — if you want the agent to write HTML directly and use it free as a team under the Apache 2.0 license.
-- **Runway / Seedance / Veo / Sora** — if you need people, products, and cinematic footage; code-based generation cannot do this.
-- **Manim** — if you're only doing math/physics animations, a ready-made and more mature framework.
+
+- **[awesome-opus5-5-videos](https://star-signal.winternai.workers.dev/en/repos/awesome-opus5-5-videos/)** — Explore examples and prompts from Claude Opus 5.5 videos before drafting your own instructions.
 
 ## Verdict summary
 - ✅ **Use it if:** You have Claude Code + Opus 5.5, make code-generatable work such as motion graphics / explainers / lyric videos, and want a ready-made starter prompt along with a technical roadmap.

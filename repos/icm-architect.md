@@ -41,13 +41,6 @@ ICM (Interpretable Context Methodology) yaklaşımını uygulayan bir Agent Skil
 - **Senaryo:** Kurumsal standart → **Nasıl kullanılır:** Repoyu `main`'e sabitleyip kendi fork'unuzda bakımı üstlenin; değişiklikleri release etiketiyle izleyin (upstream'de tag yok), `AGENTS.md` girişini 60 satırın altında tutun.
 - **Senaryo:** İstemci kurulumu → **Nasıl kullanılır:** Codex/Gemini için `~/.agents/skills/`, Claude Code için `~/.claude/skills/`, Hermes için `skills.external_dirs` kullanın; Claude uygulamasında klasörün kendisini zip kökü yapıp Customize → Skills'e yükleyin.
 
-## Alternatifler
-- **Elle yazılmış `AGENTS.md` + klasör düzeni** — süreç zaten basitse ve tek seferlikse beceri eklemeye gerek yok.
-- **LangGraph / CrewAI / AutoGen** — adımlar arasında gerçek kod tabanlı orkestrasyon, paralel çalıştırma ve programatik durum yönetimi gerekiyorsa.
-- **Superpowers / Aegis gibi beceri setleri** — hazır geliştirme iş akışları ister, sıfırdan workspace tasarımı istemiyorsanız.
-- **Obsidian + Dataview/şablonlar** — ihtiyaç yalnızca kişisel not kaosunu düzene sokmaksa, ICM'in ajan odaklı disiplinine gerek yok.
-- **Kendi fork'unuz** — hızla güncellenen betik hataları ve PR kuyruğu nedeniyle upstream'e bağımlı kalmak istemiyorsanız.
-
 ## Karar özeti
 - ✅ **Kullan:** Tekrarlayan ajan işlerini klasör+markdown tabanlı, satıcı bağımsız ve insan tarafından okunabilir bir yapıya taşımak istiyorsan; farklı ajanlar/modellerle aynı çalışma alanını paylaşacaksan; araştırma/transkriptlerden kontrollü bilgi paketi üretiyorsan; MIT hafif bir başlangıç arıyorsan.
 - ❌ **Kullanma:** Aktif geliştirme, hızlı hata düzeltmesi veya kurumsal SLA bekliyorsan (tek bakımcı, 2 aydır commit yok, 30 PR bekliyor); kod bazlı paralel orkestrasyon gerekiyorsa; `links.py`/`viz.py` bilinen symlink ve sessiz hata sorunları sizin için kritikse (fork'lamadan güvenme); süreç zaten tek seferlik ve basitse.

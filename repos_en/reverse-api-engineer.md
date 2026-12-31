@@ -38,13 +38,6 @@ You give it a site and a target ("pull all jobs from Apple's careers page"), a b
 - **Scenario:** Embedding in a production service (e.g. a FastAPI scraper) → **How to use:** Don't put the generated client straight into the handler; wrap the blocking call with `asyncio.to_thread` and validate with a Pydantic v2 boundary (`extra="ignore"`). Add retries and token refresh in your own layer.
 - **Scenario:** Automating with an agent → **How to use:** Install the skill with `npx skills add kalil0321/reverse-api-engineer`; start a long capture in the background with `--json-stream`, don't open a second capture, and when it finishes verify with `run <run_id> --json` that the output contains real data.
 
-## Alternatives
-- **DevTools + manual cURL / mitmproxy HAR analysis** — full control and no model cost; legal risk is lower for one-off work too, but it takes hours. Choose this if you don't want speed.
-- **Spectral** — the same idea as an MCP-tool-producing variant; choose it if you need tools an agent calls directly, rae if you need a ready-made code client.
-- **Scrapling / hand-written Playwright** — these are the production scrapers if you already know the endpoints; rae is the discovery stage, not the scraping pipeline.
-- **browser-use / agent-browser alone** — for multi-step browser-task automation; rae's `agent-browser` provider already uses it, and rae layers on top when the job is endpoint extraction, not tasks.
-- **Official API/SDK** — always this first when it exists; rae's own skill even says "skip if the official API does the job."
-
 ## Verdict summary
 - ✅ **Use:** If you're prototyping or collecting from a site with no or insufficient official API, if Claude Code/Codex/OpenCode are already your daily tools, if you want to regenerate the same traffic repeatedly from an HAR capture, or if you'll work on a sensitive site in isolated local mode.
 - ❌ **Skip:** If an official API/SDK already does the job; if the site's terms ban automated extraction or you're handling personal data; if you expect an unattended pipeline on strong-bot-detection, captcha/2FA sites; on Intel Macs/32-bit Windows, without anyone present to approve the Chrome prompt, or without a model budget; or if you plan to put generated code into production unreviewed.

@@ -52,9 +52,11 @@ editonny is an open-source, locally installed skill that runs a video editing wo
 Related source — [PRODUCT.md](https://github.com/soumatheusgomes/editonny/blob/49714f2fba6eafb76b903376e1fe9f50b685506a/PRODUCT.md).
 
 ## Alternatives
-- DaVinci Resolve — when you need a professional visual interface and manual timeline control.
-- Shotcut or Kdenlive — when you prefer traditional editing with open-source desktop tools.
-- FFmpeg — when scriptable, repeatable transcoding or cutting is needed instead of a UI or agent.
+
+- **[Concat](https://star-signal.winternai.workers.dev/en/repos/Concat/)** — Edit on a local timeline and delegate selected operations to an agent via MCP.
+- **[scarlet](https://star-signal.winternai.workers.dev/en/repos/scarlet/)** — an open-source AI video editor that cuts by conversation and lets you review every change against the original.
+- **[toolkit-video-ia](https://star-signal.winternai.workers.dev/en/repos/toolkit-video-ia/)** — a Spanish-language agent kit that turns Claude Code into a local video editor and copies/applies 106 ready-made styles.
+- **[ffmpeg-skill](https://star-signal.winternai.workers.dev/en/repos/ffmpeg-skill/)** — Agent Skill giving coding agents local FFmpeg video editing, subtitles, and platform-ready exports.
 
 ## Verdict summary
 - ✅ **Use if:** You prefer local processing, use Claude Code/Codex, and can handle setup and output verification yourself.

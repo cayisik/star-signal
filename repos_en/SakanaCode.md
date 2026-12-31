@@ -56,11 +56,11 @@ Check isolation with `sakana doctor` before work. Finishing setup without the ne
 - **Scenario:** Version → **How to use:** Save the GitHub change and checksum of your install. If possible, turn off automatic updates in a team trial and accept small changes one by one.
 
 ## Alternatives
-- **fcode** — If you want local models and a ready desktop option.
-- **Codex CLI** — If you will use an existing OpenAI account.
-- **Aider** — If you want a Git-focused tool with different models.
-- **OpenCode** — If you want broader model choice with terminal and desktop interfaces.
-- **Goose** — If you want to manage approval and recipes beyond a terminal.
+
+- **[deepseek-harness](https://star-signal.winternai.workers.dev/en/repos/deepseek-harness/)** — Fully composable open-source agent runtime where models, tools, session logs, and even the agent loop itself are plugins.
+- **[jcode](https://star-signal.winternai.workers.dev/en/repos/jcode/)** — A resource-efficiency-focused terminal AI coding agent harness written in Rust.
+- **[grok-build](https://star-signal.winternai.workers.dev/en/repos/grok-build/)** — SpaceXAI's (formerly xAI) Rust-based terminal coding agent and agent runtime with a full-screen TUI.
+- **[lumo-code](https://star-signal.winternai.workers.dev/en/repos/lumo-code/)** — Terminal coding agent with data masking and change review.
 
 ## Verdict summary
 - ✅ **Use:** If you want to use Sakana's model in a supervised test project or study its agent core.

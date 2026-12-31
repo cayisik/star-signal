@@ -40,10 +40,9 @@ DeepSeek Harness (DSH) oturumlarında modelin bağlam penceresinin neyle dolduğ
 - **Senaryo:** DSH yükseltmesi → **Nasıl kullanılır:** `dsh plugin --profile web update dsh-context@latest` çalıştır; `docs/compatibility.md` ve `package.json` içindeki `dsh.compatibility.dshReleases` girdilerini yeni sürümle karşılaştır; eşleşmiyorsa DSH'yi sabitle.
 
 ## Alternatifler
-- **DSH'nin yerleşik bağlam halkası ve oturum istatistikleri** — yalnızca "ne kadar yer kaldı" sorusu yeterliyse, ek eklenti ve ek veri erişimi gereksiz.
-- **dsh-TUI** — terminalde canlı bağlam çubuğu, TPS ve oturum maliyeti yeterliyse tarayıcı paneline gerek yok.
-- **dsh-milestone / dsh-meow-cachebilling** — süre/TTFT veya faturalama odaklı daha dar eklentiler; kapsamlarını kurmadan önce doğrula.
-- **Harici gözlem (OpenTelemetry, sağlayıcı paneli)** — kurum çapında, oturum dışı maliyet muhasebesi gerekiyorsa.
+
+- **[dsh-hud](https://star-signal.winternai.workers.dev/repos/dsh-hud/)** — tek panelde git durumu, MCP sunucuları, skill'ler, model ve token/bağlam kullanımı.
+- **[taskfold](https://star-signal.winternai.workers.dev/repos/taskfold/)** — DSH oturumlarında biten görevleri özetleyip bağlam penceresini katlayan eklenti.
 
 ## Karar özeti
 - ✅ **Kullan:** Uzun ve çok ajanlı DSH oturumlarında bağlam/maliyet teşhisi, araç şeması denetimi ve ekip genelinde sistem promptu standardı için; DSH `0.2.x` hattında ve sürümü sabitleyebiliyorsan.

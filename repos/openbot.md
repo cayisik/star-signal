@@ -43,12 +43,10 @@ OpenBot, her AI ajanına ayrı bir bilgisayar veriyor: kendi Chromium tarayıcı
 - **Senaryo:** Çok Botlu kurulum ve sürüm takibi → **Nasıl kullanılır:** Coworker'ları kod değil YAML config olarak `examples/fintech/` altında tanımla (bir Bot = bir iş), routine'leri 15 dk tabanına göre planla ve dışa yazan adımlara approval koy. Image'ı `:latest` değil `:v0.2.0` gibi pinle; upstream'i düzenli merge edecek bir fork stratejisi belirle.
 
 ## Alternatifler
-- **Browser Use / Playwright MCP** — sadece tarayıcı otomasyonu istiyorsan; governance, çok kullanıcı ve audit yükü istemiyorsan.
-- **OpenClaw / Goose** — kişisel, tek kullanıcılı yerel ajan; bu kadar altyapı kurmak istemiyorsan.
-- **Claude Cowork / Grok Bot** — turnkey hosted deneyim, sıfır operasyon; ama oturumlar ve veri vendor'da kalıyorsa.
-- **LangGraph Platform / CrewAI / Mastra** — ajan runtime'ı yeterliyse; ama tarayıcı izolasyonu + policy + audit'i kendin kuracaksan.
-- **E2B / Daytona** — sadece sandbox'lanmış "bilgisayar" altyapısı istiyorsan, gateway'i kendin yazacaksan.
-- **Dify / Flowise / n8n** — workflow/chatbot kurmak istiyorsan; computer-use ve Bot başına izolasyon gerekmiyorsa.
+
+- **[OpenDots](https://star-signal.winternai.workers.dev/repos/OpenDots/)** — Kendi bilgisayarına sahip, sürekli açık AI çalışma arkadaşları için açık kaynak iskelet.
+- **[rakazo](https://star-signal.winternai.workers.dev/repos/rakazo/)** — kendi sunucunda çalışan, her botuna ayrı bilgisayar ve hafıza veren açık kaynaklı AI takım arkadaşı platformu.
+- **[openmuse](https://star-signal.winternai.workers.dev/repos/openmuse/)** — kendi tarayıcısı, terminali ve dosyalarıyla çalışan, kendi sunucunda barındırabileceğin kişisel ajan.
 
 ## Karar özeti
 - ✅ **Kullan:** Kurum içinde self-hosted, denetlenebilir, politika kontrollü AI çalışanları istiyorsan; elinde Docker/K8s işletecek bir platform mühendisi varsa; zaten AG-UI konuşan ajanların varsa; güvenlik ekibi "hangi kural durdurdu, veri nereye gitti" sorusunun cevabını istiyorsa; alpha toleransın varsa.

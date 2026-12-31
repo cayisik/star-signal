@@ -55,11 +55,8 @@ Display is another challenge. Pi graphics lack some Vulkan features macOS expect
 - **Scenario:** Going back → **How to use:** Make a full disk image first. Record swap and systemd changes, then prepare the board with a clean system afterward.
 
 ## Alternatives
-- **Raspberry Pi OS** — If you will use the Pi as a daily desktop.
-- **iDroid** — If you will study only the basic compatibility layer.
-- **Mac mini** — If you need supported macOS and Apple services.
-- **Asahi Linux** — If you want supported Linux on Mac hardware, the opposite direction.
-- **Darling** — If you want to research macOS programs on Linux without tying it to a Pi.
+
+- **[pectin](https://star-signal.winternai.workers.dev/en/repos/pectin/)** — experimental project that runs macOS directly on Raspberry Pi 5, Compute Module 5 and Pi 500+ with hardware-accelerated Metal, no virtual machine.
 
 ## Verdict summary
 - ✅ **Use:** If you research operating system compatibility and can set aside a Pi 5 that may break.

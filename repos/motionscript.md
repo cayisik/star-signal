@@ -55,11 +55,10 @@ Sahnen bir zaman çizelgesi gibi çalışan koddur. "Şu karede yazı buradaydı
 - **Senaryo:** Çıkış yolu → **Nasıl kullanılır:** Veri ve metni ayrı JSON'da tut. Proje terk edilirse aynı içeriği Remotion veya hyperframes sahnesine taşımak kolaylaşır.
 
 ## Alternatifler
-- **Remotion** — React ve tarayıcı bileşenleriyle video hazırlayacaksan; lisansını ayrıca kontrol et.
-- **hyperframes** — HTML/CSS tabanlı, açık lisanslı ve ajan odaklı araç istiyorsan.
-- **FFmpeg** — Var olan klipleri kesip dönüştüreceksen.
-- **Motion Canvas** — Açık lisanslı ve ayrıntılı zaman denetimli TypeScript animasyonu arıyorsan.
-- **Rive** — Kod yerine görsel düzenleyicide hafif, etkileşimli hareket hazırlayacaksan.
+
+- **[bloodshot](https://star-signal.winternai.workers.dev/repos/bloodshot/)** — tıklamak yerine kodla film yazdığınız, Blood dilinde tek ~5 MB'lık yerel ikili dosyaya derlenen kod-öncelikli film stüdyosu.
+- **[hyperframes](https://star-signal.winternai.workers.dev/repos/hyperframes/)** — HTML/CSS ile yazılan sayfaları deterministik MP4 videoya çeviren açık kaynak, ajan-öncelikli video render framework'ü.
+- **[motionmaxxing](https://star-signal.winternai.workers.dev/repos/motionmaxxing/)** — Bir kodlama ajanıyla hareketli grafik hazırlarken sahne düzeni ve animasyon zamanlaması konusunda tasarım rehberliği arıyorsanız.
 
 ## Karar özeti
 - ✅ **Kullan:** Tarayıcısız kod videosu fikrini kişisel olarak denemek ve kaynak yapısını incelemek istiyorsan.

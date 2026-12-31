@@ -54,12 +54,12 @@ Kurulumun tamamlanması kaydın başladığını göstermez. Pi'de proje eklenti
 - **Senaryo:** Paylaşım → **Nasıl kullanılır:** Bütün veritabanını gönderme. İlgili birkaç olayı dışa al, dosya yollarını ve müşteri verisini temizleyip ikinci kişiye okut.
 - **Senaryo:** Temizlik → **Nasıl kullanılır:** Projeyi bitirince scope ve rapor dosyasını sakla, ham `.atel` kaydını belirlenen günde sil. Çöp ve yedekteki kopyayı da unutma.
 
+İki projede aynı adlı dosyayı düzenleyin. Oturumu ararken sonuçların doğru çalışma dizinine bağlandığını doğrulayın.
+
 ## Alternatifler
-- **claude-show-your-work** — Claude oturumunu insanların okuyacağı kayda çevireceksen.
-- **Langfuse** — Ekip için panel ve uygulama izleme istiyorsan.
-- **Git geçmişi** — Yalnız kaydedilmiş dosya farkı yetiyorsa.
-- **Datasette** — SQLite kaydını tarayıcıda süzmek ve paylaşmak istiyorsan.
-- **OpenTelemetry** — Birden çok uygulamayı standart izleme biçiminde toplayacaksan.
+
+- **[claude-mem](https://star-signal.winternai.workers.dev/repos/claude-mem/)** — ajan oturumlarını kaydedip AI ile sıkıştıran ve sonraki oturumlara ilgili bağlamı enjekte eden hafıza sistemi.
+- **[agentmemory](https://star-signal.winternai.workers.dev/repos/agentmemory/)** — AI kodlama ajanlarına oturumlar arası kalıcı hafıza kuran yerel bellek sunucusu.
 
 ## Karar özeti
 - ✅ **Kullan:** Pi, omp veya Codex oturumlarını yerelde inceleyip gizli veri saklamayı kendin yöneteceksen.

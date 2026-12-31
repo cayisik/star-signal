@@ -41,10 +41,8 @@ Good Rag is a typesetting tool (typesetting — setting text into lines) that ad
 - **Scenario:** A language rule looks wrong → **How to use:** Open an issue with the text, column width and a screenshot; the small-word rules live in `SMALL` in `src/engine.js`, so propose a correction for your language
 
 ## Alternatives
-- **CSS `text-wrap: balance` / `text-pretty`** — if the browser's own balancing settings are enough; rag marking, the panel and the bake flow are in Good Rag
-- **Knuth-Plass / TeX line-breaking algorithms** — if you want academically optimal breaks; Good Rag is the ready, browser-running product with panel and bake
-- **hyphenopoly / CSS `hyphens`** — if the problem is only hyphenation; Good Rag hyphenates only to close a real gap, under supervision
-- **Manual line breaks (`<br>`)** — if content is fixed and the same breaks at every width matter; Good Rag counts hand-broken paragraphs as one paragraph and still tries to balance them
+
+- **[fast-justify](https://star-signal.winternai.workers.dev/en/repos/fast-justify/)** — A TypeScript library for paragraph-wide justification on the web.
 
 ## Verdict summary
 - ✅ **Use:** If your paragraphs show short last lines and poor rags and you want balance that keeps the natural edge without deleting words — panel in development, bake with zero runtime code in production.

@@ -47,12 +47,10 @@ An investment research suite for Claude consisting of 11 distinct skills and pur
 - **Scenario:** News/alert automation → **How to use:** Run `trader-news` and `trader-alerts` on a schedule; enforce a rule not to act when data is missing or delayed.
 
 ## Alternatives
-- **day-trader-skill (same author)** — if you want intraday trading, entry/exit timing, and time-machine replay; this package is for investment research, that one is for day trading.
-- **Vibe-Trading (HKUDS)** — a full platform with multi-market data, backtesting, and broker connectors, if you are willing to pay the LLM costs.
-- **TradingAgents (TauricResearch)** — multi-agent debate/reasoning workflow for generating research reports.
-- **SEC EDGAR + House Clerk directly** — if you want to verify primary-source data without a skill wrapper.
-- **OpenBB / Portfolio Visualizer** — data terminal or historical portfolio analysis without order workflows.
-- **Microsoft Qlib** — quantitative backtesting and factor research if you want infrastructure rather than Claude skills.
+
+- **[daily_stock_analysis](https://star-signal.winternai.workers.dev/en/repos/daily_stock_analysis/)** — Multi-market LLM stock analysis system that pushes daily decision dashboards to chat and email channels.
+- **[TradingAgents](https://star-signal.winternai.workers.dev/en/repos/TradingAgents/)** — Compare stock assessments produced by language model agents with different responsibilities.
+- **[day-trader-skill](https://star-signal.winternai.workers.dev/en/repos/day-trader-skill/)** — 11-part day-trading toolkit for Claude (scanner, entry timer, risk gate, "time machine").
 
 ## Verdict summary
 - ✅ **Use:** If you want to organize public US market data, track 13F/Congressional flows, and run pre-trade budget and risk checks, and are willing to start in paper mode while verifying outputs.

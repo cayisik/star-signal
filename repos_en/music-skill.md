@@ -42,11 +42,8 @@ An Agent Skill (a plugin in Claude Code/Codex, `npx skills` elsewhere): you desc
 - **Scenario:** Revising a piece → **How to use:** Ask in note terms ("simplify bar 33 and render again"); `compare` lists what changed and only the changed part re-synthesizes — then take the MIDI and stems into your DAW for final touches
 
 ## Alternatives
-- **Suno / Udio-style audio generation models** — if you want singing, lyrics and a fast draft; trade-off is no editable MIDI/score and murkier licensing
-- **sfx-skill** — the same author's sound-effects skill, if you want effects with Godot/Unity/Unreal/Roblox/web export rather than music
-- **piano-paraphrase** — if you want solo-piano arrangements as scores with fingering; experimental and piano-only
-- **earshot** — if you want sound effects made and listened to rather than music composed
-- **Composing by hand in a DAW** — if you want full manual control and human performance; trade-off is no agent speed, every note is yours
+
+- **[ACE-Music-V1-Flash](https://star-signal.winternai.workers.dev/en/repos/ACE-Music-V1-Flash/)** — Local music generation from descriptions and lyrics.
 
 ## Verdict summary
 - ✅ **Use:** If you want instrumental music for a game or video that stays editable as MIDI/stems, loops at the points your engine expects, and is made with cleanly licensed CC0 banks needing no credit — and you are ready to judge the result by ear yourself.

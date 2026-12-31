@@ -58,10 +58,8 @@ Rerun a fixed command and check that an earlier failure is not reported as curre
 **Scope.** We inspected [README.md](https://github.com/mksglu/context-mode/blob/e50fccc267e9628b595dedbc66704bd542ac12c8/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [CONTRIBUTING.md](https://github.com/mksglu/context-mode/blob/e50fccc267e9628b595dedbc66704bd542ac12c8/CONTRIBUTING.md) and [install.md](https://github.com/mksglu/context-mode/blob/e50fccc267e9628b595dedbc66704bd542ac12c8/install.md).
 
 ## Alternatives
-Known strings suit ripgrep and stable JSON fields suit jq. An index helps when later queries depend on earlier answers. Amortize ingestion across the whole session.
 
-- **ripgrep** — for one-off text searches.
-- **jq** — for filtering JSON with a known structure.
+- **[xerj](https://star-signal.winternai.workers.dev/en/repos/xerj/)** — a single-Rust-binary local search engine and MCP server that returns passages instead of grep results to coding agents.
 
 ## Verdict summary
 - ✅ **Use:** If your agent repeatedly revisits large results.

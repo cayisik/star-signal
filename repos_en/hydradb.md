@@ -40,14 +40,6 @@ HydraDB is a graph database engine that persists graph data (nodes, labels, type
 - **S3 production setup:** Keep persistent data exclusively in S3-compatible storage and put the node cache directory (`GRAPH_DATA_CACHE_DIR`) on ephemeral disk; run at least one `graph-indexer` and set `GRAPH_CELLS` to match `graph-node` (default mismatch #271).
 - **Pin versions:** Use a release tag (`0.6.0`) or `sha-<commit>` instead of `latest`; if upgrading from 0.4.x, 0.5.0+ is required for the stack-overflow fix.
 
-## Alternatives
-- **Neo4j** — if you want maturity, full Cypher, and a vast ecosystem; not S3-native, but documentation and community are far more established
-- **Memgraph** — if Bolt-compatible, fast in-memory graph analytics is the priority and object storage is not required
-- **FalkorDB** — if you want a GraphBLAS-based sparse-matrix approach on Redis with a simpler single-node setup
-- **SurrealDB / Apache AGE (PostgreSQL)** — if you want to add graph capabilities to existing multi-model or relational infrastructure
-- **Kuzu / DuckDB-style embedded engines** — if local analytical graph queries on a single machine suffice without distributed S3 architecture
-- **Hosted HydraDB (`npx @hydradb/setup`)** — if you want a managed graph for agent memory without operating the engine yourself (with cloud dependency and the 30-day claim rule)
-
 ## Verdict summary
 - ✅ **Use:** You want to store a graph in S3-compatible object storage and scale compute independently; you are looking for an experimental/analytical graph layer compatible with Neo4j Bolt drivers; and you are ready to pilot with Docker while accepting an OpenCypher subset and 0.x breaking changes.
 - ❌ **Skip:** Production requires a stable, fully Cypher-compatible graph database with low issue volume; ELv2's hosted-service restriction conflicts with your business model; you do not want to deal with system dependencies for building from source; or you only need agent memory (evaluate the cloud product/alternatives first).

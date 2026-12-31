@@ -55,13 +55,6 @@ Begin with open Metrica or SkillCorner data, or use the synthetic offline sample
 - **Scenario:** Missing position → **How to use:** Mark time with faint rings. Ask whether a player really sped up or tracking guessed the gap.
 - **Scenario:** Sharing → **How to use:** Write source, time range and license beside MP4. If club data remains, check permission before sending the file.
 
-## Alternatives
-- **mplsoccer** — If you will make static pitch charts in Python.
-- **kloppy** — If you want to read different tracking data in a common form.
-- **Professional analysis software** — If you need tagged video, player detection and teamwork.
-- **TacticalPad** — If ready training drawings and a club board matter more than tracking data.
-- **StatsBomb 360** — If you will buy broad player positions and event records from a provider.
-
 ## Verdict summary
 - ✅ **Use:** If you have tracking coordinates and want to show team movement in a clear replay.
 - ❌ **Skip:** If you only have match video or need official pass and possession statistics.

@@ -41,11 +41,9 @@ Aegis bir çalışma zamanı güvenlik duvarı ya da kod tarayıcısı değil; k
 - **Senaryo:** Kendi skill'ini yazmak → **Nasıl kullanılır:** `aegis:writing-skills` yönergesini izle, dosyayı 18 KB altında tut (20 KB'da test kırılır) ve `bash tests/e2e/run-all.sh --full --host-profile fast` ile doğrula.
 
 ## Alternatifler
-- **Superpowers** — Aegis'in türediği daha genel beceri paketi; mimari/kanıt katmanı ve `docs/aegis/` çalışma alanı yok.
-- **DSH'nin yerleşik skill sistemi + AGENTS.md** — kurulum ve ek paket istemeyen hafif proje kuralları; disiplini ajanın inisiyatifine bırakır.
-- **Spec Kit / spec-driven geliştirme** — sıfırdan yeşil alan projelerde spec-first akış; mevcut kod tabanının baseline'ını Aegis kadar okumaz.
-- **CI, lint ve testler** — gerçek yaptırım ve nesnel kapı; Aegis'in yerini tutmaz ama onu tamamlar.
-- **Autoloom** — Aegis yöntemlerini masaüstü istemcide deneyimlemek için; Windows x64 alpha ve kapalı kaynak.
+
+- **[agent-skills](https://star-signal.winternai.workers.dev/repos/agent-skills/)** — AI kodlama ajanları için yazılım yaşam döngüsü becerileri.
+- **[superpowers](https://star-signal.winternai.workers.dev/repos/superpowers/)** — Kodlama ajanıyla gereksinimleri netleştirmek, testleri uygulamadan önce yazmak ve planı adım adım hayata geçirmek isteyen ekipler için uygun.
 
 ## Karar özeti
 - ✅ **Kullan:** Uzun/riskli değişikliklerde, çok hostlu bir ekipte veya "bitti" iddiasını kanıtla ilişkilendirmek istediğinde; sürümü sabitleyip doctor ile doğrulayabiliyorsan.

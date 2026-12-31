@@ -57,12 +57,6 @@ Test the visible menu label verbatim, then describe its purpose. Different sugge
 
 **Scope.** We inspected [README.md](https://github.com/PycKamil/skyfall/blob/fb40d3ca6edafb5065503752a7f766ccd5384650/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [CHANGELOG.md](https://github.com/PycKamil/skyfall/blob/fb40d3ca6edafb5065503752a7f766ccd5384650/CHANGELOG.md), [CONTRIBUTING.md](https://github.com/PycKamil/skyfall/blob/fb40d3ca6edafb5065503752a7f766ccd5384650/CONTRIBUTING.md) and [SECURITY.md](https://github.com/PycKamil/skyfall/blob/fb40d3ca6edafb5065503752a7f766ccd5384650/SECURITY.md).
 
-## Alternatives
-Prefer a direct shortcut when available. Compare Hover on the same window and language, separating model startup from subsequent suggestions.
-
-- **Hover** — for Intel Macs or an external model option.
-- **macOS Shortcuts** — for routines with predefined steps.
-
 ## Verdict summary
 - ✅ **Use:** If you can supervise an agent that interprets the screen locally on a compatible Mac.
 - ❌ **Skip:** If you use an older Mac or need repeatable unattended automation.

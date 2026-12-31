@@ -54,13 +54,6 @@ Web sayfası denemek, indirilen sürüm ise üretmek içindir. Motor paketi, PNG
 - **Senaryo:** Ses modeli → **Nasıl kullanılır:** Kurulumdan önce model izni, disk alanı ve lisansını kontrol et. Üretilen sesi oyunda kullanacaksan hangi model ve istemden çıktığını dosya yanına yaz.
 - **Senaryo:** Sürüm → **Nasıl kullanılır:** Arşivi `SHA256SUMS.txt` ile doğrula ve paketi oyunla birlikte sabitle. Yeni sürümde aynı projeyi açıp görünüm farkına bakmadan güncelleme.
 
-## Alternatifler
-- **Niagara** — Yalnız Unreal içinde ayrıntılı efekt yapacaksan.
-- **Unity VFX Graph** — Bütün üretimin Unity'deyse.
-- **pixelfx** — Piksel tarzında 2B efekt yetiyorsa.
-- **EffekseerForWebGL** — Web oyununda Effekseer efektlerini doğrudan oynatacaksan.
-- **PopcornFX** — Birden çok motor kullanan stüdyoda ticari destekli bir efekt aracı arıyorsan.
-
 ## Karar özeti
 - ✅ **Kullan:** Tek efekti farklı motorlara taşımak veya hızlıca oyun efekti fikri üretmek istiyorsan.
 - ❌ **Kullanma:** Yalnız web demosuyla paket almak, uzun sahne hazırlamak veya motora özgü ince ayar yapmak istiyorsan.

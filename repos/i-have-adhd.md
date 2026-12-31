@@ -41,13 +41,6 @@ Tek bir `SKILL.md` dosyasındaki 10 kuralla kodlama ajanının çıktısını ye
 - **Senaryo:** Uzun analiz/plan/rapor oturumu → **Nasıl kullanılır:** Modu kapat (`/i-have-adhd off`); kural 1 ve 9 o çıktının gövdesini kırpar. Kodlama oturumunda aç, analiz oturumunda kapat — tek global ayar bırakma.
 - **Senaryo:** Ekip standardı yapmadan önce doğrulamak → **Nasıl kullanılır:** `python3 scripts/run_evals.py validate` + kendi 5-10 vakanı `evals/cases.jsonl`'a ekle, `run --trials 3` (14 vaka ≈ 3,6 $ opus) — "skill açık" kararını rakamla ver, README iddiasıyla değil.
 
-## Alternatifler
-- **Claude Code output styles** (`/output-style`) — yalnız Claude Code'daysan ve Node kancası istemiyorsan; native, oturum kalıcı, kurulum yok.
-- **`AGENTS.md` / `CLAUDE.md` bloğu** — repo bunu Codex ve Grok için zaten veriyor; sıfır kurulum, sıfır güncelleme yükü, ama otomatik kapanma/sürüm takibi yok.
-- **humanizer (blader)** — sorun "AI kokusu" ve cümle kalitesiyse; i-have-adhd yapıyı düzeltir, humanizer üslubu.
-- **ponytail (DietrichGebert)** — sorun "ajan gereğinden büyük çözüm üretiyor" ise; çıktı şekli değil çözüm seçimi disiplini.
-- **Kendi tek dosya kural setin** — 10 maddenin 6'sı zaten alışkanlığınsa; bakım yükü sıfır, ama eval ve çok-harness dağıtımı da yok.
-
 ## Karar özeti
 - ✅ **Kullan:** Ajan çıktısında cevabı ararken kayboluyorsan, çok adımlı işte ilerlemeyi unutuyorsan, birden çok harness'ı aynı çıktı kuralıyla hizalamak istiyorsan veya Pi kullanıyorsan (native paket, `pi --adhd`).
 - ❌ **Kullanma:** Uzun teknik analiz/plan/rapor asıl çıktınsa, Node'suz/masaüstü Claude Code'da always-on şartın varsa, sıfır kurulum ve sıfır bakım istiyorsan (`AGENTS.md` bloğu yeter), ya da "beş maddeden fazlasını asla gösterme" gibi katı bir beklentin varsa (#96).

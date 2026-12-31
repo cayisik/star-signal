@@ -54,13 +54,6 @@ It is not only loose cloth. A moving character's skin can yield below a tight be
 - **Scenario:** Device list → **How to use:** Run five minutes on two graphics families and target phones. Return to fixed animation for invalid numbers or heavy heat.
 - **Scenario:** Delivery → **How to use:** Package network files, WGSL, commit and settings together. Show video instead of an empty canvas without WebGPU.
 
-## Alternatives
-- **Rapier** — If you only need boxes, vehicles and rigid bodies.
-- **Physika** — If you will calculate motion in advance in Blender.
-- **Prepared animation** — If cloth will not react to users.
-- **ammo.js** — If simple soft bodies from an older common browser physics tool are enough.
-- **Cannon-es** — If a small Three.js game needs light collision without cloth.
-
 ## Verdict summary
 - ✅ **Use:** If you are researching real-time cloth or soft bodies in a desktop WebGPU scene.
 - ❌ **Skip:** If you need stable fp32 on Quest, devices without WebGPU, or engineering accuracy.

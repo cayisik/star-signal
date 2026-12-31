@@ -40,14 +40,6 @@ VODKA, `larp` (LarpCity) projesinin çatalı olan bağımsız bir Windows x64 uy
 - **İlk açılış beklemesini yönet:** `.\vodka.exe prepare-shaders 'F:\Games\Xbox Series Title' --pipelines` ile shader'ları önceden çevir; portable kullanımda `vodka-launcher.exe` yanına boş `vodka-portable.txt` koyup `vodka.exe config` ile aktif `LARP_DATA_DIR`/`LARP_CACHE_DIR` yollarını doğrula.
 - **Mod hijyeni:** `.dll`/`.asi` modları yalnız güvenilir kaynaktan `mods` klasörüne kopyala, oyun kapalıyken aç/kapat; sorun ayıklarken `LARP_NO_MODS=1` ile modları devre dışı bırak. Linux'ta deneysel yolu (Proton/umu veya Wine) ayrı prefix'te tut.
 
-## Alternatifler
-- **LarpCity (`larpcity/larp`)** — upstream proje; VODKA'nın performans/kullanıcı deneyimi özelliklerine ihtiyacın yoksa veya AMD'de daha olgun bir yol arıyorsan
-- **CNF-larp-GTA-6 (`roystonfernz21`)** — VODKA'nın kaynak tabanı; konsol benzeri sade davranış ve topluluk düzeltmeleri yeterliyse
-- **Community Enhanced larp (`gamingwithhomie/larp`)** — ekran efektleri, kayıt kurtarma ve kararlılık yamalarını isteyen kullanıcılar için
-- **`vodka-rdna` / `justr4mzi/vodka-amd`** — AMD Radeon kartlarda deneysel düzeltmeleri öne almak için (yine deneysel)
-- **Darner (TrustNo1)** — VODKA'nın klavye-fare/nişan ve benchmark temeli; sadece girdi/performans odağı yeterliyse
-- **Resmî PC sürümünü beklemek** — hukuki ve kararlılık riski sıfır olsun isteniyorsa tek gerçek alternatif
-
 ## Karar özeti
 - ✅ **Kullan:** Oyunun Xbox Series kopyasına sahipsen, RTX (tercihen 3070+/8 GB+) bir Windows PC'n varsa ve D3D12/SM6.6 bilgisi olan meraklı biriysen; en yeni performans, ultrawide/HDR ve hazır başlatıcı deneyimini denemek istiyorsan; sorunları log/overlay ile takip edip geri dönmeye razıysan.
 - ❌ **Kullanma:** Oyunun konsol kopyasını yasal olarak sağlayamıyorsan veya lisans şartları konusunda tereddütlüysen; AMD Radeon/Linux'ta kararlı bir deneyim arıyorsan (deneysel); tek bakımcı ve 2 binden fazla açık issue varken uzun ömürlü/istikrarlı oyun kurulumu istiyorsan; haftalık kırıcı güncelleme ve shader yeniden derleme kabul etmiyorsan.

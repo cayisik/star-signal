@@ -42,9 +42,10 @@ Cindy is an open-source project comprising Electron desktop and Expo/React Nativ
 Related source — [NOTICE](https://github.com/makecindy/cindy/blob/8145d37d91926bb35b496f2db4193daf66705d85/NOTICE).
 
 ## Alternatives
-- Continue — when you want to manage model and provider selection inside your IDE.
-- Open Interpreter or OpenHands — when you need different local/remote agent execution flows.
-- Using Claude Code or Codex directly — if a single agent backend is enough and you don't want an extra client.
+
+- **[alma](https://star-signal.winternai.workers.dev/en/repos/alma/)** — GUI client that shows herdr coding agents as chats and is itself a multi-provider agent harness for desktop and phone.
+- **[t3code](https://star-signal.winternai.workers.dev/en/repos/t3code/)** — control panel to manage coding agents like Claude Code / Codex from a single UI on any device.
+- **[infinitary-apps](https://star-signal.winternai.workers.dev/en/repos/infinitary-apps/)** — A desktop app for coordinating multiple AI agents.
 
 ## Verdict summary
 - ✅ **Use it if:** You want to unify different agent backends and models in a single desktop/mobile workspace and are comfortable with its cloud and telemetry defaults.

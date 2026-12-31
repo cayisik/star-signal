@@ -57,13 +57,6 @@ View only lets you watch the second desktop and reduces wrong clicks during long
 - **Scenario:** Choosing a cable → **How to use:** Do not assume a supplied USB-C charging cable is enough. Check its Thunderbolt mark and seller details.
 - **Scenario:** Presentation → **How to use:** Use View only, silence notifications and remove personal files from the second desktop before showing a customer.
 
-## Alternatives
-- **macOS Screen Sharing** — If you connect on one network without another app.
-- **Universal Control** — If both Macs have displays and sharing a keyboard is enough.
-- **Jump Desktop** — If you connect over the internet or from different systems.
-- **BetterDisplay** — If you want monitor size and arrangement rather than another Mac.
-- **Parsec** — If you need remote games or computer access over a network.
-
 ## Verdict summary
 - ✅ **Use:** If two Apple silicon Macs sit together and you want one display and a direct cable.
 - ❌ **Skip:** If remote access, Intel support or a trouble-free clipboard is essential.

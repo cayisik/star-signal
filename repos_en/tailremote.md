@@ -45,12 +45,9 @@ You install a tiny ~0.5 MB native host on the machine you want to control (macOS
 - **Pre-production pilot:** Pilot on a critical machine for a week first, watch release notes (changes land fast), and test scenarios like Intel GPU hardware encoders, multi-monitor setups, and 120 Hz virtual displays on your own hardware (open issues: #46, #97).
 
 ## Alternatives
-- **RustDesk** — if you want broad Linux/Windows/macOS support, self-hosted relays, and code-based connections
-- **Moonlight + Sunshine** — if low-latency streaming with gaming, HDR/4:4:4, and gamepad support is the priority
-- **Parsec** — for color accuracy/gaming and a mature client, if mandatory accounts and Warp fees are acceptable
-- **TeamViewer / AnyDesk** — if you provide ad-hoc support via code/ID to non-technical users
-- **Chrome Remote Desktop / Windows RDP / Tailscale SSH** — if minimal setup and simple remote access are enough
-- **WayVNC / xrdp / GNOME Remote Desktop** — for Linux machines running X11 or GNOME/KDE desktops
+
+- **[kuku-remote](https://star-signal.winternai.workers.dev/en/repos/kuku-remote/)** — remote desktop access with persistent terminal sessions.
+- **[Reminal](https://star-signal.winternai.workers.dev/en/repos/Reminal/)** — zero-port-forwarding remote access tool to manage any machine's terminal, windows, and desktop live from a browser.
 
 ## Verdict summary
 - ✅ **Use if:** You already use Tailscale or LAN/VPN and want to manage macOS (Apple Silicon) / Windows x64 / Omarchy machines from a browser with no accounts and no relays; a 0.5 MB auditable codebase and daily development are advantages for you.

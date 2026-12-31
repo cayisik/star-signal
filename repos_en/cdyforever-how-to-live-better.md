@@ -46,12 +46,7 @@ This repo doesn't author new content; it compiles and publishes the `eternity471
 
 Related source — [build.py](https://github.com/cdyforever/how-to-live-better/blob/f847171b100376e7157adcf940df9208353a86e9/build.py).
 
-## Alternatives
-- **eternity4719/HowToLiveBetter (upstream)** — if you care about source files, up-to-date counts, and full editing; this repo is only a single-file reading frontend
-- **Upstream GitHub Pages** — the official online version; feedback on "other versions" can go there too
-- **Multi-page doc sites like VitePress / Docsify** — if you want to browse hundreds of items chapter by chapter (under discussion in issue #8)
-- **Obsidian / local Markdown + Markdown export archive** — if you want to search and organize notes inside your own vault
-- **Other Chinese life-guide compilations** (e.g., third-party blog roundups) — if you want to compare topic coverage across lists (content quality unverified)
+Save the book to a phone, open a chapter in airplane mode and try searching. Identify external references that require a connection. Record the previous file date before downloading a fresh copy.
 
 ## Verdict summary
 - ✅ **Use:** You want to read the Chinese "high cost-effectiveness life guide" on your phone or offline in a searchable, filterable interface, or share it as a single HTML file—and automated up-to-date access without checking upstream works for you.

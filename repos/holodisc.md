@@ -53,12 +53,7 @@ Disk normalde veriyi sarmal bir izde saklar. Bu izdeki çok küçük tekrarlar �
 - **Senaryo:** Rapor → **Nasıl kullanılır:** Tam disk kodu, sürücü yazılımı, hız ve iki fotoğraf ekle. "Olmadı" yazısı başka kullanıcıya hangi ayarı deneyeceğini söylemez.
 - **Senaryo:** Sergi → **Nasıl kullanılır:** Ziyaretçiye diski sallatma. Sabit ışık altında yavaş dönen küçük tabla, aynı görünümü güvenli ve tekrar edilebilir yapar.
 
-## Alternatifler
-- **LightScribe** — Eski, uyumlu yazıcı ve özel disklerle etiket çizmek istiyorsan.
-- **Lazer kazıma** — Kalıcı ve tekrarlanabilir yüzey görseli gerekiyorsa.
-- **Hazır kırınım filmi** — Yalnız ışık etkisini göstermek yeterliyse.
-- **Discjuggler** — Resim değil, diske özel veri yapısı yazma araçlarını araştırıyorsan.
-- **Lenticular baskı** — Bakış açısına göre değişen görüntüyü büyük afişte göstermek istiyorsan.
+Deseni önizlerken merkez deliğine ve dış kenara yakın ayrıntıları kontrol edin. Aynı diski farklı açılardan fotoğraflarken ışık kaynağını sabit tutun. Böylece yansıma açısının okunaklılığa etkisini daha rahat karşılaştırabilirsiniz. Çekimler için aynı pozlama ayarını kullanın.
 
 ## Karar özeti
 - ✅ **Kullan:** Uyumlu yazıcın var ve birkaç diski deneme için harcamaya hazırsan.

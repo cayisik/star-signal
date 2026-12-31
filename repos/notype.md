@@ -58,10 +58,10 @@ Bir e-posta yanıtıyla terminale yapıştırılacak metni aynı otomatik düzel
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/nishant-Tiwari24/notype/blob/234cc5c4ae2fe78ba1b13cc97df4c16553cc6a88/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [CHANGELOG.md](https://github.com/nishant-Tiwari24/notype/blob/234cc5c4ae2fe78ba1b13cc97df4c16553cc6a88/CHANGELOG.md) ve [CONTRIBUTING.md](https://github.com/nishant-Tiwari24/notype/blob/234cc5c4ae2fe78ba1b13cc97df4c16553cc6a88/CONTRIBUTING.md).
 
 ## Alternatifler
-Hazır kayıtları toplu dönüştürüyorsanız dosya odaklı MacWhisper daha doğrudan bir seçimdir. Canlı yazımda macOS Dikte ile aynı paragrafı söyleyin. Notype tarafından yapılan düzeltmelerin kazandırdığı zamanı, yanlış düzeltilen özel adları geri almak için harcadığınız süreden çıkarın.
 
-- **macOS Dikte** — ayrı bir sağlayıcı ayarlamak istemiyorsanız.
-- **MacWhisper** — kayıtlı ses dosyalarını çözmek için.
+- **[betterwispr](https://star-signal.winternai.workers.dev/repos/betterwispr/)** — macOS için yerel dikte ve toplantı notları, 0.2 sürümü ücretli.
+- **[openhoot](https://star-signal.winternai.workers.dev/repos/openhoot/)** — Mac’te İngilizce ve Çince çevrimdışı dikte.
+- **[Psyflow](https://star-signal.winternai.workers.dev/repos/Psyflow/)** — Mac'te cihaz üstünde (~130 ms) çalışan, sesiniz Mac'inizden ayrılmayan bulut kalitesinde sıfır güven (zero trust) dikte uygulaması.
 
 ## Karar özeti
 - ✅ **Kullan:** Mac’te farklı uygulamalara dikte etmek ve sağlayıcıyı seçmek istiyorsan.

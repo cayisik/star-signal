@@ -54,13 +54,6 @@ The Mac app and Windows/Linux edition are different programs. Mac has a menu bar
 - **Scenario:** AI question → **How to use:** Check for customer or personal names before asking a provider. Put an uncertain file on the protected list instead of sending it.
 - **Scenario:** Removing a game → **How to use:** Confirm that cloud saves are current in its launcher. Screenshots, saves and mods may live elsewhere even after its folder is clean.
 
-## Alternatives
-- **DaisyDisk** — If you want a mature visual view of space on a Mac.
-- **DiskShelf** — If simple disk inspection on a Mac is enough.
-- **macOS Storage** — If you want basic cleanup without another app.
-- **OmniDiskSweeper** — If listing large folders by size without suggestions is enough.
-- **BleachBit** — If you want an established open source cleaner for Windows and Linux.
-
 ## Verdict summary
 - ✅ **Use:** If you want to review development and game files one by one and clean them through the Trash.
 - ❌ **Skip:** If you need a signed company tool, one pass across all users, or deletion without questions.

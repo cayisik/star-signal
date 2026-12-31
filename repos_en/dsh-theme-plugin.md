@@ -59,9 +59,8 @@ Related source — [client.js](https://github.com/BeiZi6/dsh-theme-plugin/blob/b
 **Scope.** We inspected [README.md](https://github.com/BeiZi6/dsh-theme-plugin/blob/b3e7e143532c4b6df71da753d2336bb018949d2a/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance.
 
 ## Alternatives
-- DSH's built-in theme (system / light / dark) — zero risk, only three options.
-- `dsh-skin` — more built-in palettes, wallpapers, and mascots, though it has an open compatibility issue.
-- `dsh-anthropic-fonts` — narrower in scope and more up-to-date if you only want typography changes.
+
+- **[dsh-skin](https://star-signal.winternai.workers.dev/en/repos/dsh-skin/)** — Plugin adding 7 preset palettes, wallpaper support, and a 奶龙 desktop mascot to the DSH web UI.
 
 ## Verdict summary
 - ✅ **Use:** If you want to quickly try a palette like Nord/Solarized or lock in a brand color via `cordis.patch.yml`.

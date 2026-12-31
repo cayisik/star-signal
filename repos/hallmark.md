@@ -48,10 +48,11 @@ Claude Code, Codex, Cursor ve OpenCode için yazılmış bir tasarım skill'i. S
 İlgili kaynak — [eval/briefs.json](https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/eval/briefs.json).
 
 ## Alternatifler
-- **impeccable** — aynı problem uzayında ama komut sözlüğü (polish/bolder/critique/audit) ve 20+ ajan desteğiyle; Rust tabanlı araçları var.
-- **frontend-design / anthropic-frontend-design skill** — daha genel "iyi arayüz" rehberi; tarayıcı lint'i yok.
-- **web-design-guidelines** — erişilebilirlik/UX denetimi; tasarım üretimi değil denetim odaklı.
-- **v0 / Lovable** — barındırılan üretim; ajan içinde çalışmaz, marka kontrolü daha az.
+
+- **[anti-slop](https://star-signal.winternai.workers.dev/repos/anti-slop/)** — Ajana hem arayüz hem de metin üretirken kaçınması gereken kalıpları aynı kurallar dosyasıyla göstermek için uygun.
+- **[unslop](https://star-signal.winternai.workers.dev/repos/unslop/)** — Hazır şablona benzeyen bir arayüzü ürünün içeriğine ve kullanım biçimine göre yeniden düzenlemek istiyorsanız.
+- **[impeccable](https://star-signal.winternai.workers.dev/repos/impeccable/)** — Var olan bir arayüzün görsel hiyerarşisini inceletmek ve sorunları ayrı komutlarla düzeltmek istiyorsanız.
+- **[ai-design-skills](https://star-signal.winternai.workers.dev/repos/ai-design-skills/)** — AI kodlama ajanlarına Tailwind tabanlı, tek markalı landing page ve Figma tasarım kuralları öğreten hazır skill koleksiyonu.
 
 ## Karar özeti
 - ✅ **Kullan:** Ajanla landing page/pazarlama sayfası üretiyorsan ve "AI gibi görünmesin" eşiğini otomatikleştirmek istiyorsan; kontrast/erişilebilirlik kapılarını zorunlu kılmak istiyorsan.

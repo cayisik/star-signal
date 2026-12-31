@@ -44,13 +44,7 @@ OpenBB is an Open Data Platform (ODP) that aggregates public data into a single 
 - **Scenario:** Agent integration → **How to use:** Expose only the required data endpoints on the MCP server; prefer cached/read-only access over live data.
 - **Scenario:** Version upgrades → **How to use:** Use a versioned package instead of `develop`, and run your own test suite before upgrading (v5 and dropping Python 3.10 make this mandatory).
 
-## Alternatives
-- **yfinance / pandas-datareader** — lighter if free price data alone is enough.
-- **Financial Modeling Prep / Polygon / Databento** — direct provider APIs; less abstraction and more control without the ODP layer.
-- **Microsoft Qlib** — quantitative research and backtesting; a research framework rather than a data layer.
-- **Vibe-Trading / TradingAgents** — data + agents + backtesting together, if you are willing to absorb LLM costs.
-- **Bloomberg / Refinitiv** — enterprise, paid, licensed data if you need PIT and adjustment guarantees.
-- **pandas-datareader + your own cache** — lowest-friction path for small teams.
+When fetching prices from two providers, record currency, exchange time zone and split adjustments. Distinguish missing rows on holidays from zeros. Check a few dates against raw responses before joining. Keep the provider name and retrieval time alongside column names when exporting to another table.
 
 ## Verdict summary
 - ✅ **Use:** If you want to aggregate multi-source financial data into a single interface, share it across Python/Excel/Workspace/MCP, and layer your own data onto an open-source core.

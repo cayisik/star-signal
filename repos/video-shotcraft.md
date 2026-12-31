@@ -39,10 +39,10 @@ Claude Code veya Codex'e "ürünüm için bir tanıtım filmi yap" demek yeterli
 - **Dikey format:** 9:16 istiyorsanız ilk mesajda açıkça söyleyin ve ajandan değişiklikleri not etmesini isteyin → resmi yol yatay olduğu için her çekim uyarlanır; disk alanını ve hızı önceden hesaba katın.
 
 ## Alternatifler
-- **remotion-dev/skills** — Remotion'ın resmi beceri seti: daha hafif ve kurallara dayalı; hazır tarif zevki yerine kendi yönetmenliğini kendin yapmak istiyorsan
-- **video-talkcraft** — aynı ailenin anlatımlı kardeşi: senaryo + seslendirme girip her hareket vuruşunu sese kilitlemek istiyorsan
-- **OpenMontage** — Remotion tabanlı genel video üretim çerçevesi: ürün tanıtımı yerine daha geniş video işleri (headless render tuzakları benzer)
-- **HyperFrames / doğrudan elle Remotion** — ajan becerisi istemiyor, kare kare kendin kuruyorsan
+
+- **[explainroo](https://star-signal.winternai.workers.dev/repos/explainroo/)** — yerel araçlarla anlatımlı video ve ürün demosu üreten kodlama ajanı iş akışı.
+- **[openfilm](https://star-signal.winternai.workers.dev/repos/openfilm/)** — kodlama ajanını video ajanına çeviren, filmi HTML sayfaları ve düzenlenebilir film.html olarak yazan açık kaynak araç.
+- **[viral-hook-launch](https://star-signal.winternai.workers.dev/repos/viral-hook-launch/)** — Bir web sitesi bağlantısından yedi saniyelik kısa bir ürün tanıtımı hazırlamak istiyorsanız.
 
 ## Karar özeti
 - ✅ **Kullan:** Claude Code/Codex kullanıyorsan, gerçek ürün sayfalarından keskin ve markaya uygun bir lansman/tanıtım filmi istiyorsan; filmin düzenlenebilir kaynak koduyla birlikte gelmesi ve çekimleri isimle seçebilmek senin için değerliyse.

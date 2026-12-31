@@ -47,15 +47,6 @@ Treats the system surrounding an agent (system prompt, guardrails, memory, tool 
 - **Scenario:** Codex executor → **How to use:** Start the `harness2-bridge` (LiteLLM + ADC) server in a separate session and pass `--substrate cx`; use an isolated machine for untrusted tasks since Codex's sandbox is disabled.
 - **Scenario:** Reproducibility → **How to use:** Pin the judge model, record upstream revisions and `dependencies/ASSETS.json` hashes; if the judge returns 429, re-run `harness2-judge` later.
 
-## Alternatives
-- **DSPy** — prompt/program optimization; works with ground truth, single-layer. A narrower, feedback-dependent counterpart to Harness².
-- **GEPA** — reflective prompt evolution; similar philosophy, doesn't cover the full harness.
-- **TextGrad** — optimization via textual "gradients"; research-focused.
-- **OpenHands / SWE-agent / mini-swe-agent** — agent execution environments; no harness optimization, tuned manually.
-- **OpenAI Agents SDK / Claude Agent SDK** — for building your own harness; no built-in optimization loop.
-- **LangGraph / AutoGen** — multi-agent orchestration; measurement and optimization layers are separate.
-- **Inspect / Promptfoo / lm-evaluation-harness** — evaluation frameworks; don't optimize, can be paired with Harness².
-
 ## Verdict summary
 - ✅ **Use it:** If you want to improve an agent harness at a research/experimental level; have Linux + Vertex AI + benchmark budget; plan to measure on JobBench/LAB/WorkBuddy; or are considering tuning your own OpenCode/Codex-based workflow.
 - ❌ **Skip it:** If you expect release and maintenance guarantees (v0.1.0, 21 commits, 113 open PRs); aren't on Linux; can't absorb API costs and judge quotas; are blocked by the WorkBuddy license/regional restriction; expect quick setup and a stable demo; or need official Google support.

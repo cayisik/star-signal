@@ -57,11 +57,8 @@ Mute narration and hide commentary. Ask a viewer which element stood out, what c
 **Scope.** We inspected [README.md](https://github.com/lovisdotio/motion2code/blob/0f003288997604487df04c1b7a0586900d3e36bb/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance.
 
 ## Alternatives
-A GSAP guide can suffice for original motion. Motion2Code helps trace a frame discrepancy to an edit. Budget for transfer to Remotion if delivery uses React.
 
-- **GreenSock GSAP Skills** — for general GSAP animation skills without reconstructing a specific video.
-- **Remotion** — for programmatic video generation with React and data-driven scenes.
-- **Lottie/After Effects** — for bringing designer-controlled vector animations into apps.
+- **[hypit](https://star-signal.winternai.workers.dev/en/repos/hypit/)** — SVML video system that clones viral videos with AI coding agents into word-anchored, re-runnable video workflows.
 
 ## Verdict summary
 - ✅ **Use:** If you want to convert short, flat-shape motion design into editable web code and verify the output against source frames.

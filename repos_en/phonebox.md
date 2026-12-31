@@ -40,13 +40,6 @@ PhoneBox has two parts: a small desktop agent running on your computer (Windows,
 - **Backups:** Your entire layout lives in `%APPDATA%\PhoneBox\config.json` (or its equivalent in your user directory); back it up before building complex layouts.
 - **Battery safety:** Use a device with a charge limit / 80% mode or a smart plug instead of keeping the phone at 100% continuously; unplug immediately at any sign of swelling.
 
-## Alternatives
-- **Elgato Stream Deck / macro pads** — if eyes-free tactile physical keys and rock-solid stability come first; PhoneBox software is free, hardware is not
-- **Macro Deck / simple web panels** — if you want more than shortcuts via an adaptable widget ecosystem and Android/PC stats suffice
-- **Fully Kiosk + Home Assistant dashboard** — if you only need a smart home/office kiosk (no PC telemetry or AI integration)
-- **spacedesk / Deskflow** — if you want a true second monitor showing arbitrary apps or keyboard/mouse sharing
-- **Homedroid** — if you want the reverse architecture turning the phone into a server (PhoneBox commands the PC)
-
 ## Verdict summary
 - ✅ **Use:** You have a working spare Android phone/tablet and want PC stats + AI coding quotas/approvals + smart home controls on one touch desk panel; you're an individual or hobbyist looking for an MIT license, local-only data, and easy setup.
 - ❌ **Skip:** You need physical-button hardware reliability or enterprise support/SLA; it will be used from a browser rather than iPhone/iPad; you don't want to run an unsigned agent on Windows or grant access to your `~/.claude` token; you target Alpine/musl Linux or don't want to carry "solo developer, very young project" risk.

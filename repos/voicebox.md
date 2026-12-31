@@ -42,12 +42,10 @@ jamiepine/voicebox, ElevenLabs (ses üretimi) ve WisprFlow (dikte) yerine geçme
 - **Senaryo:** Güvenli ve sürdürülebilir kullanım → **Nasıl kullanılır:** API'yi 127.0.0.1'de tut; ters proxy/LAN/Docker port eşlemesi yapacaksan 0.7 güvenlik notunu oku. Yükseltmeden önce açık issue'lara ve changelog'a bak, kritik işlerde önceki sürüm ikilisini sakla; ses klonlarken yalnız kendi sesin veya yazılı izinli sesleri kullan.
 
 ## Alternatifler
-- **VoiceStudio (debpalash/VoiceStudio)** — aynı yerel ElevenLabs alternatifi iddiası; 20+ TTS/9+ ASR motoru ve dublaj/çeviri öne çıkar, AGPL-3.0 ve Electron. Motorları daha çok denemek veya dublaj istiyorsanız; GPL/AGPL sorun değilse.
-- **ElevenLabs** — bulutta en cilalı ses kalitesi ve düşük gecikme; GPU/disk yönetimi istemiyorsanız ve sesi buluta yüklemek sizin için sorun değilse.
-- **WisprFlow** — sadece dikte tarafı; çapraz platformda olgun otomatik yapıştırma istiyor, TTS/klonlama istemiyorsanız.
-- **Coqui TTS / XTTS** — tek motorlu, kütüphane/CLI odaklı ses klonlama; masaüstü arayüzü, dikte ve MCP istemiyorsanız.
-- **Kokoro** — 82M'lik hafif, hızlı CPU TTS; yalnız hazır seslerle hızlı konuşma üretmek istiyorsanız.
-- **OpenAI TTS API** — altyapı kurmadan hızlı entegrasyon; gizlilik ve yerel çalışma şart değilse.
+
+- **[TTS](https://star-signal.winternai.workers.dev/repos/TTS/)** — metni konuşmaya çeviren, XTTS ile ses klonlayan ve çok sayıda hazır modeli olan derin öğrenme araç seti.
+- **[voicestudio](https://star-signal.winternai.workers.dev/repos/voicestudio/)** — Bir masaüstü uygulamasında yerel ses klonlama, ses tasarımı, dublaj ve sesli kitap üretimini birlikte kullanmak istiyorsanız.
+- **[voxcpm2-turkce-ses-tasarimi](https://star-signal.winternai.workers.dev/repos/voxcpm2-turkce-ses-tasarimi/)** — 4 GB ekran kartında çalışan, tarifle ses tasarlayan Türkçe TTS aracı.
 
 ## Karar özeti
 - ✅ **Kullan:** Sesi makineden çıkarmadan klonlama, TTS, dikte, STT ve sesli kitabı tek uygulamada istiyorsanız; Apple Silicon veya NVIDIA/AMD GPU'lu bir masaüstünüz varsa; Claude Code/Cursor gibi ajanlara ses vermek (MCP) veya OpenAI uyumlu yerel TTS endpoint'i kurmak istiyorsanız; büyük ve hızlı büyüyen ama tek geliştiriciye dayalı bir projeyi ticari olmayan ya da lisansı incelenmiş işlerde kullanabiliyorsanız.

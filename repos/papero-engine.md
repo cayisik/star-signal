@@ -53,11 +53,7 @@ Papero için basılı sayfa numarası ve ince dipnot taşıyan, kenarı hafif g�
 
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/joshpuckett/papero-engine/blob/1092297f351e31c83bda948208a4d1546ea53ea7/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık.
 
-## Alternatifler
-OCRmyPDF ile aranabilir metin katmanı oluşturmak temizleme sonrasında yapılabilecek ayrı bir iştir. ScanTailor Advanced ile etkileşimli kırpma daha uygun olabilir. Papero tercihinin güçlü yanı sayfa işlemini mevcut tarayıcı uygulamanıza dahil edebilmenizdir. Müşteri dosyalarını kullanmadan önce temsili taramalarla belleği ve gecikmeyi ölçün.
-
-- **ScanTailor Advanced** — masaüstünde etkileşimli toplu düzenleme için.
-- **OCRmyPDF** — aranabilir metin katmanı olan PDF üretmek için.
+Düzeltilmiş sayfanın dört köşesini özgün fotoğrafla karşılaştırın. Özellikle dış kenardaki sayfa numarasının, el yazısı notların ve ince tablo çizgilerinin kırpma ya da gölge temizliği sırasında kaybolmadığını kontrol edin.
 
 ## Karar özeti
 - ✅ **Kullan:** Web uygulamana yerel sayfa düzeltme eklemek istiyorsan.

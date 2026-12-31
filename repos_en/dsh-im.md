@@ -39,10 +39,8 @@ Builds a messaging bridge to DSH: connect Feishu, WeChat, DingTalk, WeCom (bot a
 - **Scenario:** DSH upgrade → **How to use:** Check `dsh.compatibility.dshReleases` in `package.json` before upgrading; if moving to 0.2.2-rc.1, open a test profile because the declared baseline is 0.2.1-rc.2.
 
 ## Alternatives
-- **DSH web/CLI + SSH/tmux** — if you only want a remote terminal without bot/token management.
-- **dsh-TUI** — if you want a full-screen terminal interface and won't be messaging from a phone.
-- **grammY / Bolt / discord.js + DSH API** — write your own bot if you want full control over a single channel.
-- **AI Office Connector only** — if your need is solely triggering jobs externally.
+
+- **[dsh-lark-link](https://star-signal.winternai.workers.dev/en/repos/dsh-lark-link/)** — Bidirectional bridge bringing the DSH agent to Feishu/Lark with message-loss recovery.
 
 ## Verdict summary
 - ✅ **Use:** You want to use the agent from your phone with a small number of trusted users on your own machine; you want a single multi-channel setup; and your DSH is on the 0.2.1-rc.2 line.

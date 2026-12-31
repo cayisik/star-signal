@@ -40,11 +40,7 @@ DeepSeek Harness (`dsh`) için topluluk tarafından geliştirilen eklentilerin k
 - **Katkı verirken:** Yalnızca `data/plugins/<owner>__<repo>.yml` ekle; README'yi elle düzenleme. Yerelde `npm ci && node scripts/generate-readme.mjs` çalıştırarak CI doğrulamasını önceden geç; açıklamada `: ` varsa tırnak kullan.
 - **Araç entegrasyonu:** 6 MB'lık README'yi parse etme; jsDelivr `index.json`/`count.json` ve `data/` altındaki yapılandırılmış verileri tüket.
 
-## Alternatifler
-- **dsh-market** — Bu listenin önerdiği resmi olmayan market arayüzü; Settings içinde arama, tek tıkla kurulum/güncelleme istiyorsan.
-- **Diğer topluluk awesome listeleri** (ör. `kejixiaoliang/awesome-dsh-plugins`, `SihanTeng/awesome-deepseek-harness-plugins`) — daha küçük, farklı editöryel filtreli bir liste tercih ediyorsan.
-- **GitHub `topic:dsh-plugin` araması ve dsh.so / dsh.deepseek404.com gibi market siteleri** — küratörlü liste yerine ham keşif ve site bazlı güvenlik taraması istiyorsan.
-- **Resmi `deepseek-ai/deepseek-harness` dokümanları** — eklenti keşfi değil, DSH'nin kendi kurulum ve API referansı için.
+Bir eklenti seçerken dizindeki kayıttan kaynak depoya geçin. Son sürümün hangi DeepSeek Harness sürümüyle denendiğini, hangi dosyalara eriştiğini ve kaldırma adımlarının yazılı olup olmadığını kontrol edin. Katalogdaki açıklamayla kuracağınız sürümün belgesi farklıysa sürüm numarasını not edin. Deneme profilinde yalnız o eklentiyi açın. Yeni komutun göründüğünü doğruladıktan sonra eklentiyi kapatıp aynı oturumu yeniden açın. Menüde kalan düğmeler veya başlangıçta tekrarlanan hatalar, ekip profiline geçmeden önce incelemeniz gereken uyumsuzlukları gösterir. Hata iletisini eklenti sürümüyle birlikte saklayın.
 
 ## Karar özeti
 - ✅ **Kullan:** DeepSeek Harness'ta eklenti arıyorsan, geniş ve güncel bir topluluk kataloğuna ihtiyacın varsa veya DSH ekosistemi için makine-okunur bir eklenti endeksi tüketiyorsan. Kurulumdan önce kaynağı incelemeyi ve riskli/yabancı eklentileri izole denemeyi kabul ediyorsan.

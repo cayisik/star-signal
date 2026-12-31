@@ -53,12 +53,7 @@ An Adaptive card recognizes lights, thermostats and sensors and chooses controls
 - **Scenario:** Sharing a theme → **How to use:** Load it in another profile and check contrast in light and dark. Do not put a personal camera picture inside.
 - **Scenario:** Going back → **How to use:** Keep the old dashboard for a month. Record a version and picture before updating a problem card.
 
-## Alternatives
-- **Mushroom** — If you want to arrange small, common and simple cards yourself.
-- **Bubble Card** — If you want pop-up navigation on a phone.
-- **Built-in Home Assistant cards** — If you want a lasting dashboard with few additions.
-- **Dwains Dashboard** — If you want to compare another dashboard made from areas and devices.
-- **Minimalist** — If an established simple design with YAML is enough.
+View the same room on a narrow phone and a wall-mounted tablet. Check whether long device names still line up with the right controls. Take one lamp offline temporarily and see whether the card distinguishes it from a lamp that is off. Dim the screen in night mode and check whether warning signs remain legible without relying solely on color. Reconnect the lamp and verify that the dashboard updates.
 
 ## Verdict summary
 - ✅ **Use:** If Home Assistant is current and you want a unified panel without YAML.

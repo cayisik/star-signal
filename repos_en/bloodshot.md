@@ -40,10 +40,9 @@ Bloodshot is a studio that writes the film in code instead of clicking through f
 - **Scenario:** Shared/distributed rendering → **How to use:** Treat every frame as deterministic: render frames on whichever machines/in whichever order you like and compare outputs with `qa` — the same input must give the same pixels and audio
 
 ## Alternatives
-- **Blender** — if you want a mature, free GUI for modeling/rendering/compositing with a huge community; no click-free, deterministic single-binary film workflow beyond Python
-- **Houdini** — if procedural simulation depth (fluids, fracture, particles) comes first; it is paid and heavy, and films do not compile to one file
-- **Manim / Motion Canvas** — if 2D math/animation and code-driven repeatability are enough; no 3D path tracing, simulation or sound mastering
-- **Unreal Engine (Movie Render Queue)** — if real-time 3D, ready templates and a large ecosystem come first; no code-first single binary or agent tooling
+
+- **[hyperframes](https://star-signal.winternai.workers.dev/en/repos/hyperframes/)** — An open-source, agent-first video rendering framework that turns HTML/CSS pages into deterministic MP4 videos.
+- **[motionscript](https://star-signal.winternai.workers.dev/en/repos/motionscript/)** — A command-line renderer for JavaScript and TypeScript video scenes.
 
 ## Verdict summary
 - ✅ **Use:** If you want to write film as code, have every frame deterministic and reproducible on other machines, tweak parameters with agent-friendly tools and ship one binary — especially on macOS arm64/Linux x86_64.

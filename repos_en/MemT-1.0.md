@@ -49,10 +49,7 @@ MemT-1.0 is a model architecture and inference implementation aimed at maintaini
 
 Related source — [inference/pyproject.toml](https://github.com/MemTensor/MemT-1.0/blob/30b971de00afcd6190bca3ed935117e64e3d6dff/inference/pyproject.toml).
 
-## Alternatives
-- RAG / text-based memory systems — when showing which past passage supports an answer and preserving granular fidelity matter more.
-- Mem0 or Graphiti — when you want to add a separate memory infrastructure alongside an existing foundation model.
-- Long-context general-purpose models — when you want to prototype without setting up a custom model server and GPU infrastructure.
+Change an early fact midway through the conversation. Test which version the final answer uses at different conversation lengths.
 
 ## Verdict summary
 - ✅ **Use:** To research evolving in-model memory, run controlled benchmarks, or build prototypes in a GPU experiment environment; measure the paper's claims independently.

@@ -55,11 +55,7 @@ Bir önkoşulu zayıflattığınızda önce hangi çağrıların kolaylaştığ�
 
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık.
 
-## Alternatifler
-Verus seçildiğinde üzerinde çalışılan ürünün Rust koduyla bağını korumak daha kolaydır. Lean ile ise programlama dilinden bağımsız bir teorem kurabilirsiniz. Rattle’ın öğretici yanı tek bir örneğin sözleşmeden düşük seviyeli makine modeline kadar farklı katmanlarda nasıl temsil edildiğini gösterebilmesidir. Bir dönem projesi için kapsamı tek işlev ve tek çevre varsayımıyla sınırlamak tartışmayı somut tutar.
-
-- Verus — Rust kodu üzerinde kanıt için
-- Lean — genel teorem ispatı için
+Bir işlevin ön koşulunu daralttıktan sonra eski çağrı noktalarından hangilerinin yeni kanıt yükümlülüğünü karşılamadığını derleyici çıktısından izleyin.
 
 ## Karar özeti
 - ✅ **Kullan:** Güvendiğiniz örneklerde derleyici kanıtlarını araştırıyorsanız.

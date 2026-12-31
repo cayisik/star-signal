@@ -39,12 +39,7 @@ ui-skills is a curated directory of "skill" (SKILL.md) files that teach coding a
 - **Scenario:** Repeatable agent setup in an enterprise project → **How to use:** fork the skills repo and pin a commit SHA, or copy them into an internal markdown repo; don't leave `npx ui-skills` open to production agents—serve the directory JSON from your own network
 - **Scenario:** Self-hosting the site/directory → **How to use:** requires Astro + Cloudflare Workers/D1; add an entry to `src/data/registry.ts`, run `npm run digests && npm run check:skills`, and validate the whole pipeline with `npm run check`
 
-## Alternatives
-- **ibelick/skills** — The author's own 9-14 skills live here; if you only want core skills like baseline-ui or improve-ui, install directly from there with no site/CLI dependency
-- **skills.sh / `npx skills add`** (Vercel ecosystem) — If you want to install skills directly from GitHub repos with pinned versions instead of using a directory site; ui-skills itself recommends this CLI
-- **emilkowalski/skills, anthropics/skills** — If you want depth in a single specialty such as motion/animation or general agent skills; originals of sources ui-skills indexes
-- **Review sites like skillcritic / verifyaiskills** — If you want a safety and measured-uplift report before installing a skill; ui-skills only lists them
-- **shadcn/ui, 21st.dev** — If you need ready-made React components/code rather than skill text
+Try a skill in a small project to check compatibility with your component library and see which files it writes.
 
 ## Verdict summary
 - ✅ **Use:** If you want to audit interface quality with your agents on a regular basis (React/Tailwind team), explore a skill directory, or connect your agent to it over MCP; if you want a self-hostable, MIT-licensed, agent-readable directory/CLI

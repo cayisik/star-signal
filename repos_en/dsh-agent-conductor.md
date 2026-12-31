@@ -52,11 +52,6 @@ Related source — [conductor-approval.js](https://github.com/MJorgin/dsh-agent-
 
 **Scope.** We inspected [README.md](https://github.com/MJorgin/dsh-agent-conductor/blob/436acfbd2a96371293b4466156e27d67a4ecf8da/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [CONTRIBUTING.md](https://github.com/MJorgin/dsh-agent-conductor/blob/436acfbd2a96371293b4466156e27d67a4ecf8da/CONTRIBUTING.md).
 
-## Alternatives
-- **DSH's built-in subagent capability** — if you don't want external CLI setup and quota management.
-- **Multica** — if you're looking for task-board and team-style multi-agent orchestration.
-- **tmux + `codex exec` / `claude -p`** — more transparent for one-off tasks without a registry layer.
-
 ## Verdict summary
 - ✅ **Use if:** You have multiple CLI subscriptions and want second opinions or one-off task handoffs.
 - ❌ **Skip if:** You expect multi-agent orchestration or a task board, or don't want unapproved tool execution; you plan to use it daily on Windows.

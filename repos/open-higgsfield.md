@@ -46,12 +46,6 @@ Higgsfield AI'nin açık kaynak alternatifi olarak sunulan Next.js 16 tabanlı b
 
 İlgili kaynak — [next.config.ts](https://github.com/wide-trace/open-higgsfield/blob/b16a0efe4d7e2707b56f8ccb02387fd2a9d2eddf/next.config.ts).
 
-## Alternatifler
-- **synvia-corp/Open-Higgsfield** — MIT lisanslı, 240+ model, CLI + MCP ve kendi GPU'nda çalıştırma iddiası olan daha kapsamlı çatal; lisans ve model sayısı öncelikse
-- **ComfyUI** — üretimi tamamen yerel GPU'da, dış platform anahtarı olmadan yapmak istiyorsan
-- **Higgsfield resmi** — kendi altyapısı ve abonelik modeliyle uçtan uca yönetilen deneyim yeterliyse
-- **Open WebUI / kendi Next.js arayüzün** — yalnızca tek sağlayıcının API'sini saran ince bir istemci istiyorsan
-
 ## Karar özeti
 - ✅ **Kullan:** Çok modelli üretim arayüzü için hazır, şık bir Next.js kodu arıyorsan; hosted sürümü veya doğru `HF_API_BASE_URL`'i bildiğin bir gateway ile denemek istiyorsan; lisans belirsizliğini göze alıyorsan.
 - ❌ **Kullanma:** Üretimi dış platforma ödemeden/anahtar olmadan yerelde çalıştırmak istiyorsan; ticari ürün veya fork planlıyorsan (lisans yok); aktif bakım, sürüm ve hata düzeltmesi bekliyorsan.

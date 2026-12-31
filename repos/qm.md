@@ -40,12 +40,12 @@ qm, ekip arkadaşlarının Slack veya kendi web arayüzünden bir AI ajana mesaj
 - **Senaryo:** Kendi özel araçlarını ekleme → **Nasıl kullanılır:** `sandbox/tools/<id>/tool.json` ve `install.files` ile binary'leri sandbox'a taşı; paylaşılan yetenekleri git skill-pack olarak içeri al.
 - **Senaryo:** Üretime taşıma → **Nasıl kullanılır:** `--target aws|render|fly` ile ayrı bir deployment deposu oluştur; sürüm etiketlerini sabitle, `qm check` ve `npm test` ile doğrula, güncellemeleri tek ortamda dene.
 
+Bir ekip üyesi Slack üzerinden görev başlatsın, diğeri web arayüzünden sonucu incelesin. Hangi mesajların iki kullanıcıya da göründüğünü ve üretilen dosyalara kimlerin erişebildiğini deneme verisiyle sınayın. Görevi başlatan kişi ekipten ayrıldığında bu erişimleri tekrar kontrol edin.
+
 ## Alternatifler
-- **OpenCode / Codex / Claude Code** — tek geliştiricinin terminalinde yerel kodlama ajanı yeterliyse (çok kiracılı Slack entegrasyonu gerekmiyorsa)
-- **Knot** — barındırılmış (hosted) proje odaları ve sıfır altyapı istiyorsan
-- **Block Buzz** — ekip çalışma alanı + ajan paketini tek üründen almak istiyorsan
-- **AQ (aq.dev)** — ekipça Claude Code/Codex koşturulan çok kiracılı kodlama altyapısı arıyorsan
-- **LangGraph / CrewAI / kendi Pi tabanlı ajanın** — tam kontrol ve sadece tek bir iş akışı gerekiyorsa
+
+- **[openwaka](https://star-signal.winternai.workers.dev/repos/openwaka/)** — Ekip sohbetlerinden ortak dosya ve uygulamalarla çalışan yapay zekâ asistanı.
+- **[SoduWork](https://star-signal.winternai.workers.dev/repos/SoduWork/)** — Ekip taleplerini farklı kodlama ajanlarına dağıtmak ve her işi bağımsız incelemeden sonra insan onayına göndermek için ortak bir çalışma alanı sağlar.
 
 ## Karar özeti
 - ✅ **Kullan:** Küçük/orta bir ekip Slack ve web'den ortak, kendi bulutunda barındırılan, kapsam izolasyonlu bir ajana ihtiyaç duyuyorsa; kendi model anahtarınızı ve veri yerinizi korumak istiyorsanız; cron/webhook/MCP/skill gibi kurumsal özellikleri tek çatı altında arıyorsanız.

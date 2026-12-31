@@ -52,11 +52,7 @@ Ollaya, metin üretmeyen karar modellerini (sınıflandırma, skor ve seçenek s
 
 İlgili kaynak — [Dockerfile](https://github.com/ollaya-dev/ollaya/blob/1fe5027dd5e01855527b75f73b44c499f6e998dc/Dockerfile).
 
-## Alternatifler
-- **Ollama** — genel amaçlı metin üreten LLM’leri yerelde sunmak için; özel karar-modeli ölçümlerini/etiketlerini aramıyorsan.
-- **TypeSafe Jev** — açık model ve self-hosting yerine yönetilen Jev hizmeti istiyorsan.
-- **ONNX Runtime / llama.cpp** — kendin model yükleme ve API katmanı kurup daha fazla düşük seviye kontrol istiyorsan.
-- **Kural tabanlı sınıflandırıcılar** — az sayıda deterministik kuralda model indirme/çalıştırma altyapısını istemiyorsan.
+İstemcide seçenek sırasını değiştirdiğinizde yanıtın doğru etiketle eşleştiğini ve boş girişin nasıl işlendiğini kontrol edin.
 
 ## Karar özeti
 - ✅ **Kullan:** Ajanlar veya uygulamalar için hızlı, yapılandırılmış kararları yerel/self-hosted açık modellerle vermek; Jev uyumlu uç noktayı denemek istiyorsan.

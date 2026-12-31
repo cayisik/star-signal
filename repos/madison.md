@@ -37,11 +37,7 @@ Madison, Google Ads ve Meta Ads hesaplarınızı saatlik/günlük/haftalık tara
 - **Senaryo:** Rutin sınırı → **Nasıl kullanılır:** Zamanlanmış rutinin adını ve sitelerini kurulumda verdiğiniz listeyle sınırlayın; kendi kendine kurulumda komut/dosya yazma yetkisini yalnızca bilerek açın (docs/user/self-hosting.md)
 - **Senaryo:** Ajanla kurulum → **Nasıl kullanılır:** Claude Code/Codex/Gemini CLI'a AGENTS.md adımlarını içeren hazır istemi yapıştırın; hesabı seçimi ve anahtarları kendiniz girin, ajana "anahtarları sen koy" demeyin
 
-## Alternatifler
-- **Zernio Ads API ile kendi ajanınızı yazma** — Madison'ın izleme/onay akışını kendinize göre eğmek istersen; tek API Google/Meta ve fazlasını kapsar, `docs/internals/building-on-zernio.md` küçük örnek verir
-- **Google Performance Max / Meta Advantage+ (yerleşik otomasyon)** — platformun kendi otomasyonuna güveniyorsan; onay ekranı ve şirket beyni yoktur, bütçe/platform kurallarına teslim olursun
-- **Zernio bulutu (app.madison.sh)** — kurulum istemiyorsan; Zernio ile giriş + kendi model anahtarınızla, altyapıyı satıcı yönetir
-- **Genel sohbet ajanları (Claude/Codex) + CSV dışa aktarma** — aylık rapor yeterliyse; rutin izleme ve sahneleme/onay ekranı kendinize kalır
+Aynı kampanyayı incelerken reklam hesabındaki saat dilimiyle raporun kapsadığı saatleri eşleştirin. Gün henüz bitmeden gelen uyarıyı önceki günün tamamıyla karşılaştırmak harcamada yapay bir düşüş gösterebilir. Dönüşümlerin ne kadar gecikmeyle rapora girdiğini ayrıca kaydedin. Bir öneriyi incelerken hangi hesap, kampanya ve tarih aralığından üretildiğini not edin. Toplu değişiklik ekranında seçili hesapları yeniden kontrol edin.
 
 ## Karar özeti
 - ✅ **Kullan:** Google/Meta reklamlarınızı izleyip değişiklik öneren, onaysız reklam değiştirmeyen ve şirket beyninizden metin yazan açık kaynak ajanı kendi Docker'ınızda ya da bulutta koşturmak; Zernio ve model anahtarlarınızı ödemeyi kabul ediyorsan.

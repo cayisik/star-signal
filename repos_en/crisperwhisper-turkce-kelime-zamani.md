@@ -45,13 +45,8 @@ A verbatim speech-to-text pipeline that transcribes speech **as spoken**: filler
 - **Scenario:** Noisy recordings → **How to use:** Apply light denoising/channel selection first, then run the pipeline; verify results by human listening.
 
 ## Alternatives
-- **WhisperX** — Whisper + wav2vec2 alignment; larger community, more languages, mature.
-- **whisper-timestamped** — popular for word timestamps, simpler setup.
-- **faster-whisper** — fast CTranslate2 Whisper; segment-level timestamps, requires an extra tool for word-level.
-- **stable-ts** — adds timestamp stability to Whisper output.
-- **NeMo Forced Aligner / Montreal Forced Aligner** — word alignment when you already have a transcript; ASR + alignment are separate steps.
-- **ElevenLabs / AssemblyAI / Deepgram** — cloud, out-of-the-box word timestamps, paid and sends data off-device.
-- **Whisper.cpp** — fast and lightweight on CPU; no word-level alignment or verbatim support.
+
+- **[cohere-asr.c](https://star-signal.winternai.workers.dev/en/repos/cohere-asr.c/)** — Local speech transcription with Cohere Transcribe 2 and Nano.
 
 ## Verdict summary
 - ✅ **Use:** You generate Turkish word-level subtitles/karaoke, have an NVIDIA card around 4 GB, want local/offline execution, and need verbatim output—provided you have verified that the license is suitable for commercial use.

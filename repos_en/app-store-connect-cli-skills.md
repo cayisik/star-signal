@@ -53,11 +53,6 @@ This repository is a collection of Agent Skills for automating App Store Connect
 
 Related source — [scripts/validate-plugin-packaging.py](https://github.com/rorkai/app-store-connect-cli-skills/blob/da95dd9813fc8f8b8f26d6f65a3213c6b3d7d68b/scripts/validate-plugin-packaging.py).
 
-## Alternatives
-- **Fastlane** — if you need mature, widely adopted Ruby-based CI/CD lanes.
-- **Using the App Store Connect API directly** — if you need a custom, tightly scoped integration with full control.
-- **`claude-code-aso-skill`** — if you are focused on store metadata/keyword drafts; this repo is geared toward running real App Store Connect operations via CLI.
-
 ## Verdict summary
 - ✅ **Use:** If you are on an iOS/macOS team using the `asc` CLI and want repeatable agent workflows for TestFlight, metadata, signing, and releases; review operations with dry-run first.
 - ❌ **Skip:** If you do not want to grant Apple account credentials to an agent, expect live changes without command/plan review, or only want to generate simple ASO copy.

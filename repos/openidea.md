@@ -39,13 +39,11 @@ OpenIDEA, IntelliJ IDEA kullanıcılarının alıştığı tuş haritasını, ar
 - **Senaryo:** Eklenti geliştirmek → **Nasıl kullanılır:** `openidea-plugin new` ile başla, WASM API'sinin önizleme olduğunu kabul et ve sürüm yükseltmelerinde kırılabileceğini varsay; üretim eklentisini şimdilik yayınlama.
 - **Senaryo:** Kurumsal/takım kullanımı → **Nasıl kullanılır:** Ana IDE olarak değil ikincil deneme olarak kur; sürüm sabitle, gece sürümlerini kullanma, lisans ve üçüncü taraf bileşen listesini (`THIRD_PARTY_LICENSES.md`) gözden geçir.
 
+Büyük bir projeyi açmadan önce günlük kullandığınız yeniden adlandırma ve tanıma gitme kısayollarını küçük bir projede deneyin.
+
 ## Alternatifler
-- **IntelliJ IDEA Community / Ultimate** — Java/Kotlin ve büyük kurumsal projelerde olgunluk, derin analiz ve eklenti ekosistemi şartsa
-- **VS Code / VSCodium** — en geniş eklenti ekosistemi ve olgun kararlılık istiyorsan (IntelliJ tuş haritası eklentisiyle)
-- **Zed** — Rust tabanlı, performans odaklı ve daha oturmuş bir editör istiyorsan
-- **JetBrains Fleet / WEEP** — IntelliJ akışına yakın, farklı bir JetBrains deneyimi arıyorsan
-- **Neovim / Helix** — terminalde klavye ağırlıklı, hafif ve tam denetimli bir çalışma istiyorsan
-- **CLion / PyCharm / GoLand** — dil bazlı derin araçlar ve debugger öncelikliyse
+
+- **[rscode](https://star-signal.winternai.workers.dev/repos/rscode/)** — Visual Studio Code'un Rust ile yeniden yazılmış, Electron'suz yerel sürümü.
 
 ## Karar özeti
 - ✅ **Kullan:** IntelliJ kısayollarına alışkınsın, hafif/tek pencerede çok araç denemek istiyorsun ve deneysel bir projeyi küçük repoda test etmeye açıksın; Rust/Tauri masaüstü IDE mimarisini incelemek veya erken geri bildirim vermek istiyorsan.

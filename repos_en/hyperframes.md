@@ -50,11 +50,12 @@ You author a video as an HTML file, adding attributes such as `data-start`, `dat
 Related source — [DESIGN.md](https://github.com/heygen-com/hyperframes/blob/5f22c7d692a1ab2b87de4f9c2e947c8c8fa002ec/DESIGN.md).
 
 ## Alternatives
-- **Remotion** — Choose this over HyperFrames if you are a React team wanting a mature ecosystem (Remotion Lambda, templates, tutorials) and JSX-based authoring (note: source-available commercial license)
-- **Revideo / Motion Canvas** — If you want completely free, open-source video/motion graphics authored in TypeScript
-- **After Effects (+ Bodymovin/Templater)** — For designer-crafted cinematic quality and fine-grained manual control
-- **FFmpeg / MoviePy scripts** — Simple concatenation/trimming pipelines don't need a framework at all
-- **HeyGen (SaaS)** — For marketing videos requiring avatars, dubbing, and publishing; HyperFrames can be used alongside it as a rendering layer
+
+- **[bloodshot](https://star-signal.winternai.workers.dev/en/repos/bloodshot/)** — a code-first film studio written in Blood that compiles each film to a single ~5 MB native binary instead of clicking through five apps.
+- **[motionscript](https://star-signal.winternai.workers.dev/en/repos/motionscript/)** — A command-line renderer for JavaScript and TypeScript video scenes.
+- **[motionmaxxing](https://star-signal.winternai.workers.dev/en/repos/motionmaxxing/)** — Use this for layout and animation timing guidance when building motion graphics with a coding agent.
+- **[openfilm](https://star-signal.winternai.workers.dev/en/repos/openfilm/)** — Open-source tool that turns a coding agent into a video agent, authoring films as HTML pages and an editable film.html.
+- **[cinecode](https://star-signal.winternai.workers.dev/en/repos/cinecode/)** — Choose this to build a film scene by scene and edit the code that draws each frame.
 
 ## Verdict summary
 - ✅ **Use:** With teams that know HTML/CSS; for automated or scaled video generation with agents; for deterministic motion graphics in CI; when you want to version brand videos as code

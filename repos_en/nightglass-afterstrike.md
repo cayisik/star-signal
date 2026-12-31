@@ -58,13 +58,6 @@ Collection III contains Crownfall, Razor Noon, Slipstitch, Split Second and Afte
 - **Scenario:** First use → **How to use:** If an attack pauses when it first opens, call its warm-up during loading. A smooth second attack should not hide the first pause.
 - **Scenario:** Hit data → **How to use:** Connect exported markers to damage rather than typing times again. This stops effect and game rules from drifting apart.
 
-## Alternatives
-- **three.quarks** — If you want a general particle system in Three.js.
-- **Unity VFX Graph** — If you use a visual editor in Unity.
-- **Effekseer** — If you will move effects between game engines.
-- **VFX-JS** — If you want small shader effects on web page elements rather than game attacks.
-- **Babylon.js Particle Editor** — If visual particle controls in another web engine are enough.
-
 ## Verdict summary
 - ✅ **Use:** If you know Three.js and want to adapt attack timing from real code.
 - ❌ **Skip:** If you want a game pack with characters, levels and lasting maintenance.

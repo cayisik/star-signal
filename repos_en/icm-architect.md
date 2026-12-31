@@ -41,13 +41,6 @@ An Agent Skills (`SKILL.md`) skill that applies ICM (Interpretable Context Metho
 - **Scenario:** Company standard → **How to use:** Pin the repo to a commit on `main` and own maintenance in your fork; track changes with your own release tags (no upstream tags), and keep the `AGENTS.md` entry under 60 lines.
 - **Scenario:** Client installation → **How to use:** Use `~/.agents/skills/` for Codex/Gemini, `~/.claude/skills/` for Claude Code, and `skills.external_dirs` for Hermes; in the Claude app zip the folder itself as the zip root and upload it under Customize → Skills.
 
-## Alternatives
-- **Hand-written `AGENTS.md` + folder layout** — when the process is already simple and one-off, no skill needed.
-- **LangGraph / CrewAI / AutoGen** — when real code-based orchestration, parallel execution, and programmatic state management between steps are required.
-- **Skill collections like Superpowers / Aegis** — when you want ready-made development workflows rather than designing a workspace from scratch.
-- **Obsidian + Dataview/templates** — when you only need to tidy up personal notes and not ICM's agent-oriented discipline.
-- **Your own fork** — when you do not want to depend on upstream because of fast-moving script bugs and the PR backlog.
-
 ## Verdict summary
 - ✅ **Use:** When you want to move recurring agent work into a folder+markdown-based, vendor-independent, human-readable structure; when different agents/models will share the same workspace; when producing controlled knowledge bundles from research/transcripts; when you want a lightweight MIT starting point.
 - ❌ **Skip:** If you expect active development, quick bug fixes, or enterprise SLA (single maintainer, no commits for 2 months, 30 PRs pending); if you need code-based parallel orchestration; if the known symlink and silent-failure bugs in `links.py`/`viz.py` are critical for you (don't rely on it without forking); if your process is one-off and simple.

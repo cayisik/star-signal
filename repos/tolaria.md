@@ -48,11 +48,8 @@ Notlarını diskte düz Markdown dosyası olarak tutan bir masaüstü uygulamas�
 İlgili kaynak — [REVIEW.md](https://github.com/refactoringhq/tolaria/blob/20fc80829318955900dab39c5e31248527a433a3/REVIEW.md).
 
 ## Alternatifler
-- **Obsidian** — Plugin ekosistemi, mobil uygulama ve olgunluk istiyorsan; Git için eklenti kurmaya razıysan.
-- **Logseq** — Outline/block tabanlı düşünme ve günlük not akışı önceliğinse.
-- **Notion / Obsidian+AI eklentileri** — Ekip iş birliği ve hazır bulut senkron istiyorsan (veri sahipliğinden ödün vererek).
-- **AppFlowy / Anytype** — Açık kaynak + yerel öncelikli ama blok tabanlı "Notion alternatifi" arayüzü istiyorsan.
-- **Sadece VS Code + Foam/Git** — Ayrı bir uygulama istemiyorsan; Tolaria'nın editör/UX katmanını zaten editoryal olarak karşılıyorsan.
+
+- **[offidia](https://star-signal.winternai.workers.dev/repos/offidia/)** — notları ve düzenleyiciyi aynı HTML dosyasında taşıyan defter.
 
 ## Karar özeti
 - ✅ **Kullan:** Markdown + Git alışkanlığın varsa; AI CLI ajanlarını notlarına bağlamak istiyorsan; veri sahipliği ve offline çalışma senin için kritikse; masaüstünde hızlı, klavye odaklı bir ikinci beyin arıyorsan.

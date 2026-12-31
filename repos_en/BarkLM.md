@@ -54,13 +54,6 @@ That sentence is the most enjoyable and easiest part to misunderstand. "Will you
 - **Scenario:** Device safety → **How to use:** Keep battery and wires away from a dog's mouth. Use it briefly under supervision and remove it for heat or scratching.
 - **Scenario:** Health limit → **How to use:** See a vet for limping, appetite loss or sudden barking even if "pain" does not appear. Do not wait because an app says no.
 
-## Alternatives
-- **YAMNet** — If general sound classification is enough.
-- **ELAN** — If experts will label dog behavior in video.
-- **A veterinarian / behavior expert** — If there is pain, fear or a sudden change.
-- **DeepLabCut** — If you want to track animal body points in research video.
-- **BirdNET** — If you study bird species in field recordings rather than dog intent.
-
 ## Verdict summary
 - ✅ **Use:** If you will critically study a multimodal prediction prototype for teaching or research.
 - ❌ **Skip:** If you want a reliable translation of your dog or a health decision.

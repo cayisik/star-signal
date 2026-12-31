@@ -40,12 +40,6 @@ Naimer Keyboard, parmaklarınızı ana satırdan (home row — klavyenin orta s�
 - **Senaryo:** Kişi adlarını doğru yazdırma → **Nasıl kullanılır:** macOS kişilerinize erişim sorusuna bilinçli izin verin ya da vermeyin; vermezseniz adları harf harf kendi tuşuna basarak yazın
 - **Senaryo:** Kurulumda takılma → **Nasıl kullanılır:** DMG ilk açılışta reddedilirse System Settings > Privacy & Security'ye gidip "Open Anyway" deyin; model 1,3 GB olduğu için yerin ~3 GB boş olduğundan emin olun, ABD/ABC düzeni seçili olmalı
 
-## Alternatifler
-- **Standart QWERTY + macOS dikte (Dictation)** — aynı Mac'te İngilizceyi konuşarak yazmak yeterliyse; Naimer'in gizliliği ve dokunmatik yazma disiplini yoktur ama öğrenme gerekmez
-- **Colemak / Dvorak düzeni** — parmak hareketini azaltmak ama tam tuş düzenini korumak istiyorsan; Naimer gibi model çözümü yoktur, her harf yine kendi tuşundadır
-- **Karabiner-Elements ile tuş eşleme** — kendi düzenini/tek el kipini macOS'un her yerinde istiyorsan; Naimer hazır model ve düzeltme akışını sunar, Karabiner yalnızca eşler
-- **Ergonomik bölük (split) harici klavye** — fiziksel rahatlık asıl sorun ise; Naimer yazılımı on tuşa indirir ama bilek desteği ve tuş hissi harici donanımdadır
-
 ## Karar özeti
 - ✅ **Kullan:** Apple silicon Mac'te İngilizce yazıyor, parmaklarını ana satırda tutup on tuşla yazmanın ve hiçbir şeyin Mac'ten çıkmamasının karşılığını öğrenme süresiyle ödemeye razıysan.
 - ❌ **Kullanma:** Ticari amaçla kullanacaksan (PolyForm Noncommercial + Llama koşulları); Türkçe ya da ABD dışı düzende yazıyorsan; imzalı kurulum bekliyorsan; ya da tek geliştiricili v1.0.x'i iş makinenin tek klavyesi yapacaksan.

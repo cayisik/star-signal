@@ -50,11 +50,6 @@
 
 İlgili kaynak — [cordis.patch.yml](https://github.com/Isilsolme/dsh-anthropic-fonts/blob/5968f0f78eaa49689f111ec734a1ccad987f293d/cordis.patch.yml).
 
-## Alternatifler
-- DSH 0.2'nin yerleşik "Ayarlar → Görünüm" font alanları — kendi lisanslı fontunuzu yazmak yeterliyse eklentiye gerek yok.
-- Inter / Source Serif 4 / JetBrains Mono gibi açık lisanslı fontlar — benzer görünüm, tescilli dosya riski olmadan.
-- `dsh-theme-plugin` veya `dsh-skin` — fontla birlikte renk paletini de değiştirmek istiyorsanız.
-
 ## Karar özeti
 - ✅ **Kullan:** Kişisel makinede, Anthropic fontlarını kullanma hakkınız olduğunu düşünüyorsanız ve yalnızca tipografi değişsin istiyorsanız.
 - ✅ **Kullan:** DSH 0.2'de font alanlarını boş bırakıp serif gövde + mono kod görünümü isteyenler için.

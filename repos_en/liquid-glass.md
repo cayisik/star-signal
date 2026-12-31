@@ -58,11 +58,8 @@ Components are named around one verb, which makes choosing easier: `GlassSlideTo
 - **Scenario:** Harder control test → **How to use:** Move through `GlassTabs` and `GlassButtonGroup` with only the keyboard, and check that the focus ring is clear over glass.
 
 ## Alternatives
-- **shadcn/ui** — If you want a plain, broad form and interface set rather than a glass effect.
-- **Radix UI** — If you will draw the look entirely yourself and only need accessible behavior.
-- **CSS `backdrop-filter`** — If simple blur is enough; it does not bend light but is far lighter.
-- **Motion** — If you want smooth transitions and springs without glass.
-- **liquid-glass-react** — If one glass wrapper is enough and you do not need a component set.
+
+- **[astryx](https://star-signal.winternai.workers.dev/en/repos/astryx/)** — Meta's open source, fully customizable, agent-ready React design system.
 
 ## Verdict summary
 - ✅ **Use:** If you want to highlight a few interactions with a real glass effect in an interface built on React 19 and Tailwind v4.

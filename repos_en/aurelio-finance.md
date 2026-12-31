@@ -49,13 +49,6 @@ Aurelio is a wealth management and financial planning app that keeps your record
 
 Related source — [backend/pyproject.toml](https://github.com/LosaLosSantos/aurelio-finance/blob/5c4d41bc6106746c5e9075d3c7895abb54391eec/backend/pyproject.toml).
 
-## Alternatives
-- **Ghostfolio** — mature, self-hosted portfolio tracking; if you do not want AI chat or expense tracking
-- **Wealthfolio** — desktop (Tauri) portfolio app; simpler setup, local experience without AI
-- **Portfolio Performance** — free desktop tool; proven for European ETF analysis, no self-hosting required
-- **Firefly III / Actual Budget** — if your primary need is daily budget/expense tracking
-- **Finary (commercial)** — if you want a hosted "net worth + AI" experience without setup hassle
-
 ## Verdict summary
 - ✅ **Use:** Technical users who want their data stored locally, focus on net worth + ETFs/portfolios, are curious about an AI advisor, and are open to early adoption and giving feedback; ideal for demos and personal experimentation.
 - ❌ **Skip:** Those looking to entrust permanent financial records to a single tool (very young, no releases), those who require everything including AI to stay local (AI sends records to the cloud), those whose main need is budgeting (Firefly III/Actual Budget), or anyone unwilling to deal with manual setup.

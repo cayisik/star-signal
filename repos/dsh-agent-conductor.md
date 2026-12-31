@@ -52,11 +52,6 @@ DSH ajanının kendine yeterli tek bir görevi Codex, Claude Code, TraeCode, Ope
 
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/MJorgin/dsh-agent-conductor/blob/436acfbd2a96371293b4466156e27d67a4ecf8da/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [CONTRIBUTING.md](https://github.com/MJorgin/dsh-agent-conductor/blob/436acfbd2a96371293b4466156e27d67a4ecf8da/CONTRIBUTING.md).
 
-## Alternatifler
-- **DSH'nin yerleşik subagent yeteneği** — harici CLI kurulumu ve kota yönetimi istemiyorsan.
-- **Multica** — görev panosu ve ekip biçiminde çoklu ajan orkestrasyonu arıyorsan.
-- **tmux + `codex exec` / `claude -p`** — tek seferlik işlerde kayıt defteri olmadan daha şeffaf.
-
 ## Karar özeti
 - ✅ **Kullan:** Birden fazla CLI aboneliğin varsa, ikinci görüş ve tek seferlik devir işleri için.
 - ❌ **Kullanma:** Çoklu ajan orkestrasyonu, görev panosu veya onaysız araç çalıştırma bekliyorsan; Windows'ta günlük kullanacaksan.

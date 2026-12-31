@@ -48,13 +48,7 @@ yt-dlp'nin komut satırı gücünü, komut satırına dokunmadan kullanmanı sa�
 
 İlgili kaynak — [SECURITY.md](https://github.com/jely2002/youtube-dl-gui/blob/c402ee39c0eabab68934c48f8b787ff37a1577b0/SECURITY.md).
 
-## Alternatifler
-- **yt-dlp (CLI)** — resmî ve en güncel araç; bakım hızı GUI'lerden yüksek. GUI'nin arkasındaki motor zaten bu.
-- **Stacher** — benzer amaçlı, aktif geliştirilen başka bir yt-dlp GUI'si.
-- **Parabolic** — GNOME/GTK tabanlı, modern ve aktif bir arayüz.
-- **JDownloader 2** — çok kaynaklı indirme yöneticisi; Java tabanlı, daha geniş kapsam.
-- **4K Video Downloader / Downie (macOS)** — ticari, destekli ve güncel; ücretli.
-- **cobalt.tools** — tarayıcıdan çalışan açık kaynak indirme servisi; kurulum yok, self-host edilebilir.
+İndirme izniniz olan kısa bir kayıtta ses dilini ve altyazıyı seçin. Kaydedilen dosyayı çevrimdışı açıp iki seçimin de korunduğunu doğrulayın.
 
 ## Karar özeti
 - ✅ **Kullan:** Komut satırına dokunmadan yt-dlp gücü isteyen biriysen ve mevcut sürümün çalıştığı sitelerde işini görüyorsan; AGPL-3.0 senin için sorun değilse.

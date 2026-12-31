@@ -40,12 +40,6 @@ dsh-purge Community, DeepSeek Harness (DSH) masaüstü/web uygulamasına kurulan
 - **Senaryo:** Hassas veri içeren bir makinede deneme yapıyorsun → **Nasıl kullanılır:** Red-team/deneme araçlarını ve `unrestricted` ön ayarını ayrı, yetkili ve izole bir ortamda tut; otomatik güncellemeyi "yalnızca kontrol et" modunda bırak ve her sürümde `purge-community audit --limit 20` ile son işlemleri gözden geçir.
 - **Senaryo:** Kurulum veya yükseltme sonrası sorun çıktı → **Nasıl kullanılır:** Purge → 状态 → 本机备份'ten işlem öncesi `backup_id`'yi seçip geri dön; gerekirse `purge-community rollback <id>` çalıştır ve `usage`/`prune` ile yedek disk kullanımını temizle.
 
-## Alternatifler
-- **Orijinal dsh-purge (YuJunZhiXue)** — 1.1.71'den sonrası kapalı kaynak olduğu için yeni özellik isteyenler için uygun değil; eski sürümde kalmak yeterliyse ve topluluk çatalına güvenmiyorsan tercih edilebilir
-- **dsh-purge-plus (JeffKeeping)** — farklı bir topluluk çatalı denemek istiyorsan
-- **Resmî DSH ayarları / AGENTS.md benzeri düz dosyalar** — host dosyalarını yamalamadan, yalnızca prompt ve kural özelleştirmesi yeterliyse en düşük riskli yol
-- **Resmî DSH eklenti mağazası ve CLI'si** — yalnızca resmî olarak imzalanmış/desteklenen eklentilerle kalmak istiyorsan (dsh-purge resmî değil)
-
 ## Karar özeti
 - ✅ **Kullan:** DeepSeek Harness Desktop/Web'i yoğun kullanıyor, tekrarlayan onay turlarını azaltmak ve prompt/ön ayar yönetimini yedekli-geri alınabilir biçimde yapmak istiyorsan; DSH sürümünü bilinçli takip edip güncelleme sonrası `selfcheck`/`diagnose` bakımını yapmaya hazırsan; jailbreak/red-team denemelerini yetkili ve izole bir ortamda yürütüyorsan.
 - ❌ **Kullanma:** Kurumsal güvenlik politikası veya hizmet şartları kısıtları kaldıran/jailbreak araçlarını yasaklıyorsa; Windows'ta kararlı, sıfır bakım isteyen bir kurulum arıyorsan; DSH'nin host dosyalarına yama yapılmasını kabul etmiyorsan; resmî olarak desteklenen ve imzalı bir eklenti güven zinciri zorunluysa.

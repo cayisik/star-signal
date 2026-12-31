@@ -54,13 +54,6 @@ Kontrol yalnız gözle yapılmaz. Araç, yere basan ayağın kamera hareket eder
 - **Senaryo:** Ses maliyeti → **Nasıl kullanılır:** Deneme sırasında kısa bölüm kullan. Son metin onaylanmadan ElevenLabs çağrısını tekrarlama ve üretim tarihini kayıtla birlikte sakla.
 - **Senaryo:** Hikâye kontrolü → **Nasıl kullanılır:** Tarih veya haber anlatıyorsan sekiz bölümün her iddiasını kaynağa bağla. Dramatik geçiş için gerçek olaya kişi ya da cümle ekleme.
 
-## Alternatifler
-- **cinecode** — Reklamdan filme daha geniş ve aşamalı üretim istiyorsan.
-- **stickman-video-director** — Çubuk adamla sade anlatım yetiyorsa.
-- **Blender** — Karakter ve kamerayı elle denetleyeceksen.
-- **Remotion** — Sesle eşleşen 2B sahneleri React koduyla kurmak istiyorsan.
-- **Manim** — Karakter hikâyesi değil, ders ve matematik anlatımı hazırlıyorsan.
-
 ## Karar özeti
 - ✅ **Kullan:** Windows'ta kodla kısa anlatımlı 3B video yapmak ve her çekimi kontrol etmek istiyorsan.
 - ❌ **Kullanma:** Uzun film, sorunsuz Mac desteği, ücretsiz ses veya görsel zaman çizelgesi gerekiyorsa.

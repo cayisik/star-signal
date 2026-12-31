@@ -54,10 +54,7 @@ Is it necessary? The pain point is real but small: 336px is annoying for long pr
 
 Related source — [lib/client.js](https://github.com/13071301808/dsh-composer-expand/blob/952037f4ed033cf0e8d677c3d90d2d3aa6c2163a/lib/client.js).
 
-## Alternatives
-- **Built-in DSH composer** — If you rarely write long prompts, 336px + scrolling is enough.
-- **External editor + paste** — For very long drafts, writing in VS Code or similar is more comfortable.
-- **Write to a file and reference with `@file`** — A cleaner approach when the text should persist.
+Collapse and reopen the expanded editor with a long draft. Check that it preserves the cursor position and unsent text.
 
 ## Verdict summary
 - ✅ **Use it if:** You frequently write long prompts and prefer Enter not to submit.

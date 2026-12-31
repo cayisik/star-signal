@@ -53,12 +53,12 @@ For edits, `--worktree` begins from your present uncommitted work and later show
 - **Scenario:** Fallback → **How to use:** Set a separate limit before moving from cheap to strong. Private code must not go to an unwanted provider because quota ended.
 - **Scenario:** Accepting work → **How to use:** Read file count and deletions in `F6`. Run the test once more in the main folder after Apply.
 
+Open the same project on different branches in two terminals. Verify the current directory and branch when switching sessions.
+
 ## Alternatives
-- **tmux** — If managing several terminals yourself is enough.
-- **Claude Code subagents** — If all work stays inside the same tool.
-- **Orca** — If you want a visual app for agents and worktrees.
-- **Vibe Kanban** — If you want cards rather than terminal chat for agent work.
-- **claude-squad** — If keeping several sessions in worktrees and terminal panes is enough.
+
+- **[herdr](https://star-signal.winternai.workers.dev/en/repos/herdr/)** — terminal workspace where coding agents live.
+- **[orca](https://star-signal.winternai.workers.dev/en/repos/orca/)** — An open-source agent IDE for running and managing multiple coding agents in parallel.
 
 ## Verdict summary
 - ✅ **Use:** If you have several coding agents installed and want to pass small, supervised tasks between them.

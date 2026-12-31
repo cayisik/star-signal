@@ -45,16 +45,6 @@ DHH's "omakase" Linux distribution: based on Arch, built on Hyprland tiling wind
 - **Scenario:** Customization → **How to use:** Learn themes via `omarchy theme`/manual 06 and hotkeys via manual 07; start with small tweaks to Lua/Hyprland configs; going outside the omakase setup requires Arch knowledge.
 - **Scenario:** Reporting issues → **How to use:** Search issues/Discord first; report with hardware details (model, kernel, `omarchy` version) and `omarchy` logs.
 
-## Alternatives
-- **Staying on macOS** — least friction on Apple Silicon; use a VM for a Linux experience.
-- **Asahi Linux** — pure Linux on Apple Silicon; lacks Omarchy's desktop layer.
-- **Arch + Hyprland (manual/archinstall)** — full control, no omakase; much more setup work.
-- **CachyOS / EndeavourOS** — Arch-based, easier installation; no pre-built desktop/theme suite.
-- **NixOS + omarchy-nix port** — declarative and reversible; not a 1:1 clone of Omarchy.
-- **Fedora/Ubuntu (GNOME/KDE)** — broader hardware/support, less aesthetic polish and tiling.
-- **Pop!_OS / Windows + WSL** — more familiar; no Hyprland/Quickshell experience.
-- **Steam Deck + deckarchy** — gaming-focused handheld variant.
-
 ## Verdict summary
 - ✅ **Use:** If you want an aesthetic, cohesive, out-of-the-box daily driver on Linux; if you are eager to learn Hyprland/Arch; if you want to repurpose an Intel Mac or try it alongside macOS on an M1–M3 Mac (accepting pre-release risk); or if you want agent-era tools in a single panel.
 - ❌ **Skip:** If you are on an M4 or newer Mac (no support); if you cannot risk your only machine or will not take backups; if you do not want to disable Secure Boot; if you need enterprise support/SLA and a long-term single-vendor guarantee; if you do not have time to learn tiling/Wayland; or if you do not want to grant agents broad autonomy.

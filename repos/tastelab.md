@@ -58,11 +58,8 @@ Aracın en yararlı olduğu an, ajan üç satırlık istekten tek başına bir t
 - **Senaryo:** Güncelleme → **Nasıl kullanılır:** Ajanı kapatıp açmadan yeni özelliği varsayma. İkili dosya yenilendikten sonra MCP istemcisinin gerçekten yeni sürüme bağlandığını kontrol et.
 
 ## Alternatifler
-- **html-canvas** — HTML taslaklarını daha serbest biçimde işaretlemek istiyorsan.
-- **Figma** — Ekipçe ayrıntılı tasarım ve ortak dosya gerekiyorsa.
-- **Storybook** — Gerçek bileşenlerin bütün durumlarını inceleyeceksen.
-- **Penpot** — Ekipte açık kaynak bir tasarım dosyasını elle düzenlemek istiyorsan.
-- **Excalidraw** — Kod ajanı olmadan yalnız kaba akış ve kutu çizimi yetiyorsa.
+
+- **[html-canvas](https://star-signal.winternai.workers.dev/repos/html-canvas/)** — Etkileşimli HTML taslaklarını yan yana inceleme ve işaretleme aracı.
 
 ## Karar özeti
 - ✅ **Kullan:** Ajanın kodlamadan önce sana somut arayüz seçenekleri göstermesini istiyorsan.

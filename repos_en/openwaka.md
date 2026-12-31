@@ -55,11 +55,9 @@ Production uses Vercel. Docker makes trials easier but is not presented as the l
 - **Scenario:** Managing connections → **How to use:** Give each app key an owner and expiry. First use a new connection in a read-only test channel.
 
 ## Alternatives
-- **n8n** — If you want automation with fixed, more easily audited steps.
-- **Slack Workflow Builder** — If simple forms and reminders inside Slack are enough.
-- **omega** — If you will develop your own agent team in TypeScript.
-- **Dust** — If you want a managed assistant with ready team tools and knowledge.
-- **Zapier** — If clear form, table and message automation is enough.
+
+- **[qm](https://star-signal.winternai.workers.dev/en/repos/qm/)** — Y Combinator's self-hosted multiplayer agent infrastructure for teams across Slack and the web.
+- **[SoduWork](https://star-signal.winternai.workers.dev/en/repos/SoduWork/)** — Route team requests to different coding agents in a shared workspace, with independent review followed by human approval.
 
 ## Verdict summary
 - ✅ **Use:** If one team wants a helper for shared documents and accepts production based on Vercel.

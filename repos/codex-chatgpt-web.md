@@ -40,12 +40,7 @@ Gömülü tarayıcısı olan bir Electron başlatıcı (launcher) ile ChatGPT We
 - **Hesap hijyeni:** Tek hesap, tek güvenilir makine; profili paylaşma, oturumu çok cihazda eşzamanlı uzun otomasyona sokma; "Too many requests" / "Suspicious activity" görürsen akışı durdur.
 - **Teşhis ve güncelleme:** Güncellemeden önce launcher'ı kapat; sürüm sonrası Settings → Run doctor, sorunlarda TROUBLESHOOTING.md ve `codex-chatgpt-web subagents status`.
 
-## Alternatifler
-- **Resmî OpenAI Codex kotası / ChatGPT planı** — ToS güvenli ve otomasyon riski yok; ekstra Web kota havuzu peşinde değilsen.
-- **ChatGPT Developer Mode + MCP/tünel doğrudan** — tarayıcı otomasyonu olmadan resmi connector ile araç bağlanır; ama Web modelleri Codex seçicisine eklenmez.
-- **Bu repodaki Zero Risk modu** — tam otomatik istemiyorsan aynı araç içinde tarayıcı otomasyonunu kapatır.
-- **Elle kopyala-yapıştır bağlam taşıma** — tek seferlik işlerde bağımlılık ve risk istemiyorsan; sürekli akışa uymaz.
-- **Diğer tarayıcı köprüsü / eklenti sarmalayıcıları** — bu repo kadar olgun değildir; kullanmadan önce kodu ve bakım durumunu incele.
+Başlatıcıyı ayrı bir deneme projesinde açın. Model seçicisinde görünen adı, gönderdiğiniz örnek isteğin hangi hesapta göründüğünü ve oturumu kapattığınızda bağlantının kesilip kesilmediğini kontrol edin. Aynı bilgisayarda birden fazla kişi çalışıyorsa tarayıcı profilinin kimler tarafından açılabildiğini belirleyin. Proje dosyalarını paylaşmadan önce çalışma alanının hangi parçalarının sohbete eklendiğine bakın. Önce örnek bir belgeyle başlayın.
 
 ## Karar özeti
 - ✅ **Kullan:** Elinde ChatGPT (Pro) aboneliği varsa ve Codex'te kendi kotan yerine Web modelini araç erişimiyle aynı arayüzde kullanmak istiyorsan; resmî olmama ve hesap kısıtlaması riskini bilinçli kabul ediyorsan; MIT lisanslı, aktif geliştirilen ve üç platformda paketlenmiş bir çözüm arıyorsan.

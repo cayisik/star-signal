@@ -41,10 +41,9 @@ Dardo, Mac'te konuşarak söylediğiniz işi ekranı okuyup fare ve klavyeyle ya
 - **Senaryo:** Kurulum mu bakım mı olduğunu anlama → **Nasıl kullanılır:** Açılışta sorun çıkarsa `/Applications/Dardo.app/Contents/MacOS/Dardo doctor` çıktısına bakın; hangi dosyanın/izinlerin eksik olduğunu söylemesi, elle iz aramaktan hızlıdır
 
 ## Alternatifler
-- **OpenAI Skydive** — oyun/video dahil tüm ekranı canlı video ile izleyen resmi ve imzalı deneyim istiyorsan; karşılığında aylık yüklü ücret ve yalnızca ChatGPT Pro planı
-- **Freefall** — Mac ağırlıklı ve Dardo'nun kökeni olan açık motoru istiyorsan; Dardo onun güvenlik kurallarını ve görünümünü yeniden yazmış, kendi yazdığın plana bağlanmak Dardo'da daha derli toplu
-- **Opensky** — macOS/Linux/Windows üçünü bir arada, yazarak da komut verebilme istiyorsan; Dardo'nun Mac ses odağı kadar konuşma akışı bekleme
-- **DeskDive / Glide** — terminalden ya da küçük işlerde en hızlı tıklama yeterliyse; Glide modelsiz tıklamada daha hızlı (0,03 sn'ye karşı 0,3 sn kendi ölçümü), uzun zincirli konuşma işleri Dardo'da
+
+- **[open-voice-cursor](https://star-signal.winternai.workers.dev/repos/open-voice-cursor/)** — Mac’te sesli komutlarla fare ve klavye kontrolü.
+- **[wingsuit](https://star-signal.winternai.workers.dev/repos/wingsuit/)** — Mac uygulamalarında sesli komutlarla işlem yapan yapay zekâ asistanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Apple silicon Mac'in, hâlihazırda bir Claude (veya ChatGPT) planın varsa ve sesle gün boyu ekran işi yaptırıp kredi sayacı görmek istemiyorsan; ödemenin ancak senin onayınla geçmesini şart koşuyorsan.

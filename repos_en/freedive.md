@@ -57,11 +57,11 @@ Locate Stop one-handed. Test access with a keyboard, notification and rotation. 
 
 **Scope.** We inspected [README.md](https://github.com/LarryWg/freedive/blob/231a5fb9155ac2b49ae3afd0502310d77be811e8/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [.github/CONTRIBUTING.md](https://github.com/LarryWg/freedive/blob/231a5fb9155ac2b49ae3afd0502310d77be811e8/.github/CONTRIBUTING.md), [.github/SECURITY.md](https://github.com/LarryWg/freedive/blob/231a5fb9155ac2b49ae3afd0502310d77be811e8/.github/SECURITY.md) and [docs/ROADMAP.md](https://github.com/LarryWg/freedive/blob/231a5fb9155ac2b49ae3afd0502310d77be811e8/docs/ROADMAP.md).
 
-## Alternatives
-Tasker suits scheduled work and Voice Access direct control. Evaluate Freedive by varying the starting page and counting extra instructions needed to reach one goal.
+Rotate the display and use a test form to check whether the assistant locates the button in the new layout.
 
-- **Voice Access** — For selecting on-screen buttons directly by voice.
-- **Tasker** — For repeatable tasks with fixed triggers.
+## Alternatives
+
+- **[artemis](https://star-signal.winternai.workers.dev/en/repos/artemis/)** — Google agent that turns natural-language instructions into automation running on real Android devices.
 
 ## Verdict summary
 - ✅ **Use:** If you want to choose your model and supervise Android app actions.

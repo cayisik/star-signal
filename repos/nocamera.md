@@ -54,13 +54,6 @@ En çok bildirilen sorun, ölçümün yalnız geliştiricinin bilgisayarında ba
 - **Senaryo:** Kod değiştirme → **Nasıl kullanılır:** Özel sensör indeksini başka modele körlemesine kopyalama. Okunan üç kanalı kısa siyah ve beyaz ekranla yazdırıp gerçekten değiştiğini gör.
 - **Senaryo:** Ürün kararı → **Nasıl kullanılır:** Aynı kumaşı gün ışığında ve kalibre edilmiş cihazda tekrar ölç. Boya sipariş edeceksen nocamera sonucunu yalnız kaba başlangıç kabul et.
 
-## Alternatifler
-- **Telefon kamerası ve renk kartı** — Yaklaşık renk için daha yaygın bir yol yetiyorsa.
-- **Digital Color Meter** — Ekrandaki pikselin rengini öğrenmek istiyorsan.
-- **Spektrofotometre** — Boya veya baskıda güvenilir ölçüm gerekiyorsa.
-- **Adobe Capture** — Telefon kamerasıyla kaba renk seçmek yeterliyse.
-- **Datacolor** — Boya veya baskıda belirli ölçüm cihazı ve kayıt gerekiyorsa.
-
 ## Karar özeti
 - ✅ **Kullan:** Bu sensör fikrini merak ediyor, kodu kendi MacBook modeline uyarlamaya hazırsan.
 - ❌ **Kullanma:** İlk çalıştırmada güvenilir sonuç bekliyorsan veya ölçümü tasarım, boya ya da baskı kararında kullanacaksan.

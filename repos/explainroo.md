@@ -57,10 +57,11 @@ explainroo, Claude Code, Codex ve diğer kodlama ajanlarına konu anlatımı vey
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/vincentsch/explainroo/blob/5dbd3af80c278d3646afd0da0a4e524032cf52d8/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [docs/contributing.md](https://github.com/vincentsch/explainroo/blob/5dbd3af80c278d3646afd0da0a4e524032cf52d8/docs/contributing.md).
 
 ## Alternatifler
-- **Remotion** — React tabanlı programatik video ve otomatik render boru hattı için.
-- **Motion Canvas** — animasyonu sahne sahne oluşturup kontrol etmek için.
-- **Manim** — matematik ve algoritma odaklı hassas animasyonlar için.
-- **OBS veya Screen Studio** — gerçek uygulama ekranını kaydetmek yeterliyse.
+
+- **[cinecode](https://star-signal.winternai.workers.dev/repos/cinecode/)** — Bir filmi sahne sahne kodlamak ve her karenin nasıl çizildiğini ajanla birlikte değiştirmek isteyenler için uygun.
+- **[explainer-video](https://star-signal.winternai.workers.dev/repos/explainer-video/)** — Kodla seslendirmeli açıklayıcı video hazırlayan ajan becerisi.
+- **[stickman-video-director](https://star-signal.winternai.workers.dev/repos/stickman-video-director/)** — AI ajanına tek mesajla çubuk adam (stickman) anlatım videosu çektiren Agent Skill.
+- **[video-shotcraft](https://star-signal.winternai.workers.dev/repos/video-shotcraft/)** — Claude Code ve Codex için, gerçek ekran görüntülerinden Remotion ile düzenlenebilir ürün tanıtım filmi yapan ajan becerisi.
 
 ## Karar özeti
 - ✅ **Kullan:** Kodlama ajanıyla anlatımlı, grafik ağırlıklı video veya ürün demosu üretmek; yerel ve tekrarlanabilir bir akış denemek istiyorsan.

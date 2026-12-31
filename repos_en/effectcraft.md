@@ -41,14 +41,6 @@ EffectCraft is a free motion graphics and compositing application modeled on Ado
 - **Scenario:** Batch rendering/automation with an agent → **How to use:** Run `effectcraft-cli render --comp Main --out main.mp4` or connect the MCP server via `effectcraft-cli mcp`; use the control channel (`effectcraft --control 9877` + per-launch token) for UI commands in a live window. Copy `.opencode/skills/effectcraft` from the repo into OpenCode.
 - **Scenario:** Building on your own machine → **How to use:** Requires Rust 1.95+: `cargo run --release -p effectcraft -- --demo`, `cargo test --workspace` for tests, and `cargo xtask web --serve 8765` for the browser version.
 
-## Alternatives
-- **Adobe After Effects** — if client delivery, AE plugins, and built-in presets are mandatory; EffectCraft does not replace it yet
-- **Blender (VSE + 3D + Compositor)** — if you want a 3D-heavy, free, and mature workflow; EffectCraft slows down on heavy 3D
-- **DaVinci Resolve / Fusion** — if you want color, editing, and node-based compositing in one app (free tier available, closed-source)
-- **Natron** — if open-source, classic node-based compositing (keying/roto) is enough; lacks a layer/keyframe UI
-- **Cavalry** — free layered motion graphics tool (closed-source, Windows/macOS); if you want an AE-like UI without needing Linux
-- **Kdenlive / Shotcut** — if video editing and basic titles are all you need, without a motion graphics engine
-
 ## Verdict summary
 - ✅ **Use:** You want to learn After Effects or do personal title/logo/intro work; you need layer-based motion graphics on Linux; Lottie export or agent-driven video automation via MCP/CLI appeals to you; or you value a transparent architecture like .ecproj JSON and pure Rust codecs.
 - ❌ **Skip:** You are delivering client work on deadlines; you need .aep files or AE plugins like Trapcode/Element 3D; hardware-accelerated encoding, mature stability, and low bug rates are mandatory; or you need long-term maintenance guarantees and a mature community ecosystem.

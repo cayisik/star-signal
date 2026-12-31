@@ -41,13 +41,6 @@ Runs Kimi K3's 1.56 TB (2.78T-parameter) official checkpoint on a single CPU wit
 - **Take storage seriously:** Keep the checkpoint on a fast NVMe drive with no other heavy I/O on the same physical disk; don't bother testing without 1.7 TB of free space and high random-read throughput (the community suggests RAID 0).
 - **Attribution/disclosure:** Keep the Apache-2.0 notice if you use the README's architecture write-up or `docs/data/` measurements in your own articles; take issue #116 seriously regarding private security vulnerability reporting.
 
-## Alternatives
-- **llama.cpp / Colibri** — if you want daily-driver usability with hybrid GPU/CPU execution, GGUF quantization, and broad model support; ready-made and faster for K3
-- **vLLM / SGLang / Hugging Face** — if you want to serve thousands of tokens per hour on a real GPU cluster like 32×H100 (K3's intended path)
-- **AirLLM / Turbo-Fieldfare / sparse_transformers** — if the sole goal is "sparking" a large model on an 8 GB device; more mature libraries with a Python ecosystem
-- **Hosted Kimi K3 API** — if you only need occasional queries; cheaper than electricity + 1.7 TB of NVMe, with no hours/days of waiting
-- **waste (sqliteai)** — a community alternative reported to hit higher speeds (0.5+ tok/s) on MacBooks; this repo stands out for its C99 port and educational depth
-
 ## Verdict summary
 - ✅ **Use:** If you want to learn byte-by-byte how the model is squeezed into memory; if you have 8 GB+ RAM and ~1.7 TB of NVMe and want a "slow but offline giant model" running in the background; if you're looking for a verified reference and test gate for your own C/AVX2/NEON inference port.
 - ❌ **Skip:** If you want interactive chat, agent/tool use, or production serving (no HTTP, tools, vision, or chunked prefill; 0.03–0.18 tok/s); if you're on a machine without a disk or without 1.7 TB of free space; if you want fast local K3 on GPU (Colibri / GPU vLLM); if you're just browsing to see if it "flies" without spending time to learn.

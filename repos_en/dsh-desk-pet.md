@@ -51,11 +51,6 @@ When `dsh web` starts, it opens a native macOS window rather than an embedded pa
 
 Related source — [SKINS.md](https://github.com/anneheartrecord/dsh-desk-pet/blob/18bfb38316e5e4fe64f3c1fa50c5dd520776cfae/SKINS.md).
 
-## Alternatives
-- **DSH's built-in session/progress indicator** — if knowing "is it running or finished" is enough, there's no need to open a window.
-- **macOS notifications / menu bar tools (e.g., SwiftBar)** — takes up less space if you just want an alert when the agent finishes.
-- **Terminal bell (`printf '\a'`)** — the lightest solution; not visual, but zero setup.
-
 ## Verdict summary
 - ✅ **Use:** You use DSH daily on macOS, want to keep an eye on agent status at a glance, and don't mind a 183 MB clone.
 - ❌ **Skip:** You work on Linux/Windows, run in a headless/CI environment, or plan to install it on a production profile before the startup-crashing bug is fixed.

@@ -40,10 +40,8 @@ viral-hook-launch, bir web sitesi linkini alıp yaklaşık 7 saniyelik, 1920×10
 - **Senaryo:** Paylaşırken uyarı → **Nasıl kullanılır:** İlk saniye hızlı açık/koyu kesmeleri içerdiğinden paylaşım yazınıza ışık hassasiyeti uyarısı ekleyin ve yalnızca sahibi olduğunuz ürünlerin filmini yapın
 
 ## Alternatifler
-- **Remotion'ı kendiniz yazmak** — her sahneyi ve zamanlamayı tam denetlemek istiyorsan; burada tek şablon hazır gelir, Remotion lisans koşulu yine geçerlidir
-- **El yapımı prodüksiyon (After Effects/Premiere)** — marka filmi ve müzik hakları dahil tam kontrol istiyorsan; hız ve otomasyon burada yok, maliyet kat kat büyük
-- **HyperFrames / kodla film araçları** — genel bir ürün filmi anlatısı istiyorsan; burada tek kesme kalıbı (logo merkezde, 30 sahne) hazırdır
-- **Şablonlu sosyal medya video araçları (Canva vb.)** — sürükle-bırak ile hızlı çeşit istiyorsan; site okuyan marka çıkarımı ve 7 saniyelik kesme düzeni burada yoktur
+
+- **[video-shotcraft](https://star-signal.winternai.workers.dev/repos/video-shotcraft/)** — Claude Code ve Codex için, gerçek ekran görüntülerinden Remotion ile düzenlenebilir ürün tanıtım filmi yapan ajan becerisi.
 
 ## Karar özeti
 - ✅ **Kullan:** Kendi ürününüzün sitesi için, ajana istem verip 7 saniyelik hızlı kesimli lansman filmi almak istiyorsanız; `brand.json` düzeltmesini ve sessiz filime kendi sesinizi eklemeyi kabul ediyorsanız.

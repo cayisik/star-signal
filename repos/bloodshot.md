@@ -40,10 +40,9 @@ Bloodshot, beş ayrı uygulamaya tıklamak yerine filmi kodla yazdıran bir stü
 - **Senaryo:** Paylaşımlı/dağıtık render → **Nasıl kullanılır:** Her karenin deterministik olduğunu varsayın; kareleri istediğiniz makinede/sırada üretin, çıktıları `qa` ile karşılaştırın — aynı girdi aynı piksel ve sesi vermelidir
 
 ## Alternatifler
-- **Blender** — Olgun, ücretsiz GUI ile modelleme/render/kompozisyon ve büyük topluluk istiyorsanız; tıklamalı iş akışı ve Python dışında kod-öncelikli deterministik ikili yok
-- **Houdini** — Prosedürel simülasyon (akışkan, kırılma, parçacık) derinliği öncelikliyse; ücretli, ağır ve film tek dosyaya derlenmez
-- **Manim / Motion Canvas** — 2B matematik/animasyon ve kodla tekrarlanabilirlik yeterliyse; 3B yol izleme, simülasyon ve ses mastering'i yok
-- **Unreal Engine (Movie Render Queue)** — Gerçek zamanlı 3B, hazır şablonlar ve büyük ekosistem öncelikliyse; kod-öncelikli tek ikili ve ajan araçları yok
+
+- **[hyperframes](https://star-signal.winternai.workers.dev/repos/hyperframes/)** — HTML/CSS ile yazılan sayfaları deterministik MP4 videoya çeviren açık kaynak, ajan-öncelikli video render framework'ü.
+- **[motionscript](https://star-signal.winternai.workers.dev/repos/motionscript/)** — JavaScript ve TypeScript sahnelerini videoya dönüştüren komut satırı aracı.
 
 ## Karar özeti
 - ✅ **Kullan:** Filmi kod olarak yazmak, her karenin deterministik ve başka makinelerde tekrar üretilebilir olmasını, parametreleri ajan dostu araçlarla oynamayı ve tek ikiliyle dağıtmayı istiyorsanız — özellikle macOS arm64/Linux x86_64'te.

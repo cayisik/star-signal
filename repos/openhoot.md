@@ -60,11 +60,10 @@ Görüşme sesini de alabilir. Sistem sesi seçilirse mikrofonun `You`, diğer u
 - **Senaryo:** Türkçe metin → **Nasıl kullanılır:** Uygulamanın yazı düzeltmesine güvenip Türkçe konuşma deneme; konuşma seçeneği yoksa sonuç rastgele İngilizce sözcüklere dönebilir.
 
 ## Alternatifler
-- **macOS Dikte** — Türkçe gerekiyor ve yerleşik özellik yeterliyse.
-- **MacWhisper** — Var olan ses dosyasını yazıya çevirmek istiyorsan.
-- **VoiceInk** — Mac'te başka bir yerel dikte uygulamasıyla karşılaştıracaksan.
-- **superwhisper** — Mac'te farklı dikte kipleri ve Türkçe seçeneklerini karşılaştırmak istiyorsan.
-- **Handy** — Basit, açık kaynak ve birkaç işletim sisteminde çalışan dikte arıyorsan.
+
+- **[betterwispr](https://star-signal.winternai.workers.dev/repos/betterwispr/)** — macOS için yerel dikte ve toplantı notları, 0.2 sürümü ücretli.
+- **[notype](https://star-signal.winternai.workers.dev/repos/notype/)** — Mac’te konuşmayı düzenleyip etkin metin alanına yazan dikte uygulaması.
+- **[Psyflow](https://star-signal.winternai.workers.dev/repos/Psyflow/)** — Mac'te cihaz üstünde (~130 ms) çalışan, sesiniz Mac'inizden ayrılmayan bulut kalitesinde sıfır güven (zero trust) dikte uygulaması.
 
 ## Karar özeti
 - ✅ **Kullan:** Mac'te İngilizce veya Çince yazdırıyor ve gizlilik ayarlarını baştan düzenleyeceksen.

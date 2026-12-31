@@ -41,13 +41,7 @@ YunX (云析), Android için bir paylaşım linki çözümleyici ve indirme yön
 - **APK güncellemeleri:** Yalnızca `github.com/CYQawa/YunX/releases` son sürümünü indir, sürüm numarasını uygulamanın "Hakkında" ekranıyla karşılaştır; üçüncü taraf APK siteleri ve "ücretli sürüm" ilanları sahte.
 - **Bozulma takibi:** Bir platformda çözümleme bozulunca önce uygulamayı güncelle; sorun sürüyorsa GitHub issue'sunda "platform + hata" arat, mevcut kaydı takip et. Kendi build'in için Android Studio + JDK 17 gerekir (minSdk 24, targetSdk 34).
 
-## Alternatifler
-- **yt-dlp / gallery-dl** — Yalnızca video ve galeri çekmek istiyorsan; daha olgun, betiklenebilir, çok platformlu ve PC'de çalışır (X, Instagram dahil). Çin bulut disk paylaşımlarını çözmez.
-- **Gopeed / Motrix / Aria2** — Elinde zaten doğrudan indirme linki varsa veya çoklu bağlantılı genel indirme yöneticisi arıyorsan; link çözümleme sende kalır.
-- **1DM+ / ADM** — Android'de çoklu indirme ve tarayıcı yakalama yeterliyse; bulut disk çözümlemesi yok.
-- **YunX-Desktop (tidain)** — Bilgisayarda indirme yapmak istiyorsan; GitHub tarayıcısı ve daha yüksek iş parçacığı sınırı sunar.
-- **Resmi bulut/video uygulamaları ve abonelik** — Hesap güvenliği her şeyden önemliyse (özellikle Baidu) veya yüksek hız garantisi istiyorsan; risk yok ama ücret ve platform başına uygulama var.
-- **Diğer açık kaynak Çin disk çözümleyicileri** — Belirli bir diske (örn. yalnız Quark) odaklı, daha küçük araçlar bakım yükünü azaltabilir; kapsam ve destek farkını test etmek gerekir.
+Deneme bağlantısını açtıktan sonra indirilecek dosyanın adını, boyutunu ve hedef klasörünü telefonunuzdaki boş alanla birlikte kontrol edin.
 
 ## Karar özeti
 - ✅ **Kullan:** Android'de Çin bulut diskleri ve video platformlarının linklerini sık kullanıyorsan; açık kaynak, reklamsız, ücretsiz ve toplu indirme/önizleme akışı istiyorsan; Baidu dışındaki hesaplarınla, küçük ve kritik olmayan indirmelerle başlayacaksan.

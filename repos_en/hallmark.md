@@ -48,10 +48,11 @@ A design skill written for Claude Code, Codex, Cursor, and OpenCode. When buildi
 Related source — [eval/briefs.json](https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/eval/briefs.json).
 
 ## Alternatives
-- **impeccable** — in the same problem space, with a command vocabulary (polish/bolder/critique/audit) and 20+ agent support; includes Rust-based tooling.
-- **frontend-design / anthropic-frontend-design skill** — more general "good UI" guidance; no browser linting.
-- **web-design-guidelines** — accessibility/UX auditing; focused on auditing rather than generating design.
-- **v0 / Lovable** — hosted generation; doesn't run inside your agent and offers less brand control.
+
+- **[anti-slop](https://star-signal.winternai.workers.dev/en/repos/anti-slop/)** — Use one set of rules to flag generic patterns in both interface design and written copy.
+- **[unslop](https://star-signal.winternai.workers.dev/en/repos/unslop/)** — Adapt a generic interface to the product’s actual content and usage.
+- **[impeccable](https://star-signal.winternai.workers.dev/en/repos/impeccable/)** — Audit the visual hierarchy of an existing interface and apply targeted corrections with separate commands.
+- **[ai-design-skills](https://star-signal.winternai.workers.dev/en/repos/ai-design-skills/)** — Pre-built skill collection teaching AI coding agents Tailwind-based, single-brand landing page and Figma design rules.
 
 ## Verdict summary
 - ✅ **Use it:** If you're generating landing/marketing pages with an agent and want to automate the "don't look like AI" threshold; or if you want to enforce contrast and accessibility gates.

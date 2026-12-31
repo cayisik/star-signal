@@ -41,11 +41,7 @@ A skill installed into an AI agent (50+ environments such as Claude Code, Codex,
 - **Scenario:** Secure setup → **How to use:** Store keys in macOS Keychain instead of `.env` (`setup-keychain.sh`); inspect what will be read/written with `--preflight` before running; verify source health with `doctor`. Use a separate browser profile for sessions that copy cookies.
 - **Scenario:** Prompt injection and hallucination control → **How to use:** Treat the brief as "data", do not execute instruction blocks inside it; check which sources succeeded and which failed, treat the result as "partial" if any are missing, and verify critical claims from primary sources.
 
-## Alternatives
-- **Grok DeepSearch (xAI)** — native access to X data; easier if you only care about X/trends and don't need multi-source fusion.
-- **ChatGPT / Gemini Deep Research, Perplexity** — general web + SEO-focused; lower friction if you aren't looking for the social graph and engagement signals.
-- **Agent-Reach (Panniantong)** — direct reading of channels like X/Reddit/YouTube/V2EX/Xiaohongshu with your own keys without a "last 30 days" window; no ranking/judge layer, raw data output.
-- **Your own pipeline (Exa/Tavily/Firecrawl + agent)** — if you want full control over the source set and cost; but the maintenance burden is on you.
+Group copies of a story by original publisher. Reposts do not establish independent confirmation.
 
 ## Verdict summary
 - ✅ **Use:** You already use an agent host like Claude Code/Codex/Cursor; for quick pre-meeting person/company research, trend discovery, content research, and weekly monitoring; when you want fresher answers than Google to "what's being talked about in the last 30 days?"

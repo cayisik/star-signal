@@ -38,14 +38,6 @@ Casus uydu simülatörü görünümünde ama verisi gerçek: Cesium/WebGL tabanl
 - **Paylaşılabilir sahne:** İzlediğin hedefi tek tıkla URL'e serileştirip başkasına gönder; canlı hedef "yer imi" değil devir teslimdir. Linki açan aynı katmanları görür
 - **Ajanlarla:** MCP sunucusunu ajanının bağlamına bağla; ajan küreyi sorgulasın, bulgularını Director tuvaline eklesin. Docker altında yerel MCP ve ChatGPT OAuth sesinin olmadığını unutma (ses için OpenAI anahtarı gerekir)
 
-## Alternatifler
-- **CesiumJS** — bu tür bir küreyi hazır besleme paketi değil, kütüphane olarak kendin inşa etmek istiyorsan
-- **Kepler.gl** — kendi coğrafi veri setini keşfetmek birincil işin ise (hazır canlı beslemeler değil)
-- **NASA Worldview** — bilimsel uydu görüntü odaklı, istihbarat kokpiti arayüzü istemiyorsan
-- **Flightradar24 / ADS-B Exchange** — sadece uçak takibi yeterliyse; Flightradar24 kapalı/freemium, burası çok katmanlı ve kendi sunucunda
-- **Windy** — sadece hava durumu küresi istiyorsan, geri kalan OSINT katmanlarına gerek yoksa
-- **Google Earth** — güzel küre yeterliyse; canlı OSINT katmanları (transponder, AIS, kamera ağı) yok
-
 ## Karar özeti
 - ✅ **Kullan:** Kamuya açık uçuş/gemi/uydu/kamera/deprem/hava beslemelerini tek keşfedilebilir kürede izlemek, sunum/demo turları çekmek, MCP ile ajanlara canlı resmi sorgulatmak veya her katmanı ayrı modül olarak inceleyip kendi kaynağını eklemek istiyorsan; anahtarsız yerel başlangıç ve çok aktif gelişim senin için önemliyse.
 - ❌ **Kullanma:** Navigasyon, acil müdahale, tıbbi/yatırım veya güvenlik-kritik kararlarda tek kaynak olarak; paketlenmiş veriyi ticari ürüne MIT lisanslı sanıp gömmek için (TeleGeography verisi ticari olmayan CC BY-NC-SA, ODbL şartları var); 1.0 öncesi bir projede stabil API/uzun vadeli besleme garantisi arıyorsan; GPU'suz/gömülü tarayıcıda kesintisiz 3B performans şartsa.

@@ -54,13 +54,6 @@ Bu yüzden projeyi hazır çözümden çok kontrol listesi olarak okumak daha g�
 - **Senaryo:** Saklama süresi → **Nasıl kullanılır:** Sorunun sadece otuz günlük silinmeyse programı kaldırma. Güncel ayar adını resmî belgeden doğrulayıp saklama süresini kendin uzat.
 - **Senaryo:** Kaldırdıktan sonra → **Nasıl kullanılır:** En az bir ay ilk yedeği silme. Yeni kurulumda birkaç oturumu gerçekten sürdürebildiğini gördükten sonra ikinci kopyayı azalt.
 
-## Alternatifler
-- **Time Machine** — Mac'in bütününü geri dönülebilir biçimde yedekleyeceksen.
-- **restic** — Şifreli ve düzenli klasör yedeği istiyorsan.
-- **Elle kopyalama** — Yalnız konuşma ve ayar dosyalarını taşıyacaksan.
-- **BorgBackup** — Şifreli, sıkıştırılmış ve sürümlü klasör yedeği istiyorsan.
-- **chezmoi** — Konuşmaları değil, ayar dosyalarını bilgisayarlar arasında yönetmek yeterliyse.
-
 ## Karar özeti
 - ✅ **Kullan:** Betikleri okuyup yalnız yedekleme mantığını örnek alacak ve sonucu ayrıca doğrulayacaksan.
 - ❌ **Kullanma:** Tek kopyan buysa, güvenli önizleme bekliyorsan veya silme işlemini denetlemeden çalıştıracaksan.

@@ -46,13 +46,8 @@ A read-only triage tool that searches a user's own devices for **published trace
 - **Scenario:** Updates → **How to use:** Refresh indicators before scanning via `--update` (uses the network before, not during, the scan); you can disable version checks with `--no-version-check`.
 
 ## Alternatives
-- **MVT (Mobile Verification Toolkit, Amnesty)** — the reference tool for iPhone/Android forensic IOC scanning; CLI-based, deeper, suited for expert use.
-- **AndroidQF** — Android acquisition tool; a prerequisite for the Android side of Zero Breach Toolkit.
-- **iMazing Spyware Detector** — commercial, user-friendly option for iPhone; built on MVT.
-- **Objective-See tools (KnockKnock, TaskExplorer, BlockBlock)** — macOS persistence and execution inspection; not IOC scanning.
-- **Kaspersky KVRT / Malwarebytes / Defender** — general malware; not specialized for commercial spyware traces.
-- **iVerify / Lookout** — mobile threat defense; enterprise subscription.
-- **Access Now Helpline / Amnesty Security Lab** — human support and forensic triage; first point of contact in any scenario.
+
+- **[zero-breach](https://star-signal.winternai.workers.dev/en/repos/zero-breach/)** — Local, read-only scanner for AdFection/Candiru traces.
 
 ## Verdict summary
 - ✅ **Use:** You are a journalist/activist/NGO worker; you want a quick check for known traces on Windows/macOS/Linux; you have an AndroidQF/iPhone backup; you need a readable report for a non-technical user; and you will interpret the results alongside expert review.

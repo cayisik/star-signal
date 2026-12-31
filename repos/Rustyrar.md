@@ -62,10 +62,8 @@ Arşiv içindeki toplam dosya sayısını ve boş dizinleri önceden not edin. B
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/Sujalx77/Rustyrar/blob/91678751508cbd576d00f62f6569b9099608553c/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [CONTRIBUTING.md](https://github.com/Sujalx77/Rustyrar/blob/91678751508cbd576d00f62f6569b9099608553c/CONTRIBUTING.md) ve [SECURITY.md](https://github.com/Sujalx77/Rustyrar/blob/91678751508cbd576d00f62f6569b9099608553c/SECURITY.md).
 
 ## Alternatifler
-Dosyayı teslim alacak kişi özellikle RAR istiyorsa oluşturma biçimi seçimi baştan daralır. Yalnızca gelen paketleri önizleyen bir destek ekibi için ise içeriği tam çıkarmadan doğru belgeyi bulma süresi daha değerlidir. Aynı arşivi 7-Zip ile açıp tıklama sayısını ve geçici dosya kullanımını karşılaştırın.
 
-- **WinRAR** — RAR üretmeniz gerekiyorsa.
-- **7-Zip** — yerleşik bir Windows arşiv aracı arıyorsanız.
+- **[hatchzip](https://star-signal.winternai.workers.dev/repos/hatchzip/)** — arşivleri açarken arşiv dosyasının kapladığı alanı yeniden kullanan çıkarıcı.
 
 ## Karar özeti
 - ✅ **Kullan:** Arşivleri hem görsel olarak incelemek hem betiklerle işlemek istiyorsan.

@@ -40,11 +40,9 @@ Claude'a (Claude Code veya `/plugin` pazarı üzerinden) kurulan 11 hazır komut
 - **Güven/sınırlar:** Üretilen script ve sayıları yayınlamadan önce elle doğrula; kurulumdan sonra `python3 skills/yt-script/hookscore.py --hook "..."` ve `python3 skills/yt-edit/deadair.py` gibi araçları iki gerçek çağrıyla çalıştığını test et.
 
 ## Alternatifler
-- **Pratik olarak kendi çatalınız** — yukarıdaki 6 aracı ve SKILL.md'leri klonlayıp `~/.claude/skills/` altında tutmak; üst reponun bakımına güvenmek gerekmiyorsa
-- **Kısa video/hook yazımı için doğrudan Claude/ChatGPT prompt'ları** — bağımlılık ve dosya yönetimi istemiyorsan, aynı 21 formülü kendi `CLAUDE.md` dosyana taşıman yeter
-- **YouTube Studio'nun kendi analitikleri + `/yt-retention`'ın CSV'si** — izlenme eğrisi dışında Studio yeterliyse araç zaten sadece okuma yapıyor; ek gösterge toplamaya gerek yok
-- **n8n / Make + YouTube Data API** — gerçekten otomatik yayınlama ve zamanlama istiyorsan; bu repo bilinçli olarak yayınlamaz
-- **Diğer Claude beceri paketleri (ör. superpowers, agent-skills)** — yalnızca YouTube içeriği değil kod/yazılım iş akışı da arıyorsan
+
+- **[claude-youtube](https://star-signal.winternai.workers.dev/repos/claude-youtube/)** — Claude Code'u 14 komutluk bir YouTube büyüme danışmanına çeviren skill paketi.
+- **[hook-kutuphanesi](https://star-signal.winternai.workers.dev/repos/hook-kutuphanesi/)** — X gönderileri, YouTube başlıkları ve kısa videolar için 82 Türkçe açılış kalıbı ve seçim rehberi.
 
 ## Karar özeti
 - ✅ **Kullan:** YouTube kanalı büyüten bir içerik üreticisiysen ve Claude Code ile senaryo/başlık/retention/kurgu hazırlığını hızlandırmak istiyorsan; MIT lisanslı, ücretsiz ve bağımlılıksız bir araç seti arıyorsan; ekstra özellikler için kendi çatalında bakım yapmaya razıysan.

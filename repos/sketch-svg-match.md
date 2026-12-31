@@ -54,12 +54,7 @@ Dizini her sayfada yeniden kurmak gerekmez. Bütün paketi derleme sırasında i
 - **Senaryo:** Mobil test → **Nasıl kullanılır:** Parmak ve kalemle 20 aynı simgeyi çizdir. İlk on başarıyı masaüstü faresinden ayrı hesapla; parmak çizgisi daha kalın ve titrek olur.
 - **Senaryo:** Boş durum → **Nasıl kullanılır:** Tek nokta veya çok kısa çizgide arama yapma. "Biraz daha çiz" mesajı göster ve klavyeyle ad arama yolunu her zaman bırak.
 
-## Alternatifler
-- **Icônes** — Hazır sitede ikon aramak yetiyorsa.
-- **Fuse.js** — İkonları ad ve etikete göre bulacaksan.
-- **CLIP tabanlı arama** — Şekilden çok anlam benzerliği gerekiyorsa.
-- **@xenova/transformers** — Tarayıcıda model kullanarak anlam ve görüntü benzerliğini birlikte arayacaksan.
-- **Iconify** — Çizim değil, geniş ikon koleksiyonlarına tek biçimle erişmek yeterliyse.
+Aynı simgeyi önce dış hatlarıyla, ardından iç ayrıntılarıyla çizin. İlk sonuçların nasıl değiştiğini ve benzer siluetlerin hangi ayrıntıyla ayrıştığını karşılaştırın. Küçük boyutta okunaklılığı ayrıca kontrol edin.
 
 ## Karar özeti
 - ✅ **Kullan:** Tarayıcıda gizliliği koruyan, hızlı bir "çiz ve ikon bul" özelliği eklemek istiyorsan.

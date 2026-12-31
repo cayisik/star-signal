@@ -41,10 +41,8 @@ Hyperbox, Linux, macOS ve Windows için Rust ile yazılmış ücretsiz ve açık
 - **Senaryo:** Geri alma refleksi → **Nasıl kullanılır:** Yanlışlıkla arşive taşıdığınız iletiyi beklemeden Z ile geri getirin; "yerelde önce, sunucuda sonra" modelinde hataların çoğu sunucuya gitmeden düzelir
 
 ## Alternatifler
-- **Thunderbird** — olgun, çok platformlu ve eklenti ekosistemi geniş bir posta istemcisi istiyorsan; Gecko tabanlı, Hyperbox'ın tarayıcısız hızı ve yerleşik rezervasyon bağlantısı yok
-- **Mailspring** — tanıdık Electron deneyimi ve üç platform birlikteliği istiyorsan; Chromium içinde çalışır, çevrimdışı yerel öncelikli model Hyperbox gibi değil
-- **Flectar Mail** — tarayıcısız ve yerli bir diğer seçenek istiyorsan; Blitz/Slint tabanlı, Hyperbox'ın takvim+rezervasyon bütünlüğü yok
-- **Superhuman** — ücretli hız ve kısayol deneyimi şartsa; kapalı, pahalı ve sunucu bileşenleri var — Hyperbox ücretsiz, GPL ve posta cihazınızda
+
+- **[inboxctl](https://star-signal.winternai.workers.dev/repos/inboxctl/)** — macOS için klavyeyle yönetilen, yerel aramalı e-posta istemcisi.
 
 ## Karar özeti
 - ✅ **Kullan:** Tarayıcısız hız, yerel öncelikli posta ve tek tuş akışı istiyorsan; Linux/macOS/Windows'ta birden çok hesabı tek pencerede, takvim ve rezervasyon bağlantısıyla yöneteceksen; ve klavye kısayollarına yatırım yapacaksan.

@@ -40,12 +40,6 @@ Dormer (görev listesindeki eski adıyla native-kit; depo yeniden adlandırıld�
 - **Senaryo:** Ajanlara sayfa işi delege etme → **Nasıl kullanılır:** `build/dormer mcp` ile MCP sunucusunu bağlayın, ajandan `preview_check` çağırın; JSON çıktıyı betikle okuyun, ekran görüntüsüne elle bakmayın
 - **Senaryo:** İki sürümün farkını görme → **Nasıl kullanılır:** `dormer compare ./before ./after --save differences` çalıştırın; değişen düzenleri görüntülü kanıtla saklayın, göz kararı karşılaştırmayı bırakın
 
-## Alternatifler
-- **Playwright** — olgun, çok platformlu ve tarayıcı testi standardı istiyorsan; kurulumu ağır ama sürüm disiplini ve topluluğu Dormer'dan ileride, elle saat denetimi yoktur
-- **Puppeteer / Chromium headless** — Node ekosisteminde hazır sayfa açma ve ekran görüntüsü yeterliyse; başına Chromium indirir, Dormer'ın WebKit/Scene ayrımı ve check komutu yoktur
-- **Tauri / WKWebView** — Mac uygulamasına WebKit görünümü gömmek asıl işinse; Dormer'ın denetim ve video komutları yoktur, işiniz yalnızca görünüm açmaksa fazlasını almazsınız
-- **FFmpeg + Chromium ekran kaydı** — HTML'i MP4'e çevirmek tek amaçsa; Dormer'ın sesli render'ı ve zaman denetimi yoktur ama herkesin bildiği bir zincirdir
-
 ## Karar özeti
 - ✅ **Kullan:** Apple silicon Mac'te hazırlanmış siteni her genişlikte otomatik denetlemek, kırılmaları kanıtıyla geri oynatmak ve ajanlara MCP üzerinden aynı motoru kullandırmak istiyorsan; erken alfa riskini kabul ediyorsan.
 - ❌ **Kullanma:** Hazır sürüm (release) paketi ve sabit API bekliyorsan; Windows ya da tam Linux desteği şartsa; güvenilir olmayan canlı sayfaları Scene motorunda açacaksan; ya da derleme bağımlılıklarıyla uğraşmak istemiyorsan.

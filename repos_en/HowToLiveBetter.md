@@ -40,12 +40,6 @@ In Chinese "高性价比人生指南" (High Cost-Effectiveness Life Guide): 785 
 - **If building a family emergency plan:** Read chapter 13 (what to do first in an emergency) and chapter 35 (major disaster prep) together with chapter 34 on home medications, identify gaps using `selfcheck.html` and `docs/家庭应急装备清单.md`; then add your own city's official alert channels
 - **Watch currency when sharing:** The PDF/EPUB changes daily, so don't distribute an old copy as the "latest version"; include the repo link and "CC BY 4.0, author: Liu Yuhang" attribution when sharing, and avoid scams selling paid PDFs
 
-## Alternatives
-- **geekan/HowToLiveLonger** — an older (2022) programmer-oriented predecessor focused solely on longevity and health; prefer this book when money/law/marriage topics are needed
-- **Cochrane, WHO, and national official guidelines (Ministry of Health / SGK in Turkey)** — for medical decisions, rely on primary clinical guidelines and local law rather than this repo; this book is only a starting point to formulate questions
-- **Community translations (English/Russian/etc. `其他语言.md`)** — a stopgap if you cannot read Chinese, though keep in mind translations lag behind and the authoritative text is Chinese
-- **Guomai Culture official ebook edition (WeChat Reading)** — for those wanting a paid/platform edition; if dictionary and search features aren't needed, the free repo edition is more up to date
-
 ## Verdict summary
 - ✅ **Use:** If you can read Chinese and especially live/work in China; if you want to see the evidence and cost first for a health, money, or legal question; or if you want to localize the same template for another country or use it as a reference book for an AI skill.
 - ❌ **Skip:** If you are looking for a guide directly applicable to Turkish regulations; if you want to make medication, supplement, or legal decisions without seeing a doctor/lawyer; or if you mistake an old PDF copy for current or stress yourself out trying to "complete the entire list."

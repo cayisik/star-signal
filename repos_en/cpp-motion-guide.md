@@ -55,13 +55,6 @@ Mac uses `mac_guide.py`, while Windows uses `guide.py`. An agent adapts a shot l
 - **Scenario:** Moving to a model → **How to use:** Give motion video for timing and a separate image for look. If both show different characters, you cannot tell which reference failed.
 - **Scenario:** Finishing → **How to use:** Keep the guide, first generated version and chosen repair. You can then see whether a paid model or your plan caused a fault.
 
-## Alternatives
-- **cpp-3d-styles** — If you want finished visual styles rather than motion.
-- **Blender** — If you want to edit the camera by hand in a visual interface.
-- **Unreal Sequencer** — If you will edit a larger real-time scene.
-- **FrameForge** — If you want a visual tool for scene and camera guides instead of code.
-- **Storyboarder** — If drawn frames and timing are enough before a 3D scene.
-
 ## Verdict summary
 - ✅ **Use:** If you want to settle camera, motion and cuts in code before paid video generation.
 - ❌ **Skip:** If you expect a finished film with sound from one tool, Linux support or a timeline without code.

@@ -49,14 +49,6 @@ Bir hero görseli veya dokümantasyon süsü olarak kullanılan, ince çizgilerl
 
 İlgili kaynak — [registry/build.mjs](https://github.com/lucasmarkes/hairline/blob/034f4bf9902c6adcf3cf39d82f85e6010cb4e094/registry/build.mjs).
 
-## Alternatifler
-- **Rive** — interaktif vektör animasyon; tasarımcı dostu, runtime bağımlılığı var.
-- **Lottie** — After Effects animasyonlarını oynatma; dosya boyutu ve lisans konuları.
-- **Spline** — 3B sahneler; daha ağır, WebGL.
-- **Aceternity/Magic UI** — hazır React animasyon bileşenleri; genelde daha süslü.
-- **CSS/SVG elle çizim** — tam kontrol; zaman alıcı.
-- **Three.js** — gerçek 3D; bu kitaplığın izometrik illüzyonundan fazlası gerekirse.
-
 ## Karar özeti
 - ✅ **Kullan:** Landing/docs için hafif, erişilebilir, hareketli bir görsel arıyorsan; React/Next veya vanilla DOM kullanıyorsan; izometrik ince çizgi estetiği markana uyuyorsa; sıfır bağımlılık önemliyse.
 - ❌ **Kullanma:** Veri/diyagram anlatımı bekliyorsan; uzun vadeli aktif bakım gerekiyorsa (3 haftadır commit yok, tek katkıcı); SSR'de görselin ilk boyamada çıkması şartsa; 5:4 dışı oran veya tamamen özgün illüstrasyon gerekiyorsa.

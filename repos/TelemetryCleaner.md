@@ -38,11 +38,7 @@
 - **Senaryo:** Zararlı olsun istemiyorum → **Nasıl kullanılır:** Otomatik temizliği varsayılan kapalı bırakın; açacaksanız yalnızca cihazınız için doğrulanmış paketleri otomatik listeye alın.
 - **Senaryo:** Cihazına uygun mu → **Nasıl kullanılır:** Kaldırmadan önce `docs/user-feedback.md` içindeki model/ROM satırını ve açık issue'ları okuyun; listelenmemiş bir paket için cihaz modeli, ROM sürümü ve hata metnini issue'ya ekleyin.
 
-## Alternatifler
-- **Canta (samolego)** — Shizuku tabanlı, çok sayıda ön yükleme paketini "bloat" önerisiyle kaldırma odaklıysa; ancak o da kritik paketleri kaldırınca bootloop/fabrika ayarı riski konusunda uyarır, bu proje gibi operatör telemetrisine özel değildir
-- **ADB (`pm uninstall --user 0`)** — tek seferlik, komut satırından manuel işlem yeterliyse ve bilgisayar bağlantısı sorun değilse
-- **Cihaz üreticisinin ADB/Shizuku erişimine izin verdiği ölçüde `pm disable-user` / dondurma araçları** — yalnızca devre dışı bırakma isteniyorsa, ancak bazı ROM'lar sistem paketlerini devre dışı bırakmayı reddeder
-- **Root tabanlı debloat araçları (ör. Magisk modülleri)** — zaten Root'lu cihazda daha geniş kontrol istiyorsanız; bu projenin Root modu da benzer işi yapar
+Cihazın model kodunu, yazılım sürümünü ve işlemden önceki paket listesini saklayın. Aynı markanın farklı bölgelere sattığı telefonlarda benzer ad taşıyan paketler farklı görevler üstlenebilir. Paket adına bakarak karar vermeden önce cihazınız için belgelenen işlevi inceleyin. Bir değişikliği değerlendirirken hem kablosuz ağda hem mobil bağlantıda bildirimlerin ve sistem güncellemelerinin davranışını kontrol edin. Etkilenen bir işlevi geri getirmek için üreticinin desteklediği yöntemi önceden belirleyin. Büyük bir sistem güncellemesinden sonra eski listenin tamamını doğrudan uygulamak yerine hangi paketlerin değiştiğini yeniden karşılaştırın.
 
 ## Karar özeti
 - ✅ **Kullan:** Çin pazarı bir Android telefon kullanıyorsanız ve operatör/üretici telemetri bileşenlerini Root'suz, geri alınabilir biçimde tespit edip kaldırmak istiyorsanız; Shizuku'yu kurabiliyorsanız ve cihaz modelinizin topluluk test kayıtlarında doğrulanmış olduğunu gördüyseniz.

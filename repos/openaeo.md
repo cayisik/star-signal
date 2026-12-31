@@ -60,11 +60,8 @@ Rapor `aeo/report.md`, düzeltme taslakları ise `aeo/fixes/` altında oluşur. 
 - **Senaryo:** Yanlış marka → **Nasıl kullanılır:** Yanıt seni başka şirketle karıştırırsa ad, kuruluş yeri, ürün türü ve resmî siteyi her profilde aynı yazıp sonucu ayrı bir kimlik sorusuyla ölç.
 
 ## Alternatifler
-- **geo-check** — Sitenin botlarca okunup okunmadığını hızlı ve otomatik denetlemek istiyorsan.
-- **claude-seo** — Genel arama optimizasyonu için geniş beceri paketi arıyorsan.
-- **Google Search Console** — Google'daki gerçek sorgu ve tıklamaları ölçeceksen.
-- **Profound** — Birden çok yapay zekâ motorunu sürekli izleyen ücretli bir panel gerekiyorsa.
-- **Ahrefs** — Asıl sorun Google araması, geri bağlantılar ve sorgu miktarını izlemekse.
+
+- **[claude-seo](https://star-signal.winternai.workers.dev/repos/claude-seo/)** — Claude Code içinde 26 alt-skill ve 19 ajanla teknik SEO, GEO/AEO ve site denetimi.
 
 ## Karar özeti
 - ✅ **Kullan:** Yapay zekâ yanıtlarında neden önerilmediğini kanıtlarıyla incelemek için birkaç saat ayırabiliyorsan.

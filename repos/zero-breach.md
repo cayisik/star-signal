@@ -51,8 +51,8 @@ Zero Breach, AdFection/Candiru casus yazılım kampanyasıyla ilişkili yayımla
 İlgili kaynak — [COVERAGE-UPGRADE.md](https://github.com/interplains/zero-breach/blob/1c7e9b6df81ea45982ec7d0f4fb607ffbbd55e00/COVERAGE-UPGRADE.md).
 
 ## Alternatifler
-- Access Now Digital Security Helpline veya Amnesty International Security Lab — hedefli casus yazılım şüphesinde kendi kendine tarama yerine uzman desteği gerektiğinde.
-- Genel amaçlı uç nokta koruma ve adli inceleme araçları — daha geniş zararlı yazılım kapsamı veya kurumsal olay müdahalesi gerektiğinde; bu aracın dar kampanya kapsamını ikame eden tek bir ürün varsayılmamalı.
+
+- **[Zero-Breach-Toolkit](https://star-signal.winternai.workers.dev/repos/Zero-Breach-Toolkit/)** — Bilinen paralı casus yazılım izlerini (Pegasus, Predator, Graphite, Candiru) bilgisayarda ve telefon yedeklerinde arayan açık kaynak tarayıcı.
 
 ## Karar özeti
 - ✅ **Kullan:** Belirli kampanyaya ait yerel izler için ek, sınırlı bir triyaj kontrolü olarak; indirme doğrulaması ve uzman değerlendirmesiyle birlikte.

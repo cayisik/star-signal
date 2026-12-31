@@ -59,11 +59,7 @@ Place ten copies of a machine. Change one color and check for shared material st
 
 **Scope.** We inspected [README.md](https://github.com/devteamdrew/gym3d/blob/d8465534f23d1d1cca2dac5b8b4826ea5bbfc98e/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance.
 
-## Alternatives
-Sweet Home 3D suits room planning and Blender custom objects. Evaluate Gym3D by repeatedly placing and recoloring equipment in a browser editor without exports.
-
-- **Blender** — For modelling custom equipment by hand.
-- **Sweet Home 3D** — For drawing general interior layouts visually.
+Compare the equipment with a one-meter reference object in your scene. Check the height of the parts that touch the floor.
 
 ## Verdict summary
 - ✅ **Use:** If you build animated gym scenes to scale in Three.js.

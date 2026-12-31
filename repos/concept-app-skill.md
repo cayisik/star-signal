@@ -48,14 +48,6 @@ Beceri yedi adımdan oluşur ve her adım gösterilebilir bir şeyle biter: fikr
 - **Senaryo:** Fikri müşteriye veya ekibe göstermek → **Nasıl kullanılır:** Videonun yanında oynanabilir HTML'yi de ver; en küçük, en büyük ve yanlış seçimi elle deneyip konsept olduğunu açıkça yaz.
 - **Senaryo:** Claude dışı bir ajanla kullanmak → **Nasıl kullanılır:** SKILL.md düz Markdown olduğundan Codex veya Cursor'a talimat olarak verilebilir; README yalnız Claude Code'u anlatır, diğerlerinde kendin dene.
 
-## Alternatifler
-- **open-ui** — Yeni ekran üretmek değil, gerçek uygulamalardaki etkileşimleri inceleyip ilham almak istiyorsan.
-- **emilkowalski-skills** — Gerçek bir üründe animasyon ve arayüz kalitesini yükseltecek daha geniş kurallar arıyorsan.
-- **hyperframes** — Asıl ihtiyacın hazır araçlarla HTML'den video üretmekse.
-- **video-shotcraft** — Var olan bir ürünün gerçek ekran görüntülerinden tanıtım filmi yapacaksan.
-- **cinecode** — Telefon ekranı değil, sesiyle birlikte kodla yapılmış kısa film veya reklam istiyorsan.
-- **tastelab** — Aynı arayüzün birkaç taslağını yan yana karşılaştırmak istiyorsan.
-
 ## Karar özeti
 - ✅ **Kullan:** Tek etkileşimli, paylaşılabilir konsept ekranlar yapmak istiyorsan ve kısa bir çalışma sırası sana yetiyorsa; kayıt aracını ve görselleri kendin tamamlayacaksan.
 - ❌ **Kullanma:** Hazır şablon ve tek komutla video, yayınlanabilir bir mobil uygulama ya da örneklerdeki kalitenin garantisini bekliyorsan.

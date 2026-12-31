@@ -57,13 +57,6 @@ Pretraining combined filling in masked brain signals with predicting what a pers
 - **Scenario:** Clinical research → **How to use:** Finish ethics approval and health-data rules before setup. Do not present a score as diagnosis, treatment or a final judgment about someone.
 - **Scenario:** Sharing results → **How to use:** Publish training people, test people, excluded recordings and baseline score in one table. Showing only the best device or participant distorts the outcome.
 
-## Alternatives
-- **MNE-Python** — If you will clean EEG/MEG and do classic analysis.
-- **Nilearn** — If you need fMRI statistics and visualization.
-- **A small task-specific model** — If you have enough labels and explainability matters.
-- **Braindecode** — If you want a more focused PyTorch tool for EEG classification.
-- **BrainStorm** — If visualizing EEG/MEG and classic analysis without code is enough.
-
 ## Verdict summary
 - ✅ **Use:** If you study feature transfer across brain recordings and can validate data carefully.
 - ❌ **Skip:** If you want a commercial product, medical diagnosis, or a ready system that reads a person's thoughts.

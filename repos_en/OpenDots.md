@@ -41,10 +41,10 @@ OpenDots is an application skeleton (template) released by CopilotKit as an open
 - **Scenario:** Looking for a foundation for your own product → **How to use:** Fork the repo and extract only the AG-UI chat layer + approval cards; replace the Intelligence dependency with your own thread store (examples like `InMemoryAgentRunner` exist in the runtime), otherwise licensing costs get baked into your product.
 
 ## Alternatives
-- **OpenAI Dots** — Closed, but maintained with a polished call experience; if you want fast results and don't need model flexibility.
-- **OpenBot / OpenMuse (CopilotKit)** — If you only want an isolated agent computer or persistent background jobs without carrying OpenDots' entire document layer.
-- **CopilotKit + AG-UI from scratch** — If you're building your own product; building your own architecture directly is cleaner than ripping out the template's single-user assumptions.
-- **LangGraph / CrewAI + custom UI** — If multi-agent orchestration and owning your persistence layer are the priority.
+
+- **[openbot](https://star-signal.winternai.workers.dev/en/repos/openbot/)** — open-source, self-hosted "AI coworker" platform that gives every AI employee its own computer.
+- **[rakazo](https://star-signal.winternai.workers.dev/en/repos/rakazo/)** — an open-source, self-hosted AI teammate platform that gives every bot its own computer and memory.
+- **[openmuse](https://star-signal.winternai.workers.dev/en/repos/openmuse/)** — self-hostable personal agent with its own browser, terminal, and files.
 
 ## Verdict summary
 - ✅ **Use it if:** You're prototyping a single-user, self-hosted agent workspace with approval gates and computer access; want to learn the AG-UI/CopilotKit architecture or borrow parts of its codebase; and the CopilotKit Intelligence licensing model works for you.

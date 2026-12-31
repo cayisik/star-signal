@@ -58,11 +58,8 @@ The first AI scan may send code structure and document pieces to confirm technol
 - **Scenario:** Team use → **How to use:** Make one small change with two agents first. Install for everyone only after names, cursors and change records do not mix; always confirm missing files in Git.
 
 ## Alternatives
-- **atlas** — If you want Claude Code changes on a separate interactive page.
-- **GitLens** — If line ownership and commit history matter more.
-- **The VS Code Git view** — If reading the latest diff is enough.
-- **dependency-cruiser** — If you will check dependency rules and graphs automatically in JavaScript.
-- **Sourcegraph** — If you want symbol and call search in a large codebase rather than agent movement.
+
+- **[atlas](https://star-signal.winternai.workers.dev/en/repos/atlas/)** — an interactive map of code and changes for Claude Code.
 
 ## Verdict summary
 - ✅ **Use:** If you want to watch in your editor how an agent reads code and changes the architecture.

@@ -53,9 +53,10 @@ Playwright CLI, ajanın terminal komutlarıyla gerçek bir tarayıcı açıp say
 İlgili kaynak — [playwright.config.ts](https://github.com/microsoft/playwright-cli/blob/030f1f2d2e9462631507ec8a4957d79d5f9ae5c5/playwright.config.ts).
 
 ## Alternatifler
-- **Playwright Test** — CI’da çalışan, versiyon kontrolündeki deterministik e2e testleri yazmak için.
-- **Playwright MCP** — uzun süreli agent döngüsü, zengin yapısal introspection veya sürekli browser context’i öncelikliyse.
-- **Browser-use / diğer browser skills** — farklı ajan entegrasyonu veya daha üst düzey tarayıcı ajanlama istiyorsan.
+
+- **[jev-ultrafast](https://star-signal.winternai.workers.dev/repos/jev-ultrafast/)** — Ekrana bakmadan, numaralı sayfa elemanları arasından seçim yapan hızlı web ajanı.
+- **[playwright-mcp](https://star-signal.winternai.workers.dev/repos/playwright-mcp/)** — MCP üzerinden Playwright tarayıcı otomasyonu.
+- **[ui-harness](https://star-signal.winternai.workers.dev/repos/ui-harness/)** — Chrome ve yerel Mac uygulamalarını MCP üzerinden yöneten araç.
 
 ## Karar özeti
 - ✅ **Kullan:** Kodlama ajanının yerel/staging web uygulamasını tarayıcıda açıp test etmesi, incelemesi ve kanıt toplaması gerekiyorsa.

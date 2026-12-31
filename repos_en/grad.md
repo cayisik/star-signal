@@ -55,13 +55,6 @@ The central question is not only "can I train?" but "do I need to?" If a clear p
 - **Scenario:** Budget → **How to use:** Record plan output and actual spending separately. Start with a small limit and grow only when measured improvement justifies cost.
 - **Scenario:** After release → **How to use:** Keep the old version ready. Test the new model on a small part of traffic and inspect why answers fail.
 
-## Alternatives
-- **TRL** — If you want to manage the training loop yourself in Python.
-- **Axolotl** — If you want a common fine-tuning tool driven by configuration files.
-- **A good prompt with a ready model** — If labels are few or the job changes often.
-- **OpenRouter** — If you will compare existing models through one API without training.
-- **Hugging Face AutoTrain** — If you want a familiar service without building training infrastructure.
-
 ## Verdict summary
 - ✅ **Use:** If you have a repeated narrow job, clean examples and a measurable success criterion.
 - ❌ **Skip:** If you will only use a ready model, your data is not prepared, or you cannot tolerate beta changes.

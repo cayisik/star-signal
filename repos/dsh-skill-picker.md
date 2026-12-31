@@ -54,12 +54,6 @@ DSH Web/Desktop giriş kutusunun yanına ⚡ düğmesi ekliyor; tıklayınca kur
 
 İlgili kaynak — [docs/extensions.md](https://github.com/a735624258/dsh-skill-picker/blob/8568c0d7311d2c3e35ef964cd7cafaffe25084ed/docs/extensions.md).
 
-## Alternatifler
-- **Resmi `/` tamamlama** — birkaç beceri varsa ve isimleri akıldaysa yeterli.
-- **Elle `/beceri-adı` yazmak** — sıfır risk, sıfır kurulum.
-- **DSH'nin resmi beceri arayüzü** — yalnızca kurulu olanları görmek için.
-- **Beceri sayısını azaltmak/klasörlemek** — kalabalığın kök nedenini çözer.
-
 ## Karar özeti
 - ✅ **Kullan:** Çok sayıda beceri kuruyorsan, isimleri hatırlamakta zorlanıyorsan ve mobil/masaüstü arasında ortak sabitleme istiyorsan.
 - ❌ **Kullanma:** DSH'yi çok sık yükseltiyorsan; özel beceri dizini kullanıyorsan; minimum bağımlılıkla çalışmak istiyorsan.

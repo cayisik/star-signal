@@ -57,13 +57,6 @@ Yerel Android uygulamaları ile yönetilen tarayıcı farklı çalışır. Uygul
 - **Senaryo:** Emniyetli kapatma → **Nasıl kullanılır:** İş bitince Pause seç, tarayıcı oturumunu kapat ve Tailscale erişimini gözden geçir. Telefon satılmadan önce uygulamayı kaldırmak tek başına hesap silmez.
 - **Senaryo:** Günlük kaydı → **Nasıl kullanılır:** Her gözetimli işten sonra ajanın anlattığını Recent activity ile karşılaştır. Eksik veya fazladan bir dokunuş görürsen yeni görev verme, önce erişimi duraklat.
 
-## Alternatifler
-- **scrcpy** — Telefonu bilgisayardan kendin yönetmek istiyorsan.
-- **Appium** — Aynı sonucu veren otomatik uygulama testi gerekiyorsa.
-- **OpenUltron** — Telefonda oturan sesli bir asistan arıyorsan.
-- **Maestro** — Ajan kararı değil, telefonda yazılı ve tekrarlanabilir arayüz testleri istiyorsan.
-- **Vysor** — Telefonu uzaktan yalnız kendin izlemek ve kullanmak yeterliyse.
-
 ## Karar özeti
 - ✅ **Kullan:** Ayrı bir Android cihazın varsa ve ajanın gerçek mobil uygulamalarla gözetimli çalışmasını istiyorsan.
 - ❌ **Kullanma:** Tek telefonun kişisel cihazınsa, salt okunur erişim gerekiyorsa veya kesintisiz üretim hizmeti kuracaksan.

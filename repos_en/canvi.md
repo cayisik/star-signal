@@ -54,13 +54,6 @@ The server is one Go program with one data folder. There is no username and pass
 - **Scenario:** Disconnect test → **How to use:** Cut the network while sending and reconnect. Hold critical automation and follow #10 if one message runs twice.
 - **Scenario:** Clear license → **How to use:** Ask about permission even for internal use. Require a written license before giving it to a customer as a product.
 
-## Alternatives
-- **HedgeDoc** — If shared Markdown is enough.
-- **Excalidraw** — If you want quick shared drawings.
-- **html-canvas** — If you only leave local comments on HTML drafts.
-- **AFFiNE** — If you want documents and whiteboards with user accounts on your server.
-- **CryptPad** — If end-to-end encrypted shared documents matter most.
-
 ## Verdict summary
 - ✅ **Use:** If a team uses Tailscale, wants to correct agent output privately and can clarify license terms.
 - ❌ **Skip:** If you need an openly licensed component, public customer links or a Windows server.

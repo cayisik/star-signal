@@ -57,13 +57,6 @@ View only seçeneğiyle ikinci ekranı yalnız izleyebilirsin. Uzun işin ilerle
 - **Senaryo:** Kablo seçimi → **Nasıl kullanılır:** Kutudan çıkan USB-C şarj kablosunu yeterli sanma. Thunderbolt desteğini kablonun üstündeki işaretten ve satıcının bilgisinden kontrol et.
 - **Senaryo:** Sunum → **Nasıl kullanılır:** Müşteriye gösterim yapacaksan View only aç, bildirimleri kapat ve önce ikinci Mac'in masaüstünde kişisel dosya kalmadığını gör.
 
-## Alternatifler
-- **macOS Ekran Paylaşımı** — Aynı ağdan ek uygulama kurmadan bağlanacaksan.
-- **Universal Control** — İki Mac'in de kendi ekranı varsa ve klavye paylaşmak yeterliyse.
-- **Jump Desktop** — İnternet üzerinden veya farklı sistemlerden bağlanacaksan.
-- **BetterDisplay** — İkinci Mac değil, bağlı monitörün ölçü ve düzenini ayarlamak istiyorsan.
-- **Parsec** — Uzaktan oyun veya ağ üzerinden bilgisayara erişmek istiyorsan.
-
 ## Karar özeti
 - ✅ **Kullan:** Yan yana duran iki Apple silicon Mac'i tek ekran ve doğrudan kabloyla kullanacaksan.
 - ❌ **Kullanma:** Uzak erişim, Intel desteği veya sorunsuz pano senin için şartsa.

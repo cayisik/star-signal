@@ -41,11 +41,10 @@ Claude Code, Cursor, Codex veya herhangi bir MCP istemcisine "video editörü" k
 - **Türkçe altyazı/dolgu sözcük:** Yerel transkripsiyon için `pip install faster-whisper` kur; `caption.py --transcribe` ve `silence.py --filler` Türkçe dolgu listesiyle çalışır. Sürümü sabitle (`npx ffmpeg-skill@4.40.43`), 12 çekirdek aracın arayüzü 5.0'a kadar sabit.
 
 ## Alternatifler
-- **Raw FFmpeg CLI** — tek seferlik, sabit ve kısa bir komut yeterliyse; ajan/şema/doğrulama katmanı gereksizse
-- **Remotion / HyperFrames** — yeni görüntü, React/HTML tabanlı hareketli grafik veya kodla video üretmek istiyorsan (ffmpeg-skill yalnızca mevcut footage'ı düzenler; aynı yazarın `remotion-ffmpeg-skill`'i ikisini köprüler)
-- **AutoClip** — podcast/oyun yayınlarından ilginç klip seçimi (highlight kararı) istiyorsan; ffmpeg-skill "neyin kesileceğine karar vermez"
-- **Descript / CapCut / DaVinci Resolve** — GUI, transkript tabanlı insan editörü veya renk/bitirme işçiliği öncelikliyse
-- **video-editing-skill / audio-production-skill** (aynı yazar) — çalışma alanı ölçeğinde tipli düzenleme grafiği istiyorsan
+
+- **[editonny](https://star-signal.winternai.workers.dev/repos/editonny/)** — Claude Code ve Codex için yerel, konuşmayla yönetilen video düzenleme skill’i.
+- **[toolkit-video-ia](https://star-signal.winternai.workers.dev/repos/toolkit-video-ia/)** — Claude Code'u yerel video editörüne çeviren, 106 hazır tarzı kopyalayıp uygulayan İspanyolca ajan kiti.
+- **[Concat](https://star-signal.winternai.workers.dev/repos/Concat/)** — Kurguyu yerel bir zaman çizelgesinde yapıp bazı işlemleri MCP üzerinden ajana bırakmak istiyorsanız.
 
 ## Karar özeti
 - ✅ **Kullan:** Claude Code/Cursor/Codex ile yerel video düzenlemeyi (kesme, sessizlik, dikey kırpma, yakma altyazı, gürlük, platform denetimi) tekrar eden bir iş akışına dönüştüreceksen; medya buluta çıkmadan ajanın kendi çıktısını ölçmesini istiyorsan; sürüm pinleyip MCP yüzeyini daraltmaya razıysan.

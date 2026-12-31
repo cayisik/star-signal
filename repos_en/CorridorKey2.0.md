@@ -46,12 +46,6 @@ For a first test, run `python infer.py --input shot.mp4 --output_dir test --num_
 - **Scenario:** A 4K shot runs out of memory. → **How to use:** Close other GPU applications. Retry the segment where automatic selection failed with `--low_vram --hann_chunk 2 --hann_stride 1`. Inspect edges for flicker before processing the entire shot.
 - **Scenario:** Editorial needs a linear EXR sequence. → **How to use:** Process linear source frames with `--frame_dir_linear --frame_dir_fps 24 --output_format exr --outputs cutout`. Match the frame rate to the source. Set the reader to interpret color as straight, with no alpha premultiplication. Otherwise translucent edges may darken.
 
-## Alternatives
-
-- **After Effects Keylight** — Try this first for evenly lit screens when you want to tune edges manually within an existing composition.
-- **DaVinci Resolve Fusion Delta Keyer** — A good fit for teams keeping color corrections and masking in the same Fusion project.
-- **Official CorridorKey plugin** — If you prefer to avoid managing Python environments, check support for your editing application and hardware before purchasing.
-
 ## Verdict summary
 
 - ✅ **Use:** If you have a compatible NVIDIA GPU and want to adjust opacity and foreground color separately in shots with fine hair or motion blur.

@@ -48,13 +48,6 @@ Claude Code'un `outputStyles` özelliğinin DSH karşılığı. Stiller `styles/
 
 İlgili kaynak — [PRIVACY.md](https://github.com/PerryLink/dsh-output-styles/blob/6c6fb8ebc2433d03a9f828bf866631da307877b6/PRIVACY.md).
 
-## Alternatifler
-- **AGENTS.md / proje sistem promptu** — tek proje için sabit ton yeterliyse eklentiye hiç gerek yok.
-- **dsh-soul-md** — ton değil persona/karakter odaklıysa (README'nin komşu olarak andığı eklenti).
-- **Claude Code outputStyles** — zaten Claude Code kullanıyorsan ve DSH'ye geçmiyorsan.
-- **Kendi slash komutun + kısa prompt parçası** — yalnızca birkaç cümlelik ton değişimi istiyorsan.
-- **Model tarafında system prompt ayarı** — DSH dışı bir istemcide çalışıyorsan.
-
 ## Karar özeti
 - ✅ **Kullan:** Aynı oturum içinde yanıt tonunu değiştirmek istiyorsan; Claude Code stil dosyalarını taşıyorsan; hafif, tek amaçlı ve okunabilir bir eklenti arıyorsan.
 - ❌ **Kullanma:** Alt ajanlarda da stilin geçerli olmasını bekliyorsan; promptun birebir aynı kalması kritikse (4000 karakter kırpma); geniş topluluk doğrulaması ve uzun vadeli kullanıcı kanıtı arıyorsan.

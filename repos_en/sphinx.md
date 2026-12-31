@@ -53,11 +53,6 @@ As a Git hook, Sphinx generates questions from an AI reviewer about the pending 
 
 Related source — [WORKFLOW.md](https://github.com/parthh01/sphinx/blob/ca3cd7bb3fa033cf97bcb94e16b1f91557af1e25/WORKFLOW.md).
 
-## Alternatives
-- GitHub pull request review / CODEOWNERS — for server-side team review and merge governance.
-- Git hooks + test/lint commands — for deterministic checks without sending code to a model provider.
-- Aider/Codex/Claude Code explanation and testing workflows — for understanding changes conversationally without installing a separate global push hook.
-
 ## Verdict summary
 - ✅ **Use:** If you want a pre-push learning/self-awareness step in agent-assisted development and are comfortable sending code to a model provider.
 - ❌ **Skip:** If you need strict security verification, zero cost, code never leaving the machine, or pushes that must never be blocked.

@@ -40,14 +40,6 @@ Univer, kendi ürününün içine çalışma sayfası (Sheets) ve doküman (Docs
 - **Bütçe ve kapsam kararı →** Gereksinim listesini `univer.ai/compare` "Open source only" filtresiyle karşılaştır; dosya dönüştürme/iş birliği gerekiyorsa baştan lisans maliyetini (aylık 99 $+) ve Server SDK kurulumunu hesaba kat.
 - **Sürüm yönetimi →** Tüm `@univerjs/*` paketlerini aynı sürümde sabitle (lockfile/overrides), güncellemeden önce `docs/API_STABILITY.md` ve değişiklik günlüğüne bak; dahili (public Facade dışı) API'lere bağlanmaktan kaçın.
 
-## Alternatifler
-- **ONLYOFFICE Docs** — XLSX/DOCX/PPTX içe/dışa aktarma ve tam ofis paketi gerekiyorsa; AGPL-3.0 (Community) ya da ticari lisansla, ayrı belge sunucusu olarak gömülür
-- **Handsontable** — ihtiyaç tam Office motoru değil, Excel hissi veren veri tablosu (grid) ise; formüller ayrı HyperFormula ile, ticari kullanımda ücretli
-- **AG Grid** — ağırlıklı olarak büyük veri listeleme/hafif düzenleme istiyorsan; Community sürümü MIT, formül motoru yok
-- **SheetJS / ExcelJS / openpyxl** — yalnızca `.xlsx` okuyup yazmak gerekiyorsa ve canlı düzenleyici gerekmiyorsa çok daha basit
-- **SpreadJS (MESCIUS) / Syncfusion Spreadsheet** — Excel'e yakın özellik seti ve kurumsal destek öncelikliyse; ticari lisans (SpreadJS geliştirici başına + dağıtım başına)
-- **Luckysheet / FortuneSheet** — Luckysheet arşivlendi (Univer'e geçiş öneriliyor); kısa vadede eski Luckysheet'ten taşınacaksan FortuneSheet (MIT) hızlı bir sığınak olabilir
-
 ## Karar özeti
 - ✅ **Kullan:** Tarayıcıda Apache-2.0 lisanslı, kendi verini kendi sakladığın bir çalışma sayfası/doküman editörünü ürüne gömmek istiyorsan; formül + render + eklenti altyapısına ihtiyacın varsa; ticari modüllere bütçen/isteğin varsa ya da ileride yükseltmeyi düşünüyorsan ve mono-repo/eklenti öğrenme eğrisine hazırsan.
 - ❌ **Kullanma:** XLSX/DOCX/PPTX içe-dışa aktarma, grafik, pivot tablo veya gerçek zamanlı iş birliği ücretsiz ve kapalı kutuda olmak zorundaysa; ticari lisans bütçesi (99 $+/ay) yoksa; basit bir grid/tablo görüntüleme işi için ağır gelecekse ya da ekiple birlikte hızlı sürüm değişimlerini takip edecek kapasite yoksa.

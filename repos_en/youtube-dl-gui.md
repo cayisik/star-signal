@@ -48,13 +48,7 @@ A desktop app that lets you use yt-dlp's command-line power without touching the
 
 Related source — [SECURITY.md](https://github.com/jely2002/youtube-dl-gui/blob/c402ee39c0eabab68934c48f8b787ff37a1577b0/SECURITY.md).
 
-## Alternatives
-- **yt-dlp (CLI)** — the official, most up-to-date tool; maintenance speed outpaces GUIs. It is the engine behind this GUI anyway.
-- **Stacher** — another actively developed yt-dlp GUI with a similar goal.
-- **Parabolic** — a modern, active GNOME/GTK-based interface.
-- **JDownloader 2** — multi-source download manager; Java-based, broader scope.
-- **4K Video Downloader / Downie (macOS)** — commercial, supported, and up to date; paid.
-- **cobalt.tools** — browser-based open-source download service; zero setup, self-hostable.
+Select an audio language and subtitles for a short recording you have permission to download. Open it offline and check both selections.
 
 ## Verdict summary
 - ✅ **Use:** If you want the power of yt-dlp without touching the command line and the current release works on the sites you need; if AGPL-3.0 is not an issue for you.

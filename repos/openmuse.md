@@ -48,13 +48,13 @@ OpenMuse, Meta Muse tarzı bir "kişisel ajan" uygulamasının açık kaynak isk
 - **Gmail/Takvim:** Önce Google test kullanıcısıyla OAuth'u doğrula; her gönderim/değişiklik için saklanan inceleme (stored review) akışını atlama; belirsiz dış yazımdan sonra otomatik yeniden deneme yapma.
 - **Gizlilik önceliği:** Gerçek Gmail'e bağlanmadan önce PR #94'ün birleşmesini bekle veya yerel thread kalıcılığını kendin uygula; telemetriyi kapat.
 
+Tarayıcıyı kapatıp ajanı yeniden başlatın. Deneme sitesindeki oturumun, indirilen belgelerin ve açık sekmelerin hangilerinin yeni göreve taşındığını kontrol edin. Farklı kullanıcıların dosyalarını ayrı tutun.
+
 ## Alternatifler
 
-- **Meta Muse** — sıfır kurulumla cilalı bir deneyim istiyorsan; verinin Meta'da kalması sorun değilse.
-- **OpenBot** — yalnızca ajan harness/computer katmanı arıyorsan; OpenMuse'un disabled adapter'ı bu ekosisteme bağlanmayı hedefliyor.
-- **Browser Use / Playwright** — sadece tarayıcı otomasyonu gerekiyorsa; mobil uygulama ve görev sistemi istemiyorsan.
-- **Open Interpreter / Claude Computer Use** — terminal/bilgisayar kontrolü yeterliyse; kalıcı görev kuyruğu ve onay makbuzları yok.
-- **CopilotKit (framework)** — OpenMuse'u şablon değil kütüphane olarak kullanıp ürünü sıfırdan kurmak istiyorsan.
+- **[openbot](https://star-signal.winternai.workers.dev/repos/openbot/)** — her AI çalışanına kendi bilgisayarını veren, kendi sunucunda çalışan açık kaynak "AI coworker" platformu.
+- **[OpenDots](https://star-signal.winternai.workers.dev/repos/OpenDots/)** — Kendi bilgisayarına sahip, sürekli açık AI çalışma arkadaşları için açık kaynak iskelet.
+- **[rakazo](https://star-signal.winternai.workers.dev/repos/rakazo/)** — kendi sunucunda çalışan, her botuna ayrı bilgisayar ve hafıza veren açık kaynaklı AI takım arkadaşı platformu.
 
 ## Karar özeti
 

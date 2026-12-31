@@ -40,13 +40,6 @@ VectorCraft is a vector graphics editor modeled on Adobe Illustrator's layout, t
 - **Isolate risky workloads:** Keep print-ready CMYK jobs, complex `.ai` imports, and legacy script dependencies in Illustrator/Affinity; use VectorCraft for SVG/PDF work, screen graphics, figures, and agent experiments.
 - **Platform choice:** Works smoothly on Windows/macOS; on Linux without a tablet or if you need Wayland drag-and-drop, switch Preferences › Linux Display Server to X11 (XWayland); if you hit Flatpak clipboard issues, use 0.25+.
 
-## Alternatives
-- **Inkscape** — mature, battle-tested, and the canonical SVG standard; if you're willing to learn a new workflow instead of Illustrator habits and want a long-established project
-- **Affinity Designer** — for print-ready output, CMYK, and professional workloads (watch license pricing in Turkey; free edition options have been available since 2025)
-- **Adobe Illustrator** — if client `.ai` interchange, JSX scripts, 3D/Materials, and Firefly are mandatory; $22.99/mo
-- **Penpot / Figma** — if UI design and team collaboration are the primary focus
-- **Graphite** — if a node-based (procedural) next-generation vector approach interests you (still in release candidate)
-
 ## Verdict summary
 - ✅ **Use:** You want to create SVG/PDF posters, icons, diagrams, and figures for free in a familiar Illustrator-style interface; you want a native Illustrator-like editor on Linux; or you want to try driving a live vector editor via an agent over MCP or batch-exporting from the CLI.
 - ❌ **Skip:** You need reliable .ai file round-tripping with clients, pre-press CMYK/color management is critical, or you depend on JSX scripts or full 3D/Materials support; you want zero-surprise mature software with a low issue count; or you expect browser-only MCP agent drawing.

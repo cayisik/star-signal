@@ -49,9 +49,12 @@ A terminal-based AI coding agent (harness): provides the TUI, session management
 Related source — [TELEMETRY.md](https://github.com/1jehuang/jcode/blob/029c31f849dd07aad9d371d80acfcb09d1ba1b7d/TELEMETRY.md).
 
 ## Alternatives
-- **Claude Code** — official, mature, enterprise controls; if you want single/few-session work and a fully supported experience (jcode can use the same Claude model, making it an ideal fallback)
-- **OpenCode / pi** — OpenCode if you want a broad plugin ecosystem and stability; pi if you want minimalism and scriptability
-- **Ruflo (formerly Claude Flow)** — if you want hard isolation between agents (Docker) and enterprise memory
+
+- **[deepseek-harness](https://star-signal.winternai.workers.dev/en/repos/deepseek-harness/)** — Fully composable open-source agent runtime where models, tools, session logs, and even the agent loop itself are plugins.
+- **[SakanaCode](https://star-signal.winternai.workers.dev/en/repos/SakanaCode/)** — a terminal coding agent with an embeddable Rust core.
+- **[fcode](https://star-signal.winternai.workers.dev/en/repos/fcode/)** — Rust coding agent with shared terminal and desktop sessions.
+- **[lumo-code](https://star-signal.winternai.workers.dev/en/repos/lumo-code/)** — Terminal coding agent with data masking and change review.
+- **[grok-build](https://star-signal.winternai.workers.dev/en/repos/grok-build/)** — SpaceXAI's (formerly xAI) Rust-based terminal coding agent and agent runtime with a full-screen TUI.
 
 ## Verdict summary
 - ✅ **Use:** You're a terminal-first developer looking to run many parallel agents on the same machine; you run agents in resource-constrained environments (CI, low RAM, servers); you want to manage multiple providers/subscriptions and local models in one interface; or you want an open-source, auditable harness

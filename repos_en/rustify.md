@@ -54,11 +54,8 @@ For a move, the old program's answers are recorded. An agent writes Rust in a se
 - **Scenario:** Review → **How to use:** Look for `unwrap`, fixed paths and hidden errors in Rust. An input missed in tests may close the live program.
 
 ## Alternatives
-- **hyperfine** — If you only compare two command speeds before porting.
-- **Criterion.rs** — If you will measure existing Rust functions in detail.
-- **A small manual move** — If one slow function is easier with your own tests.
-- **PyO3** — If only one slow Python function should become a Rust module.
-- **py-spy** — If you want to see where a running Python process spends time without moving it.
+
+- **[rust-anything](https://star-signal.winternai.workers.dev/en/repos/rust-anything/)** — migration verification tool that records an existing app's behavior and compares a Rust port against the same calls.
 
 ## Verdict summary
 - ✅ **Use:** If you want to measure and then test moving a small program with clear behavior to Rust.

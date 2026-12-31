@@ -48,12 +48,6 @@ MuTracer, Three.js sahnesini alıp tarayıcıda WebGPU (yoksa WebGL 2 yedeğiyle
 
 İlgili kaynak — [docs/bvh.md](https://github.com/pissang/mutracer/blob/5c8b44ca349bd5b2978eef6d99696a3056f935b3/docs/bvh.md).
 
-## Alternatifler
-- three-gpu-pathtracer — three.js/TSL ekosisteminde wavefront (varsayılan) veya megakernel WebGPU tracer istersen; API'si de kararsız ve three-mesh-bvh kilitlemek öneriliyor.
-- Rayzee — OIDN + NRD, zamansal tarih ve daha olgun regresyon testiyle gerçek zamanlıya yakın WebGPU tracer istersen; o da tek geliştiricili.
-- ThreeRT — donanım ray tracing ile 60 fps gerçek zamanlı path tracing (oyun/editör) istersen; statik kare kalitesi yerine akıcılık öncelikli.
-- Blender Cycles / pbrt — çevrimdışı, üretim kalitesinde render; tarayıcıda etkileşim gerekmediğinde.
-
 ## Karar özeti
 - ✅ **Kullan:** Tarayıcıda, Three.js sahnesinden OpenPBR/MaterialX kalitesinde etkileşimli veya yakınsayan path tracing istiyorsan; WebGPU'yu varsayılan kabul ediyorsan.
 - ❌ **Kullanma:** Uzun vadeli kararlı API, çoklu geliştirici desteği, PR kabul eden açık proje, WebGL'de sorunsuz çalışma veya gerçek zamanlı 60 fps şartsa.

@@ -58,13 +58,6 @@ When a photo address exists, the photo appears first. Empty or broken photos fal
 - **Scenario:** Design choice → **How to use:** Keep one pack and limit colors to the brand. Stamps, pixels and flowers in one list may look like different account types.
 - **Scenario:** Security rule → **How to use:** With a strict content policy, first use a pack without textures. Do not allow `data:` images across a site only for one planet avatar.
 
-## Alternatives
-- **DiceBear** — If you want many drawing styles and a hosted option.
-- **boring-avatars** — If smaller abstract shapes are enough.
-- **visi** — If you will show the state of an AI agent rather than a user.
-- **Multiavatar** — If you want many different characters made from an ID.
-- **Avvvatars** — If simple initials and shapes are enough.
-
 ## Verdict summary
 - ✅ **Use:** If you want friendly, consistent avatars for users without photos.
 - ❌ **Skip:** If every user needs a unique image, a formal corporate tone, or identity for security.

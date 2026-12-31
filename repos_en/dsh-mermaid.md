@@ -49,11 +49,6 @@ Detects mermaid code fences in chat messages and converts them into SVG diagrams
 
 Related source — [lib/client.js](https://github.com/AKS1st/dsh-mermaid/blob/2708cdf2e2eb1c0cd15448c3d3d680b8fba58d48/lib/client.js).
 
-## Alternatives
-- Mermaid Live Editor (mermaid.live) — render diagrams in a separate tab with zero plugin or compatibility risk.
-- DSH's built-in code block and copy button — if inline diagram rendering isn't essential.
-- The `candy-Tong/dsh-mermaid` fork mentioned in PR #3 — a variant that works around the same issue by inferring the language from fence text.
-
 ## Verdict summary
 - ✅ **Use if:** Your DSH version predates the code-block toolbar or you are willing to apply PR #3.
 - ✅ **Use if:** You frequently generate diagrams in chat and the `strict` security model suffices.

@@ -59,11 +59,8 @@ The last line deliberately stays natural. Stretching one or two words across a f
 - **Scenario:** Editable text → **How to use:** Do not calculate a full page on every key. Refresh the changed paragraph after a short pause.
 
 ## Alternatives
-- **CSS `text-wrap: pretty`** — If better line endings on a normal web page are enough.
-- **Pretext** — If you want a wider path for text measuring and layout.
-- **Typst** — If you simply want to make a well-set PDF.
-- **tex-linebreak** — If you want to test another JavaScript version of the same line idea.
-- **Hyphenopoly** — If you mainly need hyphenation in many languages.
+
+- **[good-rag](https://star-signal.winternai.workers.dev/en/repos/good-rag/)** — a typesetting tool for print and web that balances line breaks without deleting words, marking poor rags in red.
 
 ## Verdict summary
 - ✅ **Use:** If you write your own text renderer and want balanced left-to-right paragraphs.

@@ -39,10 +39,8 @@ DSH'ye mesajlaşma köprüsü kurar: QR kod, App Manifest veya hazır bot bilgil
 - **Senaryo:** DSH yükseltmesi → **Nasıl kullanılır:** yükseltmeden önce `package.json` içindeki `dsh.compatibility.dshReleases` listesine bakın; 0.2.2-rc.1'e geçecekseniz test profili açın, çünkü ilan edilen taban 0.2.1-rc.2.
 
 ## Alternatifler
-- **DSH web/CLI + SSH/tmux** — yalnızca uzaktan terminal istiyorsanız; bot/token yönetimi olmadan.
-- **dsh-TUI** — terminalde tam ekran arayüz isteyip telefondan yazmayacaksanız.
-- **grammY / Bolt / discord.js + DSH API** — tek kanalda tam kontrol istiyorsanız kendi botunuzu yazın.
-- **Yalnızca AI Office Connector** — dışarıdan iş tetikleme ihtiyacıysa.
+
+- **[dsh-lark-link](https://star-signal.winternai.workers.dev/repos/dsh-lark-link/)** — DSH ajanını Feishu/Lark'a taşıyan, mesaj kaybını telafi eden iki yönlü köprü.
 
 ## Karar özeti
 - ✅ **Kullan:** Kendi makinenizde az sayıda güvenilir kullanıcıyla telefondan ajan kullanmak istiyorsanız; çok kanallı tek kurulum arıyorsanız; DSH'niz 0.2.1-rc.2 hattındaysa.

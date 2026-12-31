@@ -53,9 +53,8 @@ Bu depo, araç kullanabilen ve paralel alt ajan çalıştırabilen kodlama ajanl
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/cloudflare/security-audit-skill/blob/ff8913ca900023b4b50b7d0db54fb9c321d7d29f/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [CONTRIBUTING.md](https://github.com/cloudflare/security-audit-skill/blob/ff8913ca900023b4b50b7d0db54fb9c321d7d29f/CONTRIBUTING.md) ve [SECURITY.md](https://github.com/cloudflare/security-audit-skill/blob/ff8913ca900023b4b50b7d0db54fb9c321d7d29f/SECURITY.md).
 
 ## Alternatifler
-- CodeQL — desteklenen dillerde tekrarlanabilir statik analiz ve CI entegrasyonu gerektiğinde.
-- Semgrep — kural tabanlı, hızlı ve özelleştirilebilir kod taraması gerektiğinde.
-- OWASP ZAP — çalışan web uygulamasını dinamik test etmek istediğinde; kaynak kod denetiminin yerine geçmez.
+
+- **[codex-security](https://star-signal.winternai.workers.dev/repos/codex-security/)** — OpenAI'nin kod tabanındaki güvenlik açıklarını bulan, doğrulayan ve düzelten açık kaynak CLI + TypeScript SDK'sı.
 
 ## Karar özeti
 - ✅ **Kullan:** Ajan destekli, kapsamı belgelenmiş ve insan gözetimli kod incelemesi istiyorsan; sandbox ve maliyet koşullarını karşılayabiliyorsan.

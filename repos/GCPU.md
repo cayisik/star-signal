@@ -54,13 +54,6 @@ Her ajanın GPU belleğinde kendi dosya alanı vardır. Kopya alınca ortak dosy
 - **Senaryo:** Ret davranışı → **Nasıl kullanılır:** Yalnız GPU kipinde `curl` ve yerel derleme gibi iki yasak iş dene. Açık ret vermeli; sessizce ana makineye çıkmamalı.
 - **Senaryo:** Yedek düzen → **Nasıl kullanılır:** Üretim denemesinde normal model sunucusu ve kapsayıcıyı hazır tut. Kart grafiği durursa bütün oturumların nasıl kapanacağını önceden sına.
 
-## Alternatifler
-- **vLLM** — Yalnız dil modeli sunucusu gerekiyorsa.
-- **Docker** — Bütün Linux araçları ve yaygın yalıtım istiyorsan.
-- **Uzak geçici sanal makine** — Ajan işlerini kartından ayırman daha önemliyse.
-- **SGLang** — Çok turlu modelde ön bağlamı yeniden kullanmak asıl ihtiyacınsa.
-- **Firecracker** — Ajan komutları için küçük ve ayrı sanal makineler istiyorsan.
-
 ## Karar özeti
 - ✅ **Kullan:** Uygun NVIDIA sunucun varsa ve kısa ajan işlerinin mimari maliyetini araştırıyorsan.
 - ❌ **Kullanma:** Üretimde kararlı hizmet, tam Linux geliştirme ortamı veya farklı ekran kartı desteği gerekiyorsa.

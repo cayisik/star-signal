@@ -48,12 +48,8 @@ Classic Git was designed for humans who work for hours and make a single push; w
 Related source — [Makefile](https://github.com/feder-cr/git-ai/blob/a17ad0f7f489ddcfd08c0ecde7e4bd975cb2c2b6/Makefile).
 
 ## Alternatives
-- **Classic Git + merge queue (GitHub/GitLab)** — mature and familiar; bottlenecks under high concurrent agent load.
-- **Gerrit** — server-centric review/landing; not agent-friendly.
-- **Jujutsu (jj)** — modern client-side VCS; different server/agent scaling model.
-- **Sapling** — Meta's scaled VCS; comes with its own ecosystem.
-- **Scion (Anthropic, closed)** — the source of the design; not publicly available.
-- **Pijul / Darcs** — patch-based VCS; not agent infrastructure.
+
+- **[git-mq](https://star-signal.winternai.workers.dev/en/repos/git-mq/)** — tests and merges parallel Git work through a shared queue.
 
 ## Verdict summary
 - ✅ **Use:** You run dozens or hundreds of agents on the same branch; you want server-centric landing and conflict resolution; you need agent identity/policy management; you can clear the license with legal; you accept early-stage risk.

@@ -44,11 +44,8 @@ An agent skill (Claude Code, Antigravity, OpenCode, Codex, MiniMax Code): you gi
 - **Scenario:** Installation → **How to use:** `npx skills add wheresryan22/anatomy -g -a claude-code` (or `-a antigravity|opencode|codex|minimax-code`); since releases aren't shipping, pin `main` or a commit SHA.
 
 ## Alternatives
-- **Mermaid / D2 / PlantUML** — fast, standard, doc-embedded diagrams; if you want structural charts.
-- **Excalidraw / Figma (hand-drawn)** — full control and brand alignment; slow to produce and not reproducible.
-- **Asking an agent directly for an "isometric drawing"** — chart-like output in minutes; sufficient if craft consistency isn't needed.
-- **Other diagram skills** — different visual languages; if you don't want machine-based storytelling.
-- **anime.js / GSAP + SVG** — if you want to code your own interactive figure; full control, along with the time cost.
+
+- **[ai-iso-skill](https://star-signal.winternai.workers.dev/en/repos/ai-iso-skill/)** — A lightweight skill that makes Claude draw "pressable" isometric figures in a single HTML file.
 
 ## Verdict summary
 - ✅ **Use:** If you use Claude Code (or Antigravity/OpenCode/Codex/MiniMax Code), regularly explain systems, and want "one striking figure"; if print/PDF or a consistent visual language matters; if you can accept the time and token cost; and if you'll keep the figure in your own repo.

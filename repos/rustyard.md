@@ -60,11 +60,8 @@ Rustyard ayrıca bilgisayarında bulunan araçları tarayıp aday önerir. "Oxid
 - **Senaryo:** Güncelleme → **Nasıl kullanılır:** Önce `rustyard update` sonucunu listele, kritik uygulamaları tek tek yükselt ve önceki sürümün nasıl geri alınacağını yanına yaz.
 
 ## Alternatifler
-- **Homebrew** — Rust dışındaki araçları da yöneteceksen.
-- **WinGet / Scoop** — Windows'ta geniş ve yerleşik paket kaynağı istiyorsan.
-- **Cargo** — Rust aracını kaynağından kendin derleyeceksen.
-- **mise** — Program katalogundan çok, proje başına belirli sürümleri yönetmek istiyorsan.
-- **Nix** — Bütün araç sürümlerini yeniden kurulabilir biçimde tanımlaman gerekiyorsa.
+
+- **[getfoss](https://star-signal.winternai.workers.dev/repos/getfoss/)** — Açık kaynak uygulamaları platforma göre listeleyen katalog.
 
 ## Karar özeti
 - ✅ **Kullan:** Bildiğin araçlara Rust alternatifi arıyor ve eksiklerini görerek denemek istiyorsan.

@@ -41,11 +41,12 @@ t3code doesn't build its own agent; it drives agents already installed and logge
 - **Scenario:** Version fragility → stay on the stable (`v0.1.x`) channel instead of nightlies; if a provider regression blocks your workflow, pin the version rather than blindly updating just to "stay current".
 
 ## Alternatives
-- **Codex desktop app / Claude Desktop** — if sticking to a single provider and official support is enough, and you don't need t3code's multi-agent and mobile layers.
-- **Conductor / Cursor** — if you want a local, single-user, desktop-centric multi-worktree workflow without mobile/remote control needs.
-- **herdr** — if you want to stay in the terminal; hosts agents in panes and monitors them with status badges, no GUI layer.
-- **omux** — if you want to stay on macOS with a native SwiftUI feel and a per-session worktree + PR panel; no Windows/Linux/mobile.
-- **Boards like Omnara / Vibe Kanban** — if you only want visibility into "which agent is in what state" without needing t3code's full control plane.
+
+- **[alma](https://star-signal.winternai.workers.dev/en/repos/alma/)** — GUI client that shows herdr coding agents as chats and is itself a multi-provider agent harness for desktop and phone.
+- **[cindy](https://star-signal.winternai.workers.dev/en/repos/cindy/)** — Open-source desktop and mobile client for Claude Code, Codex and Pi.
+- **[bento](https://star-signal.winternai.workers.dev/en/repos/bento/)** — An IDE that runs parallel coding agents in separate Git worktrees.
+- **[orca](https://star-signal.winternai.workers.dev/en/repos/orca/)** — An open-source agent IDE for running and managing multiple coding agents in parallel.
+- **[infinitary-apps](https://star-signal.winternai.workers.dev/en/repos/infinitary-apps/)** — A desktop app for coordinating multiple AI agents.
 
 ## Verdict summary
 - ✅ **Use:** If you manage multiple coding agents (especially Claude Code + Codex) in one place, want remote/mobile approval flows, want to pair git worktree + PR loops with agents, and value MIT licensing and forkability.

@@ -43,13 +43,12 @@
 - **Senaryo:** AI asistanı → **Nasıl kullanılır:** Üretilen strateji kodunu okumadan çalıştırma; backtest'i asistanın iddiasıyla değil kendi sonucunla doğrula.
 - **Senaryo:** Güncelleme → **Nasıl kullanılır:** Sürüm notlarını oku ve sabit tag'e geç; yeni sürümü önce ayrı bir volume/port üzerinde dene.
 
+Bir stratejinin geçmiş sonuçlarını incelerken her işlem gününde gerçekten erişilebilen verileri belirleyin. Açıklanma tarihi daha geç olan bir mali tabloyu önceki günlere taşımayın. İşlem görmeyen hisselerin ve eksik fiyatların nasıl işlendiğini örnek tarihler üzerinden kontrol edin.
+
 ## Alternatifler
-- **Qlib (Microsoft)** — A股 dahil çok pazarlı, olgun faktör/backtest altyapısı; arayüz ve AI asistan yok.
-- **Vibe-Trading (HKUDS)** — çok pazarlı platform + broker konnektörleri; LLM maliyeti ve karmaşıklık daha yüksek.
-- **freqtrade** — kripto tarafında gerçek yürütme; A股 kapsamı yok.
-- **backtrader / vectorbt** — kütüphane; kendi tezgahını kurmak istiyorsan daha esnek ama daha çok iş.
-- **聚宽 / 米筐 (JoinQuant, RiceQuant)** — bulut tabanlı A股 nicel platformlar; self-hosted istemiyorsan.
-- **daily_stock_analysis** — strateji değil günlük LLM analizi ve push; sistematik işlem yerine özet.
+
+- **[daily_stock_analysis](https://star-signal.winternai.workers.dev/repos/daily_stock_analysis/)** — LLM ile çok pazarlı hisse analizi yapıp her gün karar panosunu kanallara iten sistem.
+- **[Vibe-Trading](https://star-signal.winternai.workers.dev/repos/Vibe-Trading/)** — doğal dille araştırma, backtest ve (istersen) broker'a bağlı otonom işlem yapan açık kaynak trading çalışma alanı.
 
 ## Karar özeti
 - ✅ **Kullan:** A股 üzerine nicel strateji geliştirip backtest etmek, faktör taramak ve kendi sunucunda tek servisle izlemek istiyorsan; Çince dokümantasyonla baş edebiliyorsan.

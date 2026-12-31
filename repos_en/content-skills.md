@@ -43,11 +43,9 @@ A set of seven skills built for short-form video creators following the SKILL.md
 - **Scenario:** Team usage → **How to use:** clone the skills into your own repo, strip the ad sections, merge with your brand voice guidelines, and distribute a single version internally; leaving it on `npx skills add` means each teammate pulls a different version.
 
 ## Alternatives
-- **Your own prompt + weekly analytics CSV** — your own account's data is more valuable than generic "viral patterns"; if you already have the metrics, this repo is unnecessary.
-- **`last30days-skill`** (in archive) — answers "what's working right now" using real signals from the last 30 days; the better tool if you want fresh data instead of algorithm commentary.
-- **`marketingskills`** (in archive) — a broader 53-skill marketing library; better if short-form video isn't your sole focus and you want an actively maintained set.
-- **`humanizer`** (in archive) — a narrower, actively maintained alternative if your main goal is natural-sounding style and copy.
-- **Your own SKILL.md set** — take 2 of the 7 skills (hooks + ideas) and rewrite them around your own niche rules; the healthiest approach long-term.
+
+- **[hook-kutuphanesi](https://star-signal.winternai.workers.dev/en/repos/hook-kutuphanesi/)** — A guide to choosing among 82 Turkish opening patterns for X posts, YouTube titles and short videos.
+- **[instagram-agent-skill](https://star-signal.winternai.workers.dev/en/repos/instagram-agent-skill/)** — Score three Reels openings and turn the selected text into a timed sequence of scenes.
 
 ## Verdict summary
 - ✅ **Use:** You produce short-form video and don't have a ready-made "generate hook/script" workflow; you want to learn English-language content or US platform mechanics; or you want a free, file-based, forkable starting point.

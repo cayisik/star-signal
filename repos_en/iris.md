@@ -55,11 +55,8 @@ Iris Memory separates a one-time request for thinner lines from a lab rule. An a
 - **Scenario:** Expert review → **How to use:** Show anatomy and disease drawings to a researcher in that field. Check organ form and claims, not only visual neatness.
 
 ## Alternatives
-- **ggplot2** — If you will write every chart layer in R.
-- **Matplotlib** — If you want full reproduction in a Python data flow.
-- **PaperDraw** — If you will plan all figures in a LaTeX paper together.
-- **Plotly** — If you want to pick points and explore scientific charts on the web.
-- **BioRender** — If ready biology parts and diagrams without code are enough.
+
+- **[PaperDraw](https://star-signal.winternai.workers.dev/en/repos/PaperDraw/)** — An agent workflow for figures and tables in LaTeX papers.
 
 ## Verdict summary
 - ✅ **Use:** If you want scientific figures with sources and checking steps.

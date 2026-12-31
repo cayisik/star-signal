@@ -55,11 +55,8 @@ Bir uygulamanın tamamını buna taşımak zorunda değilsin. Var olan SwiftUI v
 - **Senaryo:** Geri dönüş → **Nasıl kullanılır:** Aynı ekranın standart sürümünü bir ay koru. Yeni işletim sistemi güncellemesinde Metal yüzeyi bozulursa kullanıcıyı tamamen bekletme.
 
 ## Alternatifler
-- **SwiftUI** — Standart form ve ayar ekranı hızlı yapılacaksa.
-- **AppKit / UIKit** — Olgun sistem bileşenlerinde ayrıntılı denetim yetiyorsa.
-- **MTKView** — Uygulamanın yalnız bir bölümü özel çizim olacaksa.
-- **Nuke** — Asıl takılma büyük resim yükleme ve önbelleğe almadan geliyorsa.
-- **Texture** — UIKit'te arka planda yerleşim yapan ağır listeler gerekiyorsa.
+
+- **[UiUi](https://star-signal.winternai.workers.dev/repos/UiUi/)** — UIKit’in arayüz modelini dört platforma taşıyan C++20 çatısı.
 
 ## Karar özeti
 - ✅ **Kullan:** Özel ve yoğun bir Apple arayüzü yapıyor, Metal kodunu uzun süre sürdürebilecek durumdaysan.

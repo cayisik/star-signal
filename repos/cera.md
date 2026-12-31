@@ -43,11 +43,11 @@ Cera, her proje için bir "tablet" tutar (`~/.cera/tablets/*.md`): kısa aktif b
 - **Senaryo:** Hassas veri ve yedek → **Nasıl kullanılır:** Yazıcıları duraklatıp `cera backup` al, geri yüklemeyi yeni home'da dene; şifrelemede yeni home ve iki home dizininin de dışında duran ayrı bir anahtar dosyası kullan ve plaintext orijinalin kaldığını hesaba kat, anahtarı ayrıca yedekle
 
 ## Alternatifler
-- **agentmemory** — hook'larla otomatik yakalama, viewer/audit ve olgun topluluk istiyorsan; karşılığında daemon/portlar ve çok daha geniş araç yüzeyi
-- **claude-mem** — yalnızca Claude Code için hafif çözüm yeterliyse; çok ajanlı MCP paylaşımı Cera'nın işi
-- **@modelcontextprotocol/server-memory** — resmi, tek dosyalık bilgi grafiği belleği yeterliyse; karşılığında brief/handoff/ısıl harita yok, basitlik kazanç
-- **Mem0 / Letta** — uygulamaya gömülü cloud/managed hafıza API'si istiyorsan; karşılığında yerel dosya denetimi ve MCP tablet akışı yok
-- **Düz Markdown (CLAUDE.md / AGENTS.md)** — tek ajan + tek repo, bağımlılıksız ve tam denetlenebilir çözüm yeterliyse; Cera ancak çok ajanlı tekrarlı açılışta kazandırır
+
+- **[agentmemory](https://star-signal.winternai.workers.dev/repos/agentmemory/)** — AI kodlama ajanlarına oturumlar arası kalıcı hafıza kuran yerel bellek sunucusu.
+- **[claude-mem](https://star-signal.winternai.workers.dev/repos/claude-mem/)** — ajan oturumlarını kaydedip AI ile sıkıştıran ve sonraki oturumlara ilgili bağlamı enjekte eden hafıza sistemi.
+- **[avenoxbeyin](https://star-signal.winternai.workers.dev/repos/avenoxbeyin/)** — Obsidian kasasını Claude Code / Codex için kaynak gösteren kalıcı hafızaya çeviren "ikinci beyin".
+- **[openwiki](https://star-signal.winternai.workers.dev/repos/openwiki/)** — Kod tabanınız için ajanların okuyacağı, kaynağa bağlı ve kendini güncelleyen Markdown wiki üreten CLI.
 
 ## Karar özeti
 - ✅ **Kullan:** Tek makinede birden çok MCP ajanını aynı projede dönüşümlü kullanıyor, her oturumda bağlamı yeniden anlatmak token/zaman yiyorsa ve pilotla başlayıp `doctor`/konsolla izleyeceksen; hafif, yerel, 4 araçlı ortak bellek istiyorsan.

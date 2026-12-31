@@ -55,11 +55,8 @@ Oyun yönü de var: basketbol topu yüzeylerden sekiyor, boya duvardan akıyor, 
 - **Senaryo:** Yayın → **Nasıl kullanılır:** Sayfayı `npm run build` ile statik klasöre çevir ve fotoğrafın paylaşım iznini kontrol et. Resim ile haritalar ziyaretçinin bilgisayarına iner.
 
 ## Alternatifler
-- **blender-anything** — Videodan daha ölçülü ve düzenlenebilir sahne istiyorsan.
-- **Meshroom** — Aynı nesnenin çok sayıda fotoğrafı varsa.
-- **Blender** — Bütün geometriyi elle kuracaksan.
-- **Depth Anything** — Önce kendi bilgisayarında derinlik haritası üretmen gerekiyorsa.
-- **Immersity AI** — Harita hazırlamadan fotoğraftan kısa hareketli görüntü almak yeterliyse.
+
+- **[open-scenes](https://star-signal.winternai.workers.dev/repos/open-scenes/)** — tek görselden etkileşimli WebGPU sahneleri.
 
 ## Karar özeti
 - ✅ **Kullan:** Tek fotoğrafla etkileşimli ışık ve küçük kamera hareketi denemek istiyorsan.

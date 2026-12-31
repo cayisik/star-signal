@@ -61,11 +61,7 @@ Görüşme sırasında konuşmayı yarıda kesip isteği değiştirdiğinizde ik
 
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/dominikbraun/antitype/blob/65582c621203494d7992ea0baf300fd8b4ef4f97/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık.
 
-## Alternatifler
-Bir iş yalnızca önceden tanımlı tek kısayol gerektiriyorsa avatar üretimi ve görüşme gecikmesi gereksiz maliyet getirebilir. LiveKit Agents tarafında ise görüşme altyapısını kendi ürününüze göre biçimlendirebilirsiniz. Antitype için asıl deneme, kullanıcı ekranın başında değilken hangi görevleri güvenle devredebileceğini anlamaktır.
-
-- **LiveKit Agents** — görüşme akışını kendiniz tasarlamak için.
-- **macOS Kestirmeler** — önceden tanımlı yerel görevler için.
+Avatarla görüşme denemesinde mikrofonu kapatıp telefon bağlantısını kesin. Mac üzerinde devam eden işlemlerin durumunu ayrıca kontrol edin.
 
 ## Karar özeti
 - ✅ **Kullan:** Apple Silicon Mac’te görüntülü görüşmeyle takip edebileceğin bir ajan prototipi istiyorsan.

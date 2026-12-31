@@ -43,14 +43,6 @@ Kronos, genel amaçlı zaman serisi modellerinden farklı olarak doğrudan finan
 - **Senaryo:** Backtest → **Nasıl kullanılır:** README'nin top-K örneğini başlangıç kabul et; komisyon, slippage ve pozisyon limiti ekle, farklı rejimlerde (2024 / 2025-1.yarı / 2025-2.yarı) ayrı ayrı ölç — topluluk raporu performansın rejime göre çöktüğünü gösteriyor.
 - **Senaryo:** Üretim kararı → **Nasıl kullanılır:** Çıktıyı tek başına sinyal yapma; başka bir özellik/sinyal katmanının girdisi olarak kullan ve pozisyon boyutunu bağımsız risk kurallarıyla sınırla.
 
-## Alternatifler
-- **Microsoft Qlib** — LLM/temel model değil, olgun nicel araştırma ve backtest altyapısı; "model değil sistem" arıyorsan.
-- **TimesFM / Chronos (Google, Amazon)** — genel amaçlı zaman serisi temel modelleri; finansal K-line'a özel değil ama daha çok doğrulanmış ve bakımlı.
-- **PatchTST / iTransformer / TFT** — klasik derin öğrenme tabanlı tahmin modelleri; daha küçük ve yorumlanabilir, pretrain avantajı yok.
-- **TradingAgents / Vibe-Trading** — tahmin modeli değil, LLM ajanlarıyla araştırma/backtest platformu; modelin yerine karar sürecini kurmak istiyorsan.
-- **freqtrade / backtrader** — sinyal değil yürütme ve backtest altyapısı; kendi sinyalini getirmek istiyorsan.
-- **FinGPT / FinBERT** — metin (haber, duygu) tarafı; fiyat patikası değil NLP sinyali arıyorsan.
-
 ## Karar özeti
 - ✅ **Kullan:** Finansal K-line temel modeli araştırmak, tokenizer + otoregresif mimariyi öğrenmek, kendi verinle fine-tune denemek veya küçük bir modelle (24.7M) hızlı prototip kurmak istiyorsan; çıktıyı doğrulama ve backtest disipliniyle kullanacaksan.
 - ❌ **Kullanma:** Hazır al/sat sinyali, garantili tahmin veya üretimde para yönetimi bekliyorsan; aktif bakım/güncelleme ve issue desteği arıyorsan; #422'deki normalizasyon/mean-reversion iddiasını kendi verinde test etmeye niyetin yoksa.

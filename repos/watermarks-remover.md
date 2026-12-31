@@ -37,12 +37,7 @@ Kendi içeriğinizde AI üretimi olduğunu ele veren izleri kaldırmak için tas
 - **Senaryo:** Servise erişilemeyen bulut/Cowork oturumu → **Nasıl kullanılır:** Tam servisi kurmaya zorlama; metin-only `clean-user-facing-text` bundle'ını yükle ve yalnızca metin kapsamıyla yetin.
 - **Senaryo:** İstatistiksel metin filigranı şüphesi → **Nasıl kullanılır:** Ajan yeniden yazımını istemeden önce anlamı koruyacak sınırlamayı belirt, sonra yeniden denetle ve çıktıyı insan gözüyle oku; "tamamen temiz" varsayma.
 
-## Alternatifler
-- **`clean-user-facing-text` (bu repo içinde)** — servis kurmadan yalnızca kendi metinlerinizi deterministik Katman A ile temizlemek yeterliyse
-- **EXIFTool gibi genel meta veri araçları** — yalnızca EXIF/XMP silmek yetiyorsa; C2PA ve AI metin izi kapsamı bekleme
-- **Manuel insan yeniden yazımı / düzenleme** — anlam bütünlüğü garantisi istatistiksel filigran kaldırılmasından önemliyse en güvenilir yol
-- **Kökeni koruyan doğrulama/beyan akışı** — içeriğin AI kökenini açıklamanız gerekiyorsa kaldırma yerine C2PA/SynthID doğrulaması ve beyanı seç
-- **Görünür filigran onarım araçları (örn. Snapseed Healing)** — yalnızca görünür logo/işaret silinecekse; bu repo görünmez AI köken izleri içindir, ikisi farklı işlerdir
+Bir dosyanın kaynağına ilişkin kayıtlar, arşiv düzeni ve kullanım izinlerinin takibi için önemli olabilir. Kendi çalışmanızın özgün kopyasını ayrı saklayın. Yayına hazırladığınız sürümde hangi değişiklikleri yaptığınızı, hangi uygulamaları kullandığınızı ve dosyanın kim tarafından onaylandığını kaydedin. Görseldeki renk profili, yön bilgisi ve açıklama alanları yayın sisteminde farklı amaçlara hizmet edebilir. Belgeyi hem kullandığınız düzenleyicide hem hedef görüntüleyicide açarak görünümünü karşılaştırın. Bir dosyanın içinden belirli bir işaretin okunamaması o çalışmanın nasıl üretildiğini kanıtlamaz. Kaynak beyanını ve gerekli atıfları yayın metninde ayrıca koruyun. Ekip teslimlerinde özgün dosyaya erişim yolunu da belirtin.
 
 ## Karar özeti
 - ✅ **Kullan:** Kendi içeriğinizden AI köken izlerini gizlilik amaçlı, yerel ve denetlenebilir biçimde temizlemek istiyorsanız; ajanın yazdığı dosyaları hook/pre-commit ile kapıya bağlayacaksanız; Claude Code/Codex/Cursor iş akışına skill olarak ekleyecekseniz.

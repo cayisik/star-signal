@@ -56,14 +56,6 @@ Günlük kullanım komut satırından başlar. `omega setup` sağlayıcıyı ve 
 - **Senaryo:** Bellek → **Nasıl kullanılır:** Aynı kişisel bilgiyi iki oturumda sor, sonra sil ve üçüncü oturumda gerçekten geri gelmediğini kontrol et.
 - **Senaryo:** Studio → **Nasıl kullanılır:** Yerel adresi internete açma; uzaktan bakmak için önce giriş ve şifreli bağlantı kur.
 
-## Alternatifler
-- **LangGraph** — Durum geçişlerini açıkça çizdiğin, daha yaygın bir çatı istiyorsan.
-- **Temporal** — Yapay zekâdan bağımsız, olgun dayanıklı iş akışı gerekiyorsa.
-- **Doğrudan model SDK'sı** — Tek istek ve birkaç araç işi çözüyorsa.
-- **Mastra** — TypeScript'te daha derli toplu ajan ve iş akışı araçları arıyorsan.
-- **CrewAI** — Python ile rol tabanlı ajan ekipleri yazacaksan.
-- **Inngest** — Ajan çatısı değil, olayla başlayan ve yeniden denenen arka plan işleri gerekiyorsa.
-
 ## Karar özeti
 - ✅ **Kullan:** TypeScript ile günlerce süren, olaylarla uyanan ve ortak bütçeli ajanlar geliştiriyorsan.
 - ❌ **Kullanma:** Tek model çağrısı yetiyorsa, Windows ana ortamınsa veya aylarca değişmeyen bir API arıyorsan.

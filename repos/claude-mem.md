@@ -53,10 +53,11 @@ Ajanların oturumlar arası bağlam kaybını çözmeyi hedefliyor. Ajan çalı�
 İlgili kaynak — [bunfig.toml](https://github.com/thedotmack/claude-mem/blob/ebc64221d3ad6179044cc97aecfdda150b4bd7c3/bunfig.toml).
 
 ## Alternatifler
-- **CLAUDE.md / AGENTS.md** — proje kökünde elle tutulan bağlam; sıfır bağımlılık, tam kontrol, otomatik değil.
-- **MCP memory sunucuları** — standart protokol üzerinden hafıza; satıcıdan bağımsız.
-- **mem0 / Letta (MemGPT)** — hafıza katmanı kütüphaneleri; daha kontrollü entegrasyon.
-- **Kendi not dosyaların + grep** — en yalın çözüm; ajan bağlamı elle yönetilir.
+
+- **[agentmemory](https://star-signal.winternai.workers.dev/repos/agentmemory/)** — AI kodlama ajanlarına oturumlar arası kalıcı hafıza kuran yerel bellek sunucusu.
+- **[avenoxbeyin](https://star-signal.winternai.workers.dev/repos/avenoxbeyin/)** — Obsidian kasasını Claude Code / Codex için kaynak gösteren kalıcı hafızaya çeviren "ikinci beyin".
+- **[cera](https://star-signal.winternai.workers.dev/repos/cera/)** — MCP ajanlarına kısa proje haritası, arşiv araması ve görev devri sunan yerel ortak bellek katmanı.
+- **[atel](https://star-signal.winternai.workers.dev/repos/atel/)** — Ajan oturumlarını proje bazında SQLite’a kaydeden araç.
 
 ## Karar özeti
 - ✅ **Kullan:** Uzun soluklu projelerde oturumlar arası süreklilik istiyorsan, gizlilik sınırlarını kendin tanımlayabiliyorsan ve ek token maliyetini göze alıyorsan.

@@ -58,11 +58,8 @@ Bileşenler bir fiille adlandırılmış, bu da seçimi kolaylaştırıyor: `Gla
 - **Senaryo:** Zor kontrol → **Nasıl kullanılır:** `GlassTabs` ve `GlassButtonGroup` parçalarını yalnız klavyeyle gez; odak halkasının cam üstünde açıkça göründüğünü doğrula.
 
 ## Alternatifler
-- **shadcn/ui** — Cam efekti değil, sade ve geniş bir form ve arayüz takımı istiyorsan.
-- **Radix UI** — Görünümü tamamen kendin çizeceksen ve yalnız erişilebilir davranış lazımsa.
-- **CSS `backdrop-filter`** — Basit bulanıklık yetiyorsa; ışık kırılması olmaz ama çok daha hafiftir.
-- **Motion** — Cam yerine yalnız akıcı geçiş ve yay hareketi istiyorsan.
-- **liquid-glass-react** — Tek bir cam sarmalayıcı yetiyor, bütün bileşen takımına ihtiyaç duymuyorsan.
+
+- **[astryx](https://star-signal.winternai.workers.dev/repos/astryx/)** — Meta'nın açık kaynak, tamamen özelleştirilebilir, ajanlara hazır React tasarım sistemi.
 
 ## Karar özeti
 - ✅ **Kullan:** React 19 ve Tailwind v4 kullanan bir arayüzde birkaç etkileşimi gerçek cam efektiyle öne çıkarmak istiyorsan.

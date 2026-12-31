@@ -42,12 +42,9 @@ An agent skill collection written by Jakub Krehel (jakub.kr and the Interfaces m
 - **Scenario:** Writing your own skill in this repo's format → use `AGENTS.md` and `scripts/lint.mjs` as the spec: a two-sentence opener, a calibration line, a `Before you finish` table, ≤30-word sentences, no mirrored text, and a version bump.
 
 ## Alternatives
-- **emilkowalski/skills** — Stronger on motion, animation, and "taste"; pick it when you want motion craft rather than broad interface review, accessibility/color/layout, and PR diff review.
-- **Vercel web-interface-guidelines** — A one-page a11y/UX rule list; a lighter alternative when you don't want installable agent procedures, measured audit reports, and browser-based fixes.
-- **anthropics/skills** — Official, document/artifact-heavy general skill set; choose it for general agent capabilities rather than interface quality.
-- **mattpocock/skills** — Engineering workflow (TDD, review, PR, grilling); prefer it when you target process discipline rather than the interface.
-- **W3C WCAG 2.2 + ARIA APG** — Primary reference; use it when you want to read accessibility itself as the source, not an agent layer and automated audit format.
-- **Your own project skill + design tokens** — Exact alignment with brand rules and full control; choose it if you are ready to carry the curation and auditing load yourself.
+
+- **[impeccable](https://star-signal.winternai.workers.dev/en/repos/impeccable/)** — Audit the visual hierarchy of an existing interface and apply targeted corrections with separate commands.
+- **[emilkowalski-skills](https://star-signal.winternai.workers.dev/en/repos/emilkowalski-skills/)** — 19 skills that teach agents animation and UI taste as rules.
 
 ## Verdict summary
 - ✅ **Use:** If you want to tie accessibility, layout, typography, color, UI, and motion review in a web/React product to one ranked report, catch interface regressions in PRs, and set up a rule-based quality bar from design to production. Since it's MIT, if you can vendor the `skills/` folder and feed it your own project's tokens, it more than delivers what teams expecting lint/CI discipline in their foundation are looking for.

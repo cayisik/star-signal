@@ -53,9 +53,10 @@ Playwright CLI lets an agent launch a real browser via terminal commands, inspec
 Related source — [playwright.config.ts](https://github.com/microsoft/playwright-cli/blob/030f1f2d2e9462631507ec8a4957d79d5f9ae5c5/playwright.config.ts).
 
 ## Alternatives
-- **Playwright Test** — for writing deterministic, version-controlled e2e tests that run in CI.
-- **Playwright MCP** — when a long-running agent loop, rich structural introspection, or a persistent browser context is the priority.
-- **Browser-use / other browser skills** — if you want a different agent integration or higher-level browser agenting.
+
+- **[jev-ultrafast](https://star-signal.winternai.workers.dev/en/repos/jev-ultrafast/)** — Fast web agent that selects from numbered page elements without looking at screenshots.
+- **[playwright-mcp](https://star-signal.winternai.workers.dev/en/repos/playwright-mcp/)** — Playwright browser automation over MCP.
+- **[ui-harness](https://star-signal.winternai.workers.dev/en/repos/ui-harness/)** — MCP control of Chrome and native Mac apps.
 
 ## Verdict summary
 - ✅ **Use:** If your coding agent needs to open a local/staging web app in a browser, test it, inspect it, and gather evidence.

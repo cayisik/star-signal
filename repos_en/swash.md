@@ -54,13 +54,6 @@ Use feels like a first-person game. Click to capture the mouse, then choose shov
 - **Scenario:** LFS check → **How to use:** Look at stone file size after cloning. A few hundred bytes of text mean the real model did not arrive.
 - **Scenario:** Sound → **How to use:** A browser may block audio before interaction. Keep an enable-sound button and make the experience clear without it.
 
-## Alternatives
-- **Three.js Water** — If you only need a moving water surface.
-- **watershed** — If you want a noninteractive nature film.
-- **Blender Mantaflow** — If you will prepare a controlled offline fluid scene.
-- **WebGL Water** — If Evan Wallace's smaller water example is enough to learn reflection.
-- **Taichi** — If you will study water and sand in Python with less focus on a browser show.
-
 ## Verdict summary
 - ✅ **Use:** If you want to study sand, water and sound together on a WebGPU device.
 - ❌ **Skip:** If you must support every browser or need scientific coastal simulation.

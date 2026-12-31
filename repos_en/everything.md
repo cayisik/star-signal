@@ -47,13 +47,7 @@ A monorepo launched by the Puter team aiming to "rewrite the world's software fr
 
 Related source — [dev/puter-localhost.mjs](https://github.com/HeyPuter/everything/blob/29453aee8ca22aa6128d7eb7a5e91353de000631/dev/puter-localhost.mjs).
 
-## Alternatives
-- **HeyPuter/puter** — the cloud OS/platform the apps run on; if you want to self-host Everything apps on your own infrastructure
-- **Nextcloud / OnlyOffice / Collabora** — mature, battle-tested self-hosted alternatives for office and collaboration
-- **AppFlowy / AFFiNE** — if a single open-source Notion/Miro-style workspace app is sufficient
-- **GIMP / Krita / Inkscape / Penpot / Kdenlive** — decades-mature tools for photo, vector, design, and video; safer than Everything as a "Photoshop alternative"
-- **LibreCAD / FreeCAD / OpenSCAD** — for CAD users needing community support and maturity
-- **Building just your own app** — if you have a single business need, a targeted library makes more sense than a 50-app monorepo
+Pick three applications from the suite and check the latest version and license in each upstream repository. Use sample documents to distinguish a successful launch from a successful import of your files.
 
 ## Verdict summary
 - ✅ **Use:** You want to inspect, fork, or use as a prototyping starting point the source code of MIT-licensed browser-based office/productivity apps; you are investing in the Puter ecosystem; or you want to contribute to a young, fast-moving project.

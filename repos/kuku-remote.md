@@ -59,10 +59,9 @@ Uzak masaüstünü geri getirdikten sonra kısa bir metin dosyasını yerel kopy
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/kukuvm/kuku-remote/blob/203defbb76e95fcc6083f8401c2e2d0ee57e734a/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [CHANGELOG.md](https://github.com/kukuvm/kuku-remote/blob/203defbb76e95fcc6083f8401c2e2d0ee57e734a/CHANGELOG.md), [CONTRIBUTING.md](https://github.com/kukuvm/kuku-remote/blob/203defbb76e95fcc6083f8401c2e2d0ee57e734a/CONTRIBUTING.md) ve [SECURITY.md](https://github.com/kukuvm/kuku-remote/blob/203defbb76e95fcc6083f8401c2e2d0ee57e734a/SECURITY.md).
 
 ## Alternatifler
-Bir sunucudaki derlemeyi takip eden geliştirici için tmux ile SSH çok az ek arayüz gerektirir. Uzak bilgisayardaki görsel hatayı bir kullanıcıyla aynı anda incelemek istediğinizde ekran paylaşımı öne çıkar. KuKu’yu değerlendirirken iki iş için ayrı istemci kullanmanın ekipte ne kadar destek yükü yarattığını ölçün.
 
-- **RustDesk** — mevcut RustDesk sunucunuza bağlanmak için.
-- **tmux + SSH** — yalnızca kalıcı kabuk oturumları için.
+- **[Reminal](https://star-signal.winternai.workers.dev/repos/Reminal/)** — her makinenin terminalini, pencerelerini ve masaüstünü tarayıcıdan canlı yönetmenizi sağlayan, port açmayan uzaktan erişim aracı.
+- **[tailremote](https://star-signal.winternai.workers.dev/repos/tailremote/)** — Tailscale veya LAN üzerinden masaüstünü herhangi bir tarayıcıda açan 0,5 MB'lık yerel uzak masaüstü sunucusu.
 
 ## Karar özeti
 - ✅ **Kullan:** Farklı cihazlardan hem masaüstüne hem terminale erişmek istiyorsan.

@@ -42,12 +42,9 @@ SoduWork, kodlama ajanı harness'larını (Pi, OpenCode, DeepSeek Harness, Qwen 
 - **Lisans ön kontrolü:** Kurumda Claude/Claude Code varsa güncel sürümü kullanma; MIT şartı varsa 2026-12-21 öncesi etiketli sürüme (v1.14.2) sabitlenip hukukla doğrula. MITNC'nin akış-aşağı (flow-down) maddesi türev ve yeniden dağıtımı da bağlar.
 
 ## Alternatifler
-- **Pi / OpenCode / Codex (tek başına)** — tek geliştiriciysen ve talep havuzu, inceleme, audit gibi yönetişim katmanına ihtiyacın yoksa
-- **n8n / Dify / Flowise** — görsel düğümlerle low-code ajan/otomasyon kurmak istiyorsan
-- **LangGraph / CrewAI** — çoklu ajan orkestrasyonunu kendi kodunun içine gömmek istiyorsan
-- **Temporal / Windmill** — dayanıklı, uzun süreli iş akışı motoru öncelikliyse
-- **Plane / Linear / GitHub Issues** — sadece talep–onay–iz kaydı yeterliyse, ajan katmanını ayrı tutacaksan
-- **OpenHands / Claude Code** — tek ajanlı otonom kodlama yeterliyse (Claude Code tercih edilecekse SoduWork lisansı zaten uygun değil)
+
+- **[openwaka](https://star-signal.winternai.workers.dev/repos/openwaka/)** — Ekip sohbetlerinden ortak dosya ve uygulamalarla çalışan yapay zekâ asistanı.
+- **[qm](https://star-signal.winternai.workers.dev/repos/qm/)** — Y Combinator'ın Slack ve web üzerinden ekipça çalışan çok kişilikli (multiplayer) ajan altyapısı.
 
 ## Karar özeti
 - ✅ **Kullan:** Küçük bir ekip veya ajanssan, birden çok harness/modeli tek çatıda kullanıp "kabul kriteri → bağımsız AI incelemesi → insan onayı" düzenini ve plugin tabanlı bilgi paylaşımını istiyorsan; self-hosted, denetlenebilir bir katman arıyorsan ve Anthropic/Claude dışı bir model yığınıyla çalışıyorsan.

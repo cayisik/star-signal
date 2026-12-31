@@ -41,11 +41,12 @@ herdr, terminalde çalışan kodlama ajanlarını (Claude Code, Codex, Cursor, O
 - **Senaryo:** Otomasyon yazarken yanlış pane'i kontrol etmemek → **Nasıl kullanılır:** Komut göndermeden önce `test "${HERDR_ENV:-}" = 1` ile herdr pane'i içinde olduğunu doğrula; ID'leri tahmin etme, `workspace create` / `tab create` / `pane split` yanıtlarındaki `.result` alanlarından oku.
 
 ## Alternatifler
-- **tmux** — Olgunluk, kararlılık ve her sunucuda hazır bulunma şartın varsa; ajan durumu tanıma ve bildirimlerden feragat edersin.
-- **Zellij** — Topluluk yönetimli, ticari baskısı olmayan ve daha oturmuş bir multiplexer istiyorsan; ajan-native API yok.
-- **cmux (manaflow-ai)** — macOS'ta Ghostty tabanlı *GUI* terminal, yerleşik tarayıcı ve dikey sekmeler istiyorsan; herdr terminal içinde TUI olarak kalır.
-- **Ghostty / WezTerm** — Multiplexer'a hiç ihtiyacın yoksa, sadece hızlı ve yapılandırılabilir terminal arıyorsan.
-- **Doğrudan ajan CLI'ları** — Tek ajanla, tek projede çalışıyorsan; orkestrasyon katmanı gereksiz yük olur.
+
+- **[cmux](https://star-signal.winternai.workers.dev/repos/cmux/)** — AI kodlama ajanları için Ghostty tabanlı macOS terminali.
+- **[harp](https://star-signal.winternai.workers.dev/repos/harp/)** — Claude Code ve Codex oturumlarını tek kenar çubuğunda izleyen macOS terminali.
+- **[omux](https://star-signal.winternai.workers.dev/repos/omux/)** — Mac'te Claude Code ve Codex oturumlarını filo halinde yöneten yerel terminal.
+- **[freemux](https://star-signal.winternai.workers.dev/repos/freemux/)** — Kodlama ajanlarını tek terminalden yöneten Rust aracı.
+- **[orca](https://star-signal.winternai.workers.dev/repos/orca/)** — birden fazla kodlama ajanını paralel çalıştırıp yönetmeye yarayan açık kaynak ajan IDE'si.
 
 ## Karar özeti
 - ✅ **Kullan:** Terminalde 2+ kodlama ajanını paralel çalıştırıyorsan, "hangi ajan takıldı" sorusu gününü yiyorsa, SSH ile uzak makinelere ajan koşturuyorsan ve pre-1.0 hızlı değişimi kaldırabiliyorsan.

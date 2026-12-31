@@ -48,12 +48,11 @@ Monid is a marketplace that lets AI agents access 2,000+ paid tools (web search,
 
 Related source — [DEVELOPMENT.md](https://github.com/monid-ai/monid/blob/20cc266742c9d6bf1da43eb99914817670899378/DEVELOPMENT.md).
 
+Before choosing a connector, check the provider’s terms for charges on failed calls and retries.
+
 ## Alternatives
-- **Composio** — If the agent needs to perform actions in a user's own apps (Gmail, HubSpot, etc.); Monid handles "buying data that isn't in anyone's account."
-- **Pipedream Connect** — If you want to embed per-user OAuth connection flows into your product.
-- **Arcade** — If you need per-user authorization and enterprise policy/self-hosting.
-- **treg** — Open-source counterpart; if private API registration and bringing your own credentials matter.
-- **Docker MCP Gateway / agentgateway** — If you want to put a single endpoint and audit log in front of MCP servers you already run.
+
+- **[treg](https://star-signal.winternai.workers.dev/en/repos/treg/)** — Let agents find tools, check call prices and run selected operations through one endpoint without handing out individual service keys.
 
 ## Verdict summary
 - ✅ **Use:** To expose your own API in an agent-accessible catalog, study its billing/schema patterns, or test the engine locally.

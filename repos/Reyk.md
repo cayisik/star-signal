@@ -46,11 +46,7 @@ Reyk, Noah Burney'in büyük x-yüksekliği sayesinde küçük boyutlarda okunak
 
 İlgili kaynak — [OFL.txt](https://github.com/nwah/Reyk/blob/a515c412cb86fc5ba0f924ed69aeec65b7b2f5bd/OFL.txt).
 
-## Alternatifler
-- **Inter** — olgun, her ekranda denenmiş nötr sans istiyorsan; değişken eksenleri ve Google Fonts'ta yerleşik, ama Reyk'in karakteri daha az
-- **Roboto Flex / Google Fonts değişken seti** — çok eksenli (kalınlık+genişlik) esneklik ve kurumsal destek gerekiyorsa; Reyk'in eğim ekseni bu ailelerde standart değil
-- **Geist Sans** — modern UI tipografisi ve paket ekosistemi istiyorsan; Reyk'in büyük x-yüksekliği daha yazısal bir duruş verir
-- **IBM Plex Sans** — kurumsal ve çok-uçlu (font superfamily) aile, uzun destek geçmişi gerekiyorsa; Reyk tek tasarımcı iskeleti aşamasında
+Küçük puntoda büyük İ, küçük ı ve sayıların yan yana geldiği bir Türkçe tabloyu önizleyin.
 
 ## Karar özeti
 - ✅ **Kullan:** Büyük x-yüksekliğinin küçük boyda okunabilirliğini sevdiysen; OFL-1.1 ile özgürce gömmek ve değişken kalınlık/eğimden yararlanmak istiyorsan v1.000'i indirip dene.

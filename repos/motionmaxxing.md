@@ -41,11 +41,12 @@ motionmaxxing, Claude Code veya `SKILL.md` okuyan herhangi bir AI ajanına harek
 - **Senaryo:** Sesli film → **Nasıl kullanılır:** `ELEVENLABS_API_KEY` ile `voice.py` → `sync.mjs` → `mix.py` (-14 LUFS / -1 dBTP) zincirini kurun; kısa sfx'lerde normaliser bozabildiği için kulağınızla kontrol edin
 
 ## Alternatifler
-- **LottieFiles/motion-design-skill** — film değil UI/ürün animasyonu (mikro etkileşim, easing token) gerekiyorsa
-- **Higgsfield motion design skill + MCP** — sahnenin kendisini AI ile üretmek (ücretli kredi) istiyorsanız; motionmaxxing video üretmez, HTML render eder
-- **motion-video-kit** — benzer süreç-skill'i; motionmaxxing'in görüşlü tarzı size uymuyorsa aynı iş akışına hafif alternatif
-- **Remotion (React)** — veri güdümlü, kod tabanlı videoyu mevcut JS/CI altyapınıza entegre etmek istiyorsanız
-- **After Effects + elle çalışma** — yayın kalitesi, karmaşık compositing ve tam kontrol gerekiyorsa (bu skill ile entegrasyon yok)
+
+- **[cinecode](https://star-signal.winternai.workers.dev/repos/cinecode/)** — Bir filmi sahne sahne kodlamak ve her karenin nasıl çizildiğini ajanla birlikte değiştirmek isteyenler için uygun.
+- **[cinetic](https://star-signal.winternai.workers.dev/repos/cinetic/)** — Kısa bir proje tarifinden yola çıkarak filmle birlikte sonradan değiştirebileceğiniz kaynak kodu da üretir.
+- **[openfilm](https://star-signal.winternai.workers.dev/repos/openfilm/)** — kodlama ajanını video ajanına çeviren, filmi HTML sayfaları ve düzenlenebilir film.html olarak yazan açık kaynak araç.
+- **[hyperframes](https://star-signal.winternai.workers.dev/repos/hyperframes/)** — HTML/CSS ile yazılan sayfaları deterministik MP4 videoya çeviren açık kaynak, ajan-öncelikli video render framework'ü.
+- **[motionscript](https://star-signal.winternai.workers.dev/repos/motionscript/)** — JavaScript ve TypeScript sahnelerini videoya dönüştüren komut satırı aracı.
 
 ## Karar özeti
 - ✅ **Kullan:** Claude Code (veya SKILL.md okuyan bir ajan) kullanıyorsanız ve hızlıca "karar verilmiş" görünümlü tanıtım filmleri üretmek istiyorsanız; yerel, ücretsiz, düzenlenebilir HTML çıktısı istiyorsanız; motion kurallarını öğrenmek veya QA gate'lerini ödünç almak istiyorsanız

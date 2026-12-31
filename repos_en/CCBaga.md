@@ -41,13 +41,7 @@ A macOS/Linux/Windows desktop toolkit consisting of two applications. **CCBaga-A
 - **Scenario:** Windows/macOS installation → **How to use:** Download only from official Releases; verify the source in Windows SmartScreen; move both apps to Applications on macOS.
 - **Scenario:** Maintenance → **How to use:** Back up identities/profiles before updating; read release notes, as the profile format can change.
 
-## Alternatives
-- **Official Claude app/CLI** — manage identities and sessions the official way; zero ToS risk.
-- **Separate user profile / OS user** — the supported way to isolate identities and browsers.
-- **Firefox Multi-Account Containers** — per-site session isolation; does not rotate fingerprints.
-- **Brave/Ghostery** — ad and tracker blocking; not identity management.
-- **1Password / pass** — credential vault; no session or fingerprint management.
-- **Legal counsel** — for regional access/account policy questions; no tool replaces that.
+Identify which account details the archive stores and who can access them. On shared machines, automatic backups or cloud sync may include the application data directory. Use a separate user profile without real account details for the review. Check which files remain after uninstalling. On managed devices, verify whether policy allows session data to move into another application. Document how deleting a local copy affects existing backups and how to close active sessions. Review access records if an archive was shared.
 
 ## Verdict summary
 - ✅ **Use it if:** You are only managing local identities/environments for your own account, have read the ToS and accept the risk, and use macOS Apple Silicon or Windows x64/Linux x86_64.

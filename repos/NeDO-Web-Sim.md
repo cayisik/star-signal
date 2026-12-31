@@ -54,13 +54,6 @@ Araç yalnız serbest bez değildir. Hareketli karakterin yüzeyi de dar kemer v
 - **Senaryo:** Cihaz listesi → **Nasıl kullanılır:** En az iki ekran kartı ailesi ve hedef telefonda beş dakika çalıştır. NaN uyarısı veya aşırı ısı görülürse sabit animasyona dön.
 - **Senaryo:** Teslim → **Nasıl kullanılır:** Ağ dosyaları, WGSL, kütüphane commit'i ve ayarları birlikte paketle. Kullanıcıya WebGPU yoksa boş canvas yerine video göster.
 
-## Alternatifler
-- **Rapier** — Yalnız kutu, araç ve katı cisim fiziği gerekiyorsa.
-- **Physika** — Hareketi Blender'da önceden hesaplayacaksan.
-- **Önceden hazırlanmış animasyon** — Kumaş kullanıcıya tepki vermeyecekse.
-- **ammo.js** — Daha eski ve yaygın tarayıcı fizik çözümüyle basit yumuşak cisim gerekiyorsa.
-- **Cannon-es** — Kumaş olmadan küçük Three.js oyununa hafif çarpışma eklemek yeterliyse.
-
 ## Karar özeti
 - ✅ **Kullan:** Masaüstü WebGPU sahnesinde gerçek zamanlı kumaş veya yumuşak cisim araştırıyorsan.
 - ❌ **Kullanma:** Quest'te kararlı fp32, WebGPU'suz cihaz veya mühendislik doğruluğu gerekiyorsa.

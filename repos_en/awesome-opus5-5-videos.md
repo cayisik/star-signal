@@ -52,10 +52,8 @@ It collects prompts used to generate short videos (motion graphics, explainers, 
 Related source — [data/videos.json](https://github.com/yihui-dev/awesome-opus5-5-videos/blob/100c705e2c724a3133ab9ed73326f15c6a2a769b/data/videos.json).
 
 ## Alternatives
-- **athemeroy/awesome-opus-5-5-videos** — analyzes 1,000+ videos with methodology and analysis docs; pick this if you want research/reports.
-- **Skillry (skillry.dev)** — use the site directly instead of the repo to watch originals alongside remakes and click to try them.
-- **X/Twitter search + your own archive** — for the freshest content with the clearest licensing, especially if you plan commercial use.
-- **gdl11/awesome-videos-prompt and forks** — duplicates of the same content; search noise rather than true alternatives.
+
+- **[opus-video-prompts](https://star-signal.winternai.workers.dev/en/repos/opus-video-prompts/)** — copy-paste prompt and case archive for generating videos with code using Claude Opus 5.5.
 
 ## Verdict summary
 - ✅ **Use:** If you are looking for quick inspiration, ready-made prompts, learning code-based animation, and a raw dataset for your own agent.

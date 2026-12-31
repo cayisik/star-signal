@@ -44,15 +44,6 @@ Converts Mermaid text into SVG without using Mermaid.js itself: it has its own p
 - **Scenario:** SSR → **How to use:** Generate SVG on the server with `render()` and compare hydration with `mount()` in the browser; test text measurement on labels with emojis/CJK (#124).
 - **Scenario:** Version management → **How to use:** Pin Pele to an exact version, run `npm test` + visual regression on updates; note the target Mermaid syntax version (12.1.0).
 
-## Alternatives
-- **Mermaid.js** — full ecosystem, plugins, and 1:1 Mermaid output; larger and slower.
-- **D2** — different diagram language, Go-based compiler; different layout and theming model.
-- **Graphviz** — powerful automatic layout; DOT language, not browser-friendly.
-- **PlantUML** — UML-focused, Java server; common in enterprise documentation.
-- **Kroki** — multi-diagram service (Mermaid, Graphviz, PlantUML…); self-hostable, extra service.
-- **draw.io / Excalidraw** — manual drawing and editing; not automatic rendering.
-- **Cytoscape.js / vis-network** — interactive network graphs; not static diagrams.
-
 ## Verdict summary
 - ✅ **Use:** If you want to keep Mermaid syntax while getting smaller/faster SVGs and CSS theming, care about security and size limits for user-supplied diagrams, can test visual differences against your own diagram set, and accept pinning versions on a fast-moving 1.x project.
 - ❌ **Skip:** If you require pixel-identical output to Mermaid.js, depend on Mermaid plugins/directives, want long-term API guarantees and multiple maintainers, cannot set up visual regression testing, or require identical accessibility/interaction behavior to Mermaid.

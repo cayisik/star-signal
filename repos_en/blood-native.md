@@ -40,11 +40,7 @@ Blood Native draws phone apps written in the new compiled Blood language straigh
 - **Scenario:** Checking the speed numbers → **How to use:** Reproduce them in a release build with `examples/bench`; expect the development JavaScript path to be slower by design
 - **Scenario:** Release builds → **How to use:** On a Mac run `npx expo run:ios`, on Android `npx expo run:android`; do not ship before trying a real phone
 
-## Alternatives
-- **React Native (Expo)** — if you want the mature ecosystem, thousands of libraries and real-device support; the trade-off is a JS engine and React render path setting the speed ceiling
-- **Flutter** — if you want one codebase for iOS/Android/web with a mature tool chain; it draws with its own engine, so the native-view feel is less direct than Blood Native's
-- **SwiftUI / Jetpack Compose** — if writing each platform natively is acceptable; you maintain two codebases
-- **ng-native (Coralogix)** — if you want Angular drawing native views through Fabric in TypeScript; no Blood to learn, but also none of Blood's speed
+Open the form on both platforms. Check focus with the keyboard visible and inspect the form contents after navigating back.
 
 ## Verdict summary
 - ✅ **Use:** If you want to learn Blood and try a React-free phone app with real native views and a slim release build via Expo — starting in a simulator and accepting alpha risk.

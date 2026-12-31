@@ -59,11 +59,7 @@ Satoshi Portal için dönemden bir tarih, tartışmalı bir görüş ve daha son
 
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/JusticeGate/satoshi-portal/blob/a7e4e20556443fb29b0529ff52bc5e22c694f75c/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [SECURITY.md](https://github.com/JusticeGate/satoshi-portal/blob/a7e4e20556443fb29b0529ff52bc5e22c694f75c/SECURITY.md).
 
-## Alternatifler
-Tarihsel bir alıntıya ihtiyacınız varsa yayımlanmış arşivden belge tarihini doğrulayın. Farklı küçük modellerin nasıl yanıt verdiğini araştırıyorsanız Ollama ile model seçimini kendiniz yapabilirsiniz. Portalın katkısı iki işi döneme özgü bir anlatı içinde buluşturmasıdır. Öğrencilerin arayüz ile kaynağı karıştırmadığından emin olun.
-
-- **Satoshi Nakamoto Institute** — yayımlanmış yazıları kaynaklarından incelemek için.
-- **Ollama** — yerel sohbet modelini kendiniz seçmek için.
+Arşiv yanıtlarıyla modelin doğaçlama yanıtlarını ayrı etiketleyin. Tarihsel bir iddiayı aktarırken dönemin özgün yazışmasında karşılığını arayın ve alıntıyı oradan doğrulayın.
 
 ## Karar özeti
 - ✅ **Kullan:** Bitcoin tarihini kurgusal bir sohbet üzerinden keşfetmek istiyorsan.

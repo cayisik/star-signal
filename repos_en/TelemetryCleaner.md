@@ -38,11 +38,7 @@ Detects data-collection components pre-installed by carriers/OEMs—such as `Sys
 - **Scenario:** Avoiding unintended breakage → **How to use:** Leave auto-clean off by default; if enabling it, add only packages already verified for your device to the auto-clean list.
 - **Scenario:** Checking device compatibility → **How to use:** Read the model/ROM entries in `docs/user-feedback.md` and open issues before uninstalling; for unlisted packages, attach your device model, ROM version, and error text to an issue.
 
-## Alternatives
-- **Canta (samolego)** — Shizuku-based and focused on removing a wide range of pre-installed apps with "bloat" recommendations; however, it also warns of bootloop/factory-reset risk on critical packages and isn't specialized in carrier telemetry like this project
-- **ADB (`pm uninstall --user 0`)** — if one-off manual CLI commands are enough and connecting to a computer isn't an issue
-- **`pm disable-user` / freezing tools (within what the OEM's ADB/Shizuku allows)** — if you only want to disable packages, though some ROMs refuse to disable system packages
-- **Root-based debloat tools (e.g., Magisk modules)** — if you want broader control on an already-rooted device; this project's Root mode covers similar ground
+Keep the model code, software version and original package list. Similar package names may serve different purposes on regional variants of the same brand. Review the documented role for your device before acting on a name. Check notifications and system updates over both Wi-Fi and mobile data when evaluating a change. Identify a manufacturer-supported recovery method in advance. After a major update, compare package changes before reusing a previous list.
 
 ## Verdict summary
 - ✅ **Use if:** You use a Chinese-market Android phone and want to detect and reversibly remove carrier/OEM telemetry components without Root; you can set up Shizuku and have verified your device model in the community test logs.

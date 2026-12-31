@@ -42,11 +42,10 @@ A "skill" package installed into AI agents that can read files and run commands 
 - **Content publishing:** Supply your own script and voice; avoid uploading raw agent output as-is to stay clear of YouTube/TikTok reused-content policies and AI-content disclosure rules.
 
 ## Alternatives
-- **doorlessai/explainer-video** — if you want 3D Three.js/WebGL scenes, data visualization, or repo promo videos (sister project by the same team)
-- **Remotion / Manim** — if you prioritize hand-coding every frame, full control, and reproducibility
-- **VideoScribe / Doodly** — if you want a GUI, no-code commercial tool strictly for whiteboard animation
-- **InVideo AI / Autoshorts** — if template-driven, end-to-end SaaS UIs and subscriptions are enough
-- **Google Flow / Kling directly** — if you only want Mode A videos without an agent-skill middle layer
+
+- **[explainer-video](https://star-signal.winternai.workers.dev/en/repos/explainer-video/)** — A coding agent skill for narrated explainer videos.
+- **[explainroo](https://star-signal.winternai.workers.dev/en/repos/explainroo/)** — Coding agent workflow for generating narrated explainer videos and product demos using local tools.
+- **[yumurta-stili](https://star-signal.winternai.workers.dev/en/repos/yumurta-stili/)** — Code-generated vertical Shorts in a measured style featuring 2D egg-headed characters in a 3D world.
 
 ## Verdict summary
 - ✅ **Use if:** You use a strong coding agent like Codex/Claude Code, want to consistently produce stickman explainer videos for a faceless channel, and want local Style B rendering without paying video-model credits plus 20 styles to experiment with.

@@ -40,12 +40,6 @@ Our Free Model (OFM), DeepSeek Harness (DSH) içinde eklenti olarak, masaüstü 
 - **Token bütçesini ayarla:** Düşünme ve yanıt aynı çıktı bütçesini paylaştığından bazı modellerde 60-70 sn sessizlik ve boş yanıt görülebilir; tek çağrı çıktısını 16K üstüne çıkar ya da `reasoning: false` kartlı modele geç.
 - **Güncelleme uyarısını bekleme:** v3.2.0/3.1.5 ana süreç kilitlenmesini v3.2.1 düzeltiyor; kilitlenme olursa süreci kapatıp güncel sürümle yeniden açılış yap.
 
-## Alternatifler
-- **9Router / OmniRoute** — DSH'a gömülü ücretsiz hatlardan çok, bağımsız çok-sağlayıcı yerel proxy ve MCP yönlendirmesi istiyorsan
-- **Resmi sağlayıcı API'leri (OpenRouter, Groq, Cerebras vb.) doğrudan** — gizlilik, kota ve SLA sözleşmesi senin kontrolünde olmalıysa; OFM bunları da zaten toplama hat olarak bağlayabiliyor
-- **OpenCode / Kilo'nun kendi resmi istemcileri** — ücretsiz havuzlara aracısız, resmi şekille erişmek yeterliyse
-- **LiteLLM gibi kendi barındırdığın olgun ağ geçitleri** — üretim ve hassas veriyle çalışacaksan, izlenebilir sözleşmeli bir yönlendirme katmanı için
-
 ## Karar özeti
 - ✅ **Kullan:** DSH kullanıyorsan ve anahtarsız ücretsiz modellerle hızlı deneme, mevcut abonelik kotalarını birleştirme ve yerel tek-API ile çoklu araç çalıştırma istiyorsan; hassas olmayan kodda, izole profilde ve kendi anahtarlı yedekli düşüş zinciriyle.
 - ❌ **Kullanma:** Üretim, müşteri verisi veya ticari sır içeren işlerde; ücretsiz hattı kalıcı ana kaynak sayıyorsan; EAC üzerinden gizli içerik gönderiyorsan; şirket lisans uyumu için net MIT/SPDX onayı arıyorsan; macOS'ta imzalı, resmi desteklenen bir derleme şartsa.

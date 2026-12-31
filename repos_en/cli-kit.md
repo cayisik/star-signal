@@ -40,12 +40,6 @@ cli-kit offers ready-made visual pieces for your terminal UI: 44 loading states,
 - **Scenario:** Using it without forcing your own terminal font → **How to use:** When you only need text, print `bar(style, ratio)` yourself (same line with `\r`); take the frames from `spinners.json` to reproduce the look in another language
 - **Scenario:** First try → **How to use:** Clone the repo and watch everything with `python3 cli_kit.py` (or `node bars.js`); carry the style you like into your project as a single copied file, adding toys later if at all
 
-## Alternatives
-- **tqdm** — if the standard, mature progress bar installed everywhere is enough in Python; agent spinners, cards and Node/Rust parity are in cli-kit
-- **indicatif / spinoff (Rust), ora (Node)** — if you want a mature spinner library deepened in a single language; identical frames across three languages and agent state sets are in cli-kit
-- **Rich (Python)** — if you want the whole terminal surface: tables, panels and rich formatting; cli-kit is lighter as a single-purpose visual collection
-- **halo / cli-spinners (Node ecosystem)** — if you only need a list of spinner frames; progress bars, charts and agent cards are in cli-kit
-
 ## Verdict summary
 - ✅ **Use:** If you want to add ready, three-language-consistent spinners and bars showing thinking/permission/finish states to an agent CLI or your scripts, and animation switching itself off in logs and CI is enough for you.
 - ❌ **Skip:** If you must pin installs to a versioned package registered on PyPI/npm; if you would make this single-maintainer, five-day-old repo the only visual layer of a critical production CLI; or if Rust parity is a must (many pieces are missing there).

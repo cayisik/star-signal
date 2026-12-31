@@ -47,12 +47,7 @@ Claude Code'un ürettiği görselleri ve ekran kayıtlarını, kitty grafik prot
 
 İlgili kaynak — [PRIVACY.md](https://github.com/iamumeransari/claude-show-your-work/blob/af6e50f4fea69b02f1d598823a2f3df8adc9517a/PRIVACY.md).
 
-## Alternatifler
-- **Playwright Trace Viewer / HTML raporu** — tarayıcı tabanlı QA tercih ediliyorsa: olgun ve kalıcı, ama terminalde değil
-- **iTerm2 imgcat** — iTerm2 kullanıyorsan sadece görsel göstermek için (bu eklenti iTerm2'de çalışmaz)
-- **kitty icat / chafa / viu** — Claude entegrasyonu olmadan terminalde hızlı görsel önizleme
-- **Anthropic'in yerleşik desteği (beklemede)** — claude-code issue #2266; native destek gelirse eklentinin bir bölümü gereksizleşebilir
-- **Manuel akış (OS ekran görüntüsü + Preview)** — kurulumsuz basit çözüm, ama QA otomasyonu yok
+Görseli paylaşmadan önce ekranın kenarlarında açık proje adları ve özel bildirimler kalmadığını kontrol edin.
 
 ## Karar özeti
 - ✅ **Kullan:** Claude Code'u Ghostty/kitty/WezTerm/Warp gibi kitty protokolü destekleyen bir terminalde kullanıyorsan ve UI/QA işlerini terminalden çıkmadan görmek istiyorsan (özellikle frontend + Playwright akışlarında)

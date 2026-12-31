@@ -52,12 +52,7 @@ Her iş parçacığının kendi alanı ve bütçesi vardır. Bir parçacığın 
 - **Senaryo:** ARM → **Nasıl kullanılır:** #12'deki tutma ayarını kendi makinende iki değerle sına. x86 bilgisayardaki en iyi sayıyı sunucuya aynen taşıma.
 - **Senaryo:** Geri dönüş → **Nasıl kullanılır:** Ayırıcıyı derleme seçeneğine bağla. Canlıda bellek artarsa kod değiştirmeden eskisine dönen ikinci dosyayı hazır tut.
 
-## Alternatifler
-- **mimalloc** — Windows dahil daha geniş sistem desteği ve olgun kullanım arıyorsan.
-- **jemalloc** — Uzun çalışan sunucularda ayrıntılı bellek profili gerekiyorsa.
-- **Sistem malloc'u** — Bellek ayırma ölçümde darboğaz çıkmadıysa.
-- **snmalloc** — Belleğin bir iş parçacığında alınıp başkasında bırakıldığı düzen ağırlıktaysa.
-- **tcmalloc** — Büyük sunucu uygulamalarında ayrıntılı profil ve yaygın kullanım arıyorsan.
+Belleği isteyen ve serbest bırakan iş parçacıklarını ayrı tuttuğunuz bir yük hazırlayın. Her iki taraftaki tepe kullanımını ölçüp bütçenin ne zaman geri kazanıldığını gözleyin.
 
 ## Karar özeti
 - ✅ **Kullan:** Linux veya BSD üzerinde C++23 kullanıyor ve kendi iş yükünle karşılaştırma yapabiliyorsan.

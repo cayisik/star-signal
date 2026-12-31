@@ -39,13 +39,7 @@ m3e-canvas, gerçek Material 3 Expressive bileşenleriyle (buton, FAB, kart, alt
 - **Yedekleme:** Her oturum sonunda Projects → Export all ile JSON yedeği al; paylaşım için "share link" yerine JSON dosyasını da sakla, çünkü veri tarayıcı deposunda.
 - **Prompt kalitesi:** Prompt'u kopyalamadan önce düzenle; her parçanın davranış notunu ("bu buton sepete ekler") doldur ki ajan tahmin yürütmesin. Model seçiminde brief'in uzunluğunu gözet.
 
-## Alternatifler
-- **Google Stitch / Figma Make** — daha görsel, hazır UI üretimi ve ekip işbirliği istiyorsan (bulut bağımlılığı ve hesap şartıyla)
-- **Figma (M3 kit'leriyle)** — gerçek tasarım dosyası, geliştirici teslimi ve ekip çalışması ana ihtiyaçsa
-- **matraic/m3e** — bu reponun README'sinde de önerdiği, Material 3 Expressive'i Lit web bileşenleri + React bağları olarak sunan kütüphane; taslak değil doğrudan kodla geliştirmek istiyorsan
-- **Beer CSS** — Material Design 3'ü düz CSS çatısı olarak kullanmak istiyorsan
-- **Excalidraw / tldraw** — Material'e özel bileşen gerekmiyorsa, sadece hızlı wireframe ve akış şeması yeterliyse
-- **Elle yazılmış prompt / Markdown spec** — bağımlılıksız, tamamen metin tabanlı brief yeterliyse
+Çizdiğiniz ekranı yeniden üretirken istemdeki bileşen sırasını ve boşlukları kontrol edin. Uzun metinle ikinci bir örnek hazırlayarak düğmelerin dar ekranda nasıl yerleştiğini karşılaştırın.
 
 ## Karar özeti
 - ✅ **Kullan:** Material 3 (özellikle Expressive) bir Android/web uygulamasını AI kodlama ajanına tarif edeceksen; ekran ve akışı görsel kurup prompt'a çevirmek işini hızlandıracaksa; kurulum/hesap istemeyen, tarayıcıda çalışan hafif bir taslak aracı arıyorsan; ajanı MCP ile tasarım sürecine katmak istiyorsan.

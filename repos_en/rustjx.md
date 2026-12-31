@@ -55,13 +55,6 @@ Two engines can run React on the server. V8 is described for busier sites and Bo
 - **Scenario:** Adding packages → **How to use:** Check that a Node package works on the server. Load a chart needing `window` only in the browser.
 - **Scenario:** Release → **How to use:** Keep old and new programs together. Test health, slow data and error pages before moving traffic, and return to the older file if needed.
 
-## Alternatives
-- **Next.js** — If a React team wants broader packages and hosting support.
-- **Leptos** — If you will write the interface in Rust too.
-- **Axum + simple HTML** — If a few pages do not need React.
-- **Inertia.js** — If you want React screens in an existing server app without a separate API.
-- **Dioxus** — If you want web and desktop interfaces written in Rust.
-
 ## Verdict summary
 - ✅ **Use:** If you want Rust data and a React interface in one program and can accept a young framework changing.
 - ❌ **Skip:** If you need trouble-free Windows development, a broad plugin ecosystem or a stable long-term API.

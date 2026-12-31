@@ -54,13 +54,6 @@ Version 0.8 also adds voice phone control, but this requires a small Bluetooth b
 - **Scenario:** Bridges → **How to use:** Connect an empty test calendar first. After seeing the event and approval, consider a real account, and remove access at Google too when unused.
 - **Scenario:** Crash → **How to use:** Report model, phone, iOS version and free space. Reproduce with an invented question rather than adding a private chat screenshot.
 
-## Alternatives
-- **PocketPal AI** — If you want simpler trials with many GGUF models.
-- **MLX Swift** — If you will add a local model to your own app.
-- **A cloud chat app** — If storage is short and the best answer matters more.
-- **Locally AI** — If trying small models through a ready App Store app is enough.
-- **LLM Farm** — If you want to change and compare many GGUF settings by hand.
-
 ## Verdict summary
 - ✅ **Use:** If you have a recent iPhone with plenty of space and want to try offline models.
 - ❌ **Skip:** If your phone is old or full, or you expect flawless long code or a settled App Store app.

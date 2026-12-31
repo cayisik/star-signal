@@ -39,12 +39,7 @@ NectarLink brings your Android phone's notifications, messages, calls, clipboard
 - **Connection issues:** Run Connection Doctor first; verify same Wi-Fi/Tailscale/USB and local firewall rules. Switch to USB or Tailscale if your router blocks direct peer-to-peer connections.
 - **Nix users:** Pin the release tag with `nix run github:thtbee/nectarlink/v0.1.7` and accept the flake config for Cachix binaries; when building from source on Linux, install FFmpeg dev libraries for screen encoding and `v4l2loopback` for webcam support.
 
-## Alternatives
-- **Microsoft Phone Link** — if Windows + Android alone is enough and you want official store-signed distribution; narrower feature set.
-- **KDE Connect** — if notifications, clipboard, files, and media control are enough; more mature and lightweight, though it lacks app windows/screen mirroring.
-- **LocalSend** — if you only want reliable file/text sharing; no accounts or pairing required, and works across all platforms including iOS.
-- **scrcpy** — if your priority is strictly screen mirroring and ADB phone control; doesn't offer notification/file/clipboard integration.
-- **iPhone users** — since NectarLink only supports Android, look to Phone Link (iOS) or LocalSend instead.
+Start pairing with a file transfer. Enable clipboard and notification access separately to see which information reaches the computer. Check whether a test message remains legible on the desktop while the phone is locked. Unpair before leaving a shared machine and check whether reconnecting requires fresh permission. Review local copies of downloaded files separately.
 
 ## Verdict summary
 - ✅ **Use:** If you want comprehensive, local, account-free integration between Android and Windows/Linux (macOS preview); if you accept unsigned installer/sideloaded APK warnings and early-project risk; if you're ready to try a fast-moving open-source tool.

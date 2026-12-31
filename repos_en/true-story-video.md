@@ -53,12 +53,11 @@ Delivery has two parts: an MP4 to watch and an editing archive with clean pictur
 - **Scenario:** Edit archive → **How to use:** Open the ZIP elsewhere, change one subtitle and try an MP4. File count alone does not prove the archive works.
 - **Scenario:** Publishing → **How to use:** Check once more with news sources for real people, attacks or health. Mark synthetic voice and reconstructed parts.
 
+Map each date and place in the narration to a page in the source material. Compare photo dates with event dates. Label later images on screen. Watch the final cut with sound to catch visuals moved under the wrong sentence. Store image permissions alongside each source.
+
 ## Alternatives
-- **MotionHarness** — If you want motion graphics rather than a photo documentary.
-- **CapCut** — If your text and images are ready and you will edit by hand.
-- **DaVinci Resolve** — If you want to control final color, sound and editing yourself.
-- **Descript** — If you want to cut recorded speech like text and publish it.
-- **Tella** — If turning screen or camera recording into a quick explanation is enough.
+
+- **[explainer-video](https://star-signal.winternai.workers.dev/en/repos/explainer-video/)** — A coding agent skill for narrated explainer videos.
 
 ## Verdict summary
 - ✅ **Use:** If you want editable short documentaries about real events and will check research and licenses.

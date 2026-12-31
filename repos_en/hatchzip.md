@@ -64,9 +64,8 @@ Related source — [Cargo.toml](https://github.com/xevrion/hatchzip/blob/2753623
 **Scope.** We inspected [README.md](https://github.com/xevrion/hatchzip/blob/27536235376a2b27e1c39be5b1e1d3b1bf36024d/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [CHANGELOG.md](https://github.com/xevrion/hatchzip/blob/27536235376a2b27e1c39be5b1e1d3b1bf36024d/CHANGELOG.md), [CONTRIBUTING.md](https://github.com/xevrion/hatchzip/blob/27536235376a2b27e1c39be5b1e1d3b1bf36024d/CONTRIBUTING.md) and [ROADMAP.md](https://github.com/xevrion/hatchzip/blob/27536235376a2b27e1c39be5b1e1d3b1bf36024d/ROADMAP.md).
 
 ## Alternatives
-- **7-Zip** — ubiquitous, mature extractor when you want to keep a copy of the archive.
-- **PeaZip** — for multi-format, cross-platform GUI and traditional extraction workflows.
-- **unzip / tar** — for simple ZIP/tar tasks on Unix when you have sufficient disk space.
+
+- **[Rustyrar](https://star-signal.winternai.workers.dev/en/repos/Rustyrar/)** — an archive manager with previews for Windows, Linux and macOS.
 
 ## Verdict summary
 - ✅ **Use:** If you don't have enough free space to match the archive size and accept the archive being consumed during extraction to save space; use an up-to-date release and keep a backup.

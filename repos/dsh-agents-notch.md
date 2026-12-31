@@ -43,13 +43,6 @@ Ekranın üstünde, her zaman üstte duran küçük bir "çentik" (notch) açıy
 - **Rahatsız edici uyarılar:** Yalnızca soru/hata bildirimi istiyorsanız `alerts: needs-you`; tamamen sessizlik için `off`. `hoverMode: ghost` ve `holdMs: 1600` varsayılanları çoğu kişi için doğru denge.
 - **Çevrimdışı/kurumsal kurulum:** `autoDownload: false` + `tools/install-window.ps1` ile pencereyi elle koyun veya `downloadUrl` ile aynaya yönlendirin; imzasız ikili olduğu için SmartScreen onayını önceden planlayın.
 
-## Alternatifler
-- **dsh-desk-pet** — macOS'ta aynı ihtiyacı (ajan durumunu masaüstünde görmek) gerçek bir macOS penceresiyle karşılıyor; Windows çentiği yerine macOS'ta bunu kullanın.
-- **dsh-hud** — uygulama içinde kalıp oturum, model, token ve bağlam bilgisini panelde görmek istiyorsanız; masaüstü katmanı ve "beni bekliyor" uyarısı yok.
-- **dsh-better-sidebar** — kenar çubuğunda görev/alt ajan topolojisini ve arka plan işlerini izlemek için; uygulama önde değilken görünmez.
-- **dsh-status-rotator** — yalnızca durum satırını kozmetik olarak değiştirmek istiyorsanız; işlevsel durum bilgisi üretmez.
-- **DSH'nin kendi oturum listesi** — tek oturumla çalışıyorsanız veya pencere değiştirmek sizin için sorun değilse ek katman gereksiz.
-
 ## Karar özeti
 - ✅ **Kullan:** Windows 10/11 x64'te, aynı anda birden çok DSH oturumu çalıştırıyorsan ve "hangi oturum beni bekliyor" sorusunu pencere değiştirmeden yanıtlamak istiyorsan.
 - ❌ **Kullanma:** macOS veya Linux kullanıyorsan (destek yok); kurumsal ortamda imzasız ikili çalıştırmak yasaksa; DSH iç arayüzlerine bağlı bir eklentinin sürüm garantisi olmadan kurulmasını istemiyorsan; ya da tek oturumla çalışıyorsan.

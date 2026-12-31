@@ -51,11 +51,6 @@
 
 İlgili kaynak — [SKINS.md](https://github.com/anneheartrecord/dsh-desk-pet/blob/18bfb38316e5e4fe64f3c1fa50c5dd520776cfae/SKINS.md).
 
-## Alternatifler
-- **DSH'nin kendi oturum/ilerleme göstergesi** — yalnız "çalışıyor mu, bitti mi" yeterliyse pencere açmaya gerek yok.
-- **macOS bildirimleri / menü çubuğu araçları (SwiftBar vb.)** — ajan bitince uyarı almak istiyorsan daha az yer kaplar.
-- **Terminal bildirimi (`printf '\a'`)** — en hafif çözüm; görsel değil ama sıfır kurulum.
-
 ## Karar özeti
 - ✅ **Kullan:** macOS'ta günlük DSH kullanıyorsan, ajan durumunu göz ucuyla görmek istiyorsan ve 183 MB'lık klonu sorun etmiyorsan.
 - ❌ **Kullanma:** Linux/Windows'ta çalışıyorsan, başsız/CI ortamındaysan veya açılışı düşüren hata kapanmadan üretim profiline kurmayı düşünüyorsan.

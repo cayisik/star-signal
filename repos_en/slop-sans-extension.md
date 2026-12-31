@@ -39,11 +39,7 @@ Slop Sans Everywhere shows every web page in your browser in the Slop Sans typef
 - **Scenario:** Deciding whether a phrase really is a cliché → **How to use:** Do not treat the squiggle as evidence; read the phrase in context and make the sentence concrete instead of deleting it because it is on the list
 - **Scenario:** Nothing happens on a local file → **How to use:** Open the extension's Details and turn on "Allow access to file URLs"; Chrome's own pages and the Web Store are off-limits to extensions by design
 
-## Alternatives
-- **The Slop Sans font itself (context-dot-dev/slopsans)** — if you want the same squiggles in your own documents without an extension; it does not repaint every page in the browser, so it only marks documents you prepare
-- **Wikipedia's "Signs of AI writing" list** — if checking one text by hand is enough; this list is also the extension's source, but it draws no automatic squiggles
-- **LanguageTool / writing assistants** — if you want grammar and suggestions; Slop Sans targets cliché phrasing, while those tools correct generally but do not flag the "AI flavour"
-- **The browser's built-in spellcheck** — if all you need is misspellings marked; its squiggle is the same red, so switching the extension off removes the mix-up
+Review your prose separately from quotations. Preserve the original wording of direct quotes when revising highlighted phrases. Disable the extension and reload to distinguish its markings from the page’s own emphasis.
 
 ## Verdict summary
 - ✅ **Use:** If you want to catch cliché phrasing in your own and others' writing by eye, accept loading it by hand in Developer mode, and will treat the squiggle as a warning rather than proof.

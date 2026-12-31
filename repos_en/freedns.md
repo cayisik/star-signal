@@ -55,13 +55,6 @@ The main difference is that users manage records, not their own name servers. Th
 - **Scenario:** Handover → **How to use:** Do not open with one administrator. Give a second person access, share approval rules and add domain renewal to the project calendar.
 - **Scenario:** Small community → **How to use:** Allow only A and CNAME records for the first month and discuss TXT requests by hand. Learn which uses are needed, then widen the rules.
 
-## Alternatives
-- **PowerDNS-Admin** — If you want an administrator DNS panel rather than community requests.
-- **DNSControl** — If you will keep your own records as code in Git.
-- **The Cloudflare dashboard** — If you only manage a few domains yourself.
-- **PowerDNS** — If you want your own authoritative DNS server rather than subdomain requests.
-- **afraid.org FreeDNS** — If a ready subdomain service is enough without running the system.
-
 ## Verdict summary
 - ✅ **Use:** If you hand out subdomains to a community and want a person to review every request.
 - ❌ **Skip:** If you need instant registration, NS delegation, a Turkish interface, or a service that needs no upkeep.

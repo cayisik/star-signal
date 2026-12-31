@@ -47,13 +47,10 @@ HKU Data Intelligence Lab'ın (HKUDS) geliştirdiği, finans sorularını çalı
 - **Senaryo:** Güvenlik → **Nasıl kullanılır:** Broker anahtarlarını ortam değişkeni/secret store'da tut, SECURITY.md'deki resmî kanal listesine bak, sahte token/davetleri yok say.
 
 ## Alternatifler
-- **TradingAgents (TauricResearch)** — daha dar kapsamlı, çok ajanlı analiz ve tartışma odaklı; hafif ve okunabilir bir referans arıyorsan.
-- **Microsoft Qlib** — LLM'siz, olgun nicel araştırma ve backtest altyapısı; ciddi alfa araştırması yapacaksan.
-- **FinRobot (AI4Finance)** — kurumsal finansal analiz raporu ve ajan akışları istiyorsan.
-- **OpenBB** — veri ve araştırma platformu; ajan katmanı olmadan veri toplamak için.
-- **NautilusTrader** — yüksek performanslı, olay tabanlı execution ve backtest; LLM katmanı istemiyorsan.
-- **freqtrade / backtrader** — kripto veya basit strateji backtest'i için daha küçük ve öğrenilebilir.
-- **day-trader-skill** — Claude içinde hafif, kurulumsuz gün içi işlem checklist'i; platform kurmak istemiyorsan.
+
+- **[freqtrade](https://star-signal.winternai.workers.dev/repos/freqtrade/)** — kripto borsalarında backtest, optimizasyon ve canlı işlem yapan olgun açık kaynak bot.
+- **[tick-stock-panel](https://star-signal.winternai.workers.dev/repos/tick-stock-panel/)** — A股 için self-hosted, tek Docker'lık strateji + backtest + izleme + faktör madenciliği tezgahı.
+- **[TradingAgents](https://star-signal.winternai.workers.dev/repos/TradingAgents/)** — Bir hisseyi farklı görevler üstlenen dil modeli ajanlarına inceletip görüşlerini karşılaştırmak istiyorsanız.
 
 ## Karar özeti
 - ✅ **Kullan:** Çok pazarlı araştırma + backtest + paper trading'i tek platformda istiyorsan; kendi işlem davranışını ölçmek istiyorsan; ajanına MCP üzerinden trading araçları vermek istiyorsan; LLM maliyetini ve karmaşıklığını göze alabiliyorsan.

@@ -53,11 +53,10 @@ Claude Code için yazılmış, SEO denetimi yapan bir eklenti/skill paketi. 26 a
 İlgili kaynak — [PRIVACY.md](https://github.com/AgriciDaniel/claude-seo/blob/63e1a5905c709e2149f0143d6c29b67892baa140/PRIVACY.md).
 
 ## Alternatifler
-- **Screaming Frog / Sitebulb** — crawl tabanlı teknik SEO denetimi; deterministik ve olgun.
-- **Ahrefs / Semrush** — backlink, keyword ve rakip analizi; ajan değil platform.
-- **Lighthouse CI** — performans/erişilebilirlik kapısı; SEO dışı ama ölçülebilir.
-- **Google Search Console API** — gerçek indeksleme ve sorgu verisi; her denetimde birincil kaynak olmalı.
-- **Kendi Python script'lerin + GSC API** — dar kapsamlı, tam kontrol istiyorsan.
+
+- **[geo-check](https://star-signal.winternai.workers.dev/repos/geo-check/)** — Siteyi arama motorları ve yapay zekâ botları için puanlayan, bağımlılıksız denetim aracı.
+- **[open-seo-mcp-claude-skills](https://star-signal.winternai.workers.dev/repos/open-seo-mcp-claude-skills/)** — Claude için SEO/GEO denetim, anahtar kelime ve sıralama becerileri (canlı veri Ryze'ın ücretli MCP bağlayıcısından gelir).
+- **[openaeo](https://star-signal.winternai.workers.dev/repos/openaeo/)** — Yapay zekâ yanıtlarında ürün önerilerini ve kaynaklarını denetleyen ajan becerisi.
 
 ## Karar özeti
 - ✅ **Kullan:** Claude Code kullanıyorsan ve tekrarlanabilir SEO denetim listesi istiyorsan; bulguları birincil araçlarla doğrulayacak vaktin varsa.

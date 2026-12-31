@@ -39,12 +39,7 @@ Argus, yerleşik Windows Görev Yöneticisi'ne alternatif; süreçleri, performa
 - **Sıcaklık/güç okuması:** CPU sıcaklığı istiyorsan çekirdek sensörünü ayrıca aç (PawnIO sürücüsü) ve donanımının desteklistesinde olduğunu doğrula; okunmazsa önce sürücü/model sınırı var mı diye bak.
 - **Yapay zekâ ile sorgu:** MCP erişimini ancak ihtiyacın varsa ve salt okunur kaldığını doğrulayarak aç; varsayılan kapalı gelir, hassas makinelerde kapalı bırakmak en güvenlisi.
 
-## Alternatifler
-- **Windows Görev Yöneticisi** — kurulum gerektirmeyen, her bilgisayarda hazır hızlı kontrol yeterliyse ya da kurumsal politikada üçüncü araç yasaksa
-- **System Informer (Process Hacker)** — süreç ağacı, handle/module ve gelişmiş süreç detayında uzun süredir olgun, platform bağımsız topluluğu istersen
-- **Process Explorer (Sysinternals)** — Microsoft'un resmi, imzalı ve köklü süreç aracı; kurumsal/güvenlik denetiminde ARGUS'un gençliğinden kaçınmak istersen
-- **LibreHardwareMonitor / HWiNFO** — asıl ihtiyacın sensör/donanım izleme ise ve süreç yöneticisi gerekmiyorsa
-- **Kaynak Monitörü (resmon)** — bağlantı/dosya handle soruları için ek kurulum istemiyorsan
+Kısa süreli işlemci sıçramalarını incelerken örnekleme aralığını ve süreç kimliğini birlikte kaydedin. Aynı adlı süreçler farklı uygulamalara ait olabilir.
 
 ## Karar özeti
 - ✅ **Kullan:** Windows kullanıcısısın, yerleşik Görev Yöneticisi'nin 60 saniyelik grafiği ve dosya/port körlüğü canını sıkıyorsa; 30 günlük geçmiş, kilit/port bulma ve hızlı arayüz işini gerçekten kolaylaştıracaksa; taşınabilir sürümü önce denemeye razıysan.

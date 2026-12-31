@@ -59,13 +59,6 @@ The app is not limited to one tree. You can shape terrain, paint grass, hang ivy
 - **Scenario:** Performance choice → **How to use:** Test the same forest with 20, 100 and 500 trees. Record the worst stutter while turning the camera as well as average frame time.
 - **Scenario:** Import → **How to use:** Open GLB in an empty project first. If your light or material fails later, it is easier to separate a Studio fault from scene settings.
 
-## Alternatives
-- **SpeedTree** — If you want an established vegetation pipeline in a large studio.
-- **Blender Geometry Nodes** — If you will build the rules yourself in Blender.
-- **A ready asset pack** — If you will not change the trees and have little time.
-- **Tree It** — If a small free tree generator for Windows is enough.
-- **ez-tree** — If you want a smaller open source tree library inside Three.js.
-
 ## Verdict summary
 - ✅ **Use:** If you want editable, free and very varied plants for a game or web scene.
 - ❌ **Skip:** If you need botanical accuracy, a Turkish interface, or devices without WebGL2.

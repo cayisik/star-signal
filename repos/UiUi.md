@@ -60,10 +60,9 @@ Bir liste satırını seçtiğinizde ayrıntı denetleyicisi açılıyorsa geri 
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/ktiays/UiUi/blob/02fb4205e49ebdb05eb595f1b6b293a667ec7e55/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık.
 
 ## Alternatifler
-Mevcut ekip QML bileşenleri kullanıyorsa geçiş hesabına bu bileşenleri yeniden yazmayı da katın. Yalnız Apple hedefinde SwiftUI ile hazır platform davranışlarını kullanabilirsiniz. C++ kod tabanında aynı görünüm mantığını farklı ana sistemlere bağlamaya çalışıyorsanız UiUi örnek galerisi daha anlamlı bir karşılaştırma zemini sunar.
 
-- **Qt Quick** — QML ile masaüstü arayüzleri geliştirmek için.
-- **SwiftUI** — yalnızca Apple platformlarında Swift kullanmak için.
+- **[rune](https://star-signal.winternai.workers.dev/repos/rune/)** — Anomaly'nin kendi çizicisi, metin yığını ve yaylarıyla gelen GPU tabanlı native Rust UI çatısı.
+- **[ZeroKit](https://star-signal.winternai.workers.dev/repos/ZeroKit/)** — macOS ve iOS arayüzlerini doğrudan Metal ile çizen Swift kütüphanesi.
 
 ## Karar özeti
 - ✅ **Kullan:** C++ ekibin UIKit tarzı etkileşimleri Android ve web ile paylaşmak istiyorsa.

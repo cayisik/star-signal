@@ -45,15 +45,6 @@ Bir ajanın etrafındaki sistemi (system prompt, guardrails, memory, tool guidan
 - **Senaryo:** Codex yürütücüsü → **Nasıl kullanılır:** `harness2-bridge` (LiteLLM + ADC) sunucusunu ayrı oturumda başlat, `--substrate cx` kullan; Codex'in sandbox'ının kapalı olduğunu bilerek güvenilmeyen görevlerde ayrı makine kullan.
 - **Senaryo:** Tekrarlanabilirlik → **Nasıl kullanılır:** Judge modelini sabitle, upstream revizyonlarını ve `dependencies/ASSETS.json` hash'lerini kaydet; judge 429 verirse `harness2-judge`ı sonra tekrar çalıştır.
 
-## Alternatifler
-- **Meta-Harness** — etiketli eğitim bölmesi üzerinde çevrimdışı harness kodu arama; etiketli görevin varsa ve LAB'da (Gemini+Codex) Harness²'yi geçmesi gibi verimli arıyorsan
-- **DSPy** — prompt/program optimizasyonu; ground-truth ile çalışır, tek katman. Harness²'nin daha dar ve olgun hâli.
-- **GEPA** — yansıtıcı prompt evrimi; benzer felsefe, harness'ın tamamını kapsamıyor.
-- **ReasoningBank / Reflexion** — çalışma anında sözel yansıtmayla bellek üzerinden uyum; tüm harness'ı yeniden yazmaz
-- **TextGrad / ADAS** — metin "gradyanları" veya meta-ajanla yeni ajan kodu yazma; araştırma odaklı
-- **OpenHands / SWE-agent / mini-swe-agent** — ajan yürütme ortamları; harness optimizasyonu yok, elle tune edilir.
-- **Inspect / Promptfoo / lm-evaluation-harness** — değerlendirme çerçeveleri; optimizasyon yapmaz, Harness² ile birlikte kullanılabilir.
-
 ## Karar özeti
 - ✅ **Kullan:** Ajan harness'ını araştırma/deney düzeyinde iyileştirmek istiyorsan; Linux + Vertex AI + benchmark bütçen varsa; JobBench/LAB/WorkBuddy'den birinde ölçüm yapacaksan; OpenCode/Codex tabanlı kendi iş akışını tune etmeyi düşünüyorsan.
 - ❌ **Kullanma:** Sürüm, CI ve bakım garantisi arıyorsan (v0.1.0, 21 commit, 176 açık PR, ~7 haftadır commitsiz); Linux'ta değilsen; API maliyeti ve judge kotası sorun olacaksa; WorkBuddy lisansı/bölgesel kısıtlama uymuyorsa; bağımsız doğrulanmış kazanç veya resmî Google desteği bekliyorsan.

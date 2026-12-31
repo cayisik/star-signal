@@ -55,13 +55,6 @@ Name the path before saying a function was "verified". A short check may omit de
 - **Scenario:** C work → **How to use:** Separately test excluded topics such as signed overflow. Show that list beside the words "cert passed".
 - **Scenario:** Delivery → **How to use:** Share proof, ledger, assumptions and a run in the real program. A green screen alone is not enough evidence.
 
-## Alternatives
-- **anneal** — If you want proofs specifically for Rust and `unsafe` code.
-- **Hypothesis** — If quick random-input tests in Python are enough.
-- **Frama-C** — If you want a mature C verification environment and contract language.
-- **Crosshair** — If finding small counterexamples to Python contracts is enough.
-- **CBMC** — If you want bounded C error checking with a more direct tool.
-
 ## Verdict summary
 - ✅ **Use:** If you are looking for hidden bugs in clearly defined behavior and can read a proof's limits.
 - ❌ **Skip:** If you need an automatic safety seal for a whole app, quick C proofs, or an undisputed standard license.

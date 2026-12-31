@@ -41,12 +41,9 @@ reminal, bir makinede tek komutla başlatılan bir araç. Çalıştırınca bir 
 - **Senaryo:** İki makine arası hızlı dosya → `reminal copy rapor.pdf` çıktısındaki tek kullanımlık kodu diğer makinede `reminal paste <kod>` ile kullanın; bulut sürücü/hesap gerekmez.
 
 ## Alternatifler
-- **Tailscale/ZeroTier + SSH** — Kalıcı, denetimli özel ağ isteyenler için daha olgun; ama tarayıcı istemcisi, masaüstü yansıtma ve QR akışı yok.
-- **tmate** — Sadece terminali anında paylaşmak (çift programlama, destek) için daha hafif; masaüstü/port/dosya yok.
-- **ttyd / wetty / sshx** — Kendi sunucunda tarayıcı terminali hostlamak istiyorsan; sshx işbirliği odaklı, ttyd proxy'yi kendin yönetiyorsan en basiti.
-- **RustDesk / Sunshine+Moonlight / AnyDesk** — Asıl ihtiyaç akıcı tam masaüstü kontrolüyse reminal'den daha olgun ve performanslı.
-- **ngrok / Cloudflare Tunnel** — Yalnızca port açma derdi varsa bu işe adanmış araçlar daha yetkin.
-- **Apache Guacamole** — Kurumsal, çok kullanıcılı, denetimli RDP/VNC/SSH-tarayıcı köprüsü gerektiğinde.
+
+- **[kuku-remote](https://star-signal.winternai.workers.dev/repos/kuku-remote/)** — masaüstü paylaşımı ve kalıcı terminal sunan uzaktan erişim aracı.
+- **[tailremote](https://star-signal.winternai.workers.dev/repos/tailremote/)** — Tailscale veya LAN üzerinden masaüstünü herhangi bir tarayıcıda açan 0,5 MB'lık yerel uzak masaüstü sunucusu.
 
 ## Karar özeti
 - ✅ **Kullan:** Telefondan/servisten kendi makinene hızlı erişim, kapak-kapalı macOS sunucu, çok makinede ajan izleme-kumanda, PIN'li geçici terminal/dosya paylaşımı ve kişisel/iç kurumsal (modifiye etmeden) kullanım için.

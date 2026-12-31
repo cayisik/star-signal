@@ -42,12 +42,9 @@ You pass Vega a text (state) and a question whose answer type is fixed in advanc
 - **Scenario:** Before going to production → **How to use:** Measure calibration and abstain rate on a validation set from your own data; pin the version such as `vegaml==0.9.0` (minor versions can change behavior)
 
 ## Alternatives
-- **Laya** (same author, ModernBERT-based ~421M non-autoregressive decision engine) — choose this over Vega if you do not want an LLM base and accept fine-tuning upfront
-- **Jev / hosted API (api.typesafe.ai)** — if raw accuracy is critical and data can leave the premises, the hosted reference delivers higher accuracy
-- **SetFit / sentence-transformers + logistic regression** — much lighter, mature, and proven path for simple low-label classification
-- **ModernBERT / DeBERTa fine-tune** — if you target maximum accuracy per task and can afford the training cost
-- **LLM + structured output (Instructor / Outlines / Pydantic)** — if schema flexibility and general capability are needed (at the cost of calibration and speed)
-- **GLiNER etc. zero-shot extraction models** — if you want to extract entities/information from text rather than make decisions
+
+- **[kev](https://star-signal.winternai.workers.dev/en/repos/kev/)** — Qwen-based open-source decision model family you can run and fine-tune locally.
+- **[laya](https://star-signal.winternai.workers.dev/en/repos/laya/)** — open-source decision engine that outputs typed decisions (choice, score, yes/no) in a single pass without generating text.
 
 ## Verdict summary
 - ✅ **Use:** If data privacy / on-prem execution is mandatory; if calibrated probabilities + abstain are needed (guardrails, triage); if fast local decisions on long documents are required; if GPU is constrained (0.8B, ~80 ms); if you are building a few-shot head with few labels

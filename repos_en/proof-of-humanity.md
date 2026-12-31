@@ -58,13 +58,6 @@ Results come from several places: Internet Archive's site index, Wikipedia histo
 - **Scenario:** Reading the project → **How to use:** Do not treat a planned protocol as working. Open the code named in the beta table and check that the function exists.
 - **Scenario:** Short writing → **How to use:** Do not judge a few words by rhythm. Use a score only to ask for review, never as punishment or an exam grade.
 
-## Alternatives
-- **Wayback Machine** — If you want the full archive history of one address.
-- **Cloudflare Turnstile** — If reducing simple bots and form spam is enough.
-- **WebAuthn** — If you need to verify an account owner, not humanity.
-- **Perma.cc** — If research or court work needs a lasting copy of a link.
-- **ALTCHA** — If you want open-source form protection without asking for identity.
-
 ## Verdict summary
 - ✅ **Use:** If you want to browse the old web or study limits of typing-rhythm checks.
 - ❌ **Skip:** If you will make final decisions about identity, exams or authorship.

@@ -40,11 +40,11 @@ RSCode rewrites VS Code 1.151.0's UI, editor, and services from scratch in Rust 
 - **Enterprise/installation:** On Linux/macOS/Windows, prefer package managers like Homebrew/Scoop/APT/DNF over `curl … | python3 -I -`; download strictly from GitHub Releases or rscode.app and verify SHA-256 checksums.
 - **Contributions/longevity:** If you rely on a critical extension or need a fix, check `port/ledger.md` to see which components are covered and open a PR; PR volume is high and upstream parity is tracked via the ledger.
 
+Test your language server and formatter on a project copy. Save the same file here and in your original editor and compare Git diffs. Investigate missing project settings if line endings or indentation change. List extension dependencies separately.
+
 ## Alternatives
-- **VS Code / VSCodium** — if full compatibility and enterprise remote development (devcontainer, SSH, tunnel) are mandatory; VSCodium is pure open source, though with the same Electron overhead
-- **Zed** — if you want a mature, Rust-based, team-backed, sustainable (VC-funded) lightweight editor; lacks the VS Code extension ecosystem
-- **Cursor / Windsurf** — if you want an AI coding experience inside the editor (RSCode has no AI, and those are closed source)
-- **Neovim / Helix** — if you want terminal-based, minimal-memory total control; steeper learning curve
+
+- **[openidea](https://star-signal.winternai.workers.dev/en/repos/openidea/)** — open-source experiment bringing IntelliJ IDEA's keymap and workflow to a desktop IDE with a Rust core.
 
 ## Verdict summary
 - ✅ **Use if:** You want to try the VS Code layout and extensions in a low-memory, telemetry-free, open-source editor; you're open to an experimental, isolated dev environment that doesn't rely on AI or remote development; you're planning early evaluation and don't mind regressions in recent releases.

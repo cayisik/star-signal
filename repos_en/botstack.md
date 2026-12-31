@@ -42,11 +42,11 @@ Botstack is an open-source app for running your own AI bots: everyone who signs 
 
 Related source — [cli/package.json](https://github.com/ComposioHQ/botstack/blob/266f90910c7ebfc5b3aed2bf8eb16ba3d71c7a4b/cli/package.json).
 
+Send the same message through two channels. Check that each reply returns to the right conversation and that user histories remain separate.
+
 ## Alternatives
-- **n8n** — if visual workflow automation is enough instead of a chat bot; self-hostable, but the bot-channel experience is less ready-made
-- **Botpress** — if you want a hosted, low-code chatbot platform; you move to the vendor's platform instead of your own Vercel stack and Composio tool access
-- **Roll your own on create-t3-app + the Vercel AI SDK** — if you want full control of this scaffold yourself; more work, but no vendor lock-in or Photon/Composio dependency
-- **OpenClaw and similar open agent forks** — if you need a community scaffold that has run multi-channel agents on one server for longer; audit its security and maintenance model separately
+
+- **[Octop](https://star-signal.winternai.workers.dev/en/repos/Octop/)** — Multi-user, self-hosted AI assistant platform running a web console, CLI, IM channels, and scheduled tasks in a single process.
 
 ## Verdict summary
 - ✅ **Use:** If you want a multi-channel bot (web/Slack/Telegram/iMessage) with Composio tools and cross-conversation memory, deployed to your own Vercel account with one command — and you can run Node 26.15+.

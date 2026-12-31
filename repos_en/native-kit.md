@@ -40,12 +40,6 @@ Dormer (listed as native-kit; the repository was renamed and old links redirect 
 - **Scenario:** Delegating page work to agents → **How to use:** Connect the MCP server with `build/dormer mcp` and have the agent call `preview_check`; read the JSON output in a script instead of eyeballing screenshots
 - **Scenario:** Seeing the difference between two versions → **How to use:** Run `dormer compare ./before ./after --save differences` and keep the changed layouts as visual proof instead of comparing by eye
 
-## Alternatives
-- **Playwright** — if you want the mature, cross-platform browser-testing standard; its setup is heavy but its release discipline and community are ahead of Dormer's, and it has no manual clock
-- **Puppeteer / headless Chromium** — if opening pages and screenshots in the Node ecosystem is enough; it downloads Chromium along the way and has neither Dormer's WebKit/Scene split nor its check command
-- **Tauri / WKWebView** — if embedding a WebKit view in a Mac app is the real job; they lack Dormer's audit and video commands, but if you only need a view opened you take on no extra baggage
-- **FFmpeg + Chromium screen recording** — if turning HTML into MP4 is the only goal; you lose Dormer's audio rendering and time control, but you get a chain everyone knows
-
 ## Verdict summary
 - ✅ **Use:** If you are on an Apple silicon Mac and want to audit a built site at every width automatically, replay breakages with their proof, and let agents drive the same engine over MCP — accepting early-alpha risk.
 - ❌ **Skip:** If you expect a packaged release and a stable API; if Windows or full Linux support is mandatory; if you would open untrusted live pages in Scene; or if you do not want to wrestle build dependencies.

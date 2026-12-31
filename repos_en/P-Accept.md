@@ -58,11 +58,7 @@ The reported 0.723 AUC for ICLR 2025 is a ranking measure, not a 72.3 percent ac
 
 **Scope.** We inspected [README.md](https://github.com/mikutyan4/P-Accept/blob/f947857460806b6e47db903321adbf8ef38fa016/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [CONTRIBUTING.md](https://github.com/mikutyan4/P-Accept/blob/f947857460806b6e47db903321adbf8ef38fa016/CONTRIBUTING.md).
 
-## Alternatives
-Semantic Scholar helps assemble a comparison set. OpenReview exposes reviewers' reasoning. Use P-Accept to prioritize reading and compare divergent reviewer judgments before relying on a score.
-
-- **OpenReview** — to inspect published peer reviews directly.
-- **Semantic Scholar** — to select related work manually.
+Inspect the methods and fields of the comparison papers. When topics diverge, identify suggestions that merely reflect differences in academic discipline.
 
 ## Verdict summary
 - ✅ **Use:** If you want comparative feedback to improve a draft before submission.

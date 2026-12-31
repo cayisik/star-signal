@@ -62,8 +62,9 @@ Humanizer denemesinde editörün koruması gereken özgün yazar sesini iki düz
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/blader/humanizer/blob/897c4c2d4ba6af94e842382c0a1df9fea419e121/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [CHANGELOG.md](https://github.com/blader/humanizer/blob/897c4c2d4ba6af94e842382c0a1df9fea419e121/CHANGELOG.md).
 
 ## Alternatifler
-- **No AI Slop** — yeniden yazmadan önce kalıpları raporlayan “tespit et ama dokunma” akışı istiyorsan.
-- **Ajanın yerleşik editörlüğü** — birkaç cümleyi düzenlemek ve ayrı skill yüklememek istiyorsan.
+
+- **[anti-slop](https://star-signal.winternai.workers.dev/repos/anti-slop/)** — Ajana hem arayüz hem de metin üretirken kaçınması gereken kalıpları aynı kurallar dosyasıyla göstermek için uygun.
+- **[no-ai-slop](https://star-signal.winternai.workers.dev/repos/no-ai-slop/)** — AI yazımının 20+ klişe kalıbını yazarın sesini bozmadan temizleyen ajan becerisi.
 
 ## Karar özeti
 - ✅ **Kullan:** AI taslağını insan okuyucu için daha açık ve daha az kalıp hale getirmek istiyorsan; Türkçe metinde sonucu elle gözden geçir.

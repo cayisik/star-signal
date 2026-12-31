@@ -57,13 +57,6 @@ Drop a `.mid`, `.midi` or `.kar` file into the window, or begin with pieces from
 - **Scenario:** Agent connection → **How to use:** MCP gives eight tools. Try status and a short note first, then cameras and export. Keep the browser tab open to hear what the agent plays.
 - **Scenario:** Comparing files → **How to use:** Hear the same piece from a real performance and from notation software. Touch differences quickly show MIDI quality even with the same sound.
 
-## Alternatives
-- **Synthesia** — If you want interactive lessons with a connected piano.
-- **MuseScore** — If you mainly write and edit sheet music.
-- **MIDIVisualizer** — If quick falling-note video is enough without hands.
-- **Piano From Above** — If real-time falling notes on a computer are enough.
-- **Pianoteq** — If you need high-quality sound from your MIDI keyboard rather than pictures.
-
 ## Verdict summary
 - ✅ **Use:** If you want to watch a MIDI piece with near-real hands or turn it into video.
 - ❌ **Skip:** If correct fingering lessons, a live piano or MIDI output are essential.

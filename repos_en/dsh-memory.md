@@ -42,11 +42,9 @@ Lingshu is a memory infrastructure that writes conversations from DSH sessions i
 - **Scenario:** DSH upgrade → **How to use:** Restart, check `/lingshu` and tool names; migrate pre-0.9.9 `lingshu_*` calls and pin the version.
 
 ## Alternatives
-- **DSH session history + AGENTS.md** — persistent rules/preferences only; no semantic search or layered gates.
-- **dsh-memento / dsh-auto-memory** — lighter DSH memory plugins; less config, less auditing.
-- **mem0 / Zep** — LLM-extracted, vector-based, typically cloud; easy setup, different privacy/cost profile.
-- **Basic Memory / Obsidian + MCP** — plain markdown notes; no deterministic write gate or auditing.
-- **Custom SQLite/vector solution** — full control and scale; you carry the maintenance and evaluation burden.
+
+- **[dsh-auto-memory](https://star-signal.winternai.workers.dev/en/repos/dsh-auto-memory/)** — Choose this for automatic recall of relevant information from previous DSH conversations.
+- **[dsh-memento](https://star-signal.winternai.workers.dev/en/repos/dsh-memento/)** — Choose this to approve what moves between DSH sessions, limit the memory budget and audit records in local SQLite storage.
 
 ## Verdict summary
 - ✅ **Use if:** Local, auditable, plain-text memory; multi-host agent setup; layered permissions and "write-with-evidence" discipline.

@@ -52,11 +52,10 @@ It describes itself as an "agent harness performance optimization system": bundl
 Related source — [COMMANDS-QUICK-REF.md](https://github.com/affaan-m/ECC/blob/20601d77d71c3a2b67ce175f622610251143ff4e/COMMANDS-QUICK-REF.md).
 
 ## Alternatives
-- **Anthropic official skills** — clear licensing and maintenance; narrower scope.
-- **andrej-karpathy-skills** — single-file, lightweight behavioral guide.
-- **claude-mem** — memory layer only; more focused.
-- **Your own skills + CLAUDE.md set** — 5–10 files tailored to your needs; full control.
-- **superpowers** — alternative framework with similar scope.
+
+- **[101-percent-of-astra-6.3](https://star-signal.winternai.workers.dev/en/repos/101-percent-of-astra-6.3/)** — 16 Codex skills and a separate Astra profile.
+- **[agent-skills](https://star-signal.winternai.workers.dev/en/repos/agent-skills/)** — software lifecycle skills for AI coding agents.
+- **[superpowers](https://star-signal.winternai.workers.dev/en/repos/superpowers/)** — For teams that want to clarify requirements, write tests first and implement a plan in stages with a coding agent.
 
 ## Verdict summary
 - ✅ **Use if:** You want to standardize your agent workflow end-to-end and have time to cherry-pick individual modules and audit the security rules.

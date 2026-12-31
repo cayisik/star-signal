@@ -39,11 +39,7 @@ Midjourney/DALL·E gibi görüntü üretim modellerine hiç bulaşmadan, Claude 
 - **Senaryo:** Claude Code'a kurulum → **Nasıl kullanılır:** Repoyu `~/.claude/skills/claude-drawing` konumuna klonlayıp `pip install -r requirements.txt` çalıştırın; repo ağır olduğu için `git clone --depth 1` yeterli.
 - **Senaryo:** Yeni bir sahneye tarz uyarlamak → **Nasıl kullanılır:** `SKILL.md`'deki akışı izleyin: kompozisyonu planla, betiği yaz, render et, görsele bakıp o tarzın hata (failure-mode) listesini 2–4 tur uygula.
 
-## Alternatifler
-- **Görüntü üretim modelleri (Midjourney, DALL·E, FLUX vb.)** — Fotogerçekçilik veya kodda olmayan serbest bir hayal gücü gerekiyorsa bunları seçin; dezavantajı GPU/API maliyeti ve her üretimde farklı çıktı vermesi.
-- **p5.js / Processing** — Vektör çıktı ve tam etkileşimli kod kontrolü isterseniz; hazır 83 tarz kütüphanesi yok, her şeyi sıfırdan kodlamanız gerekir.
-- **ai-iso-skill / anatomy (bu arşivde)** — İşiniz tek tip çizimse (izometrik figür ya da makine diyagramı) daha odaklı skill'ler daha az yük getirir; genel illüstrasyon seti gerekiyorsa bu repo.
-- **Kendi Pillow betikleriniz** — Tek bir basit şekil/grafik yeterliyse 83 modüllük kütüphane fazla gelir; ama tarz çeşitliliği ve aşama kaydı isterseniz bu repo hazır sistemi verir.
+Aynı sahneyi iki çizim tarzıyla çalıştırırken renk paletini sabitleyin. Küçük kapak boyutunda nesnelerin birbirinden ayrılıp ayrılmadığını kontrol edin.
 
 ## Karar özeti
 - ✅ **Kullan:** Kodla üretilmiş, tarzı belli ve tekrarlanabilir illüstrasyonlar (kapak, spot çizim, draw-on GIF) istiyorsanız, çevrimdışı/CPU çalışmak ve aynı tohumu aynı görseli vermesini istiyorsanız.

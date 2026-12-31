@@ -58,13 +58,6 @@ Do not think of Disbar as a cleaner. A distracting mark becomes quieter, but the
 - **Scenario:** Untrusted app test → **How to use:** Run a second tool not on your list and confirm its sign appears. Testing only a known window manager does not prove the "untrusted only" option works.
 - **Scenario:** Going back → **How to use:** Write down your chosen view before uninstalling. After the menu remover finishes, remove access in System Settings and confirm the former sign returns.
 
-## Alternatives
-- **The macOS default** — If clearly seeing every use is your priority.
-- **Removing the permission** — If you no longer need the app causing the notice.
-- **Ice** — If the problem is general menu bar clutter rather than a security sign.
-- **Hidden Bar** — If you want to arrange all menu icons rather than hide this sign.
-- **Bartender** — If you want a paid menu organizer without changing app access.
-
 ## Verdict summary
 - ✅ **Use:** If you want fewer repeated notices from trusted tools on a personal Mac while others stay visible.
 - ❌ **Skip:** If your Mac is managed by a company or you do not want to miss any security indicator.

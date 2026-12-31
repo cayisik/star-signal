@@ -52,10 +52,8 @@ Modelin farkı "döngülü" yapısında: 24 katmanlı Qwen3.5 2B'nin ortadaki 8 
 - **Senaryo:** Türkçe vokal → **Nasıl kullanılır:** Aynı sözleri üç farklı başlangıç sayısıyla üret, ğ, ı ve ö seslerini dinle; en iyi sürümü bölüm düzenleme ile onar.
 
 ## Alternatifler
-- **music-skill** — Vokal gerekmiyor, her notasını MIDI olarak düzenleyebileceğin enstrümantal müzik istiyorsan.
-- **Suno** — Kurulum yapmadan bulutta şarkı üretmek istiyorsan.
-- **MusicGen** — Araştırma için küçük ve iyi bilinen bir açık model yetiyorsa.
-- **YuE2** — Aynı testte ikinci sıradaki açık modeli kendi tarifinle karşılaştırmak istiyorsan.
+
+- **[music-skill](https://star-signal.winternai.workers.dev/repos/music-skill/)** — ajanın her notu yazıp örneklenmiş enstrümanlar ve synth'lerle çaldığı, düzenlenebilir enstrümantal müzik üretim becerisi.
 
 ## Karar özeti
 - ✅ **Kullan:** Uygun ekran kartın veya Apple silicon Mac'in varsa ve vokalli taslakları yerelde üretip bölüm bölüm düzeltmek istiyorsan.

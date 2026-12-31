@@ -54,13 +54,6 @@ The source contains about 3,503 Python and 3,325 shader lines. It is readable, b
 - **Scenario:** Film planning → **How to use:** Give snow, lake and sea different color while keeping horizon and flow direction. Eight scenes should not feel unrelated.
 - **Scenario:** Publishing → **How to use:** Give source and music credit with the original film. If your work contains its code or audio, store permission separately.
 
-## Alternatives
-- **mote** — If you want to study interactive MIT-licensed terrain code.
-- **cpp-3d-styles** — If you want short film examples open to reuse.
-- **Blender** — If you will build a similar scene by hand with your assets.
-- **Unreal Landmass** — If you want an interactive mountain and water scene in a visual game engine.
-- **Nuke** — If you need professional final color, air and layer composition.
-
 ## Verdict summary
 - ✅ **Use:** If you want to watch the finished film and learn production ideas.
 - ❌ **Skip:** If you would copy source into a commercial project without permission, or want a quick small template.

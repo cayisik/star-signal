@@ -57,13 +57,6 @@ Kanıt düzeyi T1'den T5'e gider. T1 tekrarlanmış kontrollü deneyi, T3 büyü
 - **Senaryo:** Ders hazırlığı → **Nasıl kullanılır:** Aynı konudan bir T1, bir T3 ve bir T5 örneği seç. Öğrencilere kanıtın neden farklı olduğunu, yöntem adından önce sordur.
 - **Senaryo:** Ortak karar → **Nasıl kullanılır:** Kaydın son değişiklik tarihini ve kendi modelinin ölçeğini yaz. Farklı ekipler aynı terimi kullansa bile eski, küçük deneyin sonucunu büyük işe taşımadan önce bir sorumlu onay versin.
 
-## Alternatifler
-- **inference-optimization** — Eğitim yerine model çalıştırma hızını araştırıyorsan.
-- **Zotero** — Kendi seçtiğin makaleleri not ve kaynakçayla yönetmek istiyorsan.
-- **Megatron-LM** — Bilgi dizini değil, eğitim yazılımı gerekiyorsa.
-- **Papers with Code arşivleri** — Makale ile yayımlanmış kod arasında genel bir başlangıç bağı arıyorsan.
-- **Semantic Scholar** — Alan dışındaki makaleleri ve atıf ağını da geniş biçimde tarayacaksan.
-
 ## Karar özeti
 - ✅ **Kullan:** Ön eğitim tekniklerini kaynakları ve kanıt düzeyiyle taramak istiyorsan.
 - ❌ **Kullanma:** Çalışan eğitim kodu, garanti edilmiş ayar veya kaynak kontrolü gerektirmeyen yanıt arıyorsan.

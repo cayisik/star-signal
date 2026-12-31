@@ -52,12 +52,7 @@ The repo has more than Blender files. A site compares 12 cameras with the film, 
 - **Scenario:** Your building → **How to use:** Choose ten key dates and three cameras. Start where visible change happens rather than animate all 144 years.
 - **Scenario:** Rights → **How to use:** Separate models, textures, photos and music from `CREDITS.md`. Do not apply one CC BY note to the full repo.
 
-## Alternatives
-- **Three.js** — If you want an interactive architectural scene in the browser.
-- **cinematic-city-blender** — If you are making a general city scene in Blender.
-- **BlenderGIS** — If you want to start from real map and terrain data.
-- **Heritage 3D archives** — If you need measured historic building data rather than a dramatized film.
-- **SketchUp** — If showing construction stages with simple blocks is enough.
+Compare frames at construction milestones from a fixed camera angle to distinguish camera motion from newly added structures.
 
 ## Verdict summary
 - ✅ **Use:** If you want to learn how a large Blender film can be divided in code.

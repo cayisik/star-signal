@@ -41,12 +41,12 @@ Klasik tarayıcı ajanları ekran görüntüsünü okuyup eylem metni yazar; bu 
 - **Kendi senaryona uyarlama:** `examples/run.py --url ... --goal '...'` ile dene; başarıyı ajanın `DONE` demesine değil, kendi doğrulama betiğine (örn. `examples/flights.py` gibi rota/tarih kontrolü) bağla.
 - **Üretime almadan önce:** 214 açık issue'yu ve kapsam dışı kontrolleri (shadow DOM, iframe, canvas, upload) gözden geçir; kritik akışlarda tıklama sonrası durum doğrulaması ve bellek/içerik denetimi ekle.
 
+Sayfada seçenekleri sıraladıktan sonra filtreyi değiştirin. Eski numaranın hâlâ aynı öğeyi gösterdiğini varsaymadan listeyi yenileyin.
+
 ## Alternatifler
-- **browser-use (yerleşik ultrafast modu)** — Bu deponun resmi devamı; yeni projeler için öncelikli tercih
-- **UMBR-A/BLUE-WIZARD** — Aynı tel formatını kullanan, tamamen yerel/API anahtarsız açık kaynak Jev alternatifi
-- **dennisonbertram/jev-browser** — Aynı "numaralı kontrol tablosu" fikrini bağımsız kütüphane olarak uygulamak isteyince (daha yavaş: medyan 10,1 sn)
-- **Playwright / Stagehand + LLM** — Kendi karar mantığını, tam kontrol ve geniş tarayıcı kapsamıyla kurmak istiyorsan
-- **Browser Use Cloud `bu-ultrafast`** — Altyapı ve tarayıcı yönetimini düşünmeden barındırılan hizmetle ilerlemek istiyorsan
+
+- **[playwright-cli](https://star-signal.winternai.workers.dev/repos/playwright-cli/)** — kodlama ajanları için Playwright tarayıcı kontrol CLI’si.
+- **[playwright-mcp](https://star-signal.winternai.workers.dev/repos/playwright-mcp/)** — MCP üzerinden Playwright tarayıcı otomasyonu.
 
 ## Karar özeti
 - ✅ **Kullan:** Yeni ürün için Browser Use'ın yerleşik ultrafast modu; ayrıca System One / "seç, yazma" yaklaşımını öğrenmek, fork'lamak veya dar kapsamlı tek adımlı form arama akışlarını prototiplemek için bu depo.

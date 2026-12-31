@@ -53,12 +53,7 @@ The first protection stage predicts: a rule records "I would block this" while w
 - **Scenario:** Incident response → **How to use:** Test the stop button monthly. Name who presses it and how unfinished work is cleaned.
 - **Scenario:** Server care → **How to use:** Restore Postgres on another machine and see deletion work. Give fewer people access to security records than to development tools.
 
-## Alternatives
-- **Langfuse** — If you mainly track model calls, errors and cost.
-- **OpenTelemetry** — If you will add agent records to an existing monitoring system.
-- **Built-in agent permissions** — If one person or a small team needs no central panel.
-- **osquery** — If computer and app inventory is enough without agent actions.
-- **Falco** — If Linux server and container rules are your main need.
+Open a dummy document on a test device and ask the agent to copy it to another folder. Check the logs for the initiating application, destination and time. Then check who can read those logs.
 
 ## Verdict summary
 - ✅ **Use:** If you will monitor agent use by several developers on your server with gradual rules.

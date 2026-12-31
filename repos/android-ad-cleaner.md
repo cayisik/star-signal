@@ -40,12 +40,7 @@ Xiaomi (HyperOS), OPPO/OnePlus/realme (ColorOS), vivo/iQOO (OriginOS), Honor (Ma
 - **Desteklenmeyen model:** Hazır tarif denemek yerine `docs/清单/` altındaki marka kontrol listesini elle uygula; kalıcı çözüm için `docs/04-给新机型写脚本.md` ile tarif yazıp PR gönder.
 - **Sistem güncellemesinden sonra:** Güncelleme sonrası önce `check` ile durumu oku; tarif adımları sessizce atlanabilir, kritik ayarları (reklam takibi, bildirim kanalları) geri okuyarak doğrula.
 
-## Alternatifler
-- **Universal Android Debloater Next Generation (UAD-ng)** — root'suz ADB ile gereksiz sistem paketlerini kaldırmak/etkisizleştirmek istiyorsan; ancak Çinli ROM'ların ayar menüsü reklam anahtarlarını senin yerine bulmaz
-- **Canta / Shizuku tabanlı debloat uygulamaları** — bilgisayar olmadan, telefon içinden paket devre dışı bırakma yeterliyse; reklam anahtarı ve bildirim kanalı tarifi sağlamaz
-- **Repo içindeki manuel kontrol listeleri (`docs/清单/`)** — otomasyona güvenmeyip her ayarı kendin görmek/onaylamak istiyorsan
-- **Elle ADB komutları** — sadece birkaç belirli ayarı kapatacaksan; bakımı ve tarif bağımlılığı yok
-- **Marka resmi ayarları / "reklam önerilerini kapat" seçenekleri** — tek cihazda birkaç tıklık ihtiyaç için araç kurmaya değmez
+Kapatılan paketlerin listesini cihaz modeli ve sistem sürümüyle saklayın. Telefonu yeniden başlatıp bildirimleri, arama ekranını ve güncelleme menüsünü deneyin. Bir işlev kaybolursa hangi değişiklikten sonra bozulduğunu bu kayıtla takip edebilirsiniz.
 
 ## Karar özeti
 - ✅ **Kullan:** Elinde Çin sürümü Xiaomi/OPPO/vivo/Honor vb. telefon varsa ve modelin tarif listesinde doğrulanmış kaydı bulunuyorsa; root atmadan, geri alınabilir şekilde sistem reklamlarını ve pazarlama bildirimlerini toplu kapatmak istiyorsan; Çince doküman/arayüz senin için engel değilse.

@@ -58,10 +58,9 @@ Feed the revised data example from one worktree into the component in another. I
 **Scope.** We inspected [README.md](https://github.com/ThreeDotsLabs/bento/blob/6d609c07da6cf4af5006776958286d14beb0d565/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [CONTRIBUTING.md](https://github.com/ThreeDotsLabs/bento/blob/6d609c07da6cf4af5006776958286d14beb0d565/CONTRIBUTING.md) and [SECURITY.md](https://github.com/ThreeDotsLabs/bento/blob/6d609c07da6cf4af5006776958286d14beb0d565/SECURITY.md).
 
 ## Alternatives
-For experienced worktree users, measure waiting approvals and abandoned directories over a week. Count how much of your VS Code review process survives.
 
-- **Git worktree** — for managing checkouts manually in the terminal.
-- **VS Code** — for keeping your existing extension setup.
+- **[orca](https://star-signal.winternai.workers.dev/en/repos/orca/)** — An open-source agent IDE for running and managing multiple coding agents in parallel.
+- **[t3code](https://star-signal.winternai.workers.dev/en/repos/t3code/)** — control panel to manage coding agents like Claude Code / Codex from a single UI on any device.
 
 ## Verdict summary
 - ✅ **Use:** If you review several agents’ changes on Linux or an Apple silicon Mac.

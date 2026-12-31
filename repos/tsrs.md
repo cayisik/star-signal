@@ -47,13 +47,7 @@ TypeScript 7'nin (Go ile yazılmış `tsgo`) **fonksiyon fonksiyon Rust portu**;
 
 İlgili kaynak — [Cargo.toml](https://github.com/oxc-project/tsrs/blob/4e307f246f634e98c889986465310f01d170c760/Cargo.toml).
 
-## Alternatifler
-- **TypeScript 7 / tsgo (Go)** — resmî hızlı derleyici; tsrs'in referansı, bugün daha olgun.
-- **TypeScript 5.x (JS)** — en geniş ekosistem/uyumluluk; daha yavaş ve daha çok bellek.
-- **swc** — hızlı TS/JS transpile; tip denetimi yapmaz.
-- **esbuild** — çok hızlı bundle/transpile; tip denetimi yok.
-- **oxlint** — oxc'nin lint aracı; tip denetimi değil, tamamlayıcı.
-- **Bun/Deno yerleşik transpile** — hızlı çalıştırma; derin tip denetimi için tsc gerekir.
+Aynı proje ve yapılandırmayla iki derleyicinin bildirdiği hata kodlarını ve dosya konumlarını karşılaştırın. Artımlı derleme sürelerini ayrı ölçün.
 
 ## Karar özeti
 - ✅ **Kullan:** Büyük TS monorepo'sunda CI süresi/RAM'i düşürmek istiyorsan; TypeScript 7 beta ile uyumu test etmeye hazırsan; WASM'de TS derleme ihtiyacın varsa; oxc/Rust ekosistemine katkı vereceksen.

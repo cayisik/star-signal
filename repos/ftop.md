@@ -40,12 +40,7 @@ Apple Silicon Mac'ler için native bir sistem monitörü: masaüstünde istediğ
 - **Senaryo:** Kurumsal/sıkı ortam → **Nasıl kullanılır:** More → Updates'te "Never check" seç (ftop hiç ağa çıkmaz) veya "Tell me" ile onaylı güncelleme; sürümü notarize release zip'iyle elle kur
 - **Senaryo:** Konfigürasyon yönetimi → **Nasıl kullanılır:** Ayarları `~/.config/ftop/config.json5` üzerinden dotfiles'a al (yorumlu JSON); ayarlar paneli ve dosya iki yönlü senkron çalışır
 
-## Alternatifler
-- **Activity Monitor (yerleşik)** — ücretsiz ve kapsamlı; yüzen panel/estetik istemiyorsan yeterli
-- **btop / htop (terminal)** — çapraz platform, tarihçe grafikleri ve daha fazla detay; terminalde kalmayı seviyorsan
-- **mactop (Go)** — Apple Silicon terminal monitörü; ANE/SoC gücü gibi ek metrikler; ama terminal ve yüksek CPU tüketimi şikayetleri var
-- **Stats (exelban/stats, açık kaynak)** — menü çubuğu odaklı, çok daha fazla metrik/eklenti; menü çubuğu çözümü arıyorsan ve panele ihtiyacın yoksa
-- **iStat Menus (ticari)** — sensör/fan/disk dahil en geniş set; ücretli ve kapsamlı paket istiyorsan
+Bir derlemenin güç tüketimini incelerken önce Mac boşta çalışırken panelde görünen değerleri kaydedin. Sonra aynı projeyi temiz bir derlemeyle ve yalnızca tek bir dosyayı değiştirerek iki kez derleyin. Her çalışmada en yüksek güç değerini, işlemin süresini ve sıcaklığın başlangıç düzeyine dönmesi için geçen zamanı ayrı not edin. Kısa bir güç sıçraması tek başına toplam enerji tüketimini göstermez. Pilde ve adaptöre bağlı ölçümleri karşılaştırırken ekran parlaklığını sabitleyin. Arka planda çalışan indeksleme işlemlerinin sonuçları etkileyip etkilemediğini süreç listesinden kontrol edin.
 
 ## Karar özeti
 - ✅ **Kullan:** Apple Silicon Mac'in varsa ve yerel model/build sırasında "kim ne yiyor" bakışını masaüstünde tutmak istiyorsan; hafiflik ve estetik öncelikliyse; menü çubuğu + panel kombinasyonu arıyorsan; erken benimseyiciysen

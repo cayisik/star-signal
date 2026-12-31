@@ -55,13 +55,6 @@ Mac'te `mac_guide.py`, Windows'ta `guide.py` kullanılır. Ajan çekim listesini
 - **Senaryo:** Model geçişi → **Nasıl kullanılır:** Hareket videosunu zamanlama, ayrı görseli görünüm için ver. İkisi de farklı karakter gösteriyorsa sonuçtan hangi referansın bozulduğunu anlayamazsın.
 - **Senaryo:** Filmi sonlandırmak → **Nasıl kullanılır:** Rehber dosyasını, ilk üretilen modeli ve seçilen ikinci sürümü sakla. Sonra hangi hatanın ücretli modelden, hangisinin planından geldiği görülür.
 
-## Alternatifler
-- **cpp-3d-styles** — Hareketten çok bitmiş görsel stil arıyorsan.
-- **Blender** — Kamerayı elle ve görsel arayüzle düzenlemek istiyorsan.
-- **Unreal Sequencer** — Daha büyük gerçek zamanlı sahne kurgulayacaksan.
-- **FrameForge** — Kod yerine sahne ve kamera rehberini görsel arayüzle hazırlayacaksan.
-- **Storyboarder** — 3B sahneden önce yalnız çizilmiş kareler ve süreler yetiyorsa.
-
 ## Karar özeti
 - ✅ **Kullan:** Ücretli video üretiminden önce kamera, hareket ve kesmeyi kodla netleştirmek istiyorsan.
 - ❌ **Kullanma:** Tek araçla sesli son film, Linux desteği veya kodsuz zaman çizelgesi bekliyorsan.

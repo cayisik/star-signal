@@ -58,13 +58,6 @@ Arama sonucu tek yerden gelmez. Site dizini Internet Archive'dan, madde geçmiş
 - **Senaryo:** Proje okuma → **Nasıl kullanılır:** Yol haritasındaki protokolü çalışan özellik sanma. Beta tablosundaki kod yolunu aç, ilgili işlevin gerçekten bulunup bulunmadığını kontrol et.
 - **Senaryo:** Kısa yazı → **Nasıl kullanılır:** Birkaç sözcüğün ritmiyle hüküm verme. Puanı yalnız ek inceleme işareti olarak kullan; ceza veya sınav notuna çevirme.
 
-## Alternatifler
-- **Wayback Machine** — Belirli bir adresin bütün arşiv geçmişine bakacaksan.
-- **Cloudflare Turnstile** — Sitede basit bot ve form spamini azaltmak yeterliyse.
-- **WebAuthn** — İnsanlığı değil, hesabın sahibini güvenle doğrulayacaksan.
-- **Perma.cc** — Araştırma veya mahkeme belgesinde bağlantının kalıcı kopyasını saklayacaksan.
-- **ALTCHA** — Kişi kimliği istemeden formda açık kaynak spam koruması kuracaksan.
-
 ## Karar özeti
 - ✅ **Kullan:** Eski webi gezmek veya yazım ritmi kontrolünün sınırlarını incelemek istiyorsan.
 - ❌ **Kullanma:** Kimlik, sınav veya yazarlık hakkında kesin karar vereceksen.

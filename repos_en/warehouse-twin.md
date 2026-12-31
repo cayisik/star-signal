@@ -58,13 +58,6 @@ A new warehouse may begin with a PDF, PNG or JPG floor plan, or with an activity
 - **Scenario:** Development → **How to use:** Prepare Node.js 22.18 or later and Python 3.11 when changing code. Do not install everything first just to watch a sample.
 - **Scenario:** Backup → **How to use:** Do not leave a replay only in the browser. Export ZIP before clearing data and check that it opens in another profile.
 
-## Alternatives
-- **FlexSim** — If you will simulate future layouts and workload.
-- **Grafana** — If live measures and alerts are enough without a 3D plan.
-- **Excel heat map** — If a small warehouse needs one density analysis.
-- **AnyLogic** — If you want future scenarios for traffic, robots and order volume.
-- **ThingsBoard** — If live devices on a panel are enough without 3D replay.
-
 ## Verdict summary
 - ✅ **Use:** If you have movement records and want to explain past flow on a 3D plan.
 - ❌ **Skip:** If you need ready live tracking, proven efficiency gains or critical warehouse control.

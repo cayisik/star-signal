@@ -55,13 +55,6 @@ Bu yapı girişten sonra gelen riskli ayarlarda da kullanılabilir. Örneğin y�
 - **Senaryo:** İstek sınırı → **Nasıl kullanılır:** Aynı kullanıcıya dakikada en fazla birkaç istek gönder. Her yeni denemede uyarı yağdırmak yanlış onay ihtimalini yükseltir.
 - **Senaryo:** Güvenlik pilotu → **Nasıl kullanılır:** Bağımsız güvenlik uzmanına eşleştirme, imza ve silinen cihaz davranışını incelet. Canlı parayla başlamadan önce küçük kullanıcı grubuyla dene.
 
-## Alternatifler
-- **WebAuthn / passkey** — Web girişinde oltalamaya dirençli standart çözüm istiyorsan.
-- **TOTP** — Çevrimdışı ve yaygın ikinci adım yetiyorsa.
-- **Duo** — Kurumsal destek, yönetim ve denetim gerekiyorsa.
-- **YubiKey** — Fiziksel anahtarla yaygın ve oltalamaya daha dirençli giriş istiyorsan.
-- **Authelia** — Kendi sunucunda uygulama girişlerini merkezi ikinci adımla korumak yeterliyse.
-
 ## Karar özeti
 - ✅ **Kullan:** İşlem ayrıntısını ikinci cihazda gösteren bir pilotu güvenlik ekibinle değerlendirebiliyorsan.
 - ❌ **Kullanma:** Bugün banka düzeyinde koruma, standart uyumluluk veya hazır kurtarma ve destek süreci gerekiyorsa.

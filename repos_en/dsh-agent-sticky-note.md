@@ -50,11 +50,7 @@ Displays a Markdown file on the server (`~/Desktop/DSH-便條紙.md`) as a tab i
 
 Related source — [AGENT-PROTOCOL.md](https://github.com/alanpaul1969/dsh-agent-sticky-note/blob/a14269b50751a58c7089ef2438b0d8432950122a/AGENT-PROTOCOL.md).
 
-## Alternatives
-- **Agent's built-in Todo panel (`todo_write`)** — If seeing pending decisions is enough and remote access is already through the DSH GUI, it works without a separate plugin or file management (though it is session-scoped, not a global board).
-- **dsh-hud** — If you want telemetry like git/MCP/model/tokens in a status panel; a status indicator rather than a free-text note board.
-- **Plain Markdown file in a synced folder** (Obsidian, iCloud, etc.) — If an agent already writes the note, a synced viewer may suffice, though it won't be visible at a glance inside DSH.
-- **Desktop sticky note apps (macOS Stickies, etc.)** — Simpler if you write the notes yourself rather than an agent and don't need remote access.
+Leave decisions pending in two sessions. Check that each note opens the right conversation and that resolved items disappear.
 
 ## Verdict summary
 - ✅ **Use:** If your agent's background jobs or headless workers await your decisions, you connect to the GUI remotely (Tailscale) and want to see "what's waiting?" in a single tab, and a small, auditable, read-only plugin is enough.

@@ -43,11 +43,9 @@ Resmi (Rust) Firecrawl Local'daki dört komutu — `scrape`, `crawl`, `map`, `se
 - **Senaryo:** Güvenli kurulum → **Nasıl kullanılır:** Binary'i çalıştırmadan önce `SHA256SUMS` ile doğrula. macOS'ta ad-hoc imza engel çıkarırsa kaynaktan derle (Clang 16+; Blood installer script'ini önce indirip incele).
 
 ## Alternatifler
-- **Resmi Firecrawl Local (Rust)** — desteklenen sürüm: JS render, PDF ve search var; asıl iş için doğru seçim bu.
-- **Firecrawl Cloud** — bot korumalı veya zor sayfalar ve yönetilen ölçek için; kredi maliyeti var.
-- **`scrapling`** (arşivde) — Python tarafında JS-ağır ve uyarlanabilir kazıma gerekiyorsa.
-- **`playwright-cli` / `playwright-mcp`** (arşivde) — gerçek tarayıcı gerektiren, etkileşimli sayfalar için.
-- **`Agent-Reach`** (arşivde) — kazıyıcı kurmadan arama+okuma yedeği olarak.
+
+- **[scrapling](https://star-signal.winternai.workers.dev/repos/scrapling/)** — tek istekten tam ölçekli taramaya kadar her şeyi tek Python kütüphanesinde toplayan, kendini onaran seçicileri olan kazıma çerçevesi.
+- **[RustXNG](https://star-signal.winternai.workers.dev/repos/RustXNG/)** — Arama sonuçlarını birleştiren ve web sayfalarından metin çıkaran Rust sunucusu.
 
 ## Karar özeti
 - ✅ **Kullan:** Blood dilini merak ediyorsan, statik sayfalarda hız/benchmark deneyi yapmak istiyorsan ya da resmi Local'e hafif bir alternatif denemek istiyorsan (`FIRECRAWL_CLOUD=off` ile).

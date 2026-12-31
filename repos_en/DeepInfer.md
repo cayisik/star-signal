@@ -43,15 +43,7 @@ The open-source release of the inference engine powering DeepSeek's own large-sc
 - **Scenario:** Cost planning → **How to use:** $38/GPU-hour reflects DeepSeek's utilization and off-peak pricing; recalculate with your own utilization rate instead of using it as a direct multiplier.
 - **Scenario:** Compliance → **How to use:** Check with your legal team if subject to US federal/NDAA rules; verify non-EU hosting and local regulations.
 
-## Alternatives
-- **vLLM** — general-purpose, broad hardware support including H100/A100, OpenAI-compatible server; the right starting point for most teams.
-- **SGLang** — high-performance serving, RadixAttention, broad model support.
-- **TensorRT-LLM** — maximum performance on NVIDIA; includes Blackwell support.
-- **LMDeploy** — efficient serving, widely used in the Chinese ecosystem.
-- **HF TGI** — enterprise-oriented, broad model support.
-- **llama.cpp** — CPU/consumer GPU, quantized, small scale.
-- **MindIE (Huawei)** — official serving stack for Ascend; alternative/complement to DeepInfer.
-- **DeepGEMM / FlashMLA / DeepEP** — if you only want kernel-level optimizations.
+Separate short chats from long document queries when estimating cluster capacity. Record concurrency, time to first token and delay between subsequent tokens separately. Keep warm-cache runs apart from cold starts. Adding a server may raise throughput, so check how long the slowest requests still wait. Report accelerator count and input length with each measurement.
 
 ## Verdict summary
 - ✅ **Use:** You have an SM100/GB200 or Ascend 950 cluster, plan to serve V4.1-Flash, and have a team to write the KV cache/router/LB, or you are looking for a reference for performance research.

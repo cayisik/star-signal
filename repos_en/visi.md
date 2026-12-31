@@ -54,13 +54,6 @@ Your app sends events it already knows. Work longer than 0.6 seconds gathers the
 - **Scenario:** Performance → **How to use:** Use one live avatar per page. Turn older chat avatars into still images and measure heat on a weak phone.
 - **Scenario:** User test → **How to use:** Show five people "listening" and "thinking" without text. If they cannot tell them apart, keep a clear label instead of adding motion.
 
-## Alternatives
-- **Rive** — If you will design characters and transitions in a visual tool.
-- **Lottie** — If a fixed ready animation is enough.
-- **Simple status text** — If you need the clearest, lightest and most accessible answer.
-- **Ready Player Me** — If you need a human-like 3D character instead of an abstract face.
-- **winkfold** — If you need stable avatars for users rather than agent status.
-
 ## Verdict summary
 - ✅ **Use:** If you want to show a React agent's state with friendly expressions in addition to text.
 - ❌ **Skip:** If you must support every UI framework, work without WebGL, or keep a serious corporate tone.

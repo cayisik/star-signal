@@ -59,13 +59,6 @@ The virtual account has $100,000, 10 times margin and a 0.04% fee when entering 
 - **Scenario:** Demo diary → **How to use:** Record data source, time zone and market. You can then study why the same choice changes with other data the next day.
 - **Scenario:** Backup → **How to use:** Drawings and settings stay only in the browser. Before clearing browser data, save a screenshot of important views and write down the values you used.
 
-## Alternatives
-- **TradingView** — If you want many markets and an established chart environment.
-- **Lightweight Charts** — If you will only put a chart on your own web page.
-- **Backtrader** — If you will really test a strategy on past data.
-- **Hyperliquid Testnet** — If you want virtual orders on infrastructure closer to a real exchange.
-- **QuantConnect** — If you want code-based backtests with fees and slippage in past data.
-
 ## Verdict summary
 - ✅ **Use:** If you want to learn crypto charts and order types for free with virtual money.
 - ❌ **Skip:** If you need real trading, a reliable backtest, or easy local live data.

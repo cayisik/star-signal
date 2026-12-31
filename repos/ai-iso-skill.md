@@ -47,11 +47,11 @@ Claude Code ve Claude.ai için hazırlanmış bir skill (yetenek dosyası). Kurd
 
 İlgili kaynak — [examples/pocket-calculator.html](https://github.com/MrBongoC/ai-iso-skill/blob/44b4da7714148eef547cc1b102e433472dfe3531/examples/pocket-calculator.html).
 
+Şekli basacağınız boyutta önizleyin. İnce çizgilerin birleştiği yerleri ve numaralı açıklamaların hangi parçayı gösterdiğini kontrol edin. Görseli daraltırken açıklama metinlerinin şeklin dışına taşıp taşmadığını da inceleyin.
+
 ## Alternatifler
-- **wheresryan22/anatomy** — aynı "Fig N hairline" stilin ağır ve aktif versiyonu; WebGL shader, 3D, dokümantasyon açıklayıcıları ve gerçek bakım istiyorsan (bu tarzın en popüleri; daha önce ayrıca analiz edildi: `repos/anatomy.md`)
-- **mehh/isometric-objects (gist)** — aynı stilde ücretsiz tek dosyalık skill; Claude Code, Cursor ve Codex'te çalışır, seamless loop ve mp4 kayıt destekler
-- **0xDarkMatter/claude-mods → isometric-ops** — oyun asseti, tilemap, pixel-art veya Blender pipeline'ı ihtiyacı varsa
-- **Skill'siz doğrudan kullanım** — tek seferlik küçük bir illüstrasyon için Claude'a "SVG izometrik çiz" demek yeterli olabilir; kurulum gerekmez, tutarlılık daha düşük olur
+
+- **[anatomy](https://star-signal.winternai.workers.dev/repos/anatomy/)** — Bir kavramı hareketli bir makine çizimiyle anlatmanız gerekiyorsa, tek satırlık tarifinizden etkileşimli bir izometrik sahne oluşturur. Okur parçaları inceleyerek aralarındaki ilişkiyi görebilir.
 
 ## Karar özeti
 - ✅ **Kullan:** Tek HTML dosyası olarak paylaşılabilen, etkileşimli ve sade bir teknik illüstrasyon istiyorsan; Claude Code kullanıyor ve 2 komutla kurulumu bitirmek istiyorsan.

@@ -48,16 +48,6 @@ An open-source word processor that reads and writes .docx files with a familiar 
 - **Scenario:** Contributing → **How to use:** Read `AGENTS.md`/`CLAUDE.md` rules, run `cargo xtask ci`, open an issue before large PRs; follow `docs/parity-checklist.md` and `docs/gaps.md`.
 - **Scenario:** Updating → **How to use:** Use AppImage auto-update (zsync) cautiously; read release notes, and do not expect backwards compatibility in 0.x.
 
-## Alternatives
-- **LibreOffice Writer** — mature, free, broad .docx compatibility; heavy and dated UI.
-- **Microsoft Word** — reference application and file fidelity; paid, closed-source.
-- **OnlyOffice / Google Docs** — collaboration and cloud-first; online dependency.
-- **Collabora Online** — self-hosted collaboration; requires server setup.
-- **AbiWord** — lightweight word processor; maintenance has mostly stalled.
-- **Typst / LaTeX** — structured, code-based documents; not WYSIWYG.
-- **Apple Pages** — native on macOS, free; no Windows/Linux.
-- **DeckCraft / GridCraft** — presentation/spreadsheet apps from the same team; similar maturity.
-
 ## Verdict summary
 - ✅ **Use:** If you want to try an open-source, local, lightweight word processor; if your documents are simple-to-moderate in complexity; if you are looking for something Word-like on Linux/BSD/WASM; if you are building agent-driven document automation; or if you are willing to give feedback knowing it is alpha.
 - ❌ **Skip:** If complex .docx files, charts/SmartArt, or precise pagination are critical; if you'd rely on it alone for legal/academic documents; if you need team collaboration and cloud sync; if screen-reader accessibility is mandatory; if you want a stable release, support, and SLAs; or if you expect a full drop-in Word replacement.

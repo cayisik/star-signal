@@ -41,11 +41,10 @@ goose is an open-source AI agent that goes beyond code suggestions: it builds an
 - **Scenario:** Team distribution → **How to use:** Define preset providers/extensions/branding with "Custom distro"; new users get the ready distribution instead of setting up from scratch.
 
 ## Alternatives
-- **OpenCode** — If you want a lightweight, terminal-only, code-focused open-source agent; its general non-coding work/desktop recipe ecosystem isn't as broad as goose's.
-- **Claude Code** — If you want the most polished single-vendor experience with approval gates and cost reporting ready out of the box; model choice is limited to Claude and it is closed source.
-- **Codex CLI** — If you want safe code execution with OpenAI models + OS-level sandbox; OpenAI-centric, and non-coding use isn't like goose.
-- **OpenHands** — If you want to watch multiple agents from one panel, trigger from Slack/GitHub, and get a team plan (paid); the heaviest option.
-- **Aider / Cline** — If you want pair programming inside the editor/terminal with approval at every step; embedding (ACP) and recipe scheduling aren't goose's focus.
+
+- **[a0lite](https://star-signal.winternai.workers.dev/en/repos/a0lite/)** — A terminal agent built on the Python standard library.
+- **[deepseek-harness](https://star-signal.winternai.workers.dev/en/repos/deepseek-harness/)** — Fully composable open-source agent runtime where models, tools, session logs, and even the agent loop itself are plugins.
+- **[Octop](https://star-signal.winternai.workers.dev/en/repos/Octop/)** — Multi-user, self-hosted AI assistant platform running a web console, CLI, IM channels, and scheduled tasks in a single process.
 
 ## Verdict summary
 - ✅ **Use:** If you want to bring model-agnostic coding + research + automation together in one agent, use MCP extensions and shareable recipes, get desktop/CLI/ACP all at once, or ship your own distribution.

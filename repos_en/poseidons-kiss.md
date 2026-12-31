@@ -57,13 +57,6 @@ The search runs 888 simulations in part one and 1,680 in part two, comparing six
 - **Scenario:** Reading numbers → **How to use:** Write "8 instead of 17 in 120 trials" beside "53% less". Readers then see both the change and the small test.
 - **Scenario:** Assumptions → **How to use:** Surface tension and fluid thickness are treated as unimportant. Do not copy that choice for tiny drops, where they may matter more.
 
-## Alternatives
-- **OpenFOAM** — If you need three dimensions and a more detailed fluid solution.
-- **PySPH** — If you want to learn particle fluid methods in Python.
-- **A real water test** — If you only want to know which paper layout works.
-- **DualSPHysics** — If you will study 3D water with moving solid objects.
-- **COMSOL** — If a lab needs surface tension and several phases checked against measurements.
-
 ## Verdict summary
 - ✅ **Use:** If you want to learn design search with a simple simulation and the limits of its result.
 - ❌ **Skip:** If you need proven evidence about health, a product or physical splash.

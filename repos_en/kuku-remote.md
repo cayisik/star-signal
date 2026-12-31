@@ -59,10 +59,9 @@ Compare the remote copy with the original after reconnection. Clipboard sync can
 **Scope.** We inspected [README.md](https://github.com/kukuvm/kuku-remote/blob/203defbb76e95fcc6083f8401c2e2d0ee57e734a/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [CHANGELOG.md](https://github.com/kukuvm/kuku-remote/blob/203defbb76e95fcc6083f8401c2e2d0ee57e734a/CHANGELOG.md), [CONTRIBUTING.md](https://github.com/kukuvm/kuku-remote/blob/203defbb76e95fcc6083f8401c2e2d0ee57e734a/CONTRIBUTING.md) and [SECURITY.md](https://github.com/kukuvm/kuku-remote/blob/203defbb76e95fcc6083f8401c2e2d0ee57e734a/SECURITY.md).
 
 ## Alternatives
-SSH and tmux suit build monitoring. A visual bug shared with another user benefits from screen sharing. Estimate the support cost of separate clients before consolidating them in KuKu.
 
-- **RustDesk** — to connect to an existing RustDesk server.
-- **tmux + SSH** — for persistent shell sessions alone.
+- **[Reminal](https://star-signal.winternai.workers.dev/en/repos/Reminal/)** — zero-port-forwarding remote access tool to manage any machine's terminal, windows, and desktop live from a browser.
+- **[tailremote](https://star-signal.winternai.workers.dev/en/repos/tailremote/)** — a 0.5 MB native remote desktop server that opens your desktop in any browser over Tailscale or LAN.
 
 ## Verdict summary
 - ✅ **Use:** If you need desktop and terminal access across devices.

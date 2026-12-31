@@ -48,13 +48,6 @@ Experiential, barındırılan (hosted), kendi API anahtarınla (BYOK) ve yerel m
 
 İlgili kaynak — [SETUP.md](https://github.com/experientiallabs/experiential/blob/dccd8caa641b2895cf07761c4cba275e799fe8f7/SETUP.md).
 
-## Alternatifler
-- **LiteLLM** — olgun, geniş sağlayıcı desteği ve kurumsal özellikleriyle bilinen Python proxy/route katmanı; öncelik stabilite ve topluluk deneyimiyse
-- **OpenRouter** — self-host istemiyorsan, tek API ile çok sağlayıcıya anında erişim yeterliyse
-- **Portkey / Helicone** — gateway'den çok gözlemlenebilirlik, loglama ve guardrail odaklıysan
-- **Vercel AI Gateway / Cloudflare AI Gateway** — bulut sağlayıcının yönetilen altyapısında hazır gateway arıyorsan
-- **Langfuse** — asıl ihtiyaç izleme/telemetri ve prompt yönetimi ise, router eğitimi değilse
-
 ## Karar özeti
 - ✅ **Kullan:** Birden çok sağlayıcı ve ajanı tek OpenAI uyumlu uç noktada toplamak, kimlik/bütçe kontrolü uygulamak ve kendi trafiğinden maliyet-optimal router çıkarmayı denemek istiyorsan; Apache-2.0 self-host ve hızlı iterasyon senin için sorun değilse.
 - ❌ **Kullanma:** Üretim kritik yolda olgun, düşük issue yükü ve stabil API arıyorsan; yalnızca basit bir proxy yeterliyse (LiteLLM daha güvenli seçim); masaüstü uygulaması/capture için Windows veya Intel Mac desteği şartsa; şirket destekli platforma veri akışı istemiyorsan.

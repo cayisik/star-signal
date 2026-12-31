@@ -37,11 +37,12 @@ Sculta, AI ajanlarının Blender'ın ağır Python arayüzü (`bpy`) yerine kıs
 - **2B'den 3B'ye:** `sculta convert logo.svg --extrude 5 -o isaret.3mf` — delik yuvalama otomatik; lazer/CNC için `sculta-cad convert parca.step --section 0 -o kesit.dxf`.
 - **Sürüm sabitle:** Kurulumu belirli sürüme kilitle (örn. v0.4.7), `main` dalını izleme; değişiklik günlüğünü her yükseltmede kontrol et.
 
+Delikli bir parça üretirken önce dış ölçüleri, ardından deliğin çapını ve merkezini kaydedin. Kesme işleminden sonra parçayı iki açıdan inceleyin. Dışa aktarılan modeli hedef uygulamada yeniden açıp ölçü birimini ve deliğin gerçekten açık olduğunu kontrol edin.
+
 ## Alternatifler
-- **Blender (headless `bpy` / Blender MCP)** — heykel, doku, animasyon, sahne ve gerçek render gereken işlerde
-- **CadQuery / build123d (OpenCASCADE)** — gerçek NURBS B-rep, hassas tolerans ve CAD filetoları kritikse
-- **OpenSCAD** — insan tarafından yazılan basit CSG ve baskı parçaları için ajan gerekmezse
-- **FreeCAD** — STEP'i açıp düzenlemek, ölçüm ve üretim öncesi doğrulama için
+
+- **[bob](https://star-signal.winternai.workers.dev/repos/bob/)** — Ajanların betikle 3B model üretip denetlemesini sağlayan motor.
+- **[GeoMeshy](https://star-signal.winternai.workers.dev/repos/GeoMeshy/)** — kodla üç boyutlu oyun modelleri oluşturma.
 
 ## Karar özeti
 - ✅ **Kullan:** AI ajanı çok sayıda küçük, kesin ölçülü ve su geçirmez mekanik parça (flanş, braket, muhafaza) üretmeli ve kısa metin raporlarıyla kendi hatasını düzeltmeli; hafif sunucusuz/edge ortamda GLB-STEP-3MF çıktısı şartsa.

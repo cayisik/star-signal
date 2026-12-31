@@ -55,11 +55,8 @@ Iris Memory, bir defalık "çizgiyi inceltin" isteğini laboratuvar kuralından 
 - **Senaryo:** Uzman onayı → **Nasıl kullanılır:** Anatomi veya hastalık grafiğini alan araştırmacısına göster. Ajanın doğru organ biçimini seçtiğini, yalnız ekranda hoş durduğunu değil denetlet.
 
 ## Alternatifler
-- **ggplot2** — R'de grafiğin her katmanını kendin yazacaksan.
-- **Matplotlib** — Python veri akışında tam tekrar üretim istiyorsan.
-- **PaperDraw** — LaTeX makalesinin bütün figürlerini birlikte planlayacaksan.
-- **Plotly** — Bilimsel grafikte noktayı seçip web üzerinde etkileşimli keşif istiyorsan.
-- **BioRender** — Hazır biyoloji parçalarıyla kod yazmadan şema hazırlamak yeterliyse.
+
+- **[PaperDraw](https://star-signal.winternai.workers.dev/repos/PaperDraw/)** — LaTeX makaleleri için şekil ve tablo hazırlayan ajan iş akışı.
 
 ## Karar özeti
 - ✅ **Kullan:** Bilimsel figürü kaynak ve kontrol adımıyla birlikte hazırlamak istiyorsan.

@@ -57,13 +57,6 @@ Evidence levels run from T1 to T5. T1 means a repeated controlled experiment, T3
 - **Scenario:** Teaching → **How to use:** Choose T1, T3 and T5 examples on one topic. Ask students why the evidence differs before discussing the method name.
 - **Scenario:** Team decision → **How to use:** Record a page's last change and your model size. Before moving an old small result to a larger job, have one owner approve the difference in conditions.
 
-## Alternatives
-- **inference-optimization** — If you are researching model serving speed rather than training.
-- **Zotero** — If you want to manage your own papers with notes and references.
-- **Megatron-LM** — If you need training software rather than an index.
-- **Papers with Code archives** — If you want a general link between papers and published code.
-- **Semantic Scholar** — If you will search papers and citation networks beyond this field.
-
 ## Verdict summary
 - ✅ **Use:** If you want to survey pretraining techniques with their sources and evidence levels.
 - ❌ **Skip:** If you want working training code, guaranteed settings, or answers that need no source checks.

@@ -42,10 +42,10 @@ Scarlet, macOS/Windows/Ubuntu için Tauri 2 tabanlı (Rust kabuk + Node/SQLite m
 - **Senaryo:** Yayına/devre hazırlık → **Nasıl kullanılır:** Export'ta önce boyut tahminini görün, YouTube yüklemesini Private bırakın; renk/final dokunuş profesyonel NLE'de yapılacaksa FCPXML/OTIO + işlenmiş WAV klasörünü devredin
 
 ## Alternatifler
-- **DaVinci Resolve / Final Cut / Premiere** — renk, efekt ve ince kurgu ana işinizse tam kontrol istiyorsanız; Scarlet timeline'ı bunlara devreder, render/kurgu aracı olarak kalır
-- **Descript** — metni silerek kesen bulut tabanlı klasik akışı istiyorsanız (doğrudan transkriptle düzenleme Scarlet'te feature request #1787); dosyanız bulutta, yerel kontrol karşılığında
-- **CapCut** — şablon/altyazı odaklı hızlı dikey içerik ve kolay bulut iş akışı istiyorsanız; ajanlı kurgu-onay döngüsü karşılığında
-- **claude-video-vision** — kesmek değil izleyip soru sormak istiyorsanız (analiz, soru-cevap)
+
+- **[Concat](https://star-signal.winternai.workers.dev/repos/Concat/)** — Kurguyu yerel bir zaman çizelgesinde yapıp bazı işlemleri MCP üzerinden ajana bırakmak istiyorsanız.
+- **[editonny](https://star-signal.winternai.workers.dev/repos/editonny/)** — Claude Code ve Codex için yerel, konuşmayla yönetilen video düzenleme skill’i.
+- **[toolkit-video-ia](https://star-signal.winternai.workers.dev/repos/toolkit-video-ia/)** — Claude Code'u yerel video editörüne çeviren, 106 hazır tarzı kopyalayıp uygulayan İspanyolca ajan kiti.
 
 ## Karar özeti
 - ✅ **Kullan:** Konuşan kafa/podcast/ders ham görüntülerinizde sohbetle retake-dolgu-ölü hava kesimi yaptırmak, her kesiyi orijinaliyle karşılaştırıp onaylamak ve kendi model planınızı kullanmak istiyorsanız.

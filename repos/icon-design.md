@@ -57,13 +57,6 @@ Boş bir projede ise hazır başlangıç ölçüleri vardır: 16 piksel için 1,
 - **Senaryo:** Anlam testi → **Nasıl kullanılır:** Simgeyi metinsiz olarak beş kişiye göster. Üçü başka işlem söylüyorsa çizimi süslemek yerine etiketi görünür yap.
 - **Senaryo:** Dolu hâl → **Nasıl kullanılır:** Etkin simgeyi yalnız içini boyayarak yapma. İnce ayrıntıları kapat, dış biçimi koru ve iki hâli aynı menüde art arda açıp geçişin sıçrayıp sıçramadığını gör.
 
-## Alternatifler
-- **Lucide** — Hazır, tutarlı ve geniş bir ikon seti yetiyorsa.
-- **sketch-svg-match** — Çizerek var olan simgeleri aramak istiyorsan.
-- **Inkscape** — SVG eğrilerini elle düzenleyeceksen.
-- **Heroicons** — Tailwind arayüzünde yaygın işlemler için hazır simgeler yeterliyse.
-- **Phosphor Icons** — Aynı simgenin birkaç çizgi ağırlığını hazır almak istiyorsan.
-
 ## Karar özeti
 - ✅ **Kullan:** Ürünündeki ikon ailesine uyan birkaç özel simgeyi ajanla hazırlamak istiyorsan.
 - ❌ **Kullanma:** Hazır set işini görüyorsa, marka logosu tasarlatacaksan veya sonucu gözle denetlemeyeceksen.

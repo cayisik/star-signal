@@ -43,13 +43,6 @@ Opens a small always-on-top "notch" at the top of the screen; each DSH session a
 - **Intrusive alerts:** Set `alerts: needs-you` if you only want question/error notifications, or `off` for complete silence. The defaults `hoverMode: ghost` and `holdMs: 1600` hit the right balance for most people.
 - **Offline/corporate setup:** Place the window manually using `autoDownload: false` + `tools/install-window.ps1`, or point `downloadUrl` to an internal mirror; plan ahead for SmartScreen approval since the binary is unsigned.
 
-## Alternatives
-- **dsh-desk-pet** — Solves the same need on macOS (seeing agent status on the desktop) with a native macOS window; use this on macOS instead of the Windows notch.
-- **dsh-hud** — If you want to stay inside the app and view session, model, token, and context info in a panel; no desktop overlay or "waiting on you" alert.
-- **dsh-better-sidebar** — For tracking task/subagent topology and background jobs in the sidebar; not visible when the app isn't in front.
-- **dsh-status-rotator** — If you only want cosmetic status-line rotation; does not surface functional status information.
-- **DSH's built-in session list** — An extra layer is unnecessary if you only run a single session or don't mind switching windows.
-
 ## Verdict summary
 - ✅ **Use:** If you run multiple DSH sessions concurrently on Windows 10/11 x64 and want to see which session is waiting on you without switching windows.
 - ❌ **Skip:** If you use macOS or Linux (no support); unsigned binaries are prohibited in your corporate environment; you don't want a plugin tied to internal DSH APIs without version guarantees; or you only work in a single session.

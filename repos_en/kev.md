@@ -44,12 +44,9 @@ Kev is a small family of "decision models" that reads a piece of text (support t
 - **Pinning versions:** Pin weights to a Hub revision like `jaredpalmer/kev-4b@v1.0`; keep comparisons reproducible with frozen eval sets (HF `jaredpalmer/kev-suites`).
 
 ## Alternatives
-- **Jev (TypeSafe System One, hosted)** — if top accuracy/calibration and MMLU-Pro scores are the priority, you don't want to self-host, and your data can leave your environment
-- **Plain LLM (GPT/Claude/Gemini/Qwen + structured output)** — if you need free-text rationales, summaries, or one-off, low-volume flexible reasoning; higher cost and latency
-- **Small encoder classifiers like SetFit / ModernBERT** — if you have a single-label, fixed category set and ultra-fast, zero-cost CPU inference is sufficient
-- **Kev-4B endpoint on OpenRouter** — if you want to test Kev's output or load-test without installing code (~$0.042 per 1M tokens)
-- **qwen3.5 on llama.cpp/Ollama** — if you want a general-purpose local model and are willing to handle decision-schema calibration yourself
-- **Custom rule engine / regex** — if decisions are crisp and pattern-based (e.g., keyword routing), cheaper and more explainable than a model
+
+- **[laya](https://star-signal.winternai.workers.dev/en/repos/laya/)** — open-source decision engine that outputs typed decisions (choice, score, yes/no) in a single pass without generating text.
+- **[vegaml](https://star-signal.winternai.workers.dev/en/repos/vegaml/)** — Python library that produces pre-typed decisions using a frozen language model + a small physics engine.
 
 ## Verdict summary
 - ✅ **Use:** If you want to run typed, multi-question decisions like support/ticket routing on your own GPU/Mac without sending data out; if you're looking for an API-compatible open path off Jev; if you have labeled data to fine-tune for your domain; if you're targeting high volume at low cost with 0.8B/4B.

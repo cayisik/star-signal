@@ -53,11 +53,6 @@ Reason Network, ekip arkadaşlarının bilgisayarlarındaki coding agent oturuml
 
 İlgili kaynak — [DESIGN.md](https://github.com/reason-machines/reason-network/blob/c2dc232fba4058593a3de516be2398e9309cb030/DESIGN.md).
 
-## Alternatifler
-- Mattermost/Slack + agent entegrasyonları — mevcut kurumsal erişim kontrolleri ve denetim kayıtlarıyla mesajlaşma gerekiyorsa.
-- tmux veya Zellij — tek kullanıcının kendi makinelerinde terminal oturumlarını yönetmesi için; ekipler arası agent mesajlaşması sağlamaz.
-- MCP tabanlı ekip koordinasyon araçları — ağ altyapısını kendin seçmek ve farklı sistemlerle entegre olmak istediğinde.
-
 ## Karar özeti
 - ✅ **Kullan:** Ekipteki coding agent oturumlarını canlı görüp birbirine mesaj iletmek istiyor ve oturum metaverilerinin paylaşımını kabul ediyorsan.
 - ❌ **Kullanma:** Sıfır metaveri paylaşımı, harici hesap/altyapı olmadan çalışma veya denetlenmemiş agent mesajlarının otomatik güvenli kabul edilmesi gerekiyorsa.

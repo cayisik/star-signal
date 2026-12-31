@@ -49,11 +49,6 @@ Sohbet mesajlarındaki mermaid kod çitlerini yakalayıp SVG diyagrama dönüşt
 
 İlgili kaynak — [lib/client.js](https://github.com/AKS1st/dsh-mermaid/blob/2708cdf2e2eb1c0cd15448c3d3d680b8fba58d48/lib/client.js).
 
-## Alternatifler
-- Mermaid Live Editor (mermaid.live) — diyagramı ayrı sekmede çizmek; eklenti ve uyumluluk riski yok.
-- DSH'nin yerleşik kod bloğu ve kopyalama düğmesi — diyagram görselleştirmesi şart değilse.
-- PR #3 metninde anılan `candy-Tong/dsh-mermaid` çatalı — çit metninden dil tahmin ederek aynı sorunu aşmaya çalışan varyant.
-
 ## Karar özeti
 - ✅ **Kullan:** DSH sürümünüz kod bloğu araç çubuğu öncesindeyse veya PR #3'ü uygulamaya razıysanız.
 - ✅ **Kullan:** Sohbette sık diyagram üretiyorsanız ve `strict` güvenlik modeli yeterliyse.

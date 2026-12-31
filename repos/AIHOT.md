@@ -43,13 +43,6 @@ AIHOT, Çinli içerik üreticisi "数字生命卡兹克"ın işlettiği aihot.ne
 - **Marka temizliği:** Yayına almadan önce `site/site.ts` (ad, sektör sözcükleri, yayın saatleri), `site/brand/`, `site/pages/`, `mcpPrefix` ve paylaşım görsellerini kendi markanla değiştir; aksi halde MIT marka istisnasını ihlal edersin.
 - **Ajana devretme:** Claude Code/Codex'e "AGENTS.md ve docs/customize.md'yi oku, siteyi X sektörüne çevir, sonra `npm run typecheck`, `npm test`, `node scripts/smoke.ts` çalıştır" komutunu ver; `industry/prompts/selection-score.md` en çok zaman ayıracağın dosya.
 
-## Alternatifler
-- **Feedly / Inoreader / Google News** — sadece takip ve okuma istiyorsan; LLM maliyeti ve seçim kalibrasyonu derdi yok
-- **NewsNow** — sırf kişisel "her şeyden biraz" güncel akış istiyorsan; AIHOT'un hedef kitlesi değil
-- **GPT Researcher** — tek seferlik derin araştırma raporu yeterliyse; sürekli yayın yapan site çatısına ihtiyaç yoksa
-- **n8n / Dify + RSS + LLM** — düşük kodlu, küçük bir günlük özet akışı yeterliyse; tam site/SSR/Admin yükünü almak istemiyorsan
-- **Kendi Node/Python betiğin + statik site** — 3-5 kaynak, tek biçimli özet, düşük bakım istiyorsan; AIHOT'un 4 konteynerine ve kalibrasyon döngüsüne ihtiyacın yoksa
-
 ## Karar özeti
 - ✅ **Kullan:** Bir sektörde düzenli yayın yapan içerik/intel ekibiysen; kaynak listesi ve "neyin önemli olduğu" bilgisi sende varsa; LLM API maliyetini karşılayabiliyor, Docker/PostgreSQL işletebiliyor ve puan kalibrasyonuna emek verebiliyorsan; ajanların da okuyacağı tek kaynaklı bir yayın katmanı istiyorsan.
 - ❌ **Kullanma:** Sıfır bakımlı bir haber okuyucu uygulaması arıyorsan; LLM maliyeti/anahtar bağımlılığı istemiyorsan; Çince arayüz/dokümantasyonla uğraşmak istemiyorsan; üst sürüm güncellemelerinin düzenli yayımlandığı, sürümlü ve garantili bir kütüphane bekliyorsan; yalnızca 3-5 RSS'i statik olarak özetlemek yeterliyse.

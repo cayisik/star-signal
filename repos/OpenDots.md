@@ -41,10 +41,10 @@ OpenDots, OpenAI'ın "Dots" ürününün açık kaynak muadili olarak CopilotKit
 - **Senaryo:** Kendi ürününüze temel arıyorsunuz → **Nasıl kullanılır:** Repoyu fork'layıp yalnızca AG-UI sohbet katmanı + onay kartlarını alın; Intelligence bağımlılığını kendi thread store'unuzla değiştirin (runtime'da `InMemoryAgentRunner` gibi örnekler mevcut), aksi halde lisans maliyeti ürüne yapışır.
 
 ## Alternatifler
-- **OpenAI Dots** — Kapalı ama bakımı ve arama deneyimi hazır; hızlı sonuç istiyorsanız ve model esnekliği gerekmiyorsa.
-- **OpenBot / OpenMuse (CopilotKit)** — Sadece izole ajan bilgisayarı veya kalıcı arka plan işi istiyorsanız, OpenDots'un tüm doküman katmanını taşımadan.
-- **CopilotKit + AG-UI ile sıfırdan** — Kendi ürününüzü kuruyorsanız; template'in tek-kullanıcı varsayımlarını söküp atmak yerine doğrudan kendi mimarinizi kurmak daha temiz.
-- **LangGraph / CrewAI + kendi UI** — Çoklu ajan orkestrasyonu ve kendi kalıcılık katmanınız öncelikliyse.
+
+- **[openbot](https://star-signal.winternai.workers.dev/repos/openbot/)** — her AI çalışanına kendi bilgisayarını veren, kendi sunucunda çalışan açık kaynak "AI coworker" platformu.
+- **[rakazo](https://star-signal.winternai.workers.dev/repos/rakazo/)** — kendi sunucunda çalışan, her botuna ayrı bilgisayar ve hafıza veren açık kaynaklı AI takım arkadaşı platformu.
+- **[openmuse](https://star-signal.winternai.workers.dev/repos/openmuse/)** — kendi tarayıcısı, terminali ve dosyalarıyla çalışan, kendi sunucunda barındırabileceğin kişisel ajan.
 
 ## Karar özeti
 - ✅ **Kullan:** Tek kullanıcılı, kendi sunucunda çalışan, onay mekanizmalı ve bilgisayar erişimli bir ajan çalışma alanı prototipliyorsan; AG-UI/CopilotKit mimarisini öğrenmek veya kodundan parça almak istiyorsan; CopilotKit Intelligence lisans modeli sana uyuyorsa.

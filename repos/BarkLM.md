@@ -54,13 +54,6 @@ Bu cümle ürünün en eğlenceli ama en kolay yanlış anlaşılan bölümüdü
 - **Senaryo:** Cihaz güvenliği → **Nasıl kullanılır:** Pil ve kabloyu köpeğin ağzından uzak tut. Kısa süre insan gözetiminde kullan; ısı veya kaşınma olursa hemen çıkar.
 - **Senaryo:** Sağlık sınırı → **Nasıl kullanılır:** "Ağrı" sonucu gelmese bile topallama, iştahsızlık ya da ani havlamada veterinere başvur. Uygulama olumsuz dediği için bekleme.
 
-## Alternatifler
-- **YAMNet** — Genel ses olayı sınıflandırması yetiyorsa.
-- **ELAN** — Uzmanların köpek davranışını videoda etiketlemesi gerekiyorsa.
-- **Veteriner / davranış uzmanı** — Ağrı, korku veya ani davranış değişikliği varsa.
-- **DeepLabCut** — Hayvanın vücut noktalarını araştırma videosunda izlemek istiyorsan.
-- **BirdNET** — Köpek niyeti değil, saha kaydından kuş türü tanıma araştırıyorsan.
-
 ## Karar özeti
 - ✅ **Kullan:** Çok kipli tahmin prototipini eğitim veya araştırma için eleştirel biçimde inceleyeceksen.
 - ❌ **Kullanma:** Köpeğinin ne dediğini güvenilir çevirmek veya sağlık kararı vermek istiyorsan.

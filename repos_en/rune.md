@@ -41,12 +41,8 @@ Rune is a native UI framework written in Rust by the OpenCode team (Anomaly). It
 - **Contributions and feedback:** Don't open PRs; file bugs/requests as issues with platform + GPU + reproduction steps, and report security vulnerabilities privately via `SECURITY.md`.
 
 ## Alternatives
-- **GPUI (Zed)** — if you want a desktop-focused framework with published releases/crates.io packages and years of production proof like Zed/Delta; mobile/web reach isn't as broad as Rune's
-- **egui** — if you want to spin up mature, stable tool/panel UIs quickly; not focused on native look or springs
-- **Iced** — if you want a classic desktop app with Elm architecture and a more settled ecosystem
-- **Slint** — if you want a declarative DSL and lightweight embedded targets (GPL/commercial licensing options)
-- **Makepad** — if you want a live shader/`script_mod!` design loop and mobile coverage
-- **Tauri / Electron** — if using web technologies with your existing team and libraries is sufficient
+
+- **[UiUi](https://star-signal.winternai.workers.dev/en/repos/UiUi/)** — A C++20 framework that brings UIKit’s programming model to four platforms.
 
 ## Verdict summary
 - ✅ **Use if:** You want an MIT license and are building a tool or prototype where an agent works on the UI using headless PNG/tree verification; you can tolerate git pin management and breaking changes for now; you're close to the Anomaly ecosystem.

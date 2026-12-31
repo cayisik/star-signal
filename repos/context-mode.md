@@ -58,10 +58,8 @@ Bir hata düzeldikten sonra aynı komutu yeniden çalıştırıp eski hata satı
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/mksglu/context-mode/blob/e50fccc267e9628b595dedbc66704bd542ac12c8/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [CONTRIBUTING.md](https://github.com/mksglu/context-mode/blob/e50fccc267e9628b595dedbc66704bd542ac12c8/CONTRIBUTING.md) ve [install.md](https://github.com/mksglu/context-mode/blob/e50fccc267e9628b595dedbc66704bd542ac12c8/install.md).
 
 ## Alternatifler
-Aradığınız hata kodu baştan belliyse ripgrep, JSON alanları sabitse jq doğrudan sonuç verir. Sorunun ikinci ve üçüncü adımlarında hangi terimi arayacağınızı henüz bilmiyorsanız indeksin değeri artar. İlk kayıt maliyetini yalnız ilk sorguya yüklemekle oturum boyunca yapılan aramalara bölmek farklı sonuç verir.
 
-- **ripgrep** — tek seferlik metin aramaları için.
-- **jq** — yapısı bilinen JSON verisini süzmek için.
+- **[xerj](https://star-signal.winternai.workers.dev/repos/xerj/)** — Kodlama ajanlarına grep yerine pasaj döndüren tek Rust binary'lik yerel arama motoru ve MCP sunucusu.
 
 ## Karar özeti
 - ✅ **Kullan:** Ajanın aynı büyük çıktıya defalarca dönüyorsa.

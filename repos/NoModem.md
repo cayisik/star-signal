@@ -54,10 +54,8 @@ Kütüphane olarak kullanımı üç çağrıya indirilmiş: ağ arayüzünü olu
 - **Senaryo:** Kaynağı okumak → **Nasıl kullanılır:** Önce ilerleme tablosundaki yeşil bir özelliği seç, sonra kodda yalnız onun yolunu izle; bütün modem katmanını birden okumaya çalışma.
 
 ## Alternatifler
-- **TinyGSM** — Harici ve sertifikalı modemle bugün çalışan bir sensör bağlantısı istiyorsan.
-- **ESP-IDF Wi-Fi** — Cihazların kapsama alanında yerel ağ varsa.
-- **srsRAN** — Bilgisayar ve gerçek yazılım tanımlı radyo donanımıyla tam 4G/5G laboratuvarı kuracaksan.
-- **OpenAirInterface** — 5G çekirdeği ve baz istasyonunu üniversite ölçeğinde araştıracaksan.
+
+- **[ChipCell](https://star-signal.winternai.workers.dev/repos/ChipCell/)** — tek mikrodenetleyicide LTE bağlantısını gösteren laboratuvar deneyi.
 
 ## Karar özeti
 - ✅ **Kullan:** Hücresel ağları öğrenmek, çevredeki hücreleri pasif olarak taramak veya izinli bir laboratuvarda araştırma yapmak istiyorsan.

@@ -46,13 +46,8 @@ Bir gün içi işlemin (day trade) etrafındaki işleri 11 ayrı Claude skill'in
 - **Senaryo:** Windows / Claude Desktop → **Nasıl kullanılır:** Yol/encoding hatalarına (#46) ve iç içe zip sorununa (#104) hazır ol; klasörleri elle kopyalamak veya WSL kullanmak daha az sürtünmeli.
 
 ## Alternatifler
-- **trader-skill (aynı yazar)** — 13F kopyalama, tarayıcı, vergi lotları ve rebalancing istiyorsan; gün içi değil yatırım araştırması.
-- **TradingAgents (TauricResearch)** — LLM ajanlarıyla gerekçeli tam analiz istiyorsan; token maliyeti yüksek, gün içi hız için uygun değil.
-- **freqtrade** — kripto tarafında gerçek bot, backtest ve canlı yürütme istiyorsan.
-- **backtrader / vectorbt** — kendi stratejini kodlayıp ciddi backtest yapmak istiyorsan; hazır skill akışı yok.
-- **Alpaca API + kendi script'in** — sadece emir yürütme ve pozisyon takibi gerekiyorsa daha az katman.
-- **TradingView + Pine** — görsel, hızlı prototip ve alarm yeterliyse.
-- **yfinance + pandas** — en yalın veri çekme; disiplin ve checklist senin sorumluluğunda.
+
+- **[trader-skill](https://star-signal.winternai.workers.dev/repos/trader-skill/)** — halka açık verilerle yatırımcı taklidi, tarama ve emir öncesi risk hesabı yapan 11 Claude skill'i.
 
 ## Karar özeti
 - ✅ **Kullan:** Claude Code kullanıyorsan gün içi işlem disiplinini (tarama → giriş → çıkış → boyut → risk) öğrenmek, paper trading pratiği yapmak veya "işlem öncesi olasılık kontrolü" fikrini kendi araçlarına taşımak istiyorsan. MIT, sıfır kurulum ve offline test paketi hâlâ değerli.

@@ -54,13 +54,6 @@ Son aşama gözle incelemedir. Asıl video ile karakter yan yana gelir; `qa.json
 - **Senaryo:** Son düzenleme → **Nasıl kullanılır:** Bütün hareketi elle baştan yapma. Uyarılı aralığı Blender'da ayır, iki ucundaki pozu koruyup yalnız ortayı temizle.
 - **Senaryo:** Yayın → **Nasıl kullanılır:** Dansın koreografisi için de izin düşün. Kişinin yüzü görünmese bile özgün hareketin ayrı sahibi olabilir.
 
-## Alternatifler
-- **MediaPipe Pose** — Yalnız vücut noktalarını alıp kendi aracını yazacaksan.
-- **Mixamo** — Videoya gerek olmadan hazır hareket yetiyorsa.
-- **Blender** — Son düzeltmeyi elle yapacaksan.
-- **Rokoko Video** — Tarayıcıdan video yükleyip hazır hareket yakalama hizmeti kullanmak yeterliyse.
-- **FreeMoCap** — Birden fazla kamerayla araştırma amaçlı daha güçlü üç boyutlu kayıt kuracaksan.
-
 ## Karar özeti
 - ✅ **Kullan:** Kısa ve net performansı karaktere aktarıp sorunlu kareleri gözle düzeltmek istiyorsan.
 - ❌ **Kullanma:** Kalabalık sahnede hatasız takip, sağlık ölçümü veya otomatik üretim onayı gerekiyorsa.

@@ -59,12 +59,6 @@ Use decimal commas in a CSV of prices. Verify the sum includes every row even if
 
 **Scope.** We inspected [README.md](https://github.com/taylorotwell/tables/blob/8199d594ddcd775beab45f95389e880dd60b7701/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance.
 
-## Alternatives
-Test compatibility early if Excel macros consume the result. Tables supports a focused agent experiment. Separate entry time from chart preparation when comparing Numbers.
-
-- **Numbers** — For ready-made chart templates on Mac.
-- **Excel** — For workbooks with macros.
-
 ## Verdict summary
 - ✅ **Use:** If you want local spreadsheets on a Mac with agent-assisted editing.
 - ❌ **Skip:** If you use an Intel Mac or need full Excel workbook fidelity.

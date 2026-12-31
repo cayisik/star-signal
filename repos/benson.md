@@ -52,11 +52,12 @@ Benson, ekranı görüp senin yerine tıklayan, yazan ve kaydıran sesli bir mas
 - **Senaryo:** Ajan bağlantısı → **Nasıl kullanılır:** Claude Code veya Codex'i MCP ile bağlarken Benson onaylarını kapatma. Kod ajanına yalnız test uygulaması açık ayrı bir kullanıcı hesabı ver.
 
 ## Alternatifler
-- **OpenHoot** — Yalnız Mac'te dikte gerekiyorsa.
-- **Voice Control** — Mac'te yapay zekâsız, sabit ses komutları yetiyorsa.
-- **Skydive** — Oyun ve 3B gibi hızlı görsel işler ana kullanımınsa ve ChatGPT Pro ya da Business Premium'un varsa.
-- **opensky** — Bütün işlemi yerel modelle yapma seçeneği daha önemliyse.
-- **open-voice-cursor** — Yalnız Mac'te daha küçük bir Swift uygulamasını karşılaştıracaksan.
+
+- **[airglide](https://star-signal.winternai.workers.dev/repos/airglide/)** — Sesle veya yazıyla masaüstü uygulamalarını yöneten asistan.
+- **[hover](https://star-signal.winternai.workers.dev/repos/hover/)** — Sesli veya yazılı komutlarla masaüstünü yöneten kayan kontrol çubuğu.
+- **[opensky](https://star-signal.winternai.workers.dev/repos/opensky/)** — Sesle veya yazıyla masaüstü uygulamalarını kontrol eden asistan.
+- **[freefall](https://star-signal.winternai.workers.dev/repos/freefall/)** — Sesli komutlarla masaüstünde işlem yapan ekran ajanı.
+- **[opendive](https://star-signal.winternai.workers.dev/repos/opendive/)** — Ses veya metinle uygulamalar arasında çalışan masaüstü ajanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Günlük masaüstü işlerini sesle yaptırmak, kendi API anahtarını kullanmak ve kritik adımları onaylamak istiyorsan.

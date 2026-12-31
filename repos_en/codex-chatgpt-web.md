@@ -40,12 +40,7 @@ Uses an Electron launcher with an embedded browser to add your ChatGPT Web accou
 - **Account hygiene:** One account on one trusted machine; never share the profile or run concurrent long automations across multiple devices; stop immediately if you see "Too many requests" or "Suspicious activity."
 - **Diagnostics and updates:** Close the launcher before updating; run Settings → Run doctor after upgrading, and check TROUBLESHOOTING.md and `codex-chatgpt-web subagents status` if anything breaks.
 
-## Alternatives
-- **Official OpenAI Codex quota / ChatGPT plan** — ToS-safe with zero automation risk if you don't need an extra Web quota pool
-- **ChatGPT Developer Mode + MCP/tunnel directly** — connects tools via the official connector without browser automation, though Web models won't appear in Codex's picker
-- **Zero Risk mode inside this repo** — disables browser automation within the same tool if you don't want full automation
-- **Manual copy-paste context transfer** — for one-off tasks without dependencies or risk; unsuitable for continuous workflows
-- **Other browser bridges / extension wrappers** — generally less mature than this repo; audit the code and maintenance status before using
+Open the launcher in a separate test project. Check the model name in the selector, the account that receives the sample request and whether signing out disconnects it. On shared machines, establish who can open the browser profile. Inspect which parts of the workspace appear in the chat before sharing project files. Start with a sample document.
 
 ## Verdict summary
 - ✅ **Use:** You already have a ChatGPT (Pro) subscription and want to use the Web model with tool access inside Codex's interface instead of your Codex quota; you knowingly accept the unofficial status and account-restriction risks; and you want an MIT-licensed, actively developed tool packaged for all three platforms.

@@ -57,13 +57,6 @@ For an empty project there are starting measures: 1.25 pixels of line at 16 pixe
 - **Scenario:** Meaning test → **How to use:** Show the icon without text to five people. If three name another action, make its label visible instead of adding decoration.
 - **Scenario:** Filled state → **How to use:** Do not make an active icon only by adding color inside. Close tiny details, keep the outer shape and switch both states in one menu to see whether it jumps.
 
-## Alternatives
-- **Lucide** — If a ready, consistent and broad icon set is enough.
-- **sketch-svg-match** — If you want to find existing icons by drawing.
-- **Inkscape** — If you will edit SVG curves by hand.
-- **Heroicons** — If ready icons for common actions in a Tailwind interface are enough.
-- **Phosphor Icons** — If you want one icon in several line weights without drawing.
-
 ## Verdict summary
 - ✅ **Use:** If you want an agent to prepare a few custom icons that fit your product's family.
 - ❌ **Skip:** If a ready set does the job, you want a brand logo, or you will not check the result by eye.

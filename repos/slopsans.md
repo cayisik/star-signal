@@ -61,11 +61,7 @@ Uyarıların kaçının gerçekten düzenlemeye yol açtığını bulmak için k
 
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/context-dot-dev/slopsans/blob/af4222c3fc2cca9315d18497eb586ce90ff28d8c/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık.
 
-## Alternatifler
-Bir ekipte uyarının belgeye eklenmesi ya da otomatik incelemeyi durdurması gerekiyorsa Vale kuralları daha görünür bir kayıt bırakır. Slop Sans ise yazarken anlık işaret almak için seçilebilir. LanguageTool benzeri denetimle birlikte kullandığınızda dil bilgisi yanlışlarını üslup tercihlerinden ayrı tutun.
-
-- **LanguageTool** — yazım ve dil bilgisi denetimi için.
-- **Vale** — ekibe özel yazım kurallarını CI içinde uygulamak için.
+Aynı metni iki yazı tipiyle açıp vurgulanan ifadeleri karşılaştırın. Metni düz yazı olarak kopyaladığınızda hangi sözcüklerin gerçekten değiştiğini kontrol edin.
 
 ## Karar özeti
 - ✅ **Kullan:** İngilizce taslakta klişeleri yazarken görmek istiyorsan.

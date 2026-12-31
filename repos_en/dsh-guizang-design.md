@@ -41,13 +41,6 @@ Bundles five skills from Chinese content creator 歸藏 into a single DSH plugin
 - **Security:** Until #1 is closed, do not run the plugin on untrusted machines or on a DSH instance accessible to others; keep DSH bound strictly to `127.0.0.1` and do not expose it via a reverse proxy.
 - **Style profile:** "Learn from my DSH conversations" only collects messages you wrote that are 30+ characters long. If your chat history is sparse, use "supplement with articles I wrote" first and review every generated trait along with its supporting evidence.
 
-## Alternatives
-- **Standalone skill repos** (`guizang-ppt-skill`, `guizang-social-card-skill`, `guizang-pages-skill`, `Humanizer-zh`) — if you only need one output type, you get the same quality without the plugin overhead or AGPL scope.
-- **`anthropic-frontend-design` skill** — for web UI/landing page aesthetics; no PPT or card generation, but lighter license and dependency footprint.
-- **Marp / reveal.js** — if you want to generate decks as code with your own theme and CI pipeline; doesn't come with a ready-made design system.
-- **Canva / Figma** — when final human polish and team sign-off are required; no automation or agent integration.
-- **dsh-media-desk** — if your primary need is a video/social media production pipeline; guizang focuses on design output.
-
 ## Verdict summary
 - ✅ **Use:** You produce Chinese (or Chinese-aesthetic) content, want a consistent, non-"AI-slop" visual language across PPT/card/web outputs, and the AGPL constraint is acceptable.
 - ❌ **Skip:** You want to avoid AGPL risk in a commercial/distributed product; unauthenticated local HTTP endpoints are unacceptable for your setup; you don't want the Node/Playwright/Chrome installation overhead; or you don't want to be tied to Chinese rules for Turkish/English content.

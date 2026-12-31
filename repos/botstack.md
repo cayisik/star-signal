@@ -42,11 +42,11 @@ Botstack, kendi yapay zekâ botunuzu çalıştıran açık kaynak bir uygulamad�
 
 İlgili kaynak — [cli/package.json](https://github.com/ComposioHQ/botstack/blob/266f90910c7ebfc5b3aed2bf8eb16ba3d71c7a4b/cli/package.json).
 
+Aynı mesajı iki kanaldan gönderip yanıtların doğru konuşmaya döndüğünü ve kullanıcı geçmişlerinin birbirine karışmadığını kontrol edin.
+
 ## Alternatifler
-- **n8n** — bot sohbeti yerine görsel iş akışı otomasyonu yeterliyse; kendi sunucunda koşar, kanal botu deneyimi daha az hazır
-- **Botpress** — kodsuz/barındırılan sohbet botu platformu istiyorsan; kendi Vercel altyapın ve Composio araç erişimi yerine satıcının platformuna taşınırsın
-- **create-t3-app + Vercel AI SDK ile kendin kur** — botstack'in iskeletini kendin denetlemek istersen; daha çok iş ama satıcı kilidi ve Photon/Composio bağımlılığı olmadan
-- **OpenClaw ve benzeri açık ajan çatalları** — tek sunucuda çok kanallı kendi ajanını uzun süredir koşturan topluluk iskeleti gerekiyorsa; güvenlik ve bakım modelini ayrıca incele
+
+- **[Octop](https://star-signal.winternai.workers.dev/repos/Octop/)** — tek süreçte web konsolu, CLI, IM kanalları ve zamanlanmış görevleri çalıştıran çok kullanıcılı, kendi sunucunda barındırılan AI asistan platformu.
 
 ## Karar özeti
 - ✅ **Kullan:** Kendi Vercel hesabında, Composio araçlarıyla web/Slack/Telegram/iMessage'da koşan ve konuşmalar arası hatırlayan çok kanallı bir botu tek komutla ayağa kaldırmak istiyorsan ve Node 26.15+ kullanabiliyorsan.

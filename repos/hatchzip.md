@@ -64,9 +64,8 @@ HatchZip karşılaştırmasında arşivin kapladığı yerle hedef klasördeki k
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/xevrion/hatchzip/blob/27536235376a2b27e1c39be5b1e1d3b1bf36024d/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [CHANGELOG.md](https://github.com/xevrion/hatchzip/blob/27536235376a2b27e1c39be5b1e1d3b1bf36024d/CHANGELOG.md), [CONTRIBUTING.md](https://github.com/xevrion/hatchzip/blob/27536235376a2b27e1c39be5b1e1d3b1bf36024d/CONTRIBUTING.md) ve [ROADMAP.md](https://github.com/xevrion/hatchzip/blob/27536235376a2b27e1c39be5b1e1d3b1bf36024d/ROADMAP.md).
 
 ## Alternatifler
-- **7-Zip** — yaygın ve olgun çıkarıcı; arşiv kopyasını korumak istediğinde.
-- **PeaZip** — çok formatlı, çok platformlu GUI ve klasik çıkarma iş akışları için.
-- **unzip / tar** — Unix’te basit ZIP/tar işleri ve yeterli disk alanı varsa.
+
+- **[Rustyrar](https://star-signal.winternai.workers.dev/repos/Rustyrar/)** — Windows, Linux ve macOS için önizlemeli arşiv yöneticisi.
 
 ## Karar özeti
 - ✅ **Kullan:** Arşivin kendisi kadar boş alanın yoksa ve alan kazanımı için arşivin işlem sırasında tüketilmesini kabul ediyorsan; güncel sürüm kullanıp yedek al.

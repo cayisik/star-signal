@@ -40,10 +40,8 @@ Claude Code'a kurulan, tek `SKILL.md` orkestratörü 14 alt beceriyi `/youtube a
 - **Güvenlik:** `install.sh`/`uninstall.sh`'i çalıştırmadan önce oku (kurulum betiği `~/.claude/skills/youtube` altına kopyalıyor — README'deki yoldan farklı); transkript için yt-dlp gerekir ve PR #6 düzeltilmeden elle altyazı kaçabilir
 
 ## Alternatifler
-- **Jakeschincariol/youtube-agent-skill** — API anahtarsız, bağımlılıksız Python araçlarıyla hook puanlama ve retention CSV analizi istiyorsan; bu paket canlı API ve niş benchmark'larında daha geniş, o paket daha hafif (bakımı durgun, bkz. kendi analizi)
-- **vidIQ / TubeBuddy** — Claude Code yerine YouTube içinde canlı SEO puanı, rakip ve anahtar kelime verisi istiyorsan; ücretli SaaS, prompt paketi değil
-- **YouTube Studio analitiği + kendi Claude prompt'ların** — sıfır kurulumla yetinirsen; denetim/senaryo şablonlarını kendin taşırsın
-- **n8n / Make + YouTube Data API** — bu skill bilinçli olarak yayınlamaz; otomatik yükleme/zamanlama gerçekten gerekiyorsa
+
+- **[youtube-agent-skill](https://star-signal.winternai.workers.dev/repos/youtube-agent-skill/)** — Claude için bir YouTube kanalını yöneten 11 beceri ve 6 bağımlılıksız Python aracı.
 
 ## Karar özeti
 - ✅ **Kullan:** Claude Code kullanan bir içerik üreticisiysen ve tek pakette denetim, fikir, senaryo, SEO/meta paketi ve Shorts planı istiyorsan; önce API'siz denemeye, para rakamlarını doğrulamaya ve 1.0.0 PR'larıyla güncellemeye razıysan.

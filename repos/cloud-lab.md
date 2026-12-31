@@ -59,13 +59,6 @@ Motor bir fotoğraf düzlemini hareket ettirmez. Ekrandaki her nokta için bulut
 - **Senaryo:** Sayfaya ekleme → **Nasıl kullanılır:** Sekme gizlenince çizimi durdur, geri gelince zamanı kaldığı yerden sürdür. Arkada gereksiz çalışan bulut, pil süresini görünmeden azaltır.
 - **Senaryo:** Güncelleme → **Nasıl kullanılır:** Ana dal bekleyen düzeltmeyi almadıysa PR #7'yi doğrudan yayına kopyalama. Aynı kamerada iki sürümü kaydet, parlaklık ve titreme farkını gördükten sonra yamayı not et.
 
-## Alternatifler
-- **Three.js Sky** — Yalnız atmosfer ve güneş yetiyorsa.
-- **Blender Cycles** — Gerçek zamanlı olmayan, yüksek kaliteli bulut gerekiyorsa.
-- **Hazır video veya görsel** — Kullanıcı kamerayı oynatmayacaksa.
-- **@takram/three-clouds** — Büyük yeryüzü ve atmosfer sahnesinde Three.js bulutu istiyorsan.
-- **Spline** — Kod yazmadan küçük bir web 3B sahnesi yayımlaman yeterliyse.
-
 ## Karar özeti
 - ✅ **Kullan:** Tarayıcıda etkileşimli bir bulut sahnesi kurmak veya hacimsel çizimi öğrenmek istiyorsan.
 - ❌ **Kullanma:** Zayıf telefonlar ana hedefinse, hava simülasyonu gerekiyorsa veya bakım güvencesi arıyorsan.

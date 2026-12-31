@@ -43,12 +43,9 @@ A skill collection that transfers Emil Kowalski's (formerly Vercel and Linear; c
 - **Scenario:** Libraries/prototyping → `pick-ui-library` (have it check `package.json` first), `prototype` to explore three distinct directions, `ask-sonner` for Sonner issues. Instead of pulling `npx skills add` every time, lock down installation via a fork + commit SHA + in-repo `skills/` copy.
 
 ## Alternatives
-- **anthropics/skills** — official document/artifact and general agent skills; no design-motion taste or audit bar.
-- **mattpocock/skills** — engineering workflow (grilling, TDD, review, PR); process rather than UI craft.
-- **Vercel web-interface-guidelines** — checklist for a11y/UX; no animation craft, Before/After audit, or taste layer.
-- **animations.dev** — the same author's course for humans; deeper, but not packaged as agent instructions, paid, and not usable in-session.
-- **Motion docs / Apple HIG** — primary reference and rationale; not an agent-facing layer for "when not to animate" and audit discipline.
-- **Your own DESIGN.md + project skill** — full alignment with brand and team taste, full control; curation, maintenance, and auditing fall on you.
+
+- **[impeccable](https://star-signal.winternai.workers.dev/en/repos/impeccable/)** — Audit the visual hierarchy of an existing interface and apply targeted corrections with separate commands.
+- **[jakubkrehel-skills](https://star-signal.winternai.workers.dev/en/repos/jakubkrehel-skills/)** — 17 agent skills that audit, fix, and build interface quality.
 
 ## Verdict summary
 - ✅ **Use:** If you want to systematically raise animation and UI quality in a Web/React/Expo/Swift product, enforce "taste" rules on your agent, and standardize motion reviews—and since it's MIT, you can fork it to tune your own thresholds or copy a single SKILL.md into your project.

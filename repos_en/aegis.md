@@ -41,11 +41,9 @@ Aegis is not a runtime firewall or code scanner; it is a "method pack" that disc
 - **Scenario:** Writing your own skill → **How to use:** Follow `aegis:writing-skills`, keep the file under 18 KB (tests fail at 20 KB), and verify with `bash tests/e2e/run-all.sh --full --host-profile fast`.
 
 ## Alternatives
-- **Superpowers** — the more general skill pack Aegis derives from; lacks the architecture/evidence layer and `docs/aegis/` workspace.
-- **DSH's built-in skill system + AGENTS.md** — lightweight project rules with no installation or extra packages; leaves discipline up to the agent's initiative.
-- **Spec Kit / spec-driven development** — spec-first workflow for greenfield projects; does not read the existing codebase baseline as deeply as Aegis.
-- **CI, lint, and tests** — real enforcement and an objective gate; does not replace Aegis, but complements it.
-- **Autoloom** — for trying Aegis methods in a desktop client; Windows x64 alpha and closed source.
+
+- **[agent-skills](https://star-signal.winternai.workers.dev/en/repos/agent-skills/)** — software lifecycle skills for AI coding agents.
+- **[superpowers](https://star-signal.winternai.workers.dev/en/repos/superpowers/)** — For teams that want to clarify requirements, write tests first and implement a plan in stages with a coding agent.
 
 ## Verdict summary
 - ✅ **Use:** For long/risky changes, in a multi-host team, or when you want to tie "done" claims to evidence—provided you can pin the version and verify with doctor.

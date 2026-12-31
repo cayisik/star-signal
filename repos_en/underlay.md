@@ -53,12 +53,7 @@ Linux is not a sealed box. Copy text and images both ways, see Linux notices on 
 - **Scenario:** Backup → **How to use:** Stop the machine, export its disk and open it as another library item. Copying a file alone does not prove restore works.
 - **Scenario:** Finding faults → **How to use:** Show frame data with ⌃⌥⌘F. If CPU rises only during video, inspect decoding rather than graphics drivers.
 
-## Alternatives
-- **UTM** — If you want different systems and detailed virtual machine settings.
-- **OrbStack** — If a Linux terminal and containers are enough.
-- **Asahi Linux** — If you want Linux directly on a supported Mac.
-- **Parallels Desktop** — If you want paid support and both Windows and Linux in one product.
-- **Lima** — If a command-managed Linux machine without a full desktop is enough.
+After switching to Linux, test keyboard layout, window switching and the keys for leaving full screen. On Turkish keyboards, check the square brackets common in terminal commands. Put the Mac to sleep with the virtual machine running. After waking it, verify connectivity and inspect open files. Record host applications when measuring memory. Assess guest allocation separately from overall memory pressure on the Mac. Try reconnecting an external display too.
 
 ## Verdict summary
 - ✅ **Use:** If you use macOS 26 on Apple silicon and want quick access to a Linux desktop.

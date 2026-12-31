@@ -50,12 +50,7 @@ A template repo that turns Claude Code into a full-featured job application assi
 
 Related source — [SETUP.md](https://github.com/ai-job-search-dev/ai-job-search/blob/6af107c30b3b57598b7fd68990655924734b337f/SETUP.md).
 
-## Alternatives
-- **Standard AI chat + manual editing** — this setup is overkill if you're only submitting a few applications
-- **SaaS tools like Teal / Rezi** — zero setup, browser-based; but they hold your data and may require a paid plan
-- **CV-only agents like ResumeLM** — generate only CVs/cover letters; no scraping, tracking, or interview prep
-- **Writing your own Claude Code skill** — a simpler, solo version of the same idea; maintenance is entirely on you
-- **Using inside Codex/Antigravity** — portal skills work out of the box; the full workflow isn't supported upstream and requires a fork
+Read drafts for two jobs side by side. Check company names, employment dates and achievement figures against the original documents. Make sure skills requested in the listing have not slipped into the applicant’s work history.
 
 ## Verdict summary
 - ✅ **Use:** If you are in a serious, structured job search, have a Claude Code subscription, and want every application tailored to the job posting; also great for anyone looking to learn agent-based workflow architecture.

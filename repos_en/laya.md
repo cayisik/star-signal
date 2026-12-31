@@ -41,12 +41,9 @@ Laya does not generate text like a language model; it reads the text you pass in
 - **Scenario:** Multilingual traffic → Rely on the Router's script detection, but write smoke tests for your own languages; per-language regressions such as Portuguese routing breakage can be introduced across releases.
 
 ## Alternatives
-- **Jev (TypeSafe)** — better out of the box and on large option sets (0.907 vs. 0.686 in independent testing); closed-source API, data stays in the US.
-- **Small LLM + constrained decoding (Qwen2.5-1.5B PCD 0.605)** — when multi-step reasoning and flexibility are needed; slow, hallucination risk in production, no calibration.
-- **Custom ModernBERT/DeBERTa + classification head** — full control and best cost/performance; ML engineering and maintenance fall on you.
-- **SetFit / embeddings + kNN** — fast classification with few labels; no typed multi-question support, probability calibration, or router.
-- **LLM-as-judge API (GPT/Claude)** — zero setup and broad coverage; slow, expensive, non-deterministic, and may give different answers to the same question.
-- **Hugging Face pipeline / GLiNER** — task-based classification/extraction; no decision schema, conformal sets, or language routing.
+
+- **[kev](https://star-signal.winternai.workers.dev/en/repos/kev/)** — Qwen-based open-source decision model family you can run and fine-tune locally.
+- **[vegaml](https://star-signal.winternai.workers.dev/en/repos/vegaml/)** — Python library that produces pre-typed decisions using a frozen language model + a small physics engine.
 
 ## Verdict summary
 - ✅ **Use:** You have labeled data and at least one T4-class GPU, and you want high-volume, narrow, structured decisions (triage, routing, scoring, spam/phishing) on your own infrastructure with zero token fees plus probability and uncertainty outputs—and can spare a few engineering days for fine-tuning and calibration.

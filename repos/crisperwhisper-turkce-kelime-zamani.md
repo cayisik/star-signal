@@ -45,13 +45,8 @@ Konuşmayı **olduğu gibi** yazan (verbatim) bir konuşma-metin hattı: dolgu s
 - **Senaryo:** Gürültülü kayıt → **Nasıl kullanılır:** Önce hafif gürültü azaltma/kanal seçimi uygula, sonra hattı çalıştır; sonuçları insan dinlemesiyle doğrula.
 
 ## Alternatifler
-- **WhisperX** — Whisper + wav2vec2 hizalama; daha geniş topluluk, daha çok dil, olgun.
-- **whisper-timestamped** — kelime zaman damgası için popüler, kurulumu daha basit.
-- **faster-whisper** — hızlı CTranslate2 Whisper; segment düzeyi zaman damgası, kelime düzeyi için ek araç gerekir.
-- **stable-ts** — Whisper çıktısına zaman damgası kararlılığı ekler.
-- **NeMo Forced Aligner / Montreal Forced Aligner** — transkript varsa kelime hizalaması; ASR + hizalama ayrı adımlar.
-- **ElevenLabs / AssemblyAI / Deepgram** — bulut, kelime zaman damgası hazır, ücretli ve veri dışarı çıkar.
-- **Whisper.cpp** — CPU'da hızlı, hafif; kelime düzeyi hizalama ve verbatim desteği yok.
+
+- **[cohere-asr.c](https://star-signal.winternai.workers.dev/repos/cohere-asr.c/)** — Cohere Transcribe 2 ve Nano ile yerel ses deşifresi.
 
 ## Karar özeti
 - ✅ **Kullan:** Türkçe kelime düzeyinde altyazı/karaoke üretiyorsan, elinde 4 GB civarı NVIDIA kart varsa, yerel/offline çalışmak istiyorsan ve verbatim çıktı işine yarıyorsa; lisansın ticari kullanıma uygun olduğunu doğruladıysan.

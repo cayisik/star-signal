@@ -41,13 +41,6 @@ Comp AI'ın geliştirdiği, MIT lisanslı, kendi sunucunda çalıştırdığın 
 - **Ajan yetkileri:** Settings → Connections'ta önce tüm servisleri "Read only" bağla; yazma gereken aracı (ör. Slack mesajı) ayrı bir ajan sürümüne ve parmak izi onaylı tek tek araç iznine ver. Sandbox'a ağ/DB erişimi eklemeye çalışma; bu tasarımın güvenlik sınırı.
 - **Çoklu ekip/pipeline ihtiyacı doğarsa:** Özel alan ve ikinci pipeline için Prisma şemasını çatallayıp migration yazmayı planla; tek kurulumda birden fazla şirkete hizmet vereceksen bu repoyu temel alma.
 
-## Alternatifler
-- **Twenty** — olgun, özelleştirilebilir açık kaynak CRM ve çok kiracılı/ekip yönetimi istiyorsan (ajan-merkezli değil)
-- **Open Mercato** — modüler, çok müşterili SaaS temeli arayanlar için; Comp AI CRM'in ajan fikrini ödünç alıp geniş CRM çatısı isteyenlere
-- **HubSpot / Salesforce + AI eklentisi** — satış ekibi hazır, yönetilen ve destekli bir CRM istiyorsa, kendi sunucunu yönetmek istemiyorsa
-- **EspoCRM / SuiteCRM** — klasik, kendi barındırdığın CRM yeterliyse; AI ajanı opsiyonel olsun istiyorsan
-- **n8n + kendi veritabanın** — sadece "e-postadan kayıt çıkarma ve takip planlama" otomasyonu yeterliyse, CRM arayüzü şart değilse
-
 ## Karar özeti
 - ✅ **Kullan:** Küçük, teknik bir satış ekibindeysen; e-posta tabanlı araştırmayı denetlenebilir bir ajana devretmek, veriyi kendi Vercel/Postgres altyapında tutmak ve MIT lisanslı bir çekirdeği çatallayıp geliştirmek istiyorsan.
 - ❌ **Kullanma:** Hazır (hosted) veya çok şirketli/çok kiracılı bir CRM arıyorsan; özel alan, çoklu pipeline ve olgun filtreleme şart ise; Vercel bağımlılığı olmadan sade bir VPS'te çalışması gerekiyorsa; bakım temposu ve release sıklığı kanıtlanmış bir proje istiyorsan.

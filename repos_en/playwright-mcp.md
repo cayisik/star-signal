@@ -56,9 +56,10 @@ Playwright MCP provides browser control tools to an MCP client. The agent can op
 Related source — [SECURITY_MODEL.md](https://github.com/microsoft/playwright-mcp/blob/75f4181ec2bb2517c8483f28540f4d7805a589e8/SECURITY_MODEL.md).
 
 ## Alternatives
-- **Playwright CLI** — if you want lower context/token usage and terminal-based commands for coding-agent tasks.
-- **Playwright Test** — for version-controlled, repeatable e2e tests running in CI.
-- **Browser-use-style tools** — if you need a different agent protocol or visual browser control.
+
+- **[jev-ultrafast](https://star-signal.winternai.workers.dev/en/repos/jev-ultrafast/)** — Fast web agent that selects from numbered page elements without looking at screenshots.
+- **[playwright-cli](https://star-signal.winternai.workers.dev/en/repos/playwright-cli/)** — Playwright browser control CLI for coding agents.
+- **[ui-harness](https://star-signal.winternai.workers.dev/en/repos/ui-harness/)** — MCP control of Chrome and native Mac apps.
 
 ## Verdict summary
 - ✅ **Use:** If rich browser context, structured page exploration, and long-running MCP workflows matter.

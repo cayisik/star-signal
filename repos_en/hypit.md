@@ -41,11 +41,9 @@ Hypit gives coding agents like Claude Code and Codex a language and system for v
 - **Scenario:** Pre-commercial check → **How to use:** Review the license's hosting/resale clauses and reference asset rights using a checklist separate from the project
 
 ## Alternatives
-- **Remotion** — if you want full programmatic frame-by-frame control in React and build cloning and word timing yourself
-- **HyperFrames (HeyGen)** — for timestamp-anchored motion graphics with high visual freedom and pixel-level recreation via HTML/CSS/GSAP; reviewed as the underlying engine behind Hypit's local render layer
-- **Arcads / Higgsfield** — if you want to work inside a hosted AI ad platform without setting up agents or learning SVML
-- **OpenMontage** — if you want an agent-driven approach with named pipelines (explainer, documentary montage, etc.) and free stock/archival footage
-- **Manual editing tools (CapCut/Premiere/etc.)** — working directly on a timeline is still more straightforward for one-off jobs with fine timing decisions
+
+- **[popost](https://star-signal.winternai.workers.dev/en/repos/popost/)** — An agent skill that turns social links into editable video and image projects.
+- **[motion2code](https://star-signal.winternai.workers.dev/en/repos/motion2code/)** — agent skill that converts motion design videos into SVG/GSAP code with comparative verification.
 
 ## Verdict summary
 - ✅ **Use:** For teams already using Claude Code/Codex that regularly produce short-form video and want to generate host/product/language variants of the same structure; if you want an editable, re-runnable project and word-anchored revisions.

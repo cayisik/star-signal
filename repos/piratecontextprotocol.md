@@ -40,12 +40,6 @@ Pirate Context Protocol (PCP), yapay zekâ ajanının (agent) bir tarayıcı ya 
 - **Senaryo:** MCP verisini paylaşma → **Nasıl kullanılır:** **Applications → PCP → MCP**'de güvenilir bir okuma yapıp alanları seçin ve eşlemeyi kaydedin; linkin anlık görüntü taşıdığını, canlı MCP çağrısı olmadığını unutmayın
 - **Senaryo:** Link güvenliği → **Nasıl kullanılır:** Linki yetki sayın: kısa ömürlü ve dar izinle oluşturun, kullanmayacağınız linki hemen iptal edin ve GET-yazma riskini (ön-getirme) hassas işlemlerde hesaba katın
 
-## Alternatifler
-- **MCP (Model Context Protocol)** — geliştirici olarak kendi uygulamanıza araç/bağlam entegre ediyor ve JSON-RPC, şema tanımlı çağrılar istiyorsan; web linki açabilen her ajana yetki verme işi PCP'de
-- **OpenAPI/REST + API anahtarı** — kendi sunucunuzda klasik, iyi bilinen HTTP sözleşmesi yeterliyse; PCP'nin link-keşfi ve iptal edilebilir taşıyıcı link modeli burada yok
-- **ngrok / Cloudflare Tunnel** — yalnızca yerel sunucunuzu internete açmak istiyorsan; PCP yetki, keşif sayfaları ve eylem sunumu katmanını ekler
-- **Zapier/Make gibi otomasyonlar** — kod yazmadan hazır uygulamaları bağlıyorsan; PCP kendi veriniz üzerinde ajan-directed (ajanın kendisinin takip edip yazdığı) erişim için
-
 ## Karar özeti
 - ✅ **Kullan:** Herhangi bir web-yetenekli LLM'e, eklenti kurmadan, tek bir iptal edilebilir link üzerinden kendi verinize okuma ve sınırlı yazma açmak istiyorsan; linki yetki sayacak olgunlukta, dar izinli ve kısa ömürlü kullanacaksan.
 - ❌ **Kullanma:** Link paylaşmanın yetki paylaşmak olduğu işlerde (ödeme, kalıcı silme) GET-yazma ve ön-getirme riskini kabul edemiyorsan; olgun, tamamlanmış bir protokol (çift yönlü MCP canlı köprüsü, tamamlanmış LP modülleri) bekliyorsan; ya da ajanın link açma yeteneği yoksa.

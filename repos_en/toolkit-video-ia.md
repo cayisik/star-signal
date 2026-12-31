@@ -41,12 +41,11 @@ FrancoEscob/toolkit-video-ia is a skill and tool kit that turns your computer in
 - **Scenario:** Copyright and platform compliance → **How to use:** Use downloaded references only to measure style and never copy their footage/music/audio; use your own or licensed footage, keep the Lemo-Opuscar credit file, and check platform terms before publishing.
 
 ## Alternatives
-- **lemo-opuscar** — the source of the 99 styles, a mature 32k-star library; if you only want code-video styles and don't need the Spanish guides/editing pipeline
-- **explainer-video** — from-scratch explainer video with 132 Three.js/Canvas templates; if you want code-generated animation instead of real-footage editing
-- **hyperframes** — the HTML→MP4 render engine underneath the kit (Apache-2.0); if you only need the render/composition layer
-- **ffmpeg-skill** — local FFmpeg editing, captions and platform output; if a lightweight single-skill solution is enough
-- **video-shotcraft** — Remotion product promo films from screen captures; if you're product-launch focused
-- **Descript / CapCut / DaVinci Resolve** — manual GUI editing and team collaboration; if you don't want an agent-driven automated pipeline
+
+- **[Concat](https://star-signal.winternai.workers.dev/en/repos/Concat/)** — Edit on a local timeline and delegate selected operations to an agent via MCP.
+- **[editonny](https://star-signal.winternai.workers.dev/en/repos/editonny/)** — Local, conversation-driven video editing skill for Claude Code and Codex.
+- **[scarlet](https://star-signal.winternai.workers.dev/en/repos/scarlet/)** — an open-source AI video editor that cuts by conversation and lets you review every change against the original.
+- **[ffmpeg-skill](https://star-signal.winternai.workers.dev/en/repos/ffmpeg-skill/)** — Agent Skill giving coding agents local FFmpeg video editing, subtitles, and platform-ready exports.
 
 ## Verdict summary
 - ✅ **Use:** If you produce Spanish-language content or working with Spanish guides is fine for you; if you want to cut, caption and animate reels, podcast clips and social media videos locally with Claude Code/Codex; if you can afford the 3 GB setup and an immature, single-person project.

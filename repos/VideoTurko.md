@@ -49,12 +49,7 @@ stable-diffusion.cpp için küçük bellek/zamanlama yamaları ve çalıştırma
 
 İlgili kaynak — [ETHICS.md](https://github.com/alexturkey/VideoTurko/blob/4b7bbe4872db8d16bae31d144bf2e3fbac653c5d/ETHICS.md).
 
-## Alternatifler
-- **stable-diffusion.cpp (upstream, leejet)** — H3 desteği ve "4 GB VRAM'de çalıştırma" wiki'si var; daha genel ve geniş topluluklu, ama bu repodaki yamalar/ölçümler/tarifler yok.
-- **ComfyUI (+ H3 node'ları)** — görsel akış ve geniş ekosistem; 4 GB'de çok daha fazla el emeği ve ayar gerekir.
-- **unsloth/MiniMax-H3-GGUF** (Hugging Face) — donanımına daha uygun farklı bir nicemleme denemek istersen.
-- **8+ GB kart veya GPU kiralama (RunPod vb.)** — ince VRAM payıyla uğraşmadan daha hızlı ve daha uzun klipler istiyorsan.
-- **Wan 2.x gibi daha izin verici lisanslı açık video modelleri** (ComfyUI ile) — MiniMax H3'ün toprak/çıktı kısıtları seni bağlıyorsa; kalite ve hız farklı, karşılaştırarak seç.
+Çözünürlük ve kare sayısını ayrı ayrı değiştirerek tepe ekran belleğini ve kare başına geçen süreyi kaydedin.
 
 ## Karar özeti
 - ✅ **Kullan:** 4 GB NVIDIA kartın varsa, Windows'ta H3'ü yerelde denemek istiyorsan, lisansın toprak/yayın kısıtlarına uyabiliyorsan ve deneysel bir projeye razıysan.

@@ -59,11 +59,7 @@ Separate immediate feedback, the gesture that starts a transition and its commit
 
 **Scope.** We inspected [README.md](https://github.com/21ar/open-ui/blob/0893fb620189901d166da397217be5c59f8223b1/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance.
 
-## Alternatives
-Mobbin can show a broader journey, Open UI a transition and Storybook your implementation. Document where your interaction deliberately differs from the reference.
-
-- **Mobbin** — for studying complete screen flows.
-- **Storybook** — for documenting your working components.
+When reviewing an interaction, record the initial tap, the waiting state and the completion cue separately. Check whether the recording also shows how to go back.
 
 ## Verdict summary
 - ✅ **Use:** If you want to compare real interactions before implementing one.

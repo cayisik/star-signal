@@ -54,12 +54,11 @@ Bu etkinin bedeli hazırlıktır. Derinlik ve kamera MoGe-2 ile tahmin edilir, g
 - **Senaryo:** İçerik hakkı → **Nasıl kullanılır:** Fotoğrafın sahibinden türetilmiş etkileşimli kullanım için izin al. Projenin MIT lisansı seçtiğin görselin hakkını kapsamaz.
 - **Senaryo:** Bakım → **Nasıl kullanılır:** Çalışan tarayıcı sürümünü not et ve kısa videosunu sakla. WebGPU değişince sergide boş ekran kalmasın.
 
+Kamerayı yana kaydırıp öndeki nesnenin arkasında açılan alanın nasıl doldurulduğuna bakın.
+
 ## Alternatifler
-- **playbanana3** — Hazır derinlikle daha basit bir fotoğraf sahnesi yetiyorsa.
-- **Three.js** — Sahneyi baştan ve kendi mimarinle kuracaksan.
-- **Kısa video** — Kullanıcı etkileşimi gerekmeden aynı görünüm yeterliyse.
-- **PlayCanvas** — Etkileşimli web sahnesini görsel düzenleyici ve ekip düzeniyle yapmak istiyorsan.
-- **Lumiere / canlı video** — Yalnız hafif rüzgâr ve ışık hareketi görünsün, kullanıcı bir şey seçmesin diyorsan.
+
+- **[playbanana3](https://star-signal.winternai.workers.dev/repos/playbanana3/)** — fotoğraf ve derinlik haritasından tarayıcıda 3B sahne.
 
 ## Karar özeti
 - ✅ **Kullan:** WebGPU ve Blender ile özenli, tek görsel tabanlı bir demo hazırlayacak zamanın varsa.

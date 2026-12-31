@@ -57,11 +57,7 @@ Girişte ve çıkışta örnekleme hızını kaydedin. Kısa bir bölgenin başl
 
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/ethanplusai/tempu/blob/5969b5148eb88bdd7b88506c5a6950fdf067a0ad/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık.
 
-## Alternatifler
-GarageBand ve Logic Pro ile karşılaştırırken temel soruyu kaydın hangi aşamasında yardım istediğiniz belirler. Çok sayıda mikrofonun yönlendirilmesiyle sohbet üzerinden küçük bir düzenleme önerisi almak aynı iş değildir. Mevcut projeden yalnız kısa bir konuşma bölgesini kopyalayarak dosya aktarımını ve zaman bilgisinin korunmasını sınayın.
-
-- **GarageBand** — Hazır sanal enstrümanlarla hızlı kayıt için.
-- **Logic Pro** — Uzun ve çok mikrofonlu kayıtlar için.
+Bir düzenlemeyi kabul etmeden önce yalnızca değişen kanalı dinleyin. Ardından tüm kanalları açıp giriş zamanlarını ve seviye dengesini karşılaştırın.
 
 ## Karar özeti
 - ✅ **Kullan:** Mac’te kısa müzik fikirlerini ajanla geliştirip notalara müdahale etmek istiyorsan.

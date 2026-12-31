@@ -43,13 +43,7 @@ Verdiğiniz kullanıcı adını yüzlerce sitenin profil adresinde deneyerek "bu
 - **Senaryo:** Kendi aracınıza gömmek → **Nasıl kullanılır:** `from sherlock_project.sherlock import sherlock` ile `site_data` verip `QueryStatus` sonuçlarını işleyin; testlerde ağı `requests_mock`/fixture ile taklit edin, canlı testleri `@pytest.mark.online` ile ayırın.
 - **Senaryo:** Yeni site eklemek → **Nasıl kullanılır:** `sherlock_project/resources/data.json`'a `url`, `urlMain`, `errorType`, `username_claimed` alanlarıyla kayıt ekleyin; `pytest tests/test_manifest.py` ve `--site YeniSite test` ile doğrulayın, sonra PR açın.
 
-## Alternatifler
-- **Maigret** (39,9k ⭐, MIT, çok aktif) — 5.900 site, etiket/ülke filtreleri, Tor/I2P, HTML/PDF/GraphML rapor ve AI analizi. Derinlik, raporlama ve güncel site listesi gerekiyorsa Sherlock yerine bunu seçin.
-- **Blackbird** (10k ⭐, lisanssız) — 600+ platformda kullanıcı adı + e-posta, AI profilleme, PDF/CSV. Hız ve hazır rapor istiyorsanız; lisansı olmadığı için ticari/kurumsal kullanımda hukuki belirsizlik var.
-- **WhatsMyName** (3k ⭐) — site veri seti + basit doğrulayıcı. Sherlock'un listesine güvenmiyorsanız veya kendi aracınıza veri arıyorsanız.
-- **social-analyzer** (24,5k ⭐, JS, AGPL) — web arayüzü ve API. Hazır servis istiyorsanız; AGPL lisansı dağıtımda kısıt getirir.
-- **holehe** (15,6k ⭐) — e-posta ile kayıtlı hesap taraması; farklı bir iş. Kullanıcı adı değil e-posta odaklıysanız ve 2024'ten beri durgun olduğunu bilerek.
-- **Manuel arama / Google dorking** — birkaç hedef için en doğru, en az gürültülü ve en savunulabilir yöntem.
+Aynı kullanıcı adının birden fazla sitede bulunması hesapların aynı kişiye ait olduğunu kanıtlamaz. Belirsiz eşleşmeleri doğrulanmış sonuçlardan ayrı tutun.
 
 ## Karar özeti
 - ✅ **Kullan:** Hızlı ilk tarama, kendi hesap envanterin, eğitim/demo, Python hattına gömme ve MIT lisansı şart olan projeler için. Sonuçları elle doğrulamayı kabul ediyorsan.

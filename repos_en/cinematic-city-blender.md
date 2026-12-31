@@ -56,13 +56,6 @@ The ten-second film contains 1,311 people and 150 vehicles. Road rules and strid
 - **Scenario:** Memory plan → **How to use:** Render a short 1080p range first and record graphics memory. Do not guess 8K from object count alone.
 - **Scenario:** Delivery → **How to use:** Keep sun direction, command and scene version beside the film, so a later change does not depend only on MP4.
 
-## Alternatives
-- **bob** — If you want smaller scenes without Blender.
-- **BlenderGIS** — If you need real map and elevation data.
-- **Houdini** — If you will build an adjustable city system for a large production.
-- **Buildify** — If you want a more visual city from ready building variations.
-- **Blosm** — If you need a Blender neighborhood start from real open map data.
-
 ## Verdict summary
 - ✅ **Use:** If you want to learn how a detailed city shot was built with an agent.
 - ❌ **Skip:** If you want a ready game map, real Manhattan data or close-up characters.

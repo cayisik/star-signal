@@ -40,12 +40,6 @@ Inferrax, Apple Silicon macOS'ta çalışan bağımsız bir Rust + Metal çıkar
 - **Senaryo:** Doğruluk kontrolü → **Nasıl kullanılır:** Nicemleme kalitesini `examples/quant_kld.rs` ile MLX BF16 referansına karşı ölçün; INT8-row ile MXFP4 arasındaki KLD farkını görmeden üretimde MXFP4'e geçmeyin
 - **Senaryo:** Hız iddiasını kendi makinenizde sınama → **Nasıl kullanılır:** `bench` ve `benchmarks/compare.py` komutlarını olduğu gibi çalıştırın; M5 Max sayıları kendi donanımınızda garanti değildir
 
-## Alternatifler
-- **Apple MLX (+ mlx-lm/mlx-vlm)** — olgun, geniş topluluk ve çok makine desteği istiyorsan; ama tam model yükleme 95B'de 42,6 GiB ve swap yapar, sınırlı uzman ikameti (residency) yoktur
-- **LM Studio (Splash/oMLX)** — hazır uygulama deneyimi ve tek tık model yönetimi istiyorsan; en yüksek hız bazı senaryolarda yakın ama bellek yükleme yavaş ve tavanları aşamaz
-- **llama.cpp** — GGUF ekosistemi, Linux/Windows/CUDA ve geniş mimari desteği lazımsa; MLX SafeTensors'i doğrudan okuyamaz, Mistral Large 5 henüz yok
-- **Ollama** — tek komutluk kurulum ve model kütüphanesi kolaylığı istiyorsan; büyük MoE'de sınırlı uzman tavanı ve Metal 4.1 NAX yolu yoktur
-
 ## Karar özeti
 - ✅ **Kullan:** Apple Silicon Mac'te, özellikle 32-36 GiB RAM'de 95B MoE'yi swap'sız koşmak ya da yerel modelle kod ajanlarını (claude/codex/opencode) beslemek istiyorsan; kıyasları kendi makinenizde doğrulayacaksan.
 - ❌ **Kullanma:** Linux/Windows/CUDA ya da Intel Mac'te çalışman şartsa; M1-M4'ü üretimde aynen güveneceksen; imzalı hazır paket/otomatik güncelleme bekliyorsan; eğitim ya da desteklenmeyen bir mimari lazımsa.

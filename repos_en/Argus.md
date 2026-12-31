@@ -39,12 +39,7 @@ Argus is a Rust-based Windows alternative to the built-in Task Manager that show
 - **Temperature/power readings:** Enable the kernel sensor separately (PawnIO driver) if you want CPU temperature and confirm your hardware is on the supported list; if missing, check for driver/model limitations first.
 - **AI queries:** Enable MCP access only if needed and after verifying it stays read-only; it ships disabled by default, and leaving it off is safest on sensitive machines.
 
-## Alternatives
-- **Windows Task Manager** — if zero-install, built-in quick checks are enough or corporate policy bans third-party tools
-- **System Informer (Process Hacker)** — if you want a long-mature, community-backed tool for deep process trees, handles/modules, and advanced inspection
-- **Process Explorer (Sysinternals)** — Microsoft's official, signed, long-standing process tool; if you want to avoid Argus's immaturity during corporate/security audits
-- **LibreHardwareMonitor / HWiNFO** — if sensor/hardware monitoring is your main need and you don't need a process manager
-- **Resource Monitor (resmon)** — if you want zero extra installs for connection and file-handle checks
+Record the sampling interval and process ID when investigating CPU spikes. Processes with identical names can belong to different applications.
 
 ## Verdict summary
 - ✅ **Use:** You're a Windows user frustrated by the built-in Task Manager's 60-second graph and blindness to file locks and ports; 30-day history, lock/port lookup, and a snappy UI would genuinely speed up your workflow; and you're willing to try the portable build first.

@@ -52,11 +52,12 @@ Work is divided into free and paid steps. Opening apps, scrolling, dictation and
 - **Scenario:** Agent connection → **How to use:** Do not disable Benson approval when joining Claude Code or Codex through MCP. Use another account with only the test app open.
 
 ## Alternatives
-- **OpenHoot** — If you only need dictation on a Mac.
-- **Voice Control** — If fixed voice commands on a Mac without AI are enough.
-- **Skydive** — If fast visual work such as games and 3D is your main use and you have ChatGPT Pro or Business Premium.
-- **opensky** — If a fully local model option matters more.
-- **open-voice-cursor** — If you want to compare a smaller Swift app on Mac only.
+
+- **[airglide](https://star-signal.winternai.workers.dev/en/repos/airglide/)** — A desktop assistant that controls apps by voice or text.
+- **[hover](https://star-signal.winternai.workers.dev/en/repos/hover/)** — a floating bar for controlling desktop apps by voice or text.
+- **[opensky](https://star-signal.winternai.workers.dev/en/repos/opensky/)** — A voice and text assistant for controlling desktop apps.
+- **[freefall](https://star-signal.winternai.workers.dev/en/repos/freefall/)** — A voice agent that acts on your desktop using screen context.
+- **[opendive](https://star-signal.winternai.workers.dev/en/repos/opendive/)** — A desktop agent that works across apps by voice or text.
 
 ## Verdict summary
 - ✅ **Use:** If you want everyday desktop work done by voice, with your own API key and your approval on critical steps.

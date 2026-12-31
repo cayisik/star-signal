@@ -44,15 +44,6 @@ Ribbon arayüzü, stiller, tablolar, izleme değişiklikleri, kaynakça ve adres
 - **Senaryo:** Toplu dönüştürme → **Nasıl kullanılır:** `wordcraft-cli convert` ile docx→pdf; `--strict` kullan, çıktıları tek tek kontrol et ve log'daki "left out" satırlarını raporla.
 - **Senaryo:** Katkı → **Nasıl kullanılır:** `AGENTS.md`/`CLAUDE.md` kurallarını oku, `cargo xtask ci` çalıştır (biçim, clippy, testler, wasm); büyük PR'dan önce issue aç; `docs/gaps.md` ve `docs/parity-checklist.md` üzerinden ilerle.
 
-## Alternatifler
-- **LibreOffice Writer** — olgun, ücretsiz, .docx uyumluluğu geniş; arayüz ağır ve eski.
-- **Microsoft Word** — referans uygulama ve dosya sadakati; ücretli, kapalı.
-- **OnlyOffice / Google Docs** — işbirliği ve bulut öncelikli; çevrimiçi bağımlılık.
-- **Collabora Online** — self-hosted işbirliği; sunucu kurulumu ister.
-- **AbiWord** — hafif kelime işlemci; bakımı neredeyse durmuş.
-- **Typst / LaTeX** — yapısal, kod tabanlı doküman; WYSIWYG değil.
-- **Apple Pages** — macOS'ta yerel, ücretsiz; Windows/Linux yok.
-
 ## Karar özeti
 - ✅ **Kullan:** Açık kaynak, yerel ve hafif bir kelime işlemci denemek istiyorsan; belgelerin basit-orta karmaşıklıktaysa; Linux/BSD/RISC-V/WASM'de Word benzeri bir şey arıyorsan; ajanla belge otomasyonu (CLI/MCP) kuruyorsan; alpha olduğunu bilerek geri bildirim vereceksen; hızlı, çevrimdışı ve lisansı serbest bir araç önemsiyorsan.
 - ❌ **Kullanma:** Karmaşık .docx'ler, grafik/SmartArt veya hassas sayfalama kritikse; hukuki/akademik belgede tek başına güveneceksen; ekip işbirliği, bulut, VBA/eklenti gerekiyorsa; ekran okuyucu erişilebilirliği şartsa; kararlı sürüm, düşük issue yükü ve destek/SLA arıyorsan; Microsoft ile hukuki risk almak istemiyorsan.

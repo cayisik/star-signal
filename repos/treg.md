@@ -41,12 +41,8 @@ treg, ajanların ihtiyaç duyduğu dış servisleri (SEO/backlink, kişi–şirk
 - **Lisans sınırını baştan kontrol edin:** Kendi ekibiniz/iç ağ için serbest; üçüncü taraflara satılan bir ürüne/SaaS'a gömecekseniz `dev@treg.to` ile yazılı izin alın.
 
 ## Alternatifler
-- **Doğrudan sağlayıcı API'leri / resmi SDK'lar** — yalnızca 1-2 servise ihtiyacınız varsa ve anahtar yönetimi zaten sizde çözülmüşse aracısız katman gereksizdir
-- **MCP sunucuları ve `npx skills` ekosistemi (Composio, Pipedream MCP, Zapier MCP)** — hazır entegrasyon yönetimi ve OAuth akışları öncelikliyse; treg'in farkı çağrı başına fiyatlı veri sağlayıcı kataloğu
-- **Kendi anahtarını yöneten basit bir secret manager / gateway (1Password/Infisical + kendi proxy'niz)** — sadece ekip sırlarını ajanlara açmak istiyorsanız 180 MB'lık bir platform yerine hafif çözüm daha uygun
-- **OpenRouter (LLM için)** — ihtiyacınız model yönlendirmesi ise; treg modelleri değil araçları ve veri API'lerini topluyor
-- **LiteLLM Proxy / kong benzeri API gateway'ler** — kendi sağlayıcılarınıza kurumsal rate-limit/billing/gözlemlenebilirlik katmanı istiyorsanız
-- **DataForSEO, Apify, Hunter doğrudan hesapları** — yüksek hacimli tek sağlayıcı kullanımında aracı komisyonu/bağımlılığı olmadan daha ucuz ve öngörülebilir
+
+- **[monid](https://star-signal.winternai.workers.dev/repos/monid/)** — Birden fazla ücretli servise ortak bakiye üzerinden erişirken sağlayıcı bağlantılarının nasıl kurulduğunu da incelemek istiyorsanız.
 
 ## Karar özeti
 - ✅ **Kullan:** Ajanların tek seferlik SEO, zenginleştirme, reklam, scraping işlerini abonelik almadan çağrı başına yapmasını istiyorsan; birden çok sağlayıcıyı tek token/proxy arkasında toplamak, ekip anahtarlarını merkezî ve denetlenebilir tutmak istiyorsan; kendi ekibin için iç kullanımda self-host lisansı sana yetiyorsa; hızlı değişen, aktif bir projeyi takip etmeye hazırsan.

@@ -53,11 +53,6 @@ Reason Network is a local daemon and CLI that lets coding agent sessions on team
 
 Related source — [DESIGN.md](https://github.com/reason-machines/reason-network/blob/c2dc232fba4058593a3de516be2398e9309cb030/DESIGN.md).
 
-## Alternatives
-- Mattermost/Slack + agent integrations — when you need messaging with existing enterprise access controls and audit logs.
-- tmux or Zellij — for a single user managing terminal sessions on their own machines; does not provide cross-team agent messaging.
-- MCP-based team coordination tools — when you want to choose your own network infrastructure and integrate with diverse systems.
-
 ## Verdict summary
 - ✅ **Use it:** You want to view your team's coding agent sessions live, exchange messages between them, and are comfortable sharing session metadata.
 - ❌ **Skip it:** You require zero metadata sharing, operation without external accounts or infrastructure, or an environment where unvetted agent messages are automatically trusted as safe.

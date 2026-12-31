@@ -56,11 +56,8 @@ Tablo satırı bir sayfa gibi açılabilir. Aynı görevi önce pano kartı, son
 - **Senaryo:** Tablo taşımak → **Nasıl kullanılır:** Önce 20 satır CSV al, tarih ve çoklu seçimi kontrol et. Formül, bağlı satır ve kişi alanı doğruysa bütün listeyi aktar.
 
 ## Alternatifler
-- **Obsidian** — Her notu ayrı Markdown dosyasında tutmak istiyorsan.
-- **tolaria** — Yerel bilgi tabanını farklı bir düzenle yönetmek istiyorsan.
-- **Google Docs / Notion** — Birden çok kişi aynı anda yazacaksa.
-- **Joplin** — Uçtan uca şifreleme ve cihazlar arası eşitleme tek dosyadan önemliyse.
-- **Logseq** — Notlarını açık Markdown klasörü ve bağlantı ağı olarak tutmak istiyorsan.
+
+- **[tolaria](https://star-signal.winternai.workers.dev/repos/tolaria/)** — Markdown dosyalarını Git ile sürümleyen, AI ajanlarına hazır masaüstü bilgi tabanı uygulaması.
 
 ## Karar özeti
 - ✅ **Kullan:** Notlarını uygulamasıyla birlikte tek dosyada taşımak ve internetsiz kullanmak istiyorsan.

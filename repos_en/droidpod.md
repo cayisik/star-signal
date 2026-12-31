@@ -57,13 +57,6 @@ Android apps and the managed browser work differently. An agent reads and taps a
 - **Scenario:** Safe ending → **How to use:** Choose Pause, sign out of the browser and review Tailscale access. Uninstalling the app does not delete accounts before selling a phone.
 - **Scenario:** Activity log → **How to use:** Compare the agent's story with Recent activity after supervised work. If a tap is missing or added, pause access before giving another task.
 
-## Alternatives
-- **scrcpy** — If you want to control the phone yourself from a computer.
-- **Appium** — If you need automated app tests with repeatable results.
-- **OpenUltron** — If you want a voice assistant that lives on the phone.
-- **Maestro** — If you want written, repeatable app tests rather than agent choices.
-- **Vysor** — If watching and controlling a phone yourself is enough.
-
 ## Verdict summary
 - ✅ **Use:** If you have a separate Android device and want an agent to work with real mobile apps under supervision.
 - ❌ **Skip:** If your only phone is personal, you need read-only access, or you are building an uninterrupted production service.

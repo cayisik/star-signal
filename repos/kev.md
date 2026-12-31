@@ -44,12 +44,9 @@ Kev, bir metni (destek talebi, sözleşme, e-posta, GitHub issue) ve ona sorulan
 - **Sürüm sabitleme:** Ağırlıkları `jaredpalmer/kev-4b@v1.0` gibi Hub revizyonuyla sabitle; karşılaştırmalarını dondurulmuş eval setleriyle (HF `jaredpalmer/kev-suites`) tekrarlanabilir tut.
 
 ## Alternatifler
-- **Jev (TypeSafe System One, hosted)** — en yüksek doğruluk/kalibrasyon ve MMLU-Pro skorları öncelikse; kendin barındırmak istemiyorsan ve verin dışarı çıkabiliyorsa
-- **Düz LLM (GPT/Claude/Gemini/Qwen + yapılandırılmış çıktı)** — serbest metin gerekçe, özet veya tek seferlik düşük hacimli esnek mantık istiyorsan; maliyet ve gecikme daha yüksek
-- **SetFit / ModernBERT gibi küçük encoder sınıflandırıcılar** — tek etiketli, sabit kategori setin varsa ve CPU'da sıfır maliyetle çok hızlı çıkarım yeterliyse
-- **OpenRouter'daki Kev-4B uç noktası** — kodu kurmadan Kev'in çıktısını denemek/yük testi yapmak istiyorsan (M token başı ~$0,042)
-- **llama.cpp/Ollama üstünde qwen3.5** — genel amaçlı yerel model ister, karar şemasına özel kalibrasyonu kendin yapmayı göze alırsan
-- **Kendi kural motoru / düzenli ifadeler** — kararların net ve kalıplıysa (ör. anahtar kelime yönlendirme), modelden daha ucuz ve açıklanabilir
+
+- **[laya](https://star-signal.winternai.workers.dev/repos/laya/)** — metin üretmeden tek geçişte tipli kararlar (seçim, puan, evet/hayır) veren açık kaynak karar motoru.
+- **[vegaml](https://star-signal.winternai.workers.dev/repos/vegaml/)** — Donmuş bir dil modeli + küçük bir fizik motoruyla, önceden tiplenmiş kararlar üreten Python kütüphanesi.
 
 ## Karar özeti
 - ✅ **Kullan:** Destek/talep yönlendirme gibi tipli, çok sorulu kararları veri dışarı çıkarmadan kendi GPU'nda/Mac'inde çalıştırmak istiyorsan; Jev'den çıkmak için API-uyumlu açık bir yol arıyorsan; kendi alanına ince ayar yapacak etiketli verin varsa; 0.8B/4B ile düşük maliyetle yüksek hacim hedefliyorsan.

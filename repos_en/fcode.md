@@ -56,11 +56,10 @@ fcode uses a background service. A terminal session stays there, and the desktop
 - **Scenario:** Windows download → **How to use:** Get `SHA256SUMS.txt` from the official page. Until production signing is ready, do not trust only the fcode icon.
 
 ## Alternatives
-- **a0lite** — If you want a smaller terminal agent that is easy to read.
-- **Codex CLI** — If you will use a more established tool with an OpenAI account.
-- **Aider** — If simple, Git-centered code editing is enough.
-- **OpenCode** — If you want another terminal and desktop option with more usage examples.
-- **Cline** — If checkpoints and approval in an editor matter more.
+
+- **[jcode](https://star-signal.winternai.workers.dev/en/repos/jcode/)** — A resource-efficiency-focused terminal AI coding agent harness written in Rust.
+- **[lumo-code](https://star-signal.winternai.workers.dev/en/repos/lumo-code/)** — Terminal coding agent with data masking and change review.
+- **[a0lite](https://star-signal.winternai.workers.dev/en/repos/a0lite/)** — A terminal agent built on the Python standard library.
 
 ## Verdict summary
 - ✅ **Use:** If you want one coding session across interfaces with your own model.

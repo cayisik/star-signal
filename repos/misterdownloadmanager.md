@@ -48,14 +48,6 @@ Mister Download Manager (MDM), Internet Download Manager'ın (IDM) pencere düze
 
 İlgili kaynak — [CONVENTIONS.md](https://github.com/anefzaoui/misterdownloadmanager/blob/d891c222688a5488372048307d20342723438534/CONVENTIONS.md).
 
-## Alternatifler
-- **IDM / Free Download Manager / Motrix** — olgun, yıllardır stabil bir indirme yöneticisi ister ve deneysel sürüme risk almak istemiyorsan (IDM ücretli; FDM/Motrix ücretsiz)
-- **JDownloader 2** — dosya barındırma siteleri ve debrid/toplama (link grab) ağırlıklı ihtiyaçlarda
-- **aria2 / AriaNg** — salt sunucu/CLI tabanlı, hafif ve kanıtlanmış segmentli indirme isteniyorsa
-- **qBittorrent / Transmission** — yalnızca torrent öncelikliyse
-- **yt-dlp CLI** — sadece video/galeri indirme yeterliyse, GUI'ye gerek yoksa
-- **AB Download Manager / Motrix** — açık kaynak, daha olgun ve sade bir IDM alternatifi isteniyorsa
-
 ## Karar özeti
 - ✅ **Kullan:** IDM benzeri ücretsiz, açık kaynak ve özellik dolu bir indirme yöneticisi arıyorsan; video + torrent + tarayıcı yakalamayı tek uygulamada istiyorsan; CLI/MCP/aria2 RPC ile otomasyon planlıyorsan ve erken sürüm riskini bilerek pilot kullanacaksan.
 - ❌ **Kullanma:** Kararlılık ve kod imzalı kurulum senin için şartsa; macOS veya Linux'ta sorunsuz ekran okuyucu/Flatpak entegrasyonu gerekiyorsa; antivirüs uyarılarının olamayacağı kurumsal ortamdaysan; kanıtlanmış, yıllardır olgun bir araç dışına çıkmak istemiyorsan.

@@ -42,13 +42,6 @@ Bridges DeepSeek Harness with OpenPencil (an open-source, Rust-written AI-native
 - **Windows:** Do not rely on `openpencil_render` calls on Windows until #10 is merged; generate PNG previews on macOS/Linux or apply the patch locally.
 - **Existing canvas:** Follow-up edits require the managed editor to be open; `create`/`edit` results are not persisted until you click "Save" in the editor—make sure to tell users this explicitly.
 
-## Alternatives
-- **Figma + Figma skill/MCP** — If designs already live in Figma and the team works there; does the same job without the `.op` ecosystem or local daemon overhead.
-- **dsh-guizang-design** — If the output is a presentation, social card, or web page; code-based (HTML/CSS) generation, offers no vector canvas editing but has a lighter setup.
-- **dsh-mermaid** — If only diagrams/flowcharts are needed; draws directly in chat without design files or an editor.
-- **OpenPencil desktop directly** — If you don't want agent integration and plan to design by hand, the plugin is an unnecessary layer.
-- **Image generation models** — If a one-off concept image is enough, you'll get faster results without the hassle of editable files.
-
 ## Verdict summary
 - ✅ **Use it if:** You repeatedly generate UI/product designs inside DSH, need the output to be an editable file, have a strong model and a Node 24.11+ environment, and accept pre-release risk.
 - ❌ **Skip it if:** You want a stable API and guaranteed behavior; work with weak/fast models; need rendering on Windows (the fix has not been merged yet); or only plan to generate a few decks/cards—it is overkill for that.

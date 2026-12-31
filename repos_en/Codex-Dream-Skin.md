@@ -39,11 +39,7 @@ Customizes the appearance of the Codex / ChatGPT desktop app by adding wallpaper
 - **Post-update check:** Run the Verify/Restore self-check after a Codex or Dream Skin update; if issues occur, include OS, Codex, and Dream Skin versions + a redacted screenshot using the issue template.
 - **Don't use on a corporate machine:** Don't install at all on managed devices or where policy restrictions or signing requirements apply; keep it on personal devices.
 
-## Alternatives
-- **Stock Codex / dark-light theme** — if readability and zero maintenance suffice, stick with zero risk
-- **Codex Skin Manager** — if you want file-based, deterministic, pixel-accurate theme management (rather than Dream Skin's "intent-driven" operation)
-- **Your own userscript/CSS injection** — if you want full control without relying on a theme contract, though you'll patch update breakages yourself
-- **dsh-skin** — if you want similar appearance customization for the DeepSeek Harness desktop UI instead of Codex
+Test the theme with a code diff, an error notification and a long conversation. Check the contrast of deleted lines in light and dark modes. Compare the same screens after application updates. Once you revert the customization, verify that chat history and the selected project directory are intact. Check selected text inside code blocks too.
 
 ## Verdict summary
 - ✅ **Use:** You want to visually customize Codex Desktop on a personal Mac/Windows machine; you accept the local risk of loopback CDP and can deal with approving unsigned packages; and you value a ready-made theme gallery and one-click restore.

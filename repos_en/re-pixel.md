@@ -58,13 +58,6 @@ Fine detail does not restore a real face; it creates new hair, lace and skin tha
 - **Scenario:** Print check → **How to use:** Do not only zoom on screen. Print a small piece at final size, view it normally and judge whether invented skin texture is noticeable.
 - **Scenario:** Stopping test → **How to use:** Stop a long job halfway and restart. Check the output folder so an incomplete file is not mistaken for a finished one.
 
-## Alternatives
-- **Upscayl** — If simple enlargement with few choices is enough.
-- **GIMP** — If you will repair damage by hand under full control.
-- **Topaz Photo AI** — If you prefer a paid, supported desktop product.
-- **Real-ESRGAN** — If you want one model at the command line without an app.
-- **darktable** — If raw photo color and light matter more than enlargement.
-
 ## Verdict summary
 - ✅ **Use:** If you want to enlarge photos without the cloud and try different restoration models.
 - ❌ **Skip:** If historical or legal accuracy matters, disk space is short, or you do not want to deal with model licenses.

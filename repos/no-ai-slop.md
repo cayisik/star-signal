@@ -40,12 +40,9 @@ Peter Yang'ın hazırladığı bir ajan becerisi (agent skill): Claude Code, Cod
 - **Türkçe kullanacaksan:** Kalıp listesini Türkçe karşılıklarıyla (ör. "bilmeniz gereken şu ki", "işin sırrı şurada") kendi forkunda güncelle ve test et; İngilizce kural setini Türkçe metne doğrudan uygulatma.
 
 ## Alternatifler
-- **humanizer (blader)** — Growth Method sıralamasında 1. (81/100), daha güçlü AI izi temizliği istiyorsan; ama daha çok iddia değiştirir (24)
-- **zero-slop / ce-noslop** — Gerçeklerin korunması kritikse (zero-slop 4 değişiklikle 79/100)
-- **avoid-ai-writing / the-antislop** — Deterministik kod tabanlı denetim veya CI için; RegisterBench'te no-ai-slop'tan yüksek yakalama oranı
-- **unslop** — Hukuki/teknik metinlerde insan yazısına neredeyse hiç dokunmadan yalnızca bariz izleri temizlemek istiyorsan
-- **stop-slop** — Daha sert, mutlak kurallı ("adverb'leri öldür", "em dash yok") agresif bir pas istiyorsan; insan metnini fazla bozma riski yüksek
-- **Düz insan düzeltmesi / kendi kısa prompt'un** — AI izi avı değil, sadece netlik istiyorsan; bağımlılık ve bakım yükü sıfır
+
+- **[anti-slop](https://star-signal.winternai.workers.dev/repos/anti-slop/)** — Ajana hem arayüz hem de metin üretirken kaçınması gereken kalıpları aynı kurallar dosyasıyla göstermek için uygun.
+- **[humanizer](https://star-signal.winternai.workers.dev/repos/humanizer/)** — AI metnindeki kalıp ifadeleri düzenleyen, ajanlar için yazı becerisi.
 
 ## Karar özeti
 - ✅ **Kullan:** İngilizce içerik üretiyorsan ve kendi taslaklarındaki AI kokusunu yazarın sesini koruyarak azaltmak istiyorsan; ajan çıktılarına hafif bir yayın öncesi süzgeç arıyorsan; MIT lisanslı, tek dosyalık, hemen kurulabilir bir çözüm yeterliyse.

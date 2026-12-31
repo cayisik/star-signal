@@ -62,10 +62,8 @@ Count files and empty directories separately. A byte comparison may miss an empt
 **Scope.** We inspected [README.md](https://github.com/Sujalx77/Rustyrar/blob/91678751508cbd576d00f62f6569b9099608553c/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [CONTRIBUTING.md](https://github.com/Sujalx77/Rustyrar/blob/91678751508cbd576d00f62f6569b9099608553c/CONTRIBUTING.md) and [SECURITY.md](https://github.com/Sujalx77/Rustyrar/blob/91678751508cbd576d00f62f6569b9099608553c/SECURITY.md).
 
 ## Alternatives
-A required RAR deliverable narrows the choice immediately. Support teams may care more about finding a document before extraction. Compare clicks and temporary storage with 7-Zip.
 
-- **WinRAR** — when you need to create RAR files.
-- **7-Zip** — for a long-established Windows archiver.
+- **[hatchzip](https://star-signal.winternai.workers.dev/en/repos/hatchzip/)** — archive extractor that reuses the disk space occupied by the archive while unpacking.
 
 ## Verdict summary
 - ✅ **Use:** If you want visual archive inspection and scripted processing.

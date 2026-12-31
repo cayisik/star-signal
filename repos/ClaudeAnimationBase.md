@@ -51,12 +51,7 @@ p5.js ve p5.brush üzerine kurulu; "Clawd" karakterinin 31 hazır duygu pozu, 5 
 
 İlgili kaynak — [ANIMATION_GUIDE.md](https://github.com/JohnHeibel/ClaudeAnimationBase/blob/0ac8bf2b31942376cb6b8c4074715595d512acd2/ANIMATION_GUIDE.md).
 
-## Alternatifler
-- **Remotion** — React/TypeScript ile veri odaklı, öngörülebilir video üretimi; el boyaması estetiği yok.
-- **Manim** — matematik/açıklayıcı animasyon; karakter oyunculuğu için uygun değil.
-- **Blender + Grease Pencil** — gerçek 2D çizim hissi ve tam kamera kontrolü; ajanla kod yazmak yerine elle çalışılır.
-- **p5.brush (tek başına)** — sadece fırça kütüphanesi; karakter, duygu ve render altyapısı yok.
-- **Runway / Pika / Sora** — video difüzyonu; kare kare kontrol ve tutarlı karakter gerekiyorsa bu repo daha uygun.
+Karakterin aynı hareketini önden ve yandan oynatın. Poz değişirken ayakların zeminde kayıp kaymadığını izleyin.
 
 ## Karar özeti
 - ✅ **Kullan:** Claude Code benzeri güçlü bir ajanla kısa, stilize, el boyaması 2D çizgi film prototipi üretmek istiyorsan; pipeline'ı öğrenmek veya çatallamak için sağlam bir başlangıç arıyorsan.

@@ -53,11 +53,15 @@ Orca is a desktop application that lets you launch and manage CLI coding agents 
 Related source — [Casks/orca.rb](https://github.com/stablyai/orca/blob/e8c9a6b6bdaf1ba856ecb6f47db50eb2860d7345/Casks/orca.rb).
 
 ## Alternatives
-- **Conductor** — macOS-only, closed-source, and closed to new users; if you want a focused loop on a single Mac (no longer recommended).
-- **Emdash** — open-source, but maintenance/fixes only; if you want a slower-moving, stable tool.
-- **Superset** — commercial agent workspace; if team management and centralized billing matter.
-- **Cursor / VS Code + worktree extension** — if you want a familiar editor and full control.
-- **Pure terminal: git worktree + tmux/zellij** — minimal dependencies, free, and no UI overhead.
+
+- **[bento](https://star-signal.winternai.workers.dev/en/repos/bento/)** — An IDE that runs parallel coding agents in separate Git worktrees.
+- **[t3code](https://star-signal.winternai.workers.dev/en/repos/t3code/)** — control panel to manage coding agents like Claude Code / Codex from a single UI on any device.
+- **[freemux](https://star-signal.winternai.workers.dev/en/repos/freemux/)** — A Rust terminal interface for coordinating coding agents.
+- **[herdr](https://star-signal.winternai.workers.dev/en/repos/herdr/)** — terminal workspace where coding agents live.
+- **[infinitary-apps](https://star-signal.winternai.workers.dev/en/repos/infinitary-apps/)** — A desktop app for coordinating multiple AI agents.
+- **[OpenFactory](https://star-signal.winternai.workers.dev/en/repos/OpenFactory/)** — Distribute work from a single terminal using coding subscriptions from several providers.
+- **[alma](https://star-signal.winternai.workers.dev/en/repos/alma/)** — GUI client that shows herdr coding agents as chats and is itself a multi-provider agent harness for desktop and phone.
+- **[omux](https://star-signal.winternai.workers.dev/en/repos/omux/)** — native terminal for managing fleets of Claude Code and Codex sessions on Mac.
 
 ## Verdict summary
 - ✅ **Use:** If you want to manage multiple CLI agents in parallel, unify code review + bots + worktrees in one place with an MIT-licensed, cross-platform solution, or need remote/mobile control.

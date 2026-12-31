@@ -54,12 +54,7 @@ Depoyu iki ayrı bölüm gibi okumak kolaylaştırır. İlki bugün kullanılabi
 - **Senaryo:** Veri gizliliği → **Nasıl kullanılır:** Kendi raporunu yerel sayfada denemeden önce müşteri adını sil. BigQuery kullanıyorsan hangi satırların servise gittiğini hesap sahibiyle kontrol et.
 - **Senaryo:** Katkı → **Nasıl kullanılır:** Tek hesap, ham tablo ve beklenen sonuç gönder. Yeni geniş ilke yazmak, düzeltmek istediğin puanlama hatasının incelenmesini zorlaştırabilir.
 
-## Alternatifler
-- **MLflow** — Kendi model deneylerini düzenli kaydetmek istiyorsan.
-- **DVC** — Veri ve sonuç sürümünü saklayacaksan.
-- **OpenML** — Paylaşılan görev ve deney karşılaştırması arıyorsan.
-- **Quarto** — Deney, kod ve yazılı raporu yeniden üretilebilir belgede tutmak istiyorsan.
-- **Great Expectations** — Rapor öncesinde veri tablosunun eksik ve hatalı değerlerini denetleyeceksen.
+Sonuç tablosundaki her satırı ilgili çalıştırma kaydına bağlayın. Başarısız denemeler çıkarıldığında ortalamanın ne kadar değiştiğini ayrıca hesaplayın.
 
 ## Karar özeti
 - ✅ **Kullan:** Araştırma iddialarında eksik deneme ve puanlama etkisini öğretmek veya incelemek istiyorsan.

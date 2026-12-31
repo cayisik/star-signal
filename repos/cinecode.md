@@ -44,12 +44,13 @@ Claude Code, Cursor ya da Codex gibi bir kodlama ajanına kurulan bir beceri (sk
 - **Kurulum disiplini:** tek bir yere kurun (Claude Code için `~/.claude/skills/cinecode`), ajan iki kopya görmesin. `keys.env`'i asla repoya koymayın; kancaları kabul etmeden önce `scripts/hook.cjs` ve `scripts/guard.py`'ye bir göz atın.
 
 ## Alternatifler
-- **Remotion** — ekibiniz React biliyor ve video üretimini kendi kod tabanınıza gömmek istiyorsanız; ajan yönlendirmesi ve hazır onay akışı yok.
-- **HyperFrames** — HTML sahnesini videoya çeviren, bu makinede kurulu araç; tek adımlı render'da hafif, çok adımlı film akışını kendiniz kurarsınız.
-- **Manim / Motion Canvas** — matematik ve teknik animasyonda programatik kontrol daha kesin; anlatı, ses ve kontrol noktalarını siz yazarsınız.
-- **Runway / Kling / Sora** — gerçekçi insan, yüz ve fotoğrafik görüntü gerekiyorsa; cinecode bunu bilerek kodla yapmıyor.
-- **Blender (Python API)** — gerçek 3B, ışık ve gölge gerektiğinde en esnek yol; öğrenme eğrisi ve render süresi çok daha ağır.
-- **After Effects + şablon** — çıktının öngörülebilir olması ve gün bazında teslim sözü gereken işlerde hâlâ en güvenli hat.
+
+- **[cinetic](https://star-signal.winternai.workers.dev/repos/cinetic/)** — Kısa bir proje tarifinden yola çıkarak filmle birlikte sonradan değiştirebileceğiniz kaynak kodu da üretir.
+- **[openfilm](https://star-signal.winternai.workers.dev/repos/openfilm/)** — kodlama ajanını video ajanına çeviren, filmi HTML sayfaları ve düzenlenebilir film.html olarak yazan açık kaynak araç.
+- **[motionmaxxing](https://star-signal.winternai.workers.dev/repos/motionmaxxing/)** — Bir kodlama ajanıyla hareketli grafik hazırlarken sahne düzeni ve animasyon zamanlaması konusunda tasarım rehberliği arıyorsanız.
+- **[explainer-video](https://star-signal.winternai.workers.dev/repos/explainer-video/)** — Kodla seslendirmeli açıklayıcı video hazırlayan ajan becerisi.
+- **[explainroo](https://star-signal.winternai.workers.dev/repos/explainroo/)** — yerel araçlarla anlatımlı video ve ürün demosu üreten kodlama ajanı iş akışı.
+- **[hyperframes](https://star-signal.winternai.workers.dev/repos/hyperframes/)** — HTML/CSS ile yazılan sayfaları deterministik MP4 videoya çeviren açık kaynak, ajan-öncelikli video render framework'ü.
 
 ## Karar özeti
 - ✅ **Kullan:** Claude Code günlük aracınızsa; kodla üretilen grafik/animasyon ağırlıklı içerik (açıklayıcı, reklam, müzik videosu, jenerik) yapıyorsanız; süreçte onay kapıları ve ölçülebilir kalite kontrolü istiyorsanız; Türkçe içerik ve Türkçe ses önemliyse.

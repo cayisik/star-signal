@@ -41,10 +41,10 @@ unslop is not an application library; it is a skill made up of instructions and 
 - **Verify the output:** Don't trust the model's own checklist; verify spacing values via script, inspect numbers and copy by eye, and check the rendered page in a browser
 
 ## Alternatives
-- **Plain prompt** ("make this UI look better without smelling like AI") — removes most gradients/emojis on the same screen; however, it lacks guards against deleting sections/inventing new content and has no direction-approval step
-- **Hallmark (Nutlope/hallmark)** — focused on a theme library and anti-pattern scanning; an alternative route to unslop when you want a "from-scratch brand feel"
-- **Your own design system / frontend-design skills** — if you already have a design system, use only unslop's audit + polish mode rather than its full redesign
-- **Professional designer** — the author himself offers a $199 single-screen unslop service; for critical screens, a human eye remains the most reliable option
+
+- **[anti-slop](https://star-signal.winternai.workers.dev/en/repos/anti-slop/)** — Use one set of rules to flag generic patterns in both interface design and written copy.
+- **[hallmark](https://star-signal.winternai.workers.dev/en/repos/hallmark/)** — Pick a starting theme and check the resulting screen against design rules in the browser.
+- **[impeccable](https://star-signal.winternai.workers.dev/en/repos/impeccable/)** — Audit the visual hierarchy of an existing interface and apply targeted corrections with separate commands.
 
 ## Verdict summary
 - ✅ **Use if:** An agent-generated screen screams "AI made this" and plain prompts aren't enough; you want an audit and direction sign-off first, followed by a nine-pass cleanup that preserves content; you use Claude Code, Codex, or Antigravity.

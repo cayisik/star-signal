@@ -45,12 +45,6 @@ DeepSeek Harness (DSH) oturumlarını tarayıcı yerine terminalde çalıştıra
 - **Senaryo:** Windows / güvenilmeyen depo → **Nasıl kullanılır:** exe kurulumundan sonra profili `danger-full-access` + `never` varsayılanından çıkar; `/permission` ile daha dar bir preset seç ve `Shift+Tab` ile Plan modunu kullan.
 - **Senaryo:** tmux / SSH → **Nasıl kullanılır:** `set -g allow-passthrough on` (OSC bildirimleri) ve `set -g focus-events on` (odak raporu); izin listesi dışı terminalde `DSH_TUI_FORCE_EXTENDED_KEYS=1`, çakışmada `DSH_TUI_DISABLE_EXTENDED_KEYS=1`.
 
-## Alternatifler
-- **DSH'nin yerleşik web arayüzü (`dsh web`)** — görsel diff, panel düzeni ve tarayıcı rahatlığı istiyorsan; TUI'nin terminal uyumluluk yükünü taşımazsın.
-- **Claude Code / Codex CLI** — yalnızca tek sağlayıcıda çalışıyorsan, dsh-TUI'nin arka uç soyutlaması ve profil katmanı gereksiz karmaşıklık.
-- **tmux + `dsh --profile dsh-tui`** — yalnızca oturum sürekliliği ve uzak bağlantı dayanıklılığı istiyorsan daha az hareketli parça yeterli.
-- **OpenCode / Aider** — DSH'ye bağlı kalmak istemiyorsan, terminalde çalışan olgun kodlama ajanları.
-
 ## Karar özeti
 - ✅ **Kullan:** SSH/terminal ağırlıklı iş akışında, uzun oturumlarda, DSH + Claude + Codex arasında geçiş yapıyorsan ve sürümü sabitleyebiliyorsan; Windows'ta Node kurmadan çalışmak istiyorsan.
 - ❌ **Kullanma:** DSH `0.3.x` hattına geçeceksen (peer pinleri hâlâ 0.2.x'te bitiyor); terminal uyumluluğuyla uğraşmak istemiyorsan; güvenilmeyen bir depoda varsayılan `danger-full-access` izinleriyle açacaksan; LiangShen presetini uzun vadeli sayıyorsan.

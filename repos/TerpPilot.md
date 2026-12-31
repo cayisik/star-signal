@@ -62,10 +62,10 @@ Deneme dosyasının adını iki ayrı biçimde söyleyin. Önce tam adı uzantı
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/OnlyTerp/TerpPilot/blob/868e5c9f139a14e0fa427b77ea7c229f93ea30f1/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [CHANGELOG.md](https://github.com/OnlyTerp/TerpPilot/blob/868e5c9f139a14e0fa427b77ea7c229f93ea30f1/CHANGELOG.md), [CONTRIBUTING.md](https://github.com/OnlyTerp/TerpPilot/blob/868e5c9f139a14e0fa427b77ea7c229f93ea30f1/CONTRIBUTING.md) ve [SECURITY.md](https://github.com/OnlyTerp/TerpPilot/blob/868e5c9f139a14e0fa427b77ea7c229f93ea30f1/SECURITY.md).
 
 ## Alternatifler
-Sabit bir sözlüğe alışmış kullanıcı için Talon, işletim sistemindeki temel denetimler için Voice Access yeterli olabilir. TerpPilot’ın ek değerini ölçmek için hedefi sabit tutup cümleyi üç farklı şekilde söyleyin. Her ifade için yeni kural yazılması gerekiyorsa doğal dil katmanının sağladığı kolaylık azalır.
 
-- **Windows Voice Access** — temel Windows denetimi için.
-- **Talon** — kendi sesli komut sözlüğünü oluşturmak için.
+- **[echo](https://star-signal.winternai.workers.dev/repos/echo/)** — Windows uygulamalarını sesli veya yazılı komutlarla yöneten masaüstü ajanı.
+- **[wingmode](https://star-signal.winternai.workers.dev/repos/wingmode/)** — Windows masaüstünde sesli komutları ekran görüntüsüyle birlikte yorumlayan ve kalıcı işlemlerde kullanıcı onayı bekleyen bir asistan arıyorsanız.
+- **[OpenUltron](https://star-signal.winternai.workers.dev/repos/OpenUltron/)** — Windows ve Android için sesli asistan ve ekran kontrolü.
 
 ## Karar özeti
 - ✅ **Kullan:** Windows'ta dikteyle uygulama kontrolünü birlikte kullanmak istiyorsan.

@@ -55,13 +55,11 @@ Finds which page of a 300-page report answers a question without using a vector 
 
 Related source — [page_search.py](https://github.com/VectifyAI/jev-doc-search/blob/7b1008c437c8c9a88da8a427a76052fb0454977a/page_search.py).
 
+Search for a known phrase in a document where printed numbers differ from PDF positions. Verify that the link opens the right page.
+
 ## Alternatives
 
-- **PageIndex standalone / pageindex-mcp (39k stars, MIT)** — if you want tree indexing while searching with your own LLM instead of Jev
-- **LlamaIndex / LangChain + vector DB** — the standard, mature solution for multi-document corpus search
-- **Passing "read the document" directly to a long-context LLM** — the simplest zero-infrastructure option if the document fits in the context window
-- **Mafin 2.5 (VectifyAI cloud product, 98.7% on FinanceBench)** — no-code, paid, production-ready financial document Q&A
-- **Classic BM25/keyword search** — the fastest and most transparent option when exact matches suffice
+- **[WeKnora](https://star-signal.winternai.workers.dev/en/repos/WeKnora/)** — Tencent's tri-mode open-source LLM knowledge platform: turns documents into queryable RAG, an autonomous agent, and a self-updating Wiki.
 
 ## Verdict summary
 

@@ -41,13 +41,6 @@ Peach is a local-first media manager and player that consolidates your personal 
 - **Pin versions:** Use a specific tag (like `longmeidao/peach:0.65.0`) instead of `latest` in production; read the CHANGELOG and upgrade every two or three releases, attaching `/healthz` and diagnostic output when reporting bugs.
 - **Security and privacy:** Do not expose the UI directly to the internet; use a VPN/SSH tunnel or authenticated reverse proxy. Enable the AI assistant and cloud downloads only if needed, and use demo data in screenshots.
 
-## Alternatives
-- **Stash** — more mature, multi-user, general-purpose (not just JAV) self-hosted media library; if you want a GraphQL API and plugin ecosystem
-- **Jellyfin / Plex / Emby** — if movie/TV playback experience and client apps matter more than code recognition and cover scraping
-- **Javinizer / MDCx / MetaTube / OpenAver** — if you only need tools that generate metadata/covers from filenames without a library or player
-- **Whisparr** — if you want *arr-style automated downloading/tracking for adult content rather than library management
-- **CloudDrive2 + file manager** — if mounting cloud drives for simple folder browsing is enough
-
 ## Verdict summary
 - ✅ **Use:** You want to automatically catalog an adult video archive by code; you're looking for a local-first, free, AGPL-licensed, actively developed solution on NAS/Docker or desktop; you can accept frequent releases and unsigned-binary risks by keeping backups.
 - ❌ **Skip:** You require stable releases, low bug load, and long-term API/data-schema guarantees; you need a multi-user, internet-facing media server; you want a general movie/TV library not focused on 18+ content (Stash or Jellyfin is a better fit).

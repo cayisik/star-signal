@@ -52,9 +52,9 @@ DSH'nin tema çalışma zamanına 7 küratörlü palet kaydediyor ve **Ayarlar �
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/KinGao294/dsh-skin/blob/0a571a27adcc5f780b7b72386c9c294243eec5b3/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık.
 
 ## Alternatifler
-- `dsh-theme-plugin` — renk/token özelleştirmesi daha esnek, duvar kağıdı ve maskot yok; yeni DSH hattına daha az bağımlı görünüyor.
-- DSH'nin yerleşik tema ayarı (sistem / açık / koyu) — sıfır risk, üç seçenek.
-- `dsh-anthropic-fonts` — yalnızca tipografi değişsin istiyorsanız daha dar kapsamlı.
+
+- **[dsh-theme-plugin](https://star-signal.winternai.workers.dev/repos/dsh-theme-plugin/)** — DSH web arayüzü için 5 hazır paletli, 70+ türetilmiş token üreten tema stüdyosu.
+- **[dsh-wallpaper-engine](https://star-signal.winternai.workers.dev/repos/dsh-wallpaper-engine/)** — Wallpaper Engine duvar kağıtlarını DeepSeek Harness sohbet arayüzünün arkasına taşıyan eklenti.
 
 ## Karar özeti
 - ✅ **Kullan:** Sabit portlu `dsh web` kullanıyorsanız, PR #20'yi uygulamaya razıysanız ve hazır paletler hoşunuza gittiyse.

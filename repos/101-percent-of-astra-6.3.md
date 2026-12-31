@@ -59,11 +59,10 @@ Yan profil `codex -p astra` komutuyla açılır. Orta çaba ayarını seçer ama
 - **Senaryo:** Beceri testi → **Nasıl kullanılır:** Hatalı bir küçük dosya hazırla. Aynı isteği becerisiz ve becerili çalıştır, çıktıyı kör karşılaştır; yalnız uzun ve düzenli görünen yanıta daha yüksek puan verme.
 
 ## Alternatifler
-- **superpowers** — Farklı ajanlarda çalışan daha geniş bir çalışma yöntemi istiyorsan.
-- **Kendi AGENTS.md dosyan** — Birkaç proje kuralı yetiyorsa.
-- **andrej-karpathy-skills** — Daha küçük bir kodlama kuralları paketi arıyorsan.
-- **OpenAI Codex belgeleri** — Üçüncü taraf paket kurmadan güncel komut ve sınırları doğrudan okumak istiyorsan.
-- **agent-skills** — Tek bir model yerine çok farklı ajanda kullanabileceğin görev becerileri arıyorsan.
+
+- **[agent-skills](https://star-signal.winternai.workers.dev/repos/agent-skills/)** — AI kodlama ajanları için yazılım yaşam döngüsü becerileri.
+- **[ECC](https://star-signal.winternai.workers.dev/repos/ECC/)** — Ajan becerilerini, oturum belleğini ve güvenlik kontrollerini bir arada yapılandırmak isteyen ekipler için uygun.
+- **[superpowers](https://star-signal.winternai.workers.dev/repos/superpowers/)** — Kodlama ajanıyla gereksinimleri netleştirmek, testleri uygulamadan önce yazmak ve planı adım adım hayata geçirmek isteyen ekipler için uygun.
 
 ## Karar özeti
 - ✅ **Kullan:** Codex ve Astra'yı kullanıyor, görev tarifi ile sonuç kontrolünü düzenli hâle getirmek istiyorsan.

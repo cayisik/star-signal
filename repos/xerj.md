@@ -41,11 +41,8 @@ XERJ, tek bir Rust binary'si içinde BM25 tam-metin + vektör + hibrit arama, ko
 - **Güvenlik:** Ekibe/paylaşımlı host'a açacaksan `--insecure` kullanma; auth açık başlatıp `admin.key`'den `XERJ_API_KEY` ver, namespace başına scoped key çıkar. Field-report otomatik PR'ını istemiyorsan `XERJ_DISABLE_FEEDBACK=true` ayarla
 
 ## Alternatifler
-- **Elasticsearch / OpenSearch** — cluster, replikasyon, failover ve ağır yazma altında hızlı okuma şartsa
-- **ripgrep + Zoekt / Sourcegraph** — sadece kod araması yeterliyse, ekstra daemon ve indeks maliyeti istemiyorsan
-- **Qdrant / pgvector + ayrı embedder** — saf vektör servisi ve üretim ölçeğinde anlamsal arama önceliği ise
-- **agentmemory / Mem0 gibi özel hafıza araçları** — işin sadece ajan hafızası ise, arama motorunu da almak yerine
-- **Sadece grep / iyi bir symbol index** — tek kişilik küçük repoda model zaten kodu biliyorsa en ucuz çözüm
+
+- **[context-mode](https://star-signal.winternai.workers.dev/repos/context-mode/)** — Kodlama ajanları için araç çıktılarını yerelde indeksleyen eklenti.
 
 ## Karar özeti
 - ✅ **Kullan:** Özel/niş/henüz ezbere alınmamış kodda ajan token maliyetini düşürmek, tek makinede ES uyumlu hibrit arama + ajan hafızasını tek binary'de toplamak ve RC hızına rağmen sürümü sabitleyerek pilotlamak istiyorsan.

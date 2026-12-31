@@ -50,14 +50,6 @@ AirDrop is a proprietary protocol that Apple devices speak over a Wi-Fi link cal
 
 Related source — [docs/conformance.md](https://github.com/t4t5/owly/blob/b611c3024924cf9fa20a048dfeaaafd3ce1e39c2/docs/conformance.md).
 
-## Alternatives
-- **LocalSend** — cross-platform, app-based sharing; not the AirDrop protocol, requires an app on iPhone.
-- **KDE Connect / GSConnect** — Linux↔Android/iPhone; file transfer and notifications, not AirDrop.
-- **Snapdrop / PairDrop** — browser-based peer-to-peer transfer; no account needed, limited for large files.
-- **Warpinator** — Linux Mint network transfer; no Apple device support.
-- **Syncthing** — continuous sync; not an instant AirDrop-style experience.
-- **USB / iCloud Drive** — simplest and officially supported path; requires a cable or account.
-
 ## Verdict summary
 - ✅ **Use:** If you have a Linux desktop and an iPhone, your Wi-Fi card is on the supported list, you want fast AirDrop-style transfers without accounts, or you want bar integration via Omdrop/CLI.
 - ❌ **Skip:** If your Wi-Fi card isn't listed, uninterrupted Wi-Fi is mandatory (exclusive mode), you don't want a root service on a corporate/security-sensitive machine, you expect Android/Windows/macOS support, or you need a stable, guaranteed protocol implementation.

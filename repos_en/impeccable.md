@@ -51,11 +51,14 @@ A command set that gives coding agents a shared design language. Installed at th
 Related source — [ENGINE_VERSION](https://github.com/pbakaus/impeccable/blob/98b3a9d307d5e2477bac5fba66b557c8728bf3ad/ENGINE_VERSION).
 
 ## Alternatives
-- **hallmark** — Browser-linting alternative with 50 themes and Floor/Reflex layers; MIT.
-- **frontend-design / anthropic-frontend-design** — More general aesthetic guidance; no command set or linter.
-- **web-design-guidelines / vercel-web-design-guidelines** — Accessibility and UX auditing; inspection rather than generation.
-- **Storybook + Chromatic** — Visual regression; a deterministic approach to measuring design quality.
-- **Your own design tokens + lint set** — If you want strict adherence to your brand system.
+
+- **[hallmark](https://star-signal.winternai.workers.dev/en/repos/hallmark/)** — Pick a starting theme and check the resulting screen against design rules in the browser.
+- **[unslop](https://star-signal.winternai.workers.dev/en/repos/unslop/)** — Adapt a generic interface to the product’s actual content and usage.
+- **[jakubkrehel-skills](https://star-signal.winternai.workers.dev/en/repos/jakubkrehel-skills/)** — 17 agent skills that audit, fix, and build interface quality.
+- **[emilkowalski-skills](https://star-signal.winternai.workers.dev/en/repos/emilkowalski-skills/)** — 19 skills that teach agents animation and UI taste as rules.
+- **[lintapple](https://star-signal.winternai.workers.dev/en/repos/lintapple/)** — UI linter that audits AI-generated interfaces against design rules.
+- **[anti-slop](https://star-signal.winternai.workers.dev/en/repos/anti-slop/)** — Use one set of rules to flag generic patterns in both interface design and written copy.
+- **[design-hillclimb](https://star-signal.winternai.workers.dev/en/repos/design-hillclimb/)** — An agent skill for evaluating UI edits with independent model scores.
 
 ## Verdict summary
 - ✅ **Use:** If you use multiple agents/tools and want to tie design quality to repeatable commands; if versioned installation and broad agent support matter to you.

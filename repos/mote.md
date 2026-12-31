@@ -54,13 +54,6 @@ Turda on hazır durak var. `F` ile yürür, `L` basılı tutarak güneşi kaydı
 - **Senaryo:** Sergi → **Nasıl kullanılır:** İlk derlemeyi açılıştan önce bitir ve sekmeyi kapatma. Ziyaretçi bilgisayarında çalışacağını varsaymak yerine yanında kısa video yedeği bulundur.
 - **Senaryo:** Ürün fikri → **Nasıl kullanılır:** Okyanus ve orman istiyorsan topluluk dalını ayrı bir proje olarak değerlendir. Ana sürümün testini ve bakımını o dal için geçerli sayma.
 
-## Alternatifler
-- **CesiumJS** — Gerçek dünya haritası ve koordinat gerekiyorsa.
-- **Three.js** — Farklı cihazlarda çalışan genel 3B sahne istiyorsan.
-- **terrabanana** — Renkli eskizden arazi fikri çıkarmak yetiyorsa.
-- **Outerra** — Büyük ölçekli Dünya arazisini hazır masaüstü motorunda incelemek istiyorsan.
-- **Babylon.js** — WebGPU ile daha geniş tarayıcı oyunu araçları gerekiyorsa.
-
 ## Karar özeti
 - ✅ **Kullan:** Güçlü masaüstünde yeni nesil arazi çizimini öğrenmek veya göstermek istiyorsan.
 - ❌ **Kullanma:** Mobil ziyaretçiler, gerçek coğrafya veya hazır oyun geliştirme araçları gerekiyorsa.

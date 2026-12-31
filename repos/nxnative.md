@@ -42,11 +42,8 @@ nxnative bir emülatör değildir: sahip olduğun Switch oyun dosyalarını (`.n
 - **Switch 2 oyunları:** `.nup` dosyasını veya `base/exefs|romfs` düzenindeki dump klasörünü ver, `-k` kullanma; Switch 1 Edition içeren NUP'ta yanlış programı paketlememek için `--program 0` bayrağını bil.
 
 ## Alternatifler
-- **Ryujinx / diğer Switch emülatörleri (Mac, PC)** — geniş oyun uyumluluğu ve güncel sürüm takibi öncelikse; nxnative ise sadece test edilmiş oyunlarda ve Apple cihazlarda hız/gecikme avantajı arıyorsan
-- **MeloNX** — iPhone'da emülatör tabanlı, JIT ve GetMoreRam izniyle çalışan çözüm isteniyorsa (nxnative JIT istemez)
-- **MacNativeGames** — yalnız Mac'te Zelda odaklı, topluluk sürümü bir yol yeterliyse
-- **NX2Apple / Cartouche / nxnative Easy / NxNative Launcher** — terminal ve CLI istemiyorsan; kütüphane, rehberli derleme ve kayıt senkronu istiyorsan
-- **nx2android / Banana Native** — oyunları Android cihazda çalıştırmak istiyorsan (nxnative Android desteklemiyor)
+
+- **[NX2Apple](https://star-signal.winternai.workers.dev/repos/NX2Apple/)** — kendi Switch oyun kopyalarını Apple silicon Mac, iPhone ve iPad'de yerel uygulama olarak çalıştıran tıklamalı dönüştürücü.
 
 ## Karar özeti
 - ✅ **Kullan:** Apple silicon Mac'in ve iPhone 15 Pro+/M1+ iPad'in varsa, oyunlarını kendin dump'ladıysan, iyi test edilmiş oyunlarda emülatörden daha akıcı yerel bir deneyim istiyorsan ve Switch 2 oyunlarını Mac'te denemeye açıksan.

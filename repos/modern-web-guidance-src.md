@@ -40,11 +40,7 @@ Modern Web Guidance, kodlama ajanlarına modern tarayıcı API'leri, CSS/HTML ye
 - **Çevrimdışı/kararlı kurulum:** Rehberleri sabit sürümde cachelendirip `npx --offline` ile çalıştır; klonlanan repo ile ekibin aynı rehber setini kullanmasını sağla. Güncelleme için `npx modern-web-guidance@latest update` kullan.
 - **Katkı verme:** `GOVERNANCE.md`, `CONTRIBUTING.md` ve `guides/CONTRIBUTING.md` izle; yeni rehberi eval senaryosu/grading ekleriyle test et ve sonuçları Eval Dashboard'da doğrula. Lisans gereği `guides/` içeriğini paylaşırken CC-BY 4.0 atfını koru.
 
-## Alternatifler
-- **MDN / web.dev / Web Platform Baseline** — İnsanın okuyup karar vereceği otoritatif referans lazımsa; ajan bağlamına otomatik enjeksiyon ve token verimli kalıp yok.
-- **Context7 veya benzeri doküman MCP sunucuları** — Kütüphane/çerçeve sürümlerine özgü güncel API dokümanı gerekiyorsa; platform düzeyi modern kalıp ve erişilebilirlik rehberi sunmaz.
-- **Baseline status CLI'ı / browserslist / eslint-plugin-compat** — Yalnız tarayıcı uyumluluğu kontrolü veya lint entegrasyonu istiyorsan; anlatısal rehber ve ajan yönlendirmesi yok.
-- **Ajanın kendi web araması** — Anlık/haber niteliğinde bilgi lazımsa; rehberli, doğrulanmış, deterministik ve çevrimdışı çalışmaz.
+Bir tarayıcı özelliğini projeye eklemeden önce ajandan küçük bir örnek sayfa ve desteklenmeyen durumda gösterilecek içeriği hazırlamasını isteyin. Sayfayı kullanıcılarınızın kullandığı en eski tarayıcı sürümünde açın. Yeni özellik yüklenmezse bağlantılara klavyeyle ulaşılabiliyor mu, form gönderilebiliyor mu ve metin okunuyor mu kontrol edin. Aynı örneği dar ekranda ve büyütülmüş yazıyla tekrarlayın. Sonucu proje notlarına tarayıcı adı ve sürümüyle yazın. Böylece destek tablonuz değiştiğinde hangi geçici çözümün kaldırılabileceğini çalışan bir örnek üzerinden yeniden değerlendirebilirsiniz. Özellikle odak sırasını kaydedin.
 
 ## Karar özeti
 - ✅ **Kullan:** Web arayüzü geliştiren bir kodlama ajanın varsa, ajanın eski kalıplar yerine modern platform API'leri üretmesini istiyorsan; Node 22+ ortamın varsa ve telemetri ayarını yapabiliyorsan.

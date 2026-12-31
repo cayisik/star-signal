@@ -48,13 +48,6 @@ The DSH counterpart to Claude Code's `outputStyles` feature. Styles live in `sty
 
 Related source — [PRIVACY.md](https://github.com/PerryLink/dsh-output-styles/blob/6c6fb8ebc2433d03a9f828bf866631da307877b6/PRIVACY.md).
 
-## Alternatives
-- **AGENTS.md / project system prompt** — If a fixed tone for a single project is enough, you don't need a plugin at all.
-- **dsh-soul-md** — If the goal is persona/character rather than tone (the plugin cited as a neighbor in the README).
-- **Claude Code outputStyles** — If you already use Claude Code and aren't switching to DSH.
-- **Custom slash command + short prompt snippet** — If you only want a few sentences of tone adjustment.
-- **Model-side system prompt setting** — If you are working in a non-DSH client.
-
 ## Verdict summary
 - ✅ **Use it if:** You want to switch response tone within the same session; are migrating Claude Code style files; or are looking for a lightweight, single-purpose, readable plugin.
 - ❌ **Skip it if:** You expect the style to carry over to subagents; if keeping the prompt verbatim is critical (4000-character truncation); or if you want broad community validation and long-term user proof.

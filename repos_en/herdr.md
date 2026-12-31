@@ -41,11 +41,12 @@ herdr is a terminal multiplexer that hosts terminal-based coding agents (Claude 
 - **Scenario:** Avoiding controlling the wrong pane in automation scripts → **How to use:** Verify you're inside a herdr pane with `test "${HERDR_ENV:-}" = 1` before sending commands; never guess IDs—read them from the `.result` fields returned by `workspace create` / `tab create` / `pane split`.
 
 ## Alternatives
-- **tmux** — If maturity, stability, and universal server availability are mandatory; you give up agent state tracking and notifications.
-- **Zellij** — If you want a community-governed, non-commercial, more settled multiplexer; no agent-native API.
-- **cmux (manaflow-ai)** — If you want a Ghostty-based *GUI* terminal on macOS with a built-in browser and vertical tabs; herdr stays a TUI inside the terminal.
-- **Ghostty / WezTerm** — If you don't need a multiplexer at all and just want a fast, configurable terminal.
-- **Direct agent CLIs** — If you're working with a single agent on a single project; an orchestration layer adds unnecessary overhead.
+
+- **[cmux](https://star-signal.winternai.workers.dev/en/repos/cmux/)** — Ghostty-based macOS terminal for AI coding agents.
+- **[harp](https://star-signal.winternai.workers.dev/en/repos/harp/)** — macOS terminal for monitoring Claude Code and Codex sessions in a single sidebar.
+- **[omux](https://star-signal.winternai.workers.dev/en/repos/omux/)** — native terminal for managing fleets of Claude Code and Codex sessions on Mac.
+- **[freemux](https://star-signal.winternai.workers.dev/en/repos/freemux/)** — A Rust terminal interface for coordinating coding agents.
+- **[orca](https://star-signal.winternai.workers.dev/en/repos/orca/)** — An open-source agent IDE for running and managing multiple coding agents in parallel.
 
 ## Verdict summary
 - ✅ **Use:** If you run 2+ coding agents in parallel in the terminal, spend your day wondering "which agent is stuck," run agents on remote machines over SSH, and can handle rapid pre-1.0 churn.

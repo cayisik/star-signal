@@ -54,10 +54,8 @@ Used as a library, it comes down to three calls: create the network interface, l
 - **Scenario:** Reading the source → **How to use:** Pick one green feature from the progress table and follow only its path; do not try to read the whole modem at once.
 
 ## Alternatives
-- **TinyGSM** — If you want a sensor link that works today with an external certified modem.
-- **ESP-IDF Wi-Fi** — If your devices are within reach of a local network.
-- **srsRAN** — If you will build a full 4G/5G lab with a computer and real software-defined radio hardware.
-- **OpenAirInterface** — If you will research a 5G core and base station at university scale.
+
+- **[ChipCell](https://star-signal.winternai.workers.dev/en/repos/ChipCell/)** — a laboratory LTE demonstration on one microcontroller.
 
 ## Verdict summary
 - ✅ **Use:** If you want to learn about mobile networks, passively scan nearby cells, or do research in an authorized lab.

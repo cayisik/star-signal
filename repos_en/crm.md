@@ -41,13 +41,6 @@ An MIT-licensed, self-hosted CRM built by Comp AI: alongside classic tables/view
 - **Agent permissions:** In Settings → Connections, connect all services as "Read only" first; assign write-capable tools (e.g., Slack messages) to a separate agent version with per-tool fingerprint approval. Do not try to add network or DB access to the sandbox—that is the design's security boundary.
 - **If multi-team/pipeline needs arise:** Plan to fork the Prisma schema and write migrations for custom fields and a second pipeline; do not use this repo as a base if a single instance must serve multiple companies.
 
-## Alternatives
-- **Twenty** — if you want a mature, customizable open-source CRM with multi-tenant/team management (not agent-first)
-- **Open Mercato** — for teams wanting a modular, multi-tenant SaaS foundation; suitable if you want to borrow Comp AI CRM's agent idea on a broader CRM framework
-- **HubSpot / Salesforce + AI add-on** — if the sales team wants a ready-made, managed, and supported CRM without self-hosting
-- **EspoCRM / SuiteCRM** — if a classic self-hosted CRM is enough and AI agents should remain optional
-- **n8n + your own database** — if you only need "extract records from email and schedule follow-ups" automation without a CRM UI
-
 ## Verdict summary
 - ✅ **Use:** You are on a small, technical sales team; you want to delegate email-based research to an auditable agent, keep data on your own Vercel/Postgres infrastructure, and fork and extend an MIT-licensed core.
 - ❌ **Skip:** You need a hosted or multi-company/multi-tenant CRM; custom fields, multiple pipelines, and mature filtering are required; it must run on a plain VPS without Vercel dependencies; or you want a project with a proven maintenance cadence and release frequency.

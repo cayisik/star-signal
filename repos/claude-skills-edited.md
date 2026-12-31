@@ -45,12 +45,6 @@ Addy Osmani, Anthropic, Corey Haines, Emil Kowalski, Matt Pocock, shadcn, GSAP, 
 - **Senaryo:** Ekip/kalıcı kullanım → **Nasıl kullanılır:** Bu repoyu fork'la, aldığın becerileri kendi reponda tut, upstream'i ikinci remote olarak ekle ve üç ayda bir `git log upstream -- skills/<ad>` ile kaymayı kontrol et. Aksi hâlde sessizce eskiyen bir kopyayla çalışırsın.
 - **Senaryo:** Kendi beceri paketini yayımlamak → **Nasıl kullanılır:** `SOURCE.md` + `THIRD-PARTY-NOTICES.md` düzenini birebir kopyala; ama MIT için telif metnini klasöre de koy (bu reponun atladığı adım).
 
-## Alternatifler
-- **Orijinal repolar** (anthropics/skills, vercel-labs/agent-skills, shadcn-ui/ui, greensock/gsap-skills…) — güncellik ve lisans netliği öncelikliyse her zaman ilk tercih; arşivde bu derlemenin **9 upstream'i zaten ayrı analizli**: `impeccable`, `marketingskills`, `emilkowalski-skills`, `skills` (Matt Pocock), `anatomy`, `hairline`, `ECC`, `andrej-karpathy-skills`, `agent-skills`.
-- **skills.sh / `npx skills add`** — beceri başına kurulum ve güncelleme akışı var; 59'unu tek klonda taşımak istemiyorsan daha temiz.
-- **Kendi `SKILL.md` setin** — bu repodan 5-10 beceri seçip description'ı kısaltmak, gövdeyi kendi kurallarına göre yazmak; uzun vadede en sağlıklısı.
-- **`vercel-web-design-guidelines` / `frontend-design` (yerel)** — bu iki beceri zaten makinende kurulu; derlemeden almanın ek değeri yok.
-
 ## Karar özeti
 - ✅ **Kullan:** Hızlı bir "hangi beceriye ihtiyacım var" taraması yapmak, açıklaması şişkin becerilerin kısa sürümünü görmek, kredi/lisans düzeni örneği almak veya 6 alt ajan metninden ilham almak istiyorsan; tek seferlik bir okuma/aktarma kaynağı olarak.
 - ❌ **Kullanma:** Üretimde sürümlü ve güncel bir beceri kaynağı arıyorsan; 59'unu birden kuracaksan; MIT telif metninin eksiksiz taşınması gereken ticari bir dağıtım yapıyorsan; `impeccable` gibi betikli becerileri okumadan çalıştıracaksan.

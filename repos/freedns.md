@@ -55,13 +55,6 @@ Buradaki temel fark, kullanıcının kendi ad sunucusunu değil yalnız kayıtla
 - **Senaryo:** Devir planı → **Nasıl kullanılır:** Tek yöneticiyle açılma. İkinci kişiye yetki ver, onay ölçütlerini paylaş ve alan adı yenileme tarihini proje takvimine ekle.
 - **Senaryo:** Küçük topluluk → **Nasıl kullanılır:** İlk ay yalnız A ve CNAME kaydına izin ver, TXT isteklerini elle konuş. Böylece hangi kullanımın gerçekten gerektiğini görür, sonra kuralları genişletirsin.
 
-## Alternatifler
-- **PowerDNS-Admin** — Topluluk başvurusu değil, yönetici odaklı DNS paneli istiyorsan.
-- **DNSControl** — Kendi kayıtlarını Git'te kod olarak tutacaksan.
-- **Cloudflare paneli** — Yalnız birkaç alan adını kendin yöneteceksen.
-- **PowerDNS** — Alt alan başvurusu değil, kendi yetkili DNS sunucunu kurmak istiyorsan.
-- **afraid.org FreeDNS** — Sistemi kendin işletmeden hazır bir alt alan adı hizmeti yetiyorsa.
-
 ## Karar özeti
 - ✅ **Kullan:** Topluluğa alt alan adı dağıtıyor ve her isteği bir insanın incelemesini istiyorsan.
 - ❌ **Kullanma:** Anında kayıt, NS devri, Türkçe arayüz veya bakım istemeyen bir hizmet arıyorsan.

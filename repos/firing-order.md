@@ -40,12 +40,6 @@ Firing Order, terminalde (en az 80×24) gerçek motoru sürüyormuş gibi gazlay
 - **Senaryo:** Oyuna gömmek istiyorsun → **Nasıl kullanılır:** `FIRING_ORDER_NO_APP` ile include et, motoru ses thread'i dışında kur, `warmStart` çağır; arabandan `rpm/gas` atomik değişkenleri yaz, her callback'te `hold` + `studio.render` çağır (kilit/tahsis yok)
 - **Senaryo:** Terminalde tüm pedallar çalışmıyor → **Nasıl kullanılır:** Linux/macOS'ta key-release bildiren terminale geç (kitty/Ghostty/foot ya da WezTerm `enable_kitty_keyboard=true`); değilse launch control'ün neden devre dışı kaldığını anla
 
-## Alternatifler
-- **Gerçek motor örnek paketleri/ses modları** — oyun videona hazır, kaydedilmiş gerçekçi motor sesi istiyorsan; canlı simülasyonun parametre kontrolü yok
-- **BeamNG.drive / Assetto Corsa türü araç simülasyonları** — tam araç fiziği ve pistiyle sürüş istiyorsan; tek dosyalık gömülebilir motor sesi yok
-- **Kendi DSP sentezin (örn. Faust tabanlı)** — motor sesini tamamen kendi hattına uydurmak istiyorsan; firing order/egzoz fiziğini sıfırdan kurma maliyetini sen ödersin
-- **Ynsta/örnek tabanlı motor ses motorları** — WAV döngüleriyle hızlı prototip istiyorsan; tekleyerek yanma gibi canlı davranışlar yok
-
 ## Karar özeti
 - ✅ **Kullan:** Terminalde gazlayıp gerçek sürüş hissi alacak, WAV üretecek ya da tek dosyalık C++ motor sesini oyununa gömeceksen; yeni motorları parametreyle deneyeceksen.
 - ❌ **Kullanma:** İmzalı, kurumsal destekli bir ürün bekliyorsan; ses zevkini nesnel testlerle kanıtlanmış sayıyorsan; ya da küçük terminal/gamepad sürtünmesini göze alamıyorsan.

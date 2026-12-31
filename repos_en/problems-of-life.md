@@ -57,13 +57,6 @@ Setup needs uv or Python 3.9 with pipx, and a Claude Code plugin exists. Example
 - **Scenario:** Small start → **How to use:** Open an example, change one number and read which line is refused. Learn some totum before giving an agent a large question, or you may not know what a passed claim says.
 - **Scenario:** Bounties and tokens → **How to use:** Keep token price separate from scientific value. Do not plan income around contracts that are not live.
 
-## Alternatives
-- **Lean** — If you will write formal mathematical proofs in a more mature system.
-- **Jupyter** — If you want to inspect calculations and charts in your own code.
-- **Zotero** — If collecting papers and managing references is enough.
-- **Wolfram Alpha** — If quickly calculating a known formula with units is enough.
-- **Elicit** — If you mainly find and compare papers rather than prove calculations.
-
 ## Verdict summary
 - ✅ **Use:** If you want checked, sourced and unknown parts separated in a scientific answer.
 - ❌ **Skip:** If you seek a medical decision, experimental proof or investment idea.

@@ -57,11 +57,7 @@ Bir çizim aracında basılı tutarak geçici el aracına geçmeyi deneyin. Fare
 
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/Dazfasta/hypermouse/blob/7611427e0a979ae1c0d2d9fafae456a20be64c5e/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [CHANGELOG.md](https://github.com/Dazfasta/hypermouse/blob/7611427e0a979ae1c0d2d9fafae456a20be64c5e/CHANGELOG.md) ve [CONTRIBUTING.md](https://github.com/Dazfasta/hypermouse/blob/7611427e0a979ae1c0d2d9fafae456a20be64c5e/CONTRIBUTING.md).
 
-## Alternatifler
-Donanım belleğine kaydedilen bir profil fareyi başka bilgisayara taktığınızda da gerekebilir. Uygulamaya göre değişen masaüstü eşlemeleri farklı bir gereksinimdir. Piper veya Karabiner ile karşılaştırırken aynı düğmenin ayrı cihazlarda mı, yoksa aynı bilgisayardaki iki programda mı farklı davranmasını istediğinizi netleştirin.
-
-- **Karabiner-Elements** — Mac’te klavye kurallarını da özelleştirmek için.
-- **Piper** — Linux’ta desteklenen farelerin donanım ayarlarına odaklanıyorsanız.
+Tarayıcı ve çizim uygulaması arasında odak değiştirin. Her geçişten hemen sonra yan düğmenin hangi komutu çalıştırdığını kontrol edin.
 
 ## Karar özeti
 - ✅ **Kullan:** Fare düğmelerinin işlevi uygulamayla birlikte değişsin istiyorsan.

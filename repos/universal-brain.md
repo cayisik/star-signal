@@ -57,13 +57,6 @@ Model beyin kaydını doğrudan "düşünce" metnine dönüştürmez. Önce kayd
 - **Senaryo:** Klinik araştırma → **Nasıl kullanılır:** Etik izin ve kişisel sağlık verisi kurallarını kurulumdan önce tamamla. Model puanını tanı, tedavi veya kişi hakkında kesin yargı olarak sunma.
 - **Senaryo:** Sonuç paylaşma → **Nasıl kullanılır:** Eğitim ve test kişilerini, dışarıda bırakılan kayıtları ve temel model puanını aynı tabloda yayımla. Yalnız en iyi cihaz veya katılımcıyı göstermek sonuçları çarpıtır.
 
-## Alternatifler
-- **MNE-Python** — EEG/MEG temizleme ve klasik analiz yapacaksan.
-- **Nilearn** — fMRI istatistiği ve görselleştirme gerekiyorsa.
-- **Küçük, göreve özel model** — Yeterli etiketli verin varsa ve açıklanabilirlik önemliyse.
-- **Braindecode** — EEG sınıflandırmasını PyTorch ile daha odaklı bir araçta kurmak istiyorsan.
-- **BrainStorm** — Kod yazmadan EEG/MEG kaydını görselleştirmek ve klasik analiz yapmak yeterliyse.
-
 ## Karar özeti
 - ✅ **Kullan:** Farklı beyin kayıtlarında özellik aktarımını araştırıyor ve veriyi dikkatle doğrulayabiliyorsan.
 - ❌ **Kullanma:** Ticari ürün, tıbbi tanı veya kişinin düşüncesini okuyan hazır bir sistem arıyorsan.

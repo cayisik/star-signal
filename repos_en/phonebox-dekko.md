@@ -46,11 +46,7 @@ Dekko turns the old iPhone, iPad or Android phone in your drawer into a touch pa
 
 Related source — [config.example.json](https://github.com/Aryan-Techie/phonebox-dekko/blob/fbc3f0df92e64ea13c8704063e3d6dbdba9a12eb/config.example.json).
 
-## Alternatives
-- **PhoneBox on its own** — if phone-to-computer connection and screen sharing are enough; it lacks Dekko's panel pages and agent-list layer
-- **Stream Deck (hardware)** — if you want physical buttons and guaranteed support; paid hardware plus a software dependency, with no old-phone recycling
-- **Touch Portal** — if you need a multi-platform touch console with broad button actions; account/pricing model, and no agent/media-focused pages like Dekko's
-- **Unified Remote / DIY shortcut apps** — if a simple volume/mouse remote is enough; tasks, lyrics and waiting-agent indicators become your own scripts
+Rotate the phone panel and switch the active window on the computer. Check that shortcuts still target the intended application.
 
 ## Verdict summary
 - ✅ **Use:** If you want to turn a phone or tablet from the drawer into a free, accountless touch panel for your Mac, Windows or Linux PC — with agent sessions, tasks, media and your own command buttons on one screen — installing PhoneBox 0.13.

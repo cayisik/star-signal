@@ -41,12 +41,6 @@ Adds a "content desk" page to DeepSeek Harness's sidebar: jot down an idea in on
 - **Data → rules:** Paste CSV exports from your platform's own backend into the analytics page; convert the resulting suggestions into writing rules in one click, or export them as a DSH Skill for reuse in other sessions.
 - **Backups:** Data consists of flat files under `~/.dsh/media-desk/`; copy this folder before switching machines. Desktop and web editions share the same folder, so data stays unified across both.
 
-## Alternatives
-- **dsh-guizang-design** — if your goal is design output (web PPT, cards, page layouts); media-desk is a production workflow, while guizang focuses on visual quality and design systems.
-- **Notion / Obsidian + DSH chat** — lighter and more durable if you only need ideas and a calendar and are fine generating content manually in chat.
-- **Buffer / native platform schedulers** — if you need auto-publishing, team approvals, and multiple accounts; media-desk does none of these.
-- **DSH chat + general image tool** — if you only publish a few pieces a month, you can get the same result without installing a plugin.
-
 ## Verdict summary
 - ✅ **Use:** You regularly produce content on Chinese platforms (小红书/Douyin/Bilibili) and want to keep the idea–script–cover–storyboard pipeline in one place with local data storage.
 - ❌ **Skip:** You need a stable, versioned API; you want automated publishing or team workflows; paid third-party data transfer is a dealbreaker; or you expect ready-made templates for a non-Chinese content pipeline.

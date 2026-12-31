@@ -54,13 +54,6 @@ Mac uygulaması ile Windows/Linux sürümü aynı program değildir. Mac'te men�
 - **Senaryo:** Yapay zekâ sorusu → **Nasıl kullanılır:** Dosyayı sağlayıcıya sormadan önce müşteri veya kişi adı içerip içermediğine bak. Kararsız kaldığında içeriği göndermek yerine dosyayı koruma listesine koy.
 - **Senaryo:** Oyun kaldırma → **Nasıl kullanılır:** Bulut kaydının gerçekten güncel olduğunu başlatıcıda gör. Oyun klasörünü sonradan temizlesen bile kayıt, ekran görüntüsü ve modlar farklı yerde olabilir.
 
-## Alternatifler
-- **DaisyDisk** — Alanın dağılımını görsel ve olgun bir Mac uygulamasında görmek istiyorsan.
-- **DiskShelf** — Mac'te diski sade biçimde incelemek yetiyorsa.
-- **macOS Saklama Alanı** — Ek uygulama kurmadan temel temizlik yapacaksan.
-- **OmniDiskSweeper** — Otomatik öneri olmadan büyük klasörleri boyuta göre listelemek yeterliyse.
-- **BleachBit** — Windows ve Linux'ta köklü, açık kaynak temizlik aracı istiyorsan.
-
 ## Karar özeti
 - ✅ **Kullan:** Geliştirme ve oyun dosyalarını tek tek görüp çöpten geri alınabilir biçimde temizlemek istiyorsan.
 - ❌ **Kullanma:** İmzalı kurumsal araç, bütün kullanıcıların tek seferde temizlenmesi veya sormadan silme gerekiyorsa.

@@ -40,13 +40,6 @@ PhoneBox iki parçadır: bilgisayarda çalışan küçük bir masaüstü ajanı 
 - **Yedekleme:** Tüm düzen `%APPDATA%\PhoneBox\config.json` (veya kullanıcı dizinindeki karşılığı) dosyasında durur; büyük düzen kurmadan önce kopyasını alın.
 - **Pil güvenliği:** Telefonu sürekli %100'de tutmak yerine şarj sınırı/%80 modu olan bir cihaz veya akıllı priz kullanın; şişme belirtisinde cihazı hemen çıkarın.
 
-## Alternatifler
-- **Elgato Stream Deck / makro pedler** — fiziksel tuşlara bakmadan basma ve kararlılık öncelikse; PhoneBox yazılımı ücretsiz ama donanım değil
-- **Macro Deck / basit web panelleri** — yalnızca kısayol değil uyarlanabilir widget ekosistemi istiyor ve Android/PC istatistiği yeterliyse
-- **Fully Kiosk + Home Assistant panosu** — sadece akıllı ev/ofis panosu yeterliyse (PC verisi ve AI entegrasyonu yok)
-- **spacedesk / Deskflow** — dilediğin uygulamayı gösteren gerçek ikinci ekran/klavye-fare paylaşımı istiyorsan
-- **Homedroid** — telefonu sunucuya çeviren ters yönde çözüm istiyorsan (PhoneBox bilgisayarı komuta eder)
-
 ## Karar özeti
 - ✅ **Kullan:** Elinde çalışır durumda eski bir Android telefon/tablet varsa ve PC istatistikleri + AI kodlama kotaları/onayları + akıllı ev kontrollerini tek dokunmatik masada görmek istiyorsan; MIT lisansı, yerellerde duran veri ve kurulum kolaylığı arayan bireysel/hobi kullanıcıysan.
 - ❌ **Kullanma:** Fiziksel tuşlu donanım kararlılığı veya kurumsal destek/SLA arıyorsan; iPhone/iPad dışında tarayıcıdan kullanılacaksa; Windows'ta imzasız ajan çalıştırmak istemiyor, `~/.claude` jetonuna erişim veremiyorsan; Alpine/musl Linux hedefliyorsan ya da "tek geliştirici, çok genç proje" riskini taşımak istemiyorsan.

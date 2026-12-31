@@ -41,13 +41,6 @@ A skill pack that gets agents like Claude Code, Codex, and Cursor to execute mar
 - **Scenario:** Turkish marketing output → **How to use:** After opening the skill, explicitly state the output language and market ("Turkish, TR market, SMB"); ask it to localize examples and templates. Add consent and İYS checks as a separate step for email/SMS rather than trusting the pack's default regulatory assumptions.
 - **Scenario:** Version tracking → **How to use:** Compare `metadata.version` in the installed skill's `SKILL.md` frontmatter against the corresponding row in `VERSIONS.md` in the repo; for plugin installs, update via `codex plugin marketplace upgrade` / the `/plugin` menu. Triggering behavior may change after updates; pin the version for critical workflows.
 
-## Alternatives
-- **claude-seo** ([local analysis](claude-seo.md)) — technical SEO/GEO auditing only; 26 sub-skills and 19 agents, lacks broader marketing breadth but offers deeper SEO coverage.
-- **content-skills** ([local analysis](content-skills.md)) — content and short-form video creation; no strategy, analytics, or advertising.
-- **agent-skills** ([local analysis](agent-skills.md)) — general skill catalog; don't expect marketing-specific depth.
-- **Your own narrow skill** — if you have a single workflow (such as landing page CRO only), a 1–2 page checklist of your own is cheaper and more accurate than a 15 KB skill.
-- **Prompt + framework only** — if you lack budget/context, copying CRO and copy frameworks into a single system prompt gives you 80% of the pack, without tool connections and multi-skill routing.
-
 ## Verdict summary
 - ✅ **Use:** If you run marketing workflows with an agent and want a comprehensive, tested framework that can connect to real accounts; if you work with English content; and if you know how to install skill packs selectively.
 - ❌ **Skip:** If you plan to install all 53 skills at once and bloat your context; expect out-of-the-box compliance with Turkish and Turkish regulations; treat the author's own eval scores as guarantees; or want a neutral recommendation list completely independent of paid partners.

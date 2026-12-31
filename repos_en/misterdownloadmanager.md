@@ -48,14 +48,6 @@ Mister Download Manager (MDM) is a free download manager written from scratch in
 
 Related source — [CONVENTIONS.md](https://github.com/anefzaoui/misterdownloadmanager/blob/d891c222688a5488372048307d20342723438534/CONVENTIONS.md).
 
-## Alternatives
-- **IDM / Free Download Manager / Motrix** — if you want a mature download manager that has been stable for years without taking risks on experimental releases (IDM is paid; FDM/Motrix are free)
-- **JDownloader 2** — for file-hosting sites and debrid/link-grabbing-heavy workflows
-- **aria2 / AriaNg** — if a purely server/CLI-based, lightweight, proven segmented downloader is desired
-- **qBittorrent / Transmission** — if torrents alone are the priority
-- **yt-dlp CLI** — if video/gallery downloading alone is enough with no GUI needed
-- **AB Download Manager / Motrix** — if you want an open-source, more mature, simpler IDM alternative
-
 ## Verdict summary
 - ✅ **Use:** If you are looking for a free, open-source, feature-packed download manager similar to IDM; want video + torrent + browser capture in one app; or plan to automate with CLI/MCP/aria2 RPC and are willing to pilot it knowing early-release risks.
 - ❌ **Skip:** If stability and code-signed installers are mandatory for you; if you need seamless screen reader/Flatpak integration on macOS or Linux; if you are in a corporate environment where antivirus warnings are unacceptable; or if you don't want to stray from a proven tool that has matured over years.

@@ -42,11 +42,9 @@ Glint, Mac ekranının üst ortasındaki çentiğe (notch, kameranın olduğu si
 - **Senaryo:** Kaynaktan güncellemek → **Nasıl kullanılır:** Xcode 26+ ile `./script/build_and_run.sh --install` çalıştırın; önce eski kopyayı kaldırın (kurulum mevcut kopya varsa durur), "Görevler → Bağlantıyı kaldır" ile ajan kancalarını temizleyip yeniden bağlayın.
 
 ## Alternatifler
-- **NotchAgent** (MIT, Mac App Store + DMG) — Yalnız Claude Code + Codex; yanma hızı (burn) tahmini, saatlik ritim grafiği ve model bazlı sağlık göstergesi var. Türkçe arayüz ve ajan onay ışığı yok.
-- **notch-limits** (SwiftUI) — Birden çok Claude/Codex hesabını aynı anda izleme (kişisel Max + iş Team), tempo tahmini ("bu hızla 16:20'de dolar") ve "en iyi hesap şimdi" etiketi. Glint'in çoklu hesap eksisini kapatır.
-- **QuotaBar** — 21 sağlayıcı, notarize edilmiş DMG, menü çubuğu/çentik/ekran kenarı/masaüstü kartları; en geniş kapsam. Daha ağır, Glint'in sade yerel odağı yok.
-- **notchmeter** — 8 asistan (Claude, Codex, Cursor, Gemini, Antigravity, Copilot, Kimi, OpenCode), maliyet kartı ve "ne yapmalısın" tavsiyeleri (model değiştir, bekle vb.).
-- **codex-island** — Claude/Codex/Grok/Antigravity/Copilot arasından en fazla 2 sağlayıcı; grafik stilleri ve yıllık kullanım geçmişi. İki sağlayıcı sınırı Glint'in 4'üne göre dar.
+
+- **[notchling](https://star-signal.winternai.workers.dev/repos/notchling/)** — Mac ekranının üstünde kodlama oturumlarını izleyen masaüstü asistanı.
+- **[patchbay](https://star-signal.winternai.workers.dev/repos/patchbay/)** — Claude Code, Codex ve OpenCode oturumlarını canlı gösteren yerel panel.
 
 ## Karar özeti
 - ✅ **Kullan:** Türkçe arayüz, yerel gizlilik ve çentikte ajan onay ışığı istiyorsan; Claude/Codex/Antigravity/Grok dörtlüsü yeterliyorsa ve ilk uyarı adımını göze alıyorsan denemeye değer.

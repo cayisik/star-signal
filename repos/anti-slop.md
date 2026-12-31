@@ -42,12 +42,12 @@ anti-slop bir stil rehberi değil, bir filtredir: AI ajanı arayüz, web sayfas�
 - **Hassas bağlamda seçici kurulum:** Her repoya 7 skill'i birlikte kurmayın; sadece o projeye denecek olanları seçin (ör. backend deposuna yalnız `antislop-code`), böylece ~52 KB çekirdek yükü ve tetiklenme gürültüsü azalır.
 
 ## Alternatifler
-- **petergyang/no-ai-slop** (arşivde: `no-ai-slop`) — sadece yazılı metindeki 20+ AI kalıbını temizlemek istiyorsanız, arayüz/kod yorumu derdi yoksa daha hafif seçim
-- **heydamir/unslop** (arşivde: `unslop`) — Claude Code/Codex/Antigravity için tek parça "vibecoded arayüzü ürüne özgü ekrana çevir" skill'i yeterse
-- **pbakaus/impeccable** — daha derin bir tasarım skill'i: 24 komut, deterministik 62 kurallı slop dedektörü ve düzenleme hook'u istiyorsanız (izin yüzeyi yine geniş, güvenlik incelemesi gerekir)
-- **Nutlope/hallmark** — sıfırdan tema/estetik üretimi + gerçek tarayıcıda lint istiyorsanız (anti-slop yön üretmez, hallmark üretir)
-- **hardikpandya/stop-slop** — yalnız metin yazımı için beş boyutlu puanlama yapan tek skill yeterliyse
-- **Elle yazılmış `CLAUDE.md`/`AGENTS.md` kuralları** — bağımlılık, token yükü ve geniş `Bash` izni istemiyorsanız kendi 10-15 maddelik listeniz
+
+- **[unslop](https://star-signal.winternai.workers.dev/repos/unslop/)** — Hazır şablona benzeyen bir arayüzü ürünün içeriğine ve kullanım biçimine göre yeniden düzenlemek istiyorsanız.
+- **[hallmark](https://star-signal.winternai.workers.dev/repos/hallmark/)** — Ekran tasarlarken hazır temalar arasından seçim yapmak ve sonucu tarayıcıda kurallara göre denetlemek istiyorsanız.
+- **[no-ai-slop](https://star-signal.winternai.workers.dev/repos/no-ai-slop/)** — AI yazımının 20+ klişe kalıbını yazarın sesini bozmadan temizleyen ajan becerisi.
+- **[humanizer](https://star-signal.winternai.workers.dev/repos/humanizer/)** — AI metnindeki kalıp ifadeleri düzenleyen, ajanlar için yazı becerisi.
+- **[impeccable](https://star-signal.winternai.workers.dev/repos/impeccable/)** — Var olan bir arayüzün görsel hiyerarşisini inceletmek ve sorunları ayrı komutlarla düzeltmek istiyorsanız.
 
 ## Karar özeti
 - ✅ **Kullan:** AI ajanıyla sürekli web arayüzü/landing sayfası/metin üretiyorsanız ve "AI kokusu" sürekli geri geliyorsa; `DESIGN.md` ile kendi tasarım yönünüzü zaten belirleyebiliyorsanız; PASS/FAIL raporu gibi denetlenebilir bir teslim kapısı; 17+ ajanı tek kurulumla kapsamak istiyorsanız; tek dosyalık (`antislop.md`) denemeyle başlamaktan çekinmiyorsanız.

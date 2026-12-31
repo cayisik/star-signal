@@ -49,12 +49,8 @@ PdfCraft is a desktop PDF reader and editor written in pure Rust, positioned as 
 Related source — [ACCESSIBILITY.md](https://github.com/storytold/pdfcraft/blob/58b865115e42fe941dddc5390461ee21bd1e87f5/ACCESSIBILITY.md).
 
 ## Alternatives
-- **Okular / Evince** — mature, battle-tested tools if you only need reliable viewing and annotation
-- **LibreOffice Draw** — if you need simple PDF editing and Office→PDF conversion
-- **Stirling-PDF** — if you want server/self-hosted batch PDF operations (merge, split, OCR)
-- **Sumatra PDF** — lightweight, mature reader proven on large files on Windows
-- **qpdf / pdfcpu** — for reliable command-line page and encryption operations only
-- **Adobe Acrobat / PDF Expert** — if existing-text editing, OCR, XFA forms, and enterprise signing are required
+
+- **[darkline](https://star-signal.winternai.workers.dev/en/repos/darkline/)** — free, local-first PDF reader and editor in Rust with permanent redaction, PAdES signing and a CLI/MCP automation surface.
 
 ## Verdict summary
 - ✅ **Use:** You want a free, local, open-source PDF reader/editor with redaction and agent integration; you plan to do non-critical everyday work on backed-up files; you want an Acrobat alternative on Linux/FreeBSD.

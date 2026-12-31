@@ -39,13 +39,14 @@ Kodlama ajanları (Claude Code, Cursor, Codex, Gemini CLI, OpenCode, Copilot CLI
 - **Ajanı hafıza kullanmaya eğitmek:** `npx skills add rohitg00/agentmemory -y` ile 17 native skill'i ajanın dizinine kur; ajan böylece ne zaman remember/recall çağıracağını bilir.
 - **Güvenlik ve veri yeri:** v0.9.30+ elle REST çağrılarında `-H "Authorization: Bearer $(cat ~/.agentmemory/secret)"` gerekir. Veriyi `--data-dir` veya `AGENTMEMORY_DATA_DIR` ile repo dışında tut; her restart'ta aynı dizini ver.
 
+Bir kararın nasıl güncellendiğini iki oturumla sınayın. İlkinde eski test komutunu kaydedin, ikincisinde komutu değiştirin. Yeni oturumda hangi komutun önerildiğini ve dayanak olarak hangi kaydın gösterildiğini inceleyin.
+
 ## Alternatifler
-- **Mem0** — uygulamaya gömülen, olgun bir hafıza API'si istiyorsan (cloud/managed seçenekli)
-- **Letta / MemGPT** — hafızayı tam bir ajan runtime'ına gömüp ajanın kendi hafızasını düzenlemesini istiyorsan (yüksek lock-in)
-- **claude-mem** — sadece Claude Code için hafif çözüm yeterliyse
-- **Zep / Graphiti** — zamansal bilgi grafiği (her olgunun geçerlilik penceresi) öncelikse
-- **Düz Markdown (CLAUDE.md / AGENTS.md)** — bağımlılıksız, tam denetlenebilir çözüm istiyorsan; bağımsız testte en yüksek skoru paylaştı
-- **Byterover / Honcho / deja-vu** — sırasıyla markdown+LLM hafif hafıza, kullanıcı kimliği odaklı hafıza veya tek binary transcript indeksleme tercih edilirse
+
+- **[claude-mem](https://star-signal.winternai.workers.dev/repos/claude-mem/)** — ajan oturumlarını kaydedip AI ile sıkıştıran ve sonraki oturumlara ilgili bağlamı enjekte eden hafıza sistemi.
+- **[avenoxbeyin](https://star-signal.winternai.workers.dev/repos/avenoxbeyin/)** — Obsidian kasasını Claude Code / Codex için kaynak gösteren kalıcı hafızaya çeviren "ikinci beyin".
+- **[cera](https://star-signal.winternai.workers.dev/repos/cera/)** — MCP ajanlarına kısa proje haritası, arşiv araması ve görev devri sunan yerel ortak bellek katmanı.
+- **[atel](https://star-signal.winternai.workers.dev/repos/atel/)** — Ajan oturumlarını proje bazında SQLite’a kaydeden araç.
 
 ## Karar özeti
 - ✅ **Kullan:** Birden çok kodlama ajanı kullanıyorsan ve oturumlar arası bağlam kaybı günlük iş akışını yavaşlatıyorsa; yerel-first, denetlenebilir ve maliyetsiz hafıza istiyorsan; viewer/audit ile neyin hatırlandığını kontrol etmeyi önemsiyorsan.

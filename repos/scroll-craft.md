@@ -62,10 +62,10 @@ Bir sayfada kaydırmanın yüzde ellisine gelindiğinde hangi içerik görünmel
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/nateherkai/scroll-craft/blob/75d81f74e83692add18cd7a8a8e078b8a887a579/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık.
 
 ## Alternatifler
-- **GSAP resmi skills** — genel GSAP API’si ve animasyon desenleri için; tam sayfa tasarım metodolojisi gerekmiyorsa.
-- **Framer Motion** — React içindeki daha küçük arayüz animasyonları için.
-- **Webflow/Framer** — kodlama ajanı yerine görsel editör istiyorsan.
-- **Remotion** — web sayfası yerine programatik video üretmek için.
+
+- **[ai-design-skills](https://star-signal.winternai.workers.dev/repos/ai-design-skills/)** — AI kodlama ajanlarına Tailwind tabanlı, tek markalı landing page ve Figma tasarım kuralları öğreten hazır skill koleksiyonu.
+- **[juliobsz-skills](https://star-signal.winternai.workers.dev/repos/juliobsz-skills/)** — Tek satırlık brief'ten ödül seviyesinde web sitesi üreten bir agent skill'i.
+- **[scroll-world](https://star-signal.winternai.workers.dev/repos/scroll-world/)** — markayı scroll ile içine dalınan, kesintisiz AI üretimi 3D dünya açılış sayfasına çeviren ajan becerisi.
 
 ## Karar özeti
 - ✅ **Kullan:** Ajanla görsel olarak iddialı ve sayfaya özgü scroll deneyimleri üretmek, tasarım/kurulum sürecine zaman ayırmak istiyorsan.

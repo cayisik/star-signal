@@ -55,13 +55,6 @@ React'i sunucuda çalıştırmak için iki motor seçeneği var. V8 daha yoğun 
 - **Senaryo:** Paket ekleme → **Nasıl kullanılır:** Node paketini kullanmadan önce sunucuda da çalışıp çalışmadığını kontrol et. `window` isteyen bir grafik kitaplığını yalnız tarayıcı tarafında yükle.
 - **Senaryo:** Yayın → **Nasıl kullanılır:** Eski ve yeni programı yan yana sakla. Sağlık adresi, yavaş veri ve hatalı sayfa sınandıktan sonra trafiği değiştir, sorun olursa önceki dosyaya dön.
 
-## Alternatifler
-- **Next.js** — React ekibi daha geniş paket ve barındırma desteği istiyorsa.
-- **Leptos** — Arayüzü de Rust ile yazacaksan.
-- **Axum + basit HTML** — Az sayıda sayfada React gerekmiyorsa.
-- **Inertia.js** — Mevcut sunucu uygulamasına ayrı API yazmadan React ekranı ekleyeceksen.
-- **Dioxus** — Web ve masaüstü arayüzünü birlikte Rust ile yazmak istiyorsan.
-
 ## Karar özeti
 - ✅ **Kullan:** Rust veri katmanını React arayüzüyle tek programda sunmak ve genç çatının değişmesini kaldırmak istiyorsan.
 - ❌ **Kullanma:** Windows'ta sorunsuz geliştirme, geniş eklenti ekosistemi veya kararlı uzun vadeli API gerekiyorsa.

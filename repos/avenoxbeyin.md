@@ -43,12 +43,10 @@ Notlarınız Markdown dosyası olarak Obsidian kasasında kalır; ajan (Claude C
 - **Senaryo:** Güncelleme sonrası kancalar bozuldu → **Nasıl kullanılır:** `beyin.py update --check` ile sürümü görün, güncelleme sonrası yeni oturum açın; `doctor` "never_seen" derse istemcinin hook güven ekranını onaylayın (kurucu bunu sizin yerinize yapamaz).
 
 ## Alternatifler
-- **Basic Memory** — Obsidian notlarını MCP üzerinden araçlara açar; İngilizce dokümantasyon ve daha küçük kapsam istiyorsanız.
-- **claude-mem** — yalnız Claude Code'a kilitli, oturum kayıtlarını özetleyen eklenti; çok istemcili kurulum derdi olmadan hızlı deneme için.
-- **Mem0 / OpenMemory** — bulut veya kendi sunucunuzda vektör tabanlı hafıza; anlamsal arama ve çok dilli eşleşme kritikse, yerelde kalma şartı yoksa.
-- **Letta (MemGPT)** — bellek yönetimini kendi ajanınıza gömmek istiyorsanız; hazır istemci entegrasyonu değil çerçeve arıyorsanız.
-- **Khoj** — kendi sunucunuzda belge soru-cevap; Obsidian'dan bağımsız, web arayüzlü kurulum istiyorsanız.
-- **Hiçbiri (CLAUDE.md + düzenli notlar)** — haftada birkaç oturum yapıyorsanız, hook izinleri ve sürüm temposu bu faydayı karşılamayabilir.
+
+- **[agentmemory](https://star-signal.winternai.workers.dev/repos/agentmemory/)** — AI kodlama ajanlarına oturumlar arası kalıcı hafıza kuran yerel bellek sunucusu.
+- **[claude-mem](https://star-signal.winternai.workers.dev/repos/claude-mem/)** — ajan oturumlarını kaydedip AI ile sıkıştıran ve sonraki oturumlara ilgili bağlamı enjekte eden hafıza sistemi.
+- **[cera](https://star-signal.winternai.workers.dev/repos/cera/)** — MCP ajanlarına kısa proje haritası, arşiv araması ve görev devri sunan yerel ortak bellek katmanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Obsidian kullanıyorsanız, Claude Code/Codex'i günlük araç olarak kullanıyorsanız, notların yerelde ve Markdown olarak kalması şartsa, Türkçe çalışıyorsanız ve arama kalitesinden çok "kaynağıyla hatırlama" istiyorsanız.

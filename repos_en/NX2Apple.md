@@ -40,12 +40,8 @@ Instead of emulating your own Switch game dumps (NSP/XCI and your own `prod.keys
 - **Scenario:** Reporting bugs → **How to use:** For launcher/build issues, use the repo's issue forms with "Copy diagnostics" and the Build log; for game crashes/performance, open issues upstream on **seedds/nxnative**; never attach keys or game files.
 
 ## Alternatives
-- **seedds/nxnative** — not if you want to avoid building from the terminal, quite the opposite: if you prefer CLI over GUI and want newer/experimental features first
-- **jhaizhou-ops/S2Arm** — if you also want Android (Beta) support, or are looking for a broader platform/device base and Apache-2.0 licensing
-- **iCosiSenpai/AetherNX** — if you want to try a different Studio/Companion suite and game profile collection built on nxnative
-- **kencalx/NX18** — if you want a derivative specifically targeting the newest hardware (iPhone 18/Duo, Metal 4, iPad M3+)
-- **widmonstertony/nxnative** — if you want to run on devices NX2Apple doesn't support, like iOS 16.1–17 or older A10X iPads
-- **Official Nintendo Switch / Nintendo Switch Online** — the only hassle-free path for portable play if you want zero legal risk and no sideloading friction
+
+- **[nxnative](https://star-signal.winternai.workers.dev/en/repos/nxnative/)** — recompilation tool (not an emulator) that runs Switch and Switch 2 games natively on Apple silicon.
 
 ## Verdict summary
 - ✅ **Use:** If you have an Apple silicon Mac and a relatively recent iPhone/iPad, already own legal dumps/keys for your games, and want to try profiled games (especially on Mac) with a point-and-click tool; if you knowingly accept the legal risk.

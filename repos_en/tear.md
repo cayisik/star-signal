@@ -59,13 +59,6 @@ For example, it is hard to reproduce by hand two people buying the last ticket t
 - **Scenario:** Long search → **How to use:** Save time, new states and replay tokens from overnight work. Another result the next day may mean another order was tried, not a broken test.
 - **Scenario:** Good target → **How to use:** Start with a race bug you truly had before. If the tool misses it, repair your model before a wide search.
 
-## Alternatives
-- **fast-check** — If random-input tests in TypeScript are enough.
-- **Loom** — If you will only study Rust thread orders.
-- **k6** — If you are measuring speed under load rather than correctness.
-- **Stryker** — If you want to know whether existing tests catch small code faults rather than concurrency.
-- **Jepsen** — If you need deep testing of a distributed database under network splits.
-
 ## Verdict summary
 - ✅ **Use:** If you want to reproduce "it happens sometimes" bugs in the same order and fix them.
 - ❌ **Skip:** If Windows is your main environment, you only need load tests, or have no time to write the system's rules.

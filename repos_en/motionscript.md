@@ -55,11 +55,10 @@ A scene is code that follows a timeline: text is here on one frame and there on 
 - **Scenario:** Way out → **How to use:** Keep data and text in separate JSON, making a move to Remotion or hyperframes easier if the project stops.
 
 ## Alternatives
-- **Remotion** — If you use React and browser components; check its license separately.
-- **hyperframes** — If you want an openly licensed, agent-focused HTML/CSS tool.
-- **FFmpeg** — If you will cut and convert existing clips.
-- **Motion Canvas** — If you want openly licensed TypeScript animation with detailed timing.
-- **Rive** — If you will create light interactive motion in a visual editor.
+
+- **[bloodshot](https://star-signal.winternai.workers.dev/en/repos/bloodshot/)** — a code-first film studio written in Blood that compiles each film to a single ~5 MB native binary instead of clicking through five apps.
+- **[hyperframes](https://star-signal.winternai.workers.dev/en/repos/hyperframes/)** — An open-source, agent-first video rendering framework that turns HTML/CSS pages into deterministic MP4 videos.
+- **[motionmaxxing](https://star-signal.winternai.workers.dev/en/repos/motionmaxxing/)** — Use this for layout and animation timing guidance when building motion graphics with a coding agent.
 
 ## Verdict summary
 - ✅ **Use:** If you want to privately try browserless code video and study its structure.

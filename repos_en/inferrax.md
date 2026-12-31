@@ -40,12 +40,6 @@ Inferrax is an independent Rust and Metal inference engine for Apple Silicon mac
 - **Scenario:** Checking quantization quality → **How to use:** Measure with `examples/quant_kld.rs` against the MLX BF16 reference; do not go MXFP4 in production without seeing the KLD gap versus INT8-row
 - **Scenario:** Testing the speed claims on your own machine → **How to use:** Run `bench` and `benchmarks/compare.py` as-is; M5 Max numbers are not a promise for your hardware
 
-## Alternatives
-- **Apple MLX (+ mlx-lm/mlx-vlm)** — if you want the mature engine with the widest community and machine support; but full-model loading a 95B checkpoint takes 42.6 GiB and swaps, with no bounded expert residency
-- **LM Studio (Splash/oMLX)** — if you want a finished app with one-click model management; top speeds are close in some scenarios, but loads are slower and caps cannot be pushed as far
-- **llama.cpp** — if you need the GGUF ecosystem, Linux/Windows/CUDA and the widest architecture support; it cannot read MLX SafeTensors directly and lacks Mistral Large 5 for now
-- **Ollama** — if you want one-command install and a model library; there is no bounded expert cap for large MoEs and no Metal 4.1 NAX path
-
 ## Verdict summary
 - ✅ **Use:** If you are on Apple Silicon — especially a 32-36 GiB Mac — and want a 95B MoE running without swap, or local-model harnesses for claude/codex/opencode, and you will verify the benchmarks on your own machine.
 - ❌ **Skip:** If you need Linux, Windows, CUDA or Intel Macs; would trust M1-M4 in production as-is; expect a signed package with automatic updates; or need training or an unsupported architecture.

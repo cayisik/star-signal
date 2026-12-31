@@ -60,11 +60,8 @@ Rustyard also scans programs on your computer and suggests candidates. Its "Oxid
 - **Scenario:** Updating → **How to use:** List results before applying them, upgrade critical apps one by one and write down how to return to the prior version.
 
 ## Alternatives
-- **Homebrew** — If you will also manage tools not written in Rust.
-- **WinGet / Scoop** — If you want a broad, established package source on Windows.
-- **Cargo** — If you will compile a Rust tool from source yourself.
-- **mise** — If you want to manage certain versions per project rather than browse an app catalog.
-- **Nix** — If you need all tool versions in a setup that can be rebuilt.
+
+- **[getfoss](https://star-signal.winternai.workers.dev/en/repos/getfoss/)** — a platform-based directory of open-source apps.
 
 ## Verdict summary
 - ✅ **Use:** If you are looking for Rust alternatives to familiar tools and want to see their gaps before trying them.

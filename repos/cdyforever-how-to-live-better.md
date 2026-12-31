@@ -46,12 +46,7 @@ Bu repo yeni bir içerik üretmez; `eternity4719/HowToLiveBetter` (arşivde: `re
 
 İlgili kaynak — [build.py](https://github.com/cdyforever/how-to-live-better/blob/f847171b100376e7157adcf940df9208353a86e9/build.py).
 
-## Alternatifler
-- **eternity4719/HowToLiveBetter (upstream)** — kaynak dosyalar, güncel sayılar ve tam editörlük ilgin varsa; bu repo yalnızca tek dosyalık okuma cephesi
-- **Upstream GitHub Pages** — resmi çevrimiçi sürüm; "diğer versiyon" geri bildirimi oraya da gidebilir
-- **VitePress / Docsify gibi çok sayfalı doküman siteleri** — yüzlerce maddeyi başlık başlık gezinmek istiyorsan (issue #8'de gündemde)
-- **Obsidian / yerel Markdown + Markdown export arşivi** — notlarını kendi kasanda aramak ve düzenlemek istiyorsan
-- **Başka Çince hayat rehberi derlemeleri** (ör. blog toplamaları gibi üçüncü taraf listeler) — konu yelpazesini karşılaştırmalı görmek istiyorsan (içerik kalitesi doğrulanmaz)
+Kitabı telefona kaydettikten sonra uçak modunda bir bölüm açın ve aramayı deneyin. Bölüm içindeki dış bağlantılardan hangilerinin çevrimdışı okunamadığını belirleyin. Yeniden indirirken önceki dosya tarihini not edin.
 
 ## Karar özeti
 - ✅ **Kullan:** Çince "yüksek maliyet-etkililikli yaşam rehberi"ni telefonda/çevrimdışı, aranabilir ve filtrelenebilir bir arayüzle okumak veya tek HTML dosyası olarak paylaşmak istiyorsan; upstream'e bakmadan otomatik güncel erişim işini görüyorsa.

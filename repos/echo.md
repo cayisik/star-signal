@@ -62,10 +62,10 @@ Echo çizimlerini sınarken hedef pencereyle görev çubuğunun aynı monitörde
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/deegolol/echo/blob/7b57c7d4aa9463981968cca895da0ef5b35f9e6d/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık.
 
 ## Alternatifler
-İşletme içinde her gün aynı sırayla açılan iki pencere için Power Automate Desktop ile sabit bir akış kurulabilir. AutoHotkey tekrarlanan kısa tuş dizilerini kolaylaştırır. Echo’nun katkısını pencere sırasını değiştirdiğinizde ve hedefi farklı sözcüklerle tarif ettiğinizde ölçün.
 
-- **Power Automate Desktop** — adımları önceden belirlenmiş Windows iş akışları için.
-- **AutoHotkey** — sabit klavye kısayolları ve makrolar için.
+- **[TerpPilot](https://star-signal.winternai.workers.dev/repos/TerpPilot/)** — Windows uygulamalarını sesle yöneten masaüstü asistanı.
+- **[wingmode](https://star-signal.winternai.workers.dev/repos/wingmode/)** — Windows masaüstünde sesli komutları ekran görüntüsüyle birlikte yorumlayan ve kalıcı işlemlerde kullanıcı onayı bekleyen bir asistan arıyorsanız.
+- **[OpenUltron](https://star-signal.winternai.workers.dev/repos/OpenUltron/)** — Windows ve Android için sesli asistan ve ekran kontrolü.
 
 ## Karar özeti
 - ✅ **Kullan:** Windows’ta farklı uygulamalara yayılan kısa işleri komutla yürütüp sonucu kontrol edebiliyorsan.

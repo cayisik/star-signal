@@ -41,14 +41,6 @@ EffectCraft, Adobe After Effects'in katman/keyframe mantığını taklit eden ü
 - **Senaryo:** Ajanla toplu render/otomasyon → **Nasıl kullanılır:** `effectcraft-cli render --comp Main --out main.mp4` veya `effectcraft-cli mcp` ile MCP sunucusunu bağla; canlı pencerede UI komutları için kontrol kanalını (`effectcraft --control 9877` + per-launch token) kullan. Repodaki `.opencode/skills/effectcraft` skill'ini OpenCode'a kopyala.
 - **Senaryo:** Kendi makinenizde derleme → **Nasıl kullanılır:** Rust 1.95+ gerekir: `cargo run --release -p effectcraft -- --demo`, test için `cargo test --workspace`, tarayıcı sürümü için `cargo xtask web --serve 8765`.
 
-## Alternatifler
-- **Adobe After Effects** — müşteri teslimi, AE eklentileri ve hazır preset'ler şartsa; EffectCraft henüz bunun yerini tutmuyor
-- **Blender (VSE + 3D + Compositor)** — 3D ağırlıklı, ücretsiz ve olgun bir iş akışı istiyorsan; EffectCraft ağır 3D'de yavaş kalıyor
-- **DaVinci Resolve / Fusion** — renk, kurgu ve node tabanlı compositing'i tek programda toplamak istiyorsan (ücretsiz sürüm mevcut, kapalı kaynak)
-- **Natron** — açık kaynak, node tabanlı klasik compositing (keying/roto) yeterliyse; katman/keyframe arayüzü yok
-- **Cavalry** — ücretsiz katmanlı motion graphics aracı (kapalı kaynak, Windows/macOS); AE benzeri arayüz isteyip Linux gerekmiyorsa
-- **Kdenlive / Shotcut** — sadece video kurgu ve temel başlıklar yeterliyse, motion graphics motoruna gerek yoksa
-
 ## Karar özeti
 - ✅ **Kullan:** After Effects'i öğrenmek veya kişisel başlık/logo/intro işleri yapmak istiyorsan; Linux'ta katman tabanlı motion graphics arıyorsan; Lottie üretimi veya MCP/CLI ile ajan destekli video otomasyonu ilgini çekiyorsa; `.ecproj` JSON ve saf Rust codec'ler gibi şeffaf bir yapıyı önemsiyorsan.
 - ❌ **Kullanma:** Müşteriye son teslim tarihli iş yetiştireceksen; `.aep` dosyalarını veya Trapcode/Element 3D gibi AE eklentilerini kullanman gerekiyorsa; donanım hızlandırmalı encode, olgun stabilite ve düşük hata oranı şartsa; uzun vadeli bakım garantisi ve olgun bir topluluk ekosistemi arıyorsan.

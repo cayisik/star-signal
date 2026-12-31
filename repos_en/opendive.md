@@ -54,11 +54,11 @@ A demo turns Google Sheets numbers into an Excalidraw flowchart. Notes say both 
 - **Scenario:** Download → **How to use:** Compare the GitHub hash, name and source. Do not turn off all Windows protection to hide a warning.
 
 ## Alternatives
-- **cua** — If the agent should run in a separate environment instead of your computer.
-- **ui-harness** — If you want to connect Mac and Chrome to your agent through MCP.
-- **Playwright** — If you only repeat fixed web steps.
-- **opensky** — If ready local setup and signed Mac/Windows packages matter more.
-- **benson** — If you want to record skills by voice and schedule them later.
+
+- **[airglide](https://star-signal.winternai.workers.dev/en/repos/airglide/)** — A desktop assistant that controls apps by voice or text.
+- **[freefall](https://star-signal.winternai.workers.dev/en/repos/freefall/)** — A voice agent that acts on your desktop using screen context.
+- **[benson](https://star-signal.winternai.workers.dev/en/repos/benson/)** — A voice assistant that operates apps on your screen.
+- **[opensky](https://star-signal.winternai.workers.dev/en/repos/opensky/)** — A voice and text assistant for controlling desktop apps.
 
 ## Verdict summary
 - ✅ **Use:** If you want to try a voice computer assistant, starting with Dry run and low-risk tasks.

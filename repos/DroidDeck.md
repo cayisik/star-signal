@@ -38,12 +38,7 @@ DroidDeck, Android üzerinde kendi başlatıcısı (launcher) olarak çalışır
 - **Güncelleme disiplini:** Sürüm notlarını (`docs/releases`) okumadan güncelleme; bileşen/sürücü otomatik güncellemelerini kayıtlı save state'ler varken beklet. Sorun çıkarsa `Share logs` çıktısını Discord #bug-reports'ta paylaş.
 - **Mağaza ve recomp kullanımı:** Epic/GOG/Xbox hesaplarını yalnızca kendi hesabınla ekle; Recomp sekmesinden yalnızca sahip olduğun oyunların portlarını listeden seç, kaynak/ROM indirme.
 
-## Alternatifler
-- **Winlator** — root gerektirmeyen, Wine tabanlı, geniş cihaz uyumluluğu arayan ve Steam arayüzü derdi olmayan klasik Android Windows oyunu çözümü istiyorsan
-- **GameHub / GameNative** — daha geniş GPU desteği ve tek tek oyun başlatma odaklı, hafif bir kurulum yeterliyse
-- **Armada OS** — cihaza baştan Linux tabanlı işletim sistemi kurmayı gerektiren (root/bootloader) daha derin Steam entegrasyonu istiyorsan
-- **Moonlight / Sunshine** — yerel güçlü PC'den yayın yapmak yeterliyse, ısınma/pil/depolama sorunlarını hiç yaşamak istemiyorsan
-- **Steam Deck / Windows el konsolu** — uyumluluk ve kararlılık birinci öncelikse, donanım maliyeti göze alınabiliyorsa
+Bir oyunu kurmadan önce cihazdaki boş alanı kaydedin. Çalışma ortamı kurulduktan sonra kalan alanı tekrar ölçün. Oyunu kapatıp açarak kayıt dosyasının ve kumanda eşlemesinin korunduğunu doğrulayın.
 
 ## Karar özeti
 - ✅ **Kullan:** Snapdragon 8 Gen 1+ (Adreno 730+) bir telefon/el konsolun varsa, root atmadan Steam kütüphaneni çevrimdışı oynamak istiyorsan ve kurulum ve ısınma zorluklarını göze alıyorsan; hızlı gelişen, açık kaynak bir projeye katkı/geri bildirim vermeye istekliysen.

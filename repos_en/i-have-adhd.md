@@ -41,13 +41,6 @@ Reshapes a coding agent's output with 10 rules in a single `SKILL.md` file: the 
 - **Scenario:** Long analysis/planning/report sessions → **How to use:** Turn the mode off (`/i-have-adhd off`); rules 1 and 9 will truncate the body of that output. Keep it on for coding sessions and off for analysis sessions—don't leave it as a single global setting.
 - **Scenario:** Validating before making it a team standard → **How to use:** Run `python3 scripts/run_evals.py validate` + add 5–10 of your own cases to `evals/cases.jsonl`, then `run --trials 3` (14 cases ≈ $3.6 on Opus)—base the "keep skill on" decision on numbers, not README claims.
 
-## Alternatives
-- **Claude Code output styles** (`/output-style`) — If you're only on Claude Code and don't want Node hooks; native, session-persistent, zero setup.
-- **`AGENTS.md` / `CLAUDE.md` block** — The repo already provides this for Codex and Grok; zero setup, zero update overhead, though no auto-off or version tracking.
-- **humanizer (blader)** — If the problem is "AI smell" and prose quality; i-have-adhd fixes structure, humanizer fixes style.
-- **ponytail (DietrichGebert)** — If the problem is "the agent builds an overly complex solution"; enforces solution-selection discipline rather than output formatting.
-- **Your own single-file rule set** — If 6 of the 10 rules are already your habit; zero maintenance burden, though without evals or multi-harness distribution.
-
 ## Verdict summary
 - ✅ **Use:** If you get lost hunting for the answer in agent output, lose track of progress in multi-step tasks, want to align multiple harnesses on the same output rule, or use Pi (native package, `pi --adhd`).
 - ❌ **Skip:** If long technical analyses/plans/reports are your primary output, if you require always-on mode in Node-less or desktop Claude Code, if you want zero setup and zero maintenance (`AGENTS.md` block is enough), or if you have a strict expectation like "never show more than five items" (#96).

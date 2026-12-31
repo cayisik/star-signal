@@ -54,13 +54,6 @@ The three methods think differently. π0.5 makes actions from images and languag
 - **Scenario:** Failure record → **How to use:** Label not seen, not reached, not gripped, dropped and wrong item separately. One success rate does not reveal the next repair.
 - **Scenario:** Resource plan → **How to use:** Use 32 paper objects before downloading 1,218. Check disk, license and collision shape quality, then expand.
 
-## Alternatives
-- **robosuite** — If you want standard robot tasks and simulation.
-- **Isaac Lab** — If you will run large parallel robot training.
-- **LeRobot** — If you will start robot learning from real demonstrations.
-- **ManiSkill** — If you will compare ready pick-and-place tasks in parallel simulation.
-- **RoboCasa** — If you need robot data for more varied home tasks such as kitchens.
-
 ## Verdict summary
 - ✅ **Use:** If you want to study, with numbers, the limits of moving from simulation to a real robot.
 - ❌ **Skip:** If you expect an unsupervised production robot, one installation, or high success on every object.

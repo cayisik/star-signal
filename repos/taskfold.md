@@ -51,10 +51,8 @@ Uzun DSH oturumlarında tamamlanan işleri adlandırılmış görevlere bölüp 
 İlgili kaynak — [client/taskfold-client.mjs](https://github.com/yindf/taskfold/blob/25288a518194596e7bb3c46f54dd5462f99fd032/client/taskfold-client.mjs).
 
 ## Alternatifler
-- **DSH yerleşik otomatik compaction** — kullanıcı müdahalesi istemiyorsan; baskı odaklı ve otomatik.
-- **Yerleşik todo listesi** — yalnızca plan/izleme gerekiyorsa; bağlamı küçültmez.
-- **`/compact` + yeni oturum** — en düşük teknoloji, ama görevler arası bağlantı kopar.
-- **dsh-memento** — oturumlar arası kalıcı hafıza; taskfold oturum içi bağlamla sınırlı.
+
+- **[dsh-context](https://star-signal.winternai.workers.dev/repos/dsh-context/)** — DSH oturumlarının bağlam penceresini görselleştiren ve yöneten eklenti.
 
 ## Karar özeti
 - ✅ **Kullan:** Uzun kodlama oturumları yapıyorsan, ajanı görev açıp kapatmaya ikna edebiliyorsan ve token maliyeti önemliyse.

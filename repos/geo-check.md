@@ -42,12 +42,12 @@ geo-check, bir sitenin Google ve yapay zekâ aramalarınca (ChatGPT, Perplexity,
 - **Senaryo:** SPA'dan sunucu taraflı HTML'e geçiş → **Nasıl kullanılır:** Öncesinde ve sonrasında `audit` alıp ham HTML kelime sayısını karşılaştır; sonucu Search Console'daki indeksleme verisiyle doğrula.
 - **Senaryo:** Yapay zekâda marka takibi → **Nasıl kullanılır:** `cite` komutunu kendi anahtarınla aynı sorularla düzenli çalıştır; her soru bir kez sorulduğu için tek sonucu eğilim sayma.
 
+Aynı sitede ana sayfayı, bir ürün sayfasını ve bir yazıyı ayrı değerlendirin. Üçünde de tekrarlanan eksikleri ortak şablonda arayın. Tek sayfada görülen bir sorunu düzeltirken diğer iki sayfayı kontrol grubu olarak saklayın.
+
 ## Alternatifler
-- **claude-seo** — Claude Code içinde daha geniş kapsamlı ve çok daha yaygın bir SEO beceri paketi istiyorsan.
-- **openaeo** — Asıl sorun yapay zekânın ürününü önerip önermediğiyse; markasız sorularla gerçek yanıtları inceler.
-- **Lighthouse** — Sayfa hızı ve temel SEO için olgun, tarayıcıda ölçen bir araç istiyorsan.
-- **Google Search Console** — Gerçek indeksleme, sorgu ve tıklama verisi gerekiyorsa.
-- **Screaming Frog** — Büyük sitelerde derin ve olgun tarama gerekiyorsa.
+
+- **[claude-seo](https://star-signal.winternai.workers.dev/repos/claude-seo/)** — Claude Code içinde 26 alt-skill ve 19 ajanla teknik SEO, GEO/AEO ve site denetimi.
+- **[open-seo-mcp-claude-skills](https://star-signal.winternai.workers.dev/repos/open-seo-mcp-claude-skills/)** — Claude için SEO/GEO denetim, anahtar kelime ve sıralama becerileri (canlı veri Ryze'ın ücretli MCP bağlayıcısından gelir).
 
 ## Karar özeti
 - ✅ **Kullan:** Kurulumsuz, ücretsiz ve Türkçe bir teknik SEO/bot erişimi kontrol listesi istiyorsan ve puanı hedef değil ipucu olarak okuyacaksan.

@@ -54,12 +54,11 @@ Preparation is the cost. MoGe-2 estimates depth and camera, the sky is masked do
 - **Scenario:** Content rights → **How to use:** Ask the photo owner for interactive derivative use. The MIT code license does not cover your chosen image.
 - **Scenario:** Care → **How to use:** Record a working browser version and keep a short video, so a WebGPU change does not leave an exhibit blank.
 
+Move the camera sideways and inspect how the area behind the foreground object is filled.
+
 ## Alternatives
-- **playbanana3** — If a simpler photo scene with ready depth is enough.
-- **Three.js** — If you will build your own scene architecture.
-- **A short video** — If the same look is enough without interaction.
-- **PlayCanvas** — If you want interactive web scenes with a visual editor and team workflow.
-- **A short looping video** — If gentle wind and light are enough and visitors need not choose anything.
+
+- **[playbanana3](https://star-signal.winternai.workers.dev/en/repos/playbanana3/)** — browser-based 3D scenes from photos and depth maps.
 
 ## Verdict summary
 - ✅ **Use:** If you have time for a careful single-image demo with WebGPU and Blender.

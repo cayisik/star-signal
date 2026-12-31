@@ -57,12 +57,6 @@ Ekranda iki dilde aynı işi yapan menüler bulunuyorsa görünür etiketi aynen
 
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/PycKamil/skyfall/blob/fb40d3ca6edafb5065503752a7f766ccd5384650/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [CHANGELOG.md](https://github.com/PycKamil/skyfall/blob/fb40d3ca6edafb5065503752a7f766ccd5384650/CHANGELOG.md), [CONTRIBUTING.md](https://github.com/PycKamil/skyfall/blob/fb40d3ca6edafb5065503752a7f766ccd5384650/CONTRIBUTING.md) ve [SECURITY.md](https://github.com/PycKamil/skyfall/blob/fb40d3ca6edafb5065503752a7f766ccd5384650/SECURITY.md).
 
-## Alternatifler
-Bir uygulama belirli bir kısayolu doğrudan destekliyorsa önce onu deneyin. Ekrandaki yazının yorumlanması gerektiğinde yerel modelin bellek maliyeti anlam kazanır. Hover ile karşılaştırırken aynı pencereyi ve dili kullanın. İlk yükleme süresiyle art arda alınan önerilerdeki beklemeyi birbirine karıştırmayın.
-
-- **Hover** — Intel Mac veya harici model seçeneği gerekiyorsa.
-- **macOS Kestirmeler** — adımları önceden bilinen rutinler için.
-
 ## Karar özeti
 - ✅ **Kullan:** Uyumlu bir Mac’te ekranı yerel olarak yorumlayan bir ajanı denetleyerek kullanacaksan.
 - ❌ **Kullanma:** Eski bir Mac kullanıyorsan veya gözetimsiz ve tekrarlanabilir otomasyon gerekiyorsa.

@@ -62,10 +62,10 @@ Canlı kullanımda “dur” dediğiniz anla son fare olayının gerçekleştiğ
 **İnceleme kapsamı.** 30 Aralık 2026 tarihinde [README.md](https://github.com/walidboulanouar/freefall/blob/548a00995765f6f5c8c3d8b6a3b9ddf98026ba88/README.md) ile bu sürümün dosya ağacı incelendi. Yukarıdaki deneme bir değerlendirme önerisidir. Uygulamayı çalıştırarak ölçüm yapmadık. Ek belgeler — [CONTRIBUTING.md](https://github.com/walidboulanouar/freefall/blob/548a00995765f6f5c8c3d8b6a3b9ddf98026ba88/CONTRIBUTING.md) ve [SECURITY.md](https://github.com/walidboulanouar/freefall/blob/548a00995765f6f5c8c3d8b6a3b9ddf98026ba88/SECURITY.md).
 
 ## Alternatifler
-Keyboard Maestro ile sabit bir makroyu izlerken hangi adımın çalışacağı önceden bellidir. Freefall gibi ekran yorumlayan bir ajan ise değişen konumlarda yeniden karar verebilir. Aynı görevi iki farklı pencere düzeninde deneyerek bu esnekliğin ek bekleme süresine ve izinlere değip değmediğine bakın.
 
-- **macOS Sesle Denetim** — sabit gezinme komutları için.
-- **Keyboard Maestro** — aynı adımları tekrarlayan Mac makroları için.
+- **[airglide](https://star-signal.winternai.workers.dev/repos/airglide/)** — Sesle veya yazıyla masaüstü uygulamalarını yöneten asistan.
+- **[opendive](https://star-signal.winternai.workers.dev/repos/opendive/)** — Ses veya metinle uygulamalar arasında çalışan masaüstü ajanı.
+- **[benson](https://star-signal.winternai.workers.dev/repos/benson/)** — Sesli komutla ekrandaki uygulamaları yöneten masaüstü asistanı.
 
 ## Karar özeti
 - ✅ **Kullan:** Ekrana göre değişen işleri sesle yönlendirebiliyor ve sonucu denetleyebiliyorsan.

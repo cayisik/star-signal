@@ -55,9 +55,10 @@ Related source — [FAQ.md](https://github.com/dominikmartn/harp/blob/31eed50bae
 **Scope.** We inspected [README.md](https://github.com/dominikmartn/harp/blob/31eed50bae059afca03c0d4989c38af99c667ff1/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [CONTRIBUTING.md](https://github.com/dominikmartn/harp/blob/31eed50bae059afca03c0d4989c38af99c667ff1/CONTRIBUTING.md), [FAQ.md](https://github.com/dominikmartn/harp/blob/31eed50bae059afca03c0d4989c38af99c667ff1/FAQ.md) and [SECURITY.md](https://github.com/dominikmartn/harp/blob/31eed50bae059afca03c0d4989c38af99c667ff1/SECURITY.md).
 
 ## Alternatives
-- Warp — if an official, vendor-supported Warp experience is a priority.
-- Ghostty or iTerm2 + tmux — if you prefer a mature terminal, session multiplexing, and independence from upstream Warp cloud features over agent awareness; agent statuses must be tracked separately.
-- Zellij or tmux — if cross-platform/remote session multiplexing matters; does not directly replace Harp's dedicated agent sidebar.
+
+- **[cmux](https://star-signal.winternai.workers.dev/en/repos/cmux/)** — Ghostty-based macOS terminal for AI coding agents.
+- **[omux](https://star-signal.winternai.workers.dev/en/repos/omux/)** — native terminal for managing fleets of Claude Code and Codex sessions on Mac.
+- **[herdr](https://star-signal.winternai.workers.dev/en/repos/herdr/)** — terminal workspace where coding agents live.
 
 ## Verdict summary
 - ✅ **Use:** Users who want to manage multiple Claude Code/Codex sessions in a single view on macOS and accept the risks of an early-stage unofficial fork.

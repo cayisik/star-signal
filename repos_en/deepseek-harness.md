@@ -45,11 +45,11 @@ deepseek-harness (`dsh`) is an agent harness released by DeepSeek AI on August 1
 Related source — [BENCHMARK.md](https://github.com/deepseek-ai/deepseek-harness/blob/c66d0951286d8351e85186dc50d660ae2703ba4c/BENCHMARK.md).
 
 ## Alternatives
-- **Claude Code** — if you want a polished, subscription-backed, turnkey daily coding agent
-- **Codex CLI** — if security, stability, and OS-level sandboxing are top priorities
-- **OpenCode** — if you want a community-driven, stable daily driver
-- **Pi** — if you want minimalism and low token cost
-- **Hermes / other minimal harnesses** — if an embedded, configurable, lightweight harness is all you need
+
+- **[a0lite](https://star-signal.winternai.workers.dev/en/repos/a0lite/)** — A terminal agent built on the Python standard library.
+- **[goose](https://star-signal.winternai.workers.dev/en/repos/goose/)** — general-purpose AI agent that does coding, research, writing and automation model-agnostically with one agent.
+- **[jcode](https://star-signal.winternai.workers.dev/en/repos/jcode/)** — A resource-efficiency-focused terminal AI coding agent harness written in Rust.
+- **[SakanaCode](https://star-signal.winternai.workers.dev/en/repos/SakanaCode/)** — a terminal coding agent with an embeddable Rust core.
 
 ## Verdict summary
 - ✅ **Use:** If you're building agent infrastructure or multi-agent systems; if swapping every layer including the loop, auditable session logging, and modes like PTC/Creator are useful to you; and if you're willing to accept preview risk and higher token costs.

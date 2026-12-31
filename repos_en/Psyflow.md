@@ -41,10 +41,10 @@ Psyflow is an open-source Mac dictation app (dictation — speech-to-text) you h
 - **Scenario:** Choosing cleanup level → **How to use:** Keep cleanup at None/Light for legal or financial text; a safety check rejects AI rewrites that change a spoken number or time, but always proofread the final text
 
 ## Alternatives
-- **Wispr Flow** — if you also need Windows/iPhone/Android and team plans; cloud-based, Pro about $15/month with a capped free tier
-- **Superwhisper** — if you want cloud models and bring-your-own-key options on Mac; Pro features are locked and cloud modes send audio off-device
-- **Handy** — if the leanest free, open (MIT), on-device dictation is enough; it lacks Psyflow's per-app modes, spoken corrections and stats
-- **OpenAI Whisper / ElevenLabs Scribe** — if you need file transcription and broad language coverage rather than live dictation; both trade cloud cost and privacy
+
+- **[betterwispr](https://star-signal.winternai.workers.dev/en/repos/betterwispr/)** — Local dictation and meeting notes for macOS, paid since 0.2.
+- **[notype](https://star-signal.winternai.workers.dev/en/repos/notype/)** — Mac dictation that cleans up speech and inserts it into the active field.
+- **[openhoot](https://star-signal.winternai.workers.dev/en/repos/openhoot/)** — Offline English and Chinese dictation for Mac.
 
 ## Verdict summary
 - ✅ **Use:** If you are on a Mac (M1+, macOS 14+) and want free, on-device, cloud-free dictation where sensitive text never leaves your machine — and you accept the one-time "Open Anyway" step.

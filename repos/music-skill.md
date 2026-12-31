@@ -42,11 +42,8 @@ Bir Agent Skill (Claude Code/Codex'te plugin, diğer ajanlarda `npx skills`): aj
 - **Senaryo:** Parça revizyonu → **Nasıl kullanılır:** "33. ölçüyü sadeleştir" gibi not bazlı isteyin; `compare` farkı listeler, yalnız değişen parça yeniden sentezlenir — sonra MIDI/stem'leri DAW'ınıza alıp son dokunuşu orada yapın
 
 ## Alternatifler
-- **Suno / Udio gibi ses üretim modelleri** — şarkı sözü, vokal ve hızlı taslak istiyorsanız; karşılığında düzenlenebilir MIDI/partisyon ve lisans netliği yok
-- **sfx-skill** — aynı yazarın ses efekti becerisi; müzik değil efekt (Godot/Unity/Unreal/Roblox/web export) istiyorsanız
-- **piano-paraphrase** — solo piyano düzenlemeleri (parmak numaralarıyla partisyon) istiyorsanız; deneysel ve yalnız piyano
-- **earshot** — müzik değil ses efekti üretimi/dinlemesi istiyorsanız
-- **DAW'da elle besteleme** — tam elle kontrol ve insan yorumu istiyorsanız; karşılığında ajan hızı yok, notların tamamı sizden
+
+- **[ACE-Music-V1-Flash](https://star-signal.winternai.workers.dev/repos/ACE-Music-V1-Flash/)** — Metin ve şarkı sözlerinden yerel müzik üretimi.
 
 ## Karar özeti
 - ✅ **Kullan:** Oyun/videoya enstrümantal fon müziği üretip MIDI/stem olarak düzenlemek, loop noktalarını motora gömmek ve lisansı temiz CC0 bankalarla atıfsız kullanmak istiyorsanız; sonucu kulağınızla yargılamaya hazırsanız.

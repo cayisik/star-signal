@@ -57,12 +57,6 @@ Compare a sharp edge and a small bevel in close-up. A thin highlight follows the
 
 **Scope.** We inspected [README.md](https://github.com/Mdx2025/prisma-render/blob/0a71834a10b4bb33f41b75ec307cea1378454b02/README.md) and the corresponding source tree on December 30, 2026. The worked example is a proposed evaluation. We did not run the project or measure performance. Additional documentation — [CHANGELOG.md](https://github.com/Mdx2025/prisma-render/blob/0a71834a10b4bb33f41b75ec307cea1378454b02/CHANGELOG.md) and [docs/testing.md](https://github.com/Mdx2025/prisma-render/blob/0a71834a10b4bb33f41b75ec307cea1378454b02/docs/testing.md).
 
-## Alternatives
-OpenSCAD prioritizes dimensions while Blender offers visual camera controls. Compare how many scene files a product-family color change touches in Prisma.
-
-- **Blender** — for visual modeling and extensive animation tools.
-- **OpenSCAD** — when dimension-driven solid modeling comes first.
-
 ## Verdict summary
 - ✅ **Use:** If you want CPU-rendered catalog variants from one product definition.
 - ❌ **Skip:** If you need real-time GPU rendering or built-in text-to-model generation.

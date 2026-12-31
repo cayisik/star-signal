@@ -52,11 +52,10 @@ Kendisini "agent harness performans optimizasyon sistemi" olarak tanımlıyor: b
 İlgili kaynak — [COMMANDS-QUICK-REF.md](https://github.com/affaan-m/ECC/blob/20601d77d71c3a2b67ce175f622610251143ff4e/COMMANDS-QUICK-REF.md).
 
 ## Alternatifler
-- **Anthropic resmî skill'leri** — lisansı ve bakımı net; daha dar kapsam.
-- **andrej-karpathy-skills** — tek dosyalık, hafif davranış rehberi.
-- **claude-mem** — yalnızca hafıza katmanı; daha odaklı.
-- **Kendi skill + CLAUDE.md setin** — ihtiyaca göre 5–10 dosya; tam kontrol.
-- **superpowers** — benzer kapsamda alternatif çerçeve.
+
+- **[101-percent-of-astra-6.3](https://star-signal.winternai.workers.dev/repos/101-percent-of-astra-6.3/)** — Codex için 16 beceri ve ayrı bir Astra profili.
+- **[agent-skills](https://star-signal.winternai.workers.dev/repos/agent-skills/)** — AI kodlama ajanları için yazılım yaşam döngüsü becerileri.
+- **[superpowers](https://star-signal.winternai.workers.dev/repos/superpowers/)** — Kodlama ajanıyla gereksinimleri netleştirmek, testleri uygulamadan önce yazmak ve planı adım adım hayata geçirmek isteyen ekipler için uygun.
 
 ## Karar özeti
 - ✅ **Kullan:** Ajan iş akışını uçtan uca standartlaştırmak istiyorsan ve modülleri tek tek seçip güvenlik kurallarını denetleyecek vaktin varsa.

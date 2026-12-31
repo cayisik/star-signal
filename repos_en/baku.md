@@ -58,13 +58,6 @@ Psychoscript is not a new Python that runs every Blender add-on. It is a limited
 - **Scenario:** GLB delivery → **How to use:** Prepare idle, turning, walking and face movements. Do not accept a model until all four work in the target engine.
 - **Scenario:** Second agent → **How to use:** Do not give two agents the same session name. Use a scene for each task, save at the end and let one agent combine them.
 
-## Alternatives
-- **bob** — If you want simple models and images from an agent without installing Blender.
-- **Blender Python API** — If you will keep existing add-ons and full control.
-- **The Blender interface** — If you will shape the model by hand.
-- **sculta** — If you want a small 3D engine for agents without a Blender file.
-- **BlenderKit** — If finding ready models and materials is your main need.
-
 ## Verdict summary
 - ✅ **Use:** If you want an agent to make many small, reversible changes in the same Blender scene.
 - ❌ **Skip:** If you depend on Python add-ons, deliver rigged GLTF files, or will build the scene by hand.

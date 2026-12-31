@@ -59,11 +59,10 @@ browser-harness yalnız tarayıcıyı kapsıyordu; bu sürüm masaüstünü de e
 - **Senaryo:** Yardımcı program → **Nasıl kullanılır:** `desktop/macos/build.sh` içeriğini oku, sonra derle. İzin listesinde görünen adın gerçekten kendi derlediğin uygulama olduğunu kontrol et.
 
 ## Alternatifler
-- **Playwright** — Yalnız web sayfasında tekrarlanan ve denetlenebilir test gerekiyorsa.
-- **cua** — Ajanı kendi Mac'inden ayrı bir ortamda çalıştırmak istiyorsan.
-- **Apple Shortcuts** — Adımları değişmeyen küçük Mac işleri yapacaksan.
-- **Playwright MCP** — Ajanı yalnız denetimli tarayıcıda çalıştırmak yeterliyse.
-- **Hammerspoon** — Mac işlerini ajan olmadan Lua betikleriyle otomatikleştirmek istiyorsan.
+
+- **[DeskDive](https://star-signal.winternai.workers.dev/repos/DeskDive/)** — Yapay zekâ ajanlarına ekran, fare ve klavye erişimi sağlayan Rust aracı.
+- **[playwright-cli](https://star-signal.winternai.workers.dev/repos/playwright-cli/)** — kodlama ajanları için Playwright tarayıcı kontrol CLI’si.
+- **[playwright-mcp](https://star-signal.winternai.workers.dev/repos/playwright-mcp/)** — MCP üzerinden Playwright tarayıcı otomasyonu.
 
 ## Karar özeti
 - ✅ **Kullan:** Ayrı bir Mac hesabında Chrome ve yerel uygulamalar arasında geçen işi izleyerek deneyeceksen.

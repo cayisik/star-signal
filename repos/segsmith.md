@@ -58,13 +58,6 @@ Etiketleme, bir görüntü modeline "bu pikseller koltuk, bunlar halı" diye ör
 - **Senaryo:** Biçim → **Nasıl kullanılır:** Eğitim programının istediği tek çıktıyı seç. Hem COCO hem YOLO dosyası varsa sonradan elle düzeltmeyi yalnız birinde yapıp diğerini eski bırakma.
 - **Senaryo:** Benzer sınıf → **Nasıl kullanılır:** "Lamp" sözcüğünün avize ve aplikleri de kabul ettiğini bil. Bunları ayrı sınıf istiyorsan önce eşleşmeyi değiştir, sonra toplu işi başlat.
 
-## Alternatifler
-- **Label Studio** — Birkaç kişi etiketleri baştan veya elle düzeltecekse.
-- **CVAT** — Ayrıntılı çokgen ve video etiketleme gerekiyorsa.
-- **Autodistill** — Farklı temel modellerle otomatik etiketleme denemek istiyorsan.
-- **Roboflow Annotate** — Bulutta ekip işi ve veri sürümleri istiyorsan.
-- **labelme** — Az sayıda fotoğrafı bilgisayarında elle çizmek yeterliyse.
-
 ## Karar özeti
 - ✅ **Kullan:** Fotoğrafları dışarı göndermeden ilk etiketleri çıkarıp sonucu elle denetleyeceksen.
 - ❌ **Kullanma:** Model erişimin yoksa veya insan kontrolü olmadan kesin eğitim verisi bekliyorsan.

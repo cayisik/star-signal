@@ -48,12 +48,11 @@ Monid, AI ajanlarının tek bir bakiye ve anahtarla 2.000'den fazla ücretli ara
 
 İlgili kaynak — [DEVELOPMENT.md](https://github.com/monid-ai/monid/blob/20cc266742c9d6bf1da43eb99914817670899378/DEVELOPMENT.md).
 
+Bir konektörü seçmeden önce başarısız çağrıların ve yeniden denemelerin nasıl ücretlendirildiğini sağlayıcının koşullarından kontrol edin.
+
 ## Alternatifler
-- **Composio** — Ajanın kullanıcının kendi uygulamalarında (Gmail, HubSpot vb.) işlem yapması gerekiyorsa; Monid ise "kimsenin hesabında olmayan veriyi satın alma" işini yapar.
-- **Pipedream Connect** — Ürününüze kullanıcı başına OAuth bağlantı akışı gömmek istiyorsanız.
-- **Arcade** — Kullanıcı başına yetkilendirme ve kurumsal politika/self-hosting ihtiyacı varsa.
-- **treg** — Açık kaynaklı muadili; özel API kaydı ve kendi kimlik bilgilerinizle çalışma önemliyse.
-- **Docker MCP Gateway / agentgateway** — Zaten çalıştırdığınız MCP sunucularının önüne tek uç nokta ve denetim kaydı koymak istiyorsanız.
+
+- **[treg](https://star-signal.winternai.workers.dev/repos/treg/)** — Ajana ayrı servis anahtarları vermeden ortak bir adres üzerinden araç aratmak, çağrı fiyatını görmek ve seçilen işlemi yürütmek istiyorsanız.
 
 ## Karar özeti
 - ✅ **Kullan:** Kendi API'nizi ajan-erişimli kataloğa açmak, ücretlendirme/şema desenini incelemek veya yerelde motoru denemek için.

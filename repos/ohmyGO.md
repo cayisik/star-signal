@@ -57,13 +57,6 @@ ohmyGO, yapay zekâ ajanlarının yazdığı Go kodunda sık çıkan hataları a
 - **Senaryo:** Pull request → **Nasıl kullanılır:** `--base origin/main` ile yalnız değişen işe bak. Eski sorunları ayrı listede tut; yeni katkıyı yapan kişiye bütün geçmişi temizletme.
 - **Senaryo:** Önbellek → **Nasıl kullanılır:** `doctor` çıktısını okumadan `clean` çalıştırma. Büyük derleme önbelleği diski açar, fakat sonraki derlemenin neden yavaşladığını da bilmelisin.
 
-## Alternatifler
-- **golangci-lint** — Geniş kural seçimi ve olgun Go denetimi istiyorsan.
-- **go vet** — Go ile gelen temel kontroller yeterliyse.
-- **Staticcheck** — Ajan akışı olmadan güçlü statik inceleme arıyorsan.
-- **Revive** — Go için kendi seçtiğin biçim ve davranış kurallarını daha esnek kurmak istiyorsan.
-- **govulncheck** — Asıl hedefin kullanılan modüldeki bilinen güvenlik açıklarını taramaksa.
-
 ## Karar özeti
 - ✅ **Kullan:** Go kodunu ajanlarla yazıyor ve aynı denetimleri her değişiklikte çalıştırmak istiyorsan.
 - ❌ **Kullanma:** golangci-lint, yarış testi ve güvenlik taraması zaten CI'da düzenli çalışıyorsa.

@@ -40,14 +40,6 @@ HydraDB, graf verisini (düğüm, etiket, tipli ilişki ve özellikler) S3 uyuml
 - **S3 üretim kurulumu:** Kalıcı veriyi yalnızca S3 uyumlu depoya bırak, düğüm önbellek dizinini (`GRAPH_DATA_CACHE_DIR`) geçici diskte tut; en az bir `graph-indexer` çalıştır ve `GRAPH_CELLS` değerini `graph-node` ile aynı ver (varsayılan uyuşmazlığı #271).
 - **Sürüm sabitleme:** `latest` yerine sürüm etiketi (`0.6.0`) veya `sha-<commit>` kullan; 0.4.x'ten yükseliyorsan yığın taşması düzeltmesi için 0.5.0+ şart.
 
-## Alternatifler
-- **Neo4j** — olgun, tam Cypher ve geniş ekosistem istiyorsan; S3-native değil ama dokümantasyon ve topluluk çok daha yerleşik
-- **Memgraph** — Bolt uyumlu, bellek içi hızlı graf analitiği öncelikliyse ve nesne deposu şart değilse
-- **FalkorDB** — GraphBLAS tabanlı seyrek matris yaklaşımını Redis üzerinde, daha basit tek düğüm kurulumla istiyorsan
-- **SurrealDB / Apache AGE (PostgreSQL)** — grafı mevcut çok modelli veya ilişkisel altyapıya eklemek istiyorsan
-- **Kuzu / DuckDB-tarzı gömülü çözümler** — tek makinede yerel analitik graf sorgusu yeterliyse, dağıtık S3 mimarisine gerek yoksa
-- **Hosted HydraDB (`npx @hydradb/setup`)** — motoru kendin işletmeden ajan hafızası için yönetilen graf istiyorsan (bulut bağımlılığı ve 30 gün sahiplenme kuralı ile)
-
 ## Karar özeti
 - ✅ **Kullan:** Grafı S3 uyumlu nesne deposunda tutup hesaplamayı ayrı ölçeklemek istiyorsan; Neo4j Bolt sürücüleriyle çalışan deneysel/analitik bir graf katmanı arıyorsan; OpenCypher alt kümesi ve 0.x kırılmalarını kabul edip Docker ile pilot yapmaya hazırsan.
 - ❌ **Kullanma:** Üretimde kararlı, tam Cypher uyumlu ve düşük issue yüklü bir graf veritabanı şartsa; ELv2'nin hosted hizmet yasağı iş modeline uymuyorsa; kaynaktan derleme için sistem bağımlılıklarıyla uğraşmak istemiyorsan veya yalnızca ajan hafızası istiyorsan (önce bulut ürününü/alternatiflerini değerlendir).

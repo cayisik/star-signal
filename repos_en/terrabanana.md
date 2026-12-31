@@ -54,12 +54,7 @@ Depth carries the large mountain while a normal map adds small relief. Water-dro
 - **Scenario:** Backup → **How to use:** Keep project, `.r16`, masks and model date in one ZIP. Try it on another computer before clearing browser data.
 - **Scenario:** Game test → **How to use:** Import land in one color first. Add material only after physics and water work, so texture does not hide holes or a moving coast.
 
-## Alternatives
-- **Gaea** — If you will build detailed, rule-based game terrain.
-- **mote** — If you will study code for a large procedural planet.
-- **QGIS** — If you will use real elevation and geographic data.
-- **World Machine** — If you want detailed node-based height and erosion on Windows.
-- **Terrain3D** — If painting and editing land directly inside Godot is enough.
+Try your sketch colors on a small sample. Check how elevation changes in the resulting terrain follow the drawn boundaries.
 
 ## Verdict summary
 - ✅ **Use:** If you want to try a game terrain from a colored sketch and will clarify the source license.

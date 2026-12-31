@@ -44,16 +44,6 @@ Searches photos, PDFs, documents, audio, video, and code on your computer **by w
 - **Scenario:** Updates/security → **How to use:** Download only from GitHub Releases or digup.arahim.dev; verify hashes/sources before accepting the unsigned Windows installer; manage automatic updates carefully.
 - **Scenario:** Uninstall/cleanup → **How to use:** On macOS, delete the app + `~/Library/Application Support/DigUp`; on Linux, `sudo apt remove dig-up` + `~/.local/share/digup`; the index and model live in those directories.
 
-## Alternatives
-- **Spotlight / Windows Search** — file names, text, and metadata; built-in and fast, no semantic/content search.
-- **Everything (Windows)** — file names only; instant, but not semantic.
-- **Recoll / DocFetcher** — full-text content search; no semantic understanding of images/audio/video.
-- **DEVONthink (Mac)** — document management + search; paid, Mac-only.
-- **Immich / PhotoPrism** — face/object/location search in photo archives; self-hosted, narrow scope for video/audio/documents.
-- **Copilot+ Recall (Windows)** — searches screen history; strict hardware requirements and major privacy controversy.
-- **Rewind / Screenpipe** — screen and meeting recording recall; not a file indexer.
-- **Khoj / custom AI search** — LLM-powered search over documents; higher setup and model cost.
-
 ## Verdict summary
 - ✅ **Use if:** You have an Apple Silicon Mac and want content-based search across photo/PDF/audio/video archives; keeping files off the cloud is critical; you have a multilingual archive; you're comfortable with open-source beta software; you also want code search in the same tool.
 - ❌ **Skip if:** You're on an Intel Mac; you work heavily with non-English queries on Windows (#186); you need to index a large archive on a CPU-only machine; you require an encrypted index; enterprise compliance or signed packages are mandatory; you expect a stable release and regular maintenance (no commits in 10 days, single maintainer).
