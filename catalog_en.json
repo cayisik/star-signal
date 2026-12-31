@@ -2418,5 +2418,10 @@
     "subtitle": "A Claude skill for turning reference drawings into talking cartoons and wordless night scenes",
     "verdict_use": "If you want to adjust glances, pauses and gestures frame by frame in a short character scene.",
     "verdict_skip": "If you cannot manually check Turkish lip sync or need continuous fast action from very few drawings."
+  },
+  "claude-skill": {
+    "subtitle": "Four MotionSites skills for scroll-driven product stories, venue tours and interactive 3D web pages",
+    "verdict_use": "If you have visuals that tell the story of your product or venue and want visitors to explore it by scrolling or rotating an object.",
+    "verdict_skip": "If visitors only need to find a price quickly or you plan to distribute the examples as your own media collection."
   }
 }

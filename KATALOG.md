@@ -1,13 +1,13 @@
 # Star Signal kataloğu
 
-> Üretildi: 2026-12-31 14:51 · Kaynak: `repos/*.md` (484 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-31 15:08 · Kaynak: `repos/*.md` (485 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
 |---|---|
 | Ses ve konuşma | 26 |
 | Video ve animasyon | 64 |
-| Tasarım ve arayüz | 59 |
+| Tasarım ve arayüz | 60 |
 | Finans ve trading | 12 |
 | Güvenlik ve OSINT | 16 |
 | Web arama ve tarayıcı | 24 |
@@ -117,7 +117,7 @@ _Kodla video, render, motion design_
 - **youtube-agent-skill** — Claude'a (Claude Code veya /plugin pazarı üzerinden) kurulan 11 hazır komut dosyası; bir YouTube videosunun senaryosunu 21 hook formülünden beş aday… · [repo](https://github.com/Jakeschincariol/youtube-agent-skill) · Python · MIT · ⭐ 10.946
 - **yumurta-stili** — Sosyal medyada 10–35 milyon izlenen "yumurta kafa" animasyonlu hikâye Shorts'larının stilini ölçerek yeniden üretmek için yazılmış bir ajan becerisi… · [repo](https://github.com/kodlaciz/yumurta-stili) · JavaScript · MIT · ⭐ 141
 
-## Tasarım ve arayüz (59)
+## Tasarım ve arayüz (60)
 _UI/UX becerileri, tema, görsel kalite_
 
 - **ai-design-skills** — Claude Code, Cursor, Codex, Windsurf gibi ajanların çıktısı olan web sayfaları genelde birbirine benzeyen "AI şablonu" görünümünde olur. Bu repo… · [repo](https://github.com/elayadesign/ai-design-skills) · Python (doğrulama scriptleri; içerik Markdown) · MIT · ⭐ 17.860
@@ -130,6 +130,7 @@ _UI/UX becerileri, tema, görsel kalite_
 - **Caldera** — Caldera, dövme bakırdan hasıra kadar 24 yüzeyin kaynak görseldeki yerini gösterir. Her yüzey için altı doku haritasını inceleyebilir ve ışık… · [repo](https://github.com/gokayfem/caldera) · GLSL · MIT · ⭐ 129
 - **chat-demo** — DeepSeek'in kendi API'si için yayımladığı resmî web sohbet istemcisi. Uygulama sunucusu yok: tarayıcı doğrudan ${apiOrigin}/anthropic/v1 adresine… · [repo](https://github.com/deepseek-ai/chat-demo) · TypeScript (React 18 + rspack) · MIT · ⭐ 5.860
 - **claude-drawing-skill** — Midjourney/DALL·E gibi görüntü üretim modellerine hiç bulaşmadan, Claude Code'a sahneyi Python koduyla "çizdiren" bir skill ve hazır bir boyama… · [repo](https://github.com/cloveric/claude-drawing-skill) · Python · MIT · ⭐ 723
+- **claude-skill** — Bir kahve markasının elinde kavurma sürecini gösteren iki kısa video, üç fotoğraf ve bir satış sayfası olduğunu düşünün. Ziyaretçi aşağı kaydırdıkça… · [repo](https://github.com/Motionsites-AI/claude-skill) · JavaScript, Markdown ve Python · MIT, Web Builder örnekleri ve medyası için özel koşullar · ⭐ 4.614
 - **Codex-Dream-Skin** — Codex / ChatGPT masaüstü uygulamasının arayüzüne duvar kağıdı, renk ve sınırlı Safe CSS ekleyerek görünümü kişiselleştirir. Uygulamanın .app /… · [repo](https://github.com/Fei-Away/Codex-Dream-Skin) · JavaScript · MIT · ⭐ 15.609
 - **Compositor** — Compositor, Adobe Photoshop'a ücret ödemek istemeyen ama GIMP'in arayüzüne alışamayan macOS kullanıcıları için yazılmış native bir fotoğraf/görsel… · [repo](https://github.com/robbietilton/Compositor) · Swift · MIT · ⭐ 19.357
 - **concept-app-skill** — concept-app, Claude Code'a küçük bir uygulama fikrini tek bir gerçek nesne etrafında tasarlatan bir beceridir (skill — ajana eklenen talimat… · [repo](https://github.com/hsynozdamar-byte/concept-app-skill) · Markdown · MIT

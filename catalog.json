@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-31 14:51",
+  "generated": "2026-12-31 15:08",
   "source": "repos/*.md",
-  "count": 484,
+  "count": 485,
   "themes": {
     "ses": {
       "label": "Ses ve konuşma",
@@ -1631,6 +1631,27 @@
       "verdict_skip": "iTerm2 veya macOS Terminal'deysen (çalışmaz); üretim kritik ortamda sürüm sabitlemek istiyorsan; telemetri/otomatik güncelleme konusunda katıysan; Claude Code dışı bir ajan kullanıyorsan",
       "theme": "ajan",
       "file": "repos/claude-show-your-work.md"
+    },
+    {
+      "slug": "claude-skill",
+      "name": "claude-skill",
+      "title": "claude-skill — Kaydırmayla ilerleyen ürün hikâyeleri, mekân turları ve etkileşimli 3B web sayfaları için dört MotionSites becerisi",
+      "url": "https://github.com/Motionsites-AI/claude-skill",
+      "language": "JavaScript, Markdown ve Python",
+      "license": "MIT, Web Builder örnekleri ve medyası için özel koşullar",
+      "summary": "Bir kahve markasının elinde kavurma sürecini gösteren iki kısa video, üç fotoğraf ve bir satış sayfası olduğunu düşünün. Ziyaretçi aşağı kaydırdıkça yeşil çekirdekler kavrulsun, paket kadraja girsin ve son sahnede sipariş düğmesi belirsin. MotionSites, kodlama ajanına böyle bir sayfayı nasıl kuracağını anlatıyor. Örnek tasarımların üretim talimatlarını, görüntüleri ekrana çizen JavaScript…",
+      "use_cases": [
+        "Ürün lansmanı. Bir kulaklığın parçalarını sırayla ayırıp her parçanın işlevini yanında açıklayabilir, satın alma bağlantısını sahnenin dışında sürekli erişilebilir tutabilirsiniz.",
+        "Otel tanıtımı. Sokaktan lobiye, oradan terasa uzanan çekimi duraklara bölerek her noktada ilgili oda tipini veya rezervasyon bilgisini gösterebilirsiniz.",
+        "Sanatçı portfolyosu. Walk-In paketindeki Ghost Gallery örneğinde ziyaretçi kıvrımlı bir koridorda ilerler. Eser fotoğraflarını kullanarak fiziksel bir galeri çekmeden benzer bir sergi kurabilirsiniz.",
+        "Tasarım değerlendirmesi. Mevcut ana sayfanın ekran görüntüsünü alıp aynı içerikle yeni bir açılış bölümü hazırlatabilir, iki sürümde ürün adının ve ana eylemin ne kadar kolay bulunduğunu karşılaştırabilirsiniz."
+      ],
+      "health": "Son commit: 2026-12-28 · Yıldız: 4.614 · Açık issue: 3 · Son sürüm: v3.2.0 · Değerlendirme: aktif. 31 Aralık 2026 kontrolünde GitHub’ın gösterdiği altı açık kaydın üçü değişiklik önerisiydi. Son sürüm sekiz örnekle 3B becerisini ekledi. README 39 tasarım duyuruyor. Dört dizinde sırasıyla 10, 7, 8 ve 16 örnek var. Moss Island gibi tasarımlar birden fazla dizinde geçtiği için dosya toplamı benzersiz tasarım sayısını vermiyor. Kaynak kodunu ve YAML başlıklarını inceledim. Eklentiyi Claude içinde kurmadım, örnek sitelerde cihaz performansı ölçmedim.",
+      "stars": 4614,
+      "verdict_use": "Ürününüzü veya mekânınızı anlatacak görüntüleriniz varsa ve ziyaretçinin hikâyeyi kaydırarak ya da nesneyi döndürerek keşfetmesini istiyorsanız.",
+      "verdict_skip": "Ziyaretçinin tek işi hızlıca fiyat bulmaksa veya örnekleri kendi medya koleksiyonunuz olarak dağıtmayı planlıyorsanız.",
+      "theme": "tasarim",
+      "file": "repos/claude-skill.md"
     },
     {
       "slug": "claude-skills-edited",
