@@ -1,6 +1,6 @@
 # Star Signal kataloğu
 
-> Üretildi: 2026-12-30 22:00 · Kaynak: `repos/*.md` (482 analiz) · Üretici: `tools/katalog-uret.py`
+> Üretildi: 2026-12-31 08:50 · Kaynak: `repos/*.md` (482 analiz) · Üretici: `tools/katalog-uret.py`
 > Arşive yeni analiz eklenince bu dosyayı yeniden üret; elle düzenleme.
 
 | Tema | Repo |
@@ -67,7 +67,7 @@ _Kodla video, render, motion design_
 - **ClaudeAnimationBase** — p5.js ve p5.brush üzerine kurulu; "Clawd" karakterinin 31 hazır duygu pozu, 5 temel görünüm açısı, animasyon kuralları ve headless render altyapısını… · [repo](https://github.com/JohnHeibel/ClaudeAnimationBase) · JavaScript (p5.js + p5.brush, Node.js) · MIT · ⭐ 3.747
 - **Cloud Lab** — Cloud Lab, tarayıcıda içine girilebilen üç boyutlu bulutlar çizen küçük bir WebGL 2 motorudur. Sekiz bulut türünü yedi ışık düzeniyle… · [repo](https://github.com/lovisdotio/cloud-lab) · JavaScript · MIT · ⭐ 1.066
 - **Concat** — Concat; macOS, Windows, Linux ve Android'de çalışan, filigran/üyelik/abonelik/yükleme gerektirmeyen yerel bir video editörüdür. Otomatik altyazı, ses… · [repo](https://github.com/jub0t/Concat) · Rust · AGPL-3.0 · ⭐ 29.029
-- **CorridorKey2.0** — Bir oyuncunun yeşil perde önünde hızla başını çevirdiğini düşünün. Saçların arasından fon görünür, hareket eden teller bulanıklaşır ve omuzlara yeşil… · [repo](https://github.com/nikopueringer/CorridorKey2.0) · Python · Corridor Key Licence 2.0 (ek koşullu CC BY-NC-SA 4.0) · ⭐ 2.436
+- **CorridorKey2.0** — Bir oyuncunun yeşil perde önünde hızla başını çevirdiğini düşünün. Saçların arasından fon görünür, hareket eden teller bulanıklaşır ve omuzlara yeşil… · [repo](https://github.com/nikopueringer/CorridorKey2.0) · Python · Corridor Key Licence 2.0 (ek koşullu CC BY-NC-SA 4.0) · ⭐ 2.438
 - **cpp-3d-styles** — Bu repo, kodlama ajanlarının C++ ile yaptığı 630 kısa 3B filmi kaynak koduyla sunar. Her stil altı saniyelik video, görünümün kısa tarifi ve onu… · [repo](https://github.com/petergpt/cpp-3d-styles) · C++ · MIT · ⭐ 3.316
 - **cpp-motion-guide** — C++ Motion Guide, yapay zekâ videosu üretmeden önce kamera ve kurgu zamanlamasını denemeni sağlar. Kodlama ajanı basit bir 3B sahne yazar… · [repo](https://github.com/cth9191/cpp-motion-guide) · C++ · MIT · ⭐ 531
 - **dsh-media-desk** — DeepSeek Harness'ın kenar çubuğuna bir "içerik masası" sayfası ekliyor: tek satırla fikir kaydediyorsun, o fikirden tek tuşla başlık, konuşma metni… · [repo](https://github.com/woniuniuniu/dsh-media-desk) · JavaScript · MIT · ⭐ 1.981

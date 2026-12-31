@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30 22:00",
+  "generated": "2026-12-31 08:50",
   "source": "repos/*.md",
   "count": 482,
   "themes": {
@@ -2063,9 +2063,9 @@
         "Görsel efekt ekibi. Sanatçının kare kare çizdiği kaba maskeyi rehber olarak verip elle düzeltilecek sorunlu kareleri belirleyin.",
         "Toplu işleme. Bir çekim günündeki klipleri klasörden işleyin. İlk kare maskelerini başlatıcının tanıdığı <klip>FrameHint.png adıyla görüntülerin yanına koyun."
       ],
-      "health": "Veri tarihi 2026-12-30: Yıldız: 2436 · Fork: 278 · Açık issue/PR: 20 · Son commit: 2026-10-15 · Son sürüm: GitHub Release yok · Değerlendirme: Durgun. 30 Aralık 2026 tarihli kontrolde GitHub’ın gösterdiği 20 açık kaydın tamamı birleştirme isteğiydi. Son değişiklik iletişim bilgilerini güncelliyor. Apple Silicon desteği ve otomatik bellek hesabı düzeltmesi henüz ana dalda yok. İkinci kayıtta 32 GB RTX 5090 üzerinde ilk çalıştırmada bellek hatası bildirilmiş. Bu inceleme 485f5e9 koduna ve belgelere dayanıyor. Model çalıştırılmadı, hız ve görüntü kalitesi bağımsız ölçülmedi.",
-      "stars": 2436,
-      "verdict_use": "Uyumlu NVIDIA kartınız varsa ve zor perde çekimlerinde alfa ile ön plan rengini ayrı işleyip sonucu kare kare denetlemek istiyorsanız.",
+      "health": "Veri tarihi 2026-12-31: Yıldız: 2438 · Fork: 279 · Açık issue/PR: 20 · Son commit: 2026-10-15 · Son sürüm: GitHub Release yok · Değerlendirme: Durgun. GitHub’da 20 açık birleştirme isteği var, açık sorun kaydı yok. Son değişiklik iletişim bilgilerini güncelliyor. Apple Silicon desteği ve otomatik bellek hesabı düzeltmesi henüz ana dalda yok. İkinci kayıtta 32 GB RTX 5090 üzerinde ilk çalıştırmada bellek hatası bildirilmiş. Bu inceleme 485f5e9 koduna ve belgelere dayanıyor. Model çalıştırılmadı, hız ve görüntü kalitesi bağımsız ölçülmedi.",
+      "stars": 2438,
+      "verdict_use": "Uyumlu NVIDIA kartınız varsa ve saç veya hareket bulanıklığı içeren çekimlerde saydamlığı ve ön plan rengini ayrı düzeltmek istiyorsanız.",
       "verdict_skip": "Yalnızca Apple Silicon üzerinde ana dalı çalıştırmanız gerekiyorsa veya modeli ayrı bir anlaşma olmadan ücretli servise dönüştürmeyi planlıyorsanız.",
       "theme": "video",
       "file": "repos/CorridorKey2.0.md"

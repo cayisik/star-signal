@@ -8,7 +8,7 @@ Imagine an actor turning quickly in front of a green screen. The backdrop shows 
 
 Zachary Harris developed the model with Niko and Corridor Digital. It offers three ways to work. For a simple shot of a single presenter, feed it the footage directly. For a shot with two people, prepare a first-frame mask showing the person you want in white and everything else in black. The model processes overlapping groups of frames and carries its earlier prediction into the next group. If you already have rough masks drawn for every frame, supply them as a video. This lets the artist guide subject selection while evaluating how the model interprets the edges.
 
-Setup requires Git, FFmpeg and a CUDA build of PyTorch. The team tested PyTorch 2.9.1 with torchvision 0.24.1. After installing those packages and the dependencies in `requirements.txt` in a virtual environment, run `python scripts/download_weights.py` to download about 5 GB. The main weights come from Hugging Face. NVIDIA C-RADIO, Microsoft MoGe-2 and Google DeepMind RVM come from their respective publishers. Subsequent runs use local files. Once setup is complete, the Windows and Linux launchers walk you through the options.
+Setup requires Git, FFmpeg and a CUDA build of PyTorch. The team tested PyTorch 2.9.1 with torchvision 0.24.1. After installing those packages and the dependencies in `requirements.txt` in a virtual environment, run `python scripts/download_weights.py` to download about 5 GB. The main weights come from [Hugging Face](https://huggingface.co/nikopueringer/CorridorKey2.0). NVIDIA C-RADIO, Microsoft MoGe-2 and Google DeepMind RVM come from their respective publishers. Subsequent runs use local files. Once setup is complete, the Windows and Linux launchers walk you through the options.
 
 For a first test, run `python infer.py --input shot.mp4 --output_dir test --num_frames 100 --start_mode middle --outputs alpha fg checker` to sample 100 frames from the middle of the shot. Check the alpha for holes in the jacket, the foreground for residual green and the checkerboard preview for edge movement. Then play the same segment over the intended background. Where dark hair meets a bright sky, playback can reveal flicker that is easy to miss in a still.
 
@@ -36,12 +36,13 @@ For a first test, run `python infer.py --input shot.mp4 --output_dir test --num_
 
 ## Repo health
 
-- **Data as of 2026-12-30:** Stars: **2436** · Forks: **278** · Open issues/PRs: **20** · Last commit: [2026-10-15](https://github.com/nikopueringer/CorridorKey2.0/commit/485f5e9ab759ead6138cc990776184b59d6ea971) · Latest release: No GitHub Release
-- Assessment: Stale. All 20 open items on GitHub on December 30, 2026 were pull requests. The latest commit updated contact details. Proposed changes for [Apple Silicon support](https://github.com/nikopueringer/CorridorKey2.0/pull/23) and [automatic memory estimation](https://github.com/nikopueringer/CorridorKey2.0/pull/11) remain unmerged. The latter reports an out-of-memory error on the first run with a 32 GB RTX 5090. This review covers the code at `485f5e9` and its documentation. We did not run the model or independently measure speed or image quality.
+- **Data as of 2026-12-31:** Stars: **2438** · Forks: **279** · Open issues/PRs: **20** · Last commit: [2026-10-15](https://github.com/nikopueringer/CorridorKey2.0/commit/485f5e9ab759ead6138cc990776184b59d6ea971) · Latest release: No GitHub Release
+- Assessment: Stale. GitHub lists 20 open pull requests and no open issues. The latest commit updated contact details. Proposed changes for [Apple Silicon support](https://github.com/nikopueringer/CorridorKey2.0/pull/23) and [automatic memory estimation](https://github.com/nikopueringer/CorridorKey2.0/pull/11) remain unmerged. The latter reports an out-of-memory error on the first run with a 32 GB RTX 5090. This review covers the code at `485f5e9` and its documentation. We did not run the model or independently measure speed or image quality.
 
 ## Best practices
 
-- **Scenario:** An actor emerges from behind a pillar. → **How to use:** Start with a first-frame matte. If selection switches to another person when the actor reappears, process that segment with a full hint video. Check whether the guide consistently cuts off fingertips.
+- **Scenario:** An actor emerges from behind a pillar. → **How to use:** Start with `--hint_first_frame actor.png`. If selection switches to another person, try `--hint_video mask.mp4`. On overlapping frames, the [runtime](https://github.com/nikopueringer/CorridorKey2.0/blob/485f5e9ab759ead6138cc990776184b59d6ea971/corridorkey/runtime.py#L488-L500) gives its previous prediction priority. Add `--no_carry_hint` to use the artist’s mask as guidance on every pass.
+- **Scenario:** Frames in an EXR sequence appear out of order. → **How to use:** The [reader](https://github.com/nikopueringer/CorridorKey2.0/blob/485f5e9ab759ead6138cc990776184b59d6ea971/corridorkey/video_io.py#L65-L70) sorts filenames alphabetically. To keep `10.exr` from appearing before `2.exr`, use consistent padding such as `0002.exr` and `0010.exr`.
 - **Scenario:** A 4K shot runs out of memory. → **How to use:** Close other GPU applications. Retry the segment where automatic selection failed with `--low_vram --hann_chunk 2 --hann_stride 1`. Inspect edges for flicker before processing the entire shot.
 - **Scenario:** Editorial needs a linear EXR sequence. → **How to use:** Process linear source frames with `--frame_dir_linear --frame_dir_fps 24 --output_format exr --outputs cutout`. Match the frame rate to the source. Set the reader to interpret color as straight, with no alpha premultiplication. Otherwise translucent edges may darken.
 
@@ -53,5 +54,5 @@ For a first test, run `python infer.py --input shot.mp4 --output_dir test --num_
 
 ## Verdict summary
 
-- ✅ **Use:** If you have a compatible NVIDIA GPU and want to process alpha and foreground color separately on difficult screen shots while checking the results frame by frame.
+- ✅ **Use:** If you have a compatible NVIDIA GPU and want to adjust opacity and foreground color separately in shots with fine hair or motion blur.
 - ❌ **Skip:** If you need to run the main branch on Apple Silicon alone or plan to offer paid inference without a separate agreement.
