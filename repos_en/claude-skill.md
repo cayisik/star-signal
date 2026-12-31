@@ -35,7 +35,7 @@ In Claude Code, run `/plugin marketplace add Motionsites-AI/claude-skill` follow
 
 ## Repo health
 
-- Last commit: 2026-12-28 · Stars: **4,614** · Open issues: 3 · Latest release: [v3.2.0](https://github.com/Motionsites-AI/claude-skill/releases/tag/v3.2.0)
+- **Data as of 2026-12-31:** Last commit: 2026-12-28 · Stars: **4,614** · Open issues: 3 · Latest release: [v3.2.0](https://github.com/Motionsites-AI/claude-skill/releases/tag/v3.2.0)
 - Assessment: active. On December 31, 2026, three of the six open items reported by GitHub were pull requests. The latest release added the 3D skill with eight examples. The README advertises 39 designs. The four directories contain 10, 7, 8 and 16 examples respectively. Designs such as Moss Island appear in multiple directories, so the file total does not give a unique design count. I inspected the source code and YAML headers. I did not install the plugin in Claude or benchmark the example sites on devices.
 
 ## Best practices
@@ -47,7 +47,7 @@ In Claude Code, run `/plugin marketplace add Motionsites-AI/claude-skill` follow
 ## Alternatives
 
 - **[scroll-craft](https://starsignal.wintern.dev/en/repos/scroll-craft/)** — Choose it to design a distinct scroll interaction for each section of a long story.
-- **[skills (/awwwards)](https://starsignal.wintern.dev/en/repos/juliobsz-skills/)** — Choose it to develop a visual identity from a short brief and refine the whole site through browser-based scoring.
+- **[juliobsz-skills](https://starsignal.wintern.dev/en/repos/juliobsz-skills/)** — Choose it to develop a visual identity from a short brief and refine the whole site through browser-based scoring.
 
 ## Verdict summary
 

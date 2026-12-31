@@ -35,7 +35,7 @@ Claude Code içinde önce `/plugin marketplace add Motionsites-AI/claude-skill`,
 
 ## Repo sağlığı
 
-- Son commit: 2026-12-28 · Yıldız: **4.614** · Açık issue: 3 · Son sürüm: [v3.2.0](https://github.com/Motionsites-AI/claude-skill/releases/tag/v3.2.0)
+- **Veri tarihi 2026-12-31:** Son commit: 2026-12-28 · Yıldız: **4.614** · Açık issue: 3 · Son sürüm: [v3.2.0](https://github.com/Motionsites-AI/claude-skill/releases/tag/v3.2.0)
 - Değerlendirme: aktif. 31 Aralık 2026 kontrolünde GitHub’ın gösterdiği altı açık kaydın üçü değişiklik önerisiydi. Son sürüm sekiz örnekle 3B becerisini ekledi. README 39 tasarım duyuruyor. Dört dizinde sırasıyla 10, 7, 8 ve 16 örnek var. Moss Island gibi tasarımlar birden fazla dizinde geçtiği için dosya toplamı benzersiz tasarım sayısını vermiyor. Kaynak kodunu ve YAML başlıklarını inceledim. Eklentiyi Claude içinde kurmadım, örnek sitelerde cihaz performansı ölçmedim.
 
 ## Best practices
@@ -47,7 +47,7 @@ Claude Code içinde önce `/plugin marketplace add Motionsites-AI/claude-skill`,
 ## Alternatifler
 
 - **[scroll-craft](https://starsignal.wintern.dev/repos/scroll-craft/)** — Uzun bir anlatıda her bölüm için özgün bir kaydırma etkileşimi tasarlamak istiyorsanız seçin.
-- **[skills (/awwwards)](https://starsignal.wintern.dev/repos/juliobsz-skills/)** — Kısa bir tariften görsel kimlik geliştirip tüm siteyi tarayıcıda puanlayarak iyileştirmek istiyorsanız seçin.
+- **[juliobsz-skills](https://starsignal.wintern.dev/repos/juliobsz-skills/)** — Kısa bir tariften görsel kimlik geliştirip tüm siteyi tarayıcıda puanlayarak iyileştirmek istiyorsanız seçin.
 
 ## Karar özeti
 
